@@ -2071,6 +2071,9 @@ symbols:
     meaning: the torsion subgroup of an abelian group G, the set of its elements of finite order, as T(G)
     concept: torsion-subgroup
     volume: A3
+    local:
+      - scope: D11/08-colouring-tiling
+        meaning: the number of domino tilings of the board of m rows and n columns
   # D11 Olympiad Combinatorics, Chapter 1
   - latex: 'J(.)'
     meaning: the survivor of the Josephus circle of n people, as J(n)

@@ -1,0 +1,84 @@
+---
+title: Geodesics by computer
+---
+
+Except on the simplest surfaces, the geodesic equations have no solution in closed form. A computer solves them step by step, and the same method carries vectors by parallel transport. The harder problem is to find a geodesic between two given points. We solve it by shooting: we change the initial velocity until the geodesic hits the target.
+
+## Integrating the equations
+
+With the state $\mathbf{y} = (u, v, u', v') \in \mathbb{R}^4$, the system @eq:geo-equations is $\mathbf{y}' = \mathbf{f}(\mathbf{y})$, where
+$$ \mathbf{f}(u, v, u', v') = \Big( u', \ v', \ -\sum_{i, j} \Gamma^1_{ij}\,(x^i)'(x^j)', \ -\sum_{i, j} \Gamma^2_{ij}\,(x^i)'(x^j)' \Big) . $$ {#eq:geo-first-order}
+The sums run over $i, j = 1, 2$, so the mixed symbol appears twice, as $2\Gamma^k_{12}$ in @eq:geo-equations. The program needs the Christoffel symbols as a function of $(u, v)$. For a surface of revolution they come from @eq:geo-revolution-symbols. For a general chart they come from the metric by the differences of @alg:egr-christoffel in Chapter 7.
+
+```go file=examples/G3/geodesic/geodesic.go region=equations
+// Rate is the right side of the geodesic equations written as a system of order one: the second derivative of
+// the k-th coordinate is -Gamma^k_ij d^i d^j, summed over i and j, where d = (u', v') is the velocity.
+func Rate(g Symbols, y State) State {
+    gam := g(y[0], y[1])
+    d := [2]float64{y[2], y[3]}
+    var acc [2]float64
+    for k := 0; k < 2; k++ {
+        for i := 0; i < 2; i++ {
+            for j := 0; j < 2; j++ {
+                acc[k] -= gam[k][i][j] * d[i] * d[j]
+            }
+        }
+    }
+    return State{y[2], y[3], acc[0], acc[1]}
+}
+```
+
+We solve $\mathbf{y}' = \mathbf{f}(\mathbf{y})$ with the classical Runge-Kutta method, as in @sec:scv-numeric. It makes an error of order $h^4$ with the step $h$. In the program, `Integrate` does the steps of @alg:geo-integrate for any $\mathbf{f}$, and `Geodesic` applies it to `Rate`.
+
+::: algorithm alg:geo-integrate (A geodesic by the Runge-Kutta method)
+Input: the symbols, an initial state $\mathbf{y}_0 = (u_0, v_0, u_0', v_0')$, a time $T$ and a number $n$ of steps.
+
+1. Set $h = T/n$.
+2. For $i = 0, 1, \dots, n - 1$, compute $\mathbf{k}_1 = \mathbf{f}(\mathbf{y}_i)$, $\mathbf{k}_2 = \mathbf{f}(\mathbf{y}_i + h\mathbf{k}_1/2)$, $\mathbf{k}_3 = \mathbf{f}(\mathbf{y}_i + h\mathbf{k}_2/2)$ and $\mathbf{k}_4 = \mathbf{f}(\mathbf{y}_i + h\mathbf{k}_3)$, and set $\mathbf{y}_{i+1} = \mathbf{y}_i + h(\mathbf{k}_1 + 2\mathbf{k}_2 + 2\mathbf{k}_3 + \mathbf{k}_4)/6$.
+3. Return $\mathbf{y}_0, \dots, \mathbf{y}_n$.
+:::
+
+The tests check the program against answers that we know. On the unit sphere, the geodesic from $(u, v) = (0, 0)$ with the unit velocity $(\cos 0.7, \sin 0.7)$ is a great circle by @prop:geo-sphere. Over $0 \le t \le 2.5$ with $2500$ steps the largest error in space is $2.9 \times 10^{-14}$. On the torus with $A = 2$ and $R = 0.8$, the Clairaut constants of three geodesics stay constant to about $10^{-14}$ over the time $40$, as @thm:geo-clairaut says. With the symbols from differences of the metric, a geodesic ends $9.3 \times 10^{-7}$ away from the one with the exact symbols after the time $5$.
+
+## Shooting
+
+To find a geodesic from $\mathbf{p} = \mathbf{x}(p_1, p_2)$ to $\mathbf{q} = \mathbf{x}(q_1, q_2)$, let $\mathbf{e}(\mathbf{w})$ be the point, in the chart, at the time $1$ of the geodesic from $\mathbf{p}$ with the initial velocity $\mathbf{w} = (u_0', v_0')$. We solve the two equations $\mathbf{F}(\mathbf{w}) = \mathbf{e}(\mathbf{w}) - (q_1, q_2) = \mathbf{0}$ in the two unknowns by [[newton-method|Newton's method]]. When $\mathbf{q}$ is near $\mathbf{p}$, the guess $\mathbf{w} = (q_1 - p_1, q_2 - p_2)$ is good, since $\exp_{\mathbf{p}}$ is close to the identity near $\mathbf{0}$ by @thm:geo-exp-diffeo.
+
+::: algorithm alg:geo-shooting (A geodesic between two points by shooting)
+Input: the symbols, the points $(p_1, p_2)$ and $(q_1, q_2)$ in the chart, a first guess $\mathbf{w}$, the number $n$ of steps, a step $\delta$ for the differences, a tolerance and a largest number of iterations.
+
+1. Compute $\mathbf{F}(\mathbf{w})$ with @alg:geo-integrate, from the state $(p_1, p_2, w_1, w_2)$ to the time $1$.
+2. If $\lVert \mathbf{F}(\mathbf{w}) \rVert$ is below the tolerance, or the iterations are used up, return $\mathbf{w}$ and $\lVert \mathbf{F}(\mathbf{w}) \rVert$.
+3. For $j = 1, 2$, form the $j$-th column of the matrix $J$ of $\mathbf{F}'(\mathbf{w})$ as $(\mathbf{F}(\mathbf{w} + \delta\mathbf{e}_j) - \mathbf{F}(\mathbf{w} - \delta\mathbf{e}_j))/(2\delta)$.
+4. Replace $\mathbf{w}$ by $\mathbf{w} - J^{-1}\mathbf{F}(\mathbf{w})$, and go to step 1.
+:::
+
+The function `Shoot` of the program does these steps. The test shoots on the torus with $A = 2$ and $R = 0.8$ from $\mathbf{p} = \mathbf{x}(0, 0.3)$ to $\mathbf{q} = \mathbf{x}(1.5, 2.0)$, with $400$ steps and $\delta = 10^{-6}$. The guess $\mathbf{w} = (1.5, 1.7)$ is poor, and the first Newton step overshoots to $(0.0147, 14.32)$, but after seven steps it stops at $\mathbf{w} = (0.687829470, 3.442596155)$, and the geodesic misses $\mathbf{q}$ by $6.7 \times 10^{-15}$ in the chart. Its length is the speed $\sqrt{E u_0'^2 + G v_0'^2} = 3.346648$. @fig:geo-shooting shows the trials and the miss. In the last steps the number of correct digits about doubles at each step, as Newton's method promises near a simple root.
+
+::: figure fig:geo-shooting {fig=g3-geo-shooting width=1.0}
+Shooting on the torus with $A = 2$ and $R = 0.8$ from $\mathbf{p} = \mathbf{x}(0, 0.3)$ to $\mathbf{q} = \mathbf{x}(1.5, 2.0)$. Left: the geodesics on $[0, 1]$ with the initial velocities that Newton's method tries, from the guess $\mathbf{w} = \mathbf{q} - \mathbf{p}$ in the chart. The last one hits $\mathbf{q}$. Right: the miss in the chart on a scale of powers of $10$, against the step of Newton's method. The computer checked that the method ends at the value of the Go program to $10^{-8}$, with a miss below $10^{-12}$.
+:::
+
+Shooting finds a geodesic, not the shortest one. Points of the torus are joined by infinitely many geodesics, which wind round the tube or round the axis in different ways, and the guess decides which one Newton's method finds. If the guess is poor, the method may fail to converge at all (@exr:geo-shooting-compute).
+
+## Parallel transport
+
+The system @eq:geo-transport-system for a parallel field along a given curve $(u(t), v(t))$ is linear in $(a, b)$, and the same Runge-Kutta method solves it. We put the time into the state, so that `Integrate` applies without change. The function `Transport` of the program does this.
+
+::: algorithm alg:geo-transport (Parallel transport along a curve)
+Input: the symbols, a curve $c(t) = (u(t), v(t))$ with its derivative, the components $(a_0, b_0)$ of a tangent vector in the basis $\mathbf{x}_u$, $\mathbf{x}_v$ at $c(0)$, a time $T$ and a number $n$ of steps.
+
+1. Let $\mathbf{f}(t, 0, a, b) = (1, 0, r_1, r_2)$, where $r_k = -\sum_{i, j} \Gamma^k_{ij}(c(t))\,c_i'(t)\,w_j$ with $w = (a, b)$.
+2. Solve $\mathbf{y}' = \mathbf{f}(\mathbf{y})$ from $(0, 0, a_0, b_0)$ by @alg:geo-integrate with the time $T$ and $n$ steps.
+3. Return the last two components of $\mathbf{y}_n$.
+:::
+
+The test carries the unit vector $\mathbf{x}_u/\lVert \mathbf{x}_u \rVert$ around circles of latitude of the unit sphere, with $4000$ steps, and compares the result with @eq:geo-latitude-rotation. For $v_0 = 0.3$, $\pi/6$ and $1.2$ the error is at most $2.2 \times 10^{-13}$. For $v_0 = \pi/6$ the vector comes back as its negative.
+
+The program of Chapter 9 transports vectors in space, by $\mathbf{w}' = -\langle \mathbf{w}, \mathbf{N}' \rangle\,\mathbf{N}$, without Christoffel symbols. A test compares the two programs. Both carry $\mathbf{x}_u/\lVert \mathbf{x}_u \rVert$ once around the circle of radius $0.5$ about $(0.4, 0.7)$ in the chart of the torus. They turn it by the same angle $0.582128125$, to $3.8 \times 10^{-12}$. The local Gauss-Bonnet theorem of Chapter 9 explains this angle: it is the integral of $K$ over the region inside the curve.
+
+::: check chk:geo-numeric
+1. How many evaluations of the symbols does one step of @alg:geo-integrate need? How many does one iteration of @alg:geo-shooting need, with $n$ steps per geodesic?
+2. Why is the speed $\sqrt{E u'^2 + 2F u'v' + G v'^2}$ of a computed geodesic a good test of the program?
+3. Shooting from $\mathbf{p}$ to $\mathbf{q} = \mathbf{p}$ with the guess $\mathbf{w} = \mathbf{0}$: what does Newton's method return, and what geodesic is it?
+:::

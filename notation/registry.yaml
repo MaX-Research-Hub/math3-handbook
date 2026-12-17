@@ -3885,3 +3885,8 @@ symbols:
     meaning: the cotangent bundle of a manifold M, the union of its cotangent spaces
     concept: cotangent-bundle
     volume: G4
+  # P3 Probability Theory, Chapter 1
+  - latex: '. \stackrel{d}{=} .'
+    meaning: the two random elements have the same law, as X \stackrel{d}{=} Y
+    concept: distribution
+    volume: P3

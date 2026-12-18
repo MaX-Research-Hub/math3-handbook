@@ -1981,6 +1981,8 @@ symbols:
         meaning: the number of spanning trees of a graph
       - scope: T1
         meaning: the number of the positive divisors of n
+      - scope: N6/06-convergence-theorems
+        meaning: the tail function of a family of functions at the level M
   # N2 Multivariable Calculus, Chapter 4
   - latex: '\partial_i f(.)'
     meaning: the partial derivative of f with respect to the i-th variable at a point
@@ -4037,6 +4039,11 @@ symbols:
   - latex: 'T_*\mu'
     meaning: the image measure of a measure under a measurable map T
     concept: image-measure
+    volume: N6
+  # N6 Measure, Chapter 6
+  - latex: 'g \cdot \mu'
+    meaning: the measure with density g with respect to mu, which gives a set A the measure of the integral of g over A
+    concept: measure-with-density
     volume: N6
   # F6 Category Theory, Chapter 1
   - latex: '\operatorname{ob} .'

@@ -546,6 +546,9 @@ symbols:
     meaning: the sample covariance matrix of a data matrix
     concept: sample-covariance
     volume: A1
+    local:
+      - scope: C3/03-lu-cholesky
+        meaning: the Schur complement A_22 - A_21 A_11^(-1) A_12 of the block A_11
 
   # S12 Geometry and Transformations
   # S12 Chapter 1
@@ -701,6 +704,9 @@ symbols:
     meaning: the significance level of a test
     concept: significance-level-school
     volume: S22
+    local:
+      - scope: C3/03-lu-cholesky
+        meaning: the constant (1 + sqrt(17))/8, about 0.6404, of Bunch-Kaufman pivoting
 
   # S22 Chapter 11
 
@@ -968,6 +974,9 @@ symbols:
     meaning: the value of f at an element, or the image of a set under f
     concept: function
     volume: F1
+    local:
+      - scope: C3/03-lu-cholesky
+        meaning: the bound of Wilkinson for the growth factor of complete pivoting, as f(n)
   - latex: '\Gamma_{.}'
     meaning: the graph of a function
     concept: graph-of-function
@@ -1316,6 +1325,9 @@ symbols:
     meaning: Euler's constant, the limit of H_n - ln n, about 0.5772
     concept: euler-constant
     volume: N1
+    local:
+      - scope: C3/03-lu-cholesky
+        meaning: the estimate of the 1-norm of B = A^(-1) in Hager's method
   - latex: '\Gamma(x)'
     meaning: the gamma function, the integral of t^(x-1) e^(-t) over (0, ∞), with Γ(n + 1) = n!
     concept: gamma-function
@@ -1737,6 +1749,8 @@ symbols:
     concept: standard-deviation
     volume: P1
     local:
+      - scope: C3/03-lu-cholesky
+        meaning: the largest entry off the diagonal in column r of the active block, in Bunch-Kaufman pivoting
       - scope: S22/03-standard-deviation
         meaning: the standard deviation of a list, with the divisor n
       - scope: S22/04-normal-curve
@@ -3369,6 +3383,23 @@ symbols:
   - latex: '\theta_{.}'
     meaning: any number theta_n with |theta_n| <= gamma_n that is a product of n rounding factors minus 1
     concept: standard-model-floating-point
+    volume: C3
+  # C3 Numerical Linear Algebra, Chapter 3
+  - latex: 'W_{.}'
+    meaning: Wilkinson's matrix of order n, with 1 on the diagonal and in the last column and -1 below the diagonal, as W_n
+    concept: pivot-growth-factor
+    volume: C3
+  - latex: 'b'
+    meaning: the block size of a blocked algorithm
+    concept: blocked-algorithm
+    volume: C3
+  - latex: '\lambda'
+    meaning: the largest entry off the diagonal in column k of the active block, in Bunch-Kaufman pivoting
+    concept: bunch-kaufman-pivoting
+    volume: C3
+  - latex: 'u_f'
+    meaning: the unit roundoff of the precision in which the factors are computed
+    concept: iterative-refinement
     volume: C3
   # P2 Statistics, Chapter 2
   - latex: '\mathcal{N}_{.}(.)'

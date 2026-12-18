@@ -1410,6 +1410,9 @@ symbols:
     meaning: the n-th harmonic number 1 + 1/2 + ... + 1/n
     concept: harmonic-series
     volume: D1
+    local:
+      - scope: C3/10-arnoldi-lanczos
+        meaning: the k by k upper Hessenberg matrix H_k = V_k^T A V_k of k Arnoldi steps
   # D1 Discrete Mathematics, Chapter 16
   - latex: '\Omega(.)'
     meaning: a sequence that is at least a positive constant times the absolute value of g(n) for all large n
@@ -1691,6 +1694,9 @@ symbols:
     meaning: the Taylor polynomial of degree n of f at a point a, as T_n, T_n f or T_{n,a} f
     concept: taylor-polynomial
     volume: N1
+    local:
+      - scope: C3/10-arnoldi-lanczos
+        meaning: the k by k symmetric tridiagonal Lanczos matrix T_k with the alpha_j on the diagonal and the beta_j beside it
   - latex: 'R_{.}'
     meaning: the Taylor remainder f - T_n of order n, as R_n
     concept: taylor-remainder
@@ -2315,6 +2321,8 @@ symbols:
     local:
       - meaning: the real Jordan block with k diagonal blocks for the pair a ± bi
         scope: A2/06-jordan-form
+      - scope: C3/10-arnoldi-lanczos
+        meaning: the Chebyshev polynomial C_k = T_k of degree k, renamed because T_k is the Lanczos matrix
   - latex: '\mathrm{Gr}(., .)'
     meaning: the Grassmannian, the set of the k-dimensional subspaces of a vector space, as \mathrm{Gr}(k, V)
     concept: plucker-coordinates
@@ -3395,6 +3403,9 @@ symbols:
     meaning: any number theta_n with |theta_n| <= gamma_n that is a product of n rounding factors minus 1
     concept: standard-model-floating-point
     volume: C3
+    local:
+      - scope: C3/10-arnoldi-lanczos
+        meaning: a Ritz value theta_i, an eigenvalue of H_k or T_k
   # C3 Numerical Linear Algebra, Chapter 3
   - latex: 'W_{.}'
     meaning: Wilkinson's matrix of order n, with 1 on the diagonal and in the last column and -1 below the diagonal, as W_n
@@ -4389,6 +4400,15 @@ symbols:
   - latex: '\omega_{\mathrm{opt}}'
     meaning: the relaxation parameter of SOR with the least spectral radius
     concept: consistently-ordered
+    volume: C3
+  # C3 Numerical Linear Algebra, Chapter 10
+  - latex: 'V_{.}'
+    meaning: the n by k matrix V_k with the orthonormal Arnoldi or Lanczos vectors v_1, ..., v_k as columns
+    concept: arnoldi-iteration
+    volume: C3
+  - latex: '\tilde{H}_{.}'
+    meaning: the (k + 1) by k upper Hessenberg matrix of the Arnoldi relation A V_k = V_{k+1} tilde H_k
+    concept: arnoldi-iteration
     volume: C3
   # G4 Manifolds, Chapter 4
   - latex: '\deg_2 f'

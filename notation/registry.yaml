@@ -1570,6 +1570,8 @@ symbols:
         scope: G4/10-de-rham
       - meaning: the Euler characteristic of a word and of a closed surface
         scope: G5/05-cw-complexes-surfaces
+      - scope: A8
+        meaning: a character of a group G, as \chi(g); in Chapter 1 a linear character
       - scope: G5/06-singular-homology
         meaning: the Euler characteristic of a finite chain complex or Delta complex, the alternating sum of the ranks c_n
   - latex: "\\chi'(.)"
@@ -2140,6 +2142,8 @@ symbols:
         meaning: the first characteristic polynomial of a linear multistep method, as \rho(\zeta)
       - scope: G4/12-lie-groups
         meaning: the rotation v -> q v q-bar of a unit quaternion q, the double cover of SO(3), as \rho(q)
+      - scope: A8
+        meaning: a representation of a group G on a vector space V, as \rho(g)
   # P1 Probability, Chapter 10
   - latex: '\xrightarrow{\mathbb{P}}'
     meaning: the sequence converges in probability
@@ -3705,6 +3709,8 @@ symbols:
     concept: module-homomorphism
     volume: A4
     local:
+      - scope: A8
+        meaning: the intertwining maps from V to W, as Hom_G(V, W)
       - meaning: the coinduced G-set of an H-set X, the maps phi from G to X with phi(h g) = h phi(g)
         scope: F6/11-kan-extensions
   - latex: '\operatorname{Ann}(.)'
@@ -6709,6 +6715,15 @@ symbols:
     meaning: the connected sum of two closed surfaces
     concept: connected-sum
     volume: G5
+  # A8 Representations of Finite Groups, Chapter 1
+  - latex: '\mathrm{GL}(.)'
+    meaning: the group of the invertible linear maps of a vector space V
+    concept: general-linear-group
+    volume: A8
+  - latex: 'V^G'
+    meaning: the invariant vectors of a representation V of G
+    concept: invariant-vectors
+    volume: A8
   # C5 Data Analysis, Chapter 2
   - latex: 'w_i'
     meaning: the weight min(1, c/|r_i|) of observation i in a step of iteratively reweighted least squares

@@ -1790,6 +1790,9 @@ symbols:
     meaning: the hypercube of dimension d, the graph on the binary words of length d, as Q_d
     concept: hypercube-graph
     volume: D1
+    local:
+      - meaning: the quadratic residue tournament on the residues modulo a prime p
+        scope: D4/01-first-moment
   - latex: 'V(.)'
     meaning: the vertex set of a graph G
     concept: graph-vertex
@@ -4243,6 +4246,9 @@ symbols:
     meaning: the marginal density of the data, the prior mean of the likelihood
     concept: posterior-distribution
     volume: P2
+    local:
+      - meaning: the least number of edges of a k-uniform hypergraph without property B
+        scope: D4/01-first-moment
   - latex: 'r(\pi, \delta)'
     meaning: the Bayes risk of the estimator delta under the prior pi
     concept: bayes-risk
@@ -6527,6 +6533,8 @@ symbols:
     local:
       - meaning: the simple random walk
         scope: P3/13-brownian-motion
+      - meaning: the property of a tournament that every k players are beaten by one other player
+        scope: D4/01-first-moment
   - latex: '\widetilde{W}_n'
     meaning: the polygon of the rescaled simple random walk on [0, 1]
     volume: P3

@@ -1125,6 +1125,8 @@ symbols:
     local:
       - scope: C3/03-lu-cholesky
         meaning: the bound of Wilkinson for the growth factor of complete pivoting, as f(n)
+      - scope: C5/08-mixture-models
+        meaning: the density of a mixture, or the normal density
   - latex: '\Gamma_{.}'
     meaning: the graph of a function
     concept: graph-of-function
@@ -2326,6 +2328,8 @@ symbols:
         meaning: the node polynomial (x - x_0)(x - x_1)...(x - x_n) of the interpolation points
       - scope: A4/09-pid-modules
         meaning: the length of a nonzero element a of a principal ideal domain, the number of its irreducible factors with multiplicity
+      - scope: C5/08-mixture-models
+        meaning: the log-likelihood of a mixture for the data
   - latex: '\mathbf{T}(.)'
     meaning: the unit tangent vector of a regular curve
     concept: frenet-frame
@@ -4004,6 +4008,8 @@ symbols:
         scope: N6/11-change-of-variables-rn
       - meaning: the sum of squared increments along a partition
         scope: P3/13-brownian-motion
+      - scope: C5/08-mixture-models
+        meaning: the expected complete-data log-likelihood Q(theta | theta') of the E step of EM
   - latex: 't_{.}'
     meaning: the upper alpha point t_{k,alpha} of the t distribution with k degrees of freedom
     concept: t-distribution
@@ -4020,6 +4026,8 @@ symbols:
     local:
       - scope: G5
         meaning: the free group F(S) on a set S
+      - scope: C5/08-mixture-models
+        meaning: the evidence lower bound F(q, theta) of a law q of the latent variables and parameters theta
   - latex: 'F_{.}'
     meaning: the upper alpha point F_{m,n,alpha} of the F distribution with m and n degrees of freedom
     concept: f-distribution
@@ -4592,6 +4600,9 @@ symbols:
     meaning: the interaction of the cell (i, j) of a two-way layout
     concept: interaction-effect
     volume: P2
+    local:
+      - scope: C5/08-mixture-models
+        meaning: the responsibility of component j for the point x_i
   # P2 Statistics, Chapter 12
   - latex: '\hat{\sigma}^2'
     meaning: the maximum likelihood estimator RSS/n of the error variance in the normal linear model
@@ -5420,6 +5431,8 @@ symbols:
     local:
       - scope: G5/06-singular-homology
         meaning: the augmentation C_0(X) -> Z that sends each point to 1
+      - scope: C5/08-mixture-models
+        meaning: the variance floor of the EM algorithm
   - latex: 'G^{\mathrm{ab}}'
     meaning: the abelianization of a group G, its quotient by the commutator subgroup
     concept: abelianization
@@ -6448,6 +6461,8 @@ symbols:
     local:
       - meaning: the centring matrix I - (1/n) 1 1^T of a data matrix with n rows
         scope: C5
+      - scope: C5/08-mixture-models
+        meaning: the derivative of the EM map at its limit
   # N7 Functional Analysis, Chapter 5
   - latex: 'B_X'
     meaning: the open unit ball of a normed space X, the x with ||x|| < 1
@@ -6517,6 +6532,9 @@ symbols:
   - latex: 'N_{.}'
     meaning: the closed nonorientable surface N_h of genus h, the surface of the word a_1^2 ... a_h^2
     volume: G5
+    local:
+      - scope: C5/08-mixture-models
+        meaning: the soft count N_j of component j, the sum of its responsibilities
   - latex: '. \ast_{.} .'
     meaning: the amalgamated free product G_1 *_H G_2 of two groups over H
     concept: amalgamated-free-product
@@ -6955,3 +6973,16 @@ symbols:
     meaning: the Fourier transform of a function f on a finite group at a representation rho, as hat f(rho)
     concept: group-fourier-transform
     volume: A8
+  # C5 Data Analysis, Chapter 8
+  - latex: '\pi_{.}'
+    meaning: the weight pi_j of the j-th component of a finite mixture, positive with sum 1
+    concept: mixture-model
+    volume: C5
+  - latex: '\ell_c(.)'
+    meaning: the complete-data log-likelihood of the data and the latent variables
+    concept: complete-data-likelihood
+    volume: C5
+  - latex: '\tau^2'
+    meaning: the conditional variance of y given x in a normal pair
+    concept: bivariate-normal-distribution
+    volume: C5

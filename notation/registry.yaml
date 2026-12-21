@@ -2093,6 +2093,8 @@ symbols:
         meaning: the projection x to (x_1 + i x_2)/(1 + x_3) of the hyperboloid to the Poincaré disc
       - scope: N6/11-change-of-variables-rn
         meaning: the surface measure on the unit sphere S^{n-1} of R^n
+      - scope: C5/11-kernel-methods
+        meaning: the width of the Gaussian kernel
   # P1 Probability, Chapter 5
   - latex: '\operatorname{Ber}(.)'
     meaning: the Bernoulli distribution with the success probability p
@@ -3263,6 +3265,8 @@ symbols:
         scope: P3/08-large-deviations
       - meaning: the continuous paths
         scope: P3/13-brownian-motion
+      - meaning: the bound on the multipliers of the support vector machine
+        scope: C5/11-kernel-methods
   # N3 Real Analysis, Chapter 5
   - latex: '\omega_f(.)'
     meaning: the modulus of continuity of a map f, the supremum of d(f(x), f(y)) over the points with d(x, y) at most the step
@@ -4017,6 +4021,8 @@ symbols:
         scope: P3/01-measure-foundations
       - meaning: the rate of a Poisson process, or the arrival rate of a queue
         scope: P3/12-markov-processes
+      - meaning: the penalty of kernel ridge regression
+        scope: C5/11-kernel-methods
   - latex: 'u_f'
     meaning: the unit roundoff of the precision in which the factors are computed
     concept: iterative-refinement
@@ -6197,6 +6203,8 @@ symbols:
         meaning: the operator of the string on L^2[0, 1], with the kernel min(x, y) - xy
       - scope: G5
         meaning: the Klein bottle, the square with the word a b a b^{-1}
+      - scope: C5/11-kernel-methods
+        meaning: the Gram matrix (k(x_i, x_j)) of a kernel at the data points
   # F5 Computability, Chapters 7 and 8
   - latex: '\mathrm{Tot}'
     meaning: the indices of total functions, the e with phi_e total
@@ -6546,6 +6554,8 @@ symbols:
         scope: P3/13-brownian-motion
       - meaning: the golden ratio (1 + sqrt 5)/2
         scope: A8/04-character-tables
+      - meaning: a feature map from the data into an inner product space, with k(x, y) = <phi(x), phi(y)>
+        scope: C5/11-kernel-methods
   - latex: 'a_p'
     meaning: the trace of Frobenius p + 1 - #E(F_p) of an elliptic curve over F_p
     concept: trace-of-frobenius
@@ -7310,4 +7320,17 @@ symbols:
   - latex: '\operatorname{subG}(.)'
     meaning: the sub-Gaussian random variables with the variance proxy sigma^2, as subG(sigma^2)
     concept: sub-gaussian-random-variable
+    volume: C5
+  # C5 Data Analysis, Chapter 11
+  - latex: 'k(., .)'
+    meaning: a positive definite kernel, a symmetric function whose Gram matrices are positive semidefinite
+    concept: positive-definite-kernel
+    volume: C5
+  - latex: '\mathcal{H}_{.}'
+    meaning: the reproducing kernel Hilbert space of a kernel k, as H_k
+    concept: reproducing-kernel-hilbert-space
+    volume: C5
+  - latex: 'z(.)'
+    meaning: the random Fourier features of a point x, a vector in R^D whose inner products approximate the Gaussian kernel
+    concept: random-fourier-features
     volume: C5

@@ -853,6 +853,8 @@ symbols:
         meaning: the image alpha e_1 of x under the Householder reflection, alpha = -sign(x_1) ||x||_2
       - scope: C3/03-lu-cholesky
         meaning: the constant (1 + sqrt(17))/8, about 0.6404, of Bunch-Kaufman pivoting
+      - scope: C5/04-ridge-lasso
+        meaning: the share of the 1-norm in the penalty of the elastic net
 
   # S22 Chapter 11
 
@@ -1558,6 +1560,8 @@ symbols:
         meaning: 'the point $(b + a)/(b - a)$ outside the interval'
       - scope: C3/03-lu-cholesky
         meaning: the estimate of the 1-norm of B = A^(-1) in Hager's method
+      - scope: C5/04-ridge-lasso
+        meaning: the constant of the irrepresentable condition of the lasso
   - latex: '\Gamma(x)'
     meaning: the gamma function, the integral of t^(x-1) e^(-t) over (0, ∞), with Γ(n + 1) = n!
     concept: gamma-function
@@ -1674,6 +1678,8 @@ symbols:
         meaning: the quasi-Newton approximation H_k to the inverse of the Hessian matrix at step k
       - scope: C4/10-proximal-methods
         meaning: hard thresholding H_lambda(v), equal to v when |v| > lambda and to 0 otherwise
+      - scope: C5/04-ridge-lasso
+        meaning: the hat matrix H_lambda = X (X^T X + lambda I)^{-1} X^T of ridge regression
   # D1 Discrete Mathematics, Chapter 16
   - latex: '\Omega(.)'
     meaning: a sequence that is at least a positive constant times the absolute value of g(n) for all large n
@@ -4063,6 +4069,8 @@ symbols:
         scope: P3/12-markov-processes
       - meaning: the penalty of kernel ridge regression
         scope: C5/11-kernel-methods
+      - scope: C5/04-ridge-lasso
+        meaning: the weight of the penalty of ridge regression, of the lasso and of the elastic net
   - latex: 'u_f'
     meaning: the unit roundoff of the precision in which the factors are computed
     concept: iterative-refinement
@@ -4156,6 +4164,8 @@ symbols:
         meaning: the evidence lower bound F(q, theta) of a law q of the latent variables and parameters theta
       - scope: C5/12-matrix-completion
         meaning: the objective of alternating least squares in the factors
+      - scope: C5/04-ridge-lasso
+        meaning: the objective of the lasso, F(b) = ||y - X b||^2/(2n) + lambda ||b||_1
   - latex: 'F_{.}'
     meaning: the upper alpha point F_{m,n,alpha} of the F distribution with m and n degrees of freedom
     concept: f-distribution
@@ -4621,6 +4631,8 @@ symbols:
         meaning: 'the condition number L/mu of an L-smooth, mu-strongly convex function'
       - scope: C4/11-stochastic-gradient
         meaning: 'the ratio $L/\mu$ with the constant $L$ of the terms'
+      - scope: C5/04-ridge-lasso
+        meaning: the constant of the restricted eigenvalue condition of the lasso
   - latex: 'd_K'
     meaning: the Cayley-Klein distance, half the absolute value of the logarithm of the cross ratio (A, B; P, Q) with the ends A, B of the chord PQ
     concept: cayley-klein-distance
@@ -6551,6 +6563,9 @@ symbols:
     meaning: the smallest weight of the lasso with the solution 0, ||A^T b||_inf
     concept: lasso
     volume: C4
+    local:
+      - scope: C5/04-ridge-lasso
+        meaning: the smallest weight of the lasso with the solution 0, ||X^T y||_inf / n, for the loss with the factor 1/(2n)
   - latex: 'u_{.}'
     meaning: the scaled multiplier u_k = y_k/rho of ADMM
     concept: admm
@@ -7535,4 +7550,13 @@ symbols:
   - latex: '\mathcal{D}_{.}(.)'
     meaning: the singular value thresholding of a matrix A at lambda, which soft thresholds its singular values
     concept: singular-value-thresholding
+    volume: C5
+  # C5 Data Analysis, Chapter 4
+  - latex: '\operatorname{df}(.)'
+    meaning: the effective degrees of freedom of a linear fit, the trace of its hat matrix, as df(lambda) for ridge regression
+    concept: effective-degrees-of-freedom
+    volume: C5
+  - latex: '\beta^*'
+    meaning: the true coefficients of a sparse linear model, with the support S of size k
+    concept: lasso
     volume: C5

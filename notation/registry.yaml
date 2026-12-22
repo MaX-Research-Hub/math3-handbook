@@ -952,6 +952,8 @@ symbols:
         meaning: 'the shift of a signal by one step to the right, (Sx)[n] = x[n-1]'
       - scope: T2/06-class-group
         meaning: a finite set of nonzero primes of $K$
+      - scope: N13/02-interpolation-of-operators
+        meaning: the closed strip where Re z is between 0 and 1
 
   # S12 Geometry and Transformations
   # S12 Chapter 1
@@ -8121,6 +8123,8 @@ symbols:
     local:
       - scope: N8/10-pontryagin-duality
         meaning: the function x -> the conjugate of f(-x) on an abelian group
+      - scope: N13/02-interpolation-of-operators
+        meaning: the decreasing rearrangement of f
   - latex: 'f^{**}'
     meaning: the biconjugate of a function f, the conjugate of f^*
     concept: convex-conjugate
@@ -11935,3 +11939,8 @@ symbols:
     meaning: 'the canonical morphism from a locally ringed space X to Spec \Gamma(X, \mathcal{O}_X)'
     concept: affine-scheme
     volume: G13
+  # N13 Harmonic Analysis, Chapter 2
+  - latex: 'L^{p,q}(\mu)'
+    meaning: the Lorentz space
+    concept: lorentz-space
+    volume: N13

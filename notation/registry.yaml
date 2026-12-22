@@ -2835,6 +2835,8 @@ symbols:
         meaning: the map to a projective space given by a basis of L(D), as \varphi_D
       - scope: G6/06-riemann-roch
         meaning: the functional r -> <r, omega> of a meromorphic differential omega, as \varphi_\omega
+      - scope: G6/08-algebraic-curves
+        meaning: the map to a projective space given by a basis of L(D), as \varphi_D, and the canonical map \varphi_K, given by a basis of \Omega(X)
   - latex: 'h'
     meaning: the step of Euler's and Heun's methods
     concept: euler-method
@@ -5595,6 +5597,8 @@ symbols:
         meaning: the delta at a point a, the functional phi -> phi(a), and the Dirac comb of a lattice L, the sum of the deltas at its points, as \delta_L
       - scope: N7/12-schwartz-distributions
         meaning: the Dirac delta distribution at a point a, phi -> phi(a), as \delta_a
+      - scope: G6/08-algebraic-curves
+        meaning: the number that measures how singular a plane curve is at a point q, as \delta_q
   # G2 Classical Geometry, Chapter 3: Isometries of space
   - latex: '\left\{., .\right\}'
     meaning: the Schläfli symbol {p, q} of a regular polyhedron with p-gons as faces and q faces at each vertex
@@ -5612,6 +5616,8 @@ symbols:
         meaning: an order in an imaginary quadratic field
       - scope: A7/05-integral-extensions
         meaning: the integral closure of Z in a quadratic field Q(sqrt d)
+      - scope: G6/08-algebraic-curves
+        meaning: the ring of the germs at the points over q of convergent power series in the affine coordinates, inside the ring \tilde{\mathcal{O}} of all holomorphic germs there
   - latex: '\mathcal{I}'
     meaning: the icosahedral group, the rotation group of a regular icosahedron or dodecahedron with centre 0
     concept: icosahedral-group
@@ -7009,6 +7015,9 @@ symbols:
     meaning: the map induced on cohomology by a smooth map F
     concept: induced-map-cohomology
     volume: G4
+    local:
+      - scope: G6/08-algebraic-curves
+        meaning: the homomorphism h -> h o F of function fields given by a holomorphic map F
   # G4 Manifolds, Chapter 11
   - latex: '\mathcal{D}'
     meaning: a distribution on a manifold, with the plane \mathcal{D}_p at the point p
@@ -9926,6 +9935,7 @@ symbols:
   - latex: '\mathcal{M}(.)'
     meaning: the field of the meromorphic functions on a compact Riemann surface X
     volume: G6
+    concept: function-field-surface
   - latex: '\mathcal{R}'
     meaning: the families (r_p) of germs of meromorphic functions at the points of a Riemann surface, holomorphic at all but finitely many points
     concept: laurent-tail-divisor

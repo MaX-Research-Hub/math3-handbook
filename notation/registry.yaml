@@ -4348,6 +4348,8 @@ symbols:
         meaning: the nonzero eigenvalues mu_n of a compact self-adjoint operator, ordered by decreasing modulus
       - scope: D5/06-cyclic-codes
         meaning: the permutation i -> ui of the positions of a cyclic code, for u prime to the length n
+      - scope: A7/12-flatness
+        meaning: the map I tensor M to M that sends a tensor m to am, for an ideal I of the ring
   - latex: '\tau_{.}(.)'
     meaning: the number of arborescences of a directed graph D that converge to the vertex r, as tau_r(D)
     concept: arborescence
@@ -6939,6 +6941,8 @@ symbols:
         meaning: the I-adic completion of a ring A
       - scope: A7/09-hilbert-samuel
         meaning: the m-adic completion of a local ring A with maximal ideal m
+      - scope: A7/12-flatness
+        meaning: the I-adic completion of a ring A
   - latex: 'Z_{.}'
     meaning: 'the preconditioned vectors $z_1, \dots, z_k$ of flexible GMRES'
     concept: flexible-gmres
@@ -9218,6 +9222,8 @@ symbols:
     local:
       - scope: A7/02-localization
         meaning: the residue field of a prime p, A_p/pA_p
+      - scope: A7/12-flatness
+        meaning: the residue field of a prime p, A_p/pA_p
   - latex: '\mathcal{H}_{.}'
     meaning: the reproducing kernel Hilbert space of a kernel k, as H_k
     concept: reproducing-kernel-hilbert-space
@@ -10461,4 +10467,9 @@ symbols:
   - latex: '\operatorname{edim} .'
     meaning: the embedding dimension of a Noetherian local ring A, the dimension of m/m^2 over the residue field
     concept: embedding-dimension
+    volume: A7
+  # A7 Commutative Algebra, Chapter 12
+  - latex: '\operatorname{Fitt}_{.}(.)'
+    meaning: the j-th Fitting ideal of a finitely generated module M, as Fitt_j(M)
+    concept: fitting-ideal
     volume: A7

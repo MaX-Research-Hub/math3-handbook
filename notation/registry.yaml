@@ -832,6 +832,8 @@ symbols:
         meaning: the functional of a Lagrangian, or the action, as in S(q)
       - scope: C8/09-hamilton-jacobi
         meaning: 'a generating function S(q, P) of a canonical transformation, or a complete integral of the Hamilton-Jacobi equation'
+      - scope: N9/02-transport-characteristics
+        meaning: the part of the newborn that reaches a given age, a function S(a)
 
   # S12 Geometry and Transformations
   # S12 Chapter 1
@@ -950,6 +952,8 @@ symbols:
         meaning: 'the service rate'
       - scope: P4/07-renewal-theory
         meaning: the mean gap of a renewal process
+      - scope: N9/02-transport-characteristics
+        meaning: the death rate as a function of the age
 
   # S22 Chapter 5
   - latex: 'z'
@@ -1821,6 +1825,8 @@ symbols:
         meaning: the sum S(D) of the points of a divisor D on a torus C/Lambda, with their coefficients, an element of C/Lambda
       - scope: D5/08-berlekamp-welch
         meaning: 'the polynomial of the syndromes'
+      - scope: N9/02-transport-characteristics
+        meaning: the part of the newborn that reaches the age a, as S(a)
   - latex: '\operatorname{mesh}(.)'
     meaning: the mesh of a partition, the largest width of its pieces
     concept: mesh
@@ -2806,6 +2812,8 @@ symbols:
         meaning: the polynomial h of a hyperelliptic surface y^2 = h(x)
       - scope: D5/06-cyclic-codes
         meaning: the check polynomial (x^n - 1)/g of a cyclic code
+      - scope: N9/02-transport-characteristics
+        meaning: the step in space of a scheme on a grid
   - latex: 'y_{.}'
     meaning: the approximation to y(x_k) at x_k = x_0 + kh in Euler's method
     concept: euler-method
@@ -4563,6 +4571,8 @@ symbols:
         meaning: the mean total cost, the minimal nonnegative solution of a linear system
       - scope: C8/01-newton-two-body
         meaning: the eccentric anomaly of an elliptic orbit; in Binet's equation, 1/r as a function of the angle
+      - scope: N9/02-transport-characteristics
+        meaning: the unknown function of a partial differential equation
   - latex: '\operatorname{ulp}(.)'
     meaning: the unit in the last place of x, the gap from |x| to the next larger floating point number
     concept: unit-in-the-last-place
@@ -4618,6 +4628,8 @@ symbols:
         meaning: the latitude of a place on the Earth
       - scope: C8/05-symmetry-noether
         meaning: the rise of a screw map for each unit of the angle
+      - scope: N9/02-transport-characteristics
+        meaning: the birth rate as a function of the age
   - latex: 'Y'
     meaning: the matrix whose columns are the Householder vectors of the compact WY form I - Y T Y^T
     concept: wy-representation
@@ -4643,6 +4655,8 @@ symbols:
         meaning: the kinetic energy
       - scope: D5/06-cyclic-codes
         meaning: the defining set of a cyclic code
+      - scope: N9/02-transport-characteristics
+        meaning: the breaking time of a C^1 solution of u_t + a(u) u_x = 0
   - latex: 'c'
     meaning: the cosine of a Givens rotation
     concept: givens-rotation
@@ -4727,6 +4741,8 @@ symbols:
         meaning: the probability of a step from wet to dry
       - scope: D5/07-reed-solomon-bch
         meaning: 'the first exponent of a BCH code'
+      - scope: N9/02-transport-characteristics
+        meaning: the velocity field of a transport equation
   - latex: '\lambda'
     meaning: the largest entry off the diagonal in column k of the active block, in Bunch-Kaufman pivoting
     concept: bunch-kaufman-pivoting
@@ -4762,6 +4778,8 @@ symbols:
         meaning: 'the arrival rate'
       - scope: P4/07-renewal-theory
         meaning: the arrival rate of a queue; in the section on chains 1 - a - b for the two-state chain
+      - scope: N9/02-transport-characteristics
+        meaning: the Courant number b tau / h of an explicit scheme
   - latex: 'u_f'
     meaning: the unit roundoff of the precision in which the factors are computed
     concept: iterative-refinement
@@ -7544,6 +7562,8 @@ symbols:
         meaning: the n integrals (F_1, ..., F_n) in involution, as a map to R^n
       - scope: P4/07-renewal-theory
         meaning: the distribution function of the gaps
+      - scope: N9/02-transport-characteristics
+        meaning: the speed a(g(x)) of the value that starts at x
   - latex: '\bar x_k'
     meaning: the average of the iterates x_1, ..., x_k
     concept: iterate-averaging
@@ -8047,6 +8067,8 @@ symbols:
         meaning: 'a canonical map between phase spaces'
       - scope: A9/07-root-systems
         meaning: a root system in a Euclidean space E
+      - scope: N9/02-transport-characteristics
+        meaning: the map xi -> xi + t F(xi) from the start of a characteristic line to its point at the time t, written Phi_t
   - latex: 'N_{.}'
     meaning: the closed nonorientable surface N_h of genus h, the surface of the word a_1^2 ... a_h^2
     volume: G5
@@ -8263,6 +8285,8 @@ symbols:
         meaning: the load of a queue
       - scope: A9/11-highest-weight-modules
         meaning: half the sum of the positive roots
+      - scope: N9/02-transport-characteristics
+        meaning: the density of a substance that moves with a velocity field
   - latex: 'k_i'
     meaning: the mean duration from i
     volume: P3
@@ -8302,6 +8326,8 @@ symbols:
         meaning: the mass of a point, or the total mass of a system
       - scope: C8/07-hamiltonian-mechanics
         meaning: the mass of a point
+      - scope: N9/02-transport-characteristics
+        meaning: the infimum of the derivative of the speed F
   - latex: '\xi_k'
     meaning: independent factors \ge 0 of mean 1, as g_k(X_k)
     volume: P3
@@ -8357,6 +8383,8 @@ symbols:
     local:
       - meaning: the exit time from an interval
         scope: P3/13-brownian-motion
+      - scope: N9/02-transport-characteristics
+        meaning: the step in time of a scheme on a grid
   # P4 Stochastic Processes, Chapter 1
   - latex: 'E^T'
     meaning: the set of all functions from T to E
@@ -9158,6 +9186,8 @@ symbols:
     local:
       - scope: P4/06-chains-queues
         meaning: 'the offered load \lambda/\mu'
+      - scope: N9/02-transport-characteristics
+        meaning: the coefficients of a quasilinear equation, or an age
   - latex: 'q_k'
     meaning: the probability of a step down from k in a birth and death chain
     concept: birth-death-chain
@@ -9192,6 +9222,8 @@ symbols:
         meaning: the generator polynomial of a cyclic code
       - scope: D5/07-reed-solomon-bch
         meaning: 'the generator polynomial'
+      - scope: N9/02-transport-characteristics
+        meaning: the initial value of a transport equation
   # A9 Lie Algebras, Chapter 1
   - latex: '\mathfrak{gl}(.)'
     meaning: the general linear Lie algebra gl(V) of all linear maps V -> V, with the bracket xy - yx
@@ -9812,4 +9844,16 @@ symbols:
   - latex: '\lVert . \rVert_r'
     meaning: the supremum norm of a holomorphic vector or matrix function on the polydisc of radius r
     concept: cauchy-kovalevskaya-theorem
+    volume: N9
+  # N9 Partial Differential Equations, Chapter 2
+  - latex: 'J_t'
+    meaning: the Jacobian determinant det D phi_t of the flow of a vector field
+    concept: liouville-formula
+    volume: N9
+  - latex: 'U_j^k'
+    meaning: the value that a scheme computes at the grid point x = jh and the time k tau
+    concept: upwind-scheme
+    volume: N9
+  - latex: 'R_0'
+    meaning: the mean number of births to one newborn over its life
     volume: N9

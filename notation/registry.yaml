@@ -522,6 +522,8 @@ symbols:
         meaning: a Lagrangian, a function on the tangent bundle TQ
       - scope: C8/06-rigid-bodies
         meaning: the Lagrangian of a rigid body, T - U
+      - scope: C8/07-hamiltonian-mechanics
+        meaning: a Lagrangian on TQ
   - latex: 'e^{.}'
     meaning: the exponential of a square matrix, the sum of the series I + A + A^2/2! + \dots
     concept: matrix-exponential
@@ -631,6 +633,8 @@ symbols:
         meaning: the configuration space of a mechanical system
       - scope: C8/05-symmetry-noether
         meaning: the configuration space of a mechanical system
+      - scope: C8/07-hamiltonian-mechanics
+        meaning: the configuration space of a system
   - latex: 'R'
     meaning: the upper triangular factor in A = QR
     concept: qr-factorization
@@ -677,6 +681,8 @@ symbols:
         meaning: a maximal toral subalgebra of a semisimple Lie algebra
       - scope: N7/12-schwartz-distributions
         meaning: the Heaviside function, the indicator function of (0, infinity)
+      - scope: C8/07-hamiltonian-mechanics
+        meaning: a Hamiltonian function on a phase space
   - latex: '\hat{\mathbf{x}}'
     meaning: a least squares solution of A x = b
     concept: least-squares-solution
@@ -1089,6 +1095,8 @@ symbols:
         meaning: the cube root of 1 given by (-1 + sqrt(-3))/2
       - scope: C5/06-model-selection
         meaning: the expected optimism of the training error
+      - scope: C8/07-hamiltonian-mechanics
+        meaning: the canonical symplectic form -d lambda of a cotangent bundle, or the symplectic form of a phase space
   # S15 Polynomials and Quadratic Equations
   - latex: 'a^{n}'
     meaning: the n-th power of a, the product of n factors each equal to a
@@ -1127,6 +1135,8 @@ symbols:
         meaning: a divisor on a Riemann surface
       - scope: C8/05-symmetry-noether
         meaning: the vector A scaled to the length of an angular momentum, printed bold
+      - scope: C8/07-hamiltonian-mechanics
+        meaning: a region of states in a phase space
   - latex: "D'"
     meaning: the reduced discriminant b'^2 - ac of ax^2 + 2b'x + c
     concept: reduced-discriminant
@@ -1594,6 +1604,8 @@ symbols:
         meaning: the electric charge of a point
       - scope: C8/05-symmetry-noether
         meaning: the eccentricity of a Kepler orbit; also the charge of a particle; also the identity of a group
+      - scope: C8/07-hamiltonian-mechanics
+        meaning: the charge of a particle, in the section on the magnetic field
   - latex: '\limsup .'
     meaning: the limit superior of a sequence, the limit of the suprema of its tails
     concept: limit-superior
@@ -1948,6 +1960,8 @@ symbols:
         meaning: the rate of a periodic force or of the moving pivot of a pendulum
       - scope: C8/05-symmetry-noether
         meaning: the rate of a turning field
+      - scope: C8/07-hamiltonian-mechanics
+        meaning: the form omega + dH wedge dt on the product of the time line and a phase space
   - latex: '\mathcal{F}'
     meaning: a σ-algebra on the sample space, the family of events
     concept: sigma-algebra
@@ -2192,6 +2206,8 @@ symbols:
         meaning: the 2-isogeny from y^2 = x^3 + ax^2 + bx to y^2 = x^3 - 2ax^2 + (a^2 - 4b)x
       - scope: C8/02-lagrangian-mechanics
         meaning: the electric potential
+      - scope: C8/07-hamiltonian-mechanics
+        meaning: the scalar potential of an electric field
   - latex: '\psi'
     meaning: the conjugate (1 - \sqrt{5})/2 of the golden ratio, the other root of x^2 - x - 1
     concept: golden-ratio
@@ -2916,6 +2932,8 @@ symbols:
         meaning: the vector potential of a magnetic field
       - scope: C8/05-symmetry-noether
         meaning: the Runge-Lenz vector of the Kepler problem
+      - scope: C8/07-hamiltonian-mechanics
+        meaning: the vector potential of a magnetic field
   - latex: 'w(., .)'
     meaning: the winding number of a closed curve around a point
     concept: winding-number
@@ -4422,6 +4440,8 @@ symbols:
         meaning: the kinetic energy; also the period of a motion
       - scope: C8/06-rigid-bodies
         meaning: the kinetic energy of a rigid body
+      - scope: C8/07-hamiltonian-mechanics
+        meaning: the kinetic energy
   - latex: 'c'
     meaning: the cosine of a Givens rotation
     concept: givens-rotation
@@ -4441,6 +4461,8 @@ symbols:
         meaning: the periodic coefficient of a linear equation, as c(t)
       - scope: C8/05-symmetry-noether
         meaning: the fixed value of the momentum of a cyclic coordinate; also the factor of a similarity
+      - scope: C8/07-hamiltonian-mechanics
+        meaning: the damping rate in p' = -dU/dq - c p
   - latex: '\tilde{\gamma}_{.}'
     meaning: the constant c k u/(1 - c k u) for a small integer constant c, as tilde gamma_k
     concept: standard-model-floating-point
@@ -4517,6 +4539,8 @@ symbols:
         meaning: the multipliers lambda_1, ..., lambda_k of the constraint force
       - scope: C8/03-variational-principles
         meaning: the multiplier of an integral constraint
+      - scope: C8/07-hamiltonian-mechanics
+        meaning: the tautological one-form on a cotangent bundle, the sum of p_i dq^i
   - latex: 'u_f'
     meaning: the unit roundoff of the precision in which the factors are computed
     concept: iterative-refinement
@@ -6394,6 +6418,8 @@ symbols:
         meaning: the monodromy matrix of a periodic linear equation
       - scope: C8/05-symmetry-noether
         meaning: the length of the angular momentum vector
+      - scope: C8/07-hamiltonian-mechanics
+        meaning: a constant value of the angular momentum p_theta
   - latex: '\hat{A}'
     meaning: 'the preconditioned matrix $C^{-1} A C^{-\mathsf T}$ for $M = C C^{\mathsf T}$'
     concept: preconditioner
@@ -6858,6 +6884,8 @@ symbols:
         meaning: the vector mX - tP of a system of points, printed bold
       - scope: C8/06-rigid-bodies
         meaning: the complete elliptic integral of the first kind, as K(k)
+      - scope: C8/07-hamiltonian-mechanics
+        meaning: a closed cube in an open set of states
   # F5 Computability, Chapters 7 and 8
   - latex: '\mathrm{Tot}'
     meaning: the indices of total functions, the e with phi_e total
@@ -6890,6 +6918,8 @@ symbols:
         meaning: the energy function of a Lagrangian; also the energy of a motion
       - scope: C8/06-rigid-bodies
         meaning: the energy of a rigid body
+      - scope: C8/07-hamiltonian-mechanics
+        meaning: the energy function of a Lagrangian, or a value of the energy
   - latex: '\mathrm{Fin}'
     meaning: the indices with a finite domain, the e with W_e finite
     volume: F5
@@ -7481,6 +7511,8 @@ symbols:
         meaning: a nonnegative function on the states, superharmonic or with a bound on its drift off a set F
       - scope: C8/05-symmetry-noether
         meaning: the effective potential energy in the frame that turns with two bodies
+      - scope: C8/07-hamiltonian-mechanics
+        meaning: the volume of a box that contains the region of the recurrence theorem
   - latex: 'S^*'
     meaning: the left shift on a sequence space, the adjoint of the right shift S
     concept: shift-operator
@@ -7501,6 +7533,8 @@ symbols:
         meaning: the derivative of the EM map at its limit
       - scope: C8/05-symmetry-noether
         meaning: the momentum map of a group that acts on the configuration space
+      - scope: C8/07-hamiltonian-mechanics
+        meaning: the matrix with the rows (0, I) and (-I, 0), so that x' = J grad H
   # N7 Functional Analysis, Chapter 5
   - latex: 'B_X'
     meaning: the open unit ball of a normed space X, the x with ||x|| < 1
@@ -7654,6 +7688,8 @@ symbols:
         meaning: the parameter M^2/(mk) of a Kepler orbit
       - meaning: 'the crossover or erasure probability of a channel'
         scope: D5/01-codes-channel
+      - scope: C8/07-hamiltonian-mechanics
+        meaning: the conjugate momentum, a covector at the point q
   # G5 Algebraic Topology, Chapter 3
   - latex: 'D_\infty'
     meaning: the infinite dihedral group Z/2 * Z/2
@@ -7674,6 +7710,8 @@ symbols:
         meaning: the potential of a position of a Maker-Breaker game, the sum of 2^{-f(A)} over the alive winning sets
       - scope: A9
         meaning: the set of the roots of a semisimple Lie algebra with respect to H
+      - scope: C8/07-hamiltonian-mechanics
+        meaning: a map of a region of a phase space that keeps the volume
   - latex: 'N_{.}'
     meaning: the closed nonorientable surface N_h of genus h, the surface of the word a_1^2 ... a_h^2
     volume: G5
@@ -7815,6 +7853,8 @@ symbols:
         meaning: the matrix of the second derivatives of a Lagrangian in the velocities
       - scope: C8/05-symmetry-noether
         meaning: the matrix of the second derivatives of the Lagrangian in the velocities
+      - scope: C8/07-hamiltonian-mechanics
+        meaning: the matrix of the second derivatives of L in the velocities
   # P3 Probability Theory, Chapter 9, symbol tables
   - latex: 'L^2(.)'
     meaning: the square integrable variables that are measurable for a σ-algebra \mathcal{G}, as L^2(\mathcal{G})
@@ -7844,6 +7884,8 @@ symbols:
         meaning: a curve with values in R^n, or a chart of the configuration space
       - scope: C8/05-symmetry-noether
         meaning: a point of the configuration space in coordinates, q = (q^i)
+      - scope: C8/07-hamiltonian-mechanics
+        meaning: a point of the configuration space, or its coordinates
   # P3 Probability Theory, Chapter 10, symbol tables
   - latex: 'X_\tau'
     meaning: the value of X at the stopping time \tau
@@ -7903,6 +7945,8 @@ symbols:
         meaning: the mass of a point, or the diagonal matrix of the masses
       - scope: C8/05-symmetry-noether
         meaning: the mass of a point, or the total mass of a system
+      - scope: C8/07-hamiltonian-mechanics
+        meaning: the mass of a point
   - latex: '\xi_k'
     meaning: independent factors \ge 0 of mean 1, as g_k(X_k)
     volume: P3
@@ -8688,6 +8732,8 @@ symbols:
     local:
       - scope: C8/03-variational-principles
         meaning: the length of a closed curve or a rope, or half the distance of two rings
+      - scope: C8/07-hamiltonian-mechanics
+        meaning: the length of a pendulum
   - latex: 'k'
     meaning: the constant of the Kepler potential U(r) = -k/r, k = G m_0 m for a planet
     concept: kepler-problem
@@ -8763,6 +8809,9 @@ symbols:
   - latex: 'g'
     meaning: the function whose stationary mean a drift condition bounds
     volume: P4
+    local:
+      - scope: C8/07-hamiltonian-mechanics
+        meaning: the Legendre transform of a convex function f
   # A9 Lie Algebras, Chapter 1
   - latex: '\mathfrak{gl}(.)'
     meaning: the general linear Lie algebra gl(V) of all linear maps V -> V, with the bracket xy - yx
@@ -8829,6 +8878,8 @@ symbols:
     local:
       - scope: C8/04-small-oscillations
         meaning: the force on an oscillator, a function of the time
+      - scope: C8/07-hamiltonian-mechanics
+        meaning: a convex function of the velocity
   # A9 Lie Algebras, Chapter 4
   - latex: '\beta_V'
     meaning: the trace form of a module V of a Lie algebra, tr(x_V y_V)
@@ -9037,3 +9088,34 @@ symbols:
     meaning: the best rate of arbitrarily long codes over q letters with relative distance at least delta
     concept: asymptotically-good-codes
     volume: D5
+  # C8 Classical Mechanics, Chapter 7
+  - latex: '\mathbb{F}L'
+    meaning: the Legendre map of a Lagrangian L, from TQ to the cotangent bundle of Q
+    concept: legendre-map
+    volume: C8
+  - latex: '\Phi_{t,s}'
+    meaning: the map that carries the state at the time s of a motion to its state at the time t, for a Hamiltonian function that may depend on t
+    concept: phase-space
+    volume: C8
+  - latex: 'P_{t,s}'
+    meaning: the open set of the states at the time s whose motion is defined up to the time t
+    concept: phase-space
+    volume: C8
+  - latex: '\Phi_t'
+    meaning: the flow of a Hamiltonian field when H does not depend on t
+    concept: phase-space
+    volume: C8
+  - latex: '\operatorname{vol}'
+    meaning: the Liouville volume of a region of a phase space
+    concept: liouville-volume
+    volume: C8
+  - latex: '\nu'
+    meaning: the angular frequency of an oscillator
+    volume: C8
+  - latex: '\chi'
+    meaning: the function whose gradient changes the vector potential of a magnetic field
+    volume: C8
+  - latex: 'U_M'
+    meaning: the effective potential energy M^2/(2 m r^2) + U(r) of a central field for the angular momentum M
+    concept: hamiltonian-function
+    volume: C8

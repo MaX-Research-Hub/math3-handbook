@@ -2488,6 +2488,28 @@ A7 Chapter 6 (Hilbert's Nullstellensatz) chose these words. The registry gives �
 | Hilbert ring; structure map | vành Hilbert; ánh xạ cấu trúc |
 | double contact; doubly exponential; Gaussian elimination | tiếp xúc kép; hàm mũ kép; phép khử Gauss |
 
+A7 Chapter 7 (Krull's principal ideal theorem) chose these words. The registry gives bổ đề tránh nguyên tố, độ cao của một iđêan, định lý iđêan chính Krull and định lý độ cao Krull. Affine is afin from this chapter on.
+
+| English | Vietnamese |
+|---|---|
+| hypersurface; cylinder; cone over $C$ | siêu mặt; mặt trụ; nón trên $C$ |
+| local homomorphism; flat (map); regular local ring | đồng cấu địa phương; phẳng (đồng cấu phẳng); vành địa phương chính quy |
+| ideal of definition; nilpotent ideal; coprime | iđêan định nghĩa; iđêan lũy linh; nguyên tố cùng nhau |
+| test for unique factorization; up to radicals | tiêu chuẩn phân tích duy nhất; nếu chỉ xét đến căn |
+| (2×2) minors; fibre bound | định thức con (cấp 2×2); chặn theo thớ |
+
+A7 Chapter 8 (completion and the Artin-Rees lemma) chose these words. The registry gives tôpô $I$-adic, bộ lọc $I$-ổn định, đầy đủ hóa $I$-adic, vành địa phương đầy đủ, đại số Rees, bổ đề Artin-Rees and định lý giao Krull. An algebraic completion is đầy đủ hóa, and the A7 front and back matter now say it too (they said phép bổ sung đầy đủ); the completion of a metric space in N3 stays bổ sung đầy đủ.
+
+| English | Vietnamese |
+|---|---|
+| I-filtration; induced filtration; shift; truncation | bộ lọc theo $I$; bộ lọc cảm sinh; độ dịch; phần cắt cụt |
+| inverse system; inverse limit; coset | hệ ngược; giới hạn ngược; lớp kề |
+| associated graded ring; initial form | vành phân bậc liên kết; dạng đầu |
+| pseudometric; ultrametric; closed ball | giả mêtric; siêu mêtric; hình cầu đóng |
+| monic; simple root; determinant trick; adjugate | đơn khởi; nghiệm đơn; mẹo định thức; ma trận phụ hợp |
+| idempotent; nonzerodivisor; germs of smooth functions | lũy đẳng; phần tử không là ước của không; mầm các hàm trơn |
+| carries; digits; base; Cohen's structure theorem | số nhớ; chữ số; cơ số; định lý cấu trúc của Cohen |
+
 G6 Chapter 1 (Riemann surfaces and holomorphic maps) chose these words. The running surfaces of the book are the mặt xuyên suốt, as in the front matter. From Chapter 2 on, a ramification point (on the upper surface) is điểm phân nhánh and a branch point (on the lower surface) stays điểm rẽ nhánh; the ramification index is chỉ số phân nhánh.
 
 | English | Vietnamese |

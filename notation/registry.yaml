@@ -425,6 +425,8 @@ symbols:
     local:
       - scope: C5/09-spectral-clustering
         meaning: the volume of a vertex set, the sum of the degrees of its vertices
+      - scope: N8/07-poisson-summation
+        meaning: the volume of a cell of a lattice L
   - latex: '\ker .'
     meaning: the kernel of a linear map, the vectors that it sends to 0
     concept: kernel
@@ -2369,6 +2371,8 @@ symbols:
       - scope: N8/05-fourier-transform
         meaning: the convolution of two integrable functions on R^n, the integral of f(x - y) g(y) dy
       - scope: N8/06-plancherel
+        meaning: the convolution of two functions on R^n, the integral of f(x - y) g(y) dy
+      - scope: N8/07-poisson-summation
         meaning: the convolution of two functions on R^n, the integral of f(x - y) g(y) dy
   - latex: '\operatorname{Cov}(.)'
     meaning: the covariance of X and Y
@@ -4809,6 +4813,8 @@ symbols:
         meaning: the Fourier transform of f in L^1(R^n), the integral of f(x) e^{-2 pi i x.xi} dx, as \hat f(\xi)
       - scope: N8/06-plancherel
         meaning: the Fourier transform of f in L^1(R^n), the integral of f(x) e^{-2 pi i x.xi} dx, as \hat f(\xi)
+      - scope: N8/07-poisson-summation
+        meaning: the Fourier transform of f in L^1(R^n) or in L^2(R), as \hat f(\xi)
   - latex: '\mathbf{P}(.)'
     meaning: the projective space of a vector space V, the set of its subspaces of dimension 1
     concept: projective-space
@@ -5639,6 +5645,8 @@ symbols:
     local:
       - scope: D4/04-random-graphs
         meaning: the binomial random graph G(n, p) on [n], each pair an edge with probability p independently; with an integer m in place of p, the uniform random graph G(n, m)
+      - scope: N8/07-poisson-summation
+        meaning: the quadratic Gauss sum, the sum of e^{2 pi i n^2/N} over n mod N
   - latex: '\operatorname{parent}(.)'
     meaning: the parent of a column in the elimination tree, the first nonzero below its diagonal in L
     concept: elimination-tree
@@ -6873,6 +6881,9 @@ symbols:
     meaning: the parameter of a self-concordant barrier, which bounds the duality gap by vartheta/t
     concept: self-concordant-function
     volume: C4
+    local:
+      - scope: N8/07-poisson-summation
+        meaning: the theta function, the sum of e^{-pi n^2 t} over the integers n
   # C4 Optimization, Chapter 10
   - latex: 'x^\circ'
     meaning: the vector x° with few nonzero entries that generates the data b of a lasso
@@ -8171,6 +8182,18 @@ symbols:
   - latex: "p'"
     meaning: the conjugate exponent p/(p - 1) of p, with 1/p + 1/p' = 1
     concept: hausdorff-young-inequality
+    volume: N8
+  # N8 Fourier Analysis, Chapter 7
+  - latex: 'f_{\mathrm{per}}'
+    meaning: the periodization of f, the sum of f(x + n) over the integers n
+    concept: periodization
+    volume: N8
+  - latex: 'L^*'
+    meaning: the dual lattice of L, the vectors w with w.v an integer for all v in L
+    concept: dual-lattice
+    volume: N8
+  - latex: '\operatorname{sinc}(.)'
+    meaning: the function sin(pi u)/(pi u), with the value 1 at 0
     volume: N8
   # A7 Commutative Algebra, Chapter 1
   - latex: '\operatorname{Spec} .'

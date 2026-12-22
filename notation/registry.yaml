@@ -3668,6 +3668,8 @@ symbols:
         meaning: the symmetric matrix with the blocks 0, A, A^T and 0
       - scope: C4/08-newton-quasi-newton
         meaning: the Jacobian matrix J(x) of the residual map r at x in a least squares problem
+      - scope: A7/11-regular-local-rings
+        meaning: the Jacobian matrix of the polynomials f_1, ..., f_m at a point a, as J(a)
   # D11 Olympiad Combinatorics, Chapter 9
   - latex: 's(.)'
     meaning: the score of a player v of a tournament, the number of players that v beats, as s(v)
@@ -10455,3 +10457,8 @@ symbols:
     meaning: the homogenization of a polynomial f, a form with one more variable x_0
     concept: homogenization
     volume: G7
+  # A7 Commutative Algebra, Chapter 11
+  - latex: '\operatorname{edim} .'
+    meaning: the embedding dimension of a Noetherian local ring A, the dimension of m/m^2 over the residue field
+    concept: embedding-dimension
+    volume: A7

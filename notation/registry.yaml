@@ -806,6 +806,8 @@ symbols:
         meaning: the local monodromy round the branch point b_i, as sigma_i
       - scope: T2/01-number-fields
         meaning: the i-th embedding of a number field into C, as sigma_i
+      - scope: T2/02-norm-trace-discriminant
+        meaning: the i-th embedding of a number field into C, as sigma_i
   - latex: '\Sigma'
     meaning: the matrix of the singular values in the SVD
     concept: svd
@@ -3322,6 +3324,8 @@ symbols:
     local:
       - scope: A3
         meaning: the index of a subgroup H in G, the number of its left cosets
+      - scope: T2/02-norm-trace-discriminant
+        meaning: the degree of an extension of number fields, or the index of a subgroup of the ring of integers
   - latex: '.[x]'
     meaning: the polynomials in x with coefficients in a field
     concept: polynomial
@@ -5679,6 +5683,8 @@ symbols:
     local:
       - scope: T4/10-complex-multiplication
         meaning: the discriminant of an imaginary quadratic field K
+      - scope: T2/02-norm-trace-discriminant
+        meaning: the discriminant of a number field K, with its sign, the discriminant of an integral basis
   # P2 Statistics, Chapter 8
   - latex: 'W^{+}'
     meaning: the signed-rank statistic, the sum of the ranks of the sizes |X_i| over the positive X_i
@@ -9549,6 +9555,8 @@ symbols:
         scope: T4/10-complex-multiplication
       - meaning: the discriminant of a basis w_1, ..., w_n of a field extension, det(Tr(w_i w_j)), or of a ring with a Z-basis
         scope: A7/05-integral-extensions
+      - meaning: the discriminant of a basis w_1, ..., w_n of a number field, det(Tr(w_i w_j)), or of a polynomial
+        scope: T2/02-norm-trace-discriminant
   - latex: '\operatorname{herdisc}(.)'
     meaning: the hereditary discrepancy of a set system, the largest discrepancy of a restriction
     concept: hereditary-discrepancy
@@ -9769,6 +9777,9 @@ symbols:
     meaning: the words (Tr(y_1), ..., Tr(y_n)) with y in the code D
     concept: field-trace
     volume: D5
+    local:
+      - scope: T2/02-norm-trace-discriminant
+        meaning: the trace of an element of a number field, from the field to Q
   # D5 Coding Theory, Chapter 9
   - latex: '\operatorname{RM}(r, m)'
     meaning: the Reed-Muller code of order r and length 2^m
@@ -10654,4 +10665,17 @@ symbols:
   - latex: 'w_K'
     meaning: the number of roots of unity in a number field K
     concept: number-field
+    volume: T2
+  # T2 Algebraic Number Theory, Chapter 2
+  - latex: '\operatorname{N}_{.}(.)'
+    meaning: the norm of an element from a field L to a subfield K, as N_(L/K)(a)
+    concept: field-norm
+    volume: T2
+  - latex: '\operatorname{N}(.)'
+    meaning: the norm of an element of a number field, from the field to Q
+    concept: field-norm
+    volume: T2
+  - latex: '\operatorname{disc} .'
+    meaning: the discriminant of a polynomial f, as disc f, or of the basis of powers 1, a, ..., a^(n-1), as disc Z[a]
+    concept: polynomial-discriminant
     volume: T2

@@ -1128,6 +1128,25 @@ P4 Chapter 8 (branching processes) chose these words. The registry gives quá tr
 | susceptible; infective; recovered; immune | dễ nhiễm; đang nhiễm; đã hồi phục; miễn dịch |
 | final size; outbreak; case; contact | quy mô cuối cùng; đợt bùng phát; ca; tiếp xúc |
 
+P4 Chapter 9 (Gaussian processes) chose these words. The registry gives hàm hiệp phương sai, quá trình dừng, quá trình dừng yếu, độ đo phổ của quá trình dừng, quá trình Ornstein-Uhlenbeck, cầu Brown, chuyển động Brown phân thứ, khai triển Karhunen-Loève and hồi quy quá trình Gauss. Strict is ngặt (dừng ngặt), never chặt. The kernel of a Mercer expansion is nhân; hạch stays for the kernels of machine learning, as in the registry form hồi quy ridge hạch.
+
+| English | Vietnamese |
+|---|---|
+| squared exponential covariance; periodic covariance; Hurst index | hiệp phương sai mũ bình phương; hiệp phương sai tuần hoàn; chỉ số Hurst |
+| pivot (Cholesky); angular frequency; corner (of a graph) | phần tử trụ; tần số góc; điểm góc |
+| continuous in probability; cosine transform; Dini's theorem | liên tục theo xác suất; biến đổi cosin; định lý Dini |
+| quasi-Newton descent; outlier; held-out months | phương pháp giảm tựa Newton; giá trị ngoại lai; các tháng để riêng ra |
+
+P4 Chapter 10 (the construction of Brownian motion) chose these words. The registry gives bản sửa đổi của một quá trình, các quá trình không phân biệt được, định lý Kolmogorov-Chentsov, chuỗi Wiener and chuyển động Brown d chiều. A sharp exponent is số mũ tối ưu.
+
+| English | Vietnamese |
+|---|---|
+| Brownian sheet; random field; fractional Brownian motion | tấm Brown; trường ngẫu nhiên; chuyển động Brown phân thứ |
+| stationary Ornstein-Uhlenbeck process; centred; planar Brownian motion | quá trình Ornstein-Uhlenbeck dừng; quy tâm; chuyển động Brown phẳng |
+| dyadic Hölder quotient; chain (of a proof); regular modifications | thương Hölder nhị phân; chuỗi; bản sửa đổi chính quy |
+| section (of the sheet); slab; fast sine transform | lát cắt; lớp; biến đổi sin nhanh |
+| step function; string with fixed ends; pre-Brownian motion | hàm bậc thang; sợi dây có hai đầu cố định; chuyển động tiền Brown |
+
 ### 5.6 Category theory (F6)
 
 The F6 front matter chose these words. The registry has no category theory concepts yet. When the F6 chapters make some of them registry concepts, the registry term rules.

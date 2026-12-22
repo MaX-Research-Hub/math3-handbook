@@ -264,6 +264,8 @@ symbols:
         meaning: the part of degree m of a polynomial P of degree m, as P_m
       - scope: C6/07-wavelets
         meaning: the orthogonal projection on V_j, as P_j
+      - scope: G8/02-levi-civita-connection
+        meaning: parallel transport along a curve c for a connection on a vector bundle, as P_c
   - latex: 'D_{.}(.)'
     meaning: the elementary matrix that multiplies row i by a nonzero number c
     concept: elementary-matrix
@@ -690,6 +692,8 @@ symbols:
         meaning: the Rayleigh quotient g^T L g / g^T D g of a graph Laplacian with the degree matrix
       - scope: A8
         meaning: the ring of the virtual characters of a finite group G, as R(G)
+      - scope: G8/02-levi-civita-connection
+        meaning: the curvature R(X, Y) = nabla_X nabla_Y - nabla_Y nabla_X - nabla_[X, Y] of a connection
   - latex: '\operatorname{off}(.)'
     meaning: the square root of the sum of the squares of the entries of a matrix off its diagonal
     concept: rayleigh-quotient
@@ -3903,6 +3907,8 @@ symbols:
         meaning: the triangular graph T(m), the line graph of the complete graph K_m
       - scope: A7/10-valuations-dedekind
         meaning: the torsion submodule of a module M over a domain, as T(M)
+      - scope: G8/02-levi-civita-connection
+        meaning: the torsion of a connection on the tangent bundle, T(X, Y) = nabla_X Y - nabla_Y X - [X, Y]
   # D11 Olympiad Combinatorics, Chapter 1
   - latex: 'J(.)'
     meaning: the survivor of the Josephus circle of n people, as J(n)
@@ -11802,3 +11808,28 @@ symbols:
     meaning: the functions with m derivatives, those of order m Hölder continuous
     concept: holder-continuous
     volume: N11
+  # G8 Riemannian Geometry, Chapter 2
+  - latex: '\nabla_X s'
+    meaning: the covariant derivative of a section s along a vector field X
+    concept: connection-vector-bundle
+    volume: G8
+  - latex: '\omega^i_j'
+    meaning: the connection forms of a connection in a frame, with nabla_X s_j = omega^i_j(X) s_i
+    concept: connection-form
+    volume: G8
+  - latex: '\Gamma^k_{ij}'
+    meaning: the Christoffel symbols of a connection on the tangent bundle in a chart
+    concept: christoffel-symbols
+    volume: G8
+  - latex: '\Omega^i_j'
+    meaning: the curvature forms of a connection in a frame
+    concept: curvature-of-connection
+    volume: G8
+  - latex: '\operatorname{Hol}_p(\nabla)'
+    meaning: the holonomy group of a connection at the point p
+    concept: holonomy-group
+    volume: G8
+  - latex: '\operatorname{Hess} f'
+    meaning: the Hessian of a function f on a Riemannian manifold
+    concept: riemannian-hessian
+    volume: G8

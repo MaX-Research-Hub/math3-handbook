@@ -4229,6 +4229,8 @@ symbols:
         scope: T4/11-congruent-numbers
       - scope: G6/07-abel-jacobi
         meaning: the Abel-Jacobi map, and its extension to divisors
+      - scope: N9/10-conservation-laws
+        meaning: the function whose minimum over y gives the solution at (x, t)
   - latex: 'A_{.}(.)'
     meaning: the Eulerian polynomial
     concept: eulerian-number
@@ -5212,6 +5214,8 @@ symbols:
         meaning: the expected complete-data log-likelihood Q(theta | theta') of the E step of EM
       - scope: C6/02-sampling
         meaning: the uniform quantizer, the nearest multiple of the step Δ to x
+      - scope: N9/10-conservation-laws
+        meaning: the flux of the entropy of Kruzkov with the constant k
   - latex: 't_{.}'
     meaning: the upper alpha point t_{k,alpha} of the t distribution with k degrees of freedom
     concept: t-distribution
@@ -5238,6 +5242,8 @@ symbols:
         meaning: the objective of alternating least squares in the factors
       - scope: C5/04-ridge-lasso
         meaning: the objective of the lasso, F(b) = ||y - X b||^2/(2n) + lambda ||b||_1
+      - scope: N9/10-conservation-laws
+        meaning: the flux between two cells with the values a and b
   - latex: 'F_{.}'
     meaning: the upper alpha point F_{m,n,alpha} of the F distribution with m and n degrees of freedom
     concept: f-distribution
@@ -8661,6 +8667,8 @@ symbols:
         meaning: the number of renewals up to t
       - scope: P4/12-continuous-martingales
         meaning: "the martingale of Dynkin's formula, or the count of a Poisson process"
+      - scope: N9/10-conservation-laws
+        meaning: the countable set of points x with more than one minimum point at the time t
   # P3 Probability Theory, Chapter 13
   - latex: '\mathbb{W}'
     meaning: the Wiener measure on the space of continuous paths
@@ -9923,6 +9931,8 @@ symbols:
         meaning: a value of the map F = (F_1, ..., F_n) of the integrals
       - scope: P4/08-branching-processes
         meaning: the generating function of the number of children
+      - scope: N9/10-conservation-laws
+        meaning: the flux of a conservation law, a function of the value u
   # A9 Lie Algebras, Chapter 4
   - latex: '\beta_V'
     meaning: the trace form of a module V of a Lie algebra, tr(x_V y_V)
@@ -10530,6 +10540,8 @@ symbols:
     local:
       - scope: N9/06-wave-equation
         meaning: the value that a scheme computes at the grid point x = j delta and the time k tau
+      - scope: N9/10-conservation-laws
+        meaning: the computed mean over the cell number j at the time k tau
   - latex: 'R_0'
     meaning: the mean number of births to one newborn over its life
     volume: N9
@@ -11128,3 +11140,20 @@ symbols:
   - latex: '\lVert w \rVert_A'
     meaning: the smallest 1-norm of a vector z with Az = w
     volume: C6
+  # N9 Partial Differential Equations, Chapter 10
+  - latex: 'u_-'
+    meaning: the limit of u from the left at a jump
+    concept: rankine-hugoniot-condition
+    volume: N9
+  - latex: 'u_+'
+    meaning: the limit of u from the right at a jump
+    concept: rankine-hugoniot-condition
+    volume: N9
+  - latex: '[q]'
+    meaning: the jump of q across a curve, the right limit minus the left limit
+    concept: rankine-hugoniot-condition
+    volume: N9
+  - latex: 'u^\varepsilon'
+    meaning: the solution with the viscosity ε
+    concept: cole-hopf-transformation
+    volume: N9

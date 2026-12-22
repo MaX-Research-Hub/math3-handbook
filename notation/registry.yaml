@@ -743,6 +743,8 @@ symbols:
         meaning: the smoother matrix of a linear fit, with y-hat = S y
       - scope: P4/02-countable-chains
         meaning: a countable state space
+      - scope: C8/03-variational-principles
+        meaning: the functional of a Lagrangian, or the action, as in S(q)
 
   # S12 Geometry and Transformations
   # S12 Chapter 1
@@ -2079,6 +2081,8 @@ symbols:
     local:
       - meaning: the quadratic residue tournament on the residues modulo a prime p
         scope: D4/01-first-moment
+      - scope: C8/03-variational-principles
+        meaning: the part Q_E of the configuration space where U < E
   - latex: 'V(.)'
     meaning: the vertex set of a graph G
     concept: graph-vertex
@@ -2578,6 +2582,8 @@ symbols:
         meaning: a hitting probability as a function of the start
       - scope: G6/05-divisors-line-bundles
         meaning: the functions h_i of a hermitian metric on a line bundle, |s|^2 = h_i |s_i|^2; or the polynomial h of a surface y^2 = h(x)
+      - scope: C8/03-variational-principles
+        meaning: the variation field of a family of curves, or the step of a method
   - latex: 'y_{.}'
     meaning: the approximation to y(x_k) at x_k = x_0 + kh in Euler's method
     concept: euler-method
@@ -4428,6 +4434,8 @@ symbols:
         meaning: the factor of a geometric drift
       - scope: C8/02-lagrangian-mechanics
         meaning: the multipliers lambda_1, ..., lambda_k of the constraint force
+      - scope: C8/03-variational-principles
+        meaning: the multiplier of an integral constraint
   - latex: 'u_f'
     meaning: the unit roundoff of the precision in which the factors are computed
     concept: iterative-refinement
@@ -4578,6 +4586,8 @@ symbols:
         meaning: the number of incidences between a set P of points and a set L of lines or curves in the plane, as I(P, L)
       - scope: A7/01-prime-spectrum
         meaning: the intersection of the prime ideals in a set Y of points of a spectrum, as I(Y)
+      - scope: C8/03-variational-principles
+        meaning: the second variation of the action of the oscillator, as in I(h)
   - latex: 'I_n(.)'
     meaning: the Fisher information of a sample of size n, n times the information of one observation
     concept: fisher-information
@@ -7054,6 +7064,8 @@ symbols:
         meaning: the partial sum of order N of the Fourier series of f, the sum of hat f(n) e^{i n theta} over |n| <= N, as S_N f
       - scope: A9
         meaning: the copy of sl_2 that belongs to a root alpha
+      - scope: C8/03-variational-principles
+        meaning: the discrete action S_h with the step h, or the reduced action S_0 of a curve
   - latex: '\lambda_{\max}'
     meaning: the smallest weight of the lasso with the solution 0, ||A^T b||_inf
     concept: lasso
@@ -7682,6 +7694,8 @@ symbols:
         meaning: the number e^(2 pi i tau)
       - scope: C8/02-lagrangian-mechanics
         meaning: the generalized coordinates q = (q^1, ..., q^n) of a configuration space
+      - scope: C8/03-variational-principles
+        meaning: a curve with values in R^n, or a chart of the configuration space
   # P3 Probability Theory, Chapter 10, symbol tables
   - latex: 'X_\tau'
     meaning: the value of X at the stopping time \tau
@@ -8499,6 +8513,9 @@ symbols:
     meaning: the mean anomaly n(t - t_0) of an elliptic orbit
     concept: kepler-equation
     volume: C8
+    local:
+      - scope: C8/03-variational-principles
+        meaning: the length of a closed curve or a rope, or half the distance of two rings
   - latex: 'k'
     meaning: the constant of the Kepler potential U(r) = -k/r, k = G m_0 m for a planet
     concept: kepler-problem
@@ -8737,3 +8754,12 @@ symbols:
     meaning: the dimension of the part of degree m of the free Lie algebra on n letters
     concept: free-lie-algebra
     volume: A9
+  # C8 Classical Mechanics, Chapter 3
+  - latex: '\delta S(.)[.]'
+    meaning: the first variation of a functional S at a curve q in the direction h, as delta S(q)[h]
+    concept: variation-fixed-ends
+    volume: C8
+  - latex: 'g_E'
+    meaning: the Jacobi metric 2(E - U) g of the energy E
+    concept: jacobi-metric
+    volume: C8

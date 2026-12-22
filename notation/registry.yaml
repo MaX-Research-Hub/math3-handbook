@@ -1920,6 +1920,8 @@ symbols:
         meaning: the size of the small sets of a bipartite expander, as a fraction of n
       - scope: P4/10-brownian-construction
         meaning: a Hölder order
+      - scope: N9/06-wave-equation
+        meaning: the initial value of a radial wave as an even function of the distance from the origin; in Section 6 the height of a point of the upper half sphere
   - latex: '\Gamma(x)'
     meaning: the gamma function, the integral of t^(x-1) e^(-t) over (0, ∞), with Γ(n + 1) = n!
     concept: gamma-function
@@ -4953,6 +4955,8 @@ symbols:
         meaning: the largest size of an eigenvalue of a regular graph other than the first one
       - scope: P4/09-gaussian-processes
         meaning: the rate of an Ornstein-Uhlenbeck process
+      - scope: N9/06-wave-equation
+        meaning: the Courant number c tau / delta of the leapfrog scheme
   - latex: 'u_f'
     meaning: the unit roundoff of the precision in which the factors are computed
     concept: iterative-refinement
@@ -5885,6 +5889,8 @@ symbols:
         meaning: the Dirac delta distribution at 0, phi -> phi(0)
       - scope: D5/07-reed-solomon-bch
         meaning: 'the designed distance of a BCH code'
+      - scope: N9/06-wave-equation
+        meaning: the step in space of a grid on the line
   - latex: '\tau F'
     meaning: the polynomial F with its variables permuted by a permutation tau
     concept: resolvent-polynomial
@@ -6663,6 +6669,8 @@ symbols:
         meaning: a smooth function of the time that is 0 near the ends of an interval
       - scope: C8/09-hamilton-jacobi
         meaning: 'the angle of the elliptic coordinates'
+      - scope: N9/06-wave-equation
+        meaning: the initial speed of a radial wave as an even function of the distance from the origin
   - latex: '\varepsilon'
     meaning: the counit of an adjunction, a natural transformation from F G to the identity
     concept: adjunction-counit
@@ -8542,6 +8550,8 @@ symbols:
         meaning: a point of the configuration space, or its coordinates
       - scope: P4/08-branching-processes
         meaning: the extinction probability of a branching process
+      - scope: N9/06-wave-equation
+        meaning: the growth rate of the leapfrog scheme, 1 for lambda at most 1 and (lambda + sqrt(lambda^2 - 1))^2 above 1
   # P3 Probability Theory, Chapter 10, symbol tables
   - latex: 'X_\tau'
     meaning: the value of X at the stopping time \tau
@@ -10208,6 +10218,9 @@ symbols:
     meaning: the value that a scheme computes at the grid point x = jh and the time k tau
     concept: upwind-scheme
     volume: N9
+    local:
+      - scope: N9/06-wave-equation
+        meaning: the value that a scheme computes at the grid point x = j delta and the time k tau
   - latex: 'R_0'
     meaning: the mean number of births to one newborn over its life
     volume: N9
@@ -10219,6 +10232,9 @@ symbols:
     meaning: the mean of u over the sphere of radius r with center x
     concept: spherical-mean
     volume: N9
+    local:
+      - scope: N9/06-wave-equation
+        meaning: the mean of u at the time t over the sphere of radius r with center x, also for r at most 0
   - latex: '\partial_\nu u'
     meaning: the derivative in the direction of the outward unit normal
     concept: neumann-problem-laplace

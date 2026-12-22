@@ -807,6 +807,8 @@ symbols:
         scope: P3/08-large-deviations
       - meaning: the 2-Selmer rank of E_n, with 2^(s + 2) elements in the 2-Selmer group
         scope: T4/11-congruent-numbers
+      - scope: P4/03-harmonic-drift
+        meaning: the bounded term of a drift condition
 
   # S22 Chapter 4
   - latex: '\mu'
@@ -857,6 +859,8 @@ symbols:
         scope: P3/08-large-deviations
       - meaning: the variance of the measurement noise
         scope: P3/09-conditional-expectations
+      - scope: P4/03-harmonic-drift
+        meaning: the ratio (1 - p)/p of a walk
 
   # S22 Chapter 7
   - latex: '\hat{y}'
@@ -870,6 +874,8 @@ symbols:
     local:
       - meaning: the element that is 1 modulo I_i and 0 modulo the other ideals, in the proof of the Chinese remainder theorem
         scope: A4/07-chinese-remainder-rings
+      - scope: P4/03-harmonic-drift
+        meaning: the i-th unit vector of the lattice
 
   # S22 Chapter 8
   - latex: '\hat{p}'
@@ -916,6 +922,8 @@ symbols:
         meaning: the constant (1 + sqrt(17))/8, about 0.6404, of Bunch-Kaufman pivoting
       - scope: C5/04-ridge-lasso
         meaning: the share of the 1-norm in the penalty of the elastic net
+      - scope: P4/03-harmonic-drift
+        meaning: the exponent of a test function
 
   # S22 Chapter 11
 
@@ -2503,6 +2511,8 @@ symbols:
         meaning: the Hurewicz homomorphism from pi_1(X, x_0) to H_1(X)
       - scope: A9
         meaning: the element E_11 - E_22 of sl_2, with [h, e] = 2e and [h, f] = -2f
+      - scope: P4/03-harmonic-drift
+        meaning: a hitting probability as a function of the start
   - latex: 'y_{.}'
     meaning: the approximation to y(x_k) at x_k = x_0 + kh in Euler's method
     concept: euler-method
@@ -3163,6 +3173,8 @@ symbols:
     local:
       - meaning: the compensator in the Doob decomposition
         scope: P3/10-martingales
+      - scope: P4/03-harmonic-drift
+        meaning: the number of arrivals in the step n of a queue
   # A3 Groups, Chapter 7
   - latex: '. \rtimes .'
     meaning: the semidirect product of a normal factor N, on the left, and a group H acting on it, as N \rtimes_\varphi H
@@ -4179,6 +4191,8 @@ symbols:
     local:
       - scope: G5/09-cohomology
         meaning: the class in H^1(S^1) that gives the degree of each loop
+      - scope: P4/03-harmonic-drift
+        meaning: the mean total cost, the minimal nonnegative solution of a linear system
       - scope: C8/01-newton-two-body
         meaning: the eccentric anomaly of an elliptic orbit; in Binet's equation, 1/r as a function of the angle
   - latex: '\operatorname{ulp}(.)'
@@ -4252,6 +4266,8 @@ symbols:
     local:
       - scope: N7/01-banach-spaces
         meaning: the space of the convergent real sequences, with the sup norm
+      - scope: P4/03-harmonic-drift
+        meaning: the cost of a step before a hitting time, or the size of a push outward
       - scope: A9/02-sl2-representations
         meaning: the operator ef + fe + h^2/2 on a module of sl_2, which commutes with e, h and f
       - scope: A9/05-semisimple-weyl
@@ -4318,6 +4334,8 @@ symbols:
         meaning: the weight of the penalty of ridge regression, of the lasso and of the elastic net
       - scope: P4/02-countable-chains
         meaning: an invariant measure of a chain
+      - scope: P4/03-harmonic-drift
+        meaning: the factor of a geometric drift
   - latex: 'u_f'
     meaning: the unit roundoff of the precision in which the factors are computed
     concept: iterative-refinement
@@ -5915,6 +5933,8 @@ symbols:
         meaning: the variance floor of the EM algorithm
       - scope: C5/10-random-projections
         meaning: the distortion of a random projection or of a subspace embedding, which keeps squared lengths within the factors 1 - eps and 1 + eps
+      - scope: P4/03-harmonic-drift
+        meaning: the least size of a negative drift
   - latex: 'G^{\mathrm{ab}}'
     meaning: the abelianization of a group G, its quotient by the commutator subgroup
     concept: abelianization
@@ -6927,6 +6947,9 @@ symbols:
   - latex: 'F'
     meaning: the floor alpha sigma^2/(2 - alpha) of a constant step on the mean example
     volume: C4
+    local:
+      - scope: P4/03-harmonic-drift
+        meaning: a set of states, finite in the criteria, outside which a drift condition holds
   - latex: '\bar x_k'
     meaning: the average of the iterates x_1, ..., x_k
     concept: iterate-averaging
@@ -7036,6 +7059,8 @@ symbols:
         scope: A8/04-character-tables
       - meaning: a feature map from the data into an inner product space, with k(x, y) = <phi(x), phi(y)>
         scope: C5/11-kernel-methods
+      - scope: P4/03-harmonic-drift
+        meaning: the cost of the arrival in a set
   - latex: 'a_p'
     meaning: the trace of Frobenius p + 1 - #E(F_p) of an elliptic curve over F_p
     concept: trace-of-frobenius
@@ -7191,6 +7216,9 @@ symbols:
     meaning: the Volterra operator on L^2[0, 1], Vf(x) = the integral of f from 0 to x
     concept: volterra-operator
     volume: N7
+    local:
+      - scope: P4/03-harmonic-drift
+        meaning: a nonnegative function on the states, superharmonic or with a bound on its drift off a set F
   - latex: 'S^*'
     meaning: the left shift on a sequence space, the adjoint of the right shift S
     concept: shift-operator
@@ -7530,6 +7558,8 @@ symbols:
         meaning: the parameter rho > 0 of the augmented Lagrangian in ADMM
       - scope: C4/11-stochastic-gradient
         meaning: 'the factor of SVRG for one epoch'
+      - scope: P4/03-harmonic-drift
+        meaning: the load of a queue, the mean number of arrivals in one step
       - scope: G6/02-branched-coverings
         meaning: the monodromy representation of a branched covering, from pi_1 of the base minus the branch points to S_n
   - latex: 'k_i'
@@ -7572,6 +7602,9 @@ symbols:
   - latex: 'Pf'
     meaning: the function x \mapsto \int f(y) \, P(x, dy)
     volume: P3
+    local:
+      - scope: P4/03-harmonic-drift
+        meaning: the mean of a function after one step of a chain
   - latex: '\mu P'
     meaning: the law B \mapsto \int P(x, B) \, \mu(dx)
     volume: P3
@@ -8296,6 +8329,13 @@ symbols:
   - latex: 'd'
     meaning: the period of a chain
     concept: aperiodic-chain
+    volume: P4
+  # P4 Stochastic Processes, Chapter 3, symbol tables
+  - latex: 'h_N'
+    meaning: the hitting probability on the state space cut at the state N
+    volume: P4
+  - latex: 'g'
+    meaning: the function whose stationary mean a drift condition bounds
     volume: P4
   # A9 Lie Algebras, Chapter 1
   - latex: '\mathfrak{gl}(.)'

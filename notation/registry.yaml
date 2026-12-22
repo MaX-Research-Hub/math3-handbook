@@ -2401,6 +2401,8 @@ symbols:
         meaning: the energy as a function of the actions, H = E(I)
       - scope: N8/12-applications-to-differential-equations
         meaning: the energy of a solution of the wave equation at the time t
+      - scope: N9/08-energy-methods
+        meaning: the energy of a wave at the time t, as E(t)
   - latex: '\delta(.)'
     meaning: the smallest degree of a vertex of a graph G
     concept: vertex-degree
@@ -3695,6 +3697,8 @@ symbols:
         meaning: the Jacobian matrix J(x) of the residual map r at x in a least squares problem
       - scope: A7/11-regular-local-rings
         meaning: the Jacobian matrix of the polynomials f_1, ..., f_m at a point a, as J(a)
+      - scope: N9/08-energy-methods
+        meaning: the energy of v with the source f, half of D(v) minus the integral of f v, as J(v)
   # D11 Olympiad Combinatorics, Chapter 9
   - latex: 's(.)'
     meaning: the score of a player v of a tournament, the number of players that v beats, as s(v)
@@ -4427,6 +4431,8 @@ symbols:
         meaning: the multiplicity of a module M for an ideal of definition q, as e(q, M), and of a local ring A, as e(A)
       - scope: D5/12-expander-codes
         meaning: the number of the pairs (s, t) with s in S and t in T that are joined by an edge, as e(S, T)
+      - scope: N9/08-energy-methods
+        meaning: the energy in the slice of a cone at the time t, as e(t)
   # F2 Logic, Chapter 3
   - latex: '. \vdash .'
     meaning: the formula on the right is derivable by natural deduction from the set on the left
@@ -5167,6 +5173,8 @@ symbols:
         meaning: the principal open set of a function f on an affine variety, the points where f is not 0, as D(f)
       - scope: N9/07-separation-eigenfunctions
         meaning: the integral of the product of the gradients of u and v, as D(u, v)
+      - scope: N9/08-energy-methods
+        meaning: the Dirichlet integral of v, as D(v), and the integral of the product of the gradients of u and v, as D(u, v)
   - latex: '\ell_p(.)'
     meaning: the profile log-likelihood of one parameter, the largest log-likelihood over the other parameters
     concept: profile-likelihood
@@ -10577,3 +10585,8 @@ symbols:
     meaning: the Teichmüller space of genus g
     concept: teichmuller-space
     volume: G6
+  # N9 Partial Differential Equations, Chapter 8
+  - latex: 'E^{k+1/2}'
+    meaning: the discrete energy of the rows k and k + 1 of the leapfrog scheme
+    concept: wave-energy
+    volume: N9

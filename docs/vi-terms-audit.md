@@ -1147,6 +1147,15 @@ P4 Chapter 10 (the construction of Brownian motion) chose these words. The regis
 | section (of the sheet); slab; fast sine transform | lát cắt; lớp; biến đổi sin nhanh |
 | step function; string with fixed ends; pre-Brownian motion | hàm bậc thang; sợi dây có hai đầu cố định; chuyển động tiền Brown |
 
+P4 Chapter 11 (path properties of Brownian motion) chose these words. The registry gives định lý môđun liên tục Lévy, luật 0-1 Blumenthal, điểm tăng and tập không điểm của chuyển động Brown. Strict is ngặt, as in Chapter 9; a null event is biến cố không đáng kể and fair signs are dấu cân đối, as elsewhere in the audit.
+
+| English | Vietnamese |
+|---|---|
+| strict local maximum; point of decrease; sign change; nowhere monotone | cực đại địa phương ngặt; điểm giảm; lần đổi dấu; không đâu đơn điệu |
+| logarithmic clock; double logarithm; local law of the iterated logarithm | đồng hồ logarit; logarit kép; luật logarit lặp địa phương |
+| germ σ-algebra; right limit of the filtration; exceptional times | σ-đại số mầm; giới hạn phải của bộ lọc; thời điểm ngoại lệ |
+| grid times; mesh (of a grid); seed; Go test | thời điểm lưới; bước lưới; hạt giống; phép thử Go |
+
 P4 Chapter 12 (martingales in continuous time) chose these words. The registry gives martingale thời gian liên tục, bộ lọc liên tục phải, các điều kiện thông thường, quỹ đạo càdlàg, nguyên lý phản xạ cho chuyển động Brown, luật arcsin and công thức Dynkin. A mean exit time is thời gian thoát trung bình, since a mean is a length of time, as in Chapter 3. "Has no zero in" is không triệt tiêu trong, which avoids "không có không điểm".
 
 | English | Vietnamese |

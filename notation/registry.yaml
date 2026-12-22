@@ -3139,6 +3139,8 @@ symbols:
         meaning: the difference theta_1 - theta_2 of the angles of a double pendulum
       - scope: A9
         meaning: a base of a root system, the set of the simple roots
+      - scope: C6/02-sampling
+        meaning: the step of a uniform quantizer
   # N2 Multivariable Calculus, Chapter 13
   - latex: '\operatorname{curl} \mathbf{F}'
     meaning: the curl of a vector field F; in space the field (R_y - Q_z, P_z - R_x, Q_x - P_y), in the plane the function Q_x - P_y
@@ -5044,6 +5046,8 @@ symbols:
         meaning: the rate of an Ornstein-Uhlenbeck process
       - scope: N9/06-wave-equation
         meaning: the Courant number c tau / delta of the leapfrog scheme
+      - scope: C6/02-sampling
+        meaning: the factor of oversampling, the sampling rate divided by the Nyquist rate
   - latex: 'u_f'
     meaning: the unit roundoff of the precision in which the factors are computed
     concept: iterative-refinement
@@ -5117,6 +5121,8 @@ symbols:
         scope: P3/13-brownian-motion
       - scope: C5/08-mixture-models
         meaning: the expected complete-data log-likelihood Q(theta | theta') of the E step of EM
+      - scope: C6/02-sampling
+        meaning: the uniform quantizer, the nearest multiple of the step Δ to x
   - latex: 't_{.}'
     meaning: the upper alpha point t_{k,alpha} of the t distribution with k degrees of freedom
     concept: t-distribution
@@ -5999,6 +6005,8 @@ symbols:
         meaning: the step in space of a grid on the line
       - scope: C6/01-lti-systems
         meaning: 'the unit impulse, with delta[0] = 1 and delta[n] = 0 for the other n'
+      - scope: C6/02-sampling
+        meaning: the largest gap between two samples that follow each other
   - latex: '\tau F'
     meaning: the polynomial F with its variables permuted by a permutation tau
     concept: resolvent-polynomial
@@ -7942,6 +7950,8 @@ symbols:
         meaning: the distribution function of the gaps
       - scope: N9/02-transport-characteristics
         meaning: the speed a(g(x)) of the value that starts at x
+      - scope: C6/02-sampling
+        meaning: the sampling rate, the number of samples per unit of time
   - latex: '\bar x_k'
     meaning: the average of the iterates x_1, ..., x_k
     concept: iterate-averaging
@@ -8635,6 +8645,8 @@ symbols:
         meaning: the Weyl group of a root system
       - scope: P4/08-branching-processes
         meaning: the limit of the ratios Z_n/m^n of a branching process
+      - scope: C6/02-sampling
+        meaning: the width of the band [-W/2, W/2] of a band-limited function
   # P3 Probability Theory, Chapter 9, symbol tables
   - latex: 'L^2(.)'
     meaning: the square integrable variables that are measurable for a σ-algebra \mathcal{G}, as L^2(\mathcal{G})
@@ -10820,4 +10832,28 @@ symbols:
   - latex: '\tilde s'
     meaning: the reversed signal with conjugate values, tilde s[n] = conj(s[-n]), the impulse response of the matched filter for s
     concept: matched-filter
+    volume: C6
+  # C6 Signal Processing, Chapter 2
+  - latex: '\mathcal{B}_F'
+    meaning: the space of the functions in L^2(R) that are band-limited to [-F/2, F/2]
+    concept: band-limited-function
+    volume: C6
+  - latex: 'P_F'
+    meaning: the ideal filter, which keeps the frequencies in [-F/2, F/2] and removes the others
+    concept: anti-aliasing-filter
+    volume: C6
+  - latex: 'Hx'
+    meaning: the zero-order hold of a signal x, which keeps each sample until the next one
+    concept: zero-order-hold
+    volume: C6
+  - latex: 'Lx'
+    meaning: the function that joins the samples of a signal x by lines
+    volume: C6
+  - latex: '\downarrow_M .'
+    meaning: downsampling, which keeps the values of a signal x at the multiples of M
+    concept: downsampling
+    volume: C6
+  - latex: '\uparrow_M .'
+    meaning: upsampling, which puts M - 1 zeros after each value of a signal x
+    concept: upsampling
     volume: C6

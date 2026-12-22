@@ -812,6 +812,8 @@ symbols:
         meaning: the i-th embedding of a number field into C, as sigma_i
       - scope: T2/02-norm-trace-discriminant
         meaning: the i-th embedding of a number field into C, as sigma_i
+      - scope: T2/04-ramification
+        meaning: the automorphism of the field of the n-th roots of unity that raises them to the power a, as \sigma_a
   - latex: '\Sigma'
     meaning: the matrix of the singular values in the SVD
     concept: svd
@@ -1462,6 +1464,8 @@ symbols:
         meaning: a function f(T) of a compact self-adjoint operator T, which acts on the eigenvalues
       - meaning: the continuous functional calculus of a normal operator T applied to f
         scope: N7/11-banach-algebras
+      - scope: T2/04-ramification
+        meaning: the residue degree of a prime P of L over the prime p = P \cap K of K, as f(P/p)
   - latex: '\Gamma_{.}'
     meaning: the graph of a function
     concept: graph-of-function
@@ -4453,6 +4457,8 @@ symbols:
         meaning: the number of the pairs (s, t) with s in S and t in T that are joined by an edge, as e(S, T)
       - scope: N9/08-energy-methods
         meaning: the energy in the slice of a cone at the time t, as e(t)
+      - scope: T2/04-ramification
+        meaning: the ramification index of a prime P of L over the prime p = P \cap K of K, as e(P/p)
   # F2 Logic, Chapter 3
   - latex: '. \vdash .'
     meaning: the formula on the right is derivable by natural deduction from the set on the left
@@ -5171,6 +5177,8 @@ symbols:
         meaning: the ideal of the polynomials that vanish at every point of a set X in k^n, as I(X)
       - scope: G7
         meaning: the ideal of the polynomials that vanish at every point of a set X in affine n-space, as I(X)
+      - scope: T2/04-ramification
+        meaning: the inertia group of a prime P in a Galois extension, as I(P)
   - latex: 'I_n(.)'
     meaning: the Fisher information of a sample of size n, n times the information of one observation
     concept: fisher-information
@@ -5200,6 +5208,8 @@ symbols:
         meaning: the integral of the product of the gradients of u and v, as D(u, v)
       - scope: N9/08-energy-methods
         meaning: the Dirichlet integral of v, as D(v), and the integral of the product of the gradients of u and v, as D(u, v)
+      - scope: T2/04-ramification
+        meaning: the decomposition group of a prime P in a Galois extension, as D(P)
   - latex: '\ell_p(.)'
     meaning: the profile log-likelihood of one parameter, the largest log-likelihood over the other parameters
     concept: profile-likelihood
@@ -9635,6 +9645,8 @@ symbols:
         meaning: 'the generator polynomial'
       - scope: N9/02-transport-characteristics
         meaning: the initial value of a transport equation
+      - scope: T2/04-ramification
+        meaning: the number of primes over a given prime
   # A9 Lie Algebras, Chapter 1
   - latex: '\mathfrak{gl}(.)'
     meaning: the general linear Lie algebra gl(V) of all linear maps V -> V, with the bracket xy - yx
@@ -10701,4 +10713,32 @@ symbols:
   - latex: '\mathfrak{a}\mathcal{O}_L'
     meaning: the ideal that an ideal of O_K generates in the ring of integers of an extension L of K
     concept: extended-ideal
+    volume: T2
+  # T2 Algebraic Number Theory, Chapter 4
+  - latex: '\mathfrak{f}'
+    meaning: the conductor of an order R in a number field K, the x of K with x O_K contained in R
+    concept: conductor-of-order
+    volume: T2
+  - latex: '\mathcal{O}_L^{\vee}'
+    meaning: the dual of the ring O_L for the trace from L to K, the inverse of the different
+    concept: different-ideal
+    volume: T2
+  - latex: '\mathfrak{D}_{.}'
+    meaning: the different of an extension L of K, as D_(L/K), or of a number field K over Q, as D_K
+    concept: different-ideal
+    volume: T2
+  - latex: 'L^D'
+    meaning: the fixed field of the decomposition group of a prime of L
+    concept: decomposition-group
+    volume: T2
+  - latex: 'L^I'
+    meaning: the fixed field of the inertia group of a prime of L
+    concept: inertia-group-prime
+    volume: T2
+  - latex: '\operatorname{Frob}_{.}'
+    meaning: the Frobenius element of an unramified prime P of a Galois extension, as Frob_P
+    concept: frobenius-element
+    volume: T2
+  - latex: 'q^*'
+    meaning: 'the prime $q$ with the sign $(-1)^{(q-1)/2}$'
     volume: T2

@@ -439,6 +439,8 @@ symbols:
         meaning: the Moreau envelope M_{lambda f} of f with the parameter lambda
       - scope: C8/08-canonical-transformations
         meaning: 'a component of the angular momentum, as M_1, and the momentum function of a one-parameter group, as M_xi'
+      - scope: P4/10-brownian-construction
+        meaning: the largest step of a path on the dyadic grid D_n, as M_n
   - latex: 'C_{.}'
     meaning: the cofactor (-1)^{i+j} M_{ij} of a square matrix
     concept: cofactor
@@ -767,6 +769,8 @@ symbols:
         meaning: a Hamiltonian function on a phase space
       - scope: C8/08-canonical-transformations
         meaning: 'the Hamiltonian, a function on the phase space'
+      - scope: P4/10-brownian-construction
+        meaning: the exponent of a bound on increments, such as the index of fractional Brownian motion
   - latex: '\hat{\mathbf{x}}'
     meaning: a least squares solution of A x = b
     concept: least-squares-solution
@@ -1082,6 +1086,8 @@ symbols:
         meaning: 'an element of order n'
       - scope: D5/12-expander-codes
         meaning: the expansion of a bipartite expander, with more than alpha c |S| neighbours for each small set S
+      - scope: P4/10-brownian-construction
+        meaning: the order of the moment in the Kolmogorov-Chentsov condition
 
   # S22 Chapter 11
 
@@ -1904,6 +1910,8 @@ symbols:
         meaning: a constant of the Diophantine condition
       - scope: D5/12-expander-codes
         meaning: the size of the small sets of a bipartite expander, as a fraction of n
+      - scope: P4/10-brownian-construction
+        meaning: a Hölder order
   - latex: '\Gamma(x)'
     meaning: the gamma function, the integral of t^(x-1) e^(-t) over (0, ∞), with Γ(n + 1) = n!
     concept: gamma-function
@@ -2286,6 +2294,8 @@ symbols:
         meaning: the root system of rank n of so(2n)
       - scope: P4/07-renewal-theory
         meaning: the number of customers that customer n leaves behind
+      - scope: P4/10-brownian-construction
+        meaning: the dyadic grid of the mesh 2^{-n}
   - latex: '\operatorname{Sur}(., .)'
     meaning: the number of surjections from an n-set onto a k-set, as \operatorname{Sur}(n, k)
     concept: surjection-count
@@ -3674,6 +3684,8 @@ symbols:
         meaning: the double centred matrix -JDJ/2 of a matrix D of squared distances
       - scope: P4/07-renewal-theory
         meaning: the service time of a customer
+      - scope: P4/10-brownian-construction
+        meaning: a Brownian motion, with the value B_t at the time t
   # D11 Olympiad Combinatorics, Chapter 11
   - latex: 'G_d'
     meaning: the binary reflected Gray code of length d
@@ -4757,6 +4769,8 @@ symbols:
         meaning: the polynomial of a certificate for a linear programming bound
       - scope: N9/04-green-poisson
         meaning: a barrier at a boundary point, a superharmonic function that is 0 there and positive elsewhere
+      - scope: P4/10-brownian-construction
+        meaning: the excess of the exponent in the Kolmogorov-Chentsov condition
   - latex: 'Y'
     meaning: the matrix whose columns are the Householder vectors of the compact WY form I - Y T Y^T
     concept: wy-representation
@@ -6092,6 +6106,8 @@ symbols:
         scope: P3/13-brownian-motion
       - scope: C9
         meaning: the challenger of a security game
+      - scope: P4/10-brownian-construction
+        meaning: the σ-algebra of the coordinates on C[0, \infty)
   - latex: '\mathrm{N}_0'
     meaning: the least reducibility candidate, the strongly normalizing terms with no reduction that ends in an abstraction
     concept: reducibility-candidate
@@ -8526,6 +8542,8 @@ symbols:
         meaning: the Weyl vector, half the sum of the positive roots
       - scope: P4/08-branching-processes
         meaning: the largest eigenvalue of the mean matrix
+      - scope: P4/10-brownian-construction
+        meaning: the metric of C[0, \infty)
   - latex: 'k_i'
     meaning: the mean duration from i
     volume: P3
@@ -8574,6 +8592,9 @@ symbols:
   - latex: '\xi_k'
     meaning: independent factors \ge 0 of mean 1, as g_k(X_k)
     volume: P3
+    local:
+      - scope: P4/10-brownian-construction
+        meaning: the normal coefficients of the Wiener series
   # P3 Probability Theory, Chapter 12, symbol tables
   - latex: 'Pf'
     meaning: the function x \mapsto \int f(y) \, P(x, dy)
@@ -8730,6 +8751,9 @@ symbols:
     meaning: a covering space of X
     concept: covering-space
     volume: G5
+    local:
+      - scope: P4/10-brownian-construction
+        meaning: a modification of the process X
   - latex: 'p^{-1}(.)'
     meaning: the fiber p^{-1}(x) of a covering map p over a point x
     concept: covering-map

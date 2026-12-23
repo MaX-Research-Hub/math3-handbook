@@ -1504,6 +1504,8 @@ symbols:
         meaning: 'the natural logarithm; for a complex z outside the negative axis its principal value'
       - scope: G12/02-exponential-map
         meaning: 'the inverse of the exponential map near the identity element, and the matching power series'
+      - scope: T5/04-complete-dvrs
+        meaning: the p-adic logarithm of a principal unit u of a complete field, the sum of its series, as log u
   - latex: '\mathrm{dB}'
     meaning: decibel, the unit of a sound level, 10 log of a ratio of intensities
     concept: decibel
@@ -1851,6 +1853,8 @@ symbols:
     local:
       - scope: G13/03-schemes-and-gluing
         meaning: the morphism from Spec B to projective n-space of a unimodular vector a over a ring B
+      - scope: T5/04-complete-dvrs
+        meaning: the Teichmüller representative of an element a of the residue field of a complete field
   - latex: 'A/{\sim}'
     meaning: the quotient set of a set by an equivalence relation
     concept: quotient-set
@@ -2543,6 +2547,8 @@ symbols:
         meaning: 'the exponential map of a Lie group, from its Lie algebra to the group'
       - scope: G12/02-exponential-map
         meaning: 'the exponential map of a Lie group, from its Lie algebra to the group; e^A is used for matrices and linear maps'
+      - scope: T5/04-complete-dvrs
+        meaning: the p-adic exponential, the sum of the series of x^n/n! for x of large valuation
   - latex: '\ln .'
     meaning: the natural logarithm, the inverse of exp
     concept: natural-logarithm
@@ -4988,6 +4994,8 @@ symbols:
         meaning: the spectral measure of the vector x, as mu_x
       - scope: N16/02-recurrence
         meaning: the measure mu on A, divided by mu(A), as mu_A
+      - scope: T5/04-complete-dvrs
+        meaning: the group of the m-th roots of 1 in a field K, as mu_m(K)
   - latex: '\tau_{.}(.)'
     meaning: the number of arborescences of a directed graph D that converge to the vertex r, as tau_r(D)
     concept: arborescence
@@ -6708,6 +6716,8 @@ symbols:
         meaning: the ramification index e_p of a morphism of curves at the point p
       - scope: N16
         meaning: the wave e^(2 pi i k.x) on the torus, for an integer vector k, as e_k
+      - scope: T5/04-complete-dvrs
+        meaning: the absolute ramification index of a field K with a discrete valuation, the valuation of p, as e_K
   - latex: '\operatorname{Res}(.)'
     meaning: the resultant of two polynomials f and g, as Res(f, g)
     concept: resultant

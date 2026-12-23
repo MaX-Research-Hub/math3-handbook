@@ -973,6 +973,8 @@ symbols:
     concept: svd
     volume: A1
     local:
+      - scope: P8/02-random-vectors
+        meaning: 'the matrix of the second moments of a random vector X, the mean of X X^T'
       - scope: P2
         meaning: the covariance matrix of a random vector
       - scope: N11/03-weak-solutions
@@ -4701,6 +4703,8 @@ symbols:
     concept: cantor-set
     volume: N3
     local:
+      - scope: P8
+        meaning: a large universal constant, which can change from line to line
       - meaning: the Chernoff information of two laws
         scope: P3/08-large-deviations
       - meaning: the continuous paths
@@ -5664,6 +5668,8 @@ symbols:
     concept: givens-rotation
     volume: C3
     local:
+      - scope: P8
+        meaning: a small universal constant, which can change from line to line
       - scope: N7/01-banach-spaces
         meaning: the space of the convergent real sequences, with the sup norm
       - scope: P4/03-harmonic-drift
@@ -5701,6 +5707,8 @@ symbols:
     concept: least-squares-solution
     volume: C3
     local:
+      - scope: P8/02-random-vectors
+        meaning: 'a random point of the sphere S^{n-1} with the uniform law'
       - scope: C4/12-nonconvex
         meaning: the exponent theta in [1/2, 1) of the Lojasiewicz inequality
       - scope: C4/09-interior-point
@@ -7761,6 +7769,8 @@ symbols:
     concept: adjunction-counit
     volume: F6
     local:
+      - scope: P8/01-sub-gaussian
+        meaning: with an index, independent random signs
       - scope: G13/02-spectrum-of-a-ring
         meaning: the class of x in the ring R[x]/(x^2) of dual numbers
       - scope: A8/08-symmetric-group
@@ -11031,6 +11041,8 @@ symbols:
     meaning: the function whose stationary mean a drift condition bounds
     volume: P4
     local:
+      - scope: P8
+        meaning: a standard Gaussian variable, or a standard Gaussian vector in R^n
       - scope: C8/07-hamiltonian-mechanics
         meaning: the Legendre transform of a convex function f
       - scope: C8/09-hamilton-jacobi

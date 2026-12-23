@@ -4174,6 +4174,8 @@ symbols:
         meaning: the integral over E of the squared distance of g to its mean, as J(g, E)
       - scope: N11/08-eigenvalue-problems
         meaning: the energy whose critical points are the solutions of the equation with the power p - 1, as J(w)
+      - scope: T5/03-hensels-lemma
+        meaning: the determinant of the matrix of derivatives of n polynomials at the point x, as J(x)
   # D11 Olympiad Combinatorics, Chapter 9
   - latex: 's(.)'
     meaning: the score of a player v of a tournament, the number of players that v beats, as s(v)
@@ -6520,6 +6522,8 @@ symbols:
         meaning: the integral closure of Z in a quadratic field Q(sqrt d)
       - scope: G6/08-algebraic-curves
         meaning: the ring of the germs at the points over q of convergent power series in the affine coordinates, inside the ring \tilde{\mathcal{O}} of all holomorphic germs there
+      - scope: T5/03-hensels-lemma
+        meaning: the valuation ring of K, short for O_K
   - latex: '\mathcal{I}'
     meaning: the icosahedral group, the rotation group of a regular icosahedron or dodecahedron with centre 0
     concept: icosahedral-group
@@ -11530,6 +11534,9 @@ symbols:
   - latex: '\bar f'
     meaning: the mean of a function over the time
     volume: C8
+    local:
+      - scope: T5/03-hensels-lemma
+        meaning: the reduction of a polynomial f over a valuation ring modulo the maximal ideal
   - latex: '\bar g'
     meaning: the mean of a function over the torus
     volume: C8

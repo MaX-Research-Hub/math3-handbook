@@ -3034,3 +3034,54 @@
     vi: [các hàm mũ p-adic]
   home: T5/04-complete-dvrs/06-lcdv-logarithm
   prerequisites: [p-adic-logarithm]
+- id: ramification-index-fields
+  term:
+    en: ramification index of an extension
+    vi: chỉ số phân nhánh của một mở rộng
+  forms:
+    en: [ramification indices of extensions]
+    vi: [chỉ số phân nhánh của các mở rộng]
+  home: T5/05-extensions/04-lext-ef
+  prerequisites: [value-group, absolute-value-on-field]
+- id: residue-degree-fields
+  term:
+    en: residue degree of an extension
+    vi: bậc thặng dư của một mở rộng
+  forms:
+    en: [residue degrees of extensions]
+    vi: [bậc thặng dư của các mở rộng]
+  home: T5/05-extensions/04-lext-ef
+  prerequisites: [valuation-ring, absolute-value-on-field]
+- id: defect-of-extension
+  term:
+    en: defect of an extension
+    vi: độ khuyết của một mở rộng
+  forms:
+    en: [defects of extensions]
+    vi: [độ khuyết của các mở rộng]
+  home: T5/05-extensions/04-lext-ef
+  prerequisites: [ramification-index-fields, residue-degree-fields]
+- id: newton-polygon
+  term:
+    en: Newton polygon
+    vi: đa giác Newton
+  forms:
+    en: [Newton polygons]
+    vi: [các đa giác Newton]
+  home: T5/05-extensions/05-lext-newton-polygon
+  prerequisites: [discrete-valuation, convex-hull]
+- id: krasner-lemma
+  term:
+    en: Krasner's lemma
+    vi: bổ đề Krasner
+  home: T5/05-extensions/06-lext-krasner
+  prerequisites: [absolute-value-on-field, algebraic-closure]
+- id: p-adic-complex-numbers
+  term:
+    en: p-adic complex numbers
+    vi: số phức p-adic
+  forms:
+    en: [p-adic complex number, field of p-adic complex numbers]
+    vi: [các số phức p-adic, trường các số phức p-adic]
+  home: T5/05-extensions/09-lext-complex
+  prerequisites: [p-adic-number, completion, algebraic-closure]

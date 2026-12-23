@@ -152,6 +152,8 @@ symbols:
         meaning: the norm of a square integrable 1-form
       - scope: T3/09-exponential-sums
         meaning: the distance from a real number x to the nearest integer
+      - scope: T5/05-extensions
+        meaning: a norm on a vector space over a valued field
   - latex: 'A\mathbf{x}'
     meaning: the matrix-vector product, the combination of the columns of A with the entries of x as weights
     concept: matrix-vector-product
@@ -1675,6 +1677,8 @@ symbols:
         meaning: the residue degree of a prime P of L over the prime p = P \cap K of K, as f(P/p)
       - scope: N12
         meaning: the Borel functional calculus of a normal or self-adjoint operator A applied to f
+      - scope: T5/05-extensions
+        meaning: the residue degree of an extension of valued fields, the degree of the residue fields, as f(L/K)
   - latex: '\Gamma_{.}'
     meaning: the graph of a function
     concept: graph-of-function
@@ -1753,6 +1757,9 @@ symbols:
     meaning: a divides b
     concept: divides
     volume: F1
+    local:
+      - scope: T5/05-extensions
+        meaning: the place w of L extends the place v of K, as w | v
   - latex: '. \nmid .'
     meaning: a does not divide b
     concept: divides
@@ -5066,6 +5073,8 @@ symbols:
         meaning: the exponential e^{2 pi i x}, as e(x)
       - scope: T3/09-exponential-sums
         meaning: the exponential e^{2 pi i x}, as e(x)
+      - scope: T5/05-extensions
+        meaning: the ramification index of an extension of valued fields, the index of the value group of K in that of L, as e(L/K)
   # F2 Logic, Chapter 3
   - latex: '. \vdash .'
     meaning: the formula on the right is derivable by natural deduction from the set on the left
@@ -6375,6 +6384,8 @@ symbols:
         meaning: the difference operator with the step h, as L_h
       - scope: G12/03-closed-subgroups
         meaning: 'the line of slope a through (0, 0) on the torus R^2/Z^2, as L_a'
+      - scope: T5/05-extensions
+        meaning: the completion of a field L at the place w, as L_w
   - latex: 'r_{.}'
     meaning: the reflection in the line L_n, the map x to x - 2 <x, n> n for a unit spacelike n, as r_n
     concept: hyperbolic-reflection
@@ -13515,3 +13526,11 @@ symbols:
     local:
       - scope: T3/09-exponential-sums
         meaning: 'the sawtooth function, the fractional part of x minus 1/2'
+  # T5 Local Fields, Chapter 5
+  - latex: 'D_w'
+    meaning: the decomposition group of the place w in a Galois extension, the stabilizer of w
+    volume: T5
+  - latex: '\mathbb{C}_p'
+    meaning: the p-adic complex numbers, the completion of an algebraic closure of Q_p
+    concept: p-adic-complex-numbers
+    volume: T5

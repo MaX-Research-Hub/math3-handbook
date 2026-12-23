@@ -1002,6 +1002,8 @@ symbols:
         meaning: the pure point, absolutely continuous and singular continuous spectra, as sigma_pp, sigma_ac, sigma_sc
       - scope: N16/07-spectral-theory
         meaning: 'the spectral measure of a function f on the circle, as \sigma_f'
+      - scope: N12/08-essential-spectrum
+        meaning: the discrete and essential spectra, as sigma_d, sigma_ess
   - latex: '\Sigma'
     meaning: the matrix of the singular values in the SVD
     concept: svd
@@ -2931,6 +2933,8 @@ symbols:
     concept: vertex-degree
     volume: D1
     local:
+      - scope: N12/08-essential-spectrum
+        meaning: the discriminant of a periodic Jacobi operator, the trace of the monodromy over one period, as Delta(E)
       - meaning: the discriminant Delta(f) of a polynomial f
         scope: A5/10-computing-galois-groups
       - meaning: the character space of a commutative Banach algebra A
@@ -5299,6 +5303,8 @@ symbols:
     concept: heawood-number
     volume: D3
     local:
+      - scope: N12/08-essential-spectrum
+        meaning: the p x p matrix of a periodic Jacobi operator at the quasi-momentum theta, as H(theta)
       - scope: N12/07-perturbation-theory
         meaning: the anharmonic oscillator -d^2/dx^2 + x^2 + beta x^4, as H(beta)
       - scope: G8/08-cartan-hadamard-theorem
@@ -14278,6 +14284,10 @@ symbols:
     volume: N12
   - latex: 'H_L'
     meaning: the Dirichlet Laplacian of the box (-L, L), extended by -1 times the identity on the functions supported outside it
+    volume: N12
+  # N12 Spectral Theory, Chapter 8
+  - latex: 'L^2 + L^\infty_\varepsilon'
+    meaning: the potentials V that for every epsilon > 0 are an L^2 function plus a function bounded by epsilon
     volume: N12
   # N16 Ergodic Theory, Chapter 5
   - latex: 'R_a'

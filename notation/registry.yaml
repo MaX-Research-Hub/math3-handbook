@@ -1227,6 +1227,8 @@ symbols:
         meaning: 'the multiplicity of the interpolation polynomial at the received points'
       - scope: G7/08-divisors-riemann-roch
         meaning: a repartition, a family (r_p) of rational functions, one for each point of a curve
+      - scope: S7/08-around-a-circle
+        meaning: the radius of a circle
 
   # S22 Chapter 7
   - latex: '\hat{y}'
@@ -1949,6 +1951,9 @@ symbols:
     meaning: is equinumerous to, as in A \approx B when there is a bijection from A to B
     concept: equinumerous
     volume: F1
+    local:
+      - scope: S7/08-around-a-circle
+        meaning: is about equal to, as in a \approx b
   - latex: '\aleph_0'
     meaning: aleph zero, the size of the natural numbers and of each countably infinite set
     concept: countably-infinite
@@ -2154,6 +2159,8 @@ symbols:
         meaning: the length of a curve c in a metric space, the supremum over partitions, as L(c)
       - scope: T3/04-characters-l-functions
         meaning: the L-function of a character chi modulo q, as L(s, \chi)
+      - scope: S24/01-twelve-functions
+        meaning: the logistic function 1/(1 + e^(-x))
   - latex: 'U(.)'
     meaning: the upper sum U(f, P) of a bounded function f for a partition P; with f only, the upper integral U(f), the infimum of the upper sums
     concept: upper-sum
@@ -3432,6 +3439,8 @@ symbols:
         meaning: the polynomial of a curve y^2 = h(x)
       - scope: C6/07-wavelets
         meaning: the low-pass filter of the scaling function
+      - scope: S7/10-volume-of-boxes
+        meaning: the height of a box
   - latex: 'y_{.}'
     meaning: the approximation to y(x_k) at x_k = x_0 + kh in Euler's method
     concept: euler-method
@@ -4691,6 +4700,8 @@ symbols:
         meaning: a conjugation, a conjugate linear isometry with C^2 = 1
       - scope: G12/06-representations-su2
         meaning: 'the Casimir element X_1^2 + X_2^2 + X_3^2 of SU(2)'
+      - scope: S7/08-around-a-circle
+        meaning: the circumference of a circle
   # N3 Real Analysis, Chapter 5
   - latex: '\omega_f(.)'
     meaning: the modulus of continuity of a map f, the supremum of d(f(x), f(y)) over the points with d(x, y) at most the step
@@ -9361,6 +9372,8 @@ symbols:
         meaning: the Cayley transform (A - i)(A + i)^(-1) of a symmetric operator A
       - scope: T5/09-witt-vectors
         meaning: the Verschiebung of Witt vectors, the shift of the components by one place to the right
+      - scope: S7/10-volume-of-boxes
+        meaning: the volume of a solid
   - latex: 'S^*'
     meaning: the left shift on a sequence space, the adjoint of the right shift S
     concept: shift-operator
@@ -10971,6 +10984,8 @@ symbols:
         meaning: 'the differential of a complex'
       - scope: G13/10-smooth-morphisms
         meaning: 'the universal derivation B -> \Omega_{B/A}'
+      - scope: S7/08-around-a-circle
+        meaning: the diameter of a circle
   # P4 Stochastic Processes, Chapter 3, symbol tables
   - latex: 'h_N'
     meaning: the hitting probability on the state space cut at the state N
@@ -11310,6 +11325,9 @@ symbols:
     meaning: the distance of the center of mass of a top from its fixed point
     concept: heavy-top
     volume: C8
+    local:
+      - scope: S7/10-volume-of-boxes
+        meaning: the length of a box
   - latex: '\mathbb{I}'
     meaning: the inertia tensor of a rigid body about the fixed point, in the body frame
     concept: inertia-tensor
@@ -11615,6 +11633,9 @@ symbols:
     meaning: the number of errors
     concept: bounded-distance-decoding
     volume: D5
+    local:
+      - scope: S7/10-volume-of-boxes
+        meaning: the width of a box
   - latex: 'X_l'
     meaning: the location of an error
     concept: error-locator-polynomial

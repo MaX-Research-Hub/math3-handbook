@@ -243,6 +243,8 @@ symbols:
     concept: identity-matrix
     volume: A1
     local:
+      - scope: P8/10-chaining
+        meaning: 'the entropy integral, the integral of the square root of log N(T, d, e) over e > 0'
       - scope: F6/10-monoidal-closed
         meaning: the unit object of a monoidal category
       - scope: G5
@@ -1048,6 +1050,8 @@ symbols:
         meaning: the set of the real numbers mu for which Lu = mu u has a weak solution other than 0
       - scope: N12/09-min-max
         meaning: the bottom of the essential spectrum of A
+      - scope: P8/11-applications
+        meaning: 'the matrix of the second moments of a random vector X, the mean of X X^T'
   - latex: '\lVert . \rVert_F'
     meaning: the Frobenius norm of a matrix, the square root of the sum of the squares of its entries
     concept: frobenius-norm
@@ -1088,6 +1092,8 @@ symbols:
     concept: sample-covariance
     volume: A1
     local:
+      - scope: P8/10-chaining
+        meaning: 'the largest value of e times the square root of log N(T, e) over all e > 0'
       - scope: D5/03-hamming-golay
         meaning: the 6 x 6 matrix of signs in the generator matrix [I | S] of the extended ternary Golay code
       - scope: C3/13-preconditioning
@@ -2384,6 +2390,8 @@ symbols:
         meaning: the initial value of a radial wave as an even function of the distance from the origin; in Section 6 the height of a point of the upper half sphere
       - scope: P8/06-random-matrices
         meaning: 'the least distance of an eigenvalue from the others'
+      - scope: P8/11-applications
+        meaning: 'the gap between the first two eigenvalues of \Sigma'
   - latex: '\Gamma(x)'
     meaning: the gamma function, the integral of t^(x-1) e^(-t) over (0, ∞), with Γ(n + 1) = n!
     concept: gamma-function
@@ -3026,6 +3034,8 @@ symbols:
     concept: vertex-degree
     volume: D1
     local:
+      - scope: P8/10-chaining
+        meaning: 'the diameter of the set T for the distance d, as \Delta(T)'
       - scope: N12/08-essential-spectrum
         meaning: the discriminant of a periodic Jacobi operator, the trace of the monodromy over one period, as Delta(E)
       - meaning: the discriminant Delta(f) of a polynomial f
@@ -4822,6 +4832,8 @@ symbols:
     meaning: the number of the distinct prime factors of n
     volume: T1
     local:
+      - scope: P8/10-chaining
+        meaning: 'the modulus of continuity of a path on a countable dense set, as \omega(\delta)'
       - meaning: the clique number of the graph G, the largest size of a clique
         scope: D3
       - meaning: the componentwise backward error omega(y) of an approximate solution y of Ax = b
@@ -5842,6 +5854,9 @@ symbols:
     meaning: the determinantal divisor Delta_k(A), a gcd of the k by k minors of a matrix A over a principal ideal domain
     concept: smith-normal-form
     volume: A4
+    local:
+      - scope: P8/11-applications
+        meaning: 'the largest distance of two points of a set T with the same measurements, as \Delta_A(T)'
   # F3 Set Theory, Chapter 4
   - latex: '\operatorname{pred}_{.}(.)'
     meaning: the set of the predecessors of x under a relation R
@@ -6826,6 +6841,8 @@ symbols:
         meaning: 'the element of SU(2) over the turn by \beta about the y-axis, as r(\beta)'
       - scope: P8/07-matrix-concentration
         meaning: 'the effective rank of a positive semidefinite matrix V, its trace over its norm, as r(V)'
+      - scope: P8/11-applications
+        meaning: 'the effective rank of the matrix \Sigma, its trace over its norm, as r(\Sigma)'
   - latex: '\operatorname{BetaBin}(.)'
     meaning: the beta-binomial law with m trials and the parameters a and b
     concept: beta-binomial-distribution
@@ -9107,6 +9124,8 @@ symbols:
         meaning: the middle thirds Cantor set
       - scope: G12/11-noncompact-groups
         meaning: 'the connected subgroup with the Lie algebra \mathfrak{k}, for a Cartan involution'
+      - scope: P8/11-applications
+        meaning: 'a bound for the tails of the projections, or for the length, of a random vector X'
   # F5 Computability, Chapters 7 and 8
   - latex: '\mathrm{Tot}'
     meaning: the indices of total functions, the e with phi_e total
@@ -15172,6 +15191,18 @@ symbols:
   - latex: '\operatorname{leb}(.)'
     meaning: 'the Lebesgue measure of a set E of real numbers, as \operatorname{leb}(E)'
     volume: T8
+  # P8 High-Dimensional Probability, Chapter 11
+  - latex: '\Sigma_N'
+    meaning: 'the estimate of the matrix \Sigma of the second moments from a sample of N points'
+    volume: P8
+  - latex: 'D_x'
+    meaning: 'the descent cone of a norm at the point x'
+    concept: descent-cone
+    volume: P8
+  - latex: '\operatorname{sd}(.)'
+    meaning: 'the statistical dimension of a closed convex cone, as \operatorname{sd}(D)'
+    concept: statistical-dimension
+    volume: P8
   # N20 Geometric Measure Theory, Chapter 3
   - latex: 'J_L'
     meaning: 'the Jacobian of a linear map L, the root of the determinant of L^{\mathsf T} L or of L L^{\mathsf T}'

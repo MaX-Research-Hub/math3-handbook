@@ -433,6 +433,8 @@ symbols:
         meaning: 'the covering number of T for the distance d, with open balls and centres in T, as N(T, d, \varepsilon)'
       - scope: N12/09-min-max
         meaning: the eigenvalue counting function of A, as N(lambda, A)
+      - scope: D7/03-bipartite-turan
+        meaning: 'the norm x^2 - d y^2 of an element x + y sqrt(d) over the field with p elements, as N(X)'
   - latex: '. + .'
     meaning: the sum of two subspaces, the vectors u + w with u in U and w in W
     concept: subspace-sum
@@ -5357,6 +5359,8 @@ symbols:
         meaning: the domination number of a graph G, the least size of a dominating set, as gamma(G)
       - scope: N16/07-spectral-theory
         meaning: 'the correlation of a sequence at the distance n, as \gamma(n)'
+      - scope: D7/03-bipartite-turan
+        meaning: 'the direction (1, z, ..., z^{k-1}) in F_p^k, as \gamma(z)'
   - latex: 'H(.)'
     meaning: the Heawood number of the genus g, the floor of (7 + sqrt(1 + 48g))/2, as H(g)
     concept: heawood-number
@@ -11088,6 +11092,9 @@ symbols:
     meaning: the random Fourier features of a point x, a vector in R^D whose inner products approximate the Gaussian kernel
     concept: random-fourier-features
     volume: C5
+    local:
+      - scope: D7
+        meaning: 'the Zarankiewicz function, the largest number of ones in an m by n matrix of zeros and ones without an s by t block of ones, as z(m, n; s, t)'
   # A8 Representations of Finite Groups, Chapter 11
   - latex: 'J_j'
     meaning: the module k[x]/((x - 1)^j) of C_p, a Jordan block of size j
@@ -14756,3 +14763,21 @@ symbols:
   - latex: '\delta V'
     meaning: 'the first variation of a varifold V, a linear functional on the vector fields with compact support'
     volume: N20
+  # D7 Extremal Combinatorics, Chapter 3
+  - latex: '\mathbb{F}_p[\sqrt d]'
+    meaning: 'the field with p^2 elements x + y \sqrt d, for an odd prime p and a number d that is not a square modulo p'
+    volume: D7
+  - latex: '\bar X'
+    meaning: 'the conjugate x - y \sqrt d of X = x + y \sqrt d'
+    volume: D7
+  - latex: '\theta_{.,.}'
+    meaning: 'the theta graph with l paths of length k between two vertices, as \theta_{k,l}'
+    concept: theta-graph
+    volume: D7
+  - latex: 'W_{.}(.)'
+    meaning: 'the graph of the points of F_p^k and the lines with a direction (1, z, ..., z^{k-1}), as W_k(p)'
+    volume: D7
+  - latex: 'u(.)'
+    meaning: 'the number of pairs of points of a finite set P in the plane at distance 1, as u(P), and the largest such number for n points, as u(n)'
+    concept: unit-distance-graph
+    volume: D7

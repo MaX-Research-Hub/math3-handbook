@@ -381,6 +381,8 @@ symbols:
     concept: null-space
     volume: A1
     local:
+      - scope: T3/12-riemann-hypothesis
+        meaning: 'the number of zeros with a height up to T, as N(T), and of those with a real part at least sigma, as N(\sigma, T)'
       - meaning: the neighbourhood of a vertex v, the set of its neighbours
         scope: D1
       - meaning: the covering number, the least size of an ε-net of A with points of A
@@ -748,6 +750,8 @@ symbols:
         meaning: a null event outside of which the limits of a path exist
       - scope: T2/05-geometry-of-numbers
         meaning: a lattice in $\mathbb{R}^n$
+      - scope: T3/12-riemann-hypothesis
+        meaning: 'the constant of de Bruijn and Newman'
       - scope: T2/06-class-group
         meaning: the group of all relations among generators of a class group
       - scope: G8
@@ -4565,6 +4569,8 @@ symbols:
     concept: cyclic-subspace
     volume: A2
     local:
+      - scope: T3/12-riemann-hypothesis
+        meaning: 'the real function of Hardy, e^{i \vartheta(t)} zeta(1/2 + it)'
       - scope: T5/10-positive-characteristic
         meaning: 'the zeta function of the ring F_q[t] as a power series in u = q^(-s), as Z(u)'
       - scope: A3
@@ -6207,6 +6213,8 @@ symbols:
     concept: f-distribution
     volume: P2
     local:
+      - scope: T3/12-riemann-hypothesis
+        meaning: 'the pair correlation function of Montgomery for the zeros up to T, as F(\alpha, T)'
       - scope: G5
         meaning: the free group F(S) on a set S
       - scope: C5/08-mixture-models
@@ -14318,6 +14326,22 @@ symbols:
   - latex: 'E^*(. , .)'
     meaning: 'the largest error |E(y; q, a)| over the real y from 1 to x and the classes a prime to q, as E^*(x, q)'
     concept: bombieri-vinogradov-theorem
+    volume: T3
+  # T3 Chapter 12 The Riemann hypothesis: what is known
+  - latex: 'N_0(.)'
+    meaning: 'the number of zeros of zeta with the real part 1/2 and a height in (0, T], as N_0(T)'
+    concept: riemann-hypothesis
+    volume: T3
+  - latex: '\mu_\zeta(.)'
+    meaning: 'the growth exponent of zeta on a vertical line, the least A with zeta(\sigma + it) = O(t^{A + \varepsilon})'
+    concept: lindelof-hypothesis
+    volume: T3
+  - latex: 'g_n'
+    meaning: 'the n-th Gram point, the solution t of \vartheta(t) = \pi n'
+    concept: gram-point
+    volume: T3
+  - latex: '\delta_n'
+    meaning: 'the normalized spacing of the zeros number n and n + 1 of zeta'
     volume: T3
   # T5 Local Fields, Chapter 5
   - latex: 'D_w'

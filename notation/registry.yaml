@@ -5504,6 +5504,8 @@ symbols:
         meaning: 'the integer Heisenberg group H(\mathbb{Z}), with z = [x, y]'
       - scope: T8
         meaning: 'the largest absolute value of a coefficient of a polynomial P with integer coefficients, as H(P), and max(|p|, |q|) for a reduced fraction p/q'
+      - scope: F9
+        meaning: 'the set of the sets with hereditary cardinality less than \kappa, as H(\kappa)'
   # D11 Olympiad Combinatorics, Chapter 7
   - latex: 'e(.)'
     meaning: the number of partitions of n into an even number of distinct parts, as e(n)
@@ -15153,3 +15155,32 @@ symbols:
   - latex: '\pi_{.}(.)'
     meaning: 'the homotopy classes of maps from the n-sphere to a space X, as \pi_n(X)'
     volume: G9
+  # F9 Forcing, Chapter 1
+  - latex: '\varphi^M'
+    meaning: the relativization of a formula \varphi to a class M, with all quantifiers bounded by M
+    concept: relativization
+    volume: F9
+  - latex: '\mathbf{V}'
+    meaning: the class of all sets
+    volume: F9
+  - latex: '\mathbf{Ord}'
+    meaning: the class of all ordinals
+    volume: F9
+  - latex: '\operatorname{TC}(.)'
+    meaning: the transitive closure of a set x, as \operatorname{TC}(x)
+    concept: transitive-closure
+    volume: F9
+  - latex: '\mathrm{WF}'
+    meaning: the class of the well-founded sets, the union of the stages V_\alpha
+    volume: F9
+  - latex: '\omega_1^M'
+    meaning: the least ordinal that is uncountable in a transitive model M
+    concept: countable-transitive-model
+    volume: F9
+  - latex: '. \preccurlyeq .'
+    meaning: elementary substructure, as X \preccurlyeq H(\theta)
+    concept: elementary-substructure
+    volume: F9
+  - latex: '\delta_X'
+    meaning: the countable ordinal X \cap \omega_1 of a countable elementary submodel X
+    volume: F9

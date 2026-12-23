@@ -385,6 +385,8 @@ symbols:
         meaning: the normal law with a given mean and variance
       - scope: T3/07-explicit-formula
         meaning: 'the number of nontrivial zeros up to a height, as N(T) for zeta(s) and N(T, \chi) for L(s, \chi)'
+      - scope: N13/10-oscillatory-integrals
+        meaning: the number of integer points in the closed disc of radius R around 0, as N(R)
   - latex: '. + .'
     meaning: the sum of two subspaces, the vectors u + w with u in U and w in W
     concept: subspace-sum
@@ -819,6 +821,8 @@ symbols:
         meaning: 'the quadratic form of the Klein quadric in the Plücker coordinates of a line'
       - scope: N11/11-quasilinear-equations
         meaning: a quasilinear elliptic operator with coefficients that depend on the gradient, as Qu
+      - scope: N13/10-oscillatory-integrals
+        meaning: a sum of squares of the coordinates with signs
   - latex: 'R'
     meaning: the upper triangular factor in A = QR
     concept: qr-factorization
@@ -3017,6 +3021,8 @@ symbols:
         meaning: a stopping time
       - scope: G7/09-blowing-up
         meaning: the map of a blow-up onto the variety that is blown up
+      - scope: N13
+        meaning: the surface measure on a hypersurface
   # P1 Probability, Chapter 5
   - latex: '\operatorname{Ber}(.)'
     meaning: the Bernoulli distribution with the success probability p
@@ -5728,6 +5734,8 @@ symbols:
         meaning: the objective of the lasso, F(b) = ||y - X b||^2/(2n) + lambda ||b||_1
       - scope: N9/10-conservation-laws
         meaning: the flux between two cells with the values a and b
+      - scope: N13/10-oscillatory-integrals
+        meaning: the integral of e^{it^2} over [0, u], as F(u)
   - latex: 'F_{.}'
     meaning: the upper alpha point F_{m,n,alpha} of the F distribution with m and n degrees of freedom
     concept: f-distribution
@@ -5800,6 +5808,8 @@ symbols:
         meaning: the ideal of the polynomials that vanish at every point of a set X in affine n-space, as I(X)
       - scope: T2/04-ramification
         meaning: the inertia group of a prime P in a Galois extension, as I(P)
+      - scope: N13/10-oscillatory-integrals
+        meaning: the oscillatory integral with the parameter lambda, as I(lambda)
   - latex: 'I_n(.)'
     meaning: the Fisher information of a sample of size n, n times the information of one observation
     concept: fisher-information
@@ -8633,6 +8643,8 @@ symbols:
     local:
       - scope: N8
         meaning: the Abel mean of the Fourier series of f, the convolution P_r * f with the Poisson kernel
+      - scope: N13/10-oscillatory-integrals
+        meaning: the mean of f over the sphere with the center x and the radius r
   - latex: 'Mf'
     meaning: the Hardy-Littlewood maximal function of f
     concept: hardy-littlewood-maximal-function
@@ -13257,3 +13269,20 @@ symbols:
   - latex: '\mathcal{I}\mathcal{O}_T'
     meaning: the ideal sheaf of the inverse image of a closed subscheme under a morphism from T
     volume: G13
+  # N13 Harmonic Analysis, Chapter 10
+  - latex: 'M_S f'
+    meaning: the spherical maximal function of f
+    concept: spherical-maximal-function
+    volume: N13
+  - latex: '\operatorname{sgn} H'
+    meaning: the signature of an invertible symmetric matrix H, the number of its positive eigenvalues minus the number of its negative ones
+    concept: stationary-phase
+    volume: N13
+  - latex: 'T_\lambda'
+    meaning: the operator with the kernel exp(i lambda phi(x, y)) a(x, y)
+    concept: oscillatory-integral
+    volume: N13
+  - latex: '\sigma^j'
+    meaning: the piece of the surface measure of the sphere at the frequencies of size 2^j
+    concept: spherical-maximal-function
+    volume: N13

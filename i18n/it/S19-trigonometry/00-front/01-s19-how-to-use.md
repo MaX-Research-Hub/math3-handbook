@@ -21,7 +21,7 @@ I dodici capitoli formano quattro gruppi.
 1. Triangoli. Il Capitolo 1 definisce il seno, il coseno e la tangente di un angolo acuto come rapporti tra i lati di un triangolo rettangolo. Il Capitolo 2 trova i loro valori esatti per gli angoli $30^\circ$, $45^\circ$ e $60^\circ$. Il Capitolo 3 misura altezze e distanze. Il Capitolo 4 dimostra il teorema dei seni e il teorema del coseno, che risolvono ogni triangolo, non solo i triangoli rettangoli.
 2. Angoli di qualsiasi ampiezza. Il Capitolo 5 lascia che un angolo giri intorno a una circonferenza, così che possa essere maggiore di $90^\circ$ o negativo. Il Capitolo 6 misura gli angoli con gli archi, in radianti. Il Capitolo 7 disegna i grafici del seno e del coseno, e li trasla e li dilata come in S17.
 3. Identità. Il Capitolo 8 dimostra $\sin^2 x + \cos^2 x = 1$ e le identità che ne derivano. Il Capitolo 9 dimostra le formule di addizione e sottrazione, e il Capitolo 10 le formule di duplicazione e di bisezione.
-4. Di nuovo l'angolo. Il Capitolo 11 usa le funzioni trigonometriche al contrario: da un valore del seno trova un angolo. Il Capitolo 12 risolve equazioni trigonometriche.
+4. Di nuovo l'angolo. Il Capitolo 11 usa le funzioni goniometriche al contrario: da un valore del seno trova un angolo. Il Capitolo 12 risolve equazioni trigonometriche.
 
 Leggi i capitoli in questo ordine. Chi ha fretta di arrivare ai grafici può leggere prima i Capitoli 1, 2, 5, 6 e 7, e tornare ai Capitoli 3 e 4 più avanti.
 

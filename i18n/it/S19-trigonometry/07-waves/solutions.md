@@ -88,7 +88,7 @@ reviewed_by: ""
 
 ::: solution exr:wav-from-graph
 $A = \frac{7 - 1}{2} = 3$ e $D = \frac{7 + 1}{2} = 4$. Mezzo periodo è $5 - 2 = 3$, quindi $T = 6$ e $B = \frac{\pi}{3}$. L'onda attraversa la linea media salendo un quarto di periodo prima della cima, in $2 - 1.5 = 0.5$. Quindi
-$$ y = 3\sin\left(\frac{\pi}{3}\left(x - \frac12\right)\right) + 4 \quad\text{and}\quad y = 3\cos\left(\frac{\pi}{3}(x - 2)\right) + 4 . $$
+$$ y = 3\sin\left(\frac{\pi}{3}\left(x - \frac12\right)\right) + 4 \quad\text{e}\quad y = 3\cos\left(\frac{\pi}{3}(x - 2)\right) + 4 . $$
 In $x = 5$ la prima parentesi vale $\frac{\pi}{3} \cdot \frac92 = \frac{3\pi}{2}$ e la seconda vale $\pi$. Entrambe danno $y = -3 + 4 = 1$.
 :::
 

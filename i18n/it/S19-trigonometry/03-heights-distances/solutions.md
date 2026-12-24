@@ -15,8 +15,8 @@ reviewed_by: ""
 :::
 
 ::: answer chk:hgt-two-angles
-1. Per la @eq:hgt-two-angles, $h = \frac{50 \tan 20^\circ \tan 35^\circ}{\tan 35^\circ - \tan 20^\circ} \approx 37.90$ m.
-2. Nel triangolo $AFP$, $AF = \frac{h}{\tan \alpha}$. Con la @eq:hgt-two-angles si ha $AF = \frac{d \tan \beta}{\tan \beta - \tan \alpha}$.
+1. Per l'@eq:hgt-two-angles, $h = \frac{50 \tan 20^\circ \tan 35^\circ}{\tan 35^\circ - \tan 20^\circ} \approx 37.90$ m.
+2. Nel triangolo $AFP$, $AF = \frac{h}{\tan \alpha}$. Con l'@eq:hgt-two-angles si ha $AF = \frac{d \tan \beta}{\tan \beta - \tan \alpha}$.
 3. Sia $x$ la distanza e $c$ l'altezza della colonna. Allora $c = x \tan 45^\circ = x$ e $c + 3 = x \tan 50^\circ$. Sottraendo: $3 = x(\tan 50^\circ - \tan 45^\circ)$, quindi $x = \frac{3}{\tan 50^\circ - 1} \approx 15.65$ m.
 :::
 
@@ -67,7 +67,7 @@ L'angolo di depressione del piede è $35^\circ$, e la sommità del primo edifici
 :::
 
 ::: solution exr:hgt-approach
-Per la @eq:hgt-two-angles con $d = 400$, $\alpha = 12^\circ$ e $\beta = 18^\circ$,
+Per l'@eq:hgt-two-angles con $d = 400$, $\alpha = 12^\circ$ e $\beta = 18^\circ$,
 $$ h = \frac{400 \tan 12^\circ \tan 18^\circ}{\tan 18^\circ - \tan 12^\circ} \approx 245.9 \text{ m} . $$
 :::
 

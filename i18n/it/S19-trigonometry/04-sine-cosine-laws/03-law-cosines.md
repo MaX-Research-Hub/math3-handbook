@@ -36,7 +36,7 @@ quindi la distanza attraverso il lago è $c \approx 339.8$ m.
 
 ## Gli angoli da tre lati
 
-Risolvi la @eq:law-cosines rispetto a $\cos C$:
+Risolvi l'@eq:law-cosines rispetto a $\cos C$:
 
 ::: corollary cor:law-cos-angle (Gli angoli dai lati)
 In ogni triangolo $ABC$,

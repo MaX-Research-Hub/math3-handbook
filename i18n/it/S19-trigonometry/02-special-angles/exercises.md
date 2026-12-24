@@ -77,7 +77,7 @@ Dimostra che $\sin 18^\circ \cdot \cos 36^\circ = \frac14$.
 :::
 
 ::: exercise exr:spa-twenty-two {level=3}
-Dimostra i valori della @eq:spa-sin-22: $\sin 22.5^\circ = \frac{\sqrt{2 - \sqrt2}}{2}$ e $\cos 22.5^\circ = \frac{\sqrt{2 + \sqrt2}}{2}$.
+Dimostra i valori dell'@eq:spa-sin-22: $\sin 22.5^\circ = \frac{\sqrt{2 - \sqrt2}}{2}$ e $\cos 22.5^\circ = \frac{\sqrt{2 + \sqrt2}}{2}$.
 :::
 
 ::: exercise exr:spa-half-cos {level=3}

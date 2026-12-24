@@ -55,7 +55,7 @@ Usa una calcolatrice in modalità gradi con $\theta = 37^\circ$. Verifica le qua
 :::
 
 ::: exercise exr:uci-simplify-sym {level=2}
-Simplifica, per ogni angolo $\theta$ per cui l'espressione è definita.
+Semplifica, per ogni angolo $\theta$ per cui l'espressione è definita.
 
 (a) $\sin(180^\circ - \theta) + \sin(180^\circ + \theta)$ (b) $\cos(90^\circ - \theta) - \sin(180^\circ - \theta)$ (c) $\tan(180^\circ + \theta) \cdot \tan(90^\circ - \theta)$ (d) $\cos(-\theta) + \cos(180^\circ - \theta)$
 :::

@@ -22,7 +22,7 @@ In un triangolo $ABC$ con l'angolo retto in $C$ e con le solite lettere $a$, $b$
 $$ \sin A = \frac{a}{c}, \quad \cos A = \frac{b}{c}, \quad \tan A = \frac{a}{b}, \qquad \sin B = \frac{b}{c}, \quad \cos B = \frac{a}{c}, \quad \tan B = \frac{b}{a} . $$ {#eq:rtt-abc}
 
 ::: example ex:rtt-345 (Il triangolo 3, 4, 5)
-Nel triangolo rettangolo con cateti $a = 3$ e $b = 4$, l'ipotenusa è $c = 5$. Per la @eq:rtt-abc, $\sin A = \frac35$, $\cos A = \frac45$ e $\tan A = \frac34$. Per l'altro angolo acuto, $\sin B = \frac45$, $\cos B = \frac35$ e $\tan B = \frac43$. Il seno di un angolo è il coseno dell'altro. La Sezione 3 spiega il perché.
+Nel triangolo rettangolo con cateti $a = 3$ e $b = 4$, l'ipotenusa è $c = 5$. Per l'@eq:rtt-abc, $\sin A = \frac35$, $\cos A = \frac45$ e $\tan A = \frac34$. Per l'altro angolo acuto, $\sin B = \frac45$, $\cos B = \frac35$ e $\tan B = \frac43$. Il seno di un angolo è il coseno dell'altro. La Sezione 3 spiega il perché.
 :::
 
 ## Valori con la calcolatrice

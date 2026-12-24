@@ -98,7 +98,7 @@ Dimostra che $1 < \sin A + \cos A \le \sqrt 2$ per ogni angolo acuto $A$. Per qu
 Una circonferenza ha raggio $r$ e centro $O$. Una corda $PQ$ forma l'angolo $\angle POQ = 2A$ nel centro, con $0^\circ < A < 90^\circ$. Dimostra che $PQ = 2r \sin A$. Trova la corda per $r = 1$ e $\angle POQ = 60^\circ$, e spiega la risposta con un triangolo equilatero.
 :::
 
-::: exercise exr:rtt-cubo {level=3}
+::: exercise exr:rtt-cube {level=3}
 Un cubo ha spigolo 1. Trova l'angolo tra una diagonale del cubo (da un vertice al vertice opposto) e la faccia sottostante.
 :::
 

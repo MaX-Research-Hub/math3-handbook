@@ -69,7 +69,7 @@ Nell'@ex:sys-circle, uno studente trova $x = 3$ e poi calcola $y$ da $x^2 + y^2 
 In un problema reale, le equazioni sono spesso accompagnate da condizioni come $x \ge 0$. Allora una soluzione del sistema può essere una risposta sbagliata al problema.
 
 ::: example ex:sys-ball
-Nel problema all'inizio del capitolo, la palla segue la traiettoria $y = 2 + x - 0.1x^2$, e il piano inclinato è $y = 0.4x + 0.4$ con $x \ge 0$. Sostituendo si ottiene $x^2 - 6x - 16 = 0$, con radici $8$ e $-2$. Il sistema ha le due soluzioni $(8, 3.6)$ e $(-2, -0.4)$. Solo la prima soddisfa la condizione $x \ge 0$. Quindi la palla colpisce il piano inclinato nel punto $(8, 3.6)$.
+Nel problema all'inizio del capitolo, la palla segue la traiettoria $y = 2 + x - 0.1x^2$, e la rampa è $y = 0.4x + 0.4$ con $x \ge 0$. Sostituendo si ottiene $x^2 - 6x - 16 = 0$, con radici $8$ e $-2$. Il sistema ha le due soluzioni $(8, 3.6)$ e $(-2, -0.4)$. Solo la prima soddisfa la condizione $x \ge 0$. Quindi la palla colpisce la rampa nel punto $(8, 3.6)$.
 :::
 
 ::: example ex:sys-two-unknowns

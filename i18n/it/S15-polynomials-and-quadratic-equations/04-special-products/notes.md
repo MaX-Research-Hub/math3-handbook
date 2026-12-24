@@ -10,7 +10,7 @@ reviewed_by: ""
 
 I Greci non avevano lettere per i numeri, quindi enunciavano i prodotti notevoli come fatti su lunghezze e aree. Il Libro II degli *Elementi* di Euclide, circa 300 a.C., ne è pieno [@heath1921v1]. La Proposizione 4 dice che se un segmento è diviso in un punto qualsiasi, il quadrato costruito sull'intero è uguale alla somma dei quadrati costruiti sulle due parti più il doppio del rettangolo sulle parti. È la formula $(a + b)^2 = a^2 + b^2 + 2ab$, con la dimostrazione della @fig:sp-square-sum. Le Proposizioni 5 e 6 sono forme della differenza di due quadrati, e l'@exr:sp-euclid ti chiede di tradurre la Proposizione 5. Gli storici chiamano questo modo di scrivere *algebra geometrica*.
 
-La figura di un quadrato diviso in un quadrato, due strisce e un quadratino è ricomparsa molte volte. Al-Khwarizmi, intorno all'825, la usò per risolvere equazioni di secondo grado, e la ritroviamo nel Capitolo 7, dove dà il metodo del completamento del quadrato.
+La figura di un quadrato diviso in un quadrato, due strisce e un quadratino è ricomparsa molte volte. Al-Khwārizmī, intorno all'825, la usò per risolvere equazioni di secondo grado, e la ritroviamo nel Capitolo 7, dove dà il metodo del completamento del quadrato.
 
 Diofanto di Alessandria, intorno al 250, lavorava con i numeri invece che con le lunghezze. Usò l'identità dell'@ex:sp-brahmagupta per scrivere numeri come somma di due quadrati, e Brahmagupta in India diede una forma più generale nel 628 [@stillwell2010].
 

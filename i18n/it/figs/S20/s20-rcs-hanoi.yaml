@@ -2,3 +2,5 @@
 (b)~after $M_n$ moves: (b)~dopo $M_n$ mosse
 (c)~after one more move: (c)~dopo un'altra mossa
 (d)~after $M_n$ more moves: (d)~dopo altre $M_n$ mosse
+alt:
+  s20-rcs-hanoi: Quattro disegni con tre perni. Nella prima, un disco grande e scuro è infilato nel perno sinistro con una pila di n dischi più chiari sopra di esso. Nella seconda, la pila di n dischi è sul perno centrale e il disco grande è da solo sul perno sinistro. Nella terza, il disco grande si è spostato sul perno destro. Nella quarta, la pila di n dischi sta sopra il disco grande sul perno destro.

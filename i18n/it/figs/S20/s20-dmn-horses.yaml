@@ -1,2 +1,4 @@
 $\text{first } n$: $\text{primi } n$
 $\text{last } n$: $\text{ultimi } n$
+alt:
+  s20-dmn-horses: 'A sinistra: cinque cerchi numerati da 1 a 5. Una graffa superiore copre i cerchi da 1 a 4 e una graffa inferiore copre i cerchi da 2 a 5, quindi i tre cerchi centrali, scuri, appartengono a tutti e due i gruppi. A destra: due cerchi numerati 1 e 2. La graffa superiore copre il cerchio 1 e la graffa inferiore copre il cerchio 2, e nessun cerchio appartiene a tutti e due.'

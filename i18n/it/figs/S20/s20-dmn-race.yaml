@@ -1,0 +1,2 @@
+alt:
+  s20-dmn-race: 'Un grafico con n da 1 a 8 sull''asse orizzontale e valori fino a 256 sull''asse verticale. I punti pieni rappresentano 2 alla n, gli anelli rappresentano n al quadrato. Per n fino a 4 restano vicini in fondo al grafico. Da n uguale a 5 in poi i punti si alzano ben sopra gli anelli: 256 contro 64 per n uguale a 8.'

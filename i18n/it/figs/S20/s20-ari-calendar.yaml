@@ -5,3 +5,5 @@ Th: Gi
 Fr: Ve
 Sa: Sa
 Su: Do
+alt:
+  s20-ari-calendar: Una griglia di calendario di un mese di 31 giorni con colonne da lunedì a domenica. Il giorno 1 è un martedì. La colonna del venerdì contiene 4, 11, 18 e 25 ed è colorata. Il giorno 30, un mercoledì, è cerchiato.

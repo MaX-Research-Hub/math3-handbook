@@ -1,1 +1,3 @@
 '50 pairs, each with the sum 101: $50 \cdot 101 = 5050$': '50 coppie, ognuna con somma 101: $50 \cdot 101 = 5050$'
+alt:
+  s20-gau-opening: 'I numeri 1, 2, 3, 4, 5, poi i punti di sospensione, poi 96, 97, 98, 99, 100 in fila. Cinque archi concentrici collegano 1 con 100, 2 con 99, 3 con 98, 4 con 97 e 5 con 96, e ogni arco è etichettato 101. Sotto la fila: 50 coppie di 101 formano 5050.'

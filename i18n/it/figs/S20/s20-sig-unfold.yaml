@@ -1,2 +1,4 @@
 index $k$: indice $k$
 term $k^2$: termine $k^2$
+alt:
+  s20-sig-unfold: 'Tre righe. La riga superiore contiene l''indice k con i valori 3, 4, 5, 6 e 7. Delle frecce scendono da ciascun valore al corrispondente termine nella riga centrale: 9, 16, 25, 36 e 49. Una graffa sotto la riga centrale indica che la somma dei cinque termini è 135.'

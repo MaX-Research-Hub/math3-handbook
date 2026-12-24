@@ -10,7 +10,7 @@ Un enigma chiede: qual è il termine successivo di $1, 2, 4, \dots$? Ana dice 8,
 
 ## Due risposte a un unico enigma
 
-Vanno bene entrambe le regole. La regola di Ana è $a_n = 2^{n-1}$. Dà $1, 2, 4, 8, 16, 32$. La regola di Minh aggiunge prima 1, poi 2, poi 3 e così via. Le sue seconde differenze sono tutte pari a 1, quindi per il @thm:npt-second la sua formula è quadratica, e dai primi tre termini si trova $b_n = \frac{n^2 - n + 2}{2}$. Dà $1, 2, 4, 7, 11, 16$. Le due regole coincidono per $n = 1, 2, 3$ e poi divergono (@fig:npt-forks).
+Vanno bene entrambe le regole. La regola di Ana è $a_n = 2^{n-1}$. Dà $1, 2, 4, 8, 16, 32$. La regola di Minh aggiunge prima 1, poi 2, poi 3 e così via. Le sue seconde differenze sono tutte pari a 1, quindi per il @thm:npt-second la sua formula è di secondo grado, e dai primi tre termini si trova $b_n = \frac{n^2 - n + 2}{2}$. Dà $1, 2, 4, 7, 11, 16$. Le due regole coincidono per $n = 1, 2, 3$ e poi divergono (@fig:npt-forks).
 
 ::: figure fig:npt-forks {fig=s20-npt-forks width=0.62}
 Due regole con gli stessi primi tre termini $1, 2, 4$. Il raddoppio continua con 8, 16 e 32. L'aggiunta di $1, 2, 3, \dots$ continua con 7, 11 e 16.

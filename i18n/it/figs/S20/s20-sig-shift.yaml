@@ -1,2 +1,4 @@
 $\text{term } 2k + 1$: $\text{termine } 2k + 1$
 $\text{term } 2j + 3$: $\text{termine } 2j + 3$
+alt:
+  s20-sig-shift: Cinque caselle con i numeri 3, 5, 7, 9 e 11. Sopra le caselle l'indice k varia da 1 a 5, con la regola 2k + 1. Sotto le caselle l'indice j varia da 0 a 4, con la regola 2j + 3. Ogni casella ha lo stesso numero in entrambe le numerazioni.

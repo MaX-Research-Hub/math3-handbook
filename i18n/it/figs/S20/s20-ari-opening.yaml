@@ -6,3 +6,5 @@ row 4: fila 4
 row 5: fila 5
 'row 30: how many seats?': 'fila 30: quanti posti?'
 seats: posti
+alt:
+  s20-ari-opening: 'Visto dall''alto, un palco e cinque file di sedili sotto di esso. La fila 1 ha 20 sedili, la fila 2 ne ha 22, la fila 3 ne ha 24, la fila 4 ne ha 26 e la fila 5 ne ha 28. Ogni fila è più larga di un sedile su ciascun lato rispetto alla fila precedente. Sotto le file, dei punti e la domanda: fila 30, quanti sedili?'

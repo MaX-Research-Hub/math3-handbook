@@ -1,0 +1,2 @@
+alt:
+  s20-gau-rows: Tre righe di nove caselle. La prima riga contiene da 1 a 9, la seconda riga contiene da 9 a 1, e la terza riga contiene le somme delle colonne, che sono tutte 10. A sinistra le righe sono etichettate S, S e 2S; a destra danno 45, 45 e 9 volte 10, cioè 90.

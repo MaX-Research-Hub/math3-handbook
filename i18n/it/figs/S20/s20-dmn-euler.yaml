@@ -1,2 +1,4 @@
 prime: primo
 not prime: non primo
+alt:
+  s20-dmn-euler: Cinquanta quadrati in cinque righe di dieci, numerati da 0 a 49. I quadrati da 0 a 39 sono chiari, perché n al quadrato più n più 41 è un numero primo in quei casi. Nell'ultima riga i quadrati 40, 41, 44 e 49 sono scuri e gli altri sono chiari.

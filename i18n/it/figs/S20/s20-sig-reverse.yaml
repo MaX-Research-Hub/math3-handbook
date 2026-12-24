@@ -1,0 +1,2 @@
+alt:
+  s20-sig-reverse: 'Due file di sei celle. La fila superiore contiene 1, 2, 3, 4, 5, 6 e quella inferiore contiene 6, 5, 4, 3, 2, 1. Sotto ogni colonna è indicato il suo valore 7. A destra: sei colonne di 7 danno 42, quindi ogni fila ha somma 21.'

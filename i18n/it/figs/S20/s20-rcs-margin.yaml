@@ -1,2 +1,4 @@
 start: inizio
 month: mese
+alt:
+  s20-rcs-margin: 'Una fila di tredici numeri: 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233 e 377. Sotto la fila, piccole etichette indicano l''inizio e i mesi da 1 a 12. Archi, alternativamente sopra e sotto la fila, collegano ogni numero al numero posto due posizioni più a destra, che è la somma dei due numeri che lo precedono.'

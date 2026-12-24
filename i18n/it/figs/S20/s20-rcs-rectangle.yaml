@@ -1,0 +1,2 @@
+alt:
+  s20-rcs-rectangle: Un rettangolo con il lato lungo phi e il lato corto 1. Sulla sinistra si stacca un quadrato di lato 1. Dal rettangolo che resta, con lati 1 e uno su phi, si stacca un quadrato in alto, poi dal pezzo successivo si stacca un quadrato a destra, e così via, in una spirale di quadrati sempre più piccoli.

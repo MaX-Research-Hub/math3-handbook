@@ -1,3 +1,5 @@
 $\text{place (m)}$: $\text{posizione (m)}$
 Achilles: Achille
 tortoise: tartaruga
+alt:
+  s20-inf-achilles: Un grafico della posizione in metri rispetto al tempo in secondi. Una ripida retta relativa ad Achille parte da 0. Una retta orizzontale relativa alla tartaruga parte da 10 metri. I punti sulla retta ripida nei tempi 1, 1,1 e 1,11 secondi si affollano verso il punto in cui le rette si incontrano, a dieci noni di secondo e circa 11,1 metri.

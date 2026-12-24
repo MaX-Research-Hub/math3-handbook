@@ -1,5 +1,5 @@
 ---
-title: "Schemi numerici e loro regole"
+title: "Regolarità nei numeri e le loro regole"
 source: content/S20-sequences-and-series/01-number-patterns/index.md
 source_hash: "2a3841b6"
 translator: agent
@@ -24,7 +24,7 @@ Dopo questo capitolo saprai:
 
 1. scrivere i termini di una successione a partire da una formula, da una regola di passo o da uno schema, e usare la notazione $a_n$;
 2. stabilire se un dato numero è un termine di una successione;
-3. calcolare la successione delle differenze e le seconde differenze, e trovare da esse una formula di primo grado o quadratica;
+3. calcolare la successione delle differenze e le seconde differenze, e ricavarne una formula di primo grado o quadratica;
 4. spiegare con un esempio perché i primi termini di una successione non fissano i termini successivi;
 5. dimostrare che una successione è crescente o decrescente.
 

@@ -1,0 +1,2 @@
+alt:
+  s20-sqc-ratio: 'Dieci punti da n = 1 a 10. L''altezza di ogni punto è la somma dei primi n quadrati divisa per il numero triangolare T_n: 1, 5/3, 7/3, 3 e così via fino a 7. Tutti e dieci i punti giacciono su una retta, la retta y = (2x + 1)/3.'

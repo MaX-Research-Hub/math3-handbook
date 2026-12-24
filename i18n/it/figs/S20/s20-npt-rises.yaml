@@ -1,2 +1,4 @@
 (a)~equal rises: (a)~aumenti uguali
 (b)~rises that grow by 2: (b)~aumenti che crescono di 2
+alt:
+  s20-npt-rises: 'Due grafici a punti. A sinistra: i punti di 3n + 1 per n da 1 a 6, in altezza 4, 7, 10, 13, 16, 19; una barra grigia sotto ogni gradino mostra un incremento di 3 a ogni passo. A destra: i punti di n al quadrato per n da 1 a 6, in altezza 1, 4, 9, 16, 25, 36; gli incrementi 3, 5, 7, 9, 11 sono indicati e crescono di 2 alla volta.'

@@ -1,2 +1,4 @@
 '9 cells: the product': '9 caselle: il prodotto'
 '3 dark cells: $\sum a_k b_k$': '3 caselle scure: $\sum a_k b_k$'
+alt:
+  s20-sig-product: Una griglia di 3 per 3 celle. Le righe sono etichettate a1, a2, a3 e le colonne b1, b2, b3. Ogni cella contiene il prodotto dell'etichetta della riga e della colonna. Le tre celle sulla diagonale, a1 b1, a2 b2 e a3 b3, sono scure; le altre sei celle sono chiare.

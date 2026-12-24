@@ -1,0 +1,2 @@
+alt:
+  s20-igs-triangle: Un grande triangolo diviso in triangoli sempre più piccoli verso il vertice superiore. A ogni livello il triangolo in basso a sinistra è scuro, quello al centro è grigio e quello in basso a destra è bianco, quindi le tre tonalità coprono aree uguali.

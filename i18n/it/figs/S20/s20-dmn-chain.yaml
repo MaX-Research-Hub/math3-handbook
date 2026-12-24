@@ -1,2 +1,4 @@
 $\text{base case}$: $\text{passo base}$
 '$\text{induction step: every arrow}$': '$\text{passo induttivo: ogni freccia}$'
+alt:
+  s20-dmn-chain: Cinque caselle in fila con gli enunciati P di 1, P di 2, P di 3, P di 4 e P di 5, seguiti da tre punti di sospensione, uniti da frecce. La prima casella è scura e una graffa sotto la casella dice passo base. Una graffa sopra tutte le frecce dice passo induttivo, ogni freccia.

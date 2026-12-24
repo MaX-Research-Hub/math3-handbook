@@ -28,7 +28,7 @@ Gli studenti spesso scrivono «supponiamo la formula per ogni $n$» nel passo in
 
 ### Un passo base dimenticato
 
-Un passo induttivo può essere corretto per un enunciato falso. Per esempio, se $n = n + 1$, allora $n + 1 = n + 2$. Senza un passo base non si dimostra nulla. Il Capitolo 8 mostra questo esempio e la ben nota «dimostrazione» che tutti i cavalli hanno lo stesso colore, in cui il passo induttivo non funziona per un valore di $n$.
+Un passo induttivo può essere corretto per un enunciato falso. Per esempio, se $n = n + 1$, allora $n + 1 = n + 2$. Senza un passo base non si dimostra niente. Il Capitolo 8 mostra questo esempio e la ben nota «dimostrazione» che tutti i cavalli hanno lo stesso colore, in cui il passo induttivo non funziona per un valore di $n$.
 
 ### Una serie geometrica con ragione 1 o maggiore
 

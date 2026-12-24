@@ -1,3 +1,5 @@
 'dark: $3(1 + 2 + \dots + 5) = 45$': 'scuri: $3(1 + 2 + \dots + 5) = 45$'
 'light: $5 \cdot 2 = 10$': 'chiari: $5 \cdot 2 = 10$'
 'all: $10 + 45 = 55$': 'tutti: $10 + 45 = 55$'
+alt:
+  s20-sig-linear: Cinque barre con altezze 5, 8, 11, 14 e 17. Ogni barra ha una base chiara di altezza 2 e una parte scura di altezza 3, 6, 9, 12 e 15. Le basi formano 10, le parti scure formano 45 e tutte le barre insieme formano 55.

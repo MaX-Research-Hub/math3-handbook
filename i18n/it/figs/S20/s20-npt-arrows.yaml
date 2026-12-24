@@ -1,2 +1,4 @@
 position $n$: posizione $n$
 term $a_n$: termine $a_n$
+alt:
+  s20-npt-arrows: Due righe di numeri. La riga superiore, le posizioni, è 1, 2, 3, 4, 5, 6, seguita da punti di sospensione. La riga inferiore, i termini, è 1, 4, 9, 16, 25, 36, seguita da punti di sospensione. Una freccia scende da ogni posizione al termine corrispondente sottostante.

@@ -46,7 +46,7 @@ Sia $n = km$ con numeri interi $k \ge 2$ e $m \ge 2$. Allora $2^k - 1$ divide $2
 ::: proof
 Poniamo $x = 2^k$ nella @prop:gsm-factor con $m$ al posto di $n$:
 $$ 2^n - 1 = \left(2^k\right)^m - 1 = \left(2^k - 1\right)\left(2^{k(m-1)} + \dots + 2^k + 1\right). $$
-Poiché $k \ge 2$, il primo fattore è maggiore o uguale a 3. Poiché $m \ge 2$, il secondo fattore è maggiore o uguale a $2^k + 1$, quindi è anch'esso maggiore di 1. Quindi $2^n - 1$ è un prodotto di due numeri interi maggiori di 1.
+Poiché $k \ge 2$, il primo fattore è maggiore o uguale a 3. Poiché $m \ge 2$, il secondo fattore è maggiore o uguale a $2^k + 1$, quindi anche questo è maggiore di 1. Quindi $2^n - 1$ è un prodotto di due numeri interi maggiori di 1.
 :::
 
 Per esempio, $2^6 - 1 = 63$, e sia $2^2 - 1 = 3$ sia $2^3 - 1 = 7$ dividono 63. Il viceversa non vale: 11 è primo, ma $2^{11} - 1 = 2047 = 23 \cdot 89$. Quindi la proposizione mostra che alcuni numeri non sono primi, ma non mostra mai che un numero è primo.

@@ -1,0 +1,2 @@
+alt:
+  s20-rcs-binet: Un asse orizzontale con n da 1 a 10 e una scala verticale da meno 0,3 a 0,3. Piccoli quadrati stanno sull'asse per ogni n e rappresentano i numeri di Fibonacci. Un punto sopra o sotto ogni quadrato contrassegna phi elevato a n diviso radice di 5. Il primo punto si trova circa 0,28 sotto, il secondo circa 0,17 sopra, poi 0,11 sotto, e così via, sempre più vicino ai quadrati.

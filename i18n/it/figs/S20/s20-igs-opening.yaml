@@ -1,0 +1,2 @@
+alt:
+  s20-igs-opening: Due rette numeriche. La prima va da 0,8 a 1 e mostra 0,9, 0,99 e 0,999; le ultime due sono schiacciate vicino a 1. La seconda va da 0,98 a 1, ingrandita dieci volte, e mostra 0,99, 0,999 e 0,9999 nelle stesse posizioni.

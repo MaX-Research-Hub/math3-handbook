@@ -2,3 +2,5 @@
 (b)~$4$ points, $8$ regions: (b)~$4$ punti, $8$ regioni
 (c)~$5$ points, $16$ regions: (c)~$5$ punti, $16$ regioni
 (d)~$6$ points, $31$ regions: (d)~$6$ punti, $31$ regioni
+alt:
+  s20-npt-circles: Quattro circonferenze. Su di esse ci sono rispettivamente 3, 4, 5 e 6 punti in posizione non uniforme, e ogni punto è unito a tutti gli altri da un segmento, cioè una corda. Le corde dividono i cerchi in 4, 8, 16 e 31 regioni. Nessuna terna di corde passa per uno stesso punto.

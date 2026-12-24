@@ -11,7 +11,7 @@ reviewed_by: ""
 ::: answer chk:gsq-same-factor
 1. (a) Geometrica, $r = 5$. (b) Non geometrica: i rapporti $4$ e $\frac94$ sono diversi. (c) Geometrica: $\frac{a_{n+1}}{a_n} = \frac{1}{-4}$, quindi $r = -\frac14$.
 2. $48, -24, 12, -6, 3$.
-3. No. La regola $a_n = n^2 - n + 2$ dà anch'essa i primi termini $2, 4, 8$, e il termine successivo è 14.
+3. No. La regola $a_n = n^2 - n + 2$ dà anche lei i primi termini $2, 4, 8$, e il termine successivo è 14.
 4. $a_n^2 = a_n \cdot a_n$ ha ragione $3 \cdot 3 = 9$. Il quoziente tra la successione costante 1 (ragione 1) e $a_n$ ha ragione $\frac13$.
 :::
 

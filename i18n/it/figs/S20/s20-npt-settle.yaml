@@ -1,1 +1,3 @@
 $\text{from } n = 11 \text{ on, inside the band}$: $\text{da } n = 11 \text{ in poi, dentro la fascia}$
+alt:
+  s20-npt-settle: Punti di (n + 1)/n per n da 1 a 20. Cominciano con 2, 1,33 e decrescono verso 1. Una fascia grigia copre le altezze tra 0,9 e 1,1; i punti da n = 11 in poi cadono al suo interno.

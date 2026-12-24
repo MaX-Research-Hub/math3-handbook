@@ -1,0 +1,2 @@
+alt:
+  s20-inf-squares: Nove coppie di barre per k da 2 a 10. Ogni barra chiara ha altezza uno su k per k meno 1, e la barra scura al suo interno è più bassa, alta uno su k al quadrato. La prima barra chiara è alta la metà e la prima barra scura un quarto.

@@ -1,3 +1,5 @@
 'light: $\sum b_k = 10$': 'chiari: $\sum b_k = 10$'
 'dark: $\sum a_k = 15$': 'scuri: $\sum a_k = 15$'
 'all: $\sum (a_k + b_k) = 25$': 'tutti: $\sum (a_k + b_k) = 25$'
+alt:
+  s20-sig-add: Cinque colonne di quadratini. La colonna k ha k quadratini scuri in basso e 2 quadratini chiari in alto, quindi le colonne contengono rispettivamente 3, 4, 5, 6 e 7 quadratini. I quadratini scuri sono in tutto 15, quelli chiari sono 10 e tutti i quadratini insieme sono 25.

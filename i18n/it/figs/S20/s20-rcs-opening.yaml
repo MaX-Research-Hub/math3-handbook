@@ -4,3 +4,5 @@ $\text{month }3$: $\text{mese }3$
 $\text{month }4$: $\text{mese }4$
 $\text{month }5$: $\text{mese }5$
 $\text{month }6$: $\text{mese }6$
+alt:
+  s20-rcs-opening: Sei colonne di punti per i mesi da 1 a 6. Il mese 1 ha un punto vuoto, una coppia giovane. Il mese 2 ha un punto pieno, la stessa coppia ormai adulta. Da lì in poi ogni punto continua come punto pieno nella colonna successiva, e ogni punto pieno manda anche una linea tratteggiata verso un nuovo punto vuoto più in basso. Le colonne contengono 1, 1, 2, 3, 5 e 8 punti, e questi numeri sono scritti sotto le colonne.

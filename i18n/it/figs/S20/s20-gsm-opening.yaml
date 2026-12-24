@@ -2,3 +2,5 @@ $\text{month}$: $\text{mese}$
 'in the plan: 15 363.20': 'nel piano: 15 363,20'
 'paid in: 12 000': 'versati: 12 000'
 interest: interessi
+alt:
+  s20-gsm-opening: 'Assi con i mesi da 0 a 120 e il denaro da 0 a 16 000. Una retta sale da 0 a 12 000: il denaro versato. Una curva parte dallo stesso punto e si incurva verso l''alto fino a 15 363,20: il montante del piano. Lo spazio colorato tra le due è l''interesse, e si allarga verso destra.'

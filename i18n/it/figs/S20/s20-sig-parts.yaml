@@ -2,3 +2,5 @@ upper limit: estremo superiore
 index $k$, lower limit 1: indice $k$, estremo inferiore 1
 add the terms: somma i termini
 the term for each $k$: il termine per ogni $k$
+alt:
+  s20-sig-parts: La somma di 2k meno 1 per k da 1 a 6, scritta in grande. Una freccia dalle parole limite superiore indica il 6 sopra il simbolo. Una freccia dalle parole indice e limite inferiore indica k = 1 sotto il simbolo. Una freccia dalle parole somma i termini indica il simbolo. Una freccia dalle parole il termine per ogni k indica 2k meno 1.

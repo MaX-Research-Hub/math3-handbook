@@ -1,2 +1,4 @@
 (a)~the same step: (a)~lo stesso passo
 (b)~steps that change: (b)~passi che cambiano
+alt:
+  s20-ari-hops: Due rette numeriche da 0 a 20. Sulla retta superiore, punti in 3, 7, 11, 15 e 19 con quattro archi uguali, ciascuno contrassegnato «più 4». Sulla retta inferiore, punti in 1, 4, 9 e 16 con archi contrassegnati «più 3», «più 5» e «più 7», che crescono.

@@ -1,3 +1,5 @@
 terms: termini
 first differences: differenze prime
 second differences: differenze seconde
+alt:
+  s20-npt-table: Una tabella di tre righe sfalsate. La riga superiore è 1, 5, 13, 25, 41, 61. La seconda riga, le prime differenze, è 4, 8, 12, 16, 20, con ogni numero collocato tra i due numeri che gli stanno sopra. La terza riga, le seconde differenze, è 4, 4, 4, 4.

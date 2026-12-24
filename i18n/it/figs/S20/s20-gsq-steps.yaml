@@ -1,1 +1,3 @@
 '$4 \text{ factors } r: \; a_5 = a_1 r^4$': '$4 \text{ fattori } r: \; a_5 = a_1 r^4$'
+alt:
+  s20-gsq-steps: Cinque caselle in fila, contrassegnate da a 1 a a 5. Tra caselle vicine c'è una freccia etichettata «per r». Una graffa sotto la fila indica 4 fattori r, quindi a 5 è uguale a a 1 moltiplicato per r elevato alla quarta.

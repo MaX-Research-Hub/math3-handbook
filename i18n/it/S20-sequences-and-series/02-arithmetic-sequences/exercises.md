@@ -63,7 +63,7 @@ Siano $a_n$ e $b_n$ due progressioni aritmetiche. (a) Mostra con un esempio che 
 :::
 
 ::: exercise exr:ari-plans {level=2}
-Una palestra chiede 30 per l'iscrizione e 12 per ogni visita. Una seconda palestra non chiede nulla per l'iscrizione e 15 per ogni visita. Scrivi il costo di $n$ visite per ciascuna palestra. Per quante visite la prima palestra è più conveniente?
+Una palestra chiede 30 per l'iscrizione e 12 per ogni visita. Una seconda palestra non chiede niente per l'iscrizione e 15 per ogni visita. Scrivi il costo di $n$ visite per ciascuna palestra. Per quante visite la prima palestra è più conveniente?
 :::
 
 ::: exercise exr:ari-swap {level=3}

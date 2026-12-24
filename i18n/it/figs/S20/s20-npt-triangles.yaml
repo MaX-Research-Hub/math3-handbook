@@ -1,0 +1,2 @@
+alt:
+  s20-npt-triangles: Cinque triangoli di punti. Hanno rispettivamente 1, 3, 6, 10 e 15 punti. Ogni triangolo ha una riga in più rispetto al precedente, e la nuova riga ha un punto in più dell'ultima riga del triangolo precedente.

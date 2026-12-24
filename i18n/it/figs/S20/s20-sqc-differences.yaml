@@ -1,3 +1,5 @@
 $\text{differences}$: $\text{differenze}$
 $\text{second}$: $\text{seconde}$
 $\text{third}$: $\text{terze}$
+alt:
+  s20-sqc-differences: Una tabella di differenze su quattro righe. La riga superiore è 0, 1, 5, 14, 30, 55, 91, 140. La seconda riga sono i quadrati 1, 4, 9, 16, 25, 36, 49. La terza riga sono i numeri dispari 3, 5, 7, 9, 11, 13. La riga inferiore è 2, 2, 2, 2, 2, su una fascia colorata.

@@ -12,7 +12,7 @@ Il papiro di Rhind, l'antico rotolo egizio del Capitolo 2, contiene anche una pr
 
 Euclide studiò i numeri in «proporzione continua», le nostre progressioni geometriche, nei Libri VIII e IX dei suoi *Elementi*. Per esempio, il Libro VIII dimostra che tra due numeri quadrati c'è un medio proporzionale [@joyce1996viii11]. Questo è il caso $c^2, cd, d^2$ della @prop:gsq-middle.
 
-Il rapporto $\sqrt2$ dei formati di carta è antico. In una lettera del 1786, il fisico Georg Christoph Lichtenberg ne descrisse i vantaggi. Walter Porstmann costruì su di esso la serie A, che divenne lo standard tedesco DIN 476 nel 1922 e lo standard internazionale ISO 216 nel 1975 [@kuhn2025].
+Il rapporto $\sqrt2$ dei formati di carta è antico. In una lettera del 1786, il fisico Georg Christoph Lichtenberg ne descrisse i vantaggi. Walter Porstmann costruì su questo rapporto la serie A, che divenne lo standard tedesco DIN 476 nel 1922 e lo standard internazionale ISO 216 nel 1975 [@kuhn2025].
 
 ## Dove porta questo capitolo
 

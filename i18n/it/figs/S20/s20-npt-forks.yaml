@@ -1,2 +1,4 @@
 '$\text{double: } 8, 16, 32$': '$\text{raddoppia: } 8, 16, 32$'
 '$\text{add } 1, 2, 3, \dots\text{: } 7, 11, 16$': '$\text{aggiungi } 1, 2, 3, \dots\text{: } 7, 11, 16$'
+alt:
+  s20-npt-forks: Assi con n da 1 a 6. I punti di due successioni condividono i primi tre punti (1, 1), (2, 2) e (3, 4). Poi la successione che raddoppia sale a 8, 16 e 32, mentre la seconda successione sale a 7, 11 e 16.

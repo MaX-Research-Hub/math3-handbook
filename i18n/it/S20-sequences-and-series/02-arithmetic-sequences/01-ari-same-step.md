@@ -49,7 +49,7 @@ Quali di queste successioni sono aritmetiche?
 
 In (a), (b) e (d) non abbiamo confrontato poche differenze. Abbiamo calcolato $a_{n+1} - a_n$ con la lettera $n$, quindi il risultato vale per ogni $n$.
 
-::: pitfall pit:ari-few-terms (Poche differenze uguali non dimostrano nulla)
+::: pitfall pit:ari-few-terms (Poche differenze uguali non dimostrano niente)
 La successione $a_n = n + (n - 1)(n - 2)(n - 3)(n - 4)$ inizia con $1, 2, 3, 4$, con le differenze $1, 1, 1$. Ma $a_5 = 5 + 4 \cdot 3 \cdot 2 \cdot 1 = 29$. Il Capitolo 1 ha mostrato che un inizio finito può proseguire in molti modi. «La successione è aritmetica» è un'affermazione su tutti i suoi termini. Una tabella di termini non può dimostrarlo, ma una formula per $a_{n+1} - a_n$ sì.
 :::
 

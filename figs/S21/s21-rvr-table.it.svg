@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="225.12pt" height="142.83pt" viewBox="0 0 225.12 142.83">
 <!-- figure s21-rvr-table from figs/S21/s21-rvr-table.py, function table; fig:rvr-table -->
-<metadata id="m3-figure">{"name": "s21-rvr-table", "source": "figs/S21/s21-rvr-table.py", "function": "table", "labels": ["fig:rvr-table"], "sha256": "c75ea525442509ef5907e77c5323afddf31fe0042a208fb2041b62fe338d5203", "alt": "A table with six rows, one for each deal of three cards: 123, 132, 213, 231, 312 and 321. The columns I1, I2 and I3 show 1 when that pupil gets their own card. The column X gives the sums 3, 1, 1, 0, 0 and 1. A bottom row gives the column totals 2, 2, 2 and 6."}</metadata>
+<metadata id="m3-figure">{"name": "s21-rvr-table", "source": "figs/S21/s21-rvr-table.py", "function": "table", "labels": ["fig:rvr-table"], "sha256": "c75ea525442509ef5907e77c5323afddf31fe0042a208fb2041b62fe338d5203", "alt": "Una tabella con sei righe, una per ogni distribuzione di tre carte: 123, 132, 213, 231, 312 e 321. Le colonne I1, I2 e I3 mostrano 1 quando quell'alunno riceve la propria carta. La colonna X dà le somme 3, 1, 1, 0, 0 e 1. Una riga finale riporta i totali di colonna 2, 2, 2 e 6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

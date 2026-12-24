@@ -5,3 +5,5 @@ $\text{car }3$: $\text{auto }3$
 '$\text{opens }3\text{: }\tfrac{1}{6}$': '$\text{apre }3\text{: }\tfrac{1}{6}$'
 '$\text{opens }3\text{: }\tfrac{1}{3}$': '$\text{apre }3\text{: }\tfrac{1}{3}$'
 '$\text{opens }2\text{: }\tfrac{1}{3}$': '$\text{apre }2\text{: }\tfrac{1}{3}$'
+alt:
+  s21-bay-doors: Un albero che cresce verso destra. Dal punto di partenza, tre rami, ciascuno con la scritta un terzo, portano a «automobile dietro la porta 1», «dietro la porta 2» e «dietro la porta 3». Dall'automobile dietro la porta 1, due rami con la scritta un mezzo portano a «il conduttore apre la 2» e «il conduttore apre la 3», e ciascuno dei due cammini ha probabilità un sesto. Dall'automobile dietro la porta 2, un ramo con la scritta 1 porta a «il conduttore apre la 3», con un terzo. Dall'automobile dietro la porta 3, un ramo con la scritta 1 porta a «il conduttore apre la 2», con un terzo. Le due foglie in cui il conduttore apre la porta 3 sono evidenziate.

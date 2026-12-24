@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="185.11pt" height="152.02pt" viewBox="0 0 185.11 152.02">
 <!-- figure s21-eql-dice from figs/S21/s21-eql-dice.py, function dice; fig:eql-dice -->
-<metadata id="m3-figure">{"name": "s21-eql-dice", "source": "figs/S21/s21-eql-dice.py", "function": "dice", "labels": ["fig:eql-dice"], "sha256": "e1d60b137263939eedcb88cf89fff35819392fce8aecf80c4ab2264a34b3ea2e", "alt": "A six by six table of the outcomes of a red die and a blue die. Five shaded cells run from the top right to the bottom left: the outcomes with sum 8. Six cells with circles run from the top left to the bottom right: the doubles. The cell four, four is both shaded and circled."}</metadata>
+<metadata id="m3-figure">{"name": "s21-eql-dice", "source": "figs/S21/s21-eql-dice.py", "function": "dice", "labels": ["fig:eql-dice"], "sha256": "e1d60b137263939eedcb88cf89fff35819392fce8aecf80c4ab2264a34b3ea2e", "alt": "Una tabella sei per sei degli esiti di un dado rosso e un dado blu. Cinque celle colorate vanno dall'angolo in alto a destra a quello in basso a sinistra: gli esiti con somma 8. Sei celle con un cerchio vanno dall'angolo in alto a sinistra a quello in basso a destra: i doppi. La cella quattro, quattro è sia colorata sia cerchiata."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

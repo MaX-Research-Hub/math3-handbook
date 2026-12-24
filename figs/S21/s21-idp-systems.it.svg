@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="342.17pt" height="102.77pt" viewBox="0 0 342.17 102.77">
 <!-- figure s21-idp-systems from figs/S21/s21-idp-systems.py, function systems; fig:idp-systems -->
-<metadata id="m3-figure">{"name": "s21-idp-systems", "source": "figs/S21/s21-idp-systems.py", "function": "systems", "labels": ["fig:idp-systems"], "sha256": "c6d2895d348681162b21c07a6f16dd39d6188dbdb22203197a494ca93651a404", "alt": "Two diagrams. Left: a line from an input point passes through three boxes, parts 1, 2 and 3, one after the other, to an output point. Right: a line from an input point splits into three branches, each with one box, parts 1, 2 and 3, and the branches join again at an output point."}</metadata>
+<metadata id="m3-figure">{"name": "s21-idp-systems", "source": "figs/S21/s21-idp-systems.py", "function": "systems", "labels": ["fig:idp-systems"], "sha256": "c6d2895d348681162b21c07a6f16dd39d6188dbdb22203197a494ca93651a404", "alt": "Due diagrammi. A sinistra: una linea va da un punto di ingresso a un punto di uscita e attraversa tre scatole, i componenti 1, 2 e 3, uno dopo l'altro. A destra: una linea da un punto di ingresso si divide in tre rami, ciascuno con una scatola, i componenti 1, 2 e 3, e i rami si ricongiungono in un punto di uscita."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,2 @@
+alt:
+  s21-pas-paths: Una griglia di punti con x da 0 a 4 e y da 0 a 3. Accanto a ogni punto c'è un numero. La riga in basso e la prima colonna mostrano tutti 1. La riga y = 1 mostra 1, 2, 3, 4, 5. La riga y = 2 mostra 1, 3, 6, 10, 15. La riga y = 3 mostra 1, 4, 10, 20, 35. Un cammino colorato va a destra, a destra, in alto, a destra, in alto, in alto, a destra, da (0, 0) a (4, 3).

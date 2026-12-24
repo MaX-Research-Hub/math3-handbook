@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.59pt" height="137.18pt" viewBox="0 0 300.59 137.18">
 <!-- figure s21-cmb-opening from figs/S21/s21-cmb-opening.py, function opening; fig:cmb-opening -->
-<metadata id="m3-figure">{"name": "s21-cmb-opening", "source": "figs/S21/s21-cmb-opening.py", "function": "opening", "labels": ["fig:cmb-opening"], "sha256": "7863e04e4cd0f7d5b832f2f139ed526646dc1829f166351b31facc7bac146495", "alt": "Six lists in a column on the left: ABC, ACB, BAC, BCA, CAB and CBA, under the heading president, secretary, treasurer. A line joins each list to one box on the right that holds the committee A, B, C."}</metadata>
+<metadata id="m3-figure">{"name": "s21-cmb-opening", "source": "figs/S21/s21-cmb-opening.py", "function": "opening", "labels": ["fig:cmb-opening"], "sha256": "7863e04e4cd0f7d5b832f2f139ed526646dc1829f166351b31facc7bac146495", "alt": "Sei elenchi in colonna a sinistra: ABC, ACB, BAC, BCA, CAB e CBA, sotto l'intestazione presidente, segretario, tesoriere. Una linea unisce ogni elenco a una casella a destra che contiene il comitato A, B, C."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -7,3 +7,5 @@ CBA: CBA
 chair 1: sedia 1
 chair 2: sedia 2
 chair 3: sedia 3
+alt:
+  s21-pmn-opening: Un albero che cresce verso destra. Dalla radice, tre rami conducono ad A, B e C, l'ospite sulla prima sedia. Da ciascuno di essi, due rami conducono ai due ospiti rimasti, e da ciascuno di questi, un ramo conduce all'ultimo ospite. Le sei foglie sono ABC, ACB, BAC, BCA, CAB e CBA.

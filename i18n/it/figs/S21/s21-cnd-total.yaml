@@ -5,3 +5,5 @@ machine 2: macchina 2
 'faulty: 0.009': 'difettosi: 0,009'
 machine 3: macchina 3
 'faulty in all: 0.010 + 0.009 + 0.010 = 0.029': 'difettosi in tutto: 0,010 + 0,009 + 0,010 = 0,029'
+alt:
+  s21-cnd-total: Un diagramma ad albero che si sviluppa verso destra. Dal punto di partenza i rami conducono alla macchina 1 con 0,5, alla macchina 2 con 0,3 e alla macchina 3 con 0,2. Da ciascuna macchina un ramo porta a difettoso e uno a buono. I rami verso difettoso portano 0,02, 0,03 e 0,05, e le foglie dei difettosi mostrano 0,010, 0,009 e 0,010. Una nota dice che la somma delle foglie dei difettosi è 0,029.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="184.37pt" height="115.71pt" viewBox="0 0 184.37 115.71">
 <!-- figure s21-pmn-banana from figs/S21/s21-pmn-banana.py, function banana; fig:pmn-banana -->
-<metadata id="m3-figure">{"name": "s21-pmn-banana", "source": "figs/S21/s21-pmn-banana.py", "function": "banana", "labels": ["fig:pmn-banana"], "sha256": "51a0b5aeb245940ffe705ed58148e6265690ace5bb1caf9d07c393daef4bebe9", "alt": "Twelve labelled words in two columns of six. Each word is B, A, N, A, N, A with labels 1, 2, 3 on the letters A in some order and labels 1, 2 on the letters N in some order. The left column has N1 before N2 and the right column has N2 before N1."}</metadata>
+<metadata id="m3-figure">{"name": "s21-pmn-banana", "source": "figs/S21/s21-pmn-banana.py", "function": "banana", "labels": ["fig:pmn-banana"], "sha256": "51a0b5aeb245940ffe705ed58148e6265690ace5bb1caf9d07c393daef4bebe9", "alt": "Dodici parole con indici, disposte in due colonne di sei. Ogni parola è B, A, N, A, N, A, con gli indici 1, 2, 3 sulle lettere A in un certo ordine e gli indici 1, 2 sulle lettere N in un certo ordine. Nella colonna di sinistra N1 precede N2, mentre nella colonna di destra N2 precede N1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

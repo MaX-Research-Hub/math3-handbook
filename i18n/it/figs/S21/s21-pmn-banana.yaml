@@ -1,1 +1,3 @@
 all 12 give BANANA: tutte e 12 danno BANANA
+alt:
+  s21-pmn-banana: Dodici parole con indici, disposte in due colonne di sei. Ogni parola è B, A, N, A, N, A, con gli indici 1, 2, 3 sulle lettere A in un certo ordine e gli indici 1, 2 sulle lettere N in un certo ordine. Nella colonna di sinistra N1 precede N2, mentre nella colonna di destra N2 precede N1.

@@ -1,2 +1,10 @@
 younger child: figlio minore
 older child: figlio maggiore
+$\mathrm{BB}$: $\mathrm{MM}$
+$\mathrm{BG}$: $\mathrm{MF}$
+$\mathrm{GB}$: $\mathrm{FM}$
+$\mathrm{GG}$: $\mathrm{FF}$
+$\mathrm{B}$: $\mathrm{M}$
+$\mathrm{G}$: $\mathrm{F}$
+alt:
+  s21-cnd-opening: Una tabella due per due delle famiglie con due figli. Le righe indicano il figlio maggiore, maschio o femmina, e le colonne il figlio minore. La cella MM è barrata. Le celle MF e FM sono bianche, la cella FF è colorata.

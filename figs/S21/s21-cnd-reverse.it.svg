@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="186.85pt" height="130.8pt" viewBox="0 0 186.85 130.8">
 <!-- figure s21-cnd-reverse from figs/S21/s21-cnd-reverse.py, function reverse; fig:cnd-reverse -->
-<metadata id="m3-figure">{"name": "s21-cnd-reverse", "source": "figs/S21/s21-cnd-reverse.py", "function": "reverse", "labels": ["fig:cnd-reverse"], "sha256": "7d01982fecc56f6cff81742cf54cf74f8bac20c90a5467a59b320d94337c0974", "alt": "A large circle B and a small circle A on its right edge. Most of the small circle lies inside the large circle, and the overlap is shaded. The overlap is a large part of A but a small part of B."}</metadata>
+<metadata id="m3-figure">{"name": "s21-cnd-reverse", "source": "figs/S21/s21-cnd-reverse.py", "function": "reverse", "labels": ["fig:cnd-reverse"], "sha256": "7d01982fecc56f6cff81742cf54cf74f8bac20c90a5467a59b320d94337c0974", "alt": "Un cerchio grande B e un cerchio piccolo A sul suo bordo destro. La maggior parte del cerchio piccolo si trova dentro il cerchio grande, e la zona di sovrapposizione è colorata. La sovrapposizione è una gran parte di A, ma una piccola parte di B."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

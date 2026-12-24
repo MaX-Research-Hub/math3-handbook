@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="296.48pt" height="131.53pt" viewBox="0 0 296.48 131.53">
 <!-- figure s21-idp-square from figs/S21/s21-idp-square.py, function square; fig:idp-square -->
-<metadata id="m3-figure">{"name": "s21-idp-square", "source": "figs/S21/s21-idp-square.py", "function": "square", "labels": ["fig:idp-square"], "sha256": "3d5edad701304a2367b5da159dcc03e872584d4a986f2dae001d33982436cd86", "alt": "Two squares of side one. In the left square, two vertical strips A and B lie side by side and do not meet. In the right square, a vertical strip A of width P of A crosses a horizontal strip B of height P of B. The crossing is a small dark rectangle of area P of A times P of B."}</metadata>
+<metadata id="m3-figure">{"name": "s21-idp-square", "source": "figs/S21/s21-idp-square.py", "function": "square", "labels": ["fig:idp-square"], "sha256": "3d5edad701304a2367b5da159dcc03e872584d4a986f2dae001d33982436cd86", "alt": "Due quadrati di lato uno. Nel quadrato di sinistra, due strisce verticali A e B sono affiancate e non si incontrano. Nel quadrato di destra, una striscia verticale A di larghezza P di A incrocia una striscia orizzontale B di altezza P di B. L'intersezione è un piccolo rettangolo scuro di area P di A per P di B."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.97pt" height="207.7pt" viewBox="0 0 377.97 207.7">
 <!-- figure s21-mpr-opening from figs/S21/s21-mpr-opening.py, function opening; fig:mpr-opening -->
-<metadata id="m3-figure">{"name": "s21-mpr-opening", "source": "figs/S21/s21-mpr-opening.py", "function": "opening", "labels": ["fig:mpr-opening"], "sha256": "7a59b8e5bde2ef889ccf85233ff0f72d4754bd8a311aed0611f96ac14d387ace", "alt": "A tree that grows to the right. From the root, two branches lead to soup and salad. From each of them, three branches lead to fish, chicken and rice. From each of these six, two branches lead to fruit and cake. The twelve leaves are numbered 1 to 12, and each path is one meal."}</metadata>
+<metadata id="m3-figure">{"name": "s21-mpr-opening", "source": "figs/S21/s21-mpr-opening.py", "function": "opening", "labels": ["fig:mpr-opening"], "sha256": "7a59b8e5bde2ef889ccf85233ff0f72d4754bd8a311aed0611f96ac14d387ace", "alt": "Un albero che cresce verso destra. Dalla radice, due rami portano a zuppa e insalata. Da ciascuno di essi, tre rami conducono a pesce, pollo e riso. Da ciascuno di questi sei, due rami conducono a frutta e torta. Le dodici foglie sono numerate da 1 a 12, e ogni cammino corrisponde a un pasto."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

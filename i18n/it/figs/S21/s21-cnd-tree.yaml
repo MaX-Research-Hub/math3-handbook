@@ -1,2 +1,4 @@
 first: primo
 second: secondo
+alt:
+  s21-cnd-tree: Un diagramma ad albero che si sviluppa verso destra. Dal punto di partenza i rami conducono a rosso con probabilità cinque ottavi e a blu con probabilità tre ottavi. Da rosso i rami conducono a rosso con probabilità quattro settimi e a blu con probabilità tre settimi. Da blu i rami conducono a rosso con probabilità cinque settimi e a blu con probabilità due settimi. Le quattro foglie mostrano RR 20 su 56, RB 15 su 56, BR 15 su 56 e BB 6 su 56.

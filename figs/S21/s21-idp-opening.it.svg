@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="239.61pt" height="155.96pt" viewBox="0 0 239.61 155.96">
 <!-- figure s21-idp-opening from figs/S21/s21-idp-opening.py, function opening; fig:idp-opening -->
-<metadata id="m3-figure">{"name": "s21-idp-opening", "source": "figs/S21/s21-idp-opening.py", "function": "opening", "labels": ["fig:idp-opening"], "sha256": "1e0f6004564634095e3e33e0cab5d52c8dc82f9277a835e7a15e9cd49b7b79f6", "alt": "A graph against the number of rolls n, from 1 to 30. The upper dots, for one six with one die, rise fast and pass one half at n equal to 4. The lower dots, for a double six with two dice, rise slowly and pass the dashed line at one half only at n equal to 25. The dots for n equal to 4 and n equal to 24 are marked."}</metadata>
+<metadata id="m3-figure">{"name": "s21-idp-opening", "source": "figs/S21/s21-idp-opening.py", "function": "opening", "labels": ["fig:idp-opening"], "sha256": "1e0f6004564634095e3e33e0cab5d52c8dc82f9277a835e7a15e9cd49b7b79f6", "alt": "Un grafico in funzione del numero di lanci n, da 1 a 30. I punti superiori, per un sei con un solo dado, crescono rapidamente e superano un mezzo per n uguale a 4. I punti inferiori, per un doppio sei con due dadi, crescono lentamente e superano la linea tratteggiata a un mezzo solo per n uguale a 25. Sono segnati i punti per n uguale a 4 e per n uguale a 24."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

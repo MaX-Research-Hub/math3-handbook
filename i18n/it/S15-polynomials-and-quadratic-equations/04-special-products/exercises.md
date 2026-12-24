@@ -113,7 +113,7 @@ Quali numeri interi sono una differenza $m^2 - n^2$ di due quadrati di numeri in
 :::
 
 ::: exercise exr:sp-pascal {level=3}
-(a) Usa il triangolo di Pascal per sviluppare $(a + b)^4$ e $(a - b)^4$.
+(a) Usa il triangolo di Tartaglia per sviluppare $(a + b)^4$ e $(a - b)^4$.
 
 (b) Calcola a mente $11^4$. Perché le cifre di $11^2$, $11^3$ e $11^4$ danno le righe del triangolo?
 :::

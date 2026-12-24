@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.32pt" height="132.28pt" viewBox="0 0 377.32 132.28">
 <!-- figure s21-rvr-spread from figs/S21/s21-rvr-spread.py, function spread; fig:rvr-spread -->
-<metadata id="m3-figure">{"name": "s21-rvr-spread", "source": "figs/S21/s21-rvr-spread.py", "function": "spread", "labels": ["fig:rvr-spread"], "sha256": "adbc7d18d2a0c433fed064f43ce274da7208c9aa021bac4e889536fd283f20c7", "alt": "Three bar charts side by side, each with the wins from 0 to 20 on the horizontal axis and a dashed line at the mean 2. Game A: one bar of height 1 at 2, standard deviation 0. Game B: two bars of height one half at 0 and 4, standard deviation 2. Game C: a bar of height 0.9 at 0 and a bar of height 0.1 at 20, standard deviation 6."}</metadata>
+<metadata id="m3-figure">{"name": "s21-rvr-spread", "source": "figs/S21/s21-rvr-spread.py", "function": "spread", "labels": ["fig:rvr-spread"], "sha256": "adbc7d18d2a0c433fed064f43ce274da7208c9aa021bac4e889536fd283f20c7", "alt": "Tre istogrammi affiancati, ciascuno con le vincite da 0 a 20 sull'asse orizzontale e una linea tratteggiata in corrispondenza della media 2. Gioco A: una barra di altezza 1 in 2, deviazione standard 0. Gioco B: due barre di altezza un mezzo in 0 e 4, deviazione standard 2. Gioco C: una barra di altezza 0,9 in 0 e una barra di altezza 0,1 in 20, deviazione standard 6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

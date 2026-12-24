@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="192.41pt" height="135.84pt" viewBox="0 0 192.41 135.84">
 <!-- figure s21-idp-grid from figs/S21/s21-idp-grid.py, function grid; fig:idp-grid -->
-<metadata id="m3-figure">{"name": "s21-idp-grid", "source": "figs/S21/s21-idp-grid.py", "function": "grid", "labels": ["fig:idp-grid"], "sha256": "df8f26387d322881dfcb0c2116e8456c4870ff582dbdcc68d416465cf289015b", "alt": "A six by six table of the outcomes of a red die and a blue die. The right column, the red six, is shaded. Six circled cells run along the diagonal of sum 7, and five cells with small dots run along the diagonal of sum 8. The column meets the sum 7 diagonal in the top right cell and the sum 8 diagonal in the cell below it."}</metadata>
+<metadata id="m3-figure">{"name": "s21-idp-grid", "source": "figs/S21/s21-idp-grid.py", "function": "grid", "labels": ["fig:idp-grid"], "sha256": "df8f26387d322881dfcb0c2116e8456c4870ff582dbdcc68d416465cf289015b", "alt": "Una tabella sei per sei degli esiti di un dado rosso e un dado blu. La colonna di destra, con il 6 sul dado rosso, è colorata. Sei celle cerchiate seguono la diagonale della somma 7, e cinque celle con un punto seguono la diagonale della somma 8. La colonna incontra la diagonale della somma 7 nella cella in alto a destra e la diagonale della somma 8 nella cella subito sotto."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

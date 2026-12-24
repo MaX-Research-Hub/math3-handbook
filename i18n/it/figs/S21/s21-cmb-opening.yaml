@@ -1,2 +1,4 @@
 one committee: un comitato
 president, secretary, treasurer: presidente, segretario, tesoriere
+alt:
+  s21-cmb-opening: 'Sei elenchi in colonna a sinistra: ABC, ACB, BAC, BCA, CAB e CBA, sotto l''intestazione presidente, segretario, tesoriere. Una linea unisce ogni elenco a una casella a destra che contiene il comitato A, B, C.'

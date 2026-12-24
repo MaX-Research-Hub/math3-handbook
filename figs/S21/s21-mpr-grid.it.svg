@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="206.94pt" height="125.69pt" viewBox="0 0 206.94 125.69">
 <!-- figure s21-mpr-grid from figs/S21/s21-mpr-grid.py, function grid; fig:mpr-grid -->
-<metadata id="m3-figure">{"name": "s21-mpr-grid", "source": "figs/S21/s21-mpr-grid.py", "function": "grid", "labels": ["fig:mpr-grid"], "sha256": "9ec93160b0e0a58c15d6925870810e4df3e9df1e1005b5ce462cab0d5ca69649", "alt": "A rectangle of 12 dots in 4 rows and 3 columns. The rows are labelled with the shirts white, blue, green and red, and the columns with the trousers black, grey and brown. A brace on the right says 4 rows and a brace below says 3 columns."}</metadata>
+<metadata id="m3-figure">{"name": "s21-mpr-grid", "source": "figs/S21/s21-mpr-grid.py", "function": "grid", "labels": ["fig:mpr-grid"], "sha256": "9ec93160b0e0a58c15d6925870810e4df3e9df1e1005b5ce462cab0d5ca69649", "alt": "Un rettangolo di 12 punti disposto in 4 righe e 3 colonne. Accanto alle righe ci sono i colori delle camicie, bianco, blu, verde e rosso, e accanto alle colonne i colori dei pantaloni, nero, grigio e marrone. Una graffa a lato indica 4 righe e una graffa in basso indica 3 colonne."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

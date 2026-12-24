@@ -4,3 +4,5 @@ $10\ \text{negative}$: $10\ \text{negativi}$
 $9\,900\ \text{healthy}$: $9\,900\ \text{sani}$
 $495\ \text{positive}$: $495\ \text{positivi}$
 $9\,405\ \text{negative}$: $9\,405\ \text{negativi}$
+alt:
+  s21-bay-tree: Un albero che si sviluppa verso destra. Alla radice ci sono 10 000 persone. Un ramo, con la scritta 1 per cento, porta a 100 persone malate, mentre l'altro, con la scritta 99 per cento, porta a 9900 persone sane. Dalle 100 persone malate, un ramo con la scritta 90 per cento porta a 90 positivi e un ramo con la scritta 10 per cento porta a 10 negativi. Dalle 9900 persone sane, un ramo con la scritta 5 per cento porta a 495 positivi e un ramo con la scritta 95 per cento porta a 9405 negativi. Le due foglie positive sono evidenziate.

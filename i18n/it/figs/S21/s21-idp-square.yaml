@@ -1,2 +1,4 @@
 mutually exclusive: incompatibili
 independent: indipendenti
+alt:
+  s21-idp-square: Due quadrati di lato uno. Nel quadrato di sinistra, due strisce verticali A e B sono affiancate e non si incontrano. Nel quadrato di destra, una striscia verticale A di larghezza P di A incrocia una striscia orizzontale B di altezza P di B. L'intersezione è un piccolo rettangolo scuro di area P di A per P di B.

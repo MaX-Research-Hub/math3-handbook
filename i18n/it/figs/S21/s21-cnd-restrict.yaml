@@ -1,2 +1,4 @@
 red die: dado rosso
 blue die: dado blu
+alt:
+  s21-cnd-restrict: 'Una tabella sei per sei degli esiti di due dadi. Tutte le celle sono grigie tranne le cinque celle con somma 8, che si estendono dall''angolo in alto a destra fino all''angolo in basso a sinistra. Di queste cinque celle bianche, quella centrale, quattro e quattro, è colorata: è un doppio.'

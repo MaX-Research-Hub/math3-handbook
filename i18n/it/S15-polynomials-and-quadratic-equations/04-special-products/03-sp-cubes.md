@@ -46,11 +46,11 @@ La @fig:sp-cube mostra la prima formula per $a$ e $b$ positivi. Taglia il cubo d
 Come per i quadrati, $(a + b)^3$ non è $a^3 + b^3$. Con la prova $a = b = 1$ si ottengono $8$ e $2$. Nella @fig:sp-cube mancano i sei blocchi intermedi.
 :::
 
-## I coefficienti e il triangolo di Pascal
+## I coefficienti e il triangolo di Tartaglia
 
 I coefficienti di $(a + b)^2$ sono $1, 2, 1$, e quelli di $(a + b)^3$ sono $1, 3, 3, 1$. Se moltiplichiamo $(a + b)^3$ ancora una volta per $a + b$, ogni coefficiente di $(a + b)^4$ è la somma di due coefficienti vicini della riga precedente:
 $$ (a + b)^4 = a^4 + 4a^3b + 6a^2b^2 + 4ab^3 + b^4. $$
-Infatti, il termine $a^2b^2$ di $(a + b)^4$ deriva da $3a^2b \cdot b$ e da $3ab^2 \cdot a$, quindi il suo coefficiente è $3 + 3 = 6$. La @fig:sp-pascal mostra le righe. Questa tabella è chiamata triangolo di Pascal, dal nome di Blaise Pascal, che ne scrisse nel 1654. Era noto molto prima in Cina, in India e in Persia [@stillwell2010].
+Infatti, il termine $a^2b^2$ di $(a + b)^4$ deriva da $3a^2b \cdot b$ e da $3ab^2 \cdot a$, quindi il suo coefficiente è $3 + 3 = 6$. La @fig:sp-pascal mostra le righe. In Italia questa tabella si chiama triangolo di Tartaglia, in altri paesi *triangolo di Pascal*, dal nome di Blaise Pascal, che ne scrisse nel 1654. Era noto molto prima in Cina, in India e in Persia [@stillwell2010].
 
 ::: figure fig:sp-pascal {fig=s15-sp-pascal width=0.6}
 I coefficienti di $(a + b)^n$ per $n = 0, 1, \ldots, 5$. Ogni numero interno è la somma dei due numeri sopra di lui. La riga di $(a + b)^3$ è evidenziata.
@@ -97,5 +97,5 @@ Non scrivere $a^3 + b^3 = (a + b)^3$, e non scrivere $a^2 - ab + b^2 = (a - b)^2
 1. Sviluppa $(x + 3)^3$ e $(1 - 2x)^3$.
 2. Calcola $21^3$ con il cubo di un binomio.
 3. Scrivi $x^3 - 64$ e $8 + y^3$ come prodotti.
-4. Usa il triangolo di Pascal per sviluppare $(x + 1)^5$.
+4. Usa il triangolo di Tartaglia per sviluppare $(x + 1)^5$.
 :::

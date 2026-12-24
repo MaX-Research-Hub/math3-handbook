@@ -1,0 +1,2 @@
+alt:
+  s21-bdi-sequences: Cinque colonne di caselle, con le intestazioni da k = 0 a k = 4. La colonna 0 contiene FFFF. La colonna 1 contiene le quattro sequenze con una S, la colonna 2 le sei sequenze con due S, la colonna 3 le quattro sequenze con tre S e la colonna 4 contiene SSSS. Sotto le colonne sono riportati i conteggi 1, 4, 6, 4, 1 e le probabilità 625, 500, 150, 20 e 1 su 1296.

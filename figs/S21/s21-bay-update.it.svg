@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.55pt" height="135.71pt" viewBox="0 0 298.55 135.71">
 <!-- figure s21-bay-update from figs/S21/s21-bay-update.py, function update; fig:bay-update -->
-<metadata id="m3-figure">{"name": "s21-bay-update", "source": "figs/S21/s21-bay-update.py", "function": "update", "labels": ["fig:bay-update"], "sha256": "f87c212cb5d41e94fc93a6f919480f947b8d13bfe3cbf7f0397fe54d87ab62cf", "alt": "A bar chart with four bars, for 0, 1, 2 and 3 positive results. The heights are 0.01, 0.15, 0.77 and 0.98."}</metadata>
+<metadata id="m3-figure">{"name": "s21-bay-update", "source": "figs/S21/s21-bay-update.py", "function": "update", "labels": ["fig:bay-update"], "sha256": "f87c212cb5d41e94fc93a6f919480f947b8d13bfe3cbf7f0397fe54d87ab62cf", "alt": "Un grafico a barre con quattro barre, per 0, 1, 2 e 3 risultati positivi. Le altezze sono 0,01, 0,15, 0,77 e 0,98."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

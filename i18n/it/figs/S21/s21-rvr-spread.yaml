@@ -1,3 +1,5 @@
 game A, $\sigma = 0$: gioco A, $\sigma = 0$
 game B, $\sigma = 2$: gioco B, $\sigma = 2$
 game C, $\sigma = 6$: gioco C, $\sigma = 6$
+alt:
+  s21-rvr-spread: 'Tre istogrammi affiancati, ciascuno con le vincite da 0 a 20 sull''asse orizzontale e una linea tratteggiata in corrispondenza della media 2. Gioco A: una barra di altezza 1 in 2, deviazione standard 0. Gioco B: due barre di altezza un mezzo in 0 e 4, deviazione standard 2. Gioco C: una barra di altezza 0,9 in 0 e una barra di altezza 0,1 in 20, deviazione standard 6.'

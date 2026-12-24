@@ -1,2 +1,4 @@
 red die: dado rosso
 blue die: dado blu
+alt:
+  s21-eql-dice: 'Una tabella sei per sei degli esiti di un dado rosso e un dado blu. Cinque celle colorate vanno dall''angolo in alto a destra a quello in basso a sinistra: gli esiti con somma 8. Sei celle con un cerchio vanno dall''angolo in alto a sinistra a quello in basso a destra: i doppi. La cella quattro, quattro è sia colorata sia cerchiata.'

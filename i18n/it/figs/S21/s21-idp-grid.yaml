@@ -2,3 +2,5 @@ red die: dado rosso
 blue die: dado blu
 $\text{sum } 7$: $\text{somma } 7$
 $\text{sum } 8$: $\text{somma } 8$
+alt:
+  s21-idp-grid: Una tabella sei per sei degli esiti di un dado rosso e un dado blu. La colonna di destra, con il 6 sul dado rosso, è colorata. Sei celle cerchiate seguono la diagonale della somma 7, e cinque celle con un punto seguono la diagonale della somma 8. La colonna incontra la diagonale della somma 7 nella cella in alto a destra e la diagonale della somma 8 nella cella subito sotto.

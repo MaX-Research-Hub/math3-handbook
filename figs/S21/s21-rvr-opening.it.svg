@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="278.36pt" height="148.03pt" viewBox="0 0 278.36 148.03">
 <!-- figure s21-rvr-opening from figs/S21/s21-rvr-opening.py, function opening; fig:rvr-opening -->
-<metadata id="m3-figure">{"name": "s21-rvr-opening", "source": "figs/S21/s21-rvr-opening.py", "function": "opening", "labels": ["fig:rvr-opening"], "sha256": "d3053724e1cfd3bf8f18c061cf28ae6e43d5144cbc8b6e77db3ab04408ced3ef", "alt": "A bar chart with k from 0 to 6 pupils on the horizontal axis. The bars for 0 and 1 are both about 0.37 high, the bar for 2 about 0.18, the bar for 3 about 0.06, and the bars for 4, 5 and 6 are close to 0. A dashed vertical line at k = 1 marks the mean."}</metadata>
+<metadata id="m3-figure">{"name": "s21-rvr-opening", "source": "figs/S21/s21-rvr-opening.py", "function": "opening", "labels": ["fig:rvr-opening"], "sha256": "d3053724e1cfd3bf8f18c061cf28ae6e43d5144cbc8b6e77db3ab04408ced3ef", "alt": "Un istogramma con k da 0 a 6 sull'asse orizzontale. Le barre per 0 e 1 sono entrambe alte circa 0,37, la barra per 2 circa 0,18, quella per 3 circa 0,06, e le barre per 4, 5 e 6 sono vicine a 0. Una linea verticale tratteggiata in k = 1 indica la media."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

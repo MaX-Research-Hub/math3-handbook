@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="285.06pt" height="136.41pt" viewBox="0 0 285.06 136.41">
 <!-- figure s21-eql-sums from figs/S21/s21-eql-sums.py, function sums; fig:eql-sums -->
-<metadata id="m3-figure">{"name": "s21-eql-sums", "source": "figs/S21/s21-eql-sums.py", "function": "sums", "labels": ["fig:eql-sums"], "sha256": "5d7b84d85bc413b258a570dce76ae0cf6c4d5f954ccafdb99d5202e135cac950", "alt": "A bar chart of the sums of two dice from 2 to 12. The bars have heights 1, 2, 3, 4, 5, 6, 5, 4, 3, 2 and 1, so the bar for 7 is the tallest and the bars for 2 and 12 are the shortest."}</metadata>
+<metadata id="m3-figure">{"name": "s21-eql-sums", "source": "figs/S21/s21-eql-sums.py", "function": "sums", "labels": ["fig:eql-sums"], "sha256": "5d7b84d85bc413b258a570dce76ae0cf6c4d5f954ccafdb99d5202e135cac950", "alt": "Un istogramma delle somme di due dadi da 2 a 12. Le barre hanno altezze 1, 2, 3, 4, 5, 6, 5, 4, 3, 2 e 1, quindi la barra del 7 è la più alta e quelle del 2 e del 12 sono le più basse."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

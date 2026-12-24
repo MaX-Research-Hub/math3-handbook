@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="320.93pt" height="158.09pt" viewBox="0 0 320.93 158.09">
 <!-- figure s21-pmn-opening from figs/S21/s21-pmn-opening.py, function opening; fig:pmn-opening -->
-<metadata id="m3-figure">{"name": "s21-pmn-opening", "source": "figs/S21/s21-pmn-opening.py", "function": "opening", "labels": ["fig:pmn-opening"], "sha256": "179cfbf20e0eb5719e080ae9c5895f25ce8bdaa2b79e2559a46d8ed397baddb8", "alt": "A tree that grows to the right. From the root, three branches lead to A, B and C, the guest on the first chair. From each of them, two branches lead to the two guests who are left, and from each of these, one branch leads to the last guest. The six leaves are labelled ABC, ACB, BAC, BCA, CAB and CBA."}</metadata>
+<metadata id="m3-figure">{"name": "s21-pmn-opening", "source": "figs/S21/s21-pmn-opening.py", "function": "opening", "labels": ["fig:pmn-opening"], "sha256": "179cfbf20e0eb5719e080ae9c5895f25ce8bdaa2b79e2559a46d8ed397baddb8", "alt": "Un albero che cresce verso destra. Dalla radice, tre rami conducono ad A, B e C, l'ospite sulla prima sedia. Da ciascuno di essi, due rami conducono ai due ospiti rimasti, e da ciascuno di questi, un ramo conduce all'ultimo ospite. Le sei foglie sono ABC, ACB, BAC, BCA, CAB e CBA."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

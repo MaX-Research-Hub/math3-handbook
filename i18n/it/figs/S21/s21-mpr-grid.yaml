@@ -7,3 +7,5 @@ red: rosso
 black: nero
 grey: grigio
 brown: marrone
+alt:
+  s21-mpr-grid: Un rettangolo di 12 punti disposto in 4 righe e 3 colonne. Accanto alle righe ci sono i colori delle camicie, bianco, blu, verde e rosso, e accanto alle colonne i colori dei pantaloni, nero, grigio e marrone. Una graffa a lato indica 4 righe e una graffa in basso indica 3 colonne.

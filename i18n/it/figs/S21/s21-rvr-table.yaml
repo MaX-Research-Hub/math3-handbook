@@ -1,2 +1,4 @@
 $\text{deal}$: $\text{carte}$
 $\text{total}$: $\text{totale}$
+alt:
+  s21-rvr-table: 'Una tabella con sei righe, una per ogni distribuzione di tre carte: 123, 132, 213, 231, 312 e 321. Le colonne I1, I2 e I3 mostrano 1 quando quell''alunno riceve la propria carta. La colonna X dà le somme 3, 1, 1, 0, 0 e 1. Una riga finale riporta i totali di colonna 2, 2, 2 e 6.'

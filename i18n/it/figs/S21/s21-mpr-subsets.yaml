@@ -1,8 +1,10 @@
-YYY: YYY
-YYN: YYN
-YNY: YNY
-YNN: YNN
-NYY: NYY
-NYN: NYN
-NNY: NNY
+YYY: SSS
+YYN: SSN
+YNY: SNS
+YNN: SNN
+NYY: NSS
+NYN: NSN
+NNY: NNS
 NNN: NNN
+alt:
+  s21-mpr-subsets: 'Otto caselle in fila. Contengono i sottoinsiemi di h, o, m: tutti e tre, h e o, h e m, h da solo, o e m, o, m e l''insieme vuoto. Sotto le caselle ci sono le stringhe SSS, SSN, SNS, SNN, NSS, NSN, NNS e NNN.'

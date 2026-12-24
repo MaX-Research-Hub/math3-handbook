@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="164.96pt" height="142.64pt" viewBox="0 0 164.96 142.64">
 <!-- figure s21-cnd-restrict from figs/S21/s21-cnd-restrict.py, function restrict; fig:cnd-restrict -->
-<metadata id="m3-figure">{"name": "s21-cnd-restrict", "source": "figs/S21/s21-cnd-restrict.py", "function": "restrict", "labels": ["fig:cnd-restrict"], "sha256": "82c2c9e760b069ff20d10a750c38a855aa15079d22f3963a233d66026d4937a9", "alt": "A six by six table of the outcomes of two dice. All cells are grey except the five cells with sum 8, which run from the top right to the bottom left. Of these five white cells, the middle one, four and four, is shaded as a double."}</metadata>
+<metadata id="m3-figure">{"name": "s21-cnd-restrict", "source": "figs/S21/s21-cnd-restrict.py", "function": "restrict", "labels": ["fig:cnd-restrict"], "sha256": "82c2c9e760b069ff20d10a750c38a855aa15079d22f3963a233d66026d4937a9", "alt": "Una tabella sei per sei degli esiti di due dadi. Tutte le celle sono grigie tranne le cinque celle con somma 8, che si estendono dall'angolo in alto a destra fino all'angolo in basso a sinistra. Di queste cinque celle bianche, quella centrale, quattro e quattro, è colorata: è un doppio."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

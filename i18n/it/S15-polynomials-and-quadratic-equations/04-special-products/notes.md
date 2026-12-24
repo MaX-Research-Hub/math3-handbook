@@ -14,13 +14,13 @@ La figura di un quadrato diviso in un quadrato, due strisce e un quadratino è r
 
 Diofanto di Alessandria, intorno al 250, lavorava con i numeri invece che con le lunghezze. Usò l'identità dell'@ex:sp-brahmagupta per scrivere numeri come somma di due quadrati, e Brahmagupta in India diede una forma più generale nel 628 [@stillwell2010].
 
-Il triangolo della @fig:sp-pascal porta il nome di Blaise Pascal, che gli dedicò un breve libro nel 1654. Molto prima, era noto ad al-Karaji in Persia, a Jia Xian e Yang Hui in Cina, e agli autori indiani che si occupavano di conteggio [@stillwell2010]. Zhu Shijie lo stampò in Cina nel 1303, fino alla riga $n = 8$, come «la tavola dell'antico metodo» [@oconnor2003z].
+Il triangolo della @fig:sp-pascal in Italia porta il nome di Niccolò Tartaglia e in altri paesi quello di Blaise Pascal, che gli dedicò un breve libro nel 1654. Molto prima, era noto ad al-Karaji in Persia, a Jia Xian e Yang Hui in Cina, e agli autori indiani che si occupavano di conteggio [@stillwell2010]. Zhu Shijie lo stampò in Cina nel 1303, fino alla riga $n = 8$, come «la tavola dell'antico metodo» [@oconnor2003z].
 
 ## Dove porta
 
 Nel Capitolo 5 leggiamo le identità da destra a sinistra: $a^2 - b^2$ e $a^2 \pm 2ab + b^2$ diventano prodotti. Il Capitolo 7 completa un quadrato con il quadrato di un binomio, e così risolve ogni equazione di secondo grado. Il Capitolo 10 usa il fatto che un quadrato non è mai negativo, e la disuguaglianza $a^2 + b^2 \ge 2ab$, per trovare valori massimi e minimi.
 
-Il triangolo di Pascal porta al teorema binomiale, che sviluppa $(a + b)^n$ per ogni $n$. I suoi numeri contano anche le scelte: il numero $6$ nella riga $n = 4$ è il numero di modi per scegliere 2 oggetti tra 4. Nei libri successivi entrambi i fatti tornano nel conteggio e nella probabilità.
+Il triangolo di Tartaglia porta al teorema binomiale, che sviluppa $(a + b)^n$ per ogni $n$. I suoi numeri contano anche le scelte: il numero $6$ nella riga $n = 4$ è il numero di modi per scegliere 2 oggetti tra 4. Nei libri successivi entrambi i fatti tornano nel conteggio e nella probabilità.
 
 ## Altri libri
 

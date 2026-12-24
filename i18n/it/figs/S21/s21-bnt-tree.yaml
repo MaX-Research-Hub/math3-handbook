@@ -1,0 +1,2 @@
+alt:
+  s21-bnt-tree: 'Un albero che parte da un punto a sinistra e si divide tre volte, una per ogni parentesi. A ogni divisione il ramo superiore porta la lettera a e quello inferiore la lettera b. Agli otto estremi a destra ci sono le stringhe aaa, aab, aba, abb, baa, bab, bba e bbb, e accanto a ogni stringa c''è il suo prodotto: a al cubo; a al quadrato per b, tre volte; a per b al quadrato, tre volte; e b al cubo.'

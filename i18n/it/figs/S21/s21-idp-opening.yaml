@@ -1,2 +1,4 @@
 one six, one die: un sei, un dado
 double six, two dice: doppio sei, due dadi
+alt:
+  s21-idp-opening: Un grafico in funzione del numero di lanci n, da 1 a 30. I punti superiori, per un sei con un solo dado, crescono rapidamente e superano un mezzo per n uguale a 4. I punti inferiori, per un doppio sei con due dadi, crescono lentamente e superano la linea tratteggiata a un mezzo solo per n uguale a 25. Sono segnati i punti per n uguale a 4 e per n uguale a 24.

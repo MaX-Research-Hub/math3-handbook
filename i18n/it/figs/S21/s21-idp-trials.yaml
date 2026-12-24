@@ -1,3 +1,12 @@
 shot 1: tiro 1
 shot 2: tiro 2
 shot 3: tiro 3
+$\mathrm{GGM}\colon\ p^2q$: $\mathrm{GGF}\colon\ p^2q$
+$\mathrm{GMG}\colon\ p^2q$: $\mathrm{GFG}\colon\ p^2q$
+$\mathrm{GMM}\colon\ pq^2$: $\mathrm{GFF}\colon\ pq^2$
+$\mathrm{MGG}\colon\ p^2q$: $\mathrm{FGG}\colon\ p^2q$
+$\mathrm{MGM}\colon\ pq^2$: $\mathrm{FGF}\colon\ pq^2$
+$\mathrm{MMG}\colon\ pq^2$: $\mathrm{FFG}\colon\ pq^2$
+$\mathrm{MMM}\colon\ q^3$: $\mathrm{FFF}\colon\ q^3$
+alt:
+  s21-idp-trials: Un albero che si sviluppa verso destra su tre livelli. Ogni nodo si divide in G con probabilità p, verso l'alto, e in F con probabilità q, verso il basso. Le otto foglie mostrano i cammini da GGG a FFF con le loro probabilità, come p al cubo e p q al quadrato. Le tre foglie GFF, FGF e FFG sono evidenziate.

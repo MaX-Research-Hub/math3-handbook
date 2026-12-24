@@ -1,2 +1,4 @@
 $P(A \mid B)$ small: $P(A \mid B)$ piccola
 $P(B \mid A)$ large: $P(B \mid A)$ grande
+alt:
+  s21-cnd-reverse: Un cerchio grande B e un cerchio piccolo A sul suo bordo destro. La maggior parte del cerchio piccolo si trova dentro il cerchio grande, e la zona di sovrapposizione è colorata. La sovrapposizione è una gran parte di A, ma una piccola parte di B.

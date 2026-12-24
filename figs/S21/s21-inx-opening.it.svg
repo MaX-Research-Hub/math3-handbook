@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="308.96pt" height="90.73pt" viewBox="0 0 308.96 90.73">
 <!-- figure s21-inx-opening from figs/S21/s21-inx-opening.py, function opening; fig:inx-opening -->
-<metadata id="m3-figure">{"name": "s21-inx-opening", "source": "figs/S21/s21-inx-opening.py", "function": "opening", "labels": ["fig:inx-opening"], "sha256": "acdc90a34dae7ec08bb7a3a6b7537614d516fb777853d4430ee5da91d6c40c33", "alt": "Five friends, Ana, Ben, Chi, Dan and Eva, in a row. Below them five cards with the same names in the same order. Arrows go from Ana to the card Ben, from Ben to Ana, from Chi to Dan, from Dan to Eva and from Eva to Chi. No arrow goes to the card with the same name."}</metadata>
+<metadata id="m3-figure">{"name": "s21-inx-opening", "source": "figs/S21/s21-inx-opening.py", "function": "opening", "labels": ["fig:inx-opening"], "sha256": "acdc90a34dae7ec08bb7a3a6b7537614d516fb777853d4430ee5da91d6c40c33", "alt": "Cinque amici, Ana, Ben, Chi, Dan ed Eva, in fila. Sotto di loro cinque cartellini con gli stessi nomi nello stesso ordine. Le frecce vanno da Ana al cartellino di Ben, da Ben a Ana, da Chi a Dan, da Dan a Eva e da Eva a Chi. Nessuna freccia va al cartellino con lo stesso nome."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

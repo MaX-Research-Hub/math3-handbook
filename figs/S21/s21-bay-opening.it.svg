@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="324.03pt" height="85.48pt" viewBox="0 0 324.03 85.48">
 <!-- figure s21-bay-opening from figs/S21/s21-bay-opening.py, function opening; fig:bay-opening -->
-<metadata id="m3-figure">{"name": "s21-bay-opening", "source": "figs/S21/s21-bay-opening.py", "function": "opening", "labels": ["fig:bay-opening"], "sha256": "9ffcbb8b38627b8d5c329755e634d39602d9d6dd38579bb05820cbcd397effd5", "alt": "A grid of 585 small squares in 13 rows of 45. The top 2 rows, 90 squares, are dark and stand for the ill people with a positive result. The other 11 rows, 495 squares, are light and stand for the healthy people with a positive result."}</metadata>
+<metadata id="m3-figure">{"name": "s21-bay-opening", "source": "figs/S21/s21-bay-opening.py", "function": "opening", "labels": ["fig:bay-opening"], "sha256": "9ffcbb8b38627b8d5c329755e634d39602d9d6dd38579bb05820cbcd397effd5", "alt": "Una griglia di 585 quadratini disposti in 13 righe di 45. Le 2 righe superiori, 90 quadratini, sono scure e rappresentano le persone malate con esito positivo. Le altre 11 righe, 495 quadratini, sono chiare e rappresentano le persone sane con esito positivo."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

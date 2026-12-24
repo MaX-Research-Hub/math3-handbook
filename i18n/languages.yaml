@@ -74,3 +74,18 @@ languages:
       sans: pending
       mono: pending
     reviewer: ""
+
+  - tag: it
+    full_tag: it-Latn
+    folder: i18n/it
+    url: /it/
+    name: Italiano
+    script: Latin
+    order: 5
+    state: active
+    terminology: Italian textbooks of the upper secondary school (liceo) and of the university
+    fonts:
+      text: Libertinus Serif
+      sans: pending
+      mono: pending
+    reviewer: ""

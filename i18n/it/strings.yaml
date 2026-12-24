@@ -1,0 +1,151 @@
+# Le parole fisse del PDF, dell'EPUB e del sito in italiano. Le chiavi sono quelle di mhb/i18n/en/strings.yaml.
+
+kind.definition: Definizione
+kind.theorem: Teorema
+kind.proposition: Proposizione
+kind.lemma: Lemma
+kind.corollary: Corollario
+kind.example: Esempio
+kind.remark: Osservazione
+kind.algorithm: Algoritmo
+kind.exercise: Esercizio
+kind.figure: Figura
+kind.equation: Equazione
+kind.section: Sezione
+kind.chapter: Capitolo
+kind.appendix: Appendice
+kind.pitfall: Attenzione
+kind.check: Verifica se hai capito
+kind.answer: Risposta
+kind.proof: Dimostrazione
+kind.informal: In parole semplici
+kind.solution: Soluzione
+kind.hint: Suggerimento
+kind.lean: In Lean
+kind.lean_partial: In Lean (in parte)
+
+note.parents: Per i genitori
+note.teachers: Per i docenti
+note.history: Lo sapevi?
+
+ref.other_volume: "{ref} di {volume}"
+ref.equation: ({number})
+ref.number: "{word} {number}"
+ref.unnumbered: "{word} nella Sezione {section}"
+ref.open: "{word} ({name})"
+
+cite.two: "{first} e {second}"
+cite.many: "{first} et al."
+cite.ordinal: "{number}{suffix, select, other {ª}}"
+cite.edition: "{ordinal} edizione."
+cite.thesis: "Tesi di dottorato, {school}."
+
+stmt.head: "{word} {number}"
+exercise.lean: Lean
+exercise.compute: Calcola
+exercise.stars: "{level, plural, one {★} =2 {★★} =3 {★★★} other {★★★★}}"
+answers.title: Risposte
+answers.of: Sezione {number}
+solution.of: "{what} dell'Esercizio {number}"
+lean.name: "Nome in Lean: {name}"
+lean.complete: La dimostrazione in Lean è completa.
+lean.open: La dimostrazione in Lean non è ancora completa.
+lean.missing: L'enunciato di {label} si trova in math3-lean, ma questa copia di book.json non lo contiene ancora.
+lean.more: "... (enunciato completo: math3-lean, [{path}, riga {line}]({url}))"
+lean.partial: "L'enunciato in Lean copre solo una parte del testo: {why}"
+lean.partial_link: "L'enunciato in Lean copre solo una parte del testo. Il commento dell'enunciato in math3-lean, [{path}, riga {line}]({url}), dice quale."
+
+chapter.title: Capitolo {number}
+appendix.title: "Appendice {letter}: {title}"
+works_cited: Opere citate
+concept.home: "{volume} §{section}"
+
+solutions.title: Soluzioni
+solutions.intro: Questa appendice raccoglie le soluzioni e i suggerimenti degli esercizi, capitolo per capitolo. Il titolo di ciascuno rimanda al suo esercizio.
+notation.title: Notazione
+notation.intro: Questa appendice elenca i simboli del volume con il loro significato e la sezione in cui ciascuno compare per la prima volta.
+notation.symbol: Simbolo
+notation.meaning: Significato
+notation.section: Sezione
+notation.chapter: Capitolo
+notation.latin: Lettere latine
+notation.greek: Lettere greche
+notation.other: Altri simboli
+index.title: Indice analitico
+index.intro: Ogni termine rimanda alle pagine in cui compare. Una pagina in grassetto è il luogo in cui il termine viene definito.
+index.intro_epub: Ogni termine rimanda alle sezioni in cui compare. Una sezione in grassetto è il luogo in cui il termine viene definito.
+index.symbols: Simboli
+index.see: vedi
+index.see_also: vedi anche
+
+book.contents: Indice
+book.cover: Copertina
+book.series: Math 3.0
+book.volume: Volume {code}
+book.edition: Versione {version}
+book.draft: Bozza
+book.copyright: "Copyright © {year} {author}. Questo libro è distribuito con la licenza {license}. Nei termini di questa licenza puoi copiarlo, modificarlo e condividerlo con i tuoi amici, il tuo gruppo di studio e la tua classe."
+book.line: "{series}, {volume}: {title}. {edition}."
+book.built: Prodotto il {date} dai sorgenti della versione {version}.
+book.prerequisites: "Prima di questo volume: {list}."
+book.no_prerequisites: Questo volume non ha prerequisiti.
+figure.missing: figura non disegnata
+book.about: Informazioni su questo libro
+
+i18n.untranslated_mark: Non tradotto
+i18n.untranslated: Questa parte non è ancora tradotta, quindi è in inglese.
+i18n.unreviewed: Questa traduzione è una bozza. Nessun revisore l'ha ancora letta.
+i18n.incomplete: "Questa è una bozza: {missing} file su {total} non sono ancora tradotti, e sono in inglese."
+i18n.behind: "{count, plural, one {# file traduce} other {# file traducono}} una versione precedente del testo inglese."
+
+site.home: Home
+site.read: Leggi
+site.read_title: Leggi Math 3.0
+site.read_intro: I volumi che hanno capitoli già scritti. Ogni capitolo è sul web come nel PDF, con le soluzioni e gli enunciati in Lean che si aprono sul posto.
+site.contents: Indice
+site.in_chapter: In questo capitolo
+site.on_page: In questa pagina
+site.of_chapter: "{part} del Capitolo {num}"
+site.previous: Precedente
+site.next: Successiva
+site.pager: Pagina precedente e successiva
+site.source: Sorgente
+site.page_source: Il sorgente di questa pagina
+site.pdf: PDF
+site.epub: EPUB
+site.built: "Prodotto da math3-handbook {commit} il {date}."
+site.built_from: "Prodotto da {repo}."
+site.translated: "{done} file su {total} di questo volume sono tradotti. Il resto è in inglese."
+site.skip: Vai al contenuto
+site.dark: Scuro
+site.home_label: Math 3.0, home
+site.breadcrumbs: Percorso
+site.languages: Lingue
+site.byline: "Di {author}."
+site.licence: "Testo e figure: CC BY-NC-SA 4.0."
+site.start: Comincia a leggere
+site.status_complete: "Completo, {total} capitoli"
+site.status_draft: "{done} capitoli su {total} scritti"
+site.status_translated: "{done} capitoli su {total} tradotti"
+site.files: Scarica
+site.files_draft: "Scarica una bozza con i capitoli scritti finora:"
+site.no_files: Il PDF e l'EPUB arrivano con la prossima versione.
+site.read_in_english: Leggi in inglese
+site.shelf_level: "{shelf}, {level}"
+level.elementary: Scuola primaria
+level.middle: Scuola secondaria di primo grado
+level.high: Scuola secondaria di secondo grado
+level.undergraduate: Laurea
+level.graduate: Laurea magistrale e dottorato
+level.research: Ricerca
+shelf.S: Scuola
+shelf.F: Fondamenti
+shelf.A: Algebra
+shelf.N: Analisi
+shelf.G: Geometria e topologia
+shelf.T: Teoria dei numeri
+shelf.D: Matematica discreta
+shelf.P: Probabilità e statistica
+shelf.C: Calcolo e applicazioni
+shelf.X: Frontiere
+site.font: libertinus-serif-regular

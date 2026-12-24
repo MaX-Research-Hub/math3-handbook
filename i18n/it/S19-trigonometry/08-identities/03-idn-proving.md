@@ -60,7 +60,7 @@ Dimostra che
 $$ \frac{1 - \cos x}{\sin x} = \frac{\sin x}{1 + \cos x} $$
 per ogni $x$ con $\sin x \ne 0$.
 
-Prima il dominio. Il membro di sinistra richiede $\sin x \ne 0$. Il membro destro richiede $\cos x \ne -1$. Se $\sin x \ne 0$, allora $\cos^2 x = 1 - \sin^2 x < 1$, quindi $\cos x \ne -1$. Quindi entrambi i membri sono definiti esattamente quando $\sin x \ne 0$. Per tali $x$, moltiplica il membro di sinistra per $\frac{1 + \cos x}{1 + \cos x}$, che vale 1:
+Prima il dominio. Il membro di sinistra richiede $\sin x \ne 0$. Il membro di destra richiede $\cos x \ne -1$. Se $\sin x \ne 0$, allora $\cos^2 x = 1 - \sin^2 x < 1$, quindi $\cos x \ne -1$. Quindi entrambi i membri sono definiti esattamente quando $\sin x \ne 0$. Per tali $x$, moltiplica il membro di sinistra per $\frac{1 + \cos x}{1 + \cos x}$, che vale 1:
 $$ \frac{1 - \cos x}{\sin x} = \frac{(1 - \cos x)(1 + \cos x)}{\sin x\,(1 + \cos x)} = \frac{\sin^2 x}{\sin x\,(1 + \cos x)} = \frac{\sin x}{1 + \cos x} . $$
 Il passaggio intermedio usa la terza forma dell'identità fondamentale. L'ultimo passaggio divide per $\sin x \ne 0$.
 :::

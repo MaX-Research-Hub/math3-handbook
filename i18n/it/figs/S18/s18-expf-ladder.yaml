@@ -1,0 +1,2 @@
+alt:
+  s18-expf-ladder: 'Coppie di barre per n da 1 a 8: una barra chiara di altezza n al quadrato e una barra scura di altezza 2 elevato a n, con i valori scritti sopra. Le coppie sono uguali per n = 2 (4 e 4) e per n = 4 (16 e 16); per n = 3 la barra chiara è più alta (9 contro 8). Da n = 5 in poi la barra scura è più alta, e per n = 8 raggiunge 256 contro 64.'

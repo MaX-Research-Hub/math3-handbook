@@ -1,2 +1,4 @@
 power $2^x$: potenza $2^x$
 exponent $x$: esponente $x$
+alt:
+  s18-logd-scales: Due scale orizzontali, una sopra l'altra. La scala superiore è etichettata 2 alla x e porta i numeri un quarto, un mezzo, 1, 2, 4, 8 e 16 a distanze uguali. La scala inferiore è etichettata x e porta -2, -1, 0, 1, 2, 3 e 4 esattamente sotto. Alcune frecce puntano verso il basso da 8 a 3 e da un quarto a -2. Il numero 10 si trova sulla scala superiore tra 8 e 16, sopra 3,32 sulla scala inferiore.

@@ -1,2 +1,4 @@
 (a)~far out, slowly up: (a)~lontano, sale piano
 (b)~near the y-axis, steeply down: (b)~vicino all'asse y, scende ripida
+alt:
+  s18-logd-slow: 'A sinistra: la curva y = log base 2 di x per x compreso approssimativamente tra 0 e 1100. Cresce rapidamente vicino all''asse y e poi molto lentamente, raggiungendo l''altezza 10 solo per x = 1024, dove è segnato un punto. A destra: la stessa curva per x compreso tra 0 e 1, che scende da (1, 0) passando per (1/2, -1), (1/4, -2), (1/8, -3) e (1/16, -4), e scende indefinitamente lungo l''asse y.'

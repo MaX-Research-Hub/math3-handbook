@@ -1,2 +1,4 @@
 (a)~three exponential functions: (a)~tre funzioni esponenziali
 (b)~near $(0, 1)$: (b)~vicino a $(0, 1)$
+alt:
+  s18-enum-graphs: 'A sinistra: le curve y = 2 alla x, e alla x e 3 alla x per x da -2 a 2. Tutte e tre passano per (0, 1); per x positivo la curva di e sta tra le altre due, e per x negativo l''ordine si inverte. A destra: un ingrandimento vicino a (0, 1), dove ogni curva si sovrappone quasi a una retta tratteggiata, con pendenze di circa 0,69, 1 e 1,10.'

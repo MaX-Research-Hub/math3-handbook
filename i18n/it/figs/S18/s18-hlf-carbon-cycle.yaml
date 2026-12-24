@@ -4,3 +4,5 @@ animal eats the plant: un animale la mangia
 'after death: no intake': 'morte: non entra più'
 carbon-14 decays, half-life 5730 years: 'C-14 decade: si dimezza in 5730 anni'
 rays from space: raggi dallo spazio
+alt:
+  s18-hlf-carbon-cycle: 'Uno schema a riquadri. Raggi ondulati dallo spazio arrivano a un riquadro: nell''aria si forma il carbonio-14. Una freccia scende a un riquadro: la pianta assorbe il carbonio. Una freccia a destra porta a un riquadro: l''animale mangia la pianta. Una freccia a destra porta a un riquadro: dopo la morte, nessun apporto. Una freccia sale a un riquadro: il carbonio-14 decade, tempo di dimezzamento 5730 anni.'

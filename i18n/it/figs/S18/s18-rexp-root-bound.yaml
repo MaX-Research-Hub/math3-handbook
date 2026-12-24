@@ -1,0 +1,2 @@
+alt:
+  s18-rexp-root-bound: Per n da 1 a 10, un punto pieno all'altezza di 2 elevato a (1 su n meno 1) e un anello all'altezza di 1 su n. Per n = 1 entrambi valgono 1. Per n più grandi entrambi tendono a 0, e ogni punto sta sul proprio anello o più in basso.

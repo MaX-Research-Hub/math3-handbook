@@ -1,2 +1,4 @@
 domain $x > 1$: dominio $x > 1$
 solutions: soluzioni
+alt:
+  s18-xeq-log-line: 'Una retta dei numeri da -1 a 11 con tre file sopra. Fila superiore: il dominio, un semiretta da un punto vuoto a 1 verso destra. Fila centrale: la condizione, un semiretta da un punto vuoto a 9 verso sinistra. Fila inferiore, sulla retta: l''insieme delle soluzioni, il segmento tra i punti vuoti a 1 e 9.'

@@ -1,2 +1,4 @@
 (a)~doubling at each step: (a)~raddoppio a ogni passo
 '(b)~the mirror image: $y = \log_2 x$': '(b)~la curva simmetrica: $y = \log_2 x$'
+alt:
+  s18-front-curves: 'A sinistra: la curva crescente y = 2 alla x che passa per i punti (0, 1), (1, 2), (2, 4) e (3, 8), con un passo di 1 verso destra e un incremento che raddoppia l''altezza in ogni punto. A destra: la stessa curva, la retta tratteggiata y = x e la curva y = logaritmo in base 2 di x, la sua simmetrica rispetto alla retta; è segnalato il punto (10, 3,32) sulla curva logaritmica.'

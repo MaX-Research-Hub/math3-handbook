@@ -2,3 +2,5 @@ write one base, compare exponents: stessa base, uguaglia gli esponenti
 divide by $a$, take $\log_b$: dividi per $a$, applica $\log_b$
 put $u = 2^x$, keep $u > 0$: poni $u = 2^x$, tieni $u > 0$
 domain first, check the roots: prima il dominio, poi le radici
+alt:
+  s18-xeq-methods: 'Quattro righe, ognuna con un''equazione a sinistra, una freccia e un metodo a destra. Quattro alla x più uno uguale a otto alla x: scrivi una sola base e confronta gli esponenti. Tre volte due alla x uguale a cinquanta: dividi per tre e prendi il logaritmo in base due. Quattro alla x meno sei volte due alla x più otto uguale a zero: poni u uguale a due alla x e mantieni u positivo. Logaritmo in base due di x più logaritmo in base due di x meno due uguale a tre: trova prima il dominio e controlla le soluzioni.'

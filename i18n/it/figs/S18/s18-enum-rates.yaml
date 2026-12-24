@@ -1,2 +1,4 @@
 $\text{growth}$: $\text{crescita}$
 $\text{cont.}$: $\text{cont.}$
+alt:
+  s18-enum-rates: 'Sei barre per la crescita in un anno: 5 % quando l''interesse è pagato una volta, 5,0625 % due volte, 5,095 % quattro volte, 5,116 % mensilmente, 5,127 % giornalmente e 5,127 % in modo continuo. L''asse verticale parte da 5 %. Una linea tratteggiata a 5,127 % indica il valore massimo.'

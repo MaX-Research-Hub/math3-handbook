@@ -1,2 +1,4 @@
 (a)~the first two bounds: (a)~i primi due limiti
 '(b)~a zoom: two better bounds': '(b)~ingrandimento: due limiti migliori'
+alt:
+  s18-logd-squeeze: 'Due rette numeriche. A sinistra, da 1,45 a 1,65: segni a 3/2 = 1,5, a log base 2 di 3 = 1,585 e a 8/5 = 1,6. A destra, un ingrandimento da 1,582 a 1,587: segni a 19/12 = 1,5833, a log base 2 di 3 = 1,58496 e a 65/41 = 1,58537.'

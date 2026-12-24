@@ -1,0 +1,2 @@
+alt:
+  s18-rtx-points: Ventuno punti (x, 2 alla x) per x da -2 a 3 con passi di un quarto. Salgono da 0,25 a 8 lungo una curva liscia. I punti a valori interi di x sono più grandi. Una linea verticale tratteggiata in x uguale alla radice quadrata di 2 passa tra due punti.

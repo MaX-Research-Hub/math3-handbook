@@ -1,2 +1,4 @@
 $\text{month}$: $\text{mese}$
 $\text{coins}$: $\text{monete}$
+alt:
+  s18-dbl-race: Due insiemi di punti per i mesi da 1 a 12. Il piano A si trova su una retta che sale fino a 1200. Il piano B resta vicino a zero per molti mesi, poi si incurva verso l'alto bruscamente e supera il piano A tra i mesi 11 e 12, raggiungendo 2048.

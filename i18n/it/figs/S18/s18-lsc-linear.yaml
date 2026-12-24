@@ -8,3 +8,5 @@ person: persona
 Eiffel Tower: Torre Eiffel
 Everest: Everest
 (b)~a logarithmic scale: (b)~una scala logaritmica
+alt:
+  s18-lsc-linear: 'Due scale. Sulla superiore, scala lineare da 0 a 13 milioni di metri, cinque punti si affollano vicino allo 0 e solo la Terra si trova a 12,7 milioni di metri. Sulla inferiore, scala logaritmica da 10 alla meno 6 a 10 alla 8 metri, i sei punti sono ben distanziati: batterio, formica, persona, Torre Eiffel, Everest e Terra.'

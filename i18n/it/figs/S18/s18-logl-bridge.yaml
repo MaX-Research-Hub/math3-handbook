@@ -1,2 +1,4 @@
 'multiply: $8 \cdot 32 = 256$': 'moltiplica: $8 \cdot 32 = 256$'
 'add: $3 + 5 = 8$': 'somma: $3 + 5 = 8$'
+alt:
+  s18-logl-bridge: Sotto, una retta dei numeri da 0 a 9 con gli esponenti 3, 5 e 8 contrassegnati; la scritta 3 + 5 = 8. Sopra, una retta con i numeri 8, 32 e 256 nelle stesse posizioni; la scritta 8 per 32 = 256. In ogni posizione una freccia sale, etichettata 2 alla x, e una freccia scende, etichettata logaritmo in base 2.

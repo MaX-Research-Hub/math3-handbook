@@ -1,3 +1,5 @@
 (a)~move right by 1: (a)~sposta a destra di 1
 (b)~mirror in the $x$-axis: (b)~simmetria rispetto all'asse $x$
 (c)~move up by 3: (c)~sposta in alto di 3
+alt:
+  s18-expf-sketch: 'Tre grafici in fila. Primo: la curva y = 2 alla x e la stessa curva traslata di un''unità a destra. Secondo: quella curva ribaltata rispetto all''asse x, quindi sta sotto l''asse e decresce verso destra. Terzo: la curva ribaltata, traslata di 3 verso l''alto; si avvicina alla retta tratteggiata y = 3 a sinistra, taglia l''asse y in 5/2 e l''asse x vicino a 2,585, e decresce rapidamente a destra.'

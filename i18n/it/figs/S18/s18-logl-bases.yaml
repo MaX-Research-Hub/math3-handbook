@@ -1,0 +1,2 @@
+alt:
+  s18-logl-bases: Quattro curve passanti per (1, 0), con x da 0 a 8. Il logaritmo in base 2 di x cresce più rapidamente di tutti, poi ln x, poi log x, che è la più piatta. Il logaritmo in base un mezzo di x decresce, ed è il simmetrico del logaritmo in base 2 di x rispetto all'asse x.

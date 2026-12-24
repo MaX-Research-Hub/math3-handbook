@@ -1,1 +1,3 @@
 digits of $2^n$: cifre di $2^n$
+alt:
+  s18-logl-digits: Quaranta punti che salgono una scala da 1 cifra a n = 1 a 13 cifre a n = 40. Ogni gradino è lungo 3 o 4 punti. I punti sono compresi tra due linee tratteggiate parallele, y = n log 2 e y = n log 2 + 1.

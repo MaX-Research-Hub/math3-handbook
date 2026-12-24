@@ -24,7 +24,7 @@ Dopo questo capitolo saprai:
 2. dimostrare che due rette sono parallele a partire da angoli alterni uguali, angoli corrispondenti uguali o angoli coniugati interni con somma $180^\circ$;
 3. enunciare l'Assioma 6 e usarlo per dimostrare che due rette parallele formano angoli alterni uguali;
 4. dimostrare che gli angoli di un triangolo hanno somma $180^\circ$, e che un angolo esterno è la somma dei due angoli interni non adiacenti;
-5. calcolare la somma degli angoli di un poligono convesso e l'misura di ciascun angolo di un poligono regolare;
+5. calcolare la somma degli angoli di un poligono convesso e l'ampiezza di ciascun angolo di un poligono regolare;
 6. dimostrare che due triangoli sono congruenti per AAL, e spiegare perché LLA non è un criterio;
 7. distinguere quali teoremi del capitolo richiedono l'Assioma 6 e quali no.
 

@@ -3,3 +3,5 @@ square: quadrato
 sixth root: radice sesta
 $\text{exponent } \tfrac{1}{3}$: $\text{esponente } \tfrac{1}{3}$
 $\text{exponent } \tfrac{2}{6}$: $\text{esponente } \tfrac{2}{6}$
+alt:
+  s18-rtx-negative-base: Due percorsi partono da -8. Il percorso superiore passa per una macchina della radice cubica e termina in -2. Il percorso inferiore passa per una macchina che eleva al quadrato arrivando a 64 e poi per una macchina della radice sesta, e termina in 2.

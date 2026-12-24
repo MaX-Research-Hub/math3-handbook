@@ -1,0 +1,2 @@
+alt:
+  s18-enum-nested: Sette intervalli orizzontali impilati dall'alto verso il basso per n = 1, 2, 3, 5, 10, 30 e 100. Il più alto va da 2 a 4, il successivo da 2,25 a 3,375, e ciascuno è più corto e contenuto in quello sopra. Una linea verticale tratteggiata in 2,718 le attraversa tutte.

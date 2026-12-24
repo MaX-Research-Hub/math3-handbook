@@ -4,3 +4,5 @@ divide by $a$: dividi per $a$
 take $\log_b$: applica $\log_b$
 compute: calcola
 solve: risolvi
+alt:
+  s18-xeq-undo: 'Due file di tre riquadri. Nella fila superiore, da sinistra a destra: x, poi b elevato a x, poi a per b elevato a x; le frecce indicano: eleva b alla potenza x, moltiplica per a. Nella fila inferiore, da destra a sinistra: y, poi y diviso a, poi logaritmo in base b di y diviso a; le frecce indicano: dividi per a, prendi il logaritmo in base b.'

@@ -1,1 +1,3 @@
 $\text{false root}$: $\text{radice estranea}$
+alt:
+  s18-xeq-domains: Due curve che scendono ripidamente verso le rette tratteggiate x = 0 e x = 2. Il ramo sinistro, disegnato tratteggiato, esiste per x minore di 0 e sale verso sinistra. Il ramo destro, disegnato continuo, esiste per x maggiore di 2 e sale verso destra. La retta y = 3 incontra il ramo destro in x = 4, una soluzione, e il ramo sinistro in x = -2, un punto vuoto contrassegnato come soluzione estranea.

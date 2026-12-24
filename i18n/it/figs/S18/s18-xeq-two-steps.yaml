@@ -1,2 +1,4 @@
 '(a)~step 1: solve for $u$': '(a)~passo 1: trova $u$'
 '(b)~step 2: solve $2^x = u$': '(b)~passo 2: risolvi $2^x = u$'
+alt:
+  s18-xeq-two-steps: 'Due grafici. A sinistra: una parabola in u con concavità verso l''alto, con punto più basso (3, -1), che interseca l''asse u in 2 e 4. A destra: la curva crescente u = 2 alla x e due rette orizzontali tratteggiate in u = 2 e u = 4; la curva le interseca in x = 1 e x = 2.'

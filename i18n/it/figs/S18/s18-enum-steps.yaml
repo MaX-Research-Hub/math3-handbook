@@ -1,1 +1,3 @@
 $\text{amount}$: $\text{quantità}$
+alt:
+  s18-enum-steps: Quattro grafici a gradini relativi a un anno, tutti che partono da 1. Con un solo pagamento l'importo resta a 1 e salta a 2 alla fine. Con 2, 4 e 12 pagamenti i gradini sono più piccoli e più frequenti, e i grafici terminano a 2,25, 2,441 e 2,613.

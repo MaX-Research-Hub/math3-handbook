@@ -1,3 +1,5 @@
 $\text{year}$: $\text{anno}$
 $\text{interest}$: $\text{interessi}$
 $\text{deposits}$: $\text{versamenti}$
+alt:
+  s18-cmpd-savings: Venti barre impilate per gli anni da 1 a 20. La parte inferiore chiara di ogni barra rappresenta i depositi, che aumentano di 1000 ogni anno fino a 20000. La parte superiore scura è l'interesse, che cresce più rapidamente e raggiunge 13065,95 nell'anno 20.

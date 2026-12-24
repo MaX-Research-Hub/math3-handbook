@@ -5,3 +5,5 @@ busy street: strada trafficata
 rock concert: concerto rock
 jet at 30 m: jet a 30 m
 dB: dB
+alt:
+  s18-lsc-opening: 'Una scala orizzontale dei livelli sonori da 0 a 130 decibel con passi uguali di 10. Sopra la scala, i punti per la soglia dell''udito a 0, a un sussurro a 30, al parlato a 60, a una strada trafficata a 80, a un concerto rock a 110 e a un jet a 30 metri a 130. Sotto ogni 20 dB è scritta l''intensità: 10 alla meno 12, 10 alla meno 10, e così via fino a 10 alla 0 watt per metro quadrato.'

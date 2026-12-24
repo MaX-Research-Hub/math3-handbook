@@ -1,2 +1,4 @@
 (a)~edge $s$, volume $V$: (a)~spigolo $s$, volume $V$
 (b)~edge $2s$, volume $8V$: (b)~spigolo $2s$, volume $8V$
+alt:
+  s18-rtx-scale: 'A sinistra: un cubo con spigolo s e volume V. A destra: un cubo con spigolo 2s, diviso in otto copie del cubo piccolo, quindi il suo volume è 8V.'

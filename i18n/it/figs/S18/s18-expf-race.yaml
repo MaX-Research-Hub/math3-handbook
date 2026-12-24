@@ -1,2 +1,4 @@
 (a)~the square: (a)~il quadrato
 (b)~the square and the cube: (b)~il quadrato e il cubo
+alt:
+  s18-expf-race: 'Due grafici. A sinistra: y = 2 alla x e y = x al quadrato per x da -2 a 6, che si intersecano vicino a -0,77, in 2 e in 4; dopo 4 la curva 2 alla x si stacca. A destra: da x = 0 a 12 le curve 2 alla x, x al quadrato e x al cubo. La parabola resta bassa. Il cubo sta sopra 2 alla x fino a circa x = 9,94, dove 2 alla x lo supera e sale a 4096 per x = 12.'

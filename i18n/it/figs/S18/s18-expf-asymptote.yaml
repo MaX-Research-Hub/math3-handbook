@@ -1,1 +1,3 @@
 (b)~heights near 0: (b)~altezze vicino a 0
+alt:
+  s18-expf-asymptote: 'Due grafici di y = 2 alla x. A sinistra: da x = -8 a x = 1 la curva scende verso l''asse x a sinistra e gli si avvicina moltissimo senza toccarlo. A destra: un ingrandimento della parte da x = -10 a x = -5 con altezze fino a 0,03. Una banda colorata di altezza 0,01 inizia in x = -7 e si estende verso sinistra; la curva resta dentro la banda, sopra l''asse.'

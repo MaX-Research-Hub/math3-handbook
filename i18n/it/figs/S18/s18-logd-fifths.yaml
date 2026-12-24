@@ -1,2 +1,4 @@
 fifths: quinte
 octaves: ottave
+alt:
+  s18-logd-fifths: 'Una linea orizzontale da 0 a 7,2. Sopra, tredici tacche etichettate da 0 a 12 sono equidistanti con passi di circa 0,585: le quinte. Sotto, otto tacche etichettate da 0 a 7 si trovano sui numeri interi: le ottave. La tacca 12 sopra la linea si trova un po'' a destra dell''ottava 7.'

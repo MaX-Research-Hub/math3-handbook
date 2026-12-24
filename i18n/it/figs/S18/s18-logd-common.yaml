@@ -1,0 +1,2 @@
+alt:
+  s18-logd-common: Una scala orizzontale da 0 a 3. I tratti lunghi in 0, 1, 2 e 3 portano i numeri 1, 10, 100 e 1000. In mezzo, tratti più corti per 2, 3, fino a 9 volte ciascuna potenza si stringono verso l'estremità destra di ogni passo. Le etichette 2, 5, 20, 50, 200 e 500 stanno sui rispettivi tratti. Sotto la scala sono indicate le distanze 0, 1, 2, 3 e log 2 = 0,301.

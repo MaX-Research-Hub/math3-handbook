@@ -11,3 +11,5 @@ uranium-238: uranio-238
 1 year: 1 anno
 1000 years: 1000 anni
 $10^6$ years: $10^6$ anni
+alt:
+  s18-hlf-isotopes: 'Una scala orizzontale del tempo in secondi, da 10 alla meno 4 a 10 alla 18, con un segno per ogni potenza di 10. Punti con nomi: polonio-214 vicino a 10 alla meno 4, radon-222 e iodio-131 vicino a 10 alla 5,5, cobalto-60 e cesio-137 vicino a 10 alla 8 e 9, carbonio-14 e plutonio-239 vicino a 10 alla 11 e 12, uranio-235 e uranio-238 vicino a 10 alla 16 e 17. Sotto la scala: 1 secondo, 1 giorno, 1 anno, 1000 anni e un milione di anni.'

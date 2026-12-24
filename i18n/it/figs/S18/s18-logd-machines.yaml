@@ -1,2 +1,4 @@
 (a)~power first: (a)~prima la potenza
 (b)~logarithm first: (b)~prima il logaritmo
+alt:
+  s18-logd-machines: 'Due catene di riquadri affiancate. A sinistra: il numero 3 entra in un riquadro etichettato 2 alla potenza, ne esce 8, che entra in un riquadro etichettato logaritmo in base 2, e ne esce 3. A destra: 10 entra nel riquadro logaritmo in base 2, ne esce circa 3,32, che entra nel riquadro 2 alla potenza, e ne esce 10.'

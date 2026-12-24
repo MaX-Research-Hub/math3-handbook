@@ -1,0 +1,2 @@
+alt:
+  s18-rexp-negative: Punti sparsi su due curve tratteggiate, y = 2 alla x sopra l'asse x e la sua simmetrica y = meno 2 alla x sotto l'asse, per x da 0 a 2. I punti pieni, per le frazioni con numeratore pari, stanno sulla curva superiore; gli anelli, per un numeratore dispari, stanno sulla curva inferiore. I due tipi si alternano, quindi nessuna curva li unisce tutti.

@@ -2,3 +2,5 @@
 '(b)~1 half-life: 32': '(b)~1 dimezzamento: 32'
 '(c)~2 half-lives: 16': '(c)~2 dimezzamenti: 16'
 '(d)~3 half-lives: 8': '(d)~3 dimezzamenti: 8'
+alt:
+  s18-hlf-atoms: Quattro griglie quadrate di 64 cerchietti. Nella prima tutti i 64 sono bianchi. Nella seconda 32 sono bianchi e 32 grigi, nella terza 16 sono bianchi, e nella quarta 8 sono bianchi. I cerchietti bianchi sono distribuiti in modo casuale.

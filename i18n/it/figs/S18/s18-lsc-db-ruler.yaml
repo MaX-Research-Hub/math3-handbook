@@ -1,2 +1,4 @@
 ratio: rapporto
 dB: dB
+alt:
+  s18-lsc-db-ruler: 'Una doppia scala. Sopra la linea, i rapporti delle potenze 0,1, 0,5, 1, 2, 4, 10, 100 e 1000. Sotto la linea, le stesse tacche espresse in decibel: meno 10, meno 3, 0, 3, 6, 10, 20 e 30.'

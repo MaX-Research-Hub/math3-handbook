@@ -1,2 +1,4 @@
 (a)~near $x = 1$: (a)~vicino a $x = 1$
 (b)~up to $x = 400$: (b)~fino a $x = 400$
+alt:
+  s18-logl-square: 'A sinistra, per x da 0 a 3: la curva (log x) al quadrato scende fino a toccare 0 in x = 1 e resta piccola, mentre la curva 2 log x sale da molto sotto 0; le due si incontrano in (1, 0). A destra, per x da 1 a 400: 2 log x sta sopra (log x) al quadrato fino a x = 100, dove entrambi valgono 4, e sotto da lì in poi.'

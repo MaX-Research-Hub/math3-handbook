@@ -3,3 +3,5 @@ $k = 1:\ 3\ \text{ways},\ 3 \cdot \tfrac13 = 1$: $k = 1:\ 3\ \text{modi},\ 3 \cd
 $k = 2:\ 3\ \text{ways},\ 3 \cdot \tfrac19 = \tfrac13$: $k = 2:\ 3\ \text{modi},\ 3 \cdot \tfrac19 = \tfrac13$
 $k = 3:\ 1\ \text{way},\ \tfrac{1}{27}$: $k = 3:\ 1\ \text{modo},\ \tfrac{1}{27}$
 $\text{sum } \tfrac{64}{27}$: $\text{somma } \tfrac{64}{27}$
+alt:
+  s18-enum-tree: 'Un albero che parte da sinistra e si divide tre volte, una per ogni parentesi, nelle scelte 1 e un terzo. Le otto foglie mostrano i prodotti, da 1 in alto fino a 1/27 in basso. A destra, quattro gruppi: nessun fattore un terzo, 1 modo, che dà 1; un fattore, 3 modi, che dà 1; due fattori, 3 modi, che dà 1/3; tre fattori, 1 modo, che dà 1/27. La somma è 64/27.'

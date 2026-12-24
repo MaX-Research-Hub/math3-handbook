@@ -9,3 +9,5 @@ bleach: candeggina
 acid: acido
 basic: basico
 mol/L: mol/L
+alt:
+  s18-lsc-ph-scale: 'Una scala del pH orizzontale da 0 a 14. Sopra, i punti per l''acido gastrico a 1, il succo di limone a 2,3, il caffè a 5, l''acqua pura a 7, il sangue a 7,4, l''acqua di mare a 8,1, l''ammoniaca a 11,5 e la candeggina a 12,5. Sotto un segno sì e uno no, la concentrazione di ioni idrogeno: 1, 10 alla meno 2, e così via fino a 10 alla meno 14 moli per litro. Gli acidi stanno a sinistra di 7 e le basi a destra.'

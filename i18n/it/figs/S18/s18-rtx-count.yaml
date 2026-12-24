@@ -1,3 +1,5 @@
 $y = 2:\ \text{two}$: $y = 2:\ \text{due}$
 $y = 0:\ \text{one}$: $y = 0:\ \text{una}$
 $y = -1:\ \text{none}$: $y = -1:\ \text{nessuna}$
+alt:
+  s18-rtx-count: La curva y = x alla quarta. La retta y = 2 la interseca due volte, l'asse x la interseca una volta nell'origine, e la retta y = -1 non la interseca.

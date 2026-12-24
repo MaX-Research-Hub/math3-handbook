@@ -1,2 +1,4 @@
 '(a)~even powers: two solutions': '(a)~potenze pari: due soluzioni'
 '(b)~odd powers: one solution': '(b)~potenze dispari: una soluzione'
+alt:
+  s18-rtx-even-odd: 'A sinistra: le curve y = x al quadrato e y = x alla quarta, entrambe a forma di U, incontrano la retta orizzontale y = 3 in due punti, uno su ciascun lato dell''asse y. A destra: le curve y = x al cubo e y = x alla quinta crescono da sinistra a destra; ciascuna incontra la retta y = 3 una volta e la retta y = -3 una volta.'

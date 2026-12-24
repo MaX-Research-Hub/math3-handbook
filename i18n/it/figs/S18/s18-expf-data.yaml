@@ -1,3 +1,5 @@
 '(a)~$A$: equal steps': '(a)~$A$: passi uguali'
 '(b)~$B$: growing steps': '(b)~$B$: passi crescenti'
 (c)~up to $t = 10$: (c)~fino a $t = 10$
+alt:
+  s18-expf-data: 'Tre grafici. Primo: i cinque dati di A su una retta, con incrementi uguali di 35. Secondo: i cinque dati di B su una curva crescente, con incrementi di 35, 47, 64 e 86. Terzo: la retta e la curva da t = 0 a t = 10; la retta termina a 450 e la curva a circa 2011.'

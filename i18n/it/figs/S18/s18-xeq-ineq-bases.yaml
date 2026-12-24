@@ -1,2 +1,4 @@
 '(a)~base $2 > 1$: $x > 4$': '(a)~base $2 > 1$: $x > 4$'
 '(b)~base $\tfrac13 < 1$: $x \le -2$': '(b)~base $\tfrac13 < 1$: $x \le -2$'
+alt:
+  s18-xeq-ineq-bases: 'Due grafici. A sinistra: la curva crescente y = 2 alla x meno 1 interseca la retta tratteggiata y = 8 in x = 4; è segnata la parte dell''asse x a destra di 4, con un punto vuoto in 4. A destra: la curva decrescente y = un terzo alla x interseca la retta tratteggiata y = 9 in x = -2; è segnata la parte dell''asse x a sinistra di -2, con un punto pieno in -2.'

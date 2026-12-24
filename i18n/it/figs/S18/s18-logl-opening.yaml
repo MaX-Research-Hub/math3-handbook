@@ -1,0 +1,2 @@
+alt:
+  s18-logl-opening: Una tabella con due blocchi. Ogni blocco ha una riga con gli esponenti n e sotto una riga con le potenze 2 alla n, per n da 0 a 21. Le celle relative a n = 9 (512), n = 12 (4096) e n = 21 (2097152) sono evidenziate.

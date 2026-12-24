@@ -18,7 +18,7 @@ Nel 1202 Fibonacci inserì il raddoppio della scacchiera nel suo *Liber abaci*, 
 
 La disuguaglianza della @prop:dbl-bernoulli porta il nome di Jakob Bernoulli di Basilea, che la usò nel suo lavoro sulle serie infinite. Il suo libro sulla probabilità, l'*Ars conjectandi*, uscì nel 1713, dopo la sua morte [@bernoulli1713]. Bernoulli studiò anche il denaro su cui gli interessi si aggiungono sempre più spesso. Il Capitolo 6 segue questa domanda fino al numero $e$.
 
-## Dove porta questo capitolo
+## Dove porta
 
 Tutti gli esponenti in questo capitolo sono interi. La domanda alla fine della @sec:dbl-back-in-time, sul fattore per un passo di un minuto, richiede le radici, e il Capitolo 2 le definisce insieme agli esponenti frazionari. Il Capitolo 3 passa a ogni esponente reale, e il Capitolo 4 studia la funzione $y = a \cdot b^x$. Il Capitolo 5 applica la crescita per un fattore al denaro, e il Capitolo 10 misura crescita e decadimento con il tempo che impiegano a raddoppiare o dimezzarsi. La domanda «dopo quanti passi?» delle domande di verifica richiede i logaritmi, oggetto del Capitolo 7.
 

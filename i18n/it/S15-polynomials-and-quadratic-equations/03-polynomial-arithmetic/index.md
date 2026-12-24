@@ -19,14 +19,14 @@ $$ V = 4x^3 - 100x^2 + 600x. $$
 Questo è un polinomio: una somma di termini, ciascuno formato da un numero moltiplicato per una potenza di $x$. I polinomi sono gli oggetti principali di questo libro. In questo capitolo diamo un nome alle loro parti e impariamo a sommarli, sottrarli e moltiplicarli. Vedremo anche che un polinomio si comporta come un numero intero scritto in base dieci.
 
 ::: note {for=teachers}
-Il capitolo trasforma l'algebra di S11 in una teoria dei polinomi in una sola lettera. Gli studenti sanno già ridure i termini simili e sviluppare una parentesi; qui le idee nuove sono il grado, il coefficiente direttivo e la forma normale, insieme a due fatti sul grado (@prop:poly-degree-sum e @prop:poly-degree-product). Questi fatti tornano nel Capitolo 6, dove mostrano che un'equazione di secondo grado ha al massimo due radici. La Sezione 5 mette in relazione i polinomi con il valore posizionale delle cifre; è anche un modo rapido per controllare uno sviluppo. Gli errori tipici sono un segno meno perso in una sottrazione (@pit:poly-subtract), un termine che manca in un prodotto (@pit:poly-missing-term) e l'idea che una verifica con un solo valore di $x$ dimostri uno sviluppo (@pit:poly-one-value).
+Il capitolo trasforma l'algebra di S11 in una teoria dei polinomi in una sola lettera. Gli studenti sanno già ridure i termini simili e sviluppare una parentesi; qui le idee nuove sono il grado, il coefficiente direttore e la forma normale, insieme a due fatti sul grado (@prop:poly-degree-sum e @prop:poly-degree-product). Questi fatti tornano nel Capitolo 6, dove mostrano che un'equazione di secondo grado ha al massimo due radici. La Sezione 5 mette in relazione i polinomi con il valore posizionale delle cifre; è anche un modo rapido per controllare uno sviluppo. Gli errori tipici sono un segno meno perso in una sottrazione (@pit:poly-subtract), un termine che manca in un prodotto (@pit:poly-missing-term) e l'idea che una verifica con un solo valore di $x$ dimostri uno sviluppo (@pit:poly-one-value).
 :::
 
 ## Obiettivi
 
 Dopo questo capitolo saprai:
 
-1. riconoscere se un'espressione è un monomio o un polinomio e trovarne il grado, i coefficienti e il coefficiente direttivo;
+1. riconoscere se un'espressione è un monomio o un polinomio e trovarne il grado, i coefficienti e il coefficiente direttore;
 2. scrivere un polinomio in forma normale e calcolarne il valore per un dato numero;
 3. sommare e sottrarre polinomi, e dire che cosa succede al grado;
 4. moltiplicare polinomi con il metodo della griglia e dimostrare che il grado di un prodotto è la somma dei gradi;

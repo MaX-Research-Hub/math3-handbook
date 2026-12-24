@@ -21,7 +21,7 @@ Quattro regole aiutano:
 1. Pon l'origine in un punto dove si incontrano molte condizioni, come un vertice o un punto medio, e poni un asse lungo una retta della figura.
 2. Dai alle coordinate delle lettere, non come numeri. Una dimostrazione con i numeri dimostra il teorema per una sola figura.
 3. Se la dimostrazione ha bisogno di punti medi, scrivi $2a$ al posto di $a$. I punti medi hanno allora coordinate senza frazioni.
-4. Conta le lettere, come nella @pit:cop-special-position qui sotto.
+4. Conta le lettere, come nel @pit:cop-special-position qui sotto.
 
 ## Parallelogrammi e punti medi
 

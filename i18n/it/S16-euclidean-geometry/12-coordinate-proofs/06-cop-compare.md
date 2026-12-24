@@ -24,7 +24,7 @@ Le radici quadrate rendono i calcoli lunghi. L'incentro di un triangolo si trova
 
 Una dimostrazione sintetica spesso mostra perché un teorema è vero. La dimostrazione della retta di Eulero nel Capitolo 9 mostra i triangoli $GAH$ e $GDO$ con rapporto 2, e questo spiega il numero 2 in $GH = 2\,OG$. La dimostrazione con le coordinate mostra che il numero 2 è corretto, ma l'algebra non mostra da dove viene.
 
-La scelta sbagliata degli assi in @pit:cop-special-position è un rischio del metodo. Una dimostrazione sintetica ha il suo rischio: una figura che mostra solo un caso, per esempio un triangolo acutangolo quando il teorema vale anche per quelli ottusangoli.
+La scelta sbagliata degli assi nel @pit:cop-special-position è un rischio del metodo. Una dimostrazione sintetica ha il suo rischio: una figura che mostra solo un caso, per esempio un triangolo acutangolo quando il teorema vale anche per quelli ottusangoli.
 
 ::: remark rem:cop-both (Usare entrambi)
 Molte buone dimostrazioni usano entrambi gli strumenti. Si scelgono gli assi con un'idea sintetica, per esempio l'altezza da $A$ come asse $y$ in @sec:cop-centres. Oppure si trova un fatto con un calcolo e poi si cerca un motivo sintetico breve. Un risultato trovato con le coordinate spesso suggerisce la dimostrazione sintetica, e una figura spesso suggerisce gli assi giusti.

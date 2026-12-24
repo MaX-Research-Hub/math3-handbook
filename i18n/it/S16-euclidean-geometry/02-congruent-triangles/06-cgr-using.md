@@ -85,5 +85,5 @@ La falsa dimostrazione che ogni triangolo è isoscele. (a) La figura come viene 
 ::: check chk:cgr-using
 1. Nella @fig:cgr-examples (a), quale criterio mostra che $\triangle ABC \cong \triangle ADC$, e quale coppia di lati è comune?
 2. Due triangoli hanno $PQ = XY$, $QR = YZ$ e $\angle P = \angle X$. Puoi concludere che sono congruenti?
-3. Nella falsa dimostrazione della @pit:cgr-all-isosceles, quale passo non funziona, e perché?
+3. Nella falsa dimostrazione del @pit:cgr-all-isosceles, quale passo non funziona, e perché?
 :::

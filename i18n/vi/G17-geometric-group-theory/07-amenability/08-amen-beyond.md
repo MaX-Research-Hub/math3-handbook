@@ -1,7 +1,7 @@
 ---
 title: "Không chỉ có các nhóm con tự do"
 source: content/G17-geometric-group-theory/07-amenability/08-amen-beyond.md
-source_hash: "c4056d4b"
+source_hash: "9878eaef"
 translator: agent
 reviewed_by: ""
 ---
@@ -35,7 +35,7 @@ Cho $H$ là nhóm các phép đồng phôi của $\mathbb{R}$ gồm hữu hạn 
 
 Theo @prop:amen-local, một nhóm con hữu hạn sinh nào đó của $H$ cũng không amenable. Theo @thm:amen-tits, không nhóm nào trong số này là một nhóm ma trận trên một trường có đặc số $0$.
 
-*Nhóm Thompson $F$.* Đây là nhóm các phép đồng phôi tăng của $[0, 1]$ gồm hữu hạn đoạn tuyến tính. Các hệ số góc của chúng là lũy thừa của $2$, và các điểm gãy nằm tại những phân số $m/2^k$. Nhóm này hữu hạn sinh, nó không amenable sơ cấp [@cannonfloydparry1996, Theorem 4.10], và nó không có nhóm con tự do nào có hạng $2$ [@brinsquier1985]. Trong hơn bốn mươi năm, việc $F$ có amenable hay không là một câu hỏi mở, và đã có những khẳng định theo cả hai hướng nhưng không đứng vững. Một bản thảo của OpenAI từ tháng 9 năm 2026 khẳng định rằng $F$ không amenable [@openai2026thompson]. Kim và Lodha [@kimlodha2026] và Juschenko [@juschenko2026] viết các phiên bản ngắn hơn của lập luận này. Ta chưa kiểm tra các chứng minh.
+*Nhóm Thompson $F$.* Đây là nhóm các phép đồng phôi tăng của $[0, 1]$ gồm hữu hạn đoạn tuyến tính. Các hệ số góc của chúng là lũy thừa của $2$, và các điểm gãy nằm tại những phân số $m/2^k$. Nhóm này hữu hạn sinh, nó không amenable sơ cấp [@cannonfloydparry1996, Theorem 4.10], và nó không có nhóm con tự do nào có hạng $2$ [@brinsquier1985]. Trong hơn bốn mươi năm, việc $F$ có amenable hay không là một câu hỏi mở, và đã có những khẳng định theo cả hai hướng nhưng không đứng vững. Một bản thảo của OpenAI từ tháng 9 năm 2026 khẳng định rằng $F$ không amenable [@openai2026thompson]. Kim và Lodha [@kimlodha2026] và Juschenko [@juschenko2026] viết các phiên bản ngắn hơn của lập luận này. Các văn bản này đều chưa được bình duyệt, và ta chưa kiểm tra các chứng minh.
 
 ## Một nhóm tự do di chuyển các điểm một ít
 

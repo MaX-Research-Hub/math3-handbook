@@ -19,6 +19,7 @@ Traduzione italiana, non ufficiale, di Math 3.0 di Duc-Tam Nguyen (tamnd/math3-h
 
 - Al lettore si dà del tu, l'autore è «noi».
 - Le formule restano identiche all'inglese, anche `\sin`, `\tan` e il punto decimale. La virgola decimale si mette in stampa.
+- Migliaia: nelle formule restano come in inglese (`4{,}000`); nel testo si scrive 4000 e, da cinque cifre in su, 24 000 con lo spazio non separabile, perché il punto vale già come separatore decimale.
 - I rimandi vogliono l'articolo: «la @prop:x», «per il @thm:x», «nell'@ex:x».
 - Niente «ovviamente», «banalmente», «semplicemente», come nell'originale.
 

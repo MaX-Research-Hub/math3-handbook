@@ -80,7 +80,7 @@ Mai disegna il grafico del numero di ruote $x$ biciclette, $y = 2x$, da $x = 0$ 
 :::
 
 ::: pitfall pit:fn-scale (Tacche non uniformi su un asse)
-Quando Leo traccia un grafico, scrive i valori in uscita 1, 4, 7, 10 a distanze uguali sull'asse $y$, un numero su ogni quadretto della carta millimetrata. Allora i punti di $y = 3x + 1$ sembrano quelli di $y = x + 1$. Sull'asse, a distanze uguali devono corrispondere differenze uguali tra i numeri. Scegli un passo per ciascun asse, come 1 o 2 o 5 per ogni quadretto, e mantienilo lungo tutto l'asse.
+Quando Leo traccia un grafico, scrive i valori in uscita 1, 4, 7, 10 a distanze uguali sull'asse $y$, un numero su ogni quadretto della carta quadrettata. Allora i punti di $y = 3x + 1$ sembrano quelli di $y = x + 1$. Sull'asse, a distanze uguali devono corrispondere differenze uguali tra i numeri. Scegli un passo per ciascun asse, come 1 o 2 o 5 per ogni quadretto, e mantienilo lungo tutto l'asse.
 :::
 
 ::: check chk:fn-graphs

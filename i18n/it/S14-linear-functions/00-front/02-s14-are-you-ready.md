@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Questo test verifica le competenze che questo libro riprende dai libri precedenti. Ha 15 domande. Svolgile con la matita, la carta millimetrata e senza calcolatrice. Di solito servono circa 30 minuti. Le risposte si trovano nella @sec:s14-answers, e ogni risposta indica il libro e il capitolo in cui si insegna quella competenza.
+Questo test verifica le competenze che questo libro riprende dai libri precedenti. Ha 15 domande. Svolgile con la matita, la carta quadrettata e senza calcolatrice. Di solito servono circa 30 minuti. Le risposte si trovano nella @sec:s14-answers, e ogni risposta indica il libro e il capitolo in cui si insegna quella competenza.
 
 Se rispondi bene a 13 domande o più, inizia dal Capitolo 1. Se sbagli due o più domande su uno stesso argomento, leggi prima i capitoli indicati nelle risposte per quell'argomento. Le domande sulle equazioni sono le più importanti, perché ogni capitolo di questo libro risolve equazioni.
 

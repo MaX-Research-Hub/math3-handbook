@@ -16,7 +16,7 @@ Leggere il grafico di $c = 4h + 6$ in entrambi i sensi. In colore: dal valore in
 
 La prima lettura parte da un valore in ingresso e arriva al suo valore in uscita. È come fare il calcolo $4 \times 5 + 6 = 26$. La seconda lettura parte da un valore in uscita e torna a un valore in ingresso. È come risolvere l'[[equation|equazione]] $4h + 6 = 30$. In S11 l'hai risolta come $4h = 24$ e $h = 6$. Un grafico risolve l'equazione a occhio.
 
-Leggere un valore da un grafico spesso non è esatto. Su carta millimetrata puoi leggere con una precisione di circa mezzo quadratino. Per questo usiamo il grafico per una risposta rapida o una stima, e la formula per la risposta esatta. Se le due risposte sono molto diverse, c'è un errore nel grafico o nel calcolo.
+Leggere un valore da un grafico spesso non è esatto. Su carta quadrettata puoi leggere con una precisione di circa mezzo quadratino. Per questo usiamo il grafico per una risposta rapida o una stima, e la formula per la risposta esatta. Se le due risposte sono molto diverse, c'è un errore nel grafico o nel calcolo.
 
 ::: example ex:fn-read (Lettura del serbatoio d'acqua)
 Il serbatoio della @fig:fn-dots-or-line contiene $y = 4t + 10$ litri dopo $t$ minuti ed è pieno a 34 litri.

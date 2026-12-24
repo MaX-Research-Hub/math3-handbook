@@ -42,7 +42,7 @@ Un cartello stradale indica una pendenza del 5%.
 :::
 
 ::: exercise exr:slp-draw-lines {level=1}
-Disegna ogni retta su carta millimetrata e indica altri due suoi punti.
+Disegna ogni retta su carta quadrettata e indica altri due suoi punti.
 
 1. Per $(0, 1)$ con pendenza 3.
 2. Per $(2, -1)$ con pendenza $-\tfrac{1}{2}$.
@@ -137,7 +137,7 @@ Il problema 57 del papiro Rhind descrive una piramide a base quadrata. Il lato d
 
 ## Parliamone
 
-- Insegna a un amico che cos'è la pendenza. Usa due punti su carta millimetrata, mostra la variazione orizzontale e la variazione verticale come cateti di un triangolo, e spiega perché l'ordine dei punti non cambia la pendenza.
+- Insegna a un amico che cos'è la pendenza. Usa due punti su carta quadrettata, mostra la variazione orizzontale e la variazione verticale come cateti di un triangolo, e spiega perché l'ordine dei punti non cambia la pendenza.
 - Perché diciamo che una retta verticale non ha pendenza, e non che ha una pendenza enorme? Che cosa va storto quando si divide per 0?
 - Gli Egizi misuravano la variazione orizzontale per ogni unità di variazione verticale, mentre noi misuriamo la variazione verticale per ogni unità di variazione orizzontale. Quale numero è più grande per una piramide ripida?
 - Piccolo progetto: misura le pendenze di tre rampe, scale o strade vicino a casa tua o a scuola. Trova ogni pendenza come frazione e come percentuale, e ordinale per ripidità.

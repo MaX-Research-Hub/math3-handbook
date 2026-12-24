@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Una corsa in taxi costa 12 alla partenza e poi 3 per ogni chilometro. Una candela è alta 20 cm e si consuma di 2 cm ogni ora. Una tariffa telefonica costa 15 al mese, e un'altra tariffa costa 5 al mese più 1 per ogni ora di chiamate. Ciascuna di queste è una regola: una quantità dipende da un'altra. Se rappresenti ogni regola su carta millimetrata, i punti stanno su una retta. Questo libro parla di queste regole e delle loro rette.
+Una corsa in taxi costa 12 alla partenza e poi 3 per ogni chilometro. Una candela è alta 20 cm e si consuma di 2 cm ogni ora. Una tariffa telefonica costa 15 al mese, e un'altra tariffa costa 5 al mese più 1 per ogni ora di chiamate. Ciascuna di queste è una regola: una quantità dipende da un'altra. Se rappresenti ogni regola su carta quadrettata, i punti stanno su una retta. Questo libro parla di queste regole e delle loro rette.
 
 ## Perché leggerlo
 
@@ -48,9 +48,9 @@ Ogni capitolo ha le stesse parti, così sai sempre dove ti trovi.
 
 Alcuni capitoli hanno anche un riquadro intitolato «Un computer ha verificato questo». Mostra che una regola del libro è stata verificata da un programma che controlla le dimostrazioni. Non devi leggere il programma. Il riquadro ti dice che il ragionamento del testo è completo.
 
-## Leggi con una matita e carta millimetrata
+## Leggi con una matita e carta quadrettata
 
-Questo libro disegna molte rette. Tieni a portata di mano la carta millimetrata e un righello. Quando il testo disegna un grafico, disegnalo anche tu. Traccia prima gli assi, segna i numeri e poi rappresenta i punti. Quando un esempio svolto propone un passaggio, prova a farlo prima di leggerlo. Una calcolatrice grafica o un computer possono disegnare rette in fretta, ed è una buona verifica. Ma disegna a mano le prime rette di ogni sezione, perché la tua mano impara dove vanno i numeri.
+Questo libro disegna molte rette. Tieni a portata di mano la carta quadrettata e un righello. Quando il testo disegna un grafico, disegnalo anche tu. Traccia prima gli assi, segna i numeri e poi rappresenta i punti. Quando un esempio svolto propone un passaggio, prova a farlo prima di leggerlo. Una calcolatrice grafica o un computer possono disegnare rette in fretta, ed è una buona verifica. Ma disegna a mano le prime rette di ogni sezione, perché la tua mano impara dove vanno i numeri.
 
 La maggior parte dei grafici in questo libro usa la stessa scala sui due assi. Alcuni grafici di situazioni usano scale diverse, per esempio 1 ora in orizzontale e 10 km in verticale. Leggi sempre i numeri sugli assi prima di ricavare una pendenza da un disegno.
 

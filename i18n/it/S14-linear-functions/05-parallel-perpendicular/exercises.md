@@ -131,7 +131,7 @@ Un mezzo giro intorno a un punto $P$ è un quarto di giro intorno a $P$ ripetuto
 
 ## Parliamone
 
-- Insegna a un amico come trovare la pendenza di una retta perpendicolare a una retta data. Spiega perché $-2$ è sbagliato per la retta $y = 2x$, con un disegno su carta millimetrata.
+- Insegna a un amico come trovare la pendenza di una retta perpendicolare a una retta data. Spiega perché $-2$ è sbagliato per la retta $y = 2x$, con un disegno su carta quadrettata.
 - Perché il criterio del prodotto non funziona per una retta orizzontale e una verticale? Come si tratta questo caso?
 - Un disegno può far sembrare retto un angolo di 93 gradi. Perché le pendenze sono più affidabili di un goniometro per questa verifica? Quando il goniometro è ancora utile?
 - Piccolo progetto: trova una mappa stradale della tua città o la planimetria della tua scuola su carta quadrettata. Scegli quattro strade o muri rettilinei, scrivi le loro equazioni e verifica quali sono parallele e quali perpendicolari.

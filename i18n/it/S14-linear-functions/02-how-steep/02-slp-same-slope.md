@@ -78,7 +78,7 @@ I membri di destra sono uguali, quindi $y - y_1 = y' - y_1$, e $y = y'$. Quindi 
 
 ::: example ex:slp-three (Tre punti)
 1. I punti $A = (1, 1)$, $B = (3, 5)$ e $C = (6, 11)$ stanno su una stessa retta? La pendenza da $A$ a $B$ è $\tfrac{4}{2} = 2$. La pendenza da $A$ a $C$ è $\tfrac{10}{5} = 2$. Le pendenze sono uguali, quindi $C$ sta sulla retta $AB$ per la @prop:slp-test.
-2. I punti $A = (0, 0)$, $B = (2, 2)$ e $C = (5, 6)$ stanno su una stessa retta? La pendenza da $A$ a $B$ è 1, mentre la pendenza da $A$ a $C$ è $\tfrac{6}{5}$. Le pendenze sono diverse, quindi i tre punti non stanno su una stessa retta. Su carta millimetrata la differenza è piccola e un disegno affrettato potrebbe ingannarci. Sono le pendenze a decidere.
+2. I punti $A = (0, 0)$, $B = (2, 2)$ e $C = (5, 6)$ stanno su una stessa retta? La pendenza da $A$ a $B$ è 1, mentre la pendenza da $A$ a $C$ è $\tfrac{6}{5}$. Le pendenze sono diverse, quindi i tre punti non stanno su una stessa retta. Su carta quadrettata la differenza è piccola e un disegno affrettato potrebbe ingannarci. Sono le pendenze a decidere.
 :::
 
 Il secondo caso mostra perché dimostriamo le cose e non ci fidiamo di un disegno da solo. Un righello e una matita hanno uno spessore. Per $x = 5$ la retta $AB$ passa per $(5, 5)$, quindi $C$ si trova solo un quadretto sopra la retta. Accanto a una retta lunga cinque quadretti, è facile che sfugga all'occhio.

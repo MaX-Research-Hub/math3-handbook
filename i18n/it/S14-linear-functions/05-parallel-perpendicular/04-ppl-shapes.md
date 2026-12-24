@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Bao disegna una figura con quattro vertici su carta millimetrata. Sembra un rettangolo, ma i suoi lati non seguono le linee della griglia, così non può contare i quadratini per verificare gli angoli. Un goniometro dà angoli che sono solo approssimativamente giusti. La figura è un rettangolo o no? Con le pendenze possiamo decidere con numeri esatti. In questa sezione verifichiamo se parallelogrammi, rettangoli e triangoli rettangoli su una griglia lo sono davvero.
+Bao disegna una figura con quattro vertici su carta quadrettata. Sembra un rettangolo, ma i suoi lati non seguono le linee della griglia, così non può contare i quadratini per verificare gli angoli. Un goniometro dà angoli che sono solo approssimativamente giusti. La figura è un rettangolo o no? Con le pendenze possiamo decidere con numeri esatti. In questa sezione verifichiamo se parallelogrammi, rettangoli e triangoli rettangoli su una griglia lo sono davvero.
 
 ## Angoli retti in un triangolo
 

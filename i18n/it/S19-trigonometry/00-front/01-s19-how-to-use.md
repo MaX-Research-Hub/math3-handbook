@@ -46,7 +46,7 @@ Un'identità è un enunciato valido per tutti gli angoli. Due o tre valori dell'
 
 ## Cosa tenere a portata di mano
 
-- Carta, una matita, un righello, un goniometro e carta millimetrata.
+- Carta, una matita, un righello, un goniometro e carta quadrettata.
 - Una calcolatrice scientifica, oppure un programma che calcola il seno e il coseno. Una calcolatrice misura gli angoli in gradi o in radianti, e mostra la modalità sul display, spesso come DEG o RAD. Prima di ogni calcolo, controlla la modalità. Una modalità sbagliata dà una risposta sbagliata senza alcun avviso. I Capitoli da 1 a 4 usano i gradi, e dal Capitolo 6 in poi il libro usa sempre più i radianti.
 
 ## Prima di cominciare

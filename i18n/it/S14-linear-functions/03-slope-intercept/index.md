@@ -32,4 +32,4 @@ Dopo questo capitolo saprai:
 
 ## Prima di iniziare
 
-Dal Capitolo 2 ti servono la pendenza di una retta e il fatto che il grafico di $y = mx + b$ è una retta di pendenza $m$ e che una retta non verticale ha una sola pendenza. Dal Capitolo 1 ti servono le [[linear-function|funzioni lineari]] e i loro grafici. Devi risolvere [[linear-equation|equazioni lineari]] in una incognita, come in S11, Capitoli 6 e 7. Da S11, Capitolo 11, devi sapere come [[change-the-subject|ricavare una lettera]] da una formula. Da S10 ti servono il [[coordinate-plane|piano cartesiano]] e le operazioni con numeri negativi e frazioni.
+Dal Capitolo 2 ti servono la pendenza di una retta e il fatto che il grafico di $y = mx + b$ è una retta di pendenza $m$ e che una retta non verticale ha una sola pendenza. Dal Capitolo 1 ti servono le [[linear-function|funzioni lineari]] e i loro grafici. Devi risolvere [[linear-equation|equazioni lineari]] in un'incognita, come in S11, Capitoli 6 e 7. Da S11, Capitolo 11, devi sapere come [[change-the-subject|ricavare una lettera]] da una formula. Da S10 ti servono il [[coordinate-plane|piano cartesiano]] e le operazioni con numeri negativi e frazioni.

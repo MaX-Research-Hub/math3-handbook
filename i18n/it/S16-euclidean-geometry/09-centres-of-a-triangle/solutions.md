@@ -10,21 +10,21 @@ reviewed_by: ""
 
 ::: answer chk:ctr-concurrent
 1. Un punto, se le rette sono concorrenti, oppure tre punti, uno per ogni coppia di rette.
-2. Un disegno mostra il punto solo nella larghezza di un tratto di matita, e solo per il triangolo disegnato. Le rette possono mancare un punto di meno di 1 mm (@pit:ctr-drawing).
+2. Un disegno mostra il punto solo entro la larghezza di un tratto di matita, e solo per il triangolo disegnato. Le rette possono mancare un punto per meno di 1 mm (@pit:ctr-drawing).
 3. $D$ è compreso tra $A$ e $C$, ed $E$ è compreso tra $A$ e $B$, quindi si applica il @lem:ctr-cevians-cross.
 4. Dall'Assioma 3, i due lati di una retta (@def:prf-axiom-plane).
 :::
 
 ::: answer chk:ctr-circumcentre
 1. L'ipotenusa è $\sqrt{25 + 144} = 13$ cm e per la @prop:ctr-right-triangle il raggio della circonferenza circoscritta è 6.5 cm.
-2. La @prop:cir-three-points, per il passo che le assi del segmento $m$ di $AB$ e $n$ di $BC$ si intersecano.
-3. Mostriamo che il punto $O$ di $m$ e $n$ appartiene alla terza asse. Allora la terza asse passa per $O$, e quindi vi incontra $m$ e $n$.
+2. La @prop:cir-three-points, per il passo in cui gli assi $m$ di $AB$ e $n$ di $BC$ si intersecano.
+3. Mostriamo che il punto $O$ di $m$ e $n$ appartiene al terzo asse. Allora il terzo asse passa per $O$, e lì incontra $m$ e $n$.
 4. $PA = PC$, perché entrambi sono raggi. Per il @thm:iso-perp-bisector, $P$ appartiene all'asse del segmento $AC$.
 :::
 
 ::: answer chk:ctr-incentre
 1. $s = 15$ cm, quindi $r = 30 / 15 = 2$ cm.
-2. Per usare il @thm:iso-angle-bisector (b) in $A$, le piede sulle rette $AB$ e $AC$ devono appartenere ai lati dell'angolo. Per un angolo minore di $90^\circ$ ciò vale per l'@exr:iso-feet-on-arms. Per un angolo ottuso può non valere (@rem:iso-feet).
+2. Per usare il @thm:iso-angle-bisector (b) in $A$, i piedi sulle rette $AB$ e $AC$ devono appartenere ai lati dell'angolo. Per un angolo minore di $90^\circ$ ciò vale per l'@exr:iso-feet-on-arms. Per un angolo ottuso può non valere (@rem:iso-feet).
 3. $\angle BIC = 90^\circ + 40^\circ = 130^\circ$.
 4. La circonferenza circoscritta passa per i vertici. La circonferenza inscritta tocca i lati.
 :::
@@ -45,15 +45,15 @@ reviewed_by: ""
 
 ::: answer chk:ctr-euler-line
 1. $GH = 6$ cm e $OH = 9$ cm.
-2. Il criterio di congruenza LAL (@thm:smr-sas). I lati $GA$ e $GH'$ sono il doppio dei lati $GD$ e $GO$.
+2. Il criterio di similitudine LAL (@thm:smr-sas). I lati $GA$ e $GH'$ sono il doppio dei lati $GD$ e $GO$.
 3. Se $O$ sta sulla retta $AD$, allora i triangoli $GAH'$ e $GDO$ non esistono: i loro vertici sono allineati.
-4. Sono un solo punto (@ex:ctr-isosceles-centres).
+4. Sono tutti lo stesso punto (@ex:ctr-isosceles-centres).
 :::
 
 ## Esercizi
 
 ::: solution exr:ctr-match
-(a) Il circocentro, dove si incontrano le assi dei lati. (b) L'incentro, dove si incontrano le bisettrici. (c) Il baricentro, dove si incontrano le mediane. (d) L'ortocentro, dove si incontrano le altezze.
+(a) Il circocentro, dove si incontrano gli assi dei lati. (b) L'incentro, dove si incontrano le bisettrici. (c) Il baricentro, dove si incontrano le mediane. (d) L'ortocentro, dove si incontrano le altezze.
 :::
 
 ::: solution exr:ctr-right-numbers
@@ -83,33 +83,33 @@ Un disegno accurato dà $OG \approx 0.7$ cm e $GH \approx 1.4$ cm, quindi $GH : 
 :::
 
 ::: solution exr:ctr-folds
-(a) La piegatura è l'asse del segmento $AB$: la piega porta $A$ su $B$, quindi ogni punto della piegatura è equidistante da $A$ e $B$. Le tre piegature si incontrano nel circocentro.
+(a) La piega è l'asse del segmento $AB$: la piega porta $A$ su $B$, quindi ogni punto della piega è equidistante da $A$ e $B$. Le tre pieghe si incontrano nel circocentro.
 
-(b) La piegatura è la bisettrice di $\angle A$, perché la piega porta un lato dell'angolo sull'altro. Le tre piegature si incontrano nell'incentro.
+(b) La piega è la bisettrice di $\angle A$, perché la piega porta un lato dell'angolo sull'altro. Le tre pieghe si incontrano nell'incentro.
 
-(c) Trova prima il punto medio di ogni lato piegando un estremo sull'altro. Poi piega una retta per ogni vertice e il punto medio del lato opposto. Le tre piegature si incontrano nel baricentro.
+(c) Trova prima il punto medio di ogni lato piegando un estremo sull'altro. Poi piega lungo la retta per ogni vertice e il punto medio del lato opposto. Le tre pieghe si incontrano nel baricentro.
 :::
 
 ::: solution exr:ctr-euler-coordinates
 (a) $G = \left(\tfrac{0 + 8 + 2}{3}, \tfrac{0 + 0 + 6}{3}\right) = \left(\tfrac{10}{3}, 2\right)$.
 
-(b) L'asse del segmento $AB$ è la retta $x = 4$. Il punto medio di $AC$ è $(1, 3)$, e $AC$ ha pendenza 3, quindi il suo asse è $y - 3 = -\tfrac{1}{3}(x - 1)$. Per $x = 4$ si ottiene $y = 2$, quindi $O = (4, 2)$.
+(b) L'asse del segmento $AB$ è la retta $x = 4$. Il punto medio di $AC$ è $(1, 3)$, e $AC$ ha coefficiente angolare 3, quindi il suo asse è $y - 3 = -\tfrac{1}{3}(x - 1)$. Per $x = 4$ si ottiene $y = 2$, quindi $O = (4, 2)$.
 
-(c) L'altezza da $C$ è la retta $x = 2$. Il lato $BC$ ha pendenza $\tfrac{6 - 0}{2 - 8} = -1$, quindi l'altezza da $A$ ha pendenza 1 ed è la retta $y = x$. Quindi $H = (2, 2)$.
+(c) L'altezza da $C$ è la retta $x = 2$. Il lato $BC$ ha coefficiente angolare $\tfrac{6 - 0}{2 - 8} = -1$, quindi l'altezza da $A$ ha coefficiente angolare 1 ed è la retta $y = x$. Quindi $H = (2, 2)$.
 
 (d) I tre punti appartengono alla retta $y = 2$. $GH = \tfrac{10}{3} - 2 = \tfrac{4}{3}$ e $OG = 4 - \tfrac{10}{3} = \tfrac{2}{3}$, quindi $GH = 2\,OG$, e $G$ è compreso tra $H$ e $O$.
 :::
 
 ::: solution exr:ctr-collinear
-I punti medi di $AB$ e $BC$ sono punti distinti, perché $A \ne C$. Le assi del segmento $AB$ e $BC$ sono entrambe perpendicolari a $\ell$, e passano per punti distinti di $\ell$, quindi sono rette diverse. Per il @cor:pll-corresponding-parallel sono parallele, quindi non hanno punti in comune. Il centro di una circonferenza passante per $A$, $B$, $C$ equidisterebbe dai tre punti, quindi per il @thm:iso-perp-bisector appartiene a entrambe le assi. Quindi non esiste una tale circonferenza.
+I punti medi di $AB$ e $BC$ sono punti distinti, perché $A \ne C$. Gli assi di $AB$ e $BC$ sono entrambi perpendicolari a $\ell$, e passano per punti distinti di $\ell$, quindi sono rette diverse. Per il @cor:pll-corresponding-parallel sono parallele, quindi non hanno punti in comune. Il centro di una circonferenza passante per $A$, $B$, $C$ equidisterebbe dai tre punti, quindi per il @thm:iso-perp-bisector appartiene a entrambi gli assi. Quindi non esiste una tale circonferenza.
 :::
 
 ::: solution exr:ctr-right-converse
-$OA = OC$, quindi $\angle OCA = \angle OAC = \angle A$ per il teorema sugli angoli alla base (@thm:cgr-base-angles). Allo stesso modo $\angle OCB = \angle B$. Il punto $O$ è compreso tra $A$ e $B$, quindi appartiene all'interno di $\angle ACB$, e $\angle C = \angle OCA + \angle OCB = \angle A + \angle B$ per l'Assioma 4. Con la somma degli angoli, $180^\circ = \angle A + \angle B + \angle C = 2 \angle C$, quindi $\angle C = 90^\circ$.
+$OA = OC$, quindi $\angle OCA = \angle OAC = \angle A$ per il teorema sugli angoli alla base (@thm:cgr-base-angles). Allo stesso modo $\angle OCB = \angle B$. Il punto $O$ è compreso tra $A$ e $B$, quindi è interno a $\angle ACB$, e $\angle C = \angle OCA + \angle OCB = \angle A + \angle B$ per l'Assioma 4. Con la somma degli angoli, $180^\circ = \angle A + \angle B + \angle C = 2 \angle C$, quindi $\angle C = 90^\circ$.
 :::
 
 ::: solution exr:ctr-six-triangles
-I triangoli $GBD$ e $GDC$ hanno le basi uguali $BD = DC$ sulla retta $BC$ e la stessa altezza, la distanza da $G$ a $BC$. Quindi le loro aree sono uguali; chiama ciascuna di esse $x$. Lo stesso ragionamento dà due triangoli di area $y$ in $E$ e due di area $z$ in $F$. I triangoli $ABD$ e $ADC$ hanno anch'essi basi uguali e la stessa altezza, quindi $\operatorname{area}(ABD) = \operatorname{area}(ADC)$, cioè $2z + x = 2y + x$, e $y = z$. Allo stesso modo, le mediane $BE$ e $CF$ danno $x = z$ e $x = y$. Quindi tutte e sei le aree sono uguali, ciascuna pari a un sesto dell'area di $ABC$.
+I triangoli $GBD$ e $GDC$ hanno le basi uguali $BD = DC$ sulla retta $BC$ e la stessa altezza, la distanza da $G$ a $BC$. Quindi le loro aree sono uguali; chiama $x$ ciascuna delle due. Lo stesso ragionamento dà due triangoli di area $y$ in $E$ e due di area $z$ in $F$. I triangoli $ABD$ e $ADC$ hanno anche loro basi uguali e la stessa altezza, quindi $\operatorname{area}(ABD) = \operatorname{area}(ADC)$, cioè $2z + x = 2y + x$, e $y = z$. Allo stesso modo, le mediane $BE$ e $CF$ danno $x = z$ e $x = y$. Quindi tutte e sei le aree sono uguali, ciascuna pari a un sesto dell'area di $ABC$.
 :::
 
 ::: solution exr:ctr-median-strips
@@ -117,9 +117,9 @@ Nel triangolo $ABD$, il segmento $PR$ è parallelo a $BD$. Per il @cor:smr-inter
 :::
 
 ::: solution exr:ctr-centroid-mean
-Il punto medio di $BC$ è $D = \left(\tfrac{1}{2}(x_2 + x_3), \tfrac{1}{2}(y_2 + y_3)\right)$. Il punto che si trova ai due terzi del cammino da $A$ a $D$ ha prima coordinata
+Il punto medio di $BC$ è $D = \left(\tfrac{1}{2}(x_2 + x_3), \tfrac{1}{2}(y_2 + y_3)\right)$. Il punto che sta a due terzi del cammino da $A$ a $D$ ha prima coordinata
 $$ x_1 + \tfrac{2}{3} \left(\tfrac{1}{2}(x_2 + x_3) - x_1\right) = \tfrac{1}{3} x_1 + \tfrac{1}{3}(x_2 + x_3) , $$
-e la seconda coordinata nello stesso modo.
+e la seconda coordinata si trova allo stesso modo.
 :::
 
 ::: solution exr:ctr-obtuse-h
@@ -131,13 +131,13 @@ Per l'@ex:ctr-isosceles-centres, i quattro centri appartengono alla retta $AD$, 
 :::
 
 ::: solution exr:ctr-student-gap
-La parte (b) richiede che le piede di $I$ sulle rette $AB$ e $AC$ appartengano alle semirette $AB$ e $AC$ e siano diverse da $A$. Per un angolo ottuso ciò può non valere. Il @rem:iso-feet descrive un punto nell'interno vicino a un lato il cui piede sull'altra retta cade sulla semiretta opposta; è equidistante dalle due rette ma non appartiene alla bisettrice. Il testo nomina i vertici in modo che $\angle A$ sia acutangolo, e usa la parte (b) solo in quel vertice. Negli altri due vertici usa la parte (a), che non ha tale condizione.
+La parte (b) richiede che i piedi di $I$ sulle rette $AB$ e $AC$ appartengano alle semirette $AB$ e $AC$ e siano diversi da $A$. Per un angolo ottuso ciò può non valere. L'@rem:iso-feet descrive un punto interno, vicino a un lato, il cui piede sull'altra retta cade sulla semiretta opposta; è equidistante dalle due rette ma non appartiene alla bisettrice. Il testo sceglie i nomi dei vertici in modo che $\angle A$ sia acuto, e usa la parte (b) solo in quel vertice. Negli altri due vertici usa la parte (a), che non ha questa condizione.
 :::
 
 ::: solution exr:ctr-circumcentre-position
 L'angolo $\angle AOB$ è un angolo del triangolo $OAB$, quindi $\angle AOB < 180^\circ$. I punti $C$ e $O$ non stanno sulla retta $AB$, quindi stanno dalla stessa parte oppure da parti opposte. Se stanno dalla stessa parte, allora $\angle C = \tfrac{1}{2} \angle AOB < 90^\circ$ per il @thm:cir-inscribed (a). Se stanno da parti opposte, allora $\angle C = 180^\circ - \tfrac{1}{2} \angle AOB > 90^\circ$ per il @thm:cir-inscribed (b). Quindi $\angle C < 90^\circ$ esclude il secondo caso, e $\angle C > 90^\circ$ esclude il primo.
 
-Ora sia il triangolo acutangolo. Se $O$ stesse sulla retta $AB$, allora starebbe su $AB$ e sull'asse del segmento $AB$, quindi sarebbe il punto medio di $AB$. Allora $AB$ sarebbe un diametro della circonferenza circoscritta, e $\angle C = 90^\circ$ per il @cor:cir-semicircle (a), il che è falso. Quindi $O$ non sta sulla retta $AB$, e per la prima parte, $O$ sta dalla stessa parte di $AB$ rispetto a $C$. Allo stesso modo, $O$ sta dalla stessa parte di $BC$ rispetto ad $A$ e dalla stessa parte di $CA$ rispetto a $B$. Quindi $O$ è dentro il triangolo.
+Ora sia il triangolo acutangolo. Se $O$ stesse sulla retta $AB$, allora starebbe su $AB$ e sull'asse del segmento $AB$, quindi sarebbe il punto medio di $AB$. Allora $AB$ sarebbe un diametro della circonferenza circoscritta, e $\angle C = 90^\circ$ per il @cor:cir-semicircle (a), il che è falso. Quindi $O$ non sta sulla retta $AB$, e per la prima parte, $O$ sta dalla stessa parte di $C$ rispetto ad $AB$. Allo stesso modo, $O$ sta dalla stessa parte di $A$ rispetto a $BC$ e dalla stessa parte di $B$ rispetto a $CA$. Quindi $O$ è dentro il triangolo.
 :::
 
 ::: solution exr:ctr-centroid-parallelogram
@@ -145,11 +145,11 @@ Per il teorema della corda dei punti medi nel triangolo $ABC$, $FE \parallel BC$
 :::
 
 ::: solution exr:ctr-orthocentre-swap
-Il triangolo è acutangolo, quindi $H$ è al suo interno e non sta su un lato. Nel triangolo $HBC$, l'altezza da $H$ è la retta per $H$ perpendicolare a $BC$, che è la retta $AH$; essa passa per $A$. L'altezza da $B$ è perpendicolare a $HC$. La retta $HC$ è l'altezza di $ABC$ da $C$, quindi è perpendicolare ad $AB$, e la retta per $B$ perpendicolare a $HC$ è la retta $BA$. Passa per $A$. Allo stesso modo l'altezza da $C$ è la retta $CA$. Quindi $A$ è l'ortocentro di $HBC$. Allo stesso modo $B$ è l'ortocentro di $HCA$, e $C$ di $HAB$.
+Il triangolo è acutangolo, quindi $H$ è al suo interno e non sta su un lato. Nel triangolo $HBC$, l'altezza da $H$ è la retta per $H$ perpendicolare a $BC$, che è la retta $AH$: passa per $A$. L'altezza da $B$ è perpendicolare a $HC$. La retta $HC$ è l'altezza di $ABC$ da $C$, quindi è perpendicolare ad $AB$, e la retta per $B$ perpendicolare a $HC$ è la retta $BA$. Passa per $A$. Allo stesso modo l'altezza da $C$ è la retta $CA$. Quindi $A$ è l'ortocentro di $HBC$. Allo stesso modo $B$ è l'ortocentro di $HCA$, e $C$ di $HAB$.
 :::
 
 ::: solution exr:ctr-equal-centres
-Sia $D$ il punto medio di $BC$. In ogni caso mostriamo $AB = AC$. Lo stesso ragionamento negli altri vertici dà $BA = BC$, quindi il triangolo è equilatero.
+Sia $D$ il punto medio di $BC$. In ogni caso mostriamo $AB = AC$. Lo stesso ragionamento per un altro vertice dà $BA = BC$, quindi il triangolo è equilatero.
 
 (a) La retta $AG$ è la mediana $AD$, e la retta $AH$ è l'altezza da $A$. Se $G = H$, sono la stessa retta, quindi $AD \perp BC$. I triangoli $ADB$ e $ADC$ sono congruenti per il criterio LAL, e $AB = AC$.
 
@@ -159,7 +159,7 @@ Sia $D$ il punto medio di $BC$. In ogni caso mostriamo $AB = AC$. Lo stesso ragi
 :::
 
 ::: solution exr:ctr-tangent-lengths
-(a) I triangoli $AYI$ e $AZI$ hanno angoli retti in $Y$ e $Z$, l'ipotenusa comune $AI$ e $IY = IZ$. Per il criterio IC (@thm:iso-rhs) sono congruenti, quindi $AY = AZ$. Le altre due uguaglianze seguono nello stesso modo.
+(a) I triangoli $AYI$ e $AZI$ hanno angoli retti in $Y$ e $Z$, l'ipotenusa comune $AI$ e $IY = IZ$. Per il criterio IC (@thm:iso-rhs) sono congruenti, quindi $AY = AZ$. Le altre due uguaglianze si ottengono allo stesso modo.
 
 (b) Sia $x = AY = AZ$, $y = BZ = BX$ e $z = CX = CY$. I punti $X$, $Y$, $Z$ appartengono ai lati, quindi $x + y = c$, $y + z = a$ e $z + x = b$. Sommando si ottiene $x + y + z = s$, quindi $x = s - a$, $y = s - b$ e $z = s - c$. Quindi $BX = s - b$ e $CX = s - c$.
 
@@ -167,7 +167,7 @@ Sia $D$ il punto medio di $BC$. In ogni caso mostriamo $AB = AC$. Lo stesso ragi
 :::
 
 ::: solution exr:ctr-largest-circle
-Il punto $P$ suddivide il triangolo nei triangoli $PBC$, $PCA$ e $PAB$, con le altezze $d_a$, $d_b$, $d_c$ sulle basi $a$, $b$, $c$. Sommando le loro aree si ottiene $\operatorname{area}(ABC) = \tfrac{1}{2}(a\, d_a + b\, d_b + c\, d_c)$. Se la circonferenza è dentro il triangolo, allora $d_a \ge \rho$. Altrimenti il piede di $P$ su $BC$ è dentro la circonferenza. Allora il punto della circonferenza sulla semiretta da $P$ per questo piede oltrepassa la retta $BC$, fuori dal triangolo. Allo stesso modo $d_b \ge \rho$ e $d_c \ge \rho$. Quindi $2 \operatorname{area}(ABC) \ge \rho\,(a + b + c) = 2 \rho s$. Poiché $\operatorname{area}(ABC) = r s$, si ottiene $\rho \le r$.
+Il punto $P$ divide il triangolo nei triangoli $PBC$, $PCA$ e $PAB$, con le altezze $d_a$, $d_b$, $d_c$ sulle basi $a$, $b$, $c$. Sommando le loro aree si ottiene $\operatorname{area}(ABC) = \tfrac{1}{2}(a\, d_a + b\, d_b + c\, d_c)$. Se la circonferenza è dentro il triangolo, allora $d_a \ge \rho$. Altrimenti il piede della perpendicolare da $P$ a $BC$ sarebbe dentro la circonferenza, e il punto della circonferenza sulla semiretta da $P$ per questo piede starebbe oltre la retta $BC$, fuori dal triangolo. Allo stesso modo $d_b \ge \rho$ e $d_c \ge \rho$. Quindi $2 \operatorname{area}(ABC) \ge \rho\,(a + b + c) = 2 \rho s$. Poiché $\operatorname{area}(ABC) = r s$, si ottiene $\rho \le r$.
 :::
 
 ::: hint exr:ctr-nine-point

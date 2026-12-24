@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-La corda dell'introduzione è un triangolo con lati 3, 4 e 5, e $3^2 + 4^2 = 5^2$. Il teorema di Pitagora non dice che il suo angolo è retto. Il teorema va da un angolo retto a un'equazione, e per la corda serve la strada inversa, dall'equazione all'angolo retto. Un enunciato e il suo inverso sono enunciati diversi (@pit:prf-converse-used), quindi abbiamo bisogno di una dimostrazione. Euclide la dà come Proposizione 48 del Libro I, subito dopo il teorema [@heath1908].
+La corda della pagina iniziale è un triangolo con lati 3, 4 e 5, e $3^2 + 4^2 = 5^2$. Il teorema di Pitagora non dice che il suo angolo è retto. Il teorema va da un angolo retto a un'equazione, e per la corda serve la strada inversa, dall'equazione all'angolo retto. Un enunciato e il suo inverso sono enunciati diversi (@pit:prf-converse-used), quindi abbiamo bisogno di una dimostrazione. Euclide la dà come Proposizione 48 del Libro I, subito dopo il teorema [@heath1908].
 
 ::: theorem thm:pyt-converse (Inverso del teorema di Pitagora)
 Sia $ABC$ un triangolo con lati $a = BC$, $b = CA$ e $c = AB$. Se $a^2 + b^2 = c^2$, allora l'angolo in $C$ è retto.

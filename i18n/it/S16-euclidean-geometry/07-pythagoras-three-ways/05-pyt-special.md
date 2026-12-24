@@ -40,7 +40,7 @@ Nella @prop:pyt-special (b), il cateto opposto a $30^\circ$ è la metà dell'ipo
 
 ## Terne pitagoriche
 
-Il triangolo con lati 3, 4 e 5 ha i lati interi. Lo stesso vale per il triangolo con 5, 12 e 13. Tre numeri interi $x$, $y$, $z$ con $x^2 + y^2 = z^2$ si dicono una terna pitagorica. Per il @thm:pyt-converse, ogni terna determina un triangolo rettangolo, e la corda dell'introduzione funziona per ogni terna. Se $(x, y, z)$ è una terna, lo è anche $(kx, ky, kz)$ per ogni numero intero $k \ge 1$, perché $(kx)^2 + (ky)^2 = k^2 (x^2 + y^2) = (kz)^2$. Quindi le terne $(6, 8, 10)$ e $(9, 12, 15)$ non sono nuove. Una terna i cui tre numeri non hanno fattori comuni maggiore di 1 si dice primitiva. Euclide dà una regola per generare terne, nel Libro X degli *Elementi* [@heath1908].
+Il triangolo con lati 3, 4 e 5 ha i lati interi. Lo stesso vale per il triangolo con 5, 12 e 13. Tre numeri interi $x$, $y$, $z$ con $x^2 + y^2 = z^2$ si dicono una terna pitagorica. Per il @thm:pyt-converse, ogni terna determina un triangolo rettangolo, e la corda della pagina iniziale funziona per ogni terna. Se $(x, y, z)$ è una terna, lo è anche $(kx, ky, kz)$ per ogni numero intero $k \ge 1$, perché $(kx)^2 + (ky)^2 = k^2 (x^2 + y^2) = (kz)^2$. Quindi le terne $(6, 8, 10)$ e $(9, 12, 15)$ non sono nuove. Una terna i cui tre numeri non hanno fattori comuni maggiore di 1 si dice primitiva. Euclide dà una regola per generare terne, nel Libro X degli *Elementi* [@heath1908].
 
 ::: proposition prop:pyt-euclid-formula (Formula di Euclide)
 Per numeri interi $m > n \ge 1$, i numeri

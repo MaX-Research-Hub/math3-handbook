@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Ora possiamo dimostrare il teorema dell'introduzione. La dimostrazione è quella di S12, Capitolo 2, ma ogni passo ora ha un motivo che viene dagli assiomi, e possiamo vedere dove entra l'Assioma 6.
+Ora possiamo dimostrare il teorema della pagina iniziale. La dimostrazione è quella di S12, Capitolo 2, ma ogni passo ora ha un motivo che viene dagli assiomi, e possiamo vedere dove entra l'Assioma 6.
 
 ::: theorem thm:pll-angle-sum (La somma degli angoli di un triangolo)
 I tre angoli di un triangolo hanno somma $180^\circ$.

@@ -21,7 +21,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:cns-triangles-tangents
-1. Gli angoli hanno somma $185^\circ \ge 180^\circ$. Le due semirette non si incontrano dal lato in cui sono disegnate, e non esiste alcun triangolo, per il teorema della somma degli angoli.
+1. Gli angoli hanno somma $185^\circ \ge 180^\circ$. Le due semirette non si incontrano dalla parte in cui sono disegnate, e non esiste alcun triangolo, per il teorema della somma degli angoli.
 2. Uno. La circonferenza di centro $B$ e raggio 10 incontra la retta $AF$ in $A$ stesso e nel punto $C$ con $AC = 2 \cdot 5\sqrt3 = 10\sqrt3$. Solo $C$ dà un triangolo, ed è isoscele.
 3. $\sqrt{13^2 - 5^2} = 12$ cm.
 :::
@@ -35,7 +35,7 @@ reviewed_by: ""
 ::: answer chk:cns-impossible
 1. Lo spigolo $3\sqrt[3]{2}$, perché $(3\sqrt[3]{2})^3 = 2 \cdot 27$.
 2. Sì. Il suo terzo è $15^\circ$, la metà di $30^\circ$, e $30^\circ$ è la metà dell'angolo di un triangolo equilatero.
-3. Il 12-gono ($12 = 4 \cdot 3$), il 20-gono ($20 = 4 \cdot 5$) e il 51-gono ($51 = 3 \cdot 17$) sono costruibili. Il 14-gono non lo è: $14 = 2 \cdot 7$, e 7 non è della forma $2^{2^k} + 1$.
+3. I poligoni regolari di 12 lati ($12 = 4 \cdot 3$), di 20 lati ($20 = 4 \cdot 5$) e di 51 lati ($51 = 3 \cdot 17$) sono costruibili. Quello di 14 lati non lo è: $14 = 2 \cdot 7$, e 7 non è della forma $2^{2^k} + 1$.
 :::
 
 ## Soluzioni degli esercizi
@@ -55,7 +55,7 @@ Per la @prop:cns-two-circles e per l'@exr:cns-touching. (a) $2 < 7 < 8$: due pun
 
 (e) Vero. Una frazione $\frac{m}{n}$ è il quoziente di due somme di unità, quindi è costruibile per il @thm:cns-field.
 
-(f) Falso. Con riga e compasso non si può costruire esattamente $\sqrt[3]{2}$. Altri strumenti sì: una riga graduata, oppure le curve di Meneamo. E un cubo vicino al doppio del volume è facile da realizzare.
+(f) Falso. Con riga e compasso non si può costruire esattamente $\sqrt[3]{2}$. Con altri strumenti sì: una riga con le tacche, oppure le curve di Menecmo. E un cubo vicino al doppio del volume è facile da realizzare.
 :::
 
 ::: solution exr:cns-steps
@@ -63,19 +63,19 @@ Per la @prop:cns-two-circles e per l'@exr:cns-touching. (a) $2 < 7 < 8$: due pun
 
 (b) La @prop:cns-root con $a = 6$.
 
-(c) Dividi l'unità in quattro parti uguali (@prop:cns-divide, oppure divide a metà due volte) e prendine tre.
+(c) Dividi l'unità in quattro parti uguali (@prop:cns-divide, oppure dividi a metà due volte) e prendine tre.
 
-(d) La diagonale del quadrato di lato unità è $\sqrt2$; riporta l'unità sulla sua proroga.
+(d) La diagonale del quadrato di lato unitario è $\sqrt2$; riporta l'unità sul suo prolungamento.
 
 (e) La @prop:cns-root con $a = 3$ dà $\sqrt3$; la @prop:cns-root ancora, con $a = \sqrt3$, dà $\sqrt{\sqrt3} = \sqrt[4]{3}$.
 :::
 
 ::: solution exr:cns-angles
-(a) Un angolo del triangolo equilatero della @prop:cns-equilateral. (b) Biseca $60^\circ$ (@prop:cns-angle-bisector). (c) Biseca $30^\circ$. (d) Costruisci una perpendicolare (@prop:cns-perpendiculars) e divide a metà l'angolo retto. (e) Metti a fianco $45^\circ$ e $30^\circ$ con la @prop:cns-copy-angle, oppure prendi l'angolo tra una perpendicolare e una semiretta a $15^\circ$ da essa. (f) Biseca $45^\circ$.
+(a) Un angolo del triangolo equilatero della @prop:cns-equilateral. (b) Biseca $60^\circ$ (@prop:cns-angle-bisector). (c) Biseca $30^\circ$. (d) Costruisci una perpendicolare (@prop:cns-perpendiculars) e dividi a metà l'angolo retto. (e) Metti a fianco $45^\circ$ e $30^\circ$ con la @prop:cns-copy-angle, oppure prendi l'angolo tra una perpendicolare e una semiretta che forma $15^\circ$ con questa. (f) Biseca $45^\circ$.
 :::
 
 ::: solution exr:cns-touching
-Sia $d = r + s$, e sia $X$ un punto comune. Se $X$ non fosse sulla retta $AB$, la disuguaglianza triangolare nel triangolo $ABX$ darebbe $d < r + s$. Quindi $X$ sta sulla retta. Appoggia il righello sopra con $A$ a 0 e $B$ a $d$, e sia $X$ il numero $x$. Allora $|x| = r$ e $|x - d| = s$. Se $x = -r$, allora $s = r + d > d$, contro $d = r + s$. Quindi $x = r$, e infatti $|r - d| = d - r = s$. Quindi c'è esattamente un punto comune, il punto di numero $r$, e sta tra $A$ e $B$ perché $0 < r < d$.
+Sia $d = r + s$, e sia $X$ un punto comune. Se $X$ non fosse sulla retta $AB$, la disuguaglianza triangolare nel triangolo $ABX$ darebbe $d < r + s$. Quindi $X$ sta sulla retta. Appoggia il righello sopra con $A$ a 0 e $B$ a $d$, e sia $x$ il numero di $X$. Allora $|x| = r$ e $|x - d| = s$. Se $x = -r$, allora $s = r + d > d$, contro $d = r + s$. Quindi $x = r$, e infatti $|r - d| = d - r = s$. Quindi c'è esattamente un punto comune, il punto di numero $r$, e sta tra $A$ e $B$ perché $0 < r < d$.
 
 Se $d = |r - s|$, diciamo con $r > s$, lo stesso ragionamento dà esattamente un punto comune, il punto di numero $r$. Ora $r > d$, quindi questo punto sta oltre $B$ sulla semiretta $AB$. La circonferenza piccola è interna a quella grande e la tocca lì.
 :::
@@ -85,7 +85,7 @@ Si ha $D'B = D'C$ e $AB = AC$. Se $D' \ne A$, allora per il @cor:iso-two-points 
 :::
 
 ::: solution exr:cns-square
-Costruisci le perpendicolari a $AB$ per $A$ e per $B$ (la @prop:cns-perpendiculars (a)). Da un lato di $AB$, segna $D$ sulla prima e $C$ sulla seconda con $AD = BC = AB$. Le rette $AD$ e $BC$ sono entrambe perpendicolari ad $AB$, quindi sono parallele (per il @cor:pll-corresponding-parallel). Quindi i lati $AD$ e $BC$ sono uguali e paralleli, e $C$, $D$ stanno dalla stessa parte di $AB$, quindi $ABCD$ è un parallelogramma (per il @thm:pgm-tests). I suoi lati opposti sono uguali, quindi tutti e quattro i lati sono uguali ad $AB$. I suoi angoli in $A$ e $B$ sono angoli retti, e gli angoli opposti sono uguali (per il @thm:pgm-properties), quindi tutti e quattro sono angoli retti. Quindi $ABCD$ è un quadrato.
+Costruisci le perpendicolari a $AB$ per $A$ e per $B$ (la @prop:cns-perpendiculars (a)). Da una parte di $AB$, segna $D$ sulla prima e $C$ sulla seconda con $AD = BC = AB$. Le rette $AD$ e $BC$ sono entrambe perpendicolari ad $AB$, quindi sono parallele (per il @cor:pll-corresponding-parallel). Quindi i lati $AD$ e $BC$ sono uguali e paralleli, e $C$, $D$ stanno dalla stessa parte di $AB$, quindi $ABCD$ è un parallelogramma (per il @thm:pgm-tests). I suoi lati opposti sono uguali, quindi tutti e quattro i lati sono uguali ad $AB$. I suoi angoli in $A$ e $B$ sono angoli retti, e gli angoli opposti sono uguali (per il @thm:pgm-properties), quindi tutti e quattro sono angoli retti. Quindi $ABCD$ è un quadrato.
 :::
 
 ::: solution exr:cns-hexagon
@@ -127,13 +127,13 @@ Il triangolo $O T_1 P$ ha un angolo retto in $T_1$, quindi $PT_1 = \sqrt{100 - 3
 :::
 
 ::: solution exr:cns-no-fraction
-(a) Moltiplicando per $n^3$ si ottiene $m^3 - 3mn^2 - n^3 = 0$. Quindi $m^3 = n^2(3m + n)$, e $n$ divide $m^3$. Inoltre $n^3 = m(m^2 - 3n^2)$, e $m$ divide $n^3$. Un primo che divide $n$ divide $m^3$, quindi divide $m$; ciò non è possibile in termini ridotti ai minimi. Quindi $n = 1$, e nello stesso modo $m$ non ha fattori primi, quindi $m = \pm 1$. Ma $1 - 3 - 1 = -3$ e $-1 + 3 - 1 = 1$, quindi né $1$ né $-1$ sono radici.
+(a) Moltiplicando per $n^3$ si ottiene $m^3 - 3mn^2 - n^3 = 0$. Quindi $m^3 = n^2(3m + n)$, e $n$ divide $m^3$. Inoltre $n^3 = m(m^2 - 3n^2)$, e $m$ divide $n^3$. Un primo che divide $n$ divide $m^3$, quindi divide $m$; ma questo è impossibile, perché la frazione è ridotta ai minimi termini. Quindi $n = 1$, e nello stesso modo $m$ non ha fattori primi, quindi $m = \pm 1$. Ma $1 - 3 - 1 = -3$ e $-1 + 3 - 1 = 1$, quindi né $1$ né $-1$ sono radici.
 
 (b) Da $m^3 = 2n^3$, $n$ divide $m^3$, quindi $n = 1$ come in (a). Allora $m^3 = 2$, e nessun numero intero ha cubo 2.
 :::
 
 ::: hint exr:cns-common-tangents
-Il punto $O_2$ è esterno alla circonferenza di centro $O_1$ e raggio $r_1 - r_2$, perché $O_1 O_2 > r_1 + r_2$. Sia una tangente da $O_2$ che tocca questa circonferenza in $T'$ (@thm:cns-tangents). La semiretta $O_1 T'$ incontra la prima circonferenza in $T_1$, con $T' T_1 = r_2$. Sia $T_2$ il punto tale che $O_2 T_2$ sia uguale e parallelo a $T' T_1$, nello stesso verso. Allora $T' T_1 T_2 O_2$ è un rettangolo, quindi la retta $T_1 T_2$ è perpendicolare sia a $O_1 T_1$ sia a $O_2 T_2$, e per il @thm:cir-tangent-radius (a) tocca entrambe le circonferenze. La seconda tangente da $O_2$ dà una seconda retta di questo tipo.
+Il punto $O_2$ è esterno alla circonferenza di centro $O_1$ e raggio $r_1 - r_2$, perché $O_1 O_2 > r_1 + r_2$. Una tangente da $O_2$ tocchi questa circonferenza in $T'$ (@thm:cns-tangents). La semiretta $O_1 T'$ incontra la prima circonferenza in $T_1$, con $T' T_1 = r_2$. Sia $T_2$ il punto tale che $O_2 T_2$ sia uguale e parallelo a $T' T_1$, nello stesso verso. Allora $T' T_1 T_2 O_2$ è un rettangolo, quindi la retta $T_1 T_2$ è perpendicolare sia a $O_1 T_1$ sia a $O_2 T_2$, e per il @thm:cir-tangent-radius (a) tocca entrambe le circonferenze. La seconda tangente da $O_2$ dà una seconda retta di questo tipo.
 :::
 
 ::: solution exr:cns-wrong-trisection
@@ -153,15 +153,15 @@ Sia $x = \angle ODC$. Il triangolo $DCO$ ha $CD = CO$, quindi i suoi angoli alla
 
 (b) Il triangolo $CDY$ ha $36^\circ$ in $C$ e $72^\circ$ in $D$, quindi $72^\circ$ in $Y$, e $CY = CD = 1$ per il @thm:iso-converse. Il triangolo $ACY$ ha $36^\circ$ in $A$ e in $C$, quindi $AY = CY = 1$. I triangoli $ACD$ e $CDY$ hanno gli stessi angoli, quindi sono simili per il criterio AA, e $\frac{CD}{AC} = \frac{DY}{CD}$, cioè $\frac1d = \frac{d - 1}{1}$.
 
-(c) Costruisci $d$ come nell'@ex:cns-golden. Costruisci il triangolo $ACD$ con lati $d$, $d$, 1 (@prop:cns-sss-exists). Poi costruisci $B$ con $BA = BC = 1$ dalla parte di $AC$ opposto a $D$, e $E$ con $EA = ED = 1$ dalla parte di $AD$ opposto a $C$.
+(c) Costruisci $d$ come nell'@ex:cns-golden. Costruisci il triangolo $ACD$ con lati $d$, $d$, 1 (@prop:cns-sss-exists). Poi costruisci $B$ con $BA = BC = 1$ dalla parte di $AC$ opposta a $D$, e $E$ con $EA = ED = 1$ dalla parte di $AD$ opposta a $C$.
 :::
 
 ::: solution exr:cns-quadrature
 (a) Un quadrato di lato $\sqrt{ab}$ ha area $ab$, e $\sqrt{ab}$ è costruito nell'@exr:cns-mean.
 
-(b) Un triangolo con base $b$ e altezza $h$ ha area $\frac12 bh$, l'area di un rettangolo di lati $b$ e $\frac12 h$. Costruisci l'altezza con una perpendicolare, bisécala, e usa (a).
+(b) Un triangolo con base $b$ e altezza $h$ ha area $\frac12 bh$, l'area di un rettangolo di lati $b$ e $\frac12 h$. Costruisci l'altezza con una perpendicolare, dividila a metà, e usa (a).
 
-(c) Il lato del quadrato è costruito dalle lunghezze date con prodotti e radici quadrate. Per una circonferenza di raggio 1 il lato sarebbe $\sqrt\pi$, e $\pi$ non si costruisce da 1 in questo modo.
+(c) Il lato del quadrato è costruito dalle lunghezze date con prodotti e radici quadrate. Per un cerchio di raggio 1 il lato sarebbe $\sqrt\pi$, e $\pi$ non si costruisce da 1 in questo modo.
 :::
 
 ::: solution exr:cns-compass-double
@@ -169,15 +169,15 @@ Traccia la circonferenza di centro $B$ passante per $A$. La circonferenza di cen
 :::
 
 ::: hint exr:cns-two-lines
-Il centro di una simile circonferenza è alla distanza $r$ da entrambe le rette (@prop:cir-line-distance). I punti alla distanza $r$ da una retta formano due parallele a essa, una su ciascun lato, alla distanza $r$; costruiscile con una perpendicolare e la @prop:cns-parallel. Le due parallele a una retta incontrano le due parallele all'altra in quattro punti. Ognuno è il centro di una circonferenza di raggio $r$ che tocca entrambe le rette, per la @prop:cir-line-distance (b). Quindi ci sono quattro circonferenze, e i loro centri stanno sulle due bisettrici degli angoli in $O$.
+Il centro di una circonferenza così è alla distanza $r$ da entrambe le rette (@prop:cir-line-distance). I punti alla distanza $r$ da una retta formano due parallele, una per parte, alla distanza $r$; costruiscile con una perpendicolare e la @prop:cns-parallel. Le due parallele a una retta incontrano le due parallele all'altra in quattro punti. Ognuno è il centro di una circonferenza di raggio $r$ che tocca entrambe le rette, per la @prop:cir-line-distance (b). Quindi ci sono quattro circonferenze, e i loro centri stanno sulle due bisettrici degli angoli in $O$.
 :::
 
 ::: solution exr:cns-prove-axiom
-(a) La disuguaglianza $|x| < r$ significa $-2dr < d^2 + r^2 - s^2 < 2dr$. La metà destra è $(d - r)^2 < s^2$, cioè $|d - r| < s$. La metà sinistra è $s^2 < (d + r)^2$, cioè $s < d + r$. Entrambe seguono da $|r - s| < d < r + s$: questo dà $r < s + d$, $d < r + s$ e $s < r + d$, e le prime due insieme danno $|d - r| < s$.
+(a) La disuguaglianza $|x| < r$ significa $-2dr < d^2 + r^2 - s^2 < 2dr$. La parte destra è $(d - r)^2 < s^2$, cioè $|d - r| < s$. La parte sinistra è $s^2 < (d + r)^2$, cioè $s < d + r$. Entrambe seguono da $|r - s| < d < r + s$: questo dà $r < s + d$, $d < r + s$ e $s < r + d$, e le prime due insieme danno $|d - r| < s$.
 
 (b) Il numero $h$ è positivo per (a). Se $H \ne A$, il triangolo $AHP$ ha un angolo retto in $H$, con $AH = |x|$ e $HP = h$, quindi $PA^2 = x^2 + h^2 = r^2$ per il teorema di Pitagora. Se $H = A$, allora $x = 0$ e $PA = h = r$. Allo stesso modo, con $HB = |d - x|$,
 $$ PB^2 = (d - x)^2 + h^2 = d^2 - 2dx + r^2 = d^2 - (d^2 + r^2 - s^2) + r^2 = s^2 , $$
-e ciò vale anche quando $H = B$. Quindi $P$ sta su entrambe le circonferenze. La perpendicolare per $H$ ha un punto $P$ alla distanza $h$ su ciascun lato di $AB$, quindi c'è un punto comune su ciascun lato.
+e questo vale anche quando $H = B$. Quindi $P$ sta su entrambe le circonferenze. La perpendicolare per $H$ ha un punto $P$ alla distanza $h$ su ciascun lato di $AB$, quindi c'è un punto comune su ciascun lato.
 :::
 
 ::: solution exr:cns-degree

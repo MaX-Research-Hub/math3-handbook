@@ -133,7 +133,7 @@ Per trovare la lunghezza $AB$ di uno stagno, due topografi segnano un punto $C$ 
 :::
 
 ::: exercise exr:cgr-bisect-construction {level=2}
-Per bisecare l'angolo $\angle BAC$ con un compasso, disegna una circonferenza di centro $A$ che interseca i lati dell'angolo in $B$ e $C$. Poi disegna due circonferenze con lo stesso raggio e centro in $B$ e $C$, e supponi che si intersechino in un punto $D$ interno all'angolo. Dimostra che la semiretta $AD$ divide a metà $\angle BAC$. (Il Capitolo 11 dimostra che queste circonferenze si intersecano.)
+Per dividere a metà l'angolo $\angle BAC$ con un compasso, disegna una circonferenza di centro $A$ che interseca i lati dell'angolo in $B$ e $C$. Poi disegna due circonferenze con lo stesso raggio e centro in $B$ e $C$, e supponi che si intersechino in un punto $D$ interno all'angolo. Dimostra che la semiretta $AD$ divide a metà $\angle BAC$. (Il Capitolo 11 dimostra che queste circonferenze si intersecano.)
 :::
 
 ::: exercise exr:cgr-pentagon {level=3}

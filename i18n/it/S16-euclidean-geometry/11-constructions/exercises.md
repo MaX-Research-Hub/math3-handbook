@@ -21,9 +21,9 @@ Di' se ogni enunciato è vero o falso. Per un enunciato falso, scrivi quello cor
 
 (b) La costruzione dell'asse del segmento funziona con qualsiasi raggio maggiore della metà del segmento.
 
-(c) Con riga e compasso ogni angolo può essere bisecato.
+(c) Con riga e compasso si può dividere a metà ogni angolo.
 
-(d) Con riga e compasso nessun angolo può essere trisecato.
+(d) Con riga e compasso non si può trisecare nessun angolo.
 
 (e) Ogni frazione è una lunghezza costruibile.
 
@@ -39,11 +39,11 @@ Descrivi come costruire gli angoli di (a) $60^\circ$, (b) $30^\circ$, (c) $15^\c
 :::
 
 ::: exercise exr:cns-touching {level=2}
-Due circonferenze hanno centri $A \ne B$ e raggi $r$ e $s$, con $d = AB$. Dimostra che se $d = r + s$, le circonferenze hanno esattamente un punto in comune, e che tale punto è compreso tra $A$ e $B$. Che cosa succede se $d = |r - s|$ e $r \ne s$?
+Due circonferenze hanno centri $A \ne B$ e raggi $r$ e $s$, con $d = AB$. Dimostra che se $d = r + s$, le circonferenze hanno esattamente un punto in comune, e che questo punto è compreso tra $A$ e $B$. Che cosa succede se $d = |r - s|$ e $r \ne s$?
 :::
 
 ::: exercise exr:cns-same-side {level=2}
-Nella @prop:cns-angle-bisector, sia $D'$ il punto comune delle due circonferenze sullo stesso lato di $BC$ rispetto ad $A$. Dimostra che se $D' \ne A$, la retta $AD'$ contiene anche la bisettrice di $\angle BAC$. Quando è $D' = A$?
+Nella @prop:cns-angle-bisector, sia $D'$ il punto comune delle due circonferenze che sta dalla stessa parte di $A$ rispetto a $BC$. Dimostra che se $D' \ne A$, la retta $AD'$ contiene anche la bisettrice di $\angle BAC$. Quando è $D' = A$?
 :::
 
 ::: exercise exr:cns-square {level=2}
@@ -51,15 +51,15 @@ Costruisci un quadrato con un lato dato $AB$, e dimostra che il risultato è un 
 :::
 
 ::: exercise exr:cns-hexagon {level=2}
-Disegna una circonferenza di centro $O$ e raggio $r$, e marca un punto $A_1$ su di essa. La circonferenza di centro $A_1$ e raggio $r$ incontra la prima circonferenza in $A_2$; la circonferenza di centro $A_2$ e raggio $r$ la incontra di nuovo in $A_3$, e così via. Dimostra che $A_7 = A_1$ e che $A_1 A_2 \ldots A_6$ è un esagono regolare.
+Disegna una circonferenza di centro $O$ e raggio $r$, e segna un suo punto $A_1$. La circonferenza di centro $A_1$ e raggio $r$ incontra la prima circonferenza in $A_2$; la circonferenza di centro $A_2$ e raggio $r$ la incontra di nuovo in $A_3$, e così via. Dimostra che $A_7 = A_1$ e che $A_1 A_2 \ldots A_6$ è un esagono regolare.
 :::
 
 ::: exercise exr:cns-perp-end {level=2}
-Un segmento $AB$ termina in $A$, e non c'è spazio per prolungarlo oltre $A$. Scegli un punto $C$ che non sta sulla retta $AB$. La circonferenza di centro $C$ passante per $A$ incontra la retta $AB$ di nuovo in $D$. Sia $E$ il punto di questa circonferenza tale che $DE$ sia un diametro. Dimostra che $AE \perp AB$. Che cosa succede se la circonferenza incontra la retta $AB$ solo in $A$?
+Un segmento $AB$ termina in $A$, e non c'è spazio per prolungarlo oltre $A$. Scegli un punto $C$ che non sta sulla retta $AB$. La circonferenza di centro $C$ passante per $A$ incontra la retta $AB$ di nuovo in $D$. Sia $E$ il punto di questa circonferenza per cui $DE$ è un diametro. Dimostra che $AE \perp AB$. Che cosa succede se la circonferenza incontra la retta $AB$ solo in $A$?
 :::
 
 ::: exercise exr:cns-ssa-count {level=2}
-Costruisci un triangolo $ABC$ con $\angle A = 45^\circ$, $AB = 8$ e $BC = a$. Per quali valori di $a$ non esiste alcun triangolo, esiste un triangolo, esistono due triangoli? Dai esattamente la distanza da $B$ all'altro lato.
+Costruisci un triangolo $ABC$ con $\angle A = 45^\circ$, $AB = 8$ e $BC = a$. Per quali valori di $a$ non esiste alcun triangolo, esiste un triangolo, esistono due triangoli? Dai il valore esatto della distanza da $B$ all'altro lato.
 :::
 
 ::: exercise exr:cns-mean {level=2}
@@ -83,7 +83,7 @@ Un punto $P$ dista 10 cm dal centro $O$ di una circonferenza di raggio 6 cm. Le 
 :::
 
 ::: exercise exr:cns-common-tangents {level=3}
-Due circonferenze hanno centri $O_1$ e $O_2$ e raggi $r_1 > r_2$, e ciascuna è esterna all'altra. Costruisci una retta che sia tangente a entrambe le circonferenze, con le due circonferenze dalla stessa parte rispetto alla retta. (Suggerimento: disegna la circonferenza di centro $O_1$ e raggio $r_1 - r_2$, e una tangente ad essa condotta da $O_2$.)
+Due circonferenze hanno centri $O_1$ e $O_2$ e raggi $r_1 > r_2$, e ciascuna è esterna all'altra. Costruisci una retta che sia tangente a entrambe le circonferenze, con le due circonferenze dalla stessa parte rispetto alla retta. (Suggerimento: disegna la circonferenza di centro $O_1$ e raggio $r_1 - r_2$, e una sua tangente da $O_2$.)
 :::
 
 ::: exercise exr:cns-wrong-trisection {level=3}
@@ -113,7 +113,7 @@ Un pentagono regolare $ABCDE$ ha lato 1 e diagonale $d$, quindi $AC = AD = d$.
 :::
 
 ::: exercise exr:cns-compass-double {level=3}
-È consentito solo il compasso: niente riga. Dati due punti $A$ e $B$, costruisci il punto $C$ sulla retta $AB$, oltre $B$, tale che $AC = 2AB$, e dimostra che è corretto. (Suggerimento: cammina lungo la circonferenza di centro $B$ passante per $A$ a passi di lunghezza $AB$, come nell'@exr:cns-hexagon.)
+Si può usare solo il compasso, niente riga. Dati due punti $A$ e $B$, costruisci il punto $C$ sulla retta $AB$, oltre $B$, tale che $AC = 2AB$, e dimostra che è corretto. (Suggerimento: cammina lungo la circonferenza di centro $B$ passante per $A$ a passi di lunghezza $AB$, come nell'@exr:cns-hexagon.)
 :::
 
 ::: exercise exr:cns-two-lines {level=3}
@@ -121,7 +121,7 @@ Due rette si intersecano in $O$. Costruisci tutte le circonferenze di un dato ra
 :::
 
 ::: exercise exr:cns-prove-axiom {level=4}
-Dimostra l'Assioma 8 a partire dagli altri assiomi e dai teoremi dei Capitoli 1-8. Siano le circonferenze di centri $A$ e $B$ e raggi $r$ e $s$, e sia $d = AB$ con $|r - s| < d < r + s$. Appoggia un righello sulla retta $AB$ con $A$ in 0 e $B$ in $d$.
+Dimostra l'Assioma 8 a partire dagli altri assiomi e dai teoremi dei Capitoli 1-8. Le circonferenze abbiano centri $A$ e $B$ e raggi $r$ e $s$, e sia $d = AB$ con $|r - s| < d < r + s$. Appoggia un righello sulla retta $AB$ con $A$ in 0 e $B$ in $d$.
 
 (a) Sia $x = \dfrac{d^2 + r^2 - s^2}{2d}$. Dimostra che $|x| < r$. (Suggerimento: $|x| < r$ significa che $(d - r)^2 < s^2 < (d + r)^2$.)
 

@@ -27,7 +27,7 @@ Sia $ABCD$ un quadrilatero convesso. Allora $B$ e $D$ stanno da parti opposte de
 :::
 
 ::: proof
-Innanzitutto, $D$ non sta sulla retta $AC$. Se ci stesse, allora $A$ starebbe sulla retta $CD$, ma la convessità pone $A$ da una parte della retta $CD$. Allo stesso modo $B$ non sta sulla retta $AC$.
+Per prima cosa, $D$ non sta sulla retta $AC$. Se ci stesse, allora $A$ starebbe sulla retta $CD$, ma la convessità pone $A$ da una parte della retta $CD$. Allo stesso modo $B$ non sta sulla retta $AC$.
 
 Supponi che $B$ e $D$ stiano dalla stessa parte della retta $AC$. Per la convessità, $B$ sta rispetto alla retta $AD$ dalla parte di $C$. Quindi $B$ è all'interno dell'angolo $\angle CAD$ (@def:prf-angle). Inoltre per la convessità, $C$ sta rispetto alla retta $AB$ dalla parte di $D$, e rispetto alla retta $AD$ dalla parte di $B$. Quindi $C$ è all'interno dell'angolo $\angle BAD$. La somma degli angoli, @def:prf-axiom-protractor (c), dà ora due uguaglianze:
 $$ \angle CAD = \angle CAB + \angle BAD, \qquad \angle BAD = \angle BAC + \angle CAD. $$

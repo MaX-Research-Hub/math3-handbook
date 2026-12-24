@@ -11,7 +11,7 @@ reviewed_by: ""
 ::: answer chk:ara-axioms
 1. L'Assioma 7 (d) dà le aree 16 cm² e 12 cm², e (c) le somma, perché i pezzi non si sovrappongono: 28 cm².
 2. Sì. Ogni triangolo è una regione triangolare, e i due si incontrano al massimo in un vertice comune.
-3. La congruenza è stata definita per i triangoli nel Capitolo 2. Per due poligoni congruenti le aree uguali seguono: lo stesso taglio in triangoli funziona per entrambi, e (b) e (c) concludono.
+3. La congruenza è stata definita per i triangoli nel Capitolo 2. Per due poligoni congruenti l'uguaglianza delle aree è una conseguenza: lo stesso taglio in triangoli funziona per entrambi, e si conclude con (b) e (c).
 :::
 
 ::: answer chk:ara-formulas
@@ -23,7 +23,7 @@ reviewed_by: ""
 ::: answer chk:ara-same-base
 1. Il triangolo ha per base $AB$, e la sua altezza è la distanza da $P$ alla retta $AB$, che è l'altezza $h$ del parallelogramma. Quindi la sua area è $\tfrac12 \cdot AB \cdot h$.
 2. $PQ \parallel AB$, oppure $P = Q$ (per il @thm:ara-same-base-converse).
-3. Parte (c): la diagonale $BD$ seziona il quadrilatero convesso in due triangoli che non si sovrappongono.
+3. Parte (c): la diagonale $BD$ taglia il quadrilatero convesso in due triangoli che non si sovrappongono.
 :::
 
 ::: answer chk:ara-proofs
@@ -47,7 +47,7 @@ reviewed_by: ""
 ## Esercizi
 
 ::: solution exr:ara-numbers
-(a) $12 \cdot 5 = 60$ cm². (b) $\tfrac12 \cdot 9 \cdot 4 = 18$ cm². (c) $\tfrac12 (8 + 14) \cdot 6 = 66$ cm². (d) $\tfrac12 \cdot 10 \cdot 24 = 120$ cm² per la @prop:ara-diagonals. Le diagonali di un rombo si dimezzano a vicenda perpendicolarmente, quindi il lato è $\sqrt{5^2 + 12^2} = 13$ cm, e l'altezza è $120 / 13 \approx 9.23$ cm.
+(a) $12 \cdot 5 = 60$ cm². (b) $\tfrac12 \cdot 9 \cdot 4 = 18$ cm². (c) $\tfrac12 (8 + 14) \cdot 6 = 66$ cm². (d) $\tfrac12 \cdot 10 \cdot 24 = 120$ cm² per la @prop:ara-diagonals. Le diagonali di un rombo si dimezzano a vicenda e sono perpendicolari, quindi il lato è $\sqrt{5^2 + 12^2} = 13$ cm, e l'altezza è $120 / 13 \approx 9.23$ cm.
 :::
 
 ::: solution exr:ara-which-part
@@ -59,7 +59,7 @@ L'area è $\tfrac12 \cdot 14 \cdot 12 = 84$ cm². Per il @cor:ara-heights, l'alt
 :::
 
 ::: solution exr:ara-grid
-Il rettangolo con vertici $(1, 1)$ e $(7, 6)$ ha area 30. Fuori dal quadrilatero ci sono quattro triangoli e il quadrato unità in $(1, 5)$. I triangoli hanno cateti 6 e 1 in basso, 4 e 1 a destra, 4 e 1 in alto, e 1 e 4 a sinistra. Hanno area $3 + 2 + 2 + 2 + 1 = 10$, quindi il quadrilatero ha area 20. Verifica: la diagonale da $(1, 1)$ a $(6, 6)$ dà i triangoli con aree 12.5 e 7.5, per esempio con l'@exr:ara-shoelace.
+Il rettangolo con vertici $(1, 1)$ e $(7, 6)$ ha area 30. Fuori dal quadrilatero ci sono quattro triangoli e il quadrato unitario in $(1, 5)$. I triangoli hanno cateti 6 e 1 in basso, 4 e 1 a destra, 4 e 1 in alto, e 1 e 4 a sinistra. Hanno area $3 + 2 + 2 + 2 + 1 = 10$, quindi il quadrilatero ha area 20. Verifica: la diagonale da $(1, 1)$ a $(6, 6)$ dà i triangoli con aree 12.5 e 7.5, per esempio con l'@exr:ara-shoelace.
 :::
 
 ::: solution exr:ara-perimeter
@@ -69,7 +69,7 @@ Il rettangolo con vertici $(1, 1)$ e $(7, 6)$ ha area 30. Fuori dal quadrilatero
 :::
 
 ::: solution exr:ara-parallelogram-point
-Sia $h$ l'altezza del parallelogramma sulla base $AB$. La perpendicolare per $P$ alla retta $AB$ interseca le rette $AB$ e $DC$, e $P$ è compreso tra loro, quindi le distanze $x$ e $y$ da $P$ a tali rette soddisfano $x + y = h$. I triangoli $PAB$ e $PCD$ hanno basi $AB = CD$ e altezze $x$ e $y$. Quindi la somma delle loro aree è $\tfrac12 \cdot AB \cdot (x + y) = \tfrac12 \cdot AB \cdot h$, metà dell'area del parallelogramma.
+Sia $h$ l'altezza del parallelogramma sulla base $AB$. La perpendicolare per $P$ alla retta $AB$ incontra le rette $AB$ e $DC$, e $P$ è compreso tra i due punti d'incontro, quindi le distanze $x$ e $y$ da $P$ a tali rette soddisfano $x + y = h$. I triangoli $PAB$ e $PCD$ hanno basi $AB = CD$ e altezze $x$ e $y$. Quindi la somma delle loro aree è $\tfrac12 \cdot AB \cdot (x + y) = \tfrac12 \cdot AB \cdot h$, metà dell'area del parallelogramma.
 :::
 
 ::: solution exr:ara-butterfly
@@ -77,7 +77,7 @@ I triangoli $ABD$ e $ABC$ hanno la stessa base $AB$, e $D$ e $C$ stanno su una p
 :::
 
 ::: solution exr:ara-varignon
-Nel triangolo $ABD$, il segmento $DP$ è una mediana, quindi $\operatorname{area}(APD) = \tfrac12 \operatorname{area}(ABD)$. Nel triangolo $APD$, il segmento $PS$ è una mediana, quindi $\operatorname{area}(APS) = \tfrac12 \operatorname{area}(APD) = \tfrac14 \operatorname{area}(ABD)$. Allo stesso modo $\operatorname{area}(CRQ) = \tfrac14 \operatorname{area}(CDB)$, e i due angoli in $A$ e $C$ hanno insieme un quarto di $\operatorname{area}(ABCD)$, perché la diagonale $BD$ seziona $ABCD$ in $ABD$ e $CDB$. La diagonale $AC$ dà lo stesso risultato per gli angoli in $B$ e $D$. I quattro angoli hanno metà dell'area, quindi $PQRS$ ha l'altra metà.
+Nel triangolo $ABD$, il segmento $DP$ è una mediana, quindi $\operatorname{area}(APD) = \tfrac12 \operatorname{area}(ABD)$. Nel triangolo $APD$, il segmento $PS$ è una mediana, quindi $\operatorname{area}(APS) = \tfrac12 \operatorname{area}(APD) = \tfrac14 \operatorname{area}(ABD)$. Allo stesso modo $\operatorname{area}(CRQ) = \tfrac14 \operatorname{area}(CDB)$, e i due angoli in $A$ e $C$ hanno insieme un quarto di $\operatorname{area}(ABCD)$, perché la diagonale $BD$ taglia $ABCD$ in $ABD$ e $CDB$. La diagonale $AC$ dà lo stesso risultato per gli angoli in $B$ e $D$. I quattro angoli hanno metà dell'area, quindi $PQRS$ ha l'altra metà.
 :::
 
 ::: solution exr:ara-midpoint-triangle
@@ -85,7 +85,7 @@ La mediana $CF$ dà $\operatorname{area}(AFC) = \tfrac12 \operatorname{area}(ABC
 :::
 
 ::: solution exr:ara-dart
-Sia la retta $BD$ intersechi $AC$ in $O$. Con la rientranza in $D$, il punto $D$ è interno al triangolo $ABC$ e compreso tra $B$ e $O$. Il quadrilatero è il triangolo $ABC$ meno il triangolo $ADC$, quindi per la @prop:ara-parts la sua area è $\tfrac12 \cdot AC \cdot BO - \tfrac12 \cdot AC \cdot DO = \tfrac12 \cdot AC \cdot BD$.
+La retta $BD$ incontri $AC$ in $O$. Con la rientranza in $D$, il punto $D$ è interno al triangolo $ABC$ e compreso tra $B$ e $O$. Il quadrilatero è il triangolo $ABC$ meno il triangolo $ADC$, quindi per la @prop:ara-parts la sua area è $\tfrac12 \cdot AC \cdot BO - \tfrac12 \cdot AC \cdot DO = \tfrac12 \cdot AC \cdot BD$.
 :::
 
 ::: solution exr:ara-divide
@@ -97,7 +97,7 @@ Sia la retta $BD$ intersechi $AC$ in $O$. Con la rientranza in $D$, il punto $D$
 :::
 
 ::: solution exr:ara-pentagon
-Per $D$ traccia la parallela alla diagonale $CE$, e essa intersechi la retta $BC$ in $F$, oltre $C$. I triangoli $CDE$ e $CFE$ hanno la stessa base $CE$ e i vertici opposti su una parallela ad essa, quindi hanno la stessa area (per il @thm:ara-same-base). Quindi il pentagono ha l'area del quadrilatero $ABFE$. Ora applica l'@ex:ara-quad-to-triangle a $ABFE$: per $F$ traccia la parallela a $BE$, e essa intersechi la retta $AB$ in $G$. Il triangolo $AGE$ ha l'area del pentagono.
+Per $D$ traccia la parallela alla diagonale $CE$, che incontra la retta $BC$ in $F$, oltre $C$. I triangoli $CDE$ e $CFE$ hanno la stessa base $CE$ e i vertici opposti su una parallela a questa base, quindi hanno la stessa area (per il @thm:ara-same-base). Quindi il pentagono ha l'area del quadrilatero $ABFE$. Ora applica l'@ex:ara-quad-to-triangle a $ABFE$: per $F$ traccia la parallela a $BE$, che incontra la retta $AB$ in $G$. Il triangolo $AGE$ ha l'area del pentagono.
 :::
 
 ::: solution exr:ara-hexagon
@@ -117,15 +117,15 @@ La retta $CP$ passa per il punto $P$ interno al triangolo, quindi separa $A$ da 
 :::
 
 ::: hint exr:ara-fractions
-Scrivi entrambi i membri con denominatore 12, e taglia il quadrato unità in quadratini con lato $\tfrac1{12}$.
+Scrivi entrambi i membri con denominatore 12, e taglia il quadrato unitario in quadratini con lato $\tfrac1{12}$.
 :::
 
 ::: solution exr:ara-fractions
-Il quadrato unità è formato da 144 quadratini congruenti con lato $\tfrac1{12}$. Per (b) e (c) essi hanno aree uguali, che sommate danno 1, quindi ciascuno ha area $\tfrac1{144}$. Il rettangolo con lati $\tfrac8{12}$ e $\tfrac{15}{12}$ è formato da $8 \cdot 15 = 120$ quadratini, quindi per (c) la sua area è $\tfrac{120}{144} = \tfrac56$.
+Il quadrato unitario è formato da 144 quadratini congruenti con lato $\tfrac1{12}$. Per (b) e (c) hanno aree uguali, che sommate danno 1, quindi ciascuno ha area $\tfrac1{144}$. Il rettangolo con lati $\tfrac8{12}$ e $\tfrac{15}{12}$ è formato da $8 \cdot 15 = 120$ quadratini, quindi per (c) la sua area è $\tfrac{120}{144} = \tfrac56$.
 :::
 
 ::: hint exr:ara-heron
-Sia $c = AB$, sia $H$ il piede dell'altezza $h$ da $C$, e sia $x = AH$, contato come negativo se $H$ sta dal lato opposto rispetto ad $A$. Il teorema di Pitagora nei due triangoli rettangoli dà $b^2 - x^2 = h^2 = a^2 - (c - x)^2$. Risolvi per $x$, poi scrivi $4c^2h^2$ come differenza di due quadrati, due volte.
+Sia $c = AB$, sia $H$ il piede dell'altezza $h$ da $C$, e sia $x = AH$, preso negativo se $H$ sta dalla parte opposta di $A$ rispetto a $B$. Il teorema di Pitagora nei due triangoli rettangoli dà $b^2 - x^2 = h^2 = a^2 - (c - x)^2$. Risolvi per $x$, poi scrivi $4c^2h^2$ come differenza di due quadrati, due volte.
 :::
 
 ::: solution exr:ara-heron
@@ -141,7 +141,7 @@ Il lato superiore si sposta di 2 verso sinistra a ogni passo.
 ::: solution exr:ara-cut-parallelogram
 (a) I lati superiori sono da $(5, 1)$ a $(7, 1)$, poi da $(3, 1)$ a $(5, 1)$, poi da $(1, 1)$ a $(3, 1)$. L'ultimo condivide il pezzo da $(1, 1)$ a $(2, 1)$ con il lato superiore del rettangolo, da $(0, 1)$ a $(2, 1)$. Quindi la catena ha tre parallelogrammi, e tre passi del Caso 1 conducono al rettangolo.
 
-(b) Il parallelogramma con lato superiore da $(1, 1)$ a $(3, 1)$ perde il triangolo con vertici $B$, $(2, 1)$ e $(3, 1)$ alla sua estremi destra. Spostato di 2 verso sinistra, questo triangolo riempie il triangolo con vertici $A$, $(0, 1)$ e $(1, 1)$, e i pezzi formano il rettangolo.
+(b) Il parallelogramma con lato superiore da $(1, 1)$ a $(3, 1)$ perde il triangolo con vertici $B$, $(2, 1)$ e $(3, 1)$ alla sua estremità destra. Spostato di 2 verso sinistra, questo triangolo riempie il triangolo con vertici $A$, $(0, 1)$ e $(1, 1)$, e i pezzi formano il rettangolo.
 :::
 
 ::: hint exr:ara-two-squares

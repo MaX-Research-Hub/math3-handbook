@@ -33,11 +33,11 @@ Indica quale parte dell'Assioma 7, o quale teorema di questo capitolo, dà ciasc
 :::
 
 ::: exercise exr:ara-heights {level=1}
-Un triangolo ha per lati 13 cm, 14 cm e 15 cm, e l'altezza relativa al lato di 14 cm è 12 cm. Trova la sua area e le altre due altezze.
+Un triangolo ha i lati di 13 cm, 14 cm e 15 cm, e l'altezza relativa al lato di 14 cm è 12 cm. Trova la sua area e le altre due altezze.
 :::
 
 ::: exercise exr:ara-grid {level=1}
-Trova l'area del quadrilatero di vertici $(1, 1)$, $(7, 2)$, $(6, 6)$ e $(2, 5)$ col metodo dell'@ex:ara-coordinates. Verifica la risposta ritagliando il quadrilatero lungo una diagonale.
+Trova l'area del quadrilatero di vertici $(1, 1)$, $(7, 2)$, $(6, 6)$ e $(2, 5)$ col metodo dell'@ex:ara-coordinates. Verifica la risposta tagliando il quadrilatero lungo una diagonale.
 :::
 
 ::: exercise exr:ara-perimeter {level=1}
@@ -63,23 +63,23 @@ Siano $D$, $E$, $F$ i punti medi dei lati $BC$, $CA$, $AB$ del triangolo $ABC$. 
 :::
 
 ::: exercise exr:ara-dart {level=2}
-Un quadrilatero $ABCD$ con un'incavatura in $D$ ha le diagonali perpendicolari: la retta $BD$ è perpendicolare ad $AC$ e incontra il segmento $AC$. Dimostra che la sua area è comunque $\tfrac12 \cdot AC \cdot BD$.
+Un quadrilatero $ABCD$ con un'rientranza in $D$ ha le diagonali perpendicolari: la retta $BD$ è perpendicolare ad $AC$ e incontra il segmento $AC$. Dimostra che la sua area è comunque $\tfrac12 \cdot AC \cdot BD$.
 :::
 
 ::: exercise exr:ara-divide {level=2}
 (a) Un punto $D$ sul lato $BC$ del triangolo $ABC$ tale che $BD : DC = 2 : 3$. Trova il rapporto tra le aree di $ABD$ e $ADC$.
 
-(b) Una retta parallela a $BC$ seziona il triangolo $ABC$ in un triangolo e un trapezio di aree uguali. Incontra $AB$ in $D$. Trova $AD$ quando $AB = 10$ cm.
+(b) Una retta parallela a $BC$ taglia il triangolo $ABC$ in un triangolo e un trapezio di aree uguali. Incontra $AB$ in $D$. Trova $AD$ quando $AB = 10$ cm.
 
-(c) Dove deve incontrare una retta parallela a $BC$ il lato $AB$ per tagliare un triangolo di un terzo dell'area?
+(c) Dove deve incontrare una retta parallela a $BC$ il lato $AB$ per staccare un triangolo con un terzo dell'area?
 :::
 
 ::: exercise exr:ara-pentagon {level=2}
-Disegna un pentagono convesso $ABCDE$. Con la riga e la squadretta, costruisci un triangolo di stessa area, in due passi come nell'@ex:ara-quad-to-triangle. Spiega perché ogni passo conserva l'area.
+Disegna un pentagono convesso $ABCDE$. Con la riga e la squadretta, costruisci un triangolo con la stessa area, in due passi come nell'@ex:ara-quad-to-triangle. Spiega perché ogni passo conserva l'area.
 :::
 
 ::: exercise exr:ara-hexagon {level=2}
-Un esagono regolare ha il lato 6 cm. Il suo centro $O$ è unito ai sei vertici, e questo seziona l'esagono in sei triangoli equilateri. Trova l'area dell'esagono e la distanza da $O$ a ciascun lato. Verifica l'area con la @prop:ara-inradius.
+Un esagono regolare ha il lato 6 cm. Il suo centro $O$ è unito ai sei vertici, e questo taglia l'esagono in sei triangoli equilateri. Trova l'area dell'esagono e la distanza da $O$ a ciascun lato. Verifica l'area con la @prop:ara-inradius.
 :::
 
 ::: exercise exr:ara-opposite-sides {level=2}
@@ -87,7 +87,7 @@ I punti $P$ e $Q$ stanno da parti opposte della retta $AB$, e $\operatorname{are
 :::
 
 ::: exercise exr:ara-equal-thirds {level=3}
-Un punto $P$ interno al triangolo $ABC$ tale che $\operatorname{area}(PAB) = \operatorname{area}(PBC) = \operatorname{area}(PCA)$. Dimostra che la retta $CP$ passa per il punto medio di $AB$. Concludi che $P$ sta su tutte e tre le mediane.
+Un punto $P$ interno al triangolo $ABC$ è tale che $\operatorname{area}(PAB) = \operatorname{area}(PBC) = \operatorname{area}(PCA)$. Dimostra che la retta $CP$ passa per il punto medio di $AB$. Concludi che $P$ sta su tutte e tre le mediane.
 :::
 
 ::: exercise exr:ara-fractions {level=3}
@@ -105,15 +105,15 @@ Il parallelogramma $ABCD$ ha vertici $A = (0, 0)$, $B = (2, 0)$, $C = (7, 1)$ e 
 
 (a) Elenca i lati superiori dei parallelogrammi nella catena.
 
-(b) Nell'ultimo passo della catena, quale triangolo viene ritagliato e dove va?
+(b) Nell'ultimo passo della catena, quale triangolo viene tagliato e dove va?
 :::
 
 ::: exercise exr:ara-two-squares {level=3}
-Due quadrati hanno per lati 3 cm e 4 cm.
+Due quadrati hanno i lati di 3 cm e 4 cm.
 
-(a) Perché si possono ritagliare in pezzi che formano un solo quadrato? Quanto è il suo lato?
+(a) Perché si possono tagliare in pezzi che formano un solo quadrato? Quanto è il suo lato?
 
-(b) Metti i quadrati affiancati su una retta, il più grande a sinistra, in modo che formino una figura larga 7 cm. Sia $P$ il punto della retta inferiore a 3 cm dall'estremi sinistra. Traccia da $P$ un segmento all'angolo in alto a sinistra del quadrato grande e uno all'angolo in alto a destra del quadrato piccolo. Mostra che i tre pezzi formano un quadrato di lato 5 cm.
+(b) Metti i quadrati affiancati su una retta, il più grande a sinistra, in modo che formino una figura larga 7 cm. Sia $P$ il punto del bordo inferiore a 3 cm dall'estremità sinistra. Traccia da $P$ un segmento all'angolo in alto a sinistra del quadrato grande e uno all'angolo in alto a destra del quadrato piccolo. Mostra che i tre pezzi formano un quadrato di lato 5 cm.
 :::
 
 ::: exercise exr:ara-shoelace {level=4}

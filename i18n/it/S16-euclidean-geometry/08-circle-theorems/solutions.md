@@ -143,7 +143,7 @@ I punti $E$ e $B$ stanno da parti opposte della retta $CF$. Infatti $F$ è compr
 :::
 
 ::: solution exr:cir-arc-locus
-Sia $M$ il punto medio di $AB$. È interno alla circonferenza (@lem:cir-inside), quindi la retta $MP$ è una secante, e incontra la circonferenza in un punto $P'$ della semiretta $MP$. Il punto $P'$ sta dalla parte di $AB$ in cui stanno $P$ e $C$ (@lem:prf-ray-one-side), quindi $\angle AP'B = \angle ACB = \angle APB$ per il @cor:cir-same-arc. Se $P \ne P'$, uno dei due è compreso tra $M$ e l'altro, e l'ragionamento con l'angolo esterno usato nella dimostrazione del @thm:cir-cyclic-converse mostra che gli angoli in $P$ e $P'$ sono diversi. Quindi $P = P'$.
+Sia $M$ il punto medio di $AB$. È interno alla circonferenza (@lem:cir-inside), quindi la retta $MP$ è una secante, e incontra la circonferenza in un punto $P'$ della semiretta $MP$. Il punto $P'$ sta dalla parte di $AB$ in cui stanno $P$ e $C$ (@lem:prf-ray-one-side), quindi $\angle AP'B = \angle ACB = \angle APB$ per il @cor:cir-same-arc. Se $P \ne P'$, uno dei due è compreso tra $M$ e l'altro, e il ragionamento con l'angolo esterno usato nella dimostrazione del @thm:cir-cyclic-converse mostra che gli angoli in $P$ e $P'$ sono diversi. Quindi $P = P'$.
 :::
 
 ::: solution exr:cir-tangent-chord-converse

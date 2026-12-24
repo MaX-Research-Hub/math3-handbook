@@ -174,13 +174,13 @@ $$ AB^2 + CD^2 = OA^2 + OB^2 + OC^2 + OD^2 = BC^2 + DA^2 . $$
 :::
 
 ::: hint exr:pyt-lunes
-Un semicerchio su un segmento di lunghezza $s$ ha area $\tfrac{\pi}{8} s^2$. Per (b), calcola l'area della figura formata dal triangolo e dai due semicerchi piccoli in due modi.
+Un semicirconferenza su un segmento di lunghezza $s$ ha area $\tfrac{\pi}{8} s^2$. Per (b), calcola l'area della figura formata dal triangolo e dai due semicerchi piccoli in due modi.
 :::
 
 ::: solution exr:pyt-lunes
 (a) I semicerchi hanno aree $\tfrac{\pi}{8} a^2$, $\tfrac{\pi}{8} b^2$ e $\tfrac{\pi}{8} c^2$, e $\tfrac{\pi}{8} a^2 + \tfrac{\pi}{8} b^2 = \tfrac{\pi}{8} c^2$ per il teorema di Pitagora.
 
-(b) Sia $T$ l'area del triangolo e $L$ l'area delle due lune. Il triangolo con i due semicerchi piccoli è la stessa figura del semicerchio grande con le due lune. Quindi $T + \tfrac{\pi}{8} a^2 + \tfrac{\pi}{8} b^2 = \tfrac{\pi}{8} c^2 + L$, e per (a), $L = T$. Ippocrate di Chio, nel V secolo a.C., trovò l'area di una luna di questo tipo per il triangolo rettangolo isoscele, la prima area esatta di una regione delimitata da archi di circonferenza [@oconnor1999hc]. Ibn al-Haytham, intorno al 1000 d.C., scrisse sulle aree di queste lune, e l'enunciato per ogni triangolo rettangolo gli è spesso attribuito [@oconnor1999ah].
+(b) Sia $T$ l'area del triangolo e $L$ l'area delle due lune. Il triangolo con i due semicerchi piccoli è la stessa figura del semicirconferenza grande con le due lune. Quindi $T + \tfrac{\pi}{8} a^2 + \tfrac{\pi}{8} b^2 = \tfrac{\pi}{8} c^2 + L$, e per (a), $L = T$. Ippocrate di Chio, nel V secolo a.C., trovò l'area di una luna di questo tipo per il triangolo rettangolo isoscele, la prima area esatta di una regione delimitata da archi di circonferenza [@oconnor1999hc]. Ibn al-Haytham, intorno al 1000 d.C., scrisse sulle aree di queste lune, e l'enunciato per ogni triangolo rettangolo gli è spesso attribuito [@oconnor1999ah].
 :::
 
 ::: hint exr:pyt-even-leg

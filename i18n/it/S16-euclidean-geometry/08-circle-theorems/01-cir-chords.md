@@ -1,5 +1,5 @@
 ---
-title: Corda e centro
+title: Corde e centro
 source: content/S16-euclidean-geometry/08-circle-theorems/01-cir-chords.md
 source_hash: "9c99af20"
 translator: agent

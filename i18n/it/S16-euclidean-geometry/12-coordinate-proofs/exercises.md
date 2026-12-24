@@ -17,7 +17,7 @@ Sia $A = (-2, 3)$ e $B = (6, -1)$.
 :::
 
 ::: exercise exr:cop-slopes-classify {level=1}
-Di' se le due rette sono parallele, perpendicolari o nessuna delle due.
+Di' se le due rette sono parallele, perpendicolari o nessuna delle due cose.
 
 (a) $y = 3x - 2$ e $6x - 2y = 7$.
 
@@ -33,11 +33,11 @@ Di' se le due rette sono parallele, perpendicolari o nessuna delle due.
 
 (b) Trova il centro e il raggio della circonferenza $x^2 + y^2 - 10y = 0$.
 
-(c) Il punto $(4, 1)$ è interno, sulla circonferenza o esterno alla circonferenza $x^2 + y^2 - 4x + 2y - 4 = 0$?
+(c) Il punto $(4, 1)$ è interno alla circonferenza, sta sulla circonferenza o è esterno alla circonferenza $x^2 + y^2 - 4x + 2y - 4 = 0$?
 :::
 
 ::: exercise exr:cop-right-check {level=1}
-Mostra in due modi che il triangolo di vertici $(1, 1)$, $(5, 3)$ e $(3, 7)$ ha un angolo retto: una volta con l'inverso del teorema di Pitagora e una volta con le pendenze. Il triangolo è anche isoscele?
+Mostra in due modi che il triangolo di vertici $(1, 1)$, $(5, 3)$ e $(3, 7)$ ha un angolo retto: una volta con l'inverso del teorema di Pitagora e una volta con i coefficienti angolari. Il triangolo è anche isoscele?
 :::
 
 ::: exercise exr:cop-tangent-line {level=1}
@@ -51,11 +51,11 @@ Trova la tangente alla circonferenza $x^2 + y^2 = 25$ nel punto $(3, -4)$ e nel 
 :::
 
 ::: exercise exr:cop-parallelogram-fourth {level=2}
-I punti $A = (1, 2)$, $B = (5, 3)$ e $C = (6, 7)$ sono tre vertici di un parallelogramma $ABCD$. Trova $D$ e verifica la tua risposta con le pendenze.
+I punti $A = (1, 2)$, $B = (5, 3)$ e $C = (6, 7)$ sono tre vertici di un parallelogramma $ABCD$. Trova $D$ e verifica la tua risposta con i coefficienti angolari.
 :::
 
 ::: exercise exr:cop-rhombus-diagonals {level=2}
-Dimostra con le coordinate che le diagonali di un rombo sono perpendicolari. Usa il posizionamento dell'@ex:cop-parallelogram con $a^2 = b^2 + c^2$.
+Dimostra con le coordinate che le diagonali di un rombo sono perpendicolari. Usa la collocazione dell'@ex:cop-parallelogram con $a^2 = b^2 + c^2$.
 :::
 
 ::: exercise exr:cop-rectangle-diagonals {level=2}
@@ -69,11 +69,11 @@ Poi dimostralo in un secondo modo, con il @thm:cop-apollonius nel triangolo $ABD
 :::
 
 ::: exercise exr:cop-isosceles-medians {level=2}
-Dimostra con le coordinate che in un triangolo $ABC$ con $AB = AC$ le mediane da $B$ e da $C$ sono uguali. Perché puoi usare qui il posizionamento $A = (0, 2h)$, $B = (-2b, 0)$, $C = (2b, 0)$, quando l'@pit:cop-special-position sconsiglia di farlo?
+Dimostra con le coordinate che in un triangolo $ABC$ con $AB = AC$ le mediane da $B$ e da $C$ sono uguali. Perché puoi usare qui la collocazione $A = (0, 2h)$, $B = (-2b, 0)$, $C = (2b, 0)$, quando il @pit:cop-special-position sconsiglia di farlo?
 :::
 
 ::: exercise exr:cop-perp-bisector-equation {level=2}
-Trova l'equazione dell'asse del segmento da $A = (1, 2)$ a $B = (5, 4)$ in due modi: con il punto medio e la pendenza, e dalla condizione $PA^2 = PB^2$ per $P = (x, y)$.
+Trova l'equazione dell'asse del segmento da $A = (1, 2)$ a $B = (5, 4)$ in due modi: con il punto medio e il coefficiente angolare, e dalla condizione $PA^2 = PB^2$ per $P = (x, y)$.
 :::
 
 ::: exercise exr:cop-centres-numbers {level=2}
@@ -95,13 +95,13 @@ Sia $E$ la dilatazione $(x, y) \mapsto (3x, 3y)$ della @prop:cop-enlargement.
 :::
 
 ::: exercise exr:cop-trapezoid-midsegment {level=2}
-Un trapezio $ABCD$ ha $AB \parallel DC$. Siano $M$ e $N$ i punti medi di $AD$ e $BC$. Dimostra con le coordinate che $MN \parallel AB$ e $MN = \frac12 (AB + DC)$. Quante lettere richiede il tuo posizionamento?
+Un trapezio $ABCD$ ha $AB \parallel DC$. Siano $M$ e $N$ i punti medi di $AD$ e $BC$. Dimostra con le coordinate che $MN \parallel AB$ e $MN = \frac12 (AB + DC)$. Quante lettere richiede il tua collocazione?
 :::
 
 ::: exercise exr:cop-shoelace {level=2}
 (a) Usa l'@eq:cop-triangle-area per trovare l'area del triangolo di vertici $(2, 1)$, $(7, 3)$ e $(4, 8)$.
 
-(b) Usa la formula del lacciolo della @sec:cop-choosing per trovare l'area del quadrilatero di vertici $(1, 1)$, $(7, 2)$, $(6, 6)$ e $(2, 5)$, in quest'ordine. Il Capitolo 10 ha trovato questa area ritagliando un rettangolo; confronta.
+(b) Usa la formula di Gauss dell'area della @sec:cop-choosing per trovare l'area del quadrilatero di vertici $(1, 1)$, $(7, 2)$, $(6, 6)$ e $(2, 5)$, in quest'ordine. Il Capitolo 10 ha trovato quest'area togliendo pezzi da un rettangolo: confronta.
 :::
 
 ::: exercise exr:cop-thales-converse {level=2}
@@ -118,7 +118,7 @@ $$ P = \bigl( x_1 + t(x_2 - x_1),\ y_1 + t(y_2 - y_1) \bigr) . $$
 :::
 
 ::: exercise exr:cop-varignon-line {level=3}
-Nel @thm:cop-varignon, sia $A \ne C$ e $B \ne D$. Mostra che i punti medi $P$, $Q$, $R$ sono allineati esattamente quando le rette $AC$ e $BD$ sono parallele o coincidenti. Fai un esempio di quattro punti $A$, $B$, $C$, $D$, nessuno dei quali allineato con gli altri tre, per cui ciò accade.
+Nel @thm:cop-varignon, sia $A \ne C$ e $B \ne D$. Mostra che i punti medi $P$, $Q$, $R$ sono allineati esattamente quando le rette $AC$ e $BD$ sono parallele o coincidenti. Fai un esempio di quattro punti $A$, $B$, $C$, $D$, a tre a tre non allineati, per cui questo accade.
 :::
 
 ::: exercise exr:cop-distance-line {level=3}
@@ -130,11 +130,11 @@ e che la distanza da $O$ a $\ell$ è $\frac{|r|}{\sqrt{p^2 + q^2}}$.
 :::
 
 ::: exercise exr:cop-line-points {level=3}
-Sia $\ell$ una retta per $P = (p, q)$. Se $\ell$ ha pendenza $m$, poni $u = \frac{1}{\sqrt{1 + m^2}}$ e $v = \frac{m}{\sqrt{1 + m^2}}$. Se $\ell$ è verticale, poni $u = 0$ e $v = 1$. Per ogni numero $t$ poni $X_t = (p + tu, q + tv)$. Mostra che $u^2 + v^2 = 1$, che ogni $X_t$ sta su $\ell$ con $P X_t = |t|$, e che ogni punto di $\ell$ è $X_t$ per un unico $t$.
+Sia $\ell$ una retta per $P = (p, q)$. Se $\ell$ ha coefficiente angolare $m$, poni $u = \frac{1}{\sqrt{1 + m^2}}$ e $v = \frac{m}{\sqrt{1 + m^2}}$. Se $\ell$ è verticale, poni $u = 0$ e $v = 1$. Per ogni numero $t$ poni $X_t = (p + tu, q + tv)$. Mostra che $u^2 + v^2 = 1$, che ogni $X_t$ sta su $\ell$ con $P X_t = |t|$, e che ogni punto di $\ell$ è $X_t$ per un unico $t$.
 :::
 
 ::: exercise exr:cop-euler-isosceles {level=3}
-Usa il posizionamento $A = (0, a)$, $B = (b, 0)$, $C = (c, 0)$ della @sec:cop-centres. Mostra che $AB = AC$ esattamente quando $b + c = 0$, e che allora $O$, $G$ e $H$ stanno tutti sull'asse $y$. Qual è la retta di Eulero di un triangolo isoscele non equilatero?
+Usa la collocazione $A = (0, a)$, $B = (b, 0)$, $C = (c, 0)$ della @sec:cop-centres. Mostra che $AB = AC$ esattamente quando $b + c = 0$, e che allora $O$, $G$ e $H$ stanno tutti sull'asse $y$. Qual è la retta di Eulero di un triangolo isoscele non equilatero?
 :::
 
 ::: exercise exr:cop-incentre {level=3}
@@ -146,7 +146,7 @@ Siano $A = (0, 0)$, $B = (4, 0)$ e $C = (0, 3)$.
 :::
 
 ::: exercise exr:cop-nine-point {level=4}
-Usa il posizionamento della @sec:cop-centres, e sia $N$ il punto medio di $OH$.
+Usa la collocazione della @sec:cop-centres, e sia $N$ il punto medio di $OH$.
 
 (a) Mostra che $N = \left( \frac{b + c}{4}, \frac{a^2 - bc}{4a} \right)$.
 

@@ -11,11 +11,11 @@ Indica il centro del triangolo $ABC$ che risponde a ciascuna domanda, e le tre r
 
 (a) Dove si dovrebbe scavare un pozzo perché sia alla stessa distanza da tre villaggi in $A$, $B$ e $C$?
 
-(b) Dove si trova il centro del stagno circolare più grande in un campo di forma $ABC$?
+(b) Dove sta il centro dello stagno rotondo più grande in un campo a forma di $ABC$?
 
-(c) Su cosa bilancia un triangolo di cartone ritagliato un temperino?
+(c) In quale punto un triangolo di cartoncino sta in equilibrio sulla punta di una matita?
 
-(d) Dove si incontrano le tre piegature delle pagine iniziali?
+(d) Dove si incontrano le tre pieghe della pagina iniziale?
 :::
 
 ::: exercise exr:ctr-right-numbers {level=1}
@@ -51,15 +51,15 @@ Trova il raggio della circonferenza inscritta nel triangolo con i lati
 :::
 
 ::: exercise exr:ctr-draw {level=1}
-Disegna un triangolo con lati di 6 cm, 7 cm e 8 cm con riga e compasso. Costruisci il circocentro $O$ con due assi del segmento, il baricentro $G$ con due mediane e l'ortocentro $H$ con due altezze. Misura $OG$ e $GH$, e confronta il loro rapporto con il @thm:ctr-euler-line. Poi disegna la terza retta di ciascun tipo come verifica.
+Disegna un triangolo con lati di 6 cm, 7 cm e 8 cm con riga e compasso. Costruisci il circocentro $O$ con due assi, il baricentro $G$ con due mediane e l'ortocentro $H$ con due altezze. Misura $OG$ e $GH$, e confronta il loro rapporto con il @thm:ctr-euler-line. Poi disegna la terza retta di ciascun tipo come verifica.
 :::
 
 ::: exercise exr:ctr-folds {level=1}
 Ritaglia un triangolo di carta.
 
-(a) Piega $A$ su $B$ e crea una piegatura. Quale retta del triangolo è la piegatura? Fai lo stesso per $B$ e $C$, e per $C$ e $A$. Quale centro ottieni?
+(a) Porta $A$ su $B$ e segna la piega. Quale retta del triangolo è la piega? Fai lo stesso per $B$ e $C$, e per $C$ e $A$. Quale centro ottieni?
 
-(b) Piega attraverso $A$ in modo che il lato $AB$ cada lungo il lato $AC$. Quale retta è la piegatura? Quale centro danno le tre piegature di questo tipo?
+(b) Piega lungo una retta per $A$, in modo che il lato $AB$ cada sul lato $AC$. Quale retta è la piega? Quale centro danno le tre pieghe di questo tipo?
 
 (c) Come puoi piegare le tre mediane?
 :::
@@ -77,11 +77,11 @@ Sia $A = (0, 0)$, $B = (8, 0)$ e $C = (2, 6)$.
 :::
 
 ::: exercise exr:ctr-collinear {level=2}
-Siano $A$, $B$ e $C$ tre punti distinti su una retta $\ell$. Il Capitolo 8 mostra con il @cor:cir-line-twice che nessuna circonferenza passa per tutti e tre. Dimostra di nuovo con gli assi del segmento di $AB$ e $BC$.
+Siano $A$, $B$ e $C$ tre punti distinti su una retta $\ell$. Il Capitolo 8 mostra con il @cor:cir-line-twice che nessuna circonferenza passa per tutti e tre. Dimostralo di nuovo con gli assi di $AB$ e $BC$.
 :::
 
 ::: exercise exr:ctr-right-converse {level=2}
-In un triangolo $ABC$, il circocentro $O$ è il punto medio di $AB$. Allora $\angle C = 90^\circ$ per il @cor:cir-semicircle (a). Dimostra di nuovo senza circonferenze: usa i triangoli isosceli $OAC$ e $OBC$.
+In un triangolo $ABC$, il circocentro $O$ è il punto medio di $AB$. Allora $\angle C = 90^\circ$ per il @cor:cir-semicircle (a). Dimostralo di nuovo senza circonferenze: usa i triangoli isosceli $OAC$ e $OBC$.
 :::
 
 ::: exercise exr:ctr-six-triangles {level=2}
@@ -93,12 +93,12 @@ Nel triangolo $ABC$ con la mediana $AD$, una retta parallela a $BC$ incontra $AB
 :::
 
 ::: exercise exr:ctr-centroid-mean {level=2}
-Siano $A = (x_1, y_1)$, $B = (x_2, y_2)$ e $C = (x_3, y_3)$. Usa il punto medio $D$ di $BC$ e il fatto che $G$ si trova ai due terzi del percorso da $A$ a $D$ per dimostrare che
+Siano $A = (x_1, y_1)$, $B = (x_2, y_2)$ e $C = (x_3, y_3)$. Usa il punto medio $D$ di $BC$ e il fatto che $G$ si trova a due terzi del cammino da $A$ a $D$ per dimostrare che
 $$ G = \left( \tfrac{1}{3}(x_1 + x_2 + x_3), \ \tfrac{1}{3}(y_1 + y_2 + y_3) \right) . $$
 :::
 
 ::: exercise exr:ctr-obtuse-h {level=2}
-Sia $\angle C$ del triangolo $ABC$ ottuso, e sia $P$ il piede dell'altezza da $A$ sulla retta $BC$. Dimostra che $P$ appartiene alla semiretta opposta a $CB$, cosicché $P$ non sta sul lato $BC$. Usa il @cor:pll-one-obtuse.
+Sia $\angle C$ del triangolo $ABC$ ottuso, e sia $P$ il piede dell'altezza da $A$ sulla retta $BC$. Dimostra che $P$ appartiene alla semiretta opposta a $CB$, quindi $P$ non sta sul lato $BC$. Usa il @cor:pll-one-obtuse.
 :::
 
 ::: exercise exr:ctr-incentre-euler {level=2}
@@ -106,11 +106,11 @@ Sia $AB = AC$ in un triangolo $ABC$ non equilatero. Dimostra che l'incentro sta 
 :::
 
 ::: exercise exr:ctr-student-gap {level=2}
-Uno studente dimostra il @thm:ctr-incentre in questo modo: «Le bisettrici di $\angle B$ e $\angle C$ si incontrano in $I$. Per il @thm:iso-angle-bisector (a), $I$ è alla stessa distanza dai tre lati. Per il @thm:iso-angle-bisector (b), $I$ sta sulla bisettrice di $\angle A$.» Lo studente disegna un triangolo con $\angle A = 120^\circ$. Che cosa deve verificare lo studente prima di usare la parte (b) in $A$? Perché un punto interno a un angolo di $120^\circ$ può essere alla stessa distanza dalle rette delle due semirette senza stare sulla bisettrice? Come evita il controllo la dimostrazione nel testo?
+Uno studente dimostra il @thm:ctr-incentre in questo modo: «Le bisettrici di $\angle B$ e $\angle C$ si incontrano in $I$. Per il @thm:iso-angle-bisector (a), $I$ è alla stessa distanza dai tre lati. Per il @thm:iso-angle-bisector (b), $I$ sta sulla bisettrice di $\angle A$.» Lo studente disegna un triangolo con $\angle A = 120^\circ$. Che cosa deve verificare lo studente prima di usare la parte (b) in $A$? Perché un punto interno a un angolo di $120^\circ$ può essere alla stessa distanza dalle rette delle due semirette senza stare sulla bisettrice? In che modo la dimostrazione del testo evita questa verifica?
 :::
 
 ::: exercise exr:ctr-circumcentre-position {level=3}
-Sia $O$ il circocentro di un triangolo $ABC$, e supponi che $O$ non stia sulla retta $AB$. Usa il teorema dell'angolo alla circonferenza (@thm:cir-inscribed) per dimostrare: se $\angle C < 90^\circ$, allora $C$ e $O$ stanno dalla stessa parte della retta $AB$; se $\angle C > 90^\circ$, stanno da parti opposte. Deduci che il circocentro di un triangolo acutangolo è interno ad esso.
+Sia $O$ il circocentro di un triangolo $ABC$, e supponi che $O$ non stia sulla retta $AB$. Usa il teorema dell'angolo alla circonferenza (@thm:cir-inscribed) per dimostrare: se $\angle C < 90^\circ$, allora $C$ e $O$ stanno dalla stessa parte della retta $AB$; se $\angle C > 90^\circ$, stanno da parti opposte. Deduci che il circocentro di un triangolo acutangolo è interno al triangolo.
 :::
 
 ::: exercise exr:ctr-centroid-parallelogram {level=3}
@@ -132,7 +132,7 @@ Dimostra che un triangolo è equilatero in ciascuno di questi casi.
 :::
 
 ::: exercise exr:ctr-tangent-lengths {level=3}
-Sia la circonferenza inscritta di $ABC$ tangente ai lati $BC$, $CA$, $AB$ in $X$, $Y$, $Z$, e poni $a = BC$, $b = CA$, $c = AB$ e $s = \tfrac{1}{2}(a + b + c)$.
+La circonferenza inscritta di $ABC$ tocca i lati $BC$, $CA$, $AB$ in $X$, $Y$, $Z$. Poni $a = BC$, $b = CA$, $c = AB$ e $s = \tfrac{1}{2}(a + b + c)$.
 
 (a) Dimostra che $AY = AZ$, $BZ = BX$ e $CX = CY$.
 
@@ -152,15 +152,15 @@ Sia $ABC$ un triangolo con ortocentro $H$, e siano $D$, $E$, $F$ i punti medi di
 
 (b) Dimostra nello stesso modo che $DFKM$ è un rettangolo.
 
-(c) I due rettangoli hanno la diagonale comune $FM$. Concludi che $D$, $E$, $F$, $K$, $L$, $M$ stanno sulla circonferenza di diametro $FM$, e che $DK$ è pure un diametro.
+(c) I due rettangoli hanno la diagonale comune $FM$. Concludi che $D$, $E$, $F$, $K$, $L$, $M$ stanno sulla circonferenza di diametro $FM$, e che $DK$ è anche un diametro.
 
-(d) Sia $P$ il piede dell'altezza da $A$. Usa la @prop:ctr-right-triangle nel triangolo $KPD$ per dimostrare che $P$ sta sulla stessa circonferenza. Gli altri due piedi seguono nello stesso modo.
+(d) Sia $P$ il piede dell'altezza da $A$. Usa la @prop:ctr-right-triangle nel triangolo $KPD$ per dimostrare che $P$ sta sulla stessa circonferenza. Per gli altri due piedi si procede allo stesso modo.
 
 (e) La dimostrazione del @thm:ctr-euler-line dà $AH \parallel OD$ e $AH = 2\,OD$ quando $O$ non sta sulla retta $AD$. Usa i parallelogrammi $AKDO$ e $KHDO$ per dimostrare che il centro della circonferenza è il punto medio di $OH$ e che il suo raggio è $\tfrac{1}{2} R$.
 :::
 
 ## Parliamone
 
-1. Un amico disegna dieci triangoli, e in ciascuno le tre mediane sembrano incontrarsi. Discuti cosa mostrano i disegni e cosa non possono mostrare. Usa il @pit:ctr-drawing.
-2. Spiega a un compagno perché la dimostrazione del @thm:ctr-orthocentre ha bisogno dell'assioma delle parallele, e quale passo della dimostrazione del @thm:ctr-circumcentre ne ha bisogno a sua volta.
-3. Progetto: disegna un grande triangolo acutangolo su un foglio A3, e segna i quattro centri e la circonferenza dei nove punti. Poi sposta un vertice passo dopo passo finché il triangolo diventa ottuso, e registra come si muove ciascun centro.
+1. Un amico disegna dieci triangoli, e in ciascuno le tre mediane sembrano incontrarsi. Discuti che cosa mostrano i disegni e che cosa non possono mostrare. Usa il @pit:ctr-drawing.
+2. Spiega a un compagno perché la dimostrazione del @thm:ctr-orthocentre ha bisogno dell'assioma delle parallele, e quale passo della dimostrazione del @thm:ctr-circumcentre ne ha bisogno anche lui.
+3. Progetto: disegna un grande triangolo acutangolo su un foglio A3, e segna i quattro centri e la circonferenza dei nove punti. Poi sposta un vertice passo dopo passo finché il triangolo diventa ottusangolo, e registra come si muove ciascun centro.

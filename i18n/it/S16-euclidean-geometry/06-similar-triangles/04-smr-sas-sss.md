@@ -31,7 +31,7 @@ allora $\triangle ABC \sim \triangle DEF$.
 :::
 
 ::: proof
-Sia $k$ il rapporto comune. Se $k = 1$, i triangoli sono congruenti per LLL (@thm:cgr-sss). Altrimenti possiamo dare i nomi  in modo che $k < 1$, e poniamo i punti $B'$ su $AB$ e $C'$ su $AC$ con $AB' = DE$ e $AC' = DF$, come nella dimostrazione del @thm:smr-sas. Di nuovo $AB'/AB = k = AC'/AC$, quindi $B'C'$ è parallela a $BC$, e $\triangle AB'C' \sim \triangle ABC$ con rapporto $k$. In particolare $B'C' = k \cdot BC = EF$. Ora i triangoli $AB'C'$ e $DEF$ hanno tre coppie di lati uguali, quindi sono congruenti per LLL, e come prima $\triangle ABC \sim \triangle DEF$.
+Sia $k$ il rapporto comune. Se $k = 1$, i triangoli sono congruenti per LLL (@thm:cgr-sss). Altrimenti possiamo dare i nomi in modo che $k < 1$, e poniamo i punti $B'$ su $AB$ e $C'$ su $AC$ con $AB' = DE$ e $AC' = DF$, come nella dimostrazione del @thm:smr-sas. Di nuovo $AB'/AB = k = AC'/AC$, quindi $B'C'$ è parallela a $BC$, e $\triangle AB'C' \sim \triangle ABC$ con rapporto $k$. In particolare $B'C' = k \cdot BC = EF$. Ora i triangoli $AB'C'$ e $DEF$ hanno tre coppie di lati uguali, quindi sono congruenti per LLL, e come prima $\triangle ABC \sim \triangle DEF$.
 :::
 
 In entrambe le dimostrazioni la copia $AB'C'$ è simile ad $ABC$ grazie al taglio parallelo, e poi congruente a $DEF$ grazie a un criterio del Capitolo 2. Questo è l'intero metodo del capitolo.

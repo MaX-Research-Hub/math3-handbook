@@ -123,9 +123,9 @@ Le diagonali del quadrilatero $ABCD$ sono perpendicolari e si incontrano in un p
 ::: exercise exr:pyt-lunes {level=3 source=heath1921v1}
 Disegna tre semicerchi, verso l'esterno, sui lati di un triangolo rettangolo $ABC$ con angolo retto in $C$.
 
-(a) Dimostra che il semicerchio sull'ipotenusa ha la stessa area degli altri due insieme.
+(a) Dimostra che il semicirconferenza sull'ipotenusa ha la stessa area degli altri due insieme.
 
-(b) Ora ribalta il semicerchio su $AB$ attraverso il triangolo, in modo che passi per $C$ (il Capitolo 8 dimostra che è così). Le parti dei due semicerchi piccoli che ne restano fuori sono due regioni a forma di luna, dette lune. Dimostra che le due lune insieme hanno la stessa area del triangolo.
+(b) Ora ribalta il semicirconferenza su $AB$ attraverso il triangolo, in modo che passi per $C$ (il Capitolo 8 dimostra che è così). Le parti dei due semicerchi piccoli che ne restano fuori sono due regioni a forma di luna, dette lune. Dimostra che le due lune insieme hanno la stessa area del triangolo.
 :::
 
 ::: exercise exr:pyt-even-leg {level=3}

@@ -12,7 +12,7 @@ Ritaglia un triangolo di cartoncino rigido e prova a equilibrarlo sulla punta di
 Una **mediana di un triangolo** è il segmento che va da un vertice al punto medio del lato opposto.
 :::
 
-Un triangolo $ABC$ ha tre mediane. In questa sezione $D$, $E$ e $F$ sono i punti medi di $BC$, $CA$ e $AB$, quindi le mediane sono $AD$, $BE$ e $CF$ (@fig:ctr-centroid). In statistica, la mediana di una lista di numeri è un concetto diverso con lo stesso nome.
+Un triangolo $ABC$ ha tre mediane. In questa sezione $D$, $E$ e $F$ sono i punti medi di $BC$, $CA$ e $AB$, quindi le mediane sono $AD$, $BE$ e $CF$ (@fig:ctr-centroid). In statistica la mediana di una lista di numeri è un'altra cosa con lo stesso nome.
 
 ::: theorem thm:ctr-centroid (Le mediane sono concorrenti)
 Le tre mediane di un triangolo $ABC$ si incontrano in un punto $G$. Questo punto divide ciascuna mediana nel rapporto $2 : 1$ a partire dal vertice:
@@ -20,7 +20,7 @@ $$ AG = 2\,GD , \qquad BG = 2\,GE , \qquad CG = 2\,GF . $$
 :::
 
 ::: figure fig:ctr-centroid {fig=s16-ctr-centroid width=0.57}
-Le mediane $AD$, $BE$ e $CF$ si incontrano in $G$. La corda dei punti medi $FE$ è parallelo a $BC$ e lungo la metà, e i triangoli colorati $GFE$ e $GCB$ sono simili nel rapporto $1 : 2$.
+Le mediane $AD$, $BE$ e $CF$ si incontrano in $G$. La corda dei punti medi $FE$ è parallela a $BC$ e lunga la metà, e i triangoli colorati $GFE$ e $GCB$ sono simili nel rapporto $1 : 2$.
 :::
 
 ::: proof
@@ -37,10 +37,10 @@ Ora fai lo stesso con le mediane $BE$ e $AD$. Si incontrano in un punto $G'$ del
 Il punto $G$ in cui si incontrano le tre mediane è il baricentro del triangolo.
 :::
 
-La dimostrazione ha trovato $G$ come il punto che si trova i due terzi del cammino da ogni vertice al punto medio del lato opposto. Una volta nota una mediana, questo fatto determina $G$ su di essa senza bisogno delle altre due mediane.
+La dimostrazione ha trovato $G$ come il punto che sta a due terzi del cammino da ogni vertice al punto medio del lato opposto. Una volta nota una mediana, questo fatto determina $G$ senza bisogno delle altre due mediane.
 
 ::: remark rem:ctr-balance (Perché il cartoncino si equilibra nel baricentro)
-Ritaglia il triangolo di cartoncino in strisce sottili parallele a $BC$. La mediana $AD$ taglia ogni striscia nel suo punto medio, per il teorema di Talete del Capitolo 6 (@exr:ctr-median-strips). Quindi ogni striscia si equilibra sulla mediana, e l'intero triangolo si equilibra sulla retta $AD$. Allo stesso modo si equilibra su $BE$ e su $CF$, quindi si equilibra nel punto $G$ che appartiene a tutte e tre le rette. Archimede diede questo ragionamento nel suo libro sull'equilibrio delle figure piane [@heath1897]. In N2 lo stesso punto appare come centro di massa, calcolato con gli integrali.
+Taglia il triangolo di cartoncino in strisce sottili parallele a $BC$. La mediana $AD$ taglia ogni striscia nel suo punto medio, per il teorema di Talete del Capitolo 6 (@exr:ctr-median-strips). Quindi ogni striscia si equilibra sulla mediana, e l'intero triangolo si equilibra sulla retta $AD$. Allo stesso modo si equilibra su $BE$ e su $CF$, quindi si equilibra nel punto $G$ che appartiene a tutte e tre le rette. Archimede diede questo ragionamento nel suo libro sull'equilibrio delle figure piane [@heath1897]. In N2 lo stesso punto appare come centro di massa, calcolato con gli integrali.
 :::
 
 ::: example ex:ctr-median-numbers (Lunghezze su una mediana)
@@ -48,7 +48,7 @@ In un triangolo $ABC$ la mediana $AD$ è lunga 12 cm. Allora $AG = 8$ cm e $GD =
 :::
 
 ::: example ex:ctr-centroid-coordinates (Il baricentro in coordinate)
-Sia $A = (0, 0)$, $B = (6, 0)$ e $C = (0, 9)$. Il punto medio di $BC$ è $D = (3, 4.5)$. Il punto che si trova due terzi del cammino da $A$ a $D$ è $G = (2, 3)$. Le sue coordinate sono le medie delle coordinate dei vertici: $\tfrac{1}{3}(0 + 6 + 0) = 2$ e $\tfrac{1}{3}(0 + 0 + 9) = 3$. L'@exr:ctr-centroid-mean mostra che ciò vale per ogni triangolo.
+Sia $A = (0, 0)$, $B = (6, 0)$ e $C = (0, 9)$. Il punto medio di $BC$ è $D = (3, 4.5)$. Il punto che sta a due terzi del cammino da $A$ a $D$ è $G = (2, 3)$. Le sue coordinate sono le medie delle coordinate dei vertici: $\tfrac{1}{3}(0 + 6 + 0) = 2$ e $\tfrac{1}{3}(0 + 0 + 9) = 3$. L'@exr:ctr-centroid-mean mostra che è così per ogni triangolo.
 :::
 
 ::: check chk:ctr-centroid

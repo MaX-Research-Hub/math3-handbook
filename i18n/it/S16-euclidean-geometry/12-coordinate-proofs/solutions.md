@@ -11,18 +11,18 @@ reviewed_by: ""
 ::: answer chk:cop-axes
 1. $\left( \frac{-3 + 7}{2}, \frac{5 - 1}{2} \right) = (2, 2)$.
 2. Per @eq:cop-section con $m = 2$ e $n = 1$: $\left( \frac{0 + 2 \cdot 9}{3}, \frac{0 + 2 \cdot 6}{3} \right) = (6, 4)$.
-3. I piedi nascono dal @thm:pll-perpendicular-exists. La dimostrazione del @thm:cop-coordinates usa l'assioma delle parallele attraverso il @cor:pll-perp-to-parallel: una retta perpendicolare all'asse $y$ incontra ogni retta verticale ed è perpendicolare ad essa.
+3. I piedi esistono per il @thm:pll-perpendicular-exists. La dimostrazione del @thm:cop-coordinates usa l'assioma delle parallele attraverso il @cor:pll-perp-to-parallel: una retta perpendicolare all'asse $y$ incontra ogni retta verticale e le è perpendicolare.
 :::
 
 ::: answer chk:cop-lines
-1. La pendenza è $\frac{-4 - 4}{3 - (-1)} = -2$, e la retta è $y - 4 = -2(x + 1)$, cioè $y = -2x + 2$.
-2. La seconda retta è $y = -\frac32 x + \frac52$. Il prodotto delle pendenze è $\frac23 \cdot \left( -\frac32 \right) = -1$, quindi le rette sono perpendicolari.
+1. Il coefficiente angolare è $\frac{-4 - 4}{3 - (-1)} = -2$, e la retta è $y - 4 = -2(x + 1)$, cioè $y = -2x + 2$.
+2. La seconda retta è $y = -\frac32 x + \frac52$. Il prodotto dei coefficienti angolari è $\frac23 \cdot \left( -\frac32 \right) = -1$, quindi le rette sono perpendicolari.
 3. Se $m_1 = m_2$, le rette sono parallele o coincidenti, e non è detto che si incontrino. La dimostrazione richiede un punto comune $P$.
 :::
 
 ::: answer chk:cop-choosing
-1. Un rettangolo è determinato da due lati adiacenti una volta scelte le assi, quindi servono 2 lettere, per esempio $A = (0, 0)$, $B = (a, 0)$, $C = (a, c)$, $D = (0, c)$. Un quadrato richiede 1 lettera.
-2. La costruzione ha solo 2 lettere e presenta un angolo retto in $A$. Quindi lo studente ha dimostrato il fatto solo per i rettangoli.
+1. Un rettangolo è determinato da due lati adiacenti una volta scelti gli assi, quindi servono 2 lettere, per esempio $A = (0, 0)$, $B = (a, 0)$, $C = (a, c)$, $D = (0, c)$. Un quadrato richiede 1 lettera.
+2. La collocazione ha solo 2 lettere e ha un angolo retto in $A$. Quindi lo studente ha dimostrato il fatto solo per i rettangoli.
 3. Per l'@eq:cop-median, $AD^2 = \frac{2 \cdot 16 + 2 \cdot 36 - 64}{4} = 10$, quindi $AD = \sqrt{10} \approx 3.16$.
 4. $p = 4$, $q = 1$, $u = 1$, $v = 3$, quindi l'area è $\frac12 |12 - 1| = \frac{11}{2}$.
 :::
@@ -30,7 +30,7 @@ reviewed_by: ""
 ::: answer chk:cop-centres
 1. $\left( \frac{-2 + 4 + 1}{3}, \frac{1 - 3 + 8}{3} \right) = (1, 2)$.
 2. $H = \left( 0, -\frac{(-1) \cdot 4}{2} \right) = (0, 2)$, $O = \left( \frac32, \frac{4 - 4}{4} \right) = \left( \frac32, 0 \right)$ e $G = \left( 1, \frac23 \right)$. Allora $\frac13 (0 + 3) = 1$ e $\frac13 (2 + 0) = \frac23$. Qui $H = A$ e $O$ è il punto medio di $BC$: il triangolo ha un angolo retto in $A$.
-3. La retta $BC$ è l'asse $x$, quindi la perpendicolare ad essa per $A$ è la retta verticale per $A$, cioè l'asse $y$.
+3. La retta $BC$ è l'asse $x$, quindi la sua perpendicolare per $A$ è la retta verticale per $A$, cioè l'asse $y$.
 :::
 
 ::: answer chk:cop-circles
@@ -40,9 +40,9 @@ reviewed_by: ""
 :::
 
 ::: answer chk:cop-compare
-1. Molte risposte sono possibili. Per esempio, il teorema di Varignon è meglio con le coordinate, perché la dimostrazione sta in due righe e copre tutti i quadrilateri. Il teorema dell'angolo alla circonferenza è meglio in modo sintetico, perché riguarda gli angoli.
-2. Gli strumenti di questo capitolo possono solo verificare se un angolo è retto, tramite le pendenze. Non possono confrontare due angoli che non sono retti.
-3. Capitolo 3. Questo capitolo lo ha usato nella dimostrazione del @thm:cop-coordinates, attraverso il @cor:pll-perp-to-parallel, e quindi in ogni risultato successivo.
+1. Molte risposte sono possibili. Per esempio, il teorema di Varignon riesce meglio con le coordinate, perché la dimostrazione sta in due righe e copre tutti i quadrilateri. Il teorema dell'angolo alla circonferenza riesce meglio in modo sintetico, perché riguarda gli angoli.
+2. Gli strumenti di questo capitolo possono solo verificare se un angolo è retto, tramite i coefficienti angolari. Non possono confrontare due angoli che non sono retti.
+3. Il Capitolo 3. Questo capitolo lo ha usato nella dimostrazione del @thm:cop-coordinates, attraverso il @cor:pll-perp-to-parallel, e quindi in ogni risultato successivo.
 :::
 
 ## Esercizi
@@ -56,13 +56,13 @@ reviewed_by: ""
 :::
 
 ::: solution exr:cop-slopes-classify
-(a) La seconda retta è $y = 3x - \frac72$. Entrambe le pendenze valgono 3, quindi le rette sono parallele.
+(a) La seconda retta è $y = 3x - \frac72$. Entrambi i coefficienti angolari valgono 3, quindi le rette sono parallele.
 
-(b) Il prodotto delle pendenze è $-1$, quindi sono perpendicolari.
+(b) Il prodotto dei coefficienti angolari è $-1$, quindi sono perpendicolari.
 
-(c) Le pendenze sono $-\frac23$ e $\frac32$, con prodotto $-1$, quindi sono perpendicolari.
+(c) I coefficienti angolari sono $-\frac23$ e $\frac32$, con prodotto $-1$, quindi sono perpendicolari.
 
-(d) Le pendenze sono $2$ e $-2$, con prodotto $-4$. Non sono né parallele né perpendicolari.
+(d) I coefficienti angolari sono $2$ e $-2$, con prodotto $-4$. Non sono né parallele né perpendicolari.
 :::
 
 ::: solution exr:cop-circle-centre
@@ -74,7 +74,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:cop-right-check
-Sia $P = (1, 1)$, $Q = (5, 3)$ e $R = (3, 7)$. Allora $PQ^2 = 16 + 4 = 20$, $QR^2 = 4 + 16 = 20$ e $PR^2 = 4 + 36 = 40$. Poiché $PQ^2 + QR^2 = PR^2$, il @thm:pyt-converse dà un angolo retto in $Q$. Con le pendenze: $PQ$ ha pendenza $\frac{2}{4} = \frac12$ e $QR$ ha pendenza $\frac{4}{-2} = -2$, con prodotto $-1$ (@thm:cop-perpendicular). Poiché $PQ = QR$, il triangolo è anche isoscele.
+Sia $P = (1, 1)$, $Q = (5, 3)$ e $R = (3, 7)$. Allora $PQ^2 = 16 + 4 = 20$, $QR^2 = 4 + 16 = 20$ e $PR^2 = 4 + 36 = 40$. Poiché $PQ^2 + QR^2 = PR^2$, il @thm:pyt-converse dà un angolo retto in $Q$. Con i coefficienti angolari: $PQ$ ha coefficiente angolare $\frac{2}{4} = \frac12$ e $QR$ ha coefficiente angolare $\frac{4}{-2} = -2$, con prodotto $-1$ (@thm:cop-perpendicular). Poiché $PQ = QR$, il triangolo è anche isoscele.
 :::
 
 ::: solution exr:cop-tangent-line
@@ -88,27 +88,27 @@ Per @eq:cop-tangent, $3x - 4y = 25$ in $(3, -4)$, e $-5x = 25$, cioè $x = -5$, 
 :::
 
 ::: solution exr:cop-parallelogram-fourth
-Le diagonali $AC$ e $BD$ hanno lo stesso punto medio, quindi $x_D = x_A + x_C - x_B = 2$ e $y_D = y_A + y_C - y_B = 6$: $D = (2, 6)$. Verifica: $AB$ e $DC$ hanno pendenza $\frac14$, e $BC$ e $AD$ hanno pendenza 4.
+Le diagonali $AC$ e $BD$ hanno lo stesso punto medio, quindi $x_D = x_A + x_C - x_B = 2$ e $y_D = y_A + y_C - y_B = 6$: $D = (2, 6)$. Verifica: $AB$ e $DC$ hanno coefficiente angolare $\frac14$, e $BC$ e $AD$ hanno coefficiente angolare 4.
 :::
 
 ::: solution exr:cop-rhombus-diagonals
-Con $A = (0, 0)$, $B = (a, 0)$, $D = (b, c)$ e $C = (a + b, c)$, la condizione $AB = AD$ è $a^2 = b^2 + c^2$. Se $b = a$ oppure $b = -a$, allora $c = 0$, il che è falso. Quindi $AC$ ha pendenza $\frac{c}{a + b}$ e $BD$ ha pendenza $\frac{c}{b - a}$. Il prodotto è $\frac{c^2}{b^2 - a^2} = \frac{c^2}{-c^2} = -1$, quindi $AC \perp BD$.
+Con $A = (0, 0)$, $B = (a, 0)$, $D = (b, c)$ e $C = (a + b, c)$, la condizione $AB = AD$ è $a^2 = b^2 + c^2$. Se $b = a$ oppure $b = -a$, allora $c = 0$, il che è falso. Quindi $AC$ ha coefficiente angolare $\frac{c}{a + b}$ e $BD$ ha coefficiente angolare $\frac{c}{b - a}$. Il prodotto è $\frac{c^2}{b^2 - a^2} = \frac{c^2}{-c^2} = -1$, quindi $AC \perp BD$.
 :::
 
 ::: solution exr:cop-rectangle-diagonals
-Con lo stesso posizionamento, $AC^2 = (a + b)^2 + c^2$ e $BD^2 = (b - a)^2 + c^2$. Sono uguali quando $4ab = 0$, quindi $b = 0$ poiché $a > 0$. Allora $D = (0, c)$ e $C = (a, c)$. I lati $AB$ e $DC$ sono orizzontali e i lati $AD$ e $BC$ sono verticali, quindi tutti e quattro gli angoli sono retti (@thm:cop-perpendicular), e $ABCD$ è un rettangolo. Questo dimostra di nuovo il @thm:pgm-rectangle-rhombus (a).
+Con lo stessa collocazione, $AC^2 = (a + b)^2 + c^2$ e $BD^2 = (b - a)^2 + c^2$. Sono uguali quando $4ab = 0$, quindi $b = 0$ poiché $a > 0$. Allora $D = (0, c)$ e $C = (a, c)$. I lati $AB$ e $DC$ sono orizzontali e i lati $AD$ e $BC$ sono verticali, quindi tutti e quattro gli angoli sono retti (@thm:cop-perpendicular), e $ABCD$ è un rettangolo. Questo dimostra di nuovo il @thm:pgm-rectangle-rhombus (a).
 :::
 
 ::: solution exr:cop-parallelogram-law
-Con lo stesso posizionamento, $AC^2 + BD^2 = (a + b)^2 + c^2 + (b - a)^2 + c^2 = 2a^2 + 2(b^2 + c^2) = 2\,AB^2 + 2\,AD^2$. Secondo modo: le diagonali si dimezzano a vicenda in $M$, quindi $AM$ è una mediana del triangolo $ABD$, con $AM = \frac12 AC$ e $BM = \frac12 BD$. Per il @thm:cop-apollonius, $AB^2 + AD^2 = 2 \cdot \frac14 AC^2 + 2 \cdot \frac14 BD^2$. Moltiplica per 2.
+Con lo stessa collocazione, $AC^2 + BD^2 = (a + b)^2 + c^2 + (b - a)^2 + c^2 = 2a^2 + 2(b^2 + c^2) = 2\,AB^2 + 2\,AD^2$. Secondo modo: le diagonali si dimezzano a vicenda in $M$, quindi $AM$ è una mediana del triangolo $ABD$, con $AM = \frac12 AC$ e $BM = \frac12 BD$. Per il @thm:cop-apollonius, $AB^2 + AD^2 = 2 \cdot \frac14 AC^2 + 2 \cdot \frac14 BD^2$. Moltiplica per 2.
 :::
 
 ::: solution exr:cop-isosceles-medians
-Il punto medio di $AC$ è $(b, h)$, quindi il quadrato della mediana da $B$ è $(3b)^2 + h^2$. Il punto medio di $AB$ è $(-b, h)$, quindi il quadrato della mediana da $C$ è anch'esso $(3b)^2 + h^2$. Il posizionamento è lecito perché il teorema riguarda solo i triangoli isosceli. Ogni triangolo isoscele può essere posizionato così: poni $BC$ sull'asse $x$ e l'origine nel punto medio di $BC$. Allora $A$ sta sull'asse del segmento $BC$ (@thm:iso-perp-bisector), che è l'asse $y$.
+Il punto medio di $AC$ è $(b, h)$, quindi il quadrato della mediana da $B$ è $(3b)^2 + h^2$. Il punto medio di $AB$ è $(-b, h)$, quindi anche il quadrato della mediana da $C$ è $(3b)^2 + h^2$. La collocazione è lecito perché il teorema riguarda solo i triangoli isosceli. Ogni triangolo isoscele può essere posizionato così: poni $BC$ sull'asse $x$ e l'origine nel punto medio di $BC$. Allora $A$ sta sull'asse del segmento $BC$ (@thm:iso-perp-bisector), che è l'asse $y$.
 :::
 
 ::: solution exr:cop-perp-bisector-equation
-Il punto medio è $(3, 3)$, e $AB$ ha pendenza $\frac12$. Quindi la bisettrice ha pendenza $-2$: $y - 3 = -2(x - 3)$, cioè $2x + y = 9$. Secondo modo: $(x - 1)^2 + (y - 2)^2 = (x - 5)^2 + (y - 4)^2$ dà $-2x - 4y + 5 = -10x - 8y + 41$, quindi $8x + 4y = 36$, cioè $2x + y = 9$.
+Il punto medio è $(3, 3)$, e $AB$ ha coefficiente angolare $\frac12$. Quindi l'asse ha coefficiente angolare $-2$: $y - 3 = -2(x - 3)$, cioè $2x + y = 9$. Secondo modo: $(x - 1)^2 + (y - 2)^2 = (x - 5)^2 + (y - 4)^2$ dà $-2x - 4y + 5 = -10x - 8y + 41$, quindi $8x + 4y = 36$, cioè $2x + y = 9$.
 :::
 
 ::: solution exr:cop-centres-numbers
@@ -128,7 +128,7 @@ Qui $a = 4$, $b = -2$ e $c = 6$. Quindi $H = \left( 0, \frac{12}{4} \right) = (0
 :::
 
 ::: solution exr:cop-trapezoid-midsegment
-Poni $A = (0, 0)$, $B = (2a, 0)$, $D = (2c, 2h)$ e $C = (2b, 2h)$, con $a > 0$, $h \ne 0$ e $b > c$. Allora $DC$ è orizzontale, quindi $DC \parallel AB$. I punti medi sono $M = (c, h)$ e $N = (a + b, h)$. Quindi $MN$ è orizzontale e parallela ad $AB$, e $MN = a + b - c = \frac12 (2a + (2b - 2c)) = \frac12 (AB + DC)$. Il posizionamento ha 4 lettere: 4 punti richiedono $2 \cdot 4 - 3 = 5$, e la condizione $AB \parallel DC$ ne elimina una.
+Poni $A = (0, 0)$, $B = (2a, 0)$, $D = (2c, 2h)$ e $C = (2b, 2h)$, con $a > 0$, $h \ne 0$ e $b > c$. Allora $DC$ è orizzontale, quindi $DC \parallel AB$. I punti medi sono $M = (c, h)$ e $N = (a + b, h)$. Quindi $MN$ è orizzontale e parallela ad $AB$, e $MN = a + b - c = \frac12 (2a + (2b - 2c)) = \frac12 (AB + DC)$. La collocazione ha 4 lettere: 4 punti richiedono $2 \cdot 4 - 3 = 5$, e la condizione $AB \parallel DC$ ne elimina una.
 :::
 
 ::: solution exr:cop-shoelace
@@ -144,15 +144,15 @@ quindi $y^2 = r^2 - x^2$, e $x^2 + y^2 = r^2$.
 :::
 
 ::: hint exr:cop-outside
-(a) Usa @eq:cop-distance per ottenere $AP = t \cdot AB$, $BP = (t - 1) \cdot AB$ e quindi $AB + BP = AP$. I punti soddisfano l'equazione della retta $AB$ data da @prop:cop-line. Poi usa la @def:prf-between. (b) $P = (1 + 3 \cdot 2, 1 + 3 \cdot 1) = (7, 4)$.
+(a) Usa l'@eq:cop-distance per ottenere $AP = t \cdot AB$, $BP = (t - 1) \cdot AB$ e quindi $AB + BP = AP$. I punti soddisfano l'equazione della retta $AB$ data dalla @prop:cop-line. Poi usa la @def:prf-between. (b) $P = (1 + 3 \cdot 2, 1 + 3 \cdot 1) = (7, 4)$.
 :::
 
 ::: hint exr:cop-varignon-line
-Il passo da $P$ a $Q$ è $\frac12$ del passo da $A$ a $C$, e il passo da $Q$ a $R$ è $\frac12$ del passo da $B$ a $D$. Tre punti $P$, $Q$, $R$ con $P \ne Q$ sono su una retta esattamente quando i due passi sono verticali o hanno la stessa pendenza (@prop:cop-line). Per l'esempio prendi $A = (0, 0)$, $B = (0, 1)$, $C = (1, 0)$ e $D = (1, 1)$: allora $P$, $Q$, $R$, $S$ stanno tutti sulla retta $y = \frac12$.
+Il passo da $P$ a $Q$ è $\frac12$ del passo da $A$ a $C$, e il passo da $Q$ a $R$ è $\frac12$ del passo da $B$ a $D$. Tre punti $P$, $Q$, $R$ con $P \ne Q$ sono allineati esattamente quando i due passi sono verticali o hanno la stesso coefficiente angolare (@prop:cop-line). Per l'esempio prendi $A = (0, 0)$, $B = (0, 1)$, $C = (1, 0)$ e $D = (1, 1)$: allora $P$, $Q$, $R$, $S$ stanno tutti sulla retta $y = \frac12$.
 :::
 
 ::: hint exr:cop-distance-line
-(a) Verifica che $F$ soddisfa l'equazione di $\ell$, e che $OF \perp \ell$: se $p$ e $q$ non sono 0, le pendenze sono $\frac{q}{p}$ e $-\frac{p}{q}$. Allora $OF^2 = \frac{(p^2 + q^2) r^2}{(p^2 + q^2)^2}$. Per il @thm:iso-shortest, $OF$ è la distanza. (b) Nelle coordinate con origine in $(x_0, y_0)$ e le stesse direzioni, le nuove coordinate sono $X = x - x_0$ e $Y = y - y_0$, e $\ell$ diventa $pX + qY = r - p x_0 - q y_0$. Per @ex:cop-foot, la retta $2x - y = 1$ e il punto $(6, 1)$ danno $\frac{|12 - 1 - 1|}{\sqrt5} = 2\sqrt5$.
+(a) Verifica che $F$ soddisfa l'equazione di $\ell$, e che $OF \perp \ell$: se $p$ e $q$ non sono 0, i coefficienti angolari sono $\frac{q}{p}$ e $-\frac{p}{q}$. Allora $OF^2 = \frac{(p^2 + q^2) r^2}{(p^2 + q^2)^2}$. Per il @thm:iso-shortest, $OF$ è la distanza. (b) Nelle coordinate con origine in $(x_0, y_0)$ e le stesse direzioni, le nuove coordinate sono $X = x - x_0$ e $Y = y - y_0$, e $\ell$ diventa $pX + qY = r - p x_0 - q y_0$. Per @ex:cop-foot, la retta $2x - y = 1$ e il punto $(6, 1)$ danno $\frac{|12 - 1 - 1|}{\sqrt5} = 2\sqrt5$.
 :::
 
 ::: hint exr:cop-line-points
@@ -164,9 +164,9 @@ $AB^2 = a^2 + b^2$ e $AC^2 = a^2 + c^2$, e $b^2 = c^2$ con $b \ne c$ significa $
 :::
 
 ::: hint exr:cop-incentre
-(a) La distanza da $(x, y)$ all'asse $x$ è $|y|$, e dall'asse $y$ è $|x|$. Il terzo lato è la retta $3x + 4y = 12$, quindi $\frac{|7s - 12|}{5} = s$. Poiché $I$ è interno al triangolo, $7s < 12$, e $s = 1$. (b) $a = 5$, $b = 3$, $c = 4$, e $\frac{5 \cdot (0, 0) + 3 \cdot (4, 0) + 4 \cdot (0, 3)}{12} = (1, 1)$. In generale $a$, $b$ e $c$ sono radici quadrate dalla formula della distanza, e il calcolo con essi è lungo.
+(a) La distanza da $(x, y)$ all'asse $x$ è $|y|$, e dall'asse $y$ è $|x|$. Il terzo lato è la retta $3x + 4y = 12$, quindi $\frac{|7s - 12|}{5} = s$. Poiché $I$ è interno al triangolo, $7s < 12$, e $s = 1$. (b) $a = 5$, $b = 3$, $c = 4$, e $\frac{5 \cdot (0, 0) + 3 \cdot (4, 0) + 4 \cdot (0, 3)}{12} = (1, 1)$. In generale $a$, $b$ e $c$ sono radici quadrate dalla formula della distanza, e il calcolo con le radici è lungo.
 :::
 
 ::: hint exr:cop-nine-point
-(a) Fai la media delle coordinate di $O$ e $H$, con $y_H = -\frac{2bc}{2a}$. (b) I tre punti sono $D = \left( \frac{b + c}{2}, 0 \right)$, $(0, 0)$ e $\left( 0, \frac{a^2 - bc}{2a} \right)$. Per ciascuno di essi, le differenze delle coordinate rispetto a $N$ sono $\pm\frac{b + c}{4}$ e $\pm\frac{a^2 - bc}{4a}$. (c) Dimostra che $R^2 - 4\,ND^2 = \frac{(c - b)^2 - (b + c)^2}{4} + \frac{(a^2 + bc)^2 - (a^2 - bc)^2}{4a^2} = -bc + bc = 0$. (d) Il punto $N$ e il numero $R$ non dipendono dalle coordinate. poni ogni lato, a turno, sull'asse $x$.
+(a) Fai la media delle coordinate di $O$ e $H$, con $y_H = -\frac{2bc}{2a}$. (b) I tre punti sono $D = \left( \frac{b + c}{2}, 0 \right)$, $(0, 0)$ e $\left( 0, \frac{a^2 - bc}{2a} \right)$. Per ciascuno, le differenze delle coordinate rispetto a $N$ sono $\pm\frac{b + c}{4}$ e $\pm\frac{a^2 - bc}{4a}$. (c) Dimostra che $R^2 - 4\,ND^2 = \frac{(c - b)^2 - (b + c)^2}{4} + \frac{(a^2 + bc)^2 - (a^2 - bc)^2}{4a^2} = -bc + bc = 0$. (d) Il punto $N$ e il numero $R$ non dipendono dalle coordinate. Poni ogni lato, a turno, sull'asse $x$.
 :::

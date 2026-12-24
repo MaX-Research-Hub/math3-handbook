@@ -6,20 +6,20 @@ translator: agent
 reviewed_by: ""
 ---
 
-Ogni costruzione di questa sezione era un disegno in S12. Qui ciascuna è una proposizione: i passi, poi l'enunciato, poi una dimostrazione. La dimostrazione ha due parti. Prima, ogni punto che i passi utilizzano deve esistere, e per questo usiamo l'Assioma 8 o la @prop:cir-line-distance. Seconda, il risultato deve avere la proprietà richiesta, e per questo usiamo i teoremi dei Capitoli 2-4.
+Ogni costruzione di questa sezione era un disegno in S12. Qui ciascuna è una proposizione: i passi, poi l'enunciato, poi una dimostrazione. La dimostrazione ha due parti. Primo, ogni punto usato nei passi deve esistere, e per questo usiamo l'Assioma 8 o la @prop:cir-line-distance. Secondo, il risultato deve avere la proprietà richiesta, e per questo usiamo i teoremi dei Capitoli 2-4.
 
-Per copiare un segmento $AB$ su una semiretta con estremo $E$, disegna la circonferenza di centro $E$ e raggio $AB$. Per l'assioma del righello la semiretta ha esattamente un punto $X$ con $EX = AB$, e questo punto sta sulla circonferenza. Quindi la circonferenza incontra la semiretta in esattamente un punto, e $EX = AB$.
+Per copiare un segmento $AB$ su una semiretta con estremo $E$, disegna la circonferenza di centro $E$ e raggio $AB$. Per l'assioma del righello la semiretta ha esattamente un punto $X$ con $EX = AB$, e questo punto sta sulla circonferenza. Quindi la circonferenza incontra la semiretta in un punto solo, e $EX = AB$.
 
 ## Copiare un angolo
 
 ::: proposition prop:cns-copy-angle (Copiare un angolo)
-Sia $\angle ABC$ un angolo e sia $ED$ una semiretta. Scegli un raggio $r > 0$. La circonferenza di centro $B$ e raggio $r$ incontra le semirette $BA$ e $BC$ in $P$ e $Q$. La circonferenza di centro $E$ e raggio $r$ incontra la semiretta $ED$ in $X$. La circonferenza di centro $X$ e raggio $PQ$ incontra la circonferenza di centro $E$ in un punto $Y$ su ciascun lato della retta $ED$, e
+Sia $\angle ABC$ un angolo e sia $ED$ una semiretta. Scegli un raggio $r > 0$. La circonferenza di centro $B$ e raggio $r$ incontra le semirette $BA$ e $BC$ in $P$ e $Q$. La circonferenza di centro $E$ e raggio $r$ incontra la semiretta $ED$ in $X$. La circonferenza di centro $X$ e raggio $PQ$ incontra la circonferenza di centro $E$ in un punto $Y$ da ciascuna parte della retta $ED$, e
 $$ \angle XEY = \angle ABC . $$
 I passi sono illustrati nella @fig:cns-copy-angle.
 :::
 
 ::: figure fig:cns-copy-angle {fig=s16-cns-copy-angle width=0.85}
-(a) L'arco di centro $B$ taglia i lati dell'angolo in $P$ e $Q$. (b) Lo stesso arco di centro $E$ taglia la semiretta $ED$ in $X$, e l'arco di centro $X$ e raggio $PQ$ la taglia in $Y$. I triangoli $BPQ$ ed $EXY$ sono congruenti.
+(a) L'arco di centro $B$ taglia i lati dell'angolo in $P$ e $Q$. (b) Lo stesso arco di centro $E$ taglia la semiretta $ED$ in $X$, e l'arco di centro $X$ e raggio $PQ$ lo taglia in $Y$. I triangoli $BPQ$ ed $EXY$ sono congruenti.
 :::
 
 ::: proof
@@ -30,10 +30,10 @@ Quindi $PQ - r < r$, e anche $r - PQ < r$ e $r < r + PQ$, perché $PQ > 0$. Ques
 I triangoli $BPQ$ ed $EXY$ hanno $BP = EX = r$, $BQ = EY = r$ e $PQ = XY$. Per il criterio LLL (@thm:cgr-sss), $\triangle BPQ \cong \triangle EXY$, con $B \to E$, $P \to X$, $Q \to Y$. Quindi $\angle XEY = \angle PBQ$. Poiché $P$ sta sulla semiretta $BA$ e $Q$ sulla semiretta $BC$, $\angle PBQ = \angle ABC$.
 :::
 
-## Bisecare un segmento e un angolo
+## Dividere a metà un segmento e un angolo
 
 ::: proposition prop:cns-perp-bisector (L'asse del segmento)
-Sia $AB$ un segmento. Le circonferenze di centri $A$ e $B$ e raggio $AB$ si incontrano in due punti $P$ e $Q$, da parti diverse della retta $AB$. La retta $PQ$ è l'asse del segmento $AB$. Incontra $AB$ nel punto medio $M$ di $AB$ (@fig:cns-bisect (a)).
+Sia $AB$ un segmento. Le circonferenze di centri $A$ e $B$ e raggio $AB$ si incontrano in due punti $P$ e $Q$, da parti opposte della retta $AB$. La retta $PQ$ è l'asse del segmento $AB$. Incontra $AB$ nel punto medio $M$ di $AB$ (@fig:cns-bisect (a)).
 :::
 
 ::: figure fig:cns-bisect {fig=s16-cns-bisect width=0.85}
@@ -41,22 +41,22 @@ Sia $AB$ un segmento. Le circonferenze di centri $A$ e $B$ e raggio $AB$ si inco
 :::
 
 ::: proof
-Con $d = AB$ e entrambi i raggi uguali a $d$, la condizione $0 < d < 2d$ dell'Assioma 8 è soddisfatta. Quindi per la @prop:cns-two-circles ci sono esattamente due punti comuni $P$ e $Q$, uno su ciascun lato di $AB$. Ciascuno di essi è equidistante da $A$ e da $B$: $PA = AB = PB$ e $QA = QB$. Per il @thm:iso-perp-bisector, entrambi stanno sull'asse del segmento $AB$. Sono punti distinti, quindi la retta $PQ$ è questo asse (@cor:iso-two-points). Per definizione essa passa per il punto medio $M$ di $AB$.
+Con $d = AB$ e entrambi i raggi uguali a $d$, la condizione $0 < d < 2d$ dell'Assioma 8 è soddisfatta. Quindi per la @prop:cns-two-circles ci sono esattamente due punti comuni $P$ e $Q$, uno per parte rispetto ad $AB$. Ciascuno è equidistante da $A$ e da $B$: $PA = AB = PB$ e $QA = QB$. Per il @thm:iso-perp-bisector, entrambi stanno sull'asse del segmento $AB$. Sono punti distinti, quindi la retta $PQ$ è questo asse (@cor:iso-two-points). Per definizione passa per il punto medio $M$ di $AB$.
 :::
 
 Un raggio maggiore di $\frac12 AB$ funziona allo stesso modo, perché allora $0 < AB < 2r$. Non prendere un raggio minore o uguale a $\frac12 AB$: allora le circonferenze non si incontrano, oppure si toccano solo in $M$.
 
 ::: proposition prop:cns-angle-bisector (La bisettrice di un angolo)
-Sia $\angle BAC$ un angolo con $AB = AC$. Per ottenerlo, disegna una circonferenza di centro il vertice $A$, e siano $B$ e $C$ i suoi punti sui lati dell'angolo. Le circonferenze di centri $B$ e $C$ e raggio $BC$ hanno un punto comune $D$ dal lato della retta $BC$ che non contiene $A$. La semiretta $AD$ divide a metà $\angle BAC$.
+Sia $\angle BAC$ un angolo con $AB = AC$. Per ottenerlo, disegna una circonferenza di centro il vertice $A$, e siano $B$ e $C$ i suoi punti sui lati dell'angolo. Le circonferenze di centri $B$ e $C$ e raggio $BC$ hanno un punto comune $D$ dalla parte della retta $BC$ che non contiene $A$. La semiretta $AD$ divide a metà $\angle BAC$.
 :::
 
 ::: proof
-Il punto $D$ esiste per l'Assioma 8, con raggi uguali a $BC$, come nella @prop:cns-perp-bisector. Allora $DB = DC = BC$ e $AB = AC$. I punti $A$ e $D$ stanno da parti diverse di $BC$, quindi $A \ne D$, e per il @cor:iso-two-points la retta $AD$ è l'asse del segmento $BC$. Quindi la retta $AD$ incontra la retta $BC$ nel punto medio $M$ di $BC$, e solo lì (@thm:prf-lines-meet-once).
+Il punto $D$ esiste per l'Assioma 8, con raggi uguali a $BC$, come nella @prop:cns-perp-bisector. Allora $DB = DC = BC$ e $AB = AC$. I punti $A$ e $D$ stanno da parti opposte di $BC$, quindi $A \ne D$, e per il @cor:iso-two-points la retta $AD$ è l'asse del segmento $BC$. Quindi la retta $AD$ incontra la retta $BC$ nel punto medio $M$ di $BC$, e solo lì (@thm:prf-lines-meet-once).
 
-Il segmento $AD$ incontra la retta $BC$, per l'Assioma 3, perché $A$ e $D$ stanno su lati diversi. Questo punto comune sta su entrambe le rette, quindi è $M$. Quindi $M$ è compreso tra $A$ e $D$, e la semiretta $AD$ è la semiretta $AM$. Per il @cor:cgr-isosceles-half, $AM$ divide a metà $\angle BAC$ nel triangolo isoscele $ABC$.
+Il segmento $AD$ incontra la retta $BC$, per l'Assioma 3, perché $A$ e $D$ stanno da parti opposte. Questo punto comune sta su entrambe le rette, quindi è $M$. Quindi $M$ è compreso tra $A$ e $D$, e la semiretta $AD$ è la semiretta $AM$. Per il @cor:cgr-isosceles-half, $AM$ divide a metà $\angle BAC$ nel triangolo isoscele $ABC$.
 :::
 
-Questa dimostrazione risolve anche l'@exr:cgr-bisect-construction del Capitolo 2, che doveva supporre che due circonferenze si incontrino. Prendere $D$ oltre $BC$ è una scelta che rende breve la dimostrazione. Il punto $D$ dalla parte di $A$ funziona altrettanto bene, purché sia diverso da $A$ (@exr:cns-same-side).
+Questa dimostrazione risolve anche l'@exr:cgr-bisect-construction del Capitolo 2, dove avevamo dovuto supporre che due circonferenze si incontrano. Prendere $D$ oltre $BC$ è una scelta che rende breve la dimostrazione. Il punto $D$ dalla parte di $A$ funziona altrettanto bene, purché sia diverso da $A$ (@exr:cns-same-side).
 
 ## Perpendicolari e parallele
 
@@ -78,20 +78,20 @@ Sia $\ell$ una retta e $P$ un punto.
 (b) Il punto $X$ di $\ell$ è interno alla circonferenza, perché $PX < r$. Quindi per la @prop:cir-line-distance la retta $\ell$ incontra la circonferenza in due punti $A$ e $B$ (@fig:cns-perp-parallel (a)). Allora $PA = PB = r$, quindi $P$ appartiene all'asse del segmento $AB$ (@thm:iso-perp-bisector). Questa retta passa per $P$ ed è perpendicolare a $\ell$. Per il @thm:pll-perpendicular-exists è la perpendicolare da $P$ a $\ell$.
 :::
 
-Nel caso (b) costruiamo l'asse del segmento $AB$ con la @prop:cns-perp-bisector. Uno dei suoi due punti $P$ e $Q$ potrebbe coincidere col punto dato $P$; la retta è comunque la stessa.
+Nel caso (b) costruiamo l'asse del segmento $AB$ con la @prop:cns-perp-bisector. Uno dei due punti che si ottengono può coincidere con il punto dato $P$; la retta è comunque la stessa.
 
 ::: proposition prop:cns-parallel (Una parallela per un punto)
-Sia $\ell$ una retta e $P$ un punto non su $\ell$. Costruisci la perpendicolare $m$ da $P$ a $\ell$ con la @prop:cns-perpendiculars (b), poi la perpendicolare $n$ a $m$ per $P$ con la @prop:cns-perpendiculars (a). Allora $n$ è la parallela a $\ell$ per $P$.
+Sia $\ell$ una retta e $P$ un punto che non sta su $\ell$. Costruisci la perpendicolare $m$ da $P$ a $\ell$ con la @prop:cns-perpendiculars (b), poi la perpendicolare $n$ a $m$ per $P$ con la @prop:cns-perpendiculars (a). Allora $n$ è la parallela a $\ell$ per $P$.
 :::
 
 ::: proof
 La retta $m$ è una trasversale di $\ell$ e $n$, e forma angoli retti con entrambe (@fig:cns-perp-parallel (b)). Quindi gli angoli alterni rispetto a $m$ sono entrambi di $90^\circ$, e sono uguali. Per il @thm:pll-alternate-parallel, $n$ è parallela a $\ell$. Per l'assioma delle parallele è l'unica parallela a $\ell$ per $P$.
 :::
 
-In S12 si disegnava la parallela in altro modo: si copia l'angolo che una retta per $P$ forma con $\ell$, in modo che le due rette formino angoli corrispondenti uguali. La sua dimostrazione usa lo stesso criterio di parallelismo (@cor:pll-corresponding-parallel), con la @prop:cns-copy-angle al posto delle perpendicolari.
+In S12 si disegnava la parallela in un altro modo: si copia l'angolo che una retta per $P$ forma con $\ell$, in modo che le due rette formino angoli corrispondenti uguali. La sua dimostrazione usa lo stesso criterio di parallelismo (@cor:pll-corresponding-parallel), con la @prop:cns-copy-angle al posto delle perpendicolari.
 
 ::: check chk:cns-basic
 1. Nella @prop:cns-copy-angle, quale teorema mostra che l'angolo copiato ha la stessa misura?
-2. Per bisecare un segmento di 6 cm, si possono usare circonferenze di raggio 3 cm? Di raggio 4 cm?
+2. Per dividere a metà un segmento di 6 cm, si possono usare circonferenze di raggio 3 cm? Di raggio 4 cm?
 3. Perché la retta $n$ della @prop:cns-parallel è parallela a $\ell$, e perché non esiste un'altra parallela per $P$?
 :::

@@ -1,11 +1,19 @@
-'wall': 'muro'
-'ground': 'suolo'
-'opposite $a$': '$a$ opposto'
-'adjacent $b$': '$b$ adiacente'
-'(a)~seen from $A$': '(a)~visto da $A$'
-'adjacent $a$': '$a$ adiacente'
-'opposite $b$': '$b$ opposto'
-'(b)~seen from $B$': '(b)~visto da $B$'
-'(a)~hypotenuse 1': '(a)~ipotenusa 1'
-'(b)~hypotenuse $c$': '(b)~ipotenusa $c$'
-'(b)~the sine grows, the cosine falls': '(b)~il seno cresce, il coseno diminuisce'
+wall: muro
+ground: suolo
+opposite $a$: $a$ opposto
+adjacent $b$: $b$ adiacente
+(a)~seen from $A$: (a)~visto da $A$
+adjacent $a$: $a$ adiacente
+opposite $b$: $b$ opposto
+(b)~seen from $B$: (b)~visto da $B$
+(a)~hypotenuse 1: (a)~ipotenusa 1
+(b)~hypotenuse $c$: (b)~ipotenusa $c$
+(b)~the sine grows, the cosine falls: (b)~il seno cresce, il coseno diminuisce
+alt:
+  s19-rtt-growth: 'A sinistra: un segmento OX di lunghezza 1 con una retta verticale l passante per X. Due semirette da O, con angoli A e B, con A minore, incontrano l in P e Q; P è più in basso di Q. A destra: i grafici del seno, crescente da 0 a 1, e del coseno, decrescente da 1 a 0, per angoli da 0 a 90 gradi. Si intersecano a 45 gradi all''altezza di circa 0,71.'
+  s19-rtt-opening: Una scala è appoggiata a un muro verticale. La scala forma un angolo di 70 gradi con il suolo. La sua lunghezza è 5 m e l'altezza h a cui tocca il muro è sconosciuta.
+  s19-rtt-ramp: 'Un triangolo rettangolo allungato: una rampa lunga 6 m in orizzontale, con un dislivello di 0,5 m, con l''angolo piccolo A all''estremità inferiore.'
+  s19-rtt-shadow: Su terreno piano, un bastone verticale alto 1,5 m proietta un'ombra lunga 2 m, e un albero ne proietta una lunga 12 m. Raggi solari paralleli tratteggiati passano per la cima del bastone e per la cima dell'albero e raggiungono le estremità delle ombre con lo stesso angolo alpha.
+  s19-rtt-sides: 'Due copie del triangolo rettangolo ABC con l''angolo retto in C. Nella prima è indicato l''angolo A, il lato a = BC è detto opposto e il lato b = AC adiacente. Nella seconda è indicato l''angolo B, e i nomi si invertono: b è opposto e a è adiacente. L''ipotenusa c è la stessa in entrambi.'
+  s19-rtt-similar: Due semirette partono dal punto A formando un angolo di 35 gradi. Le perpendicolari alla semiretta inferiore tracciate alle distanze 2, 4 e 6 da A raggiungono la semiretta superiore alle altezze 1,4, 2,8 e 4,2, formando tre triangoli rettangoli interni.
+  s19-rtt-unit: Due triangoli rettangoli simili con l'angolo A. Il primo ha ipotenusa 1, cateto verticale sin A e cateto orizzontale cos A. Il secondo è più grande, con ipotenusa c e cateti c sin A e c cos A.

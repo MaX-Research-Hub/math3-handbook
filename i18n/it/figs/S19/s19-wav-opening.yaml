@@ -1,0 +1,2 @@
+alt:
+  s19-wav-opening: Assi con il tempo t in minuti da 0 a 16 e l'altezza h in metri da 0 a 24. L'altezza del sedile parte da 12, sale a 22 in t = 2, scende a 2 in t = 6, torna a 12 in t = 8, e poi ripete la stessa onda fino a t = 16. Una linea orizzontale tratteggiata segna l'altezza 12 del centro.

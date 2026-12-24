@@ -16,7 +16,7 @@ I limiti dell'@exr:rad-polygons con $n = 96$ sono i limiti di Archimede, nel III
 
 ## Dove porta
 
-Il Capitolo 7 traccia i grafici di $y = \sin x$ e $y = \cos x$, con $x$ in radianti sull'asse orizzontale. I Capitoli 9–12 usano radianti e gradi fianco a fianco. In S23 il punto $P(t) = (\cos t, \sin t)$ diventa il numero complesso $\cos t + i\sin t$. In N1 la disuguaglianza $\sin x < x < \tan x$ dà il limite di $\frac{\sin x}{x}$ in 0 e con esso la pendenza del seno; l'approssimazione per angoli piccoli diventa i primi termini di una serie di potenze. In fisica la velocità angolare $\omega$ descrive ogni corpo rotante, da una ruota a un pianeta.
+Il Capitolo 7 traccia i grafici di $y = \sin x$ e $y = \cos x$, con $x$ in radianti sull'asse orizzontale. I Capitoli da 9 a 12 usano insieme radianti e gradi. In S23 il punto $P(t) = (\cos t, \sin t)$ diventa il numero complesso $\cos t + i\sin t$. In N1 la disuguaglianza $\sin x < x < \tan x$ dà il limite di $\frac{\sin x}{x}$ in 0 e con esso la pendenza del seno; l'approssimazione per angoli piccoli diventa i primi termini di una serie di potenze. In fisica la velocità angolare $\omega$ descrive ogni corpo rotante, da una ruota a un pianeta.
 
 ## Altri libri
 

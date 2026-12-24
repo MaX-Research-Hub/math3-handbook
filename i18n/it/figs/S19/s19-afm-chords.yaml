@@ -1,2 +1,4 @@
-'(a)~the angles a and b': '(a)~gli angoli a e b'
-'(b)~after the turn through -b': '(b)~dopo la rotazione di -b'
+(a)~the angles a and b: (a)~gli angoli a e b
+(b)~after the turn through -b: (b)~dopo la rotazione di -b
+alt:
+  s19-afm-chords: 'Due circonferenze goniometriche. A sinistra: i punti P all''angolo a e Q all''angolo b, uniti da una corda. A destra: la stessa figura ruotata di meno b, così che Q cade su A = (1, 0) e P cade su P primo all''angolo a meno b; la corda P primo A ha la stessa lunghezza.'

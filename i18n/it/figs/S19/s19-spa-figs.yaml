@@ -1,6 +1,12 @@
-'(a)~half of a square': '(a)~metà di un quadrato'
-'(b)~half of an equilateral triangle': '(b)~metà di un triangolo equilatero'
-'(a)~from $30^\circ$ to $15^\circ$': '(a)~da $30^\circ$ a $15^\circ$'
-'(b)~from $45^\circ$ to $22.5^\circ$': '(b)~da $45^\circ$ a $22.5^\circ$'
-'(a)~the apex angle $36^\circ$': '(a)~l''angolo al vertice $36^\circ$'
-'(b)~a regular pentagon': '(b)~un pentagono regolare'
+(a)~half of a square: (a)~metà di un quadrato
+(b)~half of an equilateral triangle: (b)~metà di un triangolo equilatero
+(a)~from $30^\circ$ to $15^\circ$: (a)~da $30^\circ$ a $15^\circ$
+(b)~from $45^\circ$ to $22.5^\circ$: (b)~da $45^\circ$ a $22.5^\circ$
+(a)~the apex angle $36^\circ$: (a)~l'angolo al vertice $36^\circ$
+(b)~a regular pentagon: (b)~un pentagono regolare
+alt:
+  s19-spa-fifteen: Due pannelli. Nel primo, il triangolo rettangolo ABC ha l'angolo retto in C, l'angolo di 30 gradi in A, il cateto BC = 1 e l'ipotenusa AB = 2. Il cateto CA è prolungato oltre A fino a D con AD = 2. L'angolo in D è di 15 gradi. Nel secondo, si fa lo stesso con un triangolo rettangolo con due angoli di 45 gradi e cateti 1; l'ipotenusa è radice di 2, AD è radice di 2 e l'angolo in D è di 22,5 gradi.
+  s19-spa-golden: Due pannelli. Nel primo, il triangolo isoscele ABC ha AB = AC = 1 e l'angolo di 36 gradi al vertice A; gli angoli alla base sono di 72 gradi. La bisettrice dell'angolo B incontra AC in D. Le lunghezze BC, BD e AD sono tutte x, e DC vale 1 - x. Nel secondo, un pentagono regolare ABCDE di lato 1 ha le diagonali AC e AD. L'angolo CAD è di 36 gradi.
+  s19-spa-opening: Due squadre da disegno. La prima è un triangolo rettangolo con due angoli di 45 gradi. La seconda è un triangolo rettangolo con angoli di 30 e 60 gradi.
+  s19-spa-quarter: Un quarto di cerchio di raggio 1 con centro O. Tre raggi formano angoli di 30, 45 e 60 gradi con l'asse orizzontale. Dall'estremità di ogni raggio un segmento verticale scende sull'asse. Le altezze dei segmenti sono radice di 1 su 2, radice di 2 su 2 e radice di 3 su 2.
+  s19-spa-special: Due pannelli. Nel primo, un quadrato di lato 1 è tagliato da una diagonale di lunghezza radice di 2 in due triangoli rettangoli con angoli di 45 gradi. Nel secondo, un triangolo equilatero di lato 2 è tagliato dalla sua altezza di lunghezza radice di 3 in due triangoli rettangoli con angoli di 30 e 60 gradi; la base è divisa in due metà di lunghezza 1.

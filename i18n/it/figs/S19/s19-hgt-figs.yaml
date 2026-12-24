@@ -1,8 +1,17 @@
-'river': 'fiume'
-'(a)~elevation': '(a)~elevazione'
-'(b)~depression': '(b)~depressione'
-'line of sight': 'linea di vista'
-'$90^\circ$ mark': 'tacca $90^\circ$'
-'thread': 'filo'
-'(a)~the bearing $060^\circ$': '(a)~l''azimut $060^\circ$'
-'(b)~the bearing $300^\circ$': '(b)~l''azimut $300^\circ$'
+river: fiume
+(a)~elevation: (a)~elevazione
+(b)~depression: (b)~depressione
+line of sight: linea di vista
+$90^\circ$ mark: tacca $90^\circ$
+thread: filo
+(a)~the bearing $060^\circ$: (a)~l'azimut $060^\circ$
+(b)~the bearing $300^\circ$: (b)~l'azimut $300^\circ$
+alt:
+  s19-hgt-bearing: Due pannelli. In ciascuno, una freccia indica il nord da A. Nel primo, la semiretta verso B ruota di 60 gradi in senso orario dal nord, quindi l'azimut di B è 060 gradi. Nel secondo, la semiretta verso B ruota di 300 gradi in senso orario dal nord, quindi punta a nord-ovest, e l'azimut è 300 gradi.
+  s19-hgt-clinometer: Un goniometro è inclinato in modo che il suo bordo retto sia allineato con la linea di vista, all'angolo alpha sopra l'orizzontale. Un filo con un piccolo peso pende verticalmente dal centro del goniometro. Il filo e la tacca dei 90 gradi del goniometro formano l'angolo alpha.
+  s19-hgt-elevation: Due pannelli. Nel primo, un occhio a 1,6 m dal suolo guarda la cima di un albero a 25 m di distanza. La linea orizzontale tratteggiata per l'occhio e la linea di vista formano l'angolo di elevazione di 32 gradi. Nel secondo, un osservatore su una scogliera alta 80 m guarda in basso verso una barca. La linea orizzontale in cima alla scogliera e la linea di vista formano l'angolo di depressione di 12 gradi. Dalla barca, la linea orizzontale e la linea di vista formano l'angolo di elevazione di 12 gradi.
+  s19-hgt-horizon: Un arco di circonferenza con centro O e raggio R rappresenta la Terra. La cima di un monte M si trova all'altezza h sopra la circonferenza. La retta da M tocca la circonferenza in H, e il raggio OH le è perpendicolare. La retta orizzontale in M e la retta MH formano l'angolo di depressione theta. L'angolo MOH al centro è anch'esso theta.
+  s19-hgt-opening: Una torre sorge sulla sponda opposta di un fiume. Un osservatore sulla sponda vicina guarda la cima della torre. La linea di vista e il suolo formano un angolo. La larghezza del fiume e l'altezza della torre sono incognite.
+  s19-hgt-ship: Una nave parte da S e naviga 12 km con azimut 060 gradi fino a T. Lì cambia rotta e naviga 8 km con azimut 150 gradi fino a E. L'angolo in T è un angolo retto. Il segmento tratteggiato SE è la distanza dalla partenza.
+  s19-hgt-space: Uno schizzo nello spazio. Una torre verticale FP sorge su terreno piano. Il punto A è a sud del piede F, e il punto B è a est di F. Le rette da A e da B alla cima P formano con il terreno gli angoli di elevazione alpha e beta. Gli angoli AFP, BFP e AFB sono angoli retti.
+  s19-hgt-two-angles: Il punto P si trova all'altezza h sopra il suo piede F su terreno piano. I punti A e B stanno sul terreno su una stessa retta con F, con B tra A e F, e AB = d. Da A la cima P è visibile con elevazione alpha, e da B con elevazione maggiore beta.

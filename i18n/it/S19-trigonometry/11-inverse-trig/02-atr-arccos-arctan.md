@@ -39,7 +39,7 @@ Sia $x = \arccos y$, con $0 \le x \le \pi$. Allora $0 \le \pi - x \le \pi$, e $\
 La tangente cresce nell'intervallo aperto $\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)$ e lì assume ogni valore reale, per il @thm:wav-tangent del Capitolo 7. Quindi ogni numero reale è la tangente di un solo angolo di questo intervallo.
 
 ::: definition def:atr-arctan (Arcotangente)
-Sia $y$ un numero reale. L'**arcotangente** di $y$, scritta $\arctan y$, è l'angolo $x$ tale che
+Sia $y$ un numero reale. L'arcotangente di $y$, scritta $\arctan y$, è l'angolo $x$ tale che
 $$ -\frac{\pi}{2} < x < \frac{\pi}{2} \qquad \text{e} \qquad \tan x = y . $$
 La funzione $\arctan$ ha dominio $\mathbb{R}$ e immagine $\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)$.
 :::

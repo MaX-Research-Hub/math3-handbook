@@ -1,3 +1,10 @@
-'lake': 'lago'
-'(a)~$C$ acute': '(a)~$C$ acuto'
-'(b)~$C$ obtuse': '(b)~$C$ ottuso'
+lake: lago
+(a)~$C$ acute: (a)~$C$ acuto
+(b)~$C$ obtuse: (b)~$C$ ottuso
+alt:
+  s19-law-area: Due pannelli, ciascuno con un triangolo ABC, il lato a = CB su una retta orizzontale e il lato b = CA. L'altezza tratteggiata h scende da A fino al piede H sulla retta CB. Nel primo pannello l'angolo C è acuto e H sta tra C e B. Nel secondo pannello l'angolo C è ottuso e H sta sul prolungamento di BC oltre C. Lì l'angolo tra CH e CA è 180 gradi meno C.
+  s19-law-circum: Un triangolo ABC inscritto nella sua circonferenza circoscritta con centro O e raggio R. Il diametro BD va da B per O fino a D. L'angolo in D nel triangolo BCD è uguale all'angolo in A, poiché entrambi insistono sull'arco BC. L'angolo BCD è un angolo retto, poiché insiste su un diametro.
+  s19-law-cosines: Due pannelli con assi coordinati. In ciascuno, il vertice C di un triangolo è nell'origine, il vertice B è in (a, 0) sul semiasse positivo delle x e il vertice A è in (b cos C, b sin C). Nel primo pannello l'angolo C è acuto e A sta a destra dell'asse y. Nel secondo pannello l'angolo C è ottuso e A sta a sinistra dell'asse y, quindi la sua prima coordinata b cos C è negativa.
+  s19-law-obtuse: Assi coordinati con origine O. Un angolo ottuso theta si apre in senso antiorario dal semiasse positivo delle x. Il punto P con coordinate x e y sta sul suo secondo lato, alla distanza r da O, e x è negativo. L'immagine di P rispetto all'asse y è il punto P primo con coordinate meno x e y. P primo sta sul lato dell'angolo acuto 180 gradi meno theta.
+  s19-law-opening: Un lago si trova tra i punti A e B sulla sua sponda. Un terzo punto C è sulla terraferma, lontano dal lago. I lati CA e CB si possono misurare sulla terraferma, così come l'angolo in C. La distanza AB attraversa l'acqua e non si può misurare direttamente.
+  s19-law-ssa: L'angolo A di 30 gradi ha il vertice in A. Su un lato, il punto C si trova alla distanza b = 10 da A. L'altezza tratteggiata da C all'altro lato ha lunghezza 5. Una circonferenza di centro C e raggio a = 6 incontra l'altro lato in due punti B1 e B2. Così due triangoli AB1C e AB2C hanno le parti date. L'angolo in B1 è ottuso e l'angolo in B2 è acuto.

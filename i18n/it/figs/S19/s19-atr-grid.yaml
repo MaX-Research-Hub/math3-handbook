@@ -1,0 +1,2 @@
+alt:
+  s19-atr-grid: Una griglia quadrata con i punti O nell'origine, P = (6, 2) e Q = (5, 5). Il segmento OP sale di 1 per ogni 3 verso destra. Il triangolo OPQ ha un angolo retto in P, e PQ è lungo la metà di OP. Il segmento OQ giace sulla diagonale della griglia, a 45 gradi.

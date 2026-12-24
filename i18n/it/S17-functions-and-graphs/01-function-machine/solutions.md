@@ -6,18 +6,18 @@ translator: agent
 reviewed_by: ""
 ---
 
-## Verifica
+## Verifica se hai capito
 
 ::: answer chk:dom-machine
 1. $f(x) = 3(x - 4)$. Quindi $f(0) = -12$ e $f(-1) = -15$. Da $3(x - 4) = 0$ si ottiene $x = 4$.
 2. Solo (a) è una funzione. In (b) due frecce escono da 1. In (c) nessuna freccia esce da 2.
-3. Da $5 - 2x = 11$ si ottiene $x = -3$. Per ogni $y$, l'ingresso $x = \frac{5 - y}{2}$ dà $f(x) = y$. Questo è il @prop:dom-linear-range con $m = -2$.
+3. Da $5 - 2x = 11$ si ottiene $x = -3$. Per ogni $y$, l'ingresso $x = \frac{5 - y}{2}$ dà $f(x) = y$. Questo è la @prop:dom-linear-range con $m = -2$.
 4. Sì. $(x - 1)(x + 1) + 1 = x^2 - 1 + 1 = x^2$ per ogni $x$, e i domini e i codomini coincidono.
 :::
 
 ::: answer chk:dom-notation
 1. $g(2) = -1$, $g(-2) = -1$, $g(0.5) = 2.75$ e $g(a - 1) = 3 - (a^2 - 2a + 1) = -a^2 + 2a + 2$.
-2. $f(1 + 4) = f(5) = 15$, ma $f(1) + f(4) = 7 + 13 = 20$. La regola $2x + 5$ ha $c = 5 \ne 0$, quindi per il @prop:dom-additive la differenza è $-c = -5$ per ogni coppia.
+2. $f(1 + 4) = f(5) = 15$, ma $f(1) + f(4) = 7 + 13 = 20$. La regola $2x + 5$ ha $c = 5 \ne 0$, quindi per la @prop:dom-additive la differenza è $-c = -5$ per ogni coppia.
 3. $\frac{3(x + h)^2 - 3x^2}{h} = \frac{6xh + 3h^2}{h} = 6x + 3h$.
 4. $3 - x^2 = -6$ dà $x^2 = 9$, quindi $x = 3$ oppure $x = -3$. L'equazione $3 - x^2 = 4$ dà $x^2 = -1$, che non ha soluzione reale, quindi nessun ingresso dà 4.
 :::
@@ -32,13 +32,13 @@ reviewed_by: ""
 ::: answer chk:dom-domain
 1. (a) $(-2, 5]$ (b) $[0, \infty)$ (c) $(-\infty, -1)$.
 2. (a) $2x + 1 \ne 0$: $\left(-\infty, -\frac12\right) \cup \left(-\frac12, \infty\right)$. (b) $2x - 6 \ge 0$: $[3, \infty)$. (c) $4 - x > 0$: $(-\infty, 4)$.
-3. $x^2 - 9 = (x + 3)(x - 3) \ge 0$. Per il @prop:dom-two-factors, il dominio naturale è $(-\infty, -3] \cup [3, \infty)$.
+3. $x^2 - 9 = (x + 3)(x - 3) \ge 0$. Per la @prop:dom-two-factors, il dominio naturale è $(-\infty, -3] \cup [3, \infty)$.
 4. La lunghezza è $12 - w$, quindi $A(w) = w(12 - w)$. Entrambi i lati devono essere positivi, quindi il dominio è $(0, 12)$.
 :::
 
 ::: answer chk:dom-range
 1. Per $-1 \le x \le 2$ si ottiene $-6 \le -3x \le 3$, quindi $-1 \le 5 - 3x \le 8$. Per $-1 \le y \le 8$ l'ingresso $x = \frac{5 - y}{3}$ appartiene a $[-1, 2]$. L'immagine è $[-1, 8]$.
-2. Per il @prop:dom-quadratic-range l'immagine di $-2(x + 1)^2 + 7$ è $(-\infty, 7]$. Inoltre $x^2 + 6x = (x + 3)^2 - 9$, con immagine $[-9, \infty)$.
+2. Per la @prop:dom-quadratic-range l'immagine di $-2(x + 1)^2 + 7$ è $(-\infty, 7]$. Inoltre $x^2 + 6x = (x + 3)^2 - 9$, con immagine $[-9, \infty)$.
 3. Per $-1 \le x \le 3$ si ottiene $0 \le x^2 \le 9$. Per $0 \le y \le 9$ l'ingresso $\sqrt{y}$ appartiene a $[0, 3]$. L'immagine è $[0, 9]$.
 4. Risolvi $\frac{2x}{x + 3} = y$: $2x = yx + 3y$, quindi $x(2 - y) = 3y$. Per $y = 2$ si legge $0 = 6$, senza soluzione. Per $y \ne 2$, $x = \frac{3y}{2 - y}$, e $x = -3$ darebbe $3y = 3y - 6$, il che è falso. L'immagine è $(-\infty, 2) \cup (2, \infty)$.
 :::
@@ -68,7 +68,7 @@ Sostituisci ogni $x$ in $x^3 - 2x$: $8 - 4 = 4$, $-1 + 2 = 1$, $0$, $-8 + 4 = -4
 :::
 
 ::: solution exr:dom-natural-basic
-(a) $x \ne -3$: $(-\infty, -3) \cup (-3, \infty)$. (b) $4 - 2x \ge 0$, quindi $x \le 2$: $(-\infty, 2]$. (c) $x - 1 > 0$: $(1, \infty)$. (d) $x \ge 0$ e $x \ne 0$: $(0, \infty)$. (e) $x^2 + 4 \ge 4 > 0$, quindi non c'è alcuna condizione: $\mathbb{R}$.
+(a) $x \ne -3$: $(-\infty, -3) \cup (-3, \infty)$. (b) $4 - 2x \ge 0$, quindi $x \le 2$: $(-\infty, 2]$. (c) $x - 1 > 0$: $(1, \infty)$. (d) $x \ge 0$ e $x \ne 0$: $(0, \infty)$. (e) $x^2 + 4 \ge 4 > 0$, quindi non c'è nessuna condizione: $\mathbb{R}$.
 :::
 
 ::: solution exr:dom-vlt
@@ -90,7 +90,7 @@ $f(x + 1) = 2(x + 1)^2 - (x + 1) = 2x^2 + 3x + 1$. $f(2x) = 8x^2 - 2x$. $f(x - 1
 :::
 
 ::: solution exr:dom-natural-quadratic
-(a) $(x - 2)(x - 3) \ge 0$: $(-\infty, 2] \cup [3, \infty)$, per il @prop:dom-two-factors. (b) $x^2 - x - 6 = (x - 3)(x + 2) \ne 0$: tutti i numeri reali tranne $-2$ e $3$, cioè $(-\infty, -2) \cup (-2, 3) \cup (3, \infty)$. (c) $x \ge -2$ e $x \ne 1$: $[-2, 1) \cup (1, \infty)$. (d) $9 - x^2 > 0$, cioè $(x + 3)(x - 3) < 0$: $(-3, 3)$.
+(a) $(x - 2)(x - 3) \ge 0$: $(-\infty, 2] \cup [3, \infty)$, per la @prop:dom-two-factors. (b) $x^2 - x - 6 = (x - 3)(x + 2) \ne 0$: tutti i numeri reali tranne $-2$ e $3$, cioè $(-\infty, -2) \cup (-2, 3) \cup (3, \infty)$. (c) $x \ge -2$ e $x \ne 1$: $[-2, 1) \cup (1, \infty)$. (d) $9 - x^2 > 0$, cioè $(x + 3)(x - 3) < 0$: $(-3, 3)$.
 :::
 
 ::: solution exr:dom-range-linear
@@ -136,5 +136,5 @@ Le soluzioni di $x^2 = c$ sono $\pm\sqrt{c}$ per $c \ge 0$, e contano solo quell
 :::
 
 ::: hint exr:dom-dirichlet
-(a) $0$, $1$, $0$, $1$. Ogni numero reale è o razionale o irrazionale, ma non entrambi, quindi ogni ingresso ha esattamente una immagine. L'immagine è $\{0, 1\}$. (b) Se $x$ è razionale, lo è anche $x + r$. Se $x$ è irrazionale, lo è anche $x + r$, per il fatto dato. (c) $D(x)$ vale 0 o 1, e entrambi sono razionali. (d) Ogni retta verticale incontra il grafico esattamente una volta. Su qualunque intervallo, il grafico ha punti all'altezza 0 e all'altezza 1 vicini quanto si vuole, quindi nessuna retta tracciata a matita può mostrarlo.
+(a) $0$, $1$, $0$, $1$. Ogni numero reale è o razionale o irrazionale, ma non entrambi, quindi ogni ingresso ha esattamente un'uscita. L'immagine è $\{0, 1\}$. (b) Se $x$ è razionale, lo è anche $x + r$. Se $x$ è irrazionale, lo è anche $x + r$, per il fatto dato. (c) $D(x)$ vale 0 o 1, ed entrambi sono razionali. (d) Ogni retta verticale incontra il grafico esattamente una volta. Su qualunque intervallo, il grafico ha punti all'altezza 0 e all'altezza 1 vicini quanto si vuole, quindi nessuna retta tracciata a matita può mostrarlo.
 :::

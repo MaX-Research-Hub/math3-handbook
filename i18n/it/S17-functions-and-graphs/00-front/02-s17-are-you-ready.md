@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Questo libro usa l'algebra del S15 (polinomi ed equazioni di secondo grado) e le funzioni lineari del S14. Usa anche il valore assoluto del S10 e le disequazioni lineari del S11. Risolvi queste 15 domande su carta prima di iniziare. Poi confronta le tue risposte con quelle qui sotto. Ogni risposta indica il capitolo che spiega l'argomento. Se sbagli più di tre domande, rileggi quei capitoli prima di andare avanti.
+Questo libro usa l'algebra di S15 (polinomi ed equazioni di secondo grado) e le funzioni lineari di S14. Usa anche il valore assoluto di S10 e le disequazioni lineari di S11. Risolvi queste 15 domande su carta prima di iniziare. Poi confronta le tue risposte con quelle qui sotto. Ogni risposta indica il capitolo che spiega l'argomento. Se sbagli più di tre domande, rileggi quei capitoli prima di andare avanti.
 
 ## Domande
 
@@ -19,7 +19,7 @@ Questo libro usa l'algebra del S15 (polinomi ed equazioni di secondo grado) e le
 7. Scomponi in fattori $x^2 - 5x - 14$ e $4x^2 - 9$.
 8. Risolvi l'equazione $x^2 = 3x$.
 9. Risolvi l'equazione $2x^2 + 3x - 1 = 0$.
-10. Trova il vertice e l'asse della parabola $y = x^2 - 6x + 5$, e i punti in cui essa interseca l'asse delle $x$.
+10. Trova il vertice e l'asse della parabola $y = x^2 - 6x + 5$, e i punti in cui interseca l'asse $x$.
 11. Semplifica $\frac{x^2 - 4}{x^2 + 2x}$ per $x \ne 0$ e $x \ne -2$.
 12. Calcola $2^{-3}$ e $\left(2^3\right)^2$.
 13. Semplifica $\sqrt{50} - \sqrt{8}$, e scrivi $\frac{1}{\sqrt{3} - 1}$ senza radicali al denominatore.
@@ -31,7 +31,7 @@ Questo libro usa l'algebra del S15 (polinomi ed equazioni di secondo grado) e le
 1. $2 \cdot 5 + 3 = 13$ e $2 \cdot (-2) + 3 = -1$. Da $2x + 3 = 0$ si ricava $x = -\frac{3}{2}$. Vedi S14, Capitolo 1.
 2. Risolvi rispetto a $y$: $3y = -2x + 6$, quindi $y = -\frac{2}{3}x + 2$. La pendenza è $-\frac{2}{3}$ e l'intercetta verticale è 2. Vedi S14, Capitolo 3.
 3. La pendenza è $\frac{-2 - 4}{2 - (-1)} = -2$, quindi $y = -2x + b$. Il punto $(-1, 4)$ dà $4 = 2 + b$, quindi $b = 2$ e $y = -2x + 2$. Vedi S14, Capitolo 4.
-4. $2x - 6 \ge 5x + 3$ dà $-9 \ge 3x$, quindi $x \le -3$. Sulla retta numerica si tratta del punto $-3$ con tutto ciò che sta alla sua sinistra. Vedi S11, Capitolo 10.
+4. $2x - 6 \ge 5x + 3$ dà $-9 \ge 3x$, quindi $x \le -3$. Sulla retta dei numeri si tratta del punto $-3$ con tutto ciò che sta alla sua sinistra. Vedi S11, Capitolo 10.
 5. $\lvert -7 \rvert = 7$ e $\lvert 3 - 8 \rvert = \lvert -5 \rvert = 5$. I numeri alla distanza 4 da 1 sono $-3$ e 5. Vedi S10, Capitolo 2.
 6. $2x^3 + 2x^2 - 2x - 3x^2 - 3x + 3 = 2x^3 - x^2 - 5x + 3$. Vedi S15, Capitolo 3.
 7. $x^2 - 5x - 14 = (x - 7)(x + 2)$ e $4x^2 - 9 = (2x - 3)(2x + 3)$. Vedi S15, Capitoli 4 e 5.

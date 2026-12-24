@@ -6,11 +6,11 @@ translator: agent
 reviewed_by: ""
 ---
 
-La formula $\frac{1}{x - 2}$ dà un numero per $x = 5$, ma non per $x = 2$, perché non si può dividere per 0. La formula $\sqrt{3 - x}$ dà un numero per $x = -1$, ma non per $x = 7$, perché un numero negativo non ha radice quadrata tra i numeri reali. Quindi una formula decide quali input accetta. In questa sezione diamo un nome a tali insiemi di input e li troviamo.
+La formula $\frac{1}{x - 2}$ dà un numero per $x = 5$, ma non per $x = 2$, perché non si può dividere per 0. La formula $\sqrt{3 - x}$ dà un numero per $x = -1$, ma non per $x = 7$, perché un numero negativo non ha radice quadrata tra i numeri reali. Quindi una formula decide quali ingressi accetta. In questa sezione diamo un nome a questi insiemi di ingressi e li troviamo.
 
 ## Intervalli
 
-I domini in questo libro sono di solito pezzi della retta numerica senza interruzioni. Un tale pezzo ha un nome breve.
+I domini in questo libro sono di solito pezzi della retta dei numeri senza interruzioni. Un pezzo così ha un nome breve.
 
 ::: definition def:dom-interval (Intervalli)
 Siano $a < b$ numeri reali. Un **intervallo** è uno dei seguenti insiemi di numeri reali $x$.
@@ -30,15 +30,15 @@ Siano $a < b$ numeri reali. Un **intervallo** è uno dei seguenti insiemi di num
 Una parentesi quadra include l'estremo, una parentesi tonda lo esclude.
 :::
 
-L'intervallo $[a, b]$ è chiuso, e $(a, b)$ è aperto. Il simbolo $\infty$ si legge «infinito». Non è un numero. L'intervallo $[a, \infty)$ non ha estremo destro: prosegue verso destra senza limite. Quindi una parentesi accanto a $\infty$ è sempre tonda. L'intervallo $(-\infty, \infty)$ è tutta la retta numerica $\mathbb{R}$.
+L'intervallo $[a, b]$ è chiuso, e $(a, b)$ è aperto. Il simbolo $\infty$ si legge «infinito». Non è un numero. L'intervallo $[a, \infty)$ non ha estremo destro: prosegue verso destra senza limite. Quindi una parentesi accanto a $\infty$ è sempre tonda. L'intervallo $(-\infty, \infty)$ è tutta la retta dei numeri $\mathbb{R}$.
 
-Sulla retta numerica disegniamo un intervallo come un segmento spesso o un semiretta spessa. Un estremo incluso ha un punto pieno, e un estremo escluso ha un punto vuoto (@fig:dom-intervals).
+Sulla retta dei numeri disegniamo un intervallo come un segmento spesso o una semiretta spessa. Un estremo incluso ha un punto pieno, e un estremo escluso ha un punto vuoto (@fig:dom-intervals).
 
-::: figure fig:dom-intervals
-Quattro intervalli sulla retta numerica, dall'alto in basso: $[-1, 3]$, $(-1, 3)$, $[2, \infty)$ e $(-\infty, 1)$. Un punto pieno è un estremo nell'intervallo; un punto vuoto è un estremo fuori da esso.
+::: figure fig:dom-intervals {fig=s17-dom-intervals width=0.8}
+Quattro intervalli sulla retta dei numeri, dall'alto in basso: $[-1, 3]$, $(-1, 3)$, $[2, \infty)$ e $(-\infty, 1)$. Un punto pieno è un estremo che appartiene all'intervallo; un punto vuoto è un estremo che non gli appartiene.
 :::
 
-Alcuni domini hanno un buco. L'insieme di tutti i numeri reali tranne 2 consta di due intervalli, $(-\infty, 2)$ e $(2, \infty)$. Lo scriviamo $(-\infty, 2) \cup (2, \infty)$. Il simbolo $\cup$ unisce due insiemi: un numero appartiene a $P \cup Q$ quando appartiene a $P$, oppure a $Q$, oppure a entrambi.
+Alcuni domini hanno un buco. L'insieme di tutti i numeri reali tranne 2 è formato da due intervalli, $(-\infty, 2)$ e $(2, \infty)$. Lo scriviamo $(-\infty, 2) \cup (2, \infty)$. Il simbolo $\cup$ unisce due insiemi: un numero appartiene a $P \cup Q$ quando appartiene a $P$, oppure a $Q$, oppure a entrambi.
 
 ::: pitfall pit:dom-interval-order (Parentesi e ordine)
 Il numero minore viene prima: scrivi $(-1, 3)$, non $(3, -1)$. Non confondere l'intervallo $(-1, 3)$ con il punto $(-1, 3)$ del piano. Il contesto indica quale dei due si intende. Se il contesto non lo indica, scrivi «l'intervallo $(-1, 3)$».
@@ -52,7 +52,7 @@ Una funzione ha bisogno di un dominio. Quando un problema dà solo una formula, 
 Sia una funzione data da una formula in $x$. Il suo **dominio naturale** è l'insieme di tutti i numeri reali $x$ per i quali la formula dà un numero reale.
 :::
 
-A questo livello, due cose possono andare storto in una formula. Un denominatore può essere 0, e il numero sotto una radice quadrata può essere negativo. Quindi troviamo il dominio naturale in due passi. Prima scriviamo una condizione per ogni denominatore ($\ne 0$) e per ogni radice quadrata ($\ge 0$). Poi risolviamo tutte le condizioni insieme.
+A questo livello, in una formula due cose possono andare storte. Un denominatore può essere 0, e il numero sotto una radice quadrata può essere negativo. Quindi troviamo il dominio naturale in due passi. Prima scriviamo una condizione per ogni denominatore ($\ne 0$) e per ogni radice quadrata ($\ge 0$). Poi risolviamo tutte le condizioni insieme.
 
 ::: example ex:dom-natural
 (a) $f(x) = \frac{1}{x - 2}$. La condizione è $x - 2 \ne 0$, quindi il dominio naturale è $(-\infty, 2) \cup (2, \infty)$.
@@ -63,10 +63,10 @@ A questo livello, due cose possono andare storto in una formula. Un denominatore
 
 (d) $k(x) = \sqrt{x - 1} + \sqrt{5 - x}$. Le condizioni sono $x \ge 1$ e $x \le 5$. Il dominio naturale è $[1, 5]$.
 
-(e) $m(x) = \frac{1}{x^2 + 1}$. Il denominatore è almeno 1 per ogni $x$, perché $x^2 \ge 0$. Non c'è alcuna condizione, e il dominio naturale è $\mathbb{R}$.
+(e) $m(x) = \frac{1}{x^2 + 1}$. Il denominatore è almeno 1 per ogni $x$, perché $x^2 \ge 0$. Non c'è nessuna condizione, e il dominio naturale è $\mathbb{R}$.
 :::
 
-::: figure fig:dom-natural
+::: figure fig:dom-natural {fig=s17-dom-natural width=1}
 (a) Il grafico di $y = \sqrt{3 - x}$ termina nel punto $(3, 0)$. La sua ombra sull'asse $x$, il dominio naturale $(-\infty, 3]$, è indicata. (b) Il grafico di $y = \frac{1}{x - 2}$ ha due pezzi. La retta verticale $x = 2$ non lo interseca e il dominio naturale presenta un buco in 2.
 :::
 
@@ -109,7 +109,7 @@ Una formula che descrive una situazione reale ha spesso un dominio più piccolo 
 :::
 
 ::: pitfall pit:dom-simplify-first (Semplificare dopo il dominio)
-Le formule $\frac{x^2 - 4}{x - 2}$ e $x + 2$ non sono la stessa funzione. La prima non è definita in $x = 2$, la seconda sì. Esse coincidono per ogni altro $x$, perché $x^2 - 4 = (x - 2)(x + 2)$. Quindi trova il dominio prima di semplificare un fattore. Il Capitolo 11 mostra che il grafico della prima formula è una retta con un punto mancante.
+Le formule $\frac{x^2 - 4}{x - 2}$ e $x + 2$ non sono la stessa funzione. La prima non è definita in $x = 2$, la seconda sì. Coincidono per ogni altro $x$, perché $x^2 - 4 = (x - 2)(x + 2)$. Quindi trova il dominio prima di semplificare. Il Capitolo 11 mostra che il grafico della prima formula è una retta con un punto mancante.
 :::
 
 ::: check chk:dom-domain

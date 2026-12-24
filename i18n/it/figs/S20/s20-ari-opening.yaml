@@ -1,0 +1,8 @@
+stage: palco
+row 1: fila 1
+row 2: fila 2
+row 3: fila 3
+row 4: fila 4
+row 5: fila 5
+'row 30: how many seats?': 'fila 30: quanti posti?'
+seats: posti

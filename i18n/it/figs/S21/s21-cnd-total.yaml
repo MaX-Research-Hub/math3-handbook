@@ -1,0 +1,7 @@
+machine 1: macchina 1
+'faulty: 0.010': 'difettosi: 0,010'
+good: buoni
+machine 2: macchina 2
+'faulty: 0.009': 'difettosi: 0,009'
+machine 3: macchina 3
+'faulty in all: 0.010 + 0.009 + 0.010 = 0.029': 'difettosi in tutto: 0,010 + 0,009 + 0,010 = 0,029'

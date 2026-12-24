@@ -103,7 +103,7 @@ Scrivi $1 - \cos C = \frac{2ab - a^2 - b^2 + c^2}{2ab} = \frac{c^2 - (a - b)^2}{
 ::: solution exr:law-heron
 (a) Per il @cor:law-cos-angle,
 $$ 1 - \cos C = \frac{c^2 - (a - b)^2}{2ab} = \frac{(c - a + b)(c + a - b)}{2ab}, \qquad 1 + \cos C = \frac{(a + b)^2 - c^2}{2ab} = \frac{(a + b - c)(a + b + c)}{2ab} . $$
-L'area è $\frac12 ab \sin C$, quindi $16 \cdot (\text{area})^2 = 4a^2b^2 \sin^2 C = 4a^2b^2 (1 - \cos C)(1 + \cos C)$. I fattori $2ab$ si cancellano, e rimane il prodotto delle quattro parentesi.
+L'area è $\frac12 ab \sin C$, quindi $16 \cdot (\text{area})^2 = 4a^2b^2 \sin^2 C = 4a^2b^2 (1 - \cos C)(1 + \cos C)$. I fattori $2ab$ si annullano, e rimane il prodotto delle quattro parentesi.
 
 (b) Dividi ciascuna delle quattro parentesi per 2: diventano $s$, $s - a$, $s - b$ e $s - c$, e $16 \cdot (\text{area})^2 = 16 s(s - a)(s - b)(s - c)$. Per 13, 14 e 15, $s = 21$, e l'area è $\sqrt{21 \cdot 8 \cdot 7 \cdot 6} = \sqrt{7056} = 84$.
 :::
@@ -143,7 +143,7 @@ Sostituisci $\cos A$ e $\cos B$ con il @cor:law-cos-angle, moltiplica per $2abc$
 ::: solution exr:law-isosceles-right
 Per il @cor:law-cos-angle l'equazione è $a \cdot \frac{b^2 + c^2 - a^2}{2bc} = b \cdot \frac{c^2 + a^2 - b^2}{2ca}$. Moltiplica per $2abc$:
 $$ a^2(b^2 + c^2 - a^2) = b^2(c^2 + a^2 - b^2) . $$
-I termini $a^2b^2$ si cancellano, e $a^2c^2 - a^4 = b^2c^2 - b^4$. Quindi $c^2(a^2 - b^2) = a^4 - b^4 = (a^2 - b^2)(a^2 + b^2)$, e $(a^2 - b^2)(c^2 - a^2 - b^2) = 0$. O $a = b$, e il triangolo è isoscele, oppure $c^2 = a^2 + b^2$, e $C = 90^\circ$ per il @thm:pyt-converse.
+I termini $a^2b^2$ si annullano, e $a^2c^2 - a^4 = b^2c^2 - b^4$. Quindi $c^2(a^2 - b^2) = a^4 - b^4 = (a^2 - b^2)(a^2 + b^2)$, e $(a^2 - b^2)(c^2 - a^2 - b^2) = 0$. O $a = b$, e il triangolo è isoscele, oppure $c^2 = a^2 + b^2$, e $C = 90^\circ$ per il @thm:pyt-converse.
 :::
 
 ::: hint exr:law-double
@@ -151,7 +151,7 @@ I termini $a^2b^2$ si cancellano, e $a^2c^2 - a^4 = b^2c^2 - b^4$. Quindi $c^2(a
 :::
 
 ::: solution exr:law-double
-(a) La bisettrice dà $\angle BCD = \angle DCA = \frac{C}{2} = A$. I triangoli $CBD$ e $ABC$ hanno l'angolo $B$ in comune e gli angoli uguali $\angle BCD = \angle BAC$. Quindi sono simili, con $C \to A$, $B \to B$, $D \to C$. Così $\frac{BD}{BC} = \frac{BC}{BA}$ e $\frac{CD}{AC} = \frac{BC}{BA}$, quindi $BD = \frac{a^2}{c}$ e $CD = \frac{ab}{c}$. Il triangolo $ADC$ ha angoli uguali in $A$ e in $C$, quindi $AD = CD = \frac{ab}{c}$ (@thm:iso-converse). Poiché $AD + DB = c$, si ottiene $\frac{ab + a^2}{c} = c$, cioè $c^2 = a(a + b)$.
+(a) La bisettrice dà $\angle BCD = \angle DCA = \frac{C}{2} = A$. I triangoli $CBD$ e $ABC$ hanno l'angolo $B$ in comune e gli angoli uguali $\angle BCD = \angle BAC$. Quindi sono simili, con $C \to A$, $B \to B$, $D \to C$. Quindi $\frac{BD}{BC} = \frac{BC}{BA}$ e $\frac{CD}{AC} = \frac{BC}{BA}$, quindi $BD = \frac{a^2}{c}$ e $CD = \frac{ab}{c}$. Il triangolo $ADC$ ha angoli uguali in $A$ e in $C$, quindi $AD = CD = \frac{ab}{c}$ (@thm:iso-converse). Poiché $AD + DB = c$, si ottiene $\frac{ab + a^2}{c} = c$, cioè $c^2 = a(a + b)$.
 
 (b) $6^2 = 36 = 4 \cdot 9$. Ora sia $c^2 = a(a + b)$, e sia $E$ sul prolungamento di $BC$ oltre $C$ con $CE = b$. Allora $BE = a + b$, e $\frac{BA}{BC} = \frac{c}{a} = \frac{a + b}{c} = \frac{BE}{BA}$. I triangoli $ABC$ ed $EBA$ hanno l'angolo $B$ in comune, quindi sono simili per il criterio LAL (@thm:smr-sas), con $A \to E$, $B \to B$, $C \to A$. Quindi $\angle BEA = \angle BAC = A$. Il triangolo $ACE$ è isoscele con $CA = CE$, quindi $\angle CAE = \angle CEA = A$. L'angolo $ACB$ è un angolo esterno del triangolo $ACE$, quindi $C = \angle CAE + \angle CEA = 2A$ (@cor:pll-exterior-angle).
 :::

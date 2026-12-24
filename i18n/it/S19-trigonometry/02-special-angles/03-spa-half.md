@@ -16,7 +16,7 @@ $$ \tan \frac{A}{2} = \frac{BC}{AB + AC} = \frac{\sin A}{1 + \cos A} . $$
 :::
 
 ::: proof
-Il triangolo $ABD$ ha $AD = AB$, quindi i suoi angoli alla base in $D$ e in $B$ sono uguali (@thm:cgr-base-angles). L'angolo $BAC$ è un angolo esterno del triangolo $ABD$, quindi è la somma dei due angoli interni non adiacenti (@cor:pll-exterior-angle). Dunque $A = 2 \angle ADB$, e $\angle ADB = \frac{A}{2}$.
+Il triangolo $ABD$ ha $AD = AB$, quindi i suoi angoli alla base in $D$ e in $B$ sono uguali (@thm:cgr-base-angles). L'angolo $BAC$ è un angolo esterno del triangolo $ABD$, quindi è la somma dei due angoli interni non adiacenti (@cor:pll-exterior-angle). Quindi $A = 2 \angle ADB$, e $\angle ADB = \frac{A}{2}$.
 
 Il triangolo $DCB$ ha l'angolo retto in $C$ e l'angolo $\frac{A}{2}$ in $D$. Il cateto opposto a questo angolo è $BC$, e il cateto adiacente è $DC = DA + AC = AB + AC$. Questo dà la prima forma di $\tan \frac{A}{2}$. Dividi numeratore e denominatore per $AB$, e usa $\frac{BC}{AB} = \sin A$ e $\frac{AC}{AB} = \cos A$. Questo dà la seconda forma.
 :::

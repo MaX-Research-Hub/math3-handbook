@@ -46,7 +46,7 @@ e $\tan(180^\circ - \theta) = -\tan \theta$ quando $\theta \ne 90^\circ$.
 :::
 
 ::: proof
-Sia $P = (x, y)$ un punto sul secondo lato di $\theta$ e sia $P' = (-x, y)$ la sua immagine simmetrica rispetto all'asse delle $y$. La riflessione conserva le lunghezze, quindi $OP' = OP = r$. Conserva anche gli angoli e scambia i due semiassi delle $x$. Quindi l'angolo tra $OP'$ e il semiasse positivo delle $x$ è uguale all'angolo tra $OP$ e il semiasse negativo delle $x$. L'angolo $\theta$ e quest'angolo formano l'angolo piatto sull'asse delle $x$, quindi quest'angolo è $180^\circ - \theta$. Così $P'$ giace sul secondo lato di $180^\circ - \theta$, e
+Sia $P = (x, y)$ un punto sul secondo lato di $\theta$ e sia $P' = (-x, y)$ la sua immagine simmetrica rispetto all'asse delle $y$. La riflessione conserva le lunghezze, quindi $OP' = OP = r$. Conserva anche gli angoli e scambia i due semiassi delle $x$. Quindi l'angolo tra $OP'$ e il semiasse positivo delle $x$ è uguale all'angolo tra $OP$ e il semiasse negativo delle $x$. L'angolo $\theta$ e quest'angolo formano l'angolo piatto sull'asse delle $x$, quindi quest'angolo è $180^\circ - \theta$. Quindi $P'$ giace sul secondo lato di $180^\circ - \theta$, e
 $$ \sin(180^\circ - \theta) = \frac{y}{r} = \sin \theta, \qquad \cos(180^\circ - \theta) = \frac{-x}{r} = -\cos \theta . $$
 La tangente è il quoziente dei due.
 :::

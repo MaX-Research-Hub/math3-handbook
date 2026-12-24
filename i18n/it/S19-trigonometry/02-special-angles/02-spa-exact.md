@@ -51,7 +51,7 @@ Un triangolo rettangolo ha ipotenusa 10 e un angolo di $60^\circ$. Il cateto opp
 ::: example ex:spa-hexagon (Un esagono regolare)
 Un esagono regolare ha lato 2. Trova la distanza tra due lati opposti e l'area.
 
-Le rette dal centro ai sei vertici dividono l'esagono in sei triangoli. Ognuno ha angolo $\frac{360^\circ}{6} = 60^\circ$ al centro e due lati uguali, quindi anche gli altri due suoi angoli sono $60^\circ$ (@thm:cgr-base-angles e @thm:pll-angle-sum). Così i sei triangoli sono equilateri di lato 2. L'altezza di ciascuno è $2 \sin 60^\circ = \sqrt3$. La distanza tra due lati opposti è il doppio di questa altezza, $2\sqrt3$. L'area è $6 \cdot \frac12 \cdot 2 \cdot \sqrt3 = 6\sqrt3 \approx 10.39$.
+Le rette dal centro ai sei vertici dividono l'esagono in sei triangoli. Ognuno ha angolo $\frac{360^\circ}{6} = 60^\circ$ al centro e due lati uguali, quindi anche gli altri due suoi angoli sono $60^\circ$ (@thm:cgr-base-angles e @thm:pll-angle-sum). Quindi i sei triangoli sono equilateri di lato 2. L'altezza di ciascuno è $2 \sin 60^\circ = \sqrt3$. La distanza tra due lati opposti è il doppio di questa altezza, $2\sqrt3$. L'area è $6 \cdot \frac12 \cdot 2 \cdot \sqrt3 = 6\sqrt3 \approx 10.39$.
 :::
 
 Nell'esempio successivo si usa un triangolo isoscele in un modo nuovo. La Sezione 3 usa la stessa idea per dimezzare un angolo.

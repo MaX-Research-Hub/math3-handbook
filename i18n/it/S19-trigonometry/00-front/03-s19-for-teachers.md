@@ -12,7 +12,7 @@ Questo libro è destinato agli studenti del decimo e dell'undicesimo anno di scu
 
 Il libro comincia dal triangolo rettangolo e finisce con le funzioni su tutti i numeri reali. I Capitoli 1 e 2 definiscono il seno, il coseno e la tangente di un angolo acuto come rapporti tra lati, e dimostrano che i rapporti dipendono solo dall'angolo. I Capitoli 3 e 4 li usano per misurare altezze e distanze e per risolvere ogni triangolo con il teorema dei seni e il teorema del coseno. I Capitoli da 5 a 7 estendono le definizioni a tutti gli angoli con la circonferenza goniometrica, introducono il radiante e tracciano i grafici d'onda. I Capitoli da 8 a 10 dimostrano le identità, con le formule di addizione e sottrazione al centro. I Capitoli 11 e 12 invertono le funzioni e risolvono equazioni.
 
-Alla fine del libro, lo studente sa risolvere qualsiasi triangolo a partire da tre elementi che lo determinano. Lo studente sa anche dimostrare le formule di addizione per il seno e il coseno, e trovare tutte le soluzioni delle equazioni trigonometriche fondamentali.
+Alla fine del libro, lo studente sa risolvere qualsiasi triangolo a partire da tre elementi che lo determinano. Lo studente sa anche dimostrare le formule di addizione per il seno e il coseno, e trovare tutte le soluzioni delle equazioni goniometriche fondamentali.
 
 ## Le dimostrazioni a questo livello
 

@@ -17,7 +17,7 @@ Risolvere un triangolo significa trovare i suoi tre lati e i suoi tre angoli a p
 | due angoli e un lato (ALA o AAL) | @thm:cgr-asa, @thm:pll-aas | somma degli angoli per il terzo angolo | teorema dei seni per i due lati |
 | due lati e un angolo opposto a uno di essi (LLA) | nessuno | teorema dei seni per un secondo angolo | zero, uno o due triangoli |
 
-In ogni caso il terzo angolo si ricava dalla somma degli angoli $A + B + C = 180^\circ$. Quando puoi, usa i dati di partenza e non risultati arrotondati. Così gli errori non crescono da un passo all'altro.
+In ogni caso il terzo angolo si ricava dalla somma degli angoli $A + B + C = 180^\circ$. Quando puoi, usa i dati di partenza e non risultati arrotondati. Quindi gli errori non crescono da un passo all'altro.
 
 Il teorema dei seni dà un angolo dal suo seno, e vale il @pit:law-one-sine: l'angolo può essere acuto o ottuso. Il teorema del coseno dà un angolo dal suo coseno, e questo lo determina (@prop:law-cosine-fixes). Perciò nei casi LLL e LAL usa il teorema del coseno per gli angoli. Se lì usi il teorema dei seni, usalo solo per un angolo opposto a un lato che non è il più lungo. Un tale angolo è acuto, poiché un triangolo ha al massimo un angolo non acuto (@cor:pll-one-obtuse) ed è opposto al lato più lungo (@thm:iso-larger-side).
 
@@ -57,7 +57,7 @@ Il nome **caso ambiguo** per LLA deriva da questi due triangoli. Nel caso dei du
 ::: example ex:law-two (Due triangoli)
 Risolvi il triangolo con $A = 30^\circ$, $b = 10$ e $a = 6$ (@fig:law-ssa).
 
-Qui $h = 10 \sin 30^\circ = 5$, e $5 < 6 < 10$, quindi ci sono due triangoli. Per il teorema dei seni, $\sin B = \frac{10 \sin 30^\circ}{6} = \frac56$. Dunque $B \approx 56.44^\circ$ oppure $B \approx 123.56^\circ$.
+Qui $h = 10 \sin 30^\circ = 5$, e $5 < 6 < 10$, quindi ci sono due triangoli. Per il teorema dei seni, $\sin B = \frac{10 \sin 30^\circ}{6} = \frac56$. Quindi $B \approx 56.44^\circ$ oppure $B \approx 123.56^\circ$.
 
 Nel primo triangolo, $C \approx 180^\circ - 30^\circ - 56.44^\circ = 93.56^\circ$, e $c = \frac{6 \sin 93.56^\circ}{\sin 30^\circ} \approx 11.98$. Nel secondo, $C \approx 26.44^\circ$ e $c \approx 5.34$.
 :::
@@ -65,7 +65,7 @@ Nel primo triangolo, $C \approx 180^\circ - 30^\circ - 56.44^\circ = 93.56^\circ
 ::: example ex:law-one (Un solo triangolo)
 Risolvi il triangolo con $A = 30^\circ$, $b = 10$ e $a = 12$.
 
-Ora $a \ge b$, quindi esiste un solo triangolo. Il teorema dei seni dà $\sin B = \frac{10 \cdot \frac12}{12} = \frac{5}{12}$, quindi $B \approx 24.62^\circ$ oppure $B \approx 155.38^\circ$. Il secondo valore è impossibile, poiché $30^\circ + 155.38^\circ > 180^\circ$. Dunque $B \approx 24.62^\circ$, $C \approx 125.38^\circ$ e $c = \frac{12 \sin 125.38^\circ}{\sin 30^\circ} \approx 19.57$.
+Ora $a \ge b$, quindi esiste un solo triangolo. Il teorema dei seni dà $\sin B = \frac{10 \cdot \frac12}{12} = \frac{5}{12}$, quindi $B \approx 24.62^\circ$ oppure $B \approx 155.38^\circ$. Il secondo valore è impossibile, poiché $30^\circ + 155.38^\circ > 180^\circ$. Quindi $B \approx 24.62^\circ$, $C \approx 125.38^\circ$ e $c = \frac{12 \sin 125.38^\circ}{\sin 30^\circ} \approx 19.57$.
 :::
 
 ::: pitfall pit:law-ssa-calculator (La calcolatrice mostra un solo angolo)

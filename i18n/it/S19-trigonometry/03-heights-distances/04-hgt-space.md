@@ -41,7 +41,7 @@ Ciascuno dei tre triangoli rettangoli giace nel proprio piano. Disegna ciascuno 
 ::: example ex:hgt-pyramid (La Grande Piramide)
 Una piramide ha una base quadrata di lato 230 m, e la sua cima $P$ è a 146 m sopra il centro $O$ della base. Trova l'angolo tra una faccia e la base, e l'angolo tra uno spigolo e la base.
 
-Sia $M$ il punto medio di un lato della base. Allora $OM = 115$ m. La retta $PM$ sale diritta lungo la faccia, perpendicolarmente al lato, ed è la retta più ripida della faccia. Consideriamo come angolo tra la faccia e la base l'angolo tra questa retta e la base. È l'angolo $PMO$, nel triangolo rettangolo $POM$. Dunque $\tan \angle PMO = \frac{146}{115}$ e l'angolo è circa $51.77^\circ$.
+Sia $M$ il punto medio di un lato della base. Allora $OM = 115$ m. La retta $PM$ sale diritta lungo la faccia, perpendicolarmente al lato, ed è la retta più ripida della faccia. Consideriamo come angolo tra la faccia e la base l'angolo tra questa retta e la base. È l'angolo $PMO$, nel triangolo rettangolo $POM$. Quindi $\tan \angle PMO = \frac{146}{115}$ e l'angolo è circa $51.77^\circ$.
 
 Sia $C$ un vertice della base. La distanza $OC$ è metà della diagonale del quadrato, $115\sqrt2 \approx 162.63$ m. L'angolo tra lo spigolo $PC$ e la base è l'angolo $PCO$, con $\tan \angle PCO = \frac{146}{162.63}$. Quindi questo angolo è circa $41.91^\circ$.
 :::

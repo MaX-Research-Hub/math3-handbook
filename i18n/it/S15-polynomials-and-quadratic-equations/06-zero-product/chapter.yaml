@@ -1,0 +1,9 @@
+title: 'Quando un prodotto è zero? Risolvere con la scomposizione'
+budget: 28
+concepts: [zero-product-property, quadratic-equation, root-of-polynomial]
+figures: [s15-zp-opening, s15-zp-axes, s15-zp-roots-graph, s15-zp-lost-root, s15-zp-product-six, s15-zp-extra-root, s15-zp-frame, s15-zp-paths, s15-zp-throw, s15-zp-cubic, s15-zp-given-roots]
+sources: [oconnor2000z, oconnor2000b, oconnor1999a, gelfand1993, rusczyk2007, jacobs1979, kodaira1992b, oconnor2000py]
+source: content/S15-polynomials-and-quadratic-equations/06-zero-product/chapter.yaml
+source_hash: "58321807"
+translator: agent
+reviewed_by: ""

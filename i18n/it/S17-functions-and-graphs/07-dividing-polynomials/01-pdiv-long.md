@@ -26,7 +26,7 @@ Il numero 3 ha grado 0, minore del grado 1 di $x + 2$, quindi ci fermiamo. Il qu
 $$ 2x^3 + 3x^2 - x + 5 = (x + 2)\left(2x^2 - x + 1\right) + 3. $$
 Controlliamo moltiplicando: $(x + 2)\left(2x^2 - x + 1\right) = 2x^3 - x^2 + x + 4x^2 - 2x + 2 = 2x^3 + 3x^2 - x + 2$, e $2 + 3 = 5$ dà il termine noto di $p$.
 
-Sulla carta scriviamo i passi in colonne, una colonna per ogni potenza di $x$, come nella @fig:pdiv-opening. Ecco lo stesso lavoro senza il quoziente in cima. Ogni riga con un segno meno davanti è un prodotto che sottraiamo, e ogni riga sotto una linea è il risultato della sottrazione:
+Su carta scriviamo i passi in colonne, una colonna per ogni potenza di $x$, come nella @fig:pdiv-opening. Ecco lo stesso lavoro senza il quoziente in cima. Ogni riga con un segno meno davanti è un prodotto che sottraiamo, e ogni riga sotto una linea è il risultato della sottrazione:
 $$ \begin{array}{rrrrr} & 2x^3 & +\,3x^2 & -\,x & +\,5 \\ - & 2x^3 & +\,4x^2 & & \\ \hline & & -x^2 & -\,x & +\,5 \\ - & & -x^2 & -\,2x & \\ \hline & & & x & +\,5 \\ - & & & x & +\,2 \\ \hline & & & & 3 \end{array} $$
 
 Il polinomio sotto ogni linea è la parte di $p$ che ancora dobbiamo dividere. Lo chiamiamo *resto parziale*. La @fig:pdiv-steps mostra i suoi coefficienti dopo ogni passo. A ogni passo, il coefficiente di grado massimo diventa 0 e il grado diminuisce.

@@ -1,3 +1,5 @@
 '(a)~$x^3 - x$: 3 roots': '(a)~$x^3 - x$: 3 radici'
 '(b)~$(x - 1)^2(x + 1)$: 2 roots': '(b)~$(x - 1)^2(x + 1)$: 2 radici'
 '(c)~$x^3 + x$: 1 root': '(c)~$x^3 + x$: 1 radice'
+alt:
+  s17-rft-root-counts: Tre pannelli con i grafici di tre cubiche. La prima attraversa tre volte l'asse x, in meno 1, 0 e 1. La seconda lo attraversa in meno 1 e lo tocca in 1. La terza lo attraversa solo in 0.

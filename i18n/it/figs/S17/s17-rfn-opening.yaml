@@ -1,2 +1,4 @@
 (a)~the tank, $t \ge 0$: (a)~il serbatoio, $t \ge 0$
 (b)~all $t \ne -20$: (b)~tutti i $t \ne -20$
+alt:
+  s17-rfn-opening: 'A sinistra: la concentrazione cresce da 0 al tempo 0 e si incurva verso la retta tratteggiata all''altezza 30, raggiungendo 20 al tempo 40 e 24 al tempo 80. A destra: la stessa formula, per tutti i tempi tranne -20, ha un secondo ramo a sinistra, sopra la retta all''altezza 30, ed entrambi i rami si avvicinano alle rette tratteggiate c = 30 e t = -20.'

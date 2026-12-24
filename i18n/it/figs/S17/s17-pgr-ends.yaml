@@ -2,3 +2,5 @@
 (b)~even degree, $a_n < 0$: (b)~grado pari, $a_n < 0$
 (c)~odd degree, $a_n > 0$: (c)~grado dispari, $a_n > 0$
 (d)~odd degree, $a_n < 0$: (d)~grado dispari, $a_n < 0$
+alt:
+  s17-pgr-ends: Quattro piccoli grafici. Il primo sale a entrambe le estremità, il secondo scende a entrambe le estremità, il terzo arriva dal basso a sinistra ed esce in alto a destra, e il quarto scende dall'alto a sinistra ed esce in basso a destra.

@@ -1,2 +1,4 @@
 '(a)~a mirror: $y = x^2$': '(a)~un asse: $y = x^2$'
 '(b)~a centre: $y = x^3$': '(b)~un centro: $y = x^3$'
+alt:
+  s17-eo-opening: 'A sinistra: la parabola y = x al quadrato con due punti alla stessa altezza sui due lati dell''asse y, uniti da un segmento orizzontale tratteggiato. A destra: la curva cubica y = x al cubo con due punti su lati opposti dell''origine, uniti da un segmento tratteggiato passante per l''origine.'

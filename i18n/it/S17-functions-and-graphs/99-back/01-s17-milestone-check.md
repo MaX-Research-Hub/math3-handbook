@@ -1,5 +1,5 @@
 ---
-title: Verifica finale
+title: Verifica di tappa
 source: content/S17-functions-and-graphs/99-back/01-s17-milestone-check.md
 source_hash: "7539b8fd"
 translator: agent

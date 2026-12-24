@@ -1,5 +1,5 @@
 ---
-title: "Schema dei segni: risolvere disequazioni"
+title: "Schemi dei segni: risolvere disequazioni"
 source: content/S17-functions-and-graphs/12-sign-charts/index.md
 source_hash: "c630e0e9"
 translator: agent

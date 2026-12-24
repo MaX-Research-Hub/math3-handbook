@@ -4,3 +4,5 @@ input: ingresso
 output: uscita
 (a)~the machine: (a)~la macchina
 (b)~the points (input, output): (b)~i punti (ingresso, uscita)
+alt:
+  s17-dom-opening: 'A sinistra: una scatola etichettata «doppio e aggiungi 3». Da sinistra entrano, con due frecce, i numeri 5 e -2; a destra escono 13 e -1. A destra: quattro punti su una retta crescente: (-2, -1), (0, 3), (2, 7) e (5, 13).'

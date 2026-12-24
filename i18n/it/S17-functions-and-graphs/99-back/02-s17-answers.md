@@ -1,5 +1,5 @@
 ---
-title: Risposte alla verifica finale
+title: Soluzioni della verifica di tappa
 source: content/S17-functions-and-graphs/99-back/02-s17-answers.md
 source_hash: "ceb99c7f"
 translator: agent

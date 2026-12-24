@@ -2,3 +2,5 @@ add 3: aggiungi 3
 square: eleva al quadrato
 input: ingresso
 output: uscita
+alt:
+  s17-fcomp-opening: Due scatole in fila. La scatola a sinistra, f, dice «aggiungi 3», quella a destra, g, dice «eleva al quadrato». Il numero 2 entra nella scatola di sinistra, il numero 5 passa dalla scatola di sinistra a quella di destra e il numero 25 esce dalla scatola di destra.

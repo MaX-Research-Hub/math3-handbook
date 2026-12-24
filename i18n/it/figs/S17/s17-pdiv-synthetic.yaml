@@ -1,2 +1,4 @@
 $\text{quotient } 2x^2 + x + 4$: $\text{quoziente } 2x^2 + x + 4$
 remainder: resto
+alt:
+  s17-pdiv-synthetic: Una tabella di tre righe. A sinistra compare 3. La riga superiore riporta 2, meno 5, 1, meno 4. La riga centrale riporta 6, 3, 12, ognuna sotto un coefficiente. Sotto una linea, la riga inferiore riporta 2, 1, 4 e, in un riquadro, 8. Frecce oblique vanno da ogni numero della riga inferiore al numero della riga centrale nella colonna successiva, mentre frecce verticali scendono lungo ogni colonna.

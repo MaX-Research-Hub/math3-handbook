@@ -1,2 +1,4 @@
 (a)~away from 2: (a)~lontano da 2
 (b)~around 2 and closer: (b)~intorno a 2 e più vicino
+alt:
+  s17-fcomp-away: 'A sinistra: una retta ripida y = 2x - 2 e la retta tratteggiata y = x si intersecano in (2, 2). Un percorso a gradini parte da (2,5, 2,5) e si allontana dall''intersezione salendo. A destra: una retta decrescente y = -x/2 + 3 interseca la retta tratteggiata y = x in (2, 2). Un percorso parte da (4, 4) e compie attorno all''intersezione una spirale quadrata che le si avvicina sempre di più.'

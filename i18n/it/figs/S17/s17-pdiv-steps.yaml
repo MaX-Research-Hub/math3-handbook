@@ -2,3 +2,5 @@
 (b)~after step 1: (b)~dopo il passo 1
 (c)~after step 2: (c)~dopo il passo 2
 (d)~after step 3: (d)~dopo il passo 3
+alt:
+  s17-pdiv-steps: 'Quattro piccoli diagrammi a barre per le potenze x al cubo, x al quadrato, x e 1. Il primo mostra i coefficienti 2, 3, meno 1 e 5. In ogni diagramma successivo la barra più a sinistra non nulla è diventata zero: prima restano meno 1, meno 1, 5, poi 1 e 5, e alla fine resta solo il numero 3.'

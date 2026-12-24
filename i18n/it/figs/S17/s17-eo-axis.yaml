@@ -1,2 +1,4 @@
 (a)~$y = x^2 - 4x + 1$, mirror $x = 2$: (a)~$y = x^2 - 4x + 1$, asse $x = 2$
 (b)~$y = |x - 3| + 1$, mirror $x = 3$: (b)~$y = |x - 3| + 1$, asse $x = 3$
+alt:
+  s17-eo-axis: 'A sinistra: una parabola con il suo punto più basso in (2, -3) e una retta verticale tratteggiata x = 2; due coppie di punti alla stessa altezza si trovano ai lati della retta. A destra: un grafico a V con il vertice in (3, 1) e una retta verticale tratteggiata x = 3.'

@@ -1,3 +1,5 @@
 '(a)~one point: a graph': '(a)~un punto: è un grafico'
 '(b)~two points: not a graph': '(b)~due punti: non è un grafico'
 '(c)~two points: not a graph': '(c)~due punti: non è un grafico'
+alt:
+  s17-dom-vlt: Tre pannelli, ciascuno con una retta verticale tratteggiata. Nel primo, la retta interseca una parabola con la concavità verso l'alto in un solo punto. Nel secondo, la retta interseca una circonferenza di raggio 5 in due punti. Nel terzo, la retta interseca una parabola con la concavità verso destra in due punti.

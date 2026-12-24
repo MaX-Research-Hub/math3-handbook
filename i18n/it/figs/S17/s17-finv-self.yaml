@@ -1,2 +1,4 @@
 (a)~the function $1/x$: (a)~la funzione $1/x$
 (b)~the function $(x + 1)/(x - 1)$: (b)~la funzione $(x + 1)/(x - 1)$
+alt:
+  s17-finv-self: 'A sinistra: i due rami dell''iperbole y = 1/x, uno nel primo quadrante e uno nel terzo, simmetrici rispetto alla retta tratteggiata y = x. A destra: i due rami di y = (x + 1)/(x - 1) attorno alle rette tratteggiate x = 1 e y = 1, anch''essi simmetrici rispetto alla retta tratteggiata y = x.'

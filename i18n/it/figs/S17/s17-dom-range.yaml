@@ -1,2 +1,4 @@
 (a)~range $[1, 10]$: (a)~immagine $[1, 10]$
 (b)~range $[-\frac12, \frac12]$: (b)~immagine $[-\frac12, \frac12]$
+alt:
+  s17-dom-range: 'A sinistra: un pezzo di parabola con concavità verso l''alto che da (0, 5) scende a (2, 1) e risale a (5, 10); un segmento spesso sull''asse verticale da 1 a 10. A destra: un''onda che sale da vicino a 0 a sinistra fino a un massimo in (1, 0,5) dopo un minimo in (-1, -0,5), tra due rette orizzontali tratteggiate.'

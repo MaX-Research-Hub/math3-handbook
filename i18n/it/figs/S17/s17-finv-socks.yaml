@@ -1,2 +1,4 @@
 forward: diretta
 backward: inversa
+alt:
+  s17-finv-socks: 'Riga superiore: x entra in un riquadro f, f(x) passa a un riquadro g e z = g(f(x)) esce a destra. Riga inferiore, con tutte le frecce rivolte a sinistra: z entra in un riquadro g inversa, posta sotto g, f(x) passa a un riquadro f inversa, posta sotto f e x esce a sinistra.'

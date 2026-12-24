@@ -2,3 +2,5 @@
 $\text{degree }3$: $\text{grado }3$
 $\text{degree }2$: $\text{grado }2$
 (b)~polynomials: (b)~polinomi
+alt:
+  s17-pdiv-euclid: 'Due scale. A sinistra, i numeri 91, 35, 21, 14, 7, 0 uno sotto l''altro, ogni riga indica come un numero viene diviso per il successivo: 91 è uguale a 2 volte 35 più 21, e così via; il 7 è evidenziato. A destra, i polinomi x al cubo meno 2 x al quadrato meno 5 x più 6, x al cubo meno 6 x al quadrato più 11 x meno 6, 4 x al quadrato meno 16 x più 12, e 0, con i loro gradi 3, 3, 2 scritti accanto; il terzo è evidenziato.'

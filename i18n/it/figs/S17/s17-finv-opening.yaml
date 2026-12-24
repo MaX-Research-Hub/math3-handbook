@@ -1,2 +1,4 @@
 time: tempo
 volume: volume
+alt:
+  s17-finv-opening: Una macchina in due file. Nella fila superiore il tempo 20 entra in un riquadro f che calcola 200 + 15t, e il volume 500 esce a destra. Nella fila inferiore il volume 500 entra da destra in un riquadro che calcola (V - 200)/15, e il tempo 20 esce a sinistra.

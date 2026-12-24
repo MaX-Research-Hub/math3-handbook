@@ -1,2 +1,4 @@
 '(a)~by $x - 3$: remainder $0$': '(a)~per $x - 3$: resto $0$'
 '(b)~by $x - 2$: remainder $-4$': '(b)~per $x - 2$: resto $-4$'
+alt:
+  s17-pdiv-opening: 'Due divisioni tra polinomi eseguite come per i numeri interi. A sinistra, x al cubo meno 2 x al quadrato meno 5 x più 6 diviso per x meno 3: il quoziente x al quadrato più x meno 2 sta in alto, e l''ultima riga, il resto, è 0. A destra, lo stesso polinomio diviso per x meno 2: il quoziente è x al quadrato meno 5 e il resto è meno 4.'

@@ -51,8 +51,8 @@ Quando risolvi un esercizio, scrivi anche le tue motivi. Una risposta con le sue
 
 ## Prima di iniziare
 
-Fai il criterio «Sei pronto?» nelle pagine seguenti. Ti dice quali parti dei libri precedenti rileggere.
+Fai il test «Sei pronto?» nelle pagine seguenti. Ti dice quali parti dei libri precedenti rileggere.
 
 ## Alla fine del libro
 
-In fondo al libro c'è la @sec:s17-milestone-check, lunga quanto il criterio «Sei pronto?». Le risposte sono nella @sec:s17-answers. Se superi la verifica di tappa, sei pronto per S18 Esponenziali e logaritmi, e più avanti per S24 Verso l'analisi.
+In fondo al libro c'è la @sec:s17-milestone-check, lunga quanto il test «Sei pronto?». Le risposte sono nella @sec:s17-answers. Se superi la verifica di tappa, sei pronto per S18 Esponenziali e logaritmi, e più avanti per S24 Verso l'analisi.

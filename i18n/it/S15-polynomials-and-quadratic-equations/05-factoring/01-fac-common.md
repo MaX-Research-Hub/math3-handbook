@@ -60,9 +60,9 @@ Le parentesi $a - b$ e $b - a$ non sono uguali: sono opposte. Prima di raccoglie
 ## Raccoglimento parziale
 
 Un polinomio con quattro termini potrebbe non avere un fattore comune a tutti e quattro, ma i suoi termini possono formare due gruppi con un fattore comune in ciascuno. Guarda
-Guarda + 2x^2 + 3x + 6. $$
+$$ x^3 + 2x^2 + 3x + 6. $$
 I primi due termini hanno fattore comune $x^2$, e gli ultimi due termini hanno fattore comune 3:
-Guarda + 2x^2 + 3x + 6 = x^2(x + 2) + 3(x + 2). $$
+$$ x^3 + 2x^2 + 3x + 6 = x^2(x + 2) + 3(x + 2). $$
 Ora la parentesi $x + 2$ è comune ai due gruppi, e la raccogliamo:
 $$ x^2(x + 2) + 3(x + 2) = (x + 2)\left(x^2 + 3\right). $$
 

@@ -1,5 +1,5 @@
 ---
-title: "Massimo e minimo: problemi di massimo e minimo"
+title: "Il più alto e il più basso: problemi di massimo e minimo"
 source: content/S15-polynomials-and-quadratic-equations/10-max-min/index.md
 source_hash: "8f503d23"
 translator: agent

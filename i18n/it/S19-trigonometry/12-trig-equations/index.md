@@ -12,7 +12,7 @@ Una barca ha bisogno di una profondità di 2 m. A quali orari può entrare nel p
 $$ \cos\frac{2\pi(t - 3)}{12.4} = -\frac{0.7}{1.9} . $$
 
 ::: figure fig:teq-tide {fig=s19-teq-tide width=0.9}
-La profondità $d(t)$ dell'acqua nell'arco di una giornata e la retta $d = 2$, che si incontrano quattro volte. Tra le prime due ore e tra le ultime due, la profondità è inferiore a 2 m.
+La profondità $d(t)$ dell'acqua nell'arco di una giornata e la retta $d = 2$, che si incontrano quattro volte. Tra i primi due istanti e tra gli ultimi due, la profondità è inferiore a 2 m.
 :::
 
 L'arcocoseno del Capitolo 11 dà una soluzione di questa equazione. Ma il grafico incontra la retta quattro volte in una giornata, e infinite volte se continuiamo il grafico. In questo capitolo impariamo a trovare tutte le soluzioni a partire da una sola.

@@ -3,3 +3,7 @@
 (b)~if $C'$ were not $F$: (b)~se $C'$ non fosse $F$
 (a)~$H$ between $A$ and $B$: (a)~$H$ tra $A$ e $B$
 (c)~$H$ beyond $A$: (c)~$H$ oltre $A$
+alt:
+  s16-cgr-asa: (a) Il triangolo ABC colorato; AB ha un trattino, l'angolo in A un archetto, l'angolo in B due. (b) Il triangolo DEF colorato, DE con un trattino; DF si prolunga tratteggiato oltre F fino a C', e un segmento tratteggiato unisce C' a E.
+  s16-cgr-base-angles: Lo stesso triangolo due volte, A in alto, un trattino su ciascun lato obliquo e un archetto su ciascun angolo alla base. (a) B in basso a sinistra, C in basso a destra. (b) C a sinistra, B a destra.
+  s16-cgr-sss: 'Ogni pannello: A e B su una retta orizzontale, ABC colorato sopra, ABG immagine speculare sotto; un trattino su AC e AG, due trattini su BC e BG; CG tratteggiato, verticale. (b) C e G direttamente sopra e sotto A. (c) C e G a sinistra di A.'

@@ -1,3 +1,5 @@
 current c: corrente c
 downstream: a favore di corrente
 upstream: contro corrente
+alt:
+  s14-elm-boat: Un fiume disegnato come una striscia lunga, con piccole frecce verso destra nell'acqua per la corrente c. Una barca nella metà superiore si muove verso destra, con una freccia lunga etichettata b + c, a valle. Una barca nella metà inferiore si muove verso sinistra, con una freccia più corta etichettata b - c, a monte.

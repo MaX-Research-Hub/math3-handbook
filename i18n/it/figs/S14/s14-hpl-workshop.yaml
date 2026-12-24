@@ -1,2 +1,4 @@
 tables: tavoli
 chairs: sedie
+alt:
+  s14-hpl-workshop: Un piano cartesiano con tabelle in orizzontale, da 0 a 13, e sedie in verticale, da 0 a 21. Le rette 2x + y = 20 e x + y = 12 si intersecano nel punto (8, 4). La regione sotto entrambe le rette, fino agli assi, è colorata, con vertici (0, 0), (10, 0), (8, 4) e (0, 12). I guadagni nei vertici sono 0, 300, 320 e 240, e il vertice (8, 4) con 320 è il migliore.

@@ -1,2 +1,4 @@
 visits: ingressi
 cost: costo
+alt:
+  s14-mdl-three: 'Un piano cartesiano con le visite sull''asse orizzontale, da 0 a 12, e il costo sull''asse verticale, da 0 a 220. Tre rette: P, y = 20x, la più ripida, che parte dall''origine; Q, y = 10x + 60; R, la retta orizzontale y = 150. Una spezzata spessa segue P da 0 a 6 visite, Q da 6 a 9 visite e R dopo 9 visite. Dei punti contrassegnano i cambi in (6, 120) e (9, 150).'

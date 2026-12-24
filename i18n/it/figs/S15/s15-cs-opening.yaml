@@ -1,1 +1,3 @@
 '(b)~add the corner: $39 + 25 = 64$': '(b)~aggiungi l''angolo: $39 + 25 = 64$'
+alt:
+  s15-cs-opening: 'Tre pannelli. A sinistra: un quadrato x per x con una striscia 5 per x sulla sua destra e una striscia x per 5 in alto; l''angolo in alto a destra è vuoto e tratteggiato. Al centro: la stessa figura con l''angolo 5 per 5 riempito ed etichettato 25. A destra: un unico quadrato grande di lato x più 5 uguale a 8 e area 64.'

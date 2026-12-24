@@ -1,2 +1,4 @@
 gigabytes: gigabyte
 cost: costo
+alt:
+  s14-mdl-opening: Un piano cartesiano con i gigabyte in orizzontale, da 0 a 35, e il costo in verticale, da 0 a 200. La retta ripida del piano A parte da 50 sull'asse dei costi. La retta meno ripida del piano B parte da 110. Si intersecano nel punto (20, 130). A sinistra dell'intersezione la retta del piano A è più bassa; a destra la retta del piano B è più bassa.

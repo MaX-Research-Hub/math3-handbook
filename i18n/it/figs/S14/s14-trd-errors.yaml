@@ -1,2 +1,4 @@
 arm span (cm): apertura delle braccia (cm)
 height (cm): altezza (cm)
+alt:
+  s14-trd-errors: 'Il grafico a dispersione degli otto studenti con la retta y = x. Da ogni punto parte un breve segmento verticale fino alla retta. Ogni segmento porta il proprio errore: 2, 0, 2, -4, -1, 4, -2 e -1. I segmenti più lunghi sono -4 all''apertura delle braccia 162 e 4 all''apertura delle braccia 166.'

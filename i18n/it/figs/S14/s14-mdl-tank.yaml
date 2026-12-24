@@ -1,2 +1,4 @@
 time (min): tempo (min)
 volume (L): volume (L)
+alt:
+  s14-mdl-tank: Un piano cartesiano con il tempo in minuti sull'asse orizzontale, da 0 a 30, e il volume in litri sull'asse verticale, da -200 a 700. Un segmento di retta pieno scende dal punto (0, 600) al punto (24, 0), con dei punti a entrambe le estremità. Una linea tratteggiata lo continua sotto l'asse del tempo, verso volumi negativi.

@@ -1,2 +1,4 @@
 (a)~a unit square is left over: (a)~avanza un quadratino
 (b)~a strip is missing: (b)~manca una striscia
+alt:
+  s15-fac-fail: 'Sinistra: un quadrato grande con una striscia sul lato destro forma un rettangolo; un quadratino piccolo è separato. Destra: un quadrato grande con una striscia sul lato destro e il quadratino piccolo nell''angolo in alto a destra; il posto di una striscia sopra il quadrato è vuoto e disegnato tratteggiato.'

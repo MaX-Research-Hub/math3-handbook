@@ -1,2 +1,4 @@
 hours: ore
 cm: cm
+alt:
+  s14-yeq-opening: Un grafico con le ore sull'asse orizzontale da 0 a 12 e i cm sull'asse verticale da 0 a 22. Un segmento pieno scende dal punto (0, 20) sull'asse verticale al punto (10, 0) sull'asse orizzontale. Entrambi gli estremi sono segnalati ed etichettati.

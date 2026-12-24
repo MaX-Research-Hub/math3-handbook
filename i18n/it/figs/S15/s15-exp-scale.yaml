@@ -5,3 +5,5 @@ person: persona
 bridge: ponte
 Earth: Terra
 to the Sun: fino al Sole
+alt:
+  s15-exp-scale: Una lunga scala con tacche da 10 alla meno 10 metri fino a 10 alla dodicesima metri, una ogni fattore 100. I punti contrassegnano una molecola d'acqua, un globulo rosso, un granello di sabbia, una persona, un ponte, la Terra e la distanza dal Sole.

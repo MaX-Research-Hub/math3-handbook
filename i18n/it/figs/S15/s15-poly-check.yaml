@@ -1,3 +1,5 @@
 carry 2 from 21: riporto 2 da 21
 carry 2 from 28: riporto 2 da 28
 carry 1 from 10: riporto 1 da 10
+alt:
+  s15-poly-check: Quattro righe di quattro caselle sotto le intestazioni x al cubo, x al quadrato, x e 1. Le righe sono 0, 8, 26, 1; poi 0, 8, 28, 1; poi 0, 10, 8, 1; infine 1, 0, 8, 1. Frecce curve spostano le decine di una posizione verso sinistra. L'ultima riga dà 1081.

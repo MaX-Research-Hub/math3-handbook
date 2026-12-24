@@ -1,0 +1,2 @@
+alt:
+  s14-tcs-estimate: Un piano cartesiano con ascisse da -1 a 4 e ordinate da -2 a 5. La retta y = 2x - 1 cresce ripidamente e la retta y = -x + 3 decresce. Si incontrano in un punto tra le linee della griglia, a quattro terzi in ascissa e cinque terzi in ordinata. Un punto vuoto segna il punto della griglia (1, 2) nelle vicinanze, che appartiene solo alla retta decrescente.

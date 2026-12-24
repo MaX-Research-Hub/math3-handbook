@@ -1,2 +1,10 @@
 (a)~4 triangles in a hexagon: (a)~4 triangoli in un esagono
 (b)~the exterior angles: (b)~gli angoli esterni
+alt:
+  s16-pll-angle-sum: Triangolo ABC colorato, A in basso a sinistra, B in basso a destra, C in alto. La retta DE per C è orizzontale, D a sinistra. Alpha è indicato in A e nell'angolo DCA, beta in B e nell'angolo ECB, gamma nell'angolo ACB, tra i due.
+  s16-pll-exterior-angle: Triangolo ABC, A in alto, B in basso a sinistra; BC si prolunga fino a D sulla destra. Una semiretta CE sale tra CA e CD. Alpha è indicato in A e nell'angolo ACE; beta in B e nell'angolo ECD.
+  s16-pll-playfair: 'Due rette orizzontali: l in basso e m in alto, passante per il punto P. Due rette grigie si intersecano in P, una inclinata verso il basso a sinistra e l''altra verso il basso a destra, e ciascuna di esse interseca l.'
+  s16-pll-polygon: '(a) 4 triangoli in un esagono: tre diagonali dall''angolo in basso a sinistra di un esagono convesso, i 4 triangoli in tonalità alternate. (b) gli angoli esterni: un pentagono convesso con ciascun lato prolungato leggermente oltre un estremo, sempre nello stesso verso, e un arco tratteggiato in ciascuno dei 5 vertici.'
+  s16-pll-ssa: Una semiretta orizzontale da A verso destra. Un segmento sale da A a B e un arco segna l'angolo in A. Una circonferenza tratteggiata di centro B interseca la semiretta in due punti, C e C primo. BC e BC primo portano ciascuno un trattino.
+  s16-pll-star: 'Una stella a cinque punte formata da cinque segmenti che si intersecano. Le punte sono: A in alto, E a destra, D in basso a destra, C in basso a sinistra e B a sinistra. Un piccolo arco colorato contrassegna l''angolo in ciascuna punta.'
+  s16-pll-zigzag: Due rette orizzontali parallele, U su quella superiore, V su quella inferiore. I segmenti vanno da U verso il basso fino a X, tra le due rette sulla destra, e da X verso il basso fino a V. L'angolo a è segnato in U e l'angolo b in V, ciascuno rispetto alla propria retta; l'angolo in X è segnato x.

@@ -2,3 +2,7 @@
 (b)~a common angle: (b)~un angolo comune
 (a)~a convex hexagon: (a)~un esagono convesso
 (b)~a polygon with dents: (b)~un poligono con rientranze
+alt:
+  s16-ara-coordinates: Un quadrato su una griglia unitaria contiene un pentagono con i vertici etichettati (1, 0) e (5, 1) in basso, (6, 4) a destra, (3, 6) in alto e (0, 3) a sinistra. Le rette per (5, 1) tagliano via un piccolo quadrato d'angolo.
+  s16-ara-median: '(a) ABC; M su BC, un trattino su ciascuna delle due metà; AM la suddivide in due parti colorate. (b) ABC, D su AB, E su AC, ADE colorato, EB tratteggiato. (c) ABC equilatero; perpendicolari x, y, z da P a BC, CA, AB. Etichetta: x più y più z è uguale a h.'
+  s16-ara-polygon: (a) Un esagono convesso A1–A6, con A1 in basso a sinistra; le diagonali A1A3, A1A4 e A1A5 lo dividono in 4 triangoli colorati. (b) Un poligono con 7 vertici e due rientranze nella parte superiore tra tre punte; quattro diagonali lo dividono in 5 triangoli colorati.

@@ -1,2 +1,4 @@
 day: giorno
 height (cm): altezza (cm)
+alt:
+  s14-trd-plant: Un piano cartesiano con i giorni sull'asse orizzontale, da 0 a 16, e l'altezza in cm sull'asse verticale, da 0 a 26. Sei punti relativi ai giorni da 2 a 12 salgono dall'altezza 5 all'altezza 19. La retta di tendenza y = 3/2 x + 1 passa tra di essi. Un punto vuoto sulla retta al giorno 7 segna la stima 11,5, tra i dati. Un punto vuoto sulla retta al giorno 14 segna la stima 22, alla destra dei dati.

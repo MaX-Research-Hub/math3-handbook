@@ -1,1 +1,3 @@
 '(b)~$x^2 + 6x + 8$: one unit short': '(b)~$x^2 + 6x + 8$: manca un quadratino'
+alt:
+  s15-fac-perfect: 'Sinistra: tessere in un quadrato di lato x più 3: un quadrato grande, tre strisce a destra, tre strisce in alto e nove quadratini piccoli nell''angolo. Destra: lo stesso schema con un quadratino piccolo mancante nell''angolo in alto a destra, disegnato tratteggiato.'

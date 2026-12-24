@@ -5,3 +5,7 @@
 (a)~halve and lay out: (a)~dimezza e affianca
 (b)~$ABCD$ and $ABEF$: (b)~$ABCD$ e $ABEF$
 (c)~the side $c$: (c)~il lato $c$
+alt:
+  s16-ara-given-side: (a) Due mezzi rettangoli colorati, impilati, poi affiancati. (b) Il rettangolo ABCD e il parallelogramma tratteggiato ABEF, F su DC, E oltre C, AF indicata con c. (c) ABEF con AF indicata con c, e un rettangolo inclinato su AF sotto di esso, con un segno di angolo retto in A.
+  s16-ara-shear: (a) ABCD, in tratto pieno, e ABEF, in tratto tratteggiato, su AB, con D, F, C, E in quest'ordine lungo il bordo superiore. (b) Un rettangolo colorato su AB sotto una retta m, un ABCD allungato e sottile con D e C in fondo a destra su m, e parallelogrammi tratteggiati tra loro.
+  s16-ara-triangle-rectangle: (a) Il triangolo ABC, tagliato da MN e da CP, perpendicolare a MN in P, in tre parti colorate. (b) Il rettangolo ABN'M', con M e N sul lato superiore e angoli retti segnalati in M' e N'. Un contorno tratteggiato mostra il vecchio lato superiore.

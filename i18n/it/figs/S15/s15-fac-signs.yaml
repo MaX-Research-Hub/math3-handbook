@@ -1,2 +1,4 @@
 $\text{larger one} > 0$: $\text{il maggiore} > 0$
 $\text{larger one} < 0$: $\text{il maggiore} < 0$
+alt:
+  s15-fac-signs: Una tabella con le colonne b maggiore di 0 e b minore di 0, e le righe c maggiore di 0 e c minore di 0. Per c maggiore di 0 entrambi i numeri hanno il segno di b. Per c minore di 0 i segni sono opposti, e il numero più grande in valore assoluto ha il segno di b. Ogni cella contiene un esempio.

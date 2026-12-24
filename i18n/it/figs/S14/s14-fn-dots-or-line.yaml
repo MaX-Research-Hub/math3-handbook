@@ -4,3 +4,5 @@ cost: costo
 min: min
 litres: litri
 (b) water in a tank: (b) acqua in un serbatoio
+alt:
+  s14-fn-dots-or-line: 'Due grafici. (a) In ascissa i biglietti, da 0 a 6, in ordinata il costo, da 0 a 30: sette punti isolati nei punti (0, 0), (1, 5), ..., (6, 30). (b) In ascissa i minuti, da 0 a 6, in ordinata i litri, da 0 a 35: un segmento di retta da (0, 10) a (6, 34).'

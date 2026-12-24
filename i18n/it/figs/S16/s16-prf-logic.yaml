@@ -1,2 +1,5 @@
 rectangles: rettangoli
 squares: quadrati
+alt:
+  s16-prf-converse: Un cerchio grande colorato con la scritta rettangoli. Al suo interno, verso destra, un cerchio più piccolo, non colorato, con la scritta quadrati. Un punto R si trova nel cerchio grande, all'esterno di quella piccola.
+  s16-prf-three-lines: 'Tre rette passanti per O: AD orizzontale, con A a sinistra; BE da B in alto a sinistra fino a E in basso a destra; FC da F in basso a sinistra fino a C in alto a destra. L''angolo AOB è indicato come 40 gradi e l''angolo BOC come 75 gradi; nessun altro angolo è indicato.'

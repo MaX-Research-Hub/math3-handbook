@@ -1,2 +1,4 @@
 hours: ore
 cost: costo
+alt:
+  s14-fn-opening: 'Una fila di due macchine collegate da frecce. La lettera h entra nella prima macchina, che reca la scritta «per 4». Ne esce 4h, che entra nella seconda macchina, che reca la scritta «più 6». Ne esce 4h + 6. Sotto le frecce, a colori: 7, poi 28, poi 34.'

@@ -2,3 +2,10 @@
 (b)~equal sides: (b)~lati uguali
 (a)~four copies at half size: (a)~quattro copie a metà grandezza
 (b)~matching heights: (b)~altezze corrispondenti
+alt:
+  s16-smr-aa: 'A sinistra: un grande triangolo ABC, con A in alto, B in basso a sinistra e C in basso a destra; B primo su AB e C primo su AC, uniti da un segmento tratteggiato parallelo a BC. A destra: un triangolo più piccolo DEF, orientato nello stesso modo. Un trattino su B primo e su DE. Archi blu in A e in D; archi verdi in B, B primo ed E.'
+  s16-smr-area: '(a) quattro copie in scala ridotta a metà: un triangolo diviso in 4 triangolini da segmenti che uniscono i punti medi dei suoi lati; quello in basso a sinistra è colorato. (b) altezze corrispondenti: un triangolino piccolo e uno più grande della stessa forma, con le altezze tratteggiate h e kh, ciascuna con un simbolo di angolo retto.'
+  s16-smr-bisector: Triangolo ABC, A in alto, B in basso a sinistra, C in basso a destra. AD va a D su BC, con archi uguali in A su entrambi i lati di essa. BA è prolungato con un segmento tratteggiato oltre A fino a E; AE e AC hanno ciascuna due trattini. Un segmento tratteggiato CE.
+  s16-smr-not-similar: '(a) Stessi angoli: un quadrato e un rettangolo più largo, ciascuno con i segni dell''angolo retto in tutti e quattro gli angoli. (b) Lati uguali: un quadrato e un rombo inclinato, con un trattino su ogni lato di entrambe le figure.'
+  s16-smr-river: Un fiume attraversa la figura come una striscia colorata. A si trova sulla sponda più vicina, T è direttamente di fronte, oltre la sponda opposta, con un angolo retto in A. B e C sono più a destra sulla sponda vicina. CD si allontana dal fiume, con un angolo retto in C. Una linea tratteggiata va da T passando per B fino a D.
+  s16-smr-similar: 'Due triangoli con basi orizzontali: il più grande ABC a sinistra, il più piccolo DEF a destra, orientati nello stesso modo, A e D in alto, B ed E in basso a sinistra. Archi corrispondenti: blu in A e D, arancione in B ed E, verde in C e F.'

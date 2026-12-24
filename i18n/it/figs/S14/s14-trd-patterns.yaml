@@ -6,3 +6,5 @@ price: prezzo
 fall: decrescente
 birthday: compleanno
 no trend: nessuna tendenza
+alt:
+  s14-trd-patterns: Tre piccoli grafici a dispersione affiancati, ciascuno con nove punti. Nel grafico di sinistra, apertura delle braccia e altezza, i punti salgono dal basso a sinistra verso l'alto a destra. Nel grafico centrale, età di una bicicletta e suo prezzo, i punti scendono dall'alto a sinistra verso il basso a destra. Nel grafico di destra, giorno del compleanno e altezza, i punti sono sparsi senza alcuno schema.

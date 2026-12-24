@@ -1,2 +1,4 @@
 no solution: nessuna soluzione
 infinitely many: infinite soluzioni
+alt:
+  s14-sub-cases: Due piccoli piani coordinati affiancati. Nel piano di sinistra, la retta y = 2x + 3 e la retta tratteggiata 4x - 2y = 1 sono parallele; sotto di esse compare l'uguaglianza falsa -6 = 1 e la scritta nessuna soluzione. Nel piano di destra, le equazioni y = 2x + 3 e 4x - 2y = -6 danno una sola retta, disegnata in tratto pieno con una copia tratteggiata sopra; sotto compare l'uguaglianza vera -6 = -6 e la scritta infinite soluzioni.

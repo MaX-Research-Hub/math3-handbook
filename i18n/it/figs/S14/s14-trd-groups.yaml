@@ -1,2 +1,4 @@
 arm span (cm): apertura delle braccia (cm)
 height (cm): altezza (cm)
+alt:
+  s14-trd-groups: Il grafico a dispersione degli otto studenti. Una linea verticale tratteggiata all'apertura delle braccia 163 divide i punti in un gruppo di quattro a sinistra, disegnati vuoti, e un gruppo di quattro a destra, disegnati pieni. Un segno quadrato A in (156, 156) è il punto delle medie del gruppo di sinistra, e B in (168, 168) quello del gruppo di destra. La retta per A e B è y = x. Un terzo segno M in (162, 162) le appartiene, tra A e B.

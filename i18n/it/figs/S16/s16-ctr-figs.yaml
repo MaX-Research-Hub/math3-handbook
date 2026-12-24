@@ -2,3 +2,12 @@
 (b)~obtuse: (b)~ottusangolo
 (b)~right: (b)~rettangolo
 (c)~obtuse: (c)~ottusangolo
+alt:
+  s16-ctr-centroid: ABC con i punti medi D di BC, E di CA e F di AB; un trattino, due trattini e tre trattini contrassegnano le metà di AB, CA e BC. Le mediane si incontrano in G; è tracciata FE; GFE sopra G e GBC sotto sono colorati.
+  s16-ctr-cevians: Il triangolo ABC con A in alto, B in basso a sinistra e C in basso a destra. Il punto D sta su AC ed E su AB. I segmenti BD e CE, disegnati in due colori, si intersecano in I all'interno del triangolo.
+  s16-ctr-circumcentre: Tre triangoli inscritti nelle loro circonferenze, con gli assi tratteggiati che si incontrano in O. (a) O interno. (b) AB un diametro orizzontale, C sull'arco superiore, O su AB. (c) AB una corda orizzontale, C sotto di essa, O sopra AB.
+  s16-ctr-euler: ABC con D su BC e AD tracciata. Due linee tratteggiate sono perpendicolari a BC, una sale fino ad A, l'altra sale da D. Una retta le attraversa in H sulla prima, in G su AD e in O sulla seconda; AGH e DGO sono colorati.
+  s16-ctr-incentre: Il triangolo ABC; le bisettrici tratteggiate si incontrano in I, con archi sulle metà uguali negli angoli in B e C. I segmenti da I incontrano BC in X, CA in Y e AB in Z perpendicolarmente; la circonferenza di centro I passa per tutti e tre.
+  s16-ctr-nine-point: 'Triangolo ABC, A in alto, B e C in basso. Le altezze tratteggiate si incontrano in H. Il segmento HO ha N nel suo punto medio. Una circonferenza di centro N passa per 9 punti: blu nei punti medi dei lati, arancioni nei piedi delle altezze, verdi a metà del tratto che va da H a ciascun vertice.'
+  s16-ctr-opening: 'Due triangoli di carta colorati con pieghe tratteggiate. (a) Acutangolo: le pieghe si intersecano in H all''interno. (b) Ottusangolo, allungato e sottile: segmenti tratteggiati prolungano i due lati corti e le pieghe si incontrano in H ben al di sopra del triangolo.'
+  s16-ctr-orthocentre: Un grande A'B'C', con C'B' in alto e A' in basso, contiene ABC con A su C'B', B su C'A' e C su B'A'; un trattino, due trattini e tre trattini indicano le metà uguali. Le altezze tratteggiate, con i simboli dell'angolo retto in A, B e C, si incontrano in H interno ad ABC.

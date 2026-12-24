@@ -4,3 +4,7 @@
 (b)~drawn exactly: (b)~disegnato con esattezza
 (b)~equilateral $ABP$ and $ACQ$: (b)~$ABP$ e $ACQ$ equilateri
 (c)~find the matching: (c)~trova la corrispondenza
+alt:
+  s16-cgr-all-isosceles: 'Ogni pannello: triangolo ABC colorato, A in alto; è tracciata AP; PD perpendicolare a BC in D; PB e PC; perpendicolari da P con piedi E e F. (a) E su AB, F su AC. (b) AB prolungata tratteggiata oltre B fino a E.'
+  s16-cgr-examples: (a) Aquilone ABCD, A a sinistra, C a destra; un trattino su AB e AD, due su CB e CD. (b) ABC colorato, A in alto; un trattino su AD e AE, due su DB e EC; BE e CD si intersecano all'interno.
+  s16-cgr-exercises: '(a) ABCD, diagonale AC; un trattino su AB e CD, due su BC e DA. (b) ABC colorato, ABP a sinistra, ACQ in alto a destra; BQ e CP si intersecano. (c) Etichetta: trova la corrispondenza. KLM: un trattino su KL, due su LM, un arco in L. XYZ: uno su ZX, due su ZY, un arco in Z.'

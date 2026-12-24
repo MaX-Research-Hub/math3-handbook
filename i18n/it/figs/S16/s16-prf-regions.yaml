@@ -5,3 +5,6 @@
 (e)~16 regions: (e)~16 regioni
 (a)~31 regions: (a)~31 regioni
 (b)~30 regions: (b)~30 regioni
+alt:
+  s16-prf-opening: 'Cinque circonferenze in fila, con 1, 2, 3, 4 e 5 punti ciascuna, e segmenti che uniscono ogni coppia di punti. Etichette sotto: (a) 1 regione, (b) 2 regioni, (c) 4 regioni, (d) 8 regioni, (e) 16 regioni. In (e) i segmenti formano una stella all''interno di un pentagono.'
+  s16-prf-six-points: 'Due circonferenze, ciascuna con 6 punti collegati a coppie da segmenti. (a) 31 regioni: i punti sono disposti in modo non uniforme. (b) 30 regioni: i punti sono a distanze uguali e i tre segmenti più lunghi passano per un punto colorato nel centro.'

@@ -1,2 +1,8 @@
 '(a)~three rods: one shape': '(a)~tre aste: una sola forma'
 '(b)~four rods: many shapes': '(b)~quattro aste: molte forme'
+alt:
+  s16-cgr-bisect: I segmenti AB e CD si intersecano in M, con A in basso a sinistra, B in alto a destra, C in alto e D in basso. Un trattino contrassegna AM e MB, due trattini contrassegnano CM e MD. I triangoli AMC e BMD sono colorati e si incontrano solo in M.
+  s16-cgr-matching: 'Sinistra: ABC, C in alto; un trattino su AB, due su BC, tre su CA; un arco in A, due in B. Destra: P in alto, R in basso a sinistra, Q a destra; un trattino su RQ, due su RP, tre su PQ; due archi in R, uno in Q.'
+  s16-cgr-opening: (a) Un triangolo colorato di tre aste spesse, con un punto in ogni giunto. (b) Un quadrato tratteggiato con un punto in ogni vertice, e accanto un rombo colorato di quattro aste, inclinato a destra, con un angolo di circa 60 gradi.
+  s16-cgr-sas: 'Sinistra: ABC, C in alto; un trattino su AB, due su AC, un arco in A. Destra: il DEF inclinato, D in basso, E a destra, F in alto a sinistra; un trattino su DE, due su DF, un arco in D.'
+  s16-cgr-ssa: Il triangolo ABC colorato, base AC orizzontale, B in alto a destra, un arco in A. BC' conduce a C' compreso tra A e C; BC' e BC hanno ciascuno un trattino. Un arco tratteggiato di centro B passa per C' e C.

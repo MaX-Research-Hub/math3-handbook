@@ -2,3 +2,5 @@ $\text{slope } 2$: $\text{pendenza } 2$
 $\text{slope } -\tfrac{1}{2}$: $\text{pendenza } -\tfrac{1}{2}$
 $\text{slope } 0$: $\text{pendenza } 0$
 $\text{no slope}$: $\text{nessuna pendenza}$
+alt:
+  s14-slp-four-kinds: Quattro piccoli piani coordinati in fila, ciascuno da -2 a 3. Il primo ha una retta crescente verso destra con un triangolo di variazione orizzontale 1 e verticale 2, etichettato pendenza 2. Il secondo ha una retta decrescente verso destra con un triangolo di variazione orizzontale 2 e verticale -1, etichettato pendenza -1/2. Il terzo ha una retta orizzontale, etichettata pendenza 0. Il quarto ha una retta verticale, etichettata pendenza indefinita.

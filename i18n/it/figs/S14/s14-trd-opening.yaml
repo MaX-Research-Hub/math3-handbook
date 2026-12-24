@@ -1,2 +1,4 @@
 arm span (cm): apertura delle braccia (cm)
 height (cm): altezza (cm)
+alt:
+  s14-trd-opening: Un piano cartesiano con l'apertura delle braccia in cm sull'asse orizzontale, da 148 a 176, e l'altezza in cm sull'asse verticale, da 148 a 176. Otto punti si dispongono in salita dal basso a sinistra verso l'alto a destra. Una retta tratteggiata y = x passa vicino a tutti loro; alcuni punti sono leggermente al di sopra e altri leggermente al di sotto.

@@ -1,1 +1,3 @@
 '$3 + 4 = 7 \text{ factors: } 2^7$': '$3 + 4 = 7 \text{ fattori: } 2^7$'
+alt:
+  s15-exp-product: Sette caselle in fila, ognuna con il numero 2. Una graffa sulle prime tre reca 2 alla terza, una graffa sulle ultime quattro reca 2 alla quarta e una graffa sotto tutte e sette reca 2 alla settima.

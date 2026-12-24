@@ -1,2 +1,8 @@
 (a)~alternate angles: (a)~angoli alterni interni
 (b)~corresponding angles: (b)~angoli corrispondenti
+alt:
+  s16-pll-alternate-proof: Le rette m e l si incontrano in R, sulla destra; m passa per S in alto a sinistra e per Q, mentre l passa per P, più in basso. Una trasversale unisce P e Q, e il triangolo PQR è colorato. Degli archi colorati contrassegnano l'angolo SQP, all'esterno del triangolo, e l'angolo QPR, all'interno.
+  s16-pll-angle-names: Due pannelli, ciascuno con una retta orizzontale l, una retta m sopra di essa leggermente inclinata, e una trasversale t che interseca l in P e m in Q. In P, l'angolo sopra l alla destra di t è colorato. In Q, (a) l'angolo sotto m alla sinistra di t, (b) l'angolo sopra m alla destra di t.
+  s16-pll-exterior-proof: Triangolo ABC, A in alto, B in basso a sinistra; BC si prolunga fino a D sulla destra. M è su AC, con un trattino su AM e su MC. Il segmento BM si prolunga fino a E in alto a destra, con due trattini su BM e su ME. Segmento CE. Gli angoli BAC e ACE sono colorati; un arco semplice contrassegna l'angolo ACD.
+  s16-pll-opening: 'Un triangolo colorato, lungo e stretto, con il nome di una montagna a ciascun vertice: Brocken in alto a destra, Hohenhagen a sinistra, Inselsberg in basso. Un arco contrassegna ciascuno dei tre angoli; quello in Hohenhagen è il più ampio.'
+  s16-pll-perpendicular: Una retta orizzontale l con A, F e B da sinistra a destra. P è sopra F e Q sotto; il segmento PQ interseca l in F formando un angolo retto. AP e AQ hanno ciascuna un trattino di uguaglianza, e archi uguali contrassegnano l'angolo PAB e l'angolo QAB.

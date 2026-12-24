@@ -4,3 +4,5 @@ fare: tariffa
 hours: ore
 cm: cm
 (b) a candle: (b) una candela
+alt:
+  s14-front-two-rules: Due grafici affiancati. (a) La distanza in km in orizzontale, da 0 a 8, e la tariffa in verticale, da 0 a 40. Una retta sale da (0, 12) a (8, 36), con punti a ogni chilometro intero. (b) Il tempo in ore in orizzontale, da 0 a 10, e l'altezza della candela in cm in verticale, da 0 a 20. Una retta scende da (0, 20) a (10, 0), con punti a ogni ora pari.

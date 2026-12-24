@@ -3,3 +3,5 @@ move the constant: sposta il termine noto
 add the square of half: aggiungi il quadrato della metà
 write the square: scrivi il quadrato
 take the square root: estrai la radice quadrata
+alt:
+  s15-qf-steps: 'Una colonna di sei caselle collegate da frecce verso il basso. Le caselle contengono le equazioni: ax² + bx + c = 0; x² + (b/a)x + c/a = 0; x² + (b/a)x = -c/a; la stessa con b²/4a² aggiunta a entrambi i membri; (x + b/2a)² = (b² - 4ac)/4a²; e la formula x = (-b più o meno la radice di b² - 4ac)/2a. Le frecce sono etichettate: dividere per a, spostare il termine noto, aggiungere il quadrato della metà, scrivere il quadrato, estrarre la radice quadrata.'

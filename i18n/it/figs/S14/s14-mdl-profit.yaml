@@ -2,3 +2,5 @@ bracelets: braccialetti
 amount: importo
 loss: perdita
 profit: guadagno
+alt:
+  s14-mdl-profit: Un piano cartesiano con il numero di braccialetti in orizzontale, da 0 a 40, e l'importo in verticale, da 0 a 320. La retta dei costi C = 3n + 120 parte da 120 e cresce lentamente. La retta dei ricavi R = 8n parte dall'origine e cresce rapidamente. Le due rette si incontrano nel punto di pareggio (24, 192). La regione tra le due rette a sinistra dell'incontro è contrassegnata come perdita, mentre la regione tra le due a destra è contrassegnata come utile.

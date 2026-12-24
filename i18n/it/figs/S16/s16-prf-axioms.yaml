@@ -2,3 +2,9 @@ side 1: parte 1
 side 2: parte 2
 (a)~the interior of the angle: (a)~l'interno dell'angolo
 '(b)~a linear pair: $x + y = 180$': '(b)~angoli adiacenti: $x + y = 180$'
+alt:
+  s16-prf-angle: '(a) L''interno dell''angolo: semirette OA verso destra e OB verso l''alto a destra da O, la regione tra loro colorata; D interno, su una semiretta tratteggiata da O. (b) Una coppia di angoli adiacenti, x + y = 180: una retta AOB con una semiretta OC che sale verso destra; l''arco x indica l''angolo AOC, l''arco y l''angolo COB.'
+  s16-prf-perpendicular: Una retta orizzontale l con A a sinistra e P vicino al centro. Una retta verticale m passante per P ha un simbolo di angolo retto e Q su di essa. Una retta tratteggiata n passante per P è inclinata leggermente verso destra, con R su di essa vicino a Q.
+  s16-prf-ruler: 'Una retta dei numeri con trattini numerati da meno 3 a 6. Dei punti: A in meno 1, B a metà tra 1 e 2 e C in 4.'
+  s16-prf-sides: Una retta orizzontale l. La regione al di sopra di essa è colorata ed etichettata lato 1; la regione al di sotto è etichettata lato 2. P e Q sono sopra l, unite da un segmento. R è sotto l; il segmento PR incontra l in X.
+  s16-prf-vertical: 'Le rette AB e CD si intersecano in O: A in basso a sinistra, B in alto a destra, C in alto a sinistra, D in basso a destra. Gli archi in O indicano l''angolo 1 tra OA e OC, l''angolo 2 tra OC e OB e l''angolo 3 tra OB e OD.'

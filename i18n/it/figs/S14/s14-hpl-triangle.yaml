@@ -1,0 +1,2 @@
+alt:
+  s14-hpl-triangle: 'Un piano cartesiano da -1 a 8 in orizzontale e da -1 a 7 in verticale. Tre rette piene: la retta orizzontale y = 1, la retta crescente y = x + 1 e la retta decrescente x + y = 7. Il triangolo delimitato da esse è colorato, con vertici (0, 1), (6, 1) e (3, 4) indicati con dei punti.'

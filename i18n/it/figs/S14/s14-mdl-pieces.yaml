@@ -1,2 +1,4 @@
 kWh: kWh
 bill: bolletta
+alt:
+  s14-mdl-pieces: Un piano cartesiano con i kilowattora sull'asse orizzontale, da 0 a 200, e la bolletta sull'asse verticale, da 0 a 520. Una linea piena sale dall'origine fino al punto (100, 200) e una linea piena più ripida prosegue da lì fino a (200, 500). Una linea tratteggiata continua il primo pezzo da (100, 200) a (200, 400), sotto il pezzo più ripido. Le etichette riportano y = 2x sul primo pezzo e y = 3x - 100 sul secondo.

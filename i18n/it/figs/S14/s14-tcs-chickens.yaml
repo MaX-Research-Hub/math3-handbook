@@ -1,0 +1,2 @@
+alt:
+  s14-tcs-chickens: Un piano cartesiano con il numero di galline sull'asse orizzontale, da 0 a 14, e il numero di conigli sull'asse verticale, da 0 a 12. La retta x + y = 12 scende da (0, 12) a (12, 0). La retta x + 2y = 17 scende più dolcemente, da (0, 8,5). Si incontrano nel punto (7, 5), segnato con un punto.

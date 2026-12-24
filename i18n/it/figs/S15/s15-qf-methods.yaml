@@ -3,3 +3,5 @@ zero-product property: legge di annullamento del prodotto
 $b$ even?: $b$ pari?
 'yes': sì
 'no': 'no'
+alt:
+  s15-qf-methods: 'Uno schema di flusso. In alto una casella contiene ax al quadrato + bx + c = 0. Sotto di essa una colonna di quattro caselle-domanda: b = 0?, c = 0?, si scompone facilmente?, b è pari?. Da ogni domanda una freccia contrassegnata con sì porta a destra a un metodo: x al quadrato = -c/a; x(ax + b) = 0; la legge di annullamento del prodotto; la formula ridotta. Le frecce contrassegnate con no portano alla domanda successiva e dall''ultima alla formula risolutiva in basso.'

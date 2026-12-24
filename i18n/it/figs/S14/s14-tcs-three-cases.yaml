@@ -1,3 +1,5 @@
 one solution: una soluzione
 no solution: nessuna soluzione
 infinitely many: infinite soluzioni
+alt:
+  s14-tcs-three-cases: 'Tre piccoli piani coordinati affiancati. Nel primo, le rette y = x + 1 e y = -x + 3 si intersecano nel punto (1, 2): una soluzione. Nel secondo, le rette y = un mezzo x + 2 e y = un mezzo x - 1 sono parallele: nessuna soluzione. Nel terzo, le equazioni x + 2y = 2 e 2x + 4y = 4 danno una sola retta, disegnata in tratto pieno con una copia tratteggiata sopra: infinite soluzioni.'

@@ -1,3 +1,9 @@
 $\text{shadow } L$: $\text{ombra } L$
 (a)~a parallel cut: (a)~un taglio parallelo
 (b)~two triangles on one base: (b)~due triangoli sulla stessa base
+alt:
+  s16-smr-converse-fail: 'Triangolo ABC: A in alto a destra, B in basso a sinistra, C in basso a destra. D sta su AB; E ed E primo stanno su AC, con E primo più in alto. Il segmento DE è orizzontale come BC; il segmento tratteggiato DE primo sale verso l''alto. DE e DE primo hanno ciascuno un trattino.'
+  s16-smr-divide: Un segmento orizzontale AB. Una semiretta parte da A verso destra con cinque punti a passi uguali, P1–P5. Il segmento P5B è pieno; i segmenti tratteggiati da P1, P2, P3 e P4, nella stessa direzione, incontrano AB in quattro punti; il secondo a partire da A è X.
+  s16-smr-intercept: 'Il triangolo ABC riprodotto due volte: A in alto, B in basso a sinistra, C in basso a destra, D su AB, E su AC. (a) Un taglio parallelo: segmento DE, orizzontale come BC. (b) Due triangoli sulla stessa base: i segmenti BE e CD si intersecano; i triangoli BDE e CDE si sovrappongono, in due colori, sulla base DE.'
+  s16-smr-opening: 'Una linea di terra in basso. A sinistra: una piramide tratteggiata, vista laterale, con un''altezza H tratteggiata fino al centro della base; un raggio solare tratteggiato dal suo vertice alla terra, e una graffa per l''ombra L dal centro della base fino a quel punto. A destra: un bastone verticale h, il suo raggio tratteggiato, e una graffa per la sua ombra l.'
+  s16-smr-third-ratio: Triangolo ABC, A in alto, B in basso a sinistra, C in basso a destra. D sta su AB, E su AC e F su BC. I segmenti uniscono D a E, parallelo a BC, ed E a F, con la stessa inclinazione di AB.

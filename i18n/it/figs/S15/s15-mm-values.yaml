@@ -1,2 +1,4 @@
 '(a)~$a > 0$: least value $k$': '(a)~$a > 0$: valore minimo $k$'
 '(b)~$a < 0$: greatest value $k$': '(b)~$a < 0$: valore massimo $k$'
+alt:
+  s15-mm-values: Due pannelli. Nel primo, una parabola con la concavità verso l'alto, con il punto più basso segnato e una retta orizzontale tratteggiata passante per quel punto; frecce verso l'alto a entrambe le estremità. Nel secondo, una parabola con la concavità verso il basso, con il punto più alto segnato e una retta orizzontale tratteggiata passante per esso; frecce verso il basso a entrambe le estremità.

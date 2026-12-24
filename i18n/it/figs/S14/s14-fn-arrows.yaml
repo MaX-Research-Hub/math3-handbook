@@ -1,2 +1,4 @@
 (a) square the input: (a) eleva al quadrato
 (b) a number with this square: (b) un numero con questo quadrato
+alt:
+  s14-fn-arrows: 'Due diagrammi a frecce. (a) Ingressi −2, −1, 1, 2 a sinistra e uscite 1 e 4 a destra. Frecce: −2 verso 4, −1 verso 1, 1 verso 1, 2 verso 4. (b) Ingressi 1 e 4 a sinistra e uscite −2, −1, 1, 2 a destra. Frecce: 1 verso 1 e verso −1, 4 verso 2 e verso −2.'

@@ -8,3 +8,11 @@
 (a)~half of $ABDC$: (a)~metà di $ABDC$
 (b)~the height outside: (b)~l'altezza esterna
 (a)~equal areas: (a)~aree uguali
+alt:
+  s16-ara-opening: (a) Una L di tre quadrati unitari colorati, due affiancati e uno sopra quello di sinistra, con linee tratteggiate tra loro; un lato inferiore è contrassegnato con 1. (b) Un quadrato colorato più grande con un punto interrogativo all'interno, il cui lato è contrassegnato con radice quadrata di 3.
+  s16-ara-parallelogram: 'Due parallelogrammi ABCD sulla base AB. Altezze tratteggiate con simboli di angolo retto: DD'', indicata h, e CC'' sul prolungamento di AB. (a) D'' compreso tra A e B; i triangoli AD''D e BC''C sono colorati. (b) D'' oltre B, sul prolungamento della base; BC''C colorato.'
+  s16-ara-rectangle: '(a) Un rettangolo con etichette 3 e 2, suddiviso in quadrati unitari. (b) Un quadrato con etichetta 1 su due lati, suddiviso in 9 quadratini piccoli, con 2 in basso a sinistra colorato. Etichetta: 2/3 per 1/3 fa 2/9.'
+  s16-ara-regions: Una regione esagonale con una rientranza in alto, disegnata due volte. (a) Segmenti dall'angolo in basso a sinistra al vertice in alto e alla rientranza, e dalla rientranza all'angolo in basso a destra e a un punto sulla base. (b) Segmenti dalla rientranza agli angoli in alto a sinistra, in basso a sinistra e in basso a destra.
+  s16-ara-same-base: '(a) AB e, sopra di essa, una retta m passante per P, Q e R; i triangoli ABP, ABQ e ABR sono in tre colori. (b) Il quadrilatero ABCD con AB prolungato fino a E, BD e CE tratteggiate, e AED colorato. Etichetta: CE parallela a BD.'
+  s16-ara-trapezoid: Il trapezio ABCD, con AB in basso indicata con a e DC in alto indicata con c, è diviso dalla diagonale AC in due triangoli colorati. Un'altezza tratteggiata, h, scende da C verso AB con un simbolo di angolo retto; un'altra sale da A verso un prolungamento punteggiato di DC.
+  s16-ara-triangle: (a) Triangolo ABC colorato, C sopra A, CD e BD tratteggiati; le diagonali AD e BC si intersecano in M, un trattino su ciascuna metà di AD, due su ciascuna metà di BC. (b) Triangolo ABC colorato, AB indicata con b; altezza CH tratteggiata, indicata con h, perpendicolare al prolungamento di AB.

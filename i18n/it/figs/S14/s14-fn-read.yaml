@@ -1,2 +1,4 @@
 hours: ore
 cost: costo
+alt:
+  s14-fn-read: Le ore in orizzontale, da 0 a 8, e il costo in verticale, da 0 a 40. Un segmento da (0, 6) a (8, 38). Un percorso tratteggiato sale da 5 sull'asse delle ore fino alla retta nel punto (5, 26) e poi va a sinistra fino a 26 sull'asse del costo. Un secondo percorso tratteggiato va a destra da 30 sull'asse del costo fino alla retta nel punto (6, 30) e poi scende fino a 6 sull'asse delle ore.

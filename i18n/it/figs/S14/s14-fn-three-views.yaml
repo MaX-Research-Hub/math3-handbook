@@ -2,3 +2,5 @@ The cost is 4: Il costo è 4
 for each hour,: per ogni ora,
 and 6 more: più 6
 at the start.: all'inizio.
+alt:
+  s14-fn-three-views: 'Tre pannelli. A sinistra: una scatola con le parole: il costo è 4 per ogni ora, più 6 all''inizio. Al centro: una tabella con le ore da 1 a 5 nella riga superiore e i costi 10, 14, 18, 22 e 26 nella riga inferiore. A destra: un grafico con le ore in orizzontale, da 0 a 5, e il costo in verticale, da 0 a 30, con cinque punti in (1, 10), (2, 14), (3, 18), (4, 22) e (5, 26).'

@@ -37,7 +37,7 @@ Le parallele della @fig:cns-divide tagliano passi uguali sulla semiretta, quindi
 Il teorema di Talete moltiplica e divide. La sua costruzione fondamentale ha un nome proprio.
 
 ::: proposition prop:cns-fourth (La quarta proporzionale)
-Siano $a$, $b$ e $c$ delle lunghezze. Traccia due semirette, come nella @fig:cns-arithmetic (a), da un punto $O$ che non giacciano sulla stessa retta. Sulla prima semiretta segna $A$ e $B$ con $OA = a$ e $OB = b$. Sulla seconda semiretta segna $C$ con $OC = c$. La parallela ad $AC$ per $B$ incontra la seconda semiretta in un punto $X$, e
+Siano $a$, $b$ e $c$ delle lunghezze. Traccia due semirette, come nella @fig:cns-arithmetic (a), da un punto $O$ che non stiano sulla stessa retta. Sulla prima semiretta segna $A$ e $B$ con $OA = a$ e $OB = b$. Sulla seconda semiretta segna $C$ con $OC = c$. La parallela ad $AC$ per $B$ incontra la seconda semiretta in un punto $X$, e
 $$ OX = \frac{bc}{a} . $$
 La lunghezza $OX$ è la **quarta proporzionale** di $a$, $b$ e $c$, perché $a : b = c : OX$.
 :::

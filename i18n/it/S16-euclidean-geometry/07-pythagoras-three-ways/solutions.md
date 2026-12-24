@@ -85,7 +85,7 @@ $(5, 1)$ dà $(24, 10, 26)$, $(5, 3)$ dà $(16, 30, 34)$, $(6, 5)$ dà $(11, 60,
 :::
 
 ::: solution exr:pyt-screen
-Siano i lati $16k$ e $9k$. Allora $(256 + 81) k^2 = 140^2$, quindi $k = 140 / \sqrt{337} \approx 7.626$ cm. La larghezza è circa 122.0 cm e l'altezza circa 68.6 cm. Il secondo schermo è simile al primo, con area doppia, quindi il rapporto di similitudine è $\sqrt2$ (@thm:smr-area-ratio). La sua dimensione è $140\sqrt2 \approx 198$ cm.
+Siano i lati $16k$ e $9k$. Allora $(256 + 81) k^2 = 140^2$, quindi $k = 140 / \sqrt{337} \approx 7.626$ cm. La larghezza è circa 122.0 cm e l'altezza circa 68.6 cm. Il secondo schermo è simile al primo, con area doppia, quindi il rapporto di similitudine è $\sqrt2$ (@thm:smr-area-ratio). Misura $140\sqrt2 \approx 198$ cm.
 :::
 
 ::: solution exr:pyt-ladder
@@ -101,17 +101,17 @@ Un rombo è un parallelogramma, quindi le sue diagonali si dimezzano a vicenda (
 ::: solution exr:pyt-isosceles-height
 (a) L'altezza dal vertice incontra la base nel suo punto medio (@prop:iso-apex-line). Divide il triangolo in due triangoli rettangoli con ipotenusa 13 e cateto 5, quindi l'altezza è 12 e l'area è $\tfrac12 \cdot 10 \cdot 12 = 60$.
 
-(b) L'area è anche metà di un cateto per l'altezza ad esso: $\tfrac12 \cdot 13 \cdot h = 60$, quindi $h = 120 / 13 \approx 9.23$.
+(b) L'area è anche metà di un lato obliquo per l'altezza relativa: $\tfrac12 \cdot 13 \cdot h = 60$, quindi $h = 120 / 13 \approx 9.23$.
 
 (c) Gli angoli maggiori sono opposti ai lati 13: $169 < 169 + 100$, quindi sono acuti. L'angolo al vertice è opposto al lato 10: $100 < 169 + 169$, quindi è acuto. Il triangolo è acutangolo.
 :::
 
 ::: solution exr:pyt-rhs-again
-Siano $ABC$ e $DEF$ con angoli retti in $C$ e $F$, con $AB = DE$ e $AC = DF$. Per il teorema di Pitagora, $BC^2 = AB^2 - AC^2 = DE^2 - DF^2 = EF^2$, quindi $BC = EF$. Allora il criterio LLL (@thm:cgr-sss) dà $\triangle ABC \cong \triangle DEF$. La dimostrazione non è circolare, perché la dimostrazione del @thm:pyt-similar non usa il criterio IC. Usa la somma degli angoli, il criterio AA e il teorema di Talete, e le loro dimostrazioni nei Capitoli 3, 5 e 6 non usano il criterio IC nemmeno.
+Siano $ABC$ e $DEF$ con angoli retti in $C$ e $F$, con $AB = DE$ e $AC = DF$. Per il teorema di Pitagora, $BC^2 = AB^2 - AC^2 = DE^2 - DF^2 = EF^2$, quindi $BC = EF$. Allora il criterio LLL (@thm:cgr-sss) dà $\triangle ABC \cong \triangle DEF$. La dimostrazione non è circolare, perché la dimostrazione del @thm:pyt-similar non usa il criterio IC. Usa la somma degli angoli, il criterio AA e il teorema di Talete, e le loro dimostrazioni nei Capitoli 3, 5 e 6 non lo usano nemmeno loro.
 :::
 
 ::: solution exr:pyt-thirty-converse
-Sia $ABC$ con angolo retto in $C$ e $BC = \tfrac12 AB$. Come nella dimostrazione della @prop:pyt-special, scegli $D$ sulla semiretta opposta a $CB$ con $CD = CB$. Per il criterio LAL, $\triangle ACB \cong \triangle ACD$, quindi $AD = AB$. Inoltre $BD = 2BC = AB$. Quindi il triangolo $ABD$ è equilatero, e $\angle B = 60^\circ$ (@cor:pll-angle-facts). Gli angoli acuti di $ABC$ hanno somma $90^\circ$, quindi $\angle A = 30^\circ$, ed questo è l'angolo opposto a $BC$.
+Sia $ABC$ con angolo retto in $C$ e $BC = \tfrac12 AB$. Come nella dimostrazione della @prop:pyt-special, scegli $D$ sulla semiretta opposta a $CB$ con $CD = CB$. Per il criterio LAL, $\triangle ACB \cong \triangle ACD$, quindi $AD = AB$. Inoltre $BD = 2BC = AB$. Quindi il triangolo $ABD$ è equilatero, e $\angle B = 60^\circ$ (@cor:pll-angle-facts). Gli angoli acuti di $ABC$ hanno somma $90^\circ$, quindi $\angle A = 30^\circ$, e questo è l'angolo opposto a $BC$.
 :::
 
 ::: solution exr:pyt-rearrange
@@ -127,11 +127,11 @@ Quindi $MA = MB = MC = \tfrac12 \sqrt{a^2 + b^2} = \tfrac{c}{2}$. La circonferen
 ::: solution exr:pyt-acute-range
 (a) Per la disuguaglianza triangolare (@thm:iso-triangle-inequality), $12 - 5 < x < 12 + 5$, quindi $x$ è uno tra $8, 9, \ldots, 16$.
 
-(b) Se $x \le 12$, il lato maggiore è 12 e l'angolo opposto è acuto quando $144 < 25 + x^2$, cioè $x^2 > 119$, quindi per $x = 11$ e $x = 12$. Non è mai retto, perché 119 non è un quadrato. Se $x \ge 13$, il lato maggiore è $x$ e confrontiamo $x^2$ con $169$: retto per $x = 13$, ottuso per $x = 14$, 15 e 16. Quindi il triangolo è retto per $x = 13$, acuto per $x = 11$ e 12, e ottuso per $x = 8$, 9, 10, 14, 15 e 16.
+(b) Se $x \le 12$, il lato maggiore è 12 e l'angolo opposto è acuto quando $144 < 25 + x^2$, cioè $x^2 > 119$, quindi per $x = 11$ e $x = 12$. Non è mai retto, perché 119 non è un quadrato. Se $x \ge 13$, il lato maggiore è $x$ e confrontiamo $x^2$ con $169$: retto per $x = 13$, ottuso per $x = 14$, 15 e 16. Quindi il triangolo è rettangolo per $x = 13$, acutangolo per $x = 11$ e 12, e ottusangolo per $x = 8$, 9, 10, 14, 15 e 16.
 :::
 
 ::: hint exr:pyt-bhaskara
-Ogni lato del quadrato piccolo è un pezzo del cateto maggiore $b$ da cui è stato tagliato un cateto minore $a$ del triangolo successivo. Per gli angoli del quadrato piccolo, usa gli angoli retti dei triangoli.
+Ogni lato del quadrato piccolo è un pezzo del cateto maggiore $b$ a cui è stato tolto il cateto minore $a$ del triangolo successivo. Per gli angoli del quadrato piccolo, usa gli angoli retti dei triangoli.
 :::
 
 ::: solution exr:pyt-bhaskara
@@ -180,7 +180,7 @@ Un semicerchio su un segmento di lunghezza $s$ ha area $\tfrac{\pi}{8} s^2$. Per
 ::: solution exr:pyt-lunes
 (a) I semicerchi hanno aree $\tfrac{\pi}{8} a^2$, $\tfrac{\pi}{8} b^2$ e $\tfrac{\pi}{8} c^2$, e $\tfrac{\pi}{8} a^2 + \tfrac{\pi}{8} b^2 = \tfrac{\pi}{8} c^2$ per il teorema di Pitagora.
 
-(b) Sia $T$ l'area del triangolo e $L$ l'area dei due lunule. Il triangolo con i due semicerchi piccoli è la stessa figura del semicerchio grande con le due lunule. Quindi $T + \tfrac{\pi}{8} a^2 + \tfrac{\pi}{8} b^2 = \tfrac{\pi}{8} c^2 + L$, e per (a), $L = T$. Ippocrate di Chio, nel V secolo a.C., trovò l'area di una tale lunula per il triangolo rettangolo isoscele, la prima area esatta di una regione delimitata da archi di circonferenza [@oconnor1999hc]. Ibn al-Haytham, intorno al 1000 d.C., scrisse sulle aree di tali lunule, e l'enunciato per ogni triangolo rettangolo gli è spesso attribuito [@oconnor1999ah].
+(b) Sia $T$ l'area del triangolo e $L$ l'area delle due lune. Il triangolo con i due semicerchi piccoli è la stessa figura del semicerchio grande con le due lune. Quindi $T + \tfrac{\pi}{8} a^2 + \tfrac{\pi}{8} b^2 = \tfrac{\pi}{8} c^2 + L$, e per (a), $L = T$. Ippocrate di Chio, nel V secolo a.C., trovò l'area di una luna di questo tipo per il triangolo rettangolo isoscele, la prima area esatta di una regione delimitata da archi di circonferenza [@oconnor1999hc]. Ibn al-Haytham, intorno al 1000 d.C., scrisse sulle aree di queste lune, e l'enunciato per ogni triangolo rettangolo gli è spesso attribuito [@oconnor1999ah].
 :::
 
 ::: hint exr:pyt-even-leg
@@ -190,7 +190,7 @@ Per (b), se $x$ e $y$ sono entrambi dispari, qual è il resto di $x^2 + y^2$ div
 ::: solution exr:pyt-even-leg
 (a) $(2k + 1)^2 = 4(k^2 + k) + 1$ e $(2k)^2 = 4k^2$.
 
-(b) Se $x$ e $y$ sono entrambi dispari, $x^2 + y^2$ dà resto 2 quando diviso per 4. Nessun quadrato lo fa, per (a). Quindi $x$ o $y$ è pari.
+(b) Se $x$ e $y$ sono entrambi dispari, $x^2 + y^2$ diviso per 4 dà resto 2. Per (a), nessun quadrato lo fa. Quindi $x$ o $y$ è pari.
 
 (c) Se $x$ e $y$ sono entrambi pari, allora $z^2$ è pari, quindi $z$ è pari, e 2 è un fattore comune. In una terna primitiva questo non può accadere, quindi per (b) esattamente uno tra $x$ e $y$ è pari. Allora $z^2 = x^2 + y^2$ dà resto 1, quindi $z$ è dispari.
 :::
@@ -200,9 +200,9 @@ Ci sono tre modi di sviluppare due facce in un rettangolo, a seconda dello spigo
 :::
 
 ::: solution exr:pyt-spider
-Il percorso passa da una faccia a una faccia adiacente. Sviluppa le due facce in un rettangolo; il percorso più breve è la sua diagonale. I tre rettangoli possibili sono $6 \times (4 + 3)$, $4 \times (6 + 3)$ e $3 \times (6 + 4)$, con diagonali $\sqrt{36 + 49} = \sqrt{85} \approx 9.22$ m, $\sqrt{16 + 81} = \sqrt{97} \approx 9.85$ m e $\sqrt{9 + 100} = \sqrt{109} \approx 10.44$ m. Il percorso più breve è di circa 9.22 m: attraverso il pavimento e su su per la parete lunga. La diagonale dello spazio è $\sqrt{36 + 16 + 9} = \sqrt{61} \approx 7.81$ m.
+Il percorso passa da una faccia a una faccia adiacente. Sviluppa le due facce in un rettangolo; il percorso più breve è la sua diagonale. I tre rettangoli possibili sono $6 \times (4 + 3)$, $4 \times (6 + 3)$ e $3 \times (6 + 4)$, con diagonali $\sqrt{36 + 49} = \sqrt{85} \approx 9.22$ m, $\sqrt{16 + 81} = \sqrt{97} \approx 9.85$ m e $\sqrt{9 + 100} = \sqrt{109} \approx 10.44$ m. Il percorso più breve è di circa 9.22 m: sul pavimento e poi su per la parete lunga. La diagonale interna è $\sqrt{36 + 16 + 9} = \sqrt{61} \approx 7.81$ m.
 :::
 
 ::: hint exr:pyt-all-triples
-Scrivi $y^2 = (z - x)(z + x)$. Dimostra che $z - x$ e $z + x$ sono pari, e che $\tfrac{z + x}{2}$ e $\tfrac{z - x}{2}$ non hanno un fattore comune. Il loro prodotto è il quadrato $(\tfrac{y}{2})^2$, quindi ciascuno di essi è un quadrato: $\tfrac{z + x}{2} = m^2$ e $\tfrac{z - x}{2} = n^2$.
+Scrivi $y^2 = (z - x)(z + x)$. Dimostra che $z - x$ e $z + x$ sono pari, e che $\tfrac{z + x}{2}$ e $\tfrac{z - x}{2}$ non hanno fattori comuni. Il loro prodotto è il quadrato $(\tfrac{y}{2})^2$, quindi ciascuno dei due è un quadrato: $\tfrac{z + x}{2} = m^2$ e $\tfrac{z - x}{2} = n^2$.
 :::

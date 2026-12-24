@@ -113,7 +113,7 @@ Due quadrati hanno per lati 3 cm e 4 cm.
 
 (a) Perché si possono ritagliare in pezzi che formano un solo quadrato? Quanto è il suo lato?
 
-(b) Metti i quadrati affiancati su una retta, il più grande a sinistra, in modo che formino una figura larga 7 cm. Sia $P$ il punto della retta inferiore a 3 cm dall'estremità sinistra. Traccia da $P$ un segmento all'angolo in alto a sinistra del quadrato grande e uno all'angolo in alto a destra del quadrato piccolo. Mostra che i tre pezzi formano un quadrato di lato 5 cm.
+(b) Metti i quadrati affiancati su una retta, il più grande a sinistra, in modo che formino una figura larga 7 cm. Sia $P$ il punto della retta inferiore a 3 cm dall'estremi sinistra. Traccia da $P$ un segmento all'angolo in alto a sinistra del quadrato grande e uno all'angolo in alto a destra del quadrato piccolo. Mostra che i tre pezzi formano un quadrato di lato 5 cm.
 :::
 
 ::: exercise exr:ara-shoelace {level=4}

@@ -59,7 +59,7 @@ Per il @thm:smr-intercept, $AE / EC = AD / DB = 3/5$, quindi $EC = 4.5 \cdot \tf
 ::: solution exr:smr-converse-numbers
 (a) $AD / DB = 6/4 = 1.5$ e $AE / EC = 9/6 = 1.5$. I rapporti sono uguali, quindi $DE$ è parallela a $BC$ per il @thm:smr-intercept-converse.
 
-(b) $AD / AB = 5/8 = 0.625$ e $AE / AC = 7/11 \approx 0.636$. I rapporti sono diversi, quindi $DE$ non è parallela a $BC$; se lo fosse, il @thm:smr-intercept li renderebbe uguali.
+(b) $AD / AB = 5/8 = 0.625$ e $AE / AC = 7/11 \approx 0.636$. I rapporti sono diversi, quindi $DE$ non è parallela a $BC$; se se se lo fosse, il @thm:smr-intercept li renderebbe uguali.
 :::
 
 ::: solution exr:smr-divide-board

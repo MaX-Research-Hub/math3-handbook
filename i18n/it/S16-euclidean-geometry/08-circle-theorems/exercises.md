@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-In ogni dimostrazione, indica per ogni passo il motivo: dato, assioma, definizione o teorema già dimostrato. Quando un passo usa la posizione di un punto, per esempio «compreso tra» o «dalla stessa parte», spiega perché il punto si trova lì.
+In ogni dimostrazione, indica per ogni passo il motivo: ipotesi, assioma, definizione o teorema già dimostrato. Quando un passo usa la posizione di un punto, per esempio «compreso tra» o «dalla stessa parte», spiega perché il punto si trova lì.
 
 ::: exercise exr:cir-chord-numbers {level=1}
 Una circonferenza ha centro $O$ e raggio $r$, e $d$ è la distanza da $O$ a una corda di lunghezza $c$.
@@ -19,13 +19,13 @@ Una circonferenza ha centro $O$ e raggio $r$, e $d$ è la distanza da $O$ a una 
 :::
 
 ::: exercise exr:cir-words {level=1}
-Di' se ogni enunciato è vero o falso. Per un enunciato falso, furnisci un controesempio o l'enunciato corretto.
+Di' se ogni enunciato è vero o falso. Per un enunciato falso, dai un controesempio o l'enunciato corretto.
 
 (a) Ogni diametro è una corda.
 
 (b) Una retta che incontra una circonferenza in un punto è una tangente alla circonferenza.
 
-(c) Il centro di una circonferenza sta sull'asse del segmento di ciascuna delle sue corde.
+(c) Il centro di una circonferenza sta sull'asse di ciascuna delle sue corde.
 
 (d) Un angolo alla circonferenza è il doppio dell'angolo al centro sull'arco corrispondente.
 
@@ -57,9 +57,9 @@ $ABCD$ è un quadrilatero inscrittibile.
 ::: exercise exr:cir-power-numbers {level=1}
 (a) Due corde $AB$ e $CD$ si intersecano in $P$, con $PA = 8$, $PB = 3$ e $PC = 4$. Trova $PD$.
 
-(b) Da un punto esterno $P$, una secante incontra una circonferenza in $A$ e $B$ con $PA = 4$ e $AB = 12$. Trova la lunghezza del segmento tangente da $P$.
+(b) Da un punto esterno $P$, una secante incontra una circonferenza in $A$ e $B$ con $PA = 4$ e $AB = 12$. Trova la lunghezza del segmento di tangente da $P$.
 
-(c) Da un punto esterno $P$, due secanti incontrano una circonferenza rispettivamente in $A$, $B$ e in $C$, $D$, con $PA = 3$, $PB = 10$ e $PC = 5$. Trova $CD$.
+(c) Da un punto esterno $P$, due secanti incontrano una circonferenza una in $A$ e $B$, l'altra in $C$ e $D$, con $PA = 3$, $PB = 10$ e $PC = 5$. Trova $CD$.
 :::
 
 ::: exercise exr:cir-tangent-numbers {level=1}
@@ -95,15 +95,15 @@ Nel triangolo $ABC$, la mediana $CM$ relativa al lato $AB$ soddisfa $CM = \tfrac
 :::
 
 ::: exercise exr:cir-horizon {level=2}
-Una lampada di un faro si trova a 45 m sul livello del mare. Prendi il raggio della Terra come 6371 km. A quale distanza si trova l'orizzonte visto dalla lampada? Una lampada di una nave si trova a 10 m sul livello del mare. Alla distanza massima, le due lampade possono vedersi?
+La lampada di un faro si trova a 45 m sul livello del mare. Prendi il raggio della Terra come 6371 km. A quale distanza si trova l'orizzonte visto dalla lampada? La luce di una nave si trova a 10 m sul livello del mare. Qual è la distanza massima alla quale le due luci possono vedersi?
 :::
 
 ::: exercise exr:cir-common-chord {level=3}
-Due circonferenze di centri $O_1$ e $O_2$ si intersecano in due punti $A$ e $B$. Dimostra che la retta $O_1 O_2$ è l'asse del segmento della corda comune $AB$.
+Due circonferenze di centri $O_1$ e $O_2$ si intersecano in due punti $A$ e $B$. Dimostra che la retta $O_1 O_2$ è l'asse della corda comune $AB$.
 :::
 
 ::: exercise exr:cir-altitudes {level=3}
-In un triangolo acutangolo $ABC$, siano $E$ e $F$ i piedi delle perpendicolari condotte da $B$ ad $AC$ e da $C$ ad $AB$. Dimostra che $B$, $C$, $E$ e $F$ sono conciclici, e che $\angle AEF = \angle ABC$.
+In un triangolo acutangolo $ABC$, siano $E$ e $F$ i piedi delle perpendicolari condotte da $B$ ad $AC$ e da $C$ ad $AB$. Dimostra che $B$, $C$, $E$ e $F$ stanno su una stessa circonferenza, e che $\angle AEF = \angle ABC$.
 :::
 
 ::: exercise exr:cir-arc-locus {level=3}
@@ -111,17 +111,17 @@ Sia $AB$ una corda di una circonferenza, e sia $C$ un punto della circonferenza.
 :::
 
 ::: exercise exr:cir-tangent-chord-converse {level=3}
-Sia $AB$ una corda di una circonferenza, $C$ un punto della circonferenza, e $T$ un punto dal lato opposto della retta $AB$ rispetto a $C$ con $\angle TAB = \angle ACB$. Dimostra che la retta $AT$ è la tangente in $A$.
+Sia $AB$ una corda di una circonferenza, $C$ un punto della circonferenza, e $T$ un punto dalla parte opposta della retta $AB$ rispetto a $C$ con $\angle TAB = \angle ACB$. Dimostra che la retta $AT$ è la tangente in $A$.
 :::
 
 ::: exercise exr:cir-two-tangent-circles {level=3}
-Due circonferenze toccano la stessa retta $\ell$ nello stesso punto $P$, una su ciascun lato di $\ell$. Una retta per $P$ incontra la prima circonferenza di nuovo in $A$ e la seconda di nuovo in $B$. Dimostra che le tangenti in $A$ e in $B$ sono parallele.
+Due circonferenze toccano la stessa retta $\ell$ nello stesso punto $P$, una per parte rispetto a $\ell$. Una retta per $P$ incontra la prima circonferenza di nuovo in $A$ e la seconda di nuovo in $B$. Dimostra che le tangenti in $A$ e in $B$ sono parallele.
 :::
 
 ::: exercise exr:cir-all-isosceles {level=4}
-Questo esercizio completa il @pit:cgr-all-isosceles. Sia $ABC$ un triangolo con $AB \ne AC$. Sia la bisettrice dell'angolo $\angle A$ incontra la circonferenza per $A$, $B$ e $C$ di nuovo in $P$, dal lato opposto della retta $BC$ rispetto ad $A$. Siano $E$ e $F$ i piedi delle perpendicolari condotte da $P$ alle rette $AB$ e $AC$.
+Questo esercizio completa il @pit:cgr-all-isosceles. Sia $ABC$ un triangolo con $AB \ne AC$. La bisettrice dell'angolo $\angle A$ incontra di nuovo la circonferenza per $A$, $B$ e $C$ in $P$, dalla parte opposta della retta $BC$ rispetto ad $A$. Siano $E$ e $F$ i piedi delle perpendicolari condotte da $P$ alle rette $AB$ e $AC$.
 
-(a) Dimostra che $PB = PC$, così che $P$ appartiene all'asse del segmento $BC$. Spiega perché $P$ è il punto in cui si incontrano la bisettrice dell'angolo e l'asse del segmento.
+(a) Dimostra che $PB = PC$, e quindi che $P$ appartiene all'asse del segmento $BC$. Spiega perché $P$ è il punto in cui si incontrano la bisettrice dell'angolo e l'asse del segmento.
 
 (b) Il segmento $AP$ incontra $BC$ in un punto $D$ compreso tra $B$ e $C$; puoi usare questo fatto. Dimostra che $\angle ABP + \angle ACP = 180^\circ$, e che i due angoli non sono entrambi retti.
 
@@ -133,5 +133,5 @@ Il triangolo del @pit:cgr-all-isosceles disegnato con cura. La bisettrice di $\a
 :::
 
 ::: exercise exr:cir-power-line {level=4}
-Due circonferenze si intersecano in $A$ e $B$. Sia $P$ un punto della retta $AB$ esterno al segmento $AB$. Dimostra che i segmenti tangenti da $P$ alle due circonferenze sono uguali. Concludi che se la retta $AB$ incontra una tangente comune delle due circonferenze, la incontra nel punto medio del segmento compreso tra i due punti di contatto.
+Due circonferenze si intersecano in $A$ e $B$. Sia $P$ un punto della retta $AB$ esterno al segmento $AB$. Dimostra che i segmenti di tangente da $P$ alle due circonferenze sono uguali. Concludi che se la retta $AB$ incontra una tangente comune delle due circonferenze, la incontra nel punto medio del segmento compreso tra i due punti di contatto.
 :::

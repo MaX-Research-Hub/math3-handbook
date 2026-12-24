@@ -83,7 +83,7 @@ Questo dimostra (a) e (b). Per (c), guarda la @fig:pgm-properties (b).
 
 Nella riga 9 gli angoli sono alterni perché $A$ e $C$ stanno da parti opposte della retta $BD$. È qui che si usa la seconda metà del @lem:pgm-diagonals.
 
-Gli angoli interni dalla stessa parte di due rette parallele hanno somma $180^\circ$ (@thm:pll-parallel-alternate). Il lato $AB$ è una trasversale delle rette parallele $AD$ e $BC$, e $C$ e $D$ stanno dalla stessa parte di questa trasversale. Quindi $\angle A + \angle B = 180^\circ$. Allo stesso modo ogni coppia di angoli consecutivi di un parallelogramma somma a $180^\circ$. Quindi un angolo determina tutti e quattro.
+Gli angoli coniugati interni di due rette parallele hanno somma $180^\circ$ (@thm:pll-parallel-alternate). Il lato $AB$ è una trasversale delle rette parallele $AD$ e $BC$, e $C$ e $D$ stanno dalla stessa parte di questa trasversale. Quindi $\angle A + \angle B = 180^\circ$. Allo stesso modo ogni coppia di angoli consecutivi di un parallelogramma somma a $180^\circ$. Quindi un angolo determina tutti e quattro.
 
 ::: example ex:pgm-numbers
 Nel parallelogramma $PQRS$, $\angle P = 58^\circ$, $PQ = 9$, $QR = 5$, e le diagonali si incontrano in $O$ con $PO = 6$ e $QO = 4$. Allora $\angle R = 58^\circ$ e $\angle Q = \angle S = 180^\circ - 58^\circ = 122^\circ$. I lati sono $RS = 9$ e $SP = 5$. Le diagonali sono $PR = 2 \cdot 6 = 12$ e $QS = 2 \cdot 4 = 8$. Le diagonali non sono uguali. Nulla nel teorema dice che lo siano.

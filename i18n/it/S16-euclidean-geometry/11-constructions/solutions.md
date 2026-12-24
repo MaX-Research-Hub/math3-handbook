@@ -153,7 +153,7 @@ Sia $x = \angle ODC$. Il triangolo $DCO$ ha $CD = CO$, quindi i suoi angoli alla
 
 (b) Il triangolo $CDY$ ha $36^\circ$ in $C$ e $72^\circ$ in $D$, quindi $72^\circ$ in $Y$, e $CY = CD = 1$ per il @thm:iso-converse. Il triangolo $ACY$ ha $36^\circ$ in $A$ e in $C$, quindi $AY = CY = 1$. I triangoli $ACD$ e $CDY$ hanno gli stessi angoli, quindi sono simili per il criterio AA, e $\frac{CD}{AC} = \frac{DY}{CD}$, cioè $\frac1d = \frac{d - 1}{1}$.
 
-(c) Costruisci $d$ come nell'@ex:cns-golden. Costruisci il triangolo $ACD$ con lati $d$, $d$, 1 (@prop:cns-sss-exists). Poi costruisci $B$ con $BA = BC = 1$ dal lato di $AC$ opposto a $D$, e $E$ con $EA = ED = 1$ dal lato di $AD$ opposto a $C$.
+(c) Costruisci $d$ come nell'@ex:cns-golden. Costruisci il triangolo $ACD$ con lati $d$, $d$, 1 (@prop:cns-sss-exists). Poi costruisci $B$ con $BA = BC = 1$ dalla parte di $AC$ opposto a $D$, e $E$ con $EA = ED = 1$ dalla parte di $AD$ opposto a $C$.
 :::
 
 ::: solution exr:cns-quadrature

@@ -1,12 +1,12 @@
 ---
-title: Triangoli speciali e triangoli a lati interi
+title: Triangoli speciali e triangoli con i lati interi
 source: content/S16-euclidean-geometry/07-pythagoras-three-ways/05-pyt-special.md
 source_hash: "b95120e7"
 translator: agent
 reviewed_by: ""
 ---
 
-Due triangoli rettangoli ricompaiono di continuo: metà di un quadrato e metà di un triangolo equilatero. I loro lati si ricavano dal teorema di Pitagora e i loro angoli dai capitoli precedenti. Dopo di essi, questa sezione si chiede quali triangoli rettangoli abbiano lati interi.
+Due triangoli rettangoli ricompaiono di continuo: metà di un quadrato e metà di un triangolo equilatero. I loro lati si ricavano dal teorema di Pitagora e i loro angoli dai capitoli precedenti. Poi questa sezione si chiede quali triangoli rettangoli hanno i lati interi.
 
 ## Metà di un quadrato e metà di un triangolo equilatero
 
@@ -25,7 +25,7 @@ I due triangoli sono mostrati nella @fig:pyt-special.
 ::: proof
 (a) I due angoli acuti sono uguali, quindi i cateti sono uguali (@thm:iso-converse), ed entrambi valgono $s$. Per il teorema di Pitagora l'ipotenusa $c$ soddisfa $c^2 = s^2 + s^2 = 2s^2$, dunque $c = s\sqrt2$.
 
-(b) Sia l'angolo retto in $C$, con $\angle A = 30^\circ$ e $\angle B = 60^\circ$, e $AB = 2s$. Sulla semiretta opposta a $CB$ scegli il punto $D$ con $CD = CB$, come nella @fig:pyt-special (b). I triangoli $ACB$ e $ACD$ hanno il lato comune $AC$, i lati uguali $CB = CD$ e angoli retti in $C$, quindi sono congruenti lato-angolo-lato. Quindi $AD = AB$, $\angle D = \angle B = 60^\circ$ e $\angle CAD = \angle CAB = 30^\circ$. Il triangolo $ABD$ ha angoli di $60^\circ$ in $A$, $B$ e $D$, quindi è equilatero (@cor:iso-equilateral), e $BD = AB = 2s$. Poiché $C$ è il punto medio di $BD$, $BC = s$. Infine $AC^2 = (2s)^2 - s^2 = 3s^2$, quindi $AC = s\sqrt3$.
+(b) Sia l'angolo retto in $C$, con $\angle A = 30^\circ$ e $\angle B = 60^\circ$, e $AB = 2s$. Sulla semiretta opposta a $CB$ scegli il punto $D$ con $CD = CB$, come nella @fig:pyt-special (b). I triangoli $ACB$ e $ACD$ hanno il lato comune $AC$, i lati uguali $CB = CD$ e angoli retti in $C$, quindi sono congruenti per LAL. Quindi $AD = AB$, $\angle D = \angle B = 60^\circ$ e $\angle CAD = \angle CAB = 30^\circ$. Il triangolo $ABD$ ha angoli di $60^\circ$ in $A$, $B$ e $D$, quindi è equilatero (@cor:iso-equilateral), e $BD = AB = 2s$. Poiché $C$ è il punto medio di $BD$, $BC = s$. Infine $AC^2 = (2s)^2 - s^2 = 3s^2$, quindi $AC = s\sqrt3$.
 :::
 
 I lati del primo triangolo stanno quindi nel rapporto $1 : 1 : \sqrt2$ e quelli del secondo nel rapporto $1 : \sqrt3 : 2$. Per il @thm:smr-aa ogni triangolo con questi angoli è simile a questi, quindi i rapporti valgono per tutti.
@@ -40,7 +40,7 @@ Nella @prop:pyt-special (b), il cateto opposto a $30^\circ$ è la metà dell'ipo
 
 ## Terne pitagoriche
 
-Il triangolo con lati 3, 4 e 5 ha lati di numero intero. Lo stesso vale per il triangolo con 5, 12 e 13. Tre numeri interi $x$, $y$, $z$ con $x^2 + y^2 = z^2$ si dicono una terna pitagorica. Per il @thm:pyt-converse, ogni terna determina un triangolo rettangolo, e la corda dell'introduzione funziona per ogni terna. Se $(x, y, z)$ è una terna, lo è anche $(kx, ky, kz)$ per ogni numero intero $k \ge 1$, perché $(kx)^2 + (ky)^2 = k^2 (x^2 + y^2) = (kz)^2$. Quindi le terne $(6, 8, 10)$ e $(9, 12, 15)$ non sono nuove. Una terna i cui tre numeri non hanno un fattore comune maggiore di 1 si dice primitiva. Euclide dà una regola per generare terne, nel Libro X degli *Elementi* [@heath1908].
+Il triangolo con lati 3, 4 e 5 ha i lati interi. Lo stesso vale per il triangolo con 5, 12 e 13. Tre numeri interi $x$, $y$, $z$ con $x^2 + y^2 = z^2$ si dicono una terna pitagorica. Per il @thm:pyt-converse, ogni terna determina un triangolo rettangolo, e la corda dell'introduzione funziona per ogni terna. Se $(x, y, z)$ è una terna, lo è anche $(kx, ky, kz)$ per ogni numero intero $k \ge 1$, perché $(kx)^2 + (ky)^2 = k^2 (x^2 + y^2) = (kz)^2$. Quindi le terne $(6, 8, 10)$ e $(9, 12, 15)$ non sono nuove. Una terna i cui tre numeri non hanno fattori comuni maggiore di 1 si dice primitiva. Euclide dà una regola per generare terne, nel Libro X degli *Elementi* [@heath1908].
 
 ::: proposition prop:pyt-euclid-formula (Formula di Euclide)
 Per numeri interi $m > n \ge 1$, i numeri
@@ -63,10 +63,10 @@ $$ x^2 + y^2 = m^4 - 2m^2n^2 + n^4 + 4m^2n^2 = m^4 + 2m^2n^2 + n^4 = (m^2 + n^2)
 | 5 | 4 | 9 | 40 | 41 |
 | 3 | 1 | 8 | 6 | 10 |
 
-L'ultima riga è $2 \cdot (4, 3, 5)$, non primitiva: quando $m$ e $n$ sono entrambi dispari, tutti e tre i numeri sono pari. Anche l'inverso della proposizione è vero. Ogni terna primitiva con $y$ pari deriva dalla formula di Euclide con $m$ e $n$ privi di fattore comune e non entrambi dispari. L'@exr:pyt-all-triples abbozza la dimostrazione, che appartiene più alla teoria dei numeri che alla geometria.
+L'ultima riga è $2 \cdot (4, 3, 5)$, e non è primitiva: quando $m$ e $n$ sono tutti e due dispari, i tre numeri sono pari. Anche l'inverso della proposizione è vero. Ogni terna primitiva con $y$ pari viene dalla formula di Euclide con $m$ e $n$ senza fattori comuni e non tutti e due dispari. L'@exr:pyt-all-triples abbozza la dimostrazione, che appartiene più alla teoria dei numeri che alla geometria.
 
 ::: example ex:pyt-triple-leg (Una terna con un cateto dato)
-Esiste un triangolo rettangolo a lati interi con un cateto pari a 20? La formula di Euclide con $2mn = 20$, cioè $mn = 10$, dà $(m, n) = (5, 2)$ oppure $(10, 1)$, e le terne $(21, 20, 29)$ e $(99, 20, 101)$. Con $m^2 - n^2 = 20$ si ottiene $(m, n) = (6, 4)$ e la terna $(20, 48, 52)$, che è $4 \cdot (5, 12, 13)$. La formula non produce ogni terna: anche $5 \cdot (3, 4, 5) = (15, 20, 25)$ ha il cateto 20. È 5 volte la terna $(3, 4, 5)$, che la formula produce.
+Esiste un triangolo rettangolo con i lati interi e un cateto uguale a 20? La formula di Euclide con $2mn = 20$, cioè $mn = 10$, dà $(m, n) = (5, 2)$ oppure $(10, 1)$, e le terne $(21, 20, 29)$ e $(99, 20, 101)$. Con $m^2 - n^2 = 20$ si ottiene $(m, n) = (6, 4)$ e la terna $(20, 48, 52)$, che è $4 \cdot (5, 12, 13)$. La formula non produce tutte le terne: anche $5 \cdot (3, 4, 5) = (15, 20, 25)$ ha il cateto 20. È 5 volte la terna $(3, 4, 5)$, che la formula produce.
 :::
 
 ::: check chk:pyt-special

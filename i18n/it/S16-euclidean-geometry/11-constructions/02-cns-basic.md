@@ -41,7 +41,7 @@ Sia $AB$ un segmento. Le circonferenze di centri $A$ e $B$ e raggio $AB$ si inco
 :::
 
 ::: proof
-Con $d = AB$ e entrambi i raggi uguali a $d$, la condizione $0 < d < 2d$ dell'Assioma 8 è soddisfatta. Quindi per la @prop:cns-two-circles ci sono esattamente due punti comuni $P$ e $Q$, uno su ciascun lato di $AB$. Ciascuno di essi equidista da $A$ e da $B$: $PA = AB = PB$ e $QA = QB$. Per il @thm:iso-perp-bisector, entrambi stanno sull'asse del segmento $AB$. Sono punti distinti, quindi la retta $PQ$ è questo asse (@cor:iso-two-points). Per definizione essa passa per il punto medio $M$ di $AB$.
+Con $d = AB$ e entrambi i raggi uguali a $d$, la condizione $0 < d < 2d$ dell'Assioma 8 è soddisfatta. Quindi per la @prop:cns-two-circles ci sono esattamente due punti comuni $P$ e $Q$, uno su ciascun lato di $AB$. Ciascuno di essi è equidistante da $A$ e da $B$: $PA = AB = PB$ e $QA = QB$. Per il @thm:iso-perp-bisector, entrambi stanno sull'asse del segmento $AB$. Sono punti distinti, quindi la retta $PQ$ è questo asse (@cor:iso-two-points). Per definizione essa passa per il punto medio $M$ di $AB$.
 :::
 
 Un raggio maggiore di $\frac12 AB$ funziona allo stesso modo, perché allora $0 < AB < 2r$. Non prendere un raggio minore o uguale a $\frac12 AB$: allora le circonferenze non si incontrano, oppure si toccano solo in $M$.
@@ -56,7 +56,7 @@ Il punto $D$ esiste per l'Assioma 8, con raggi uguali a $BC$, come nella @prop:c
 Il segmento $AD$ incontra la retta $BC$, per l'Assioma 3, perché $A$ e $D$ stanno su lati diversi. Questo punto comune sta su entrambe le rette, quindi è $M$. Quindi $M$ è compreso tra $A$ e $D$, e la semiretta $AD$ è la semiretta $AM$. Per il @cor:cgr-isosceles-half, $AM$ divide a metà $\angle BAC$ nel triangolo isoscele $ABC$.
 :::
 
-Questa dimostrazione risolve anche l'@exr:cgr-bisect-construction del Capitolo 2, che doveva supporre che due circonferenze si incontrino. Prendere $D$ oltre $BC$ è una scelta che rende breve la dimostrazione. Il punto $D$ dal lato di $A$ funziona altrettanto bene, purché sia diverso da $A$ (@exr:cns-same-side).
+Questa dimostrazione risolve anche l'@exr:cgr-bisect-construction del Capitolo 2, che doveva supporre che due circonferenze si incontrino. Prendere $D$ oltre $BC$ è una scelta che rende breve la dimostrazione. Il punto $D$ dalla parte di $A$ funziona altrettanto bene, purché sia diverso da $A$ (@exr:cns-same-side).
 
 ## Perpendicolari e parallele
 

@@ -83,7 +83,7 @@ Un disegno accurato dà $OG \approx 0.7$ cm e $GH \approx 1.4$ cm, quindi $GH : 
 :::
 
 ::: solution exr:ctr-folds
-(a) La piegatura è l'asse del segmento $AB$: la piega porta $A$ su $B$, quindi ogni punto della piegatura equidista da $A$ e $B$. Le tre piegature si incontrano nel circocentro.
+(a) La piegatura è l'asse del segmento $AB$: la piega porta $A$ su $B$, quindi ogni punto della piegatura è equidistante da $A$ e $B$. Le tre piegature si incontrano nel circocentro.
 
 (b) La piegatura è la bisettrice di $\angle A$, perché la piega porta un lato dell'angolo sull'altro. Le tre piegature si incontrano nell'incentro.
 
@@ -131,7 +131,7 @@ Per l'@ex:ctr-isosceles-centres, i quattro centri appartengono alla retta $AD$, 
 :::
 
 ::: solution exr:ctr-student-gap
-La parte (b) richiede che le piede di $I$ sulle rette $AB$ e $AC$ appartengano alle semirette $AB$ e $AC$ e siano diverse da $A$. Per un angolo ottuso ciò può non valere. Il @rem:iso-feet descrive un punto nell'interno vicino a un lato il cui piede sull'altra retta cade sulla semiretta opposta; equidista dalle due rette ma non appartiene alla bisettrice. Il testo nomina i vertici in modo che $\angle A$ sia acutangolo, e usa la parte (b) solo in quel vertice. Negli altri due vertici usa la parte (a), che non ha tale condizione.
+La parte (b) richiede che le piede di $I$ sulle rette $AB$ e $AC$ appartengano alle semirette $AB$ e $AC$ e siano diverse da $A$. Per un angolo ottuso ciò può non valere. Il @rem:iso-feet descrive un punto nell'interno vicino a un lato il cui piede sull'altra retta cade sulla semiretta opposta; è equidistante dalle due rette ma non appartiene alla bisettrice. Il testo nomina i vertici in modo che $\angle A$ sia acutangolo, e usa la parte (b) solo in quel vertice. Negli altri due vertici usa la parte (a), che non ha tale condizione.
 :::
 
 ::: solution exr:ctr-circumcentre-position
@@ -183,5 +183,5 @@ Nella (a), $FL$ è parallela ad $AH$, che è perpendicolare a $BC$. Nella (e), $
 
 (d) Se $P$ è $D$ o $K$, appartiene alla circonferenza per la (c). Altrimenti $P$ sta sulla retta $AH$, che è perpendicolare a $BC$, quindi il triangolo $KPD$ ha un angolo retto in $P$. Per la @prop:ctr-right-triangle, il punto medio $N$ della sua ipotenusa $DK$ soddisfa $NP = ND$. Quindi $P$ appartiene alla circonferenza.
 
-(e) $AK = \tfrac{1}{2} AH = OD$ e $AK \parallel OD$. Nella dimostrazione del @thm:ctr-euler-line, $H$ e $O$ stanno da parti opposte della retta $AD$, e $K$ sta dal lato di $H$. Quindi $AKDO$ è un quadrilatero convesso con una coppia di lati opposti uguali e paralleli, ed è un parallelogramma per il @thm:pgm-tests (d). Quindi $KD = AO = R$, e il raggio è $\tfrac{1}{2} KD = \tfrac{1}{2} R$. Allo stesso modo $KH = OD$ e $KH \parallel OD$, quindi $KHDO$ è un parallelogramma. Le sue diagonali $KD$ e $HO$ si dimezzano a vicenda, quindi il punto medio $N$ di $KD$ è il punto medio di $OH$.
+(e) $AK = \tfrac{1}{2} AH = OD$ e $AK \parallel OD$. Nella dimostrazione del @thm:ctr-euler-line, $H$ e $O$ stanno da parti opposte della retta $AD$, e $K$ sta dalla parte di $H$. Quindi $AKDO$ è un quadrilatero convesso con una coppia di lati opposti uguali e paralleli, ed è un parallelogramma per il @thm:pgm-tests (d). Quindi $KD = AO = R$, e il raggio è $\tfrac{1}{2} KD = \tfrac{1}{2} R$. Allo stesso modo $KH = OD$ e $KH \parallel OD$, quindi $KHDO$ è un parallelogramma. Le sue diagonali $KD$ e $HO$ si dimezzano a vicenda, quindi il punto medio $N$ di $KD$ è il punto medio di $OH$.
 :::

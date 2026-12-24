@@ -141,7 +141,7 @@ Il lato superiore si sposta di 2 verso sinistra a ogni passo.
 ::: solution exr:ara-cut-parallelogram
 (a) I lati superiori sono da $(5, 1)$ a $(7, 1)$, poi da $(3, 1)$ a $(5, 1)$, poi da $(1, 1)$ a $(3, 1)$. L'ultimo condivide il pezzo da $(1, 1)$ a $(2, 1)$ con il lato superiore del rettangolo, da $(0, 1)$ a $(2, 1)$. Quindi la catena ha tre parallelogrammi, e tre passi del Caso 1 conducono al rettangolo.
 
-(b) Il parallelogramma con lato superiore da $(1, 1)$ a $(3, 1)$ perde il triangolo con vertici $B$, $(2, 1)$ e $(3, 1)$ alla sua estremità destra. Spostato di 2 verso sinistra, questo triangolo riempie il triangolo con vertici $A$, $(0, 1)$ e $(1, 1)$, e i pezzi formano il rettangolo.
+(b) Il parallelogramma con lato superiore da $(1, 1)$ a $(3, 1)$ perde il triangolo con vertici $B$, $(2, 1)$ e $(3, 1)$ alla sua estremi destra. Spostato di 2 verso sinistra, questo triangolo riempie il triangolo con vertici $A$, $(0, 1)$ e $(1, 1)$, e i pezzi formano il rettangolo.
 :::
 
 ::: hint exr:ara-two-squares

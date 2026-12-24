@@ -22,7 +22,7 @@ La @sec:pll-polygons ha mostrato che ogni vertice $A_k$ con $3 \le k \le n - 1$ 
 (a) Le diagonali da un vertice suddividono un esagono convesso in 4 triangoli. (b) Un poligono con rientri, suddiviso in triangoli da diagonali che stanno al suo interno.
 :::
 
-C'è un secondo modo. Se si unisce un punto $O$ interno al poligono convesso a tutti i vertici, il poligono viene suddiviso in $n$ triangoli $O A_1 A_2$, $O A_2 A_3$, $\dots$, $O A_n A_1$, uno per ogni lato. Questa suddivisione dà una formula breve quando $O$ equidista da tutti i lati.
+C'è un secondo modo. Se si unisce un punto $O$ interno al poligono convesso a tutti i vertici, il poligono viene suddiviso in $n$ triangoli $O A_1 A_2$, $O A_2 A_3$, $\dots$, $O A_n A_1$, uno per ogni lato. Questa suddivisione dà una formula breve quando $O$ è equidistante da tutti i lati.
 
 ::: proposition prop:ara-inradius (Un punto equidistante da tutti i lati)
 Se un punto $O$ interno a un poligono convesso ha la stessa distanza $r$ dalle rette di tutti i suoi lati, e il poligono ha perimetro $p$, allora la sua area è $\tfrac12 p r$.

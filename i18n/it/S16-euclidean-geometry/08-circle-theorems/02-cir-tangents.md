@@ -9,10 +9,10 @@ reviewed_by: ""
 Per il @cor:cir-line-twice, una retta incontra una circonferenza in due punti, in un punto oppure in nessun punto. I tre casi hanno un nome.
 
 ::: definition def:cir-tangent (Secante e tangente)
-Una retta che incontra una circonferenza in due punti è una **secante** della circonferenza. Una retta che incontra una circonferenza in esattamente un punto è una **tangente a una circonferenza**. Il punto comune è il punto di contatto, e si dice che la retta tocca la circonferenza lì.
+Una retta che incontra una circonferenza in due punti è una **secante** della circonferenza. Una retta che incontra una circonferenza in un punto solo è una **tangente a una circonferenza**. Il punto comune si chiama punto di contatto, e si dice che lì la retta tocca la circonferenza.
 :::
 
-Una ruota su una strada piana mostra una tangente: la strada tocca la ruota in un punto, direttamente sotto l'asse. La strada è perpendicolare alla razza che punta verso il basso. Il primo teorema dice che questo accade sempre.
+Una ruota su una strada piana mostra una tangente: la strada tocca la ruota in un punto, proprio sotto l'asse. La strada è perpendicolare al raggio della ruota che punta verso il basso. Il primo teorema dice che questo accade sempre.
 
 ::: theorem thm:cir-tangent-radius (Una tangente è perpendicolare al raggio)
 Sia $P$ un punto di una circonferenza di centro $O$, e sia $\ell$ una retta per $P$.
@@ -31,13 +31,13 @@ La @fig:cir-tangent mostra le due parti del teorema.
 ::: proof
 (a) Qui $P$ è il piede della perpendicolare da $O$ a $\ell$ (@fig:cir-tangent (a)). Per ogni punto $Q \ne P$ di $\ell$, il @thm:iso-shortest dà $OQ > OP = r$. Quindi $Q$ è esterno alla circonferenza, e $\ell$ incontra la circonferenza solo in $P$.
 
-(b) Dimostriamo il contronominale: se $\ell$ non è perpendicolare a $OP$, allora $\ell$ incontra la circonferenza in un secondo punto. Se $\ell$ passa per $O$, allora per l'assioma del righello la semiretta opposta a $OP$ ha un punto $Q$ con $OQ = r$, e $Q$ è un secondo punto di $\ell$ sulla circonferenza. Se $\ell$ non passa per $O$, sia $F$ il piede della perpendicolare da $O$ a $\ell$ (@fig:cir-tangent (b)). Allora $F \ne P$, perché $\ell$ non è perpendicolare a $OP$. Per l'assioma del righello esiste un punto $Q$ di $\ell$ con $F$ compreso tra $P$ e $Q$ e $FQ = FP$. I triangoli $OFP$ e $OFQ$ hanno il lato comune $OF$, angoli retti in $F$, e $FP = FQ$. Per il primo criterio di congruenza sono congruenti, quindi $OQ = OP = r$. Quindi $Q \ne P$ sta sulla circonferenza.
+(b) Dimostriamo il contronominale: se $\ell$ non è perpendicolare a $OP$, allora $\ell$ incontra la circonferenza in un secondo punto. Se $\ell$ passa per $O$, allora per l'assioma del righello la semiretta opposta a $OP$ ha un punto $Q$ con $OQ = r$, e $Q$ è un secondo punto di $\ell$ sulla circonferenza. Se $\ell$ non passa per $O$, sia $F$ il piede della perpendicolare da $O$ a $\ell$ (@fig:cir-tangent (b)). Allora $F \ne P$, perché $\ell$ non è perpendicolare a $OP$. Per l'assioma del righello esiste un punto $Q$ di $\ell$ con $F$ compreso tra $P$ e $Q$ e $FQ = FP$. I triangoli $OFP$ e $OFQ$ hanno il lato comune $OF$, angoli retti in $F$, e $FP = FQ$. Per LAL sono congruenti, quindi $OQ = OP = r$. Quindi $Q \ne P$ sta sulla circonferenza.
 :::
 
-Per il @thm:prf-perpendicular-unique esiste esattamente una retta per $P$ perpendicolare a $OP$, quindi una circonferenza ha esattamente una tangente in ciascuno dei suoi punti. La dimostrazione di (a) mostra anche che ogni punto della tangente diverso da $P$ è esterno alla circonferenza. L'osservazione seguente dice da quale lato della tangente si trova la circonferenza.
+Per il @thm:prf-perpendicular-unique esiste esattamente una retta per $P$ perpendicolare a $OP$, quindi una circonferenza ha esattamente una tangente in ciascuno dei suoi punti. La dimostrazione di (a) mostra anche che ogni punto della tangente diverso da $P$ è esterno alla circonferenza. L'osservazione seguente dice da quale parte della tangente si trova la circonferenza.
 
 ::: remark rem:cir-one-side (Una circonferenza sta da una parte di ogni tangente)
-Sia $\ell$ la tangente in $P$. Ogni punto $Q \ne P$ della circonferenza sta dalla stessa parte di $\ell$ del centro $O$. Infatti ogni punto $X \ne Q$ del segmento $OQ$ ha $OX < OQ = r$, quindi è interno alla circonferenza e non sta su $\ell$. Il punto $Q$ non sta su $\ell$ nemmeno per definizione, perché $Q \ne P$. Quindi il segmento $OQ$ non incontra $\ell$ e, per l'Assioma 3 (b), $Q$ sta dal lato di $O$.
+Sia $\ell$ la tangente in $P$. Ogni punto $Q \ne P$ della circonferenza sta dalla stessa parte di $\ell$ del centro $O$. Infatti ogni punto $X \ne Q$ del segmento $OQ$ ha $OX < OQ = r$, quindi è interno alla circonferenza e non sta su $\ell$. Nemmeno $Q$ sta su $\ell$, perché $Q \ne P$. Quindi il segmento $OQ$ non incontra $\ell$ e, per l'Assioma 3 (b), $Q$ sta dalla parte di $O$.
 :::
 
 ## La distanza dal centro
@@ -55,7 +55,7 @@ Sia $d$ la distanza dal centro $O$ a una retta $\ell$.
 :::
 
 ::: proof
-Sia $F$ il piede della perpendicolare da $O$ a $\ell$, così che $OF = d$. Per il @thm:iso-shortest, ogni punto $Q$ di $\ell$ ha $OQ \ge d$.
+Sia $F$ il piede della perpendicolare da $O$ a $\ell$, quindi $OF = d$. Per il @thm:iso-shortest, ogni punto $Q$ di $\ell$ ha $OQ \ge d$.
 
 (a) Ciascun punto di $\ell$ dista almeno $d > r$ da $O$, quindi si trova all'esterno della circonferenza.
 
@@ -71,7 +71,7 @@ Un punto $X$ interno alla circonferenza ha distanza minore di $r$ da $O$, quindi
 Da un punto $P$ esterno a una circonferenza si possono tracciare due tangenti alla circonferenza. Che esistano segue dall'assioma della circonferenza del Capitolo 11. Qui dimostriamo che cosa hanno in comune due tangenti di questo tipo.
 
 ::: theorem thm:cir-equal-tangents (Le due tangenti da un punto)
-Sia $P$ un punto esterno a una circonferenza di centro $O$, e siano due tangenti distinte da $P$ che toccano la circonferenza rispettivamente in $A$ e $B$. Allora
+Sia $P$ un punto esterno a una circonferenza di centro $O$, e siano $A$ e $B$ i punti in cui due tangenti distinte per $P$ toccano la circonferenza. Allora
 
 (a) $PA = PB$;
 
@@ -87,17 +87,17 @@ Le tangenti da $P$ toccano la circonferenza in $A$ e $B$. I triangoli rettangoli
 :::
 
 ::: proof
-Per il @thm:cir-tangent-radius (b), $\angle OAP = \angle OBP = 90^\circ$ (@fig:cir-equal-tangents). I triangoli rettangoli $OAP$ e $OBP$ hanno l'ipotenusa comune $OP$ e i cateti uguali $OA = OB = r$. Per il secondo criterio di congruenza (@thm:iso-rhs), $\triangle OAP \cong \triangle OBP$, con $O \to O$, $A \to B$, $P \to P$. Le parti corrispondenti danno (a) e (b). Per (c), $P$ e $O$ equidistano entrambi da $A$ e $B$, e $P \ne O$. Per il @thm:iso-perp-bisector entrambi stanno sull'asse del segmento $AB$, quindi la retta $PO$ è questo asse.
+Per il @thm:cir-tangent-radius (b), $\angle OAP = \angle OBP = 90^\circ$ (@fig:cir-equal-tangents). I triangoli rettangoli $OAP$ e $OBP$ hanno l'ipotenusa comune $OP$ e i cateti uguali $OA = OB = r$. Per il criterio IC (@thm:iso-rhs), $\triangle OAP \cong \triangle OBP$, con $O \to O$, $A \to B$, $P \to P$. Le parti corrispondenti danno (a) e (b). Per (c), $P$ e $O$ sono equidistanti entrambi da $A$ e $B$, e $P \ne O$. Per il @thm:iso-perp-bisector entrambi stanno sull'asse del segmento $AB$, quindi la retta $PO$ è questo asse.
 :::
 
-I segmenti $PA$ e $PB$ sono i segmenti tangenti da $P$. Il teorema dice quindi: i due segmenti tangenti da un punto a una circonferenza sono uguali.
+I segmenti $PA$ e $PB$ sono i segmenti di tangente da $P$. Il teorema dice quindi: i due segmenti di tangente da un punto a una circonferenza sono uguali.
 
 ::: example ex:cir-tangent-lengths (Una circonferenza tangente a tre lati)
 Un triangolo $ABC$ ha $AB = 7$, $BC = 8$ e $CA = 9$, e una circonferenza tocca i tre lati nei punti $D$ su $BC$, $E$ su $CA$ e $F$ su $AB$. Il Capitolo 9 mostra che una circonferenza di questo tipo esiste. Sia $x = AE = AF$, $y = BF = BD$ e $z = CD = CE$; le coppie sono uguali per il @thm:cir-equal-tangents (a). Allora $x + y = 7$, $y + z = 8$ e $z + x = 9$. Sommando si ottiene $2(x + y + z) = 24$, quindi $x + y + z = 12$. Quindi $z = 12 - 7 = 5$, $x = 12 - 8 = 4$ e $y = 12 - 9 = 3$.
 :::
 
 ::: pitfall pit:cir-touch-cross (Tangenti ad altre curve)
-Per una circonferenza, una retta con un punto comune in comune è la stessa cosa di una retta che tocca la circonferenza senza attraversarla, per il @rem:cir-one-side. Per altre curve le due idee differiscono. La retta $x = 1$ incontra la parabola $y = x^2$ solo nel punto $(1, 1)$, ma lì la attraversa, e non è tangente nel senso di S15. Non usare la definizione con un punto comune per curve diverse dalle circonferenze.
+Per una circonferenza, una retta con un solo punto in comune è la stessa cosa di una retta che tocca la circonferenza senza attraversarla, per il @rem:cir-one-side. Per altre curve le due idee differiscono. La retta $x = 1$ incontra la parabola $y = x^2$ solo nel punto $(1, 1)$, ma lì la attraversa, e non è tangente nel senso di S15. Non usare la definizione con un solo punto comune per curve diverse dalle circonferenze.
 :::
 
 ::: check chk:cir-tangents

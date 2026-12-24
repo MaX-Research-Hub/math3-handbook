@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: exercise exr:pyt-missing-side {level=1}
-In each right triangle, $c$ è l'ipotenusa. Trova il lato mancante, esattamente e con due cifre decimali dove non è un numero intero.
+In ogni triangolo rettangolo, $c$ è l'ipotenusa. Trova il lato mancante, in forma esatta e con due cifre decimali quando non è un numero intero.
 
 (a) $a = 9$, $b = 12$. (b) $c = 17$, $a = 8$. (c) $a = 1$, $b = 2$. (d) $c = 10$, $b = 6$. (e) $a = b = 5$.
 :::
@@ -47,15 +47,15 @@ Usa la formula di Euclide (@prop:pyt-euclid-formula) con $(m, n) = (5, 1)$, $(5,
 :::
 
 ::: exercise exr:pyt-screen {level=2}
-La dimensione di uno schermo è la lunghezza della sua diagonale. Un schermo ha dimensione 140 cm e i suoi lati stanno in rapporto $16 : 9$. Trova la larghezza e l'altezza al millimetro più vicino. Un secondo schermo della stessa forma ha area doppia. Qual è la sua dimensione?
+La misura di uno schermo è la lunghezza della sua diagonale. Uno schermo misura 140 cm e i suoi lati stanno in rapporto $16 : 9$. Trova la larghezza e l'altezza approssimate al millimetro. Un secondo schermo della stessa forma ha area doppia. Quanto misura?
 :::
 
 ::: exercise exr:pyt-ladder {level=2}
-Una scala di 5 m è appoggiata a un muro verticale, con il piede a 1.4 m dal muro su terreno piano.
+Una scala di 5 m è appoggiata a un muro verticale, con il piede a 1.4 m dal muro su un pavimento piano.
 
 (a) A quale altezza raggiunge il muro?
 
-(b) Il piede scivola di 0.6 m ulteriormente lontano dal muro. Di quanto scivola in giù la cima? È anche essa di 0.6 m?
+(b) Il piede scivola di altri 0.6 m lontano dal muro. Di quanto scende la cima? Anche lei di 0.6 m?
 :::
 
 ::: exercise exr:pyt-rhombus {level=2}
@@ -67,13 +67,13 @@ Un triangolo isoscele ha lati 13, 13 e 10.
 
 (a) Trova l'altezza relativa alla base e l'area.
 
-(b) Trova l'altezza da un vertice della base al cateto opposto.
+(b) Trova l'altezza da un vertice della base al lato obliquo opposto.
 
 (c) Il triangolo è acutangolo o ottusangolo?
 :::
 
 ::: exercise exr:pyt-rhs-again {level=2}
-Indica una seconda dimostrazione del criterio LAL retto (@thm:iso-rhs) con il teorema di Pitagora e il criterio LLL. Perché questa dimostrazione non è circolare?
+Dai una seconda dimostrazione del criterio IC (@thm:iso-rhs) con il teorema di Pitagora e il criterio LLL. Perché non è un circolo vizioso?
 :::
 
 ::: exercise exr:pyt-thirty-converse {level=2}
@@ -85,7 +85,7 @@ Disegna un quadrato di lato $a + b$. In due angoli opposti, disegna due rettango
 :::
 
 ::: exercise exr:pyt-midpoint-hypotenuse {level=2}
-Sia $ABC$ un triangolo con angolo retto in $C$, e sia $M$ il punto medio di $AB$. Poni $C = (0, 0)$, $A = (b, 0)$ e $B = (0, a)$, e usa il @cor:pyt-distance per dimostrare che $MA = MB = MC$. Cosa afferma questo riguardo alla circonferenza di diametro $AB$?
+Sia $ABC$ un triangolo con angolo retto in $C$, e sia $M$ il punto medio di $AB$. Poni $C = (0, 0)$, $A = (b, 0)$ e $B = (0, a)$, e usa il @cor:pyt-distance per dimostrare che $MA = MB = MC$. Che cosa dice questo sulla circonferenza di diametro $AB$?
 :::
 
 ::: exercise exr:pyt-acute-range {level=2}
@@ -117,15 +117,15 @@ Sia $ABCD$ un rettangolo e $P$ un punto qualsiasi del piano. Dimostra che $PA^2 
 :::
 
 ::: exercise exr:pyt-perp-diagonals {level=3}
-Le diagonali del quadrilatero $ABCD$ sono perpendicolari e si incontrano in un punto $O$ interno ad esso. Dimostra che $AB^2 + CD^2 = BC^2 + DA^2$.
+Le diagonali del quadrilatero $ABCD$ sono perpendicolari e si incontrano in un punto $O$ interno al quadrilatero. Dimostra che $AB^2 + CD^2 = BC^2 + DA^2$.
 :::
 
 ::: exercise exr:pyt-lunes {level=3 source=heath1921v1}
-Disegna dei semicerchi verso l'esterno sui tre lati di un triangolo rettangolo $ABC$ con angolo retto in $C$.
+Disegna tre semicerchi, verso l'esterno, sui lati di un triangolo rettangolo $ABC$ con angolo retto in $C$.
 
-(a) Dimostra che il semicerchio sull'ipotenusa ha la stessa area dei due altri insieme.
+(a) Dimostra che il semicerchio sull'ipotenusa ha la stessa area degli altri due insieme.
 
-(b) Ora ribalta il semicerchio su $AB$ attraverso il triangolo, in modo che passi per $C$ (il Capitolo 8 dimostra che è così). Le parti dei due semicerchi piccoli che restano fuori da esso sono due regioni a forma di luna, dette lune. Dimostra che le due lune insieme hanno la stessa area del triangolo.
+(b) Ora ribalta il semicerchio su $AB$ attraverso il triangolo, in modo che passi per $C$ (il Capitolo 8 dimostra che è così). Le parti dei due semicerchi piccoli che ne restano fuori sono due regioni a forma di luna, dette lune. Dimostra che le due lune insieme hanno la stessa area del triangolo.
 :::
 
 ::: exercise exr:pyt-even-leg {level=3}
@@ -137,9 +137,9 @@ Disegna dei semicerchi verso l'esterno sui tre lati di un triangolo rettangolo $
 :::
 
 ::: exercise exr:pyt-spider {level=3}
-Una stanza è lunga 6 m, larga 4 m e alta 3 m. Un ragno è seduto in un angolo del pavimento e vuole raggiungere l'angolo opposto del soffitto passando per le pareti, il pavimento e il soffitto. Piana le pareti in un piano, e trova la lunghezza del percorso più breve. Confrontalo con la diagonale dello spazio, che il ragno non può usare.
+Una stanza è lunga 6 m, larga 4 m e alta 3 m. Un ragno sta in un angolo del pavimento e vuole raggiungere l'angolo opposto del soffitto passando per le pareti, il pavimento e il soffitto. Sviluppa le pareti su un piano, e trova la lunghezza del percorso più breve. Confrontalo con la diagonale interna, che il ragno non può usare.
 :::
 
 ::: exercise exr:pyt-all-triples {level=4}
-Sia $(x, y, z)$ una terna primitiva con $y$ pari. Dimostra che esistono numeri interi $m > n \ge 1$, privi di fattore comune e non entrambi dispari, tali che $x = m^2 - n^2$, $y = 2mn$ e $z = m^2 + n^2$.
+Sia $(x, y, z)$ una terna primitiva con $y$ pari. Dimostra che esistono numeri interi $m > n \ge 1$, senza fattori comuni e non tutti e due dispari, tali che $x = m^2 - n^2$, $y = 2mn$ e $z = m^2 + n^2$.
 :::

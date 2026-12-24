@@ -39,7 +39,7 @@ Tre villaggi $A$, $B$ e $C$ si trovano ai vertici di un triangolo con $AB = 10$ 
 La @fig:ctr-circumcentre mostra il circocentro di tre triangoli. In un triangolo acutangolo si trova all'interno, in un triangolo rettangolo si trova sul lato maggiore, e in un triangolo ottusangolo si trova all'esterno.
 
 ::: figure fig:ctr-circumcentre {fig=s16-ctr-circumcentre width=0.98}
-Gli assi dei lati, tratteggiati, si incontrano nel circocentro $O$. (a) Un triangolo acutangolo: $O$ è interno. (b) Un triangolo rettangolo con l'angolo retto in $C$: $O$ è il punto medio di $AB$. (c) Un triangolo ottusangolo con l'angolo ottuso in $C$: $O$ è esterno, dal lato di $AB$ opposto a $C$.
+Gli assi dei lati, tratteggiati, si incontrano nel circocentro $O$. (a) Un triangolo acutangolo: $O$ è interno. (b) Un triangolo rettangolo con l'angolo retto in $C$: $O$ è il punto medio di $AB$. (c) Un triangolo ottusangolo con l'angolo ottuso in $C$: $O$ è esterno, dalla parte di $AB$ opposto a $C$.
 :::
 
 Dimostriamo il caso del triangolo rettangolo con il teorema della corda dei punti medi.

@@ -23,7 +23,7 @@ Questa verifica è l'ultimo test del libro. Ha 15 domande, almeno una per ogni c
 11. I vertici di un triangolo sono $(0, 0)$, $(6, 0)$ e $(0, 8)$. Trova il circocentro, il raggio della circonferenza circoscritta, il baricentro e l'ortocentro. Verifica che i tre punti sono allineati.
 12. Nel trapezio $ABCD$ della @fig:s16-mile-figures (b), $AB$ è parallela a $DC$ e le diagonali si incontrano in $O$. Dimostra che i triangoli $AOD$ e $BOC$ hanno la stessa area.
 13. Ti viene dato un segmento di lunghezza 1 e un segmento di lunghezza $a$. Descrivi una costruzione con riga e compasso di un segmento di lunghezza $\sqrt{a}$ e dimostra che funziona.
-14. Usa le coordinate per dimostrare che il punto medio dell'ipotenusa di un triangolo rettangolo equidista dai tre vertici.
+14. Usa le coordinate per dimostrare che il punto medio dell'ipotenusa di un triangolo rettangolo è equidistante dai tre vertici.
 15. Trova l'errore in questa dimostrazione. «Enunciato: se $AB = DE$, $AC = DF$ e $\angle B = \angle E$, allora $\triangle ABC \cong \triangle DEF$. Dimostrazione: due lati e un angolo di un triangolo sono uguali a due lati e un angolo dell'altro, quindi i triangoli sono congruenti per il criterio LAL.» Poi disegna un controesempio all'enunciato.
 
 ::: figure fig:s16-mile-figures {fig=s16-mile-figures width=0.6}

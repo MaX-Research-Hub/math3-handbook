@@ -6,37 +6,37 @@ translator: agent
 reviewed_by: ""
 ---
 
-Per la @prop:cir-three-points, i tre vertici di ogni triangolo stanno su una circonferenza. Quattro punti non è detto che giacciano su una circonferenza: la circonferenza per tre di essi può non passare per il quarto. Un quadrilatero le cui quattro vertici stanno su una circonferenza ha una proprietà particolare.
+Per la @prop:cir-three-points, i tre vertici di ogni triangolo stanno su una circonferenza. Quattro punti non è detto che stiano su una circonferenza: la circonferenza per tre di loro può non passare per il quarto. Un quadrilatero i cui quattro vertici stanno su una circonferenza ha una proprietà particolare.
 
 ::: definition def:cir-cyclic (Quadrilatero inscrittibile)
-Un **quadrilatero inscrittibile** è un quadrilatero convesso le cui quattro vertici stanno su una circonferenza.
+Un **quadrilatero inscrittibile** è un quadrilatero convesso i cui quattro vertici stanno su una circonferenza.
 :::
 
 ::: theorem thm:cir-cyclic (Angoli opposti di un quadrilatero inscrittibile)
-In un quadrilatero inscrittibile $ABCD$, gli angoli opposti danno $180^\circ$:
+In un quadrilatero inscrittibile $ABCD$, gli angoli opposti hanno somma $180^\circ$:
 $$\angle A + \angle C = 180^\circ \quad \text{e} \quad \angle B + \angle D = 180^\circ.$$
 :::
 
 La @fig:cir-cyclic (a) mostra un quadrilatero inscrittibile con i suoi angoli in $A$ e $C$.
 
 ::: figure fig:cir-cyclic {fig=s16-cir-cyclic width=0.85}
-(a) Un quadrilatero inscrittibile $ABCD$: $\angle A + \angle C = 180^\circ$. (b) La dimostrazione dell'inverso. La circonferenza per $A$, $B$ e $D$ incontra la retta $AC$ di nuovo in $C'$, e $C$ è esterna ad essa. Allora $\angle BC'D > \angle BCD$.
+(a) Un quadrilatero inscrittibile $ABCD$: $\angle A + \angle C = 180^\circ$. (b) La dimostrazione dell'inverso. La circonferenza per $A$, $B$ e $D$ incontra la retta $AC$ di nuovo in $C'$, e $C$ è esterno alla circonferenza. Allora $\angle BC'D > \angle BCD$.
 :::
 
 ::: proof
-Il quadrilatero è convesso, quindi per il @lem:pgm-diagonals i vertici $A$ e $C$ stanno da parti opposte della retta $BD$. Se il centro $O$ sta sulla retta $BD$, allora $BD$ è un diametro, e $\angle A = \angle C = 90^\circ$ per il @cor:cir-semicircle. Altrimenti $O$ sta dal lato di uno dei due vertici; denomina i vertici in modo che sia dal lato di $C$. Per il @thm:cir-inscribed, $\angle C = \angle BCD = \tfrac{1}{2}\angle BOD$ e $\angle A = \angle BAD = 180^\circ - \tfrac{1}{2}\angle BOD$. Quindi $\angle A + \angle C = 180^\circ$. I quattro angoli di un quadrilatero convesso danno $360^\circ$ (@thm:pll-polygon-sum), quindi anche $\angle B + \angle D = 180^\circ$.
+Il quadrilatero è convesso, quindi per il @lem:pgm-diagonals i vertici $A$ e $C$ stanno da parti opposte della retta $BD$. Se il centro $O$ sta sulla retta $BD$, allora $BD$ è un diametro, e $\angle A = \angle C = 90^\circ$ per il @cor:cir-semicircle. Altrimenti $O$ sta dalla parte di uno dei due vertici; scegli i nomi in modo che sia dalla parte di $C$. Per il @thm:cir-inscribed, $\angle C = \angle BCD = \tfrac{1}{2}\angle BOD$ e $\angle A = \angle BAD = 180^\circ - \tfrac{1}{2}\angle BOD$. Quindi $\angle A + \angle C = 180^\circ$. I quattro angoli di un quadrilatero convesso hanno somma $360^\circ$ (@thm:pll-polygon-sum), quindi anche $\angle B + \angle D = 180^\circ$.
 :::
 
-La dimostrazione usa un solo fatto riguardo a $A$ e $C$: sono punti della circonferenza da parti opposte della retta $BD$. Quindi per due punti qualsiasi di tal genere, $\angle BAD + \angle BCD = 180^\circ$. Un'altra forma del teorema: un angolo esterno di un quadrilatero inscrittibile è uguale all'angolo interno nel vertice opposto. Infatti l'angolo esterno in $A$ è $180^\circ - \angle A$, e questo è $\angle C$.
+La dimostrazione usa un solo fatto riguardo a $A$ e $C$: sono punti della circonferenza da parti opposte della retta $BD$. Quindi per due punti qualsiasi di questo tipo, $\angle BAD + \angle BCD = 180^\circ$. Un'altra forma del teorema: un angolo esterno di un quadrilatero inscrittibile è uguale all'angolo interno nel vertice opposto. Infatti l'angolo esterno in $A$ è $180^\circ - \angle A$, e questo è $\angle C$.
 
-L'inverso è un criterio perché quattro punti giacciano su una circonferenza.
+L'inverso è un criterio perché quattro punti stiano su una circonferenza.
 
 ::: theorem thm:cir-cyclic-converse (Un criterio per un quadrilatero inscrittibile)
 Se un quadrilatero convesso $ABCD$ ha $\angle A + \angle C = 180^\circ$, allora è inscrittibile.
 :::
 
 ::: proof
-Sia la circonferenza per $A$, $B$ e $D$ (@prop:cir-three-points) di centro $O$. Mostriamo che $C$ le appartiene. Per il @lem:pgm-diagonals, le diagonali si incontrano in un punto $M$ che è compreso tra $A$ e $C$ e tra $B$ e $D$. Per il @lem:cir-inside, $M$ è interno alla circonferenza. Quindi la retta $AC$ è una secante (@prop:cir-line-distance) e interseca la circonferenza in $A$ e in un secondo punto $C'$, con $M$ compreso tra $A$ e $C'$. I punti $C$ e $C'$ stanno entrambi sulla semiretta da $M$ opposta a $MA$, quindi per il @lem:prf-ray-one-side stanno dal lato della retta $BD$ opposto ad $A$.
+Prendi la circonferenza per $A$, $B$ e $D$ (@prop:cir-three-points), di centro $O$. Mostriamo che $C$ le appartiene. Per il @lem:pgm-diagonals, le diagonali si incontrano in un punto $M$ che è compreso tra $A$ e $C$ e tra $B$ e $D$. Per il @lem:cir-inside, $M$ è interno alla circonferenza. Quindi la retta $AC$ è una secante (@prop:cir-line-distance) e interseca la circonferenza in $A$ e in un secondo punto $C'$, con $M$ compreso tra $A$ e $C'$. I punti $C$ e $C'$ stanno entrambi sulla semiretta da $M$ opposta a $MA$, quindi per il @lem:prf-ray-one-side stanno dalla parte della retta $BD$ opposta ad $A$.
 
 I punti $A$ e $C'$ stanno sulla circonferenza e da parti opposte della retta $BD$, quindi, come nella dimostrazione del @thm:cir-cyclic, $\angle BC'D = 180^\circ - \angle A = \angle BCD$.
 
@@ -70,7 +70,7 @@ Se $AB$ è un diametro, allora $\angle TAB = 90^\circ$, e $\angle ACB = 90^\circ
 
 Altrimenti il triangolo $OAB$ è isoscele; sia $z$ il suo angolo alla base, quindi $\angle OAB = z$ e $\angle AOB = 180^\circ - 2z$.
 
-Supponi che $O$ stia dalla parte di $AB$ dove c'è $C$, come nella @fig:cir-tangent-chord. Le semirette $AB$ e $AO$ stanno dalla stessa parte della tangente, quindi una di esse è interna all'angolo che l'altra forma con $AT$. Se la semiretta $AO$ fosse interna a $\angle TAB$, allora $O$ starebbe dalla parte di $AB$ dove c'è $T$. Quindi la semiretta $AB$ è interna a $\angle TAO$, e $\angle TAB = 90^\circ - z$. Per il @thm:cir-inscribed (a), $\angle ACB = \tfrac{1}{2}(180^\circ - 2z) = 90^\circ - z$.
+Supponi che $O$ stia dalla parte di $AB$ dove c'è $C$, come nella @fig:cir-tangent-chord. Le semirette $AB$ e $AO$ stanno dalla stessa parte della tangente, quindi una delle due è interna all'angolo che l'altra forma con $AT$. Se la semiretta $AO$ fosse interna a $\angle TAB$, allora $O$ starebbe dalla parte di $AB$ dove c'è $T$. Quindi la semiretta $AB$ è interna a $\angle TAO$, e $\angle TAB = 90^\circ - z$. Per il @thm:cir-inscribed (a), $\angle ACB = \tfrac{1}{2}(180^\circ - 2z) = 90^\circ - z$.
 
 Supponi che $O$ stia dalla parte di $AB$ dove c'è $T$. Allora $O$ è interno all'angolo $\angle TAB$: sta dalla parte di $AB$ dove c'è $T$, e dalla parte della tangente dove c'è $B$. Quindi $\angle TAB = 90^\circ + z$. Per il @thm:cir-inscribed (b), $\angle ACB = 180^\circ - \tfrac{1}{2}(180^\circ - 2z) = 90^\circ + z$.
 

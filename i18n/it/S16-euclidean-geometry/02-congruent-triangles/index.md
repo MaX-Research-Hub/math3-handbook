@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Unisci tre aste di legno alle loro estremità con dei perni, in modo che possano ruotare. Spingi e tira la struttura come vuoi: conserva la sua forma. Unisci quattro aste in un quadrato nello stesso modo, e il quadrato si piega subito in un rombo, come nella @fig:cgr-opening. I costruttori lo sanno bene: una gru, un ponte e il tetto di un fienile sono fatti di triangoli, e un cancello di quattro barre ha bisogno di una quinta barra in diagonale.
+Unisci tre aste di legno alle loro estremi con dei perni, in modo che possano ruotare. Spingi e tira la struttura come vuoi: conserva la sua forma. Unisci quattro aste in un quadrato nello stesso modo, e il quadrato si piega subito in un rombo, come nella @fig:cgr-opening. I costruttori lo sanno bene: una gru, un ponte e il tetto di un fienile sono fatti di triangoli, e un cancello di quattro barre ha bisogno di una quinta barra in diagonale.
 
 ::: figure fig:cgr-opening {fig=s16-cgr-opening width=0.83}
 (a) Un triangolo di tre aste mantiene la sua forma. (b) Quattro aste della stessa lunghezza formano un quadrato, e le stesse quattro aste formano anche molti rombi.

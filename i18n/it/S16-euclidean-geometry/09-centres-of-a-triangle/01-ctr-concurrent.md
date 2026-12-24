@@ -23,7 +23,7 @@ Una linea di matita è larga circa 0.3 mm. Tre linee possono mancare un punto di
 Ogni dimostrazione in questo capitolo ha la stessa struttura.
 
 ::: remark rem:ctr-method (Come dimostrare che tre rette sono concorrenti)
-Siano $\ell$, $m$ e $n$ le tre rette. Prima dimostra che $\ell$ e $m$ si incontrano, in un punto $P$. Poi dimostra che $P$ appartiene a $n$. Per il secondo passo, usa una proprietà che caratterizza i punti di $n$. Se $n$ è un asse del segmento, dimostra che $P$ equidista dai due estremi del segmento. Se $n$ è una bisettrice, dimostra che $P$ equidista dai lati dell'angolo. Allora i teoremi del Capitolo 4 pongono $P$ su $n$.
+Siano $\ell$, $m$ e $n$ le tre rette. Prima dimostra che $\ell$ e $m$ si incontrano, in un punto $P$. Poi dimostra che $P$ appartiene a $n$. Per il secondo passo, usa una proprietà che caratterizza i punti di $n$. Se $n$ è un asse del segmento, dimostra che $P$ è equidistante dai due estremi del segmento. Se $n$ è una bisettrice, dimostra che $P$ è equidistante dai lati dell'angolo. Allora i teoremi del Capitolo 4 pongono $P$ su $n$.
 :::
 
 Il primo passo è facile da dimenticare. Due rette in una figura sembrano incontrarsi, ma si incontrano solo se non sono parallele, e in una dimostrazione questo richiede un motivo. Per le rette condotte dai vertici di un triangolo vogliamo anche sapere che si incontrano all'interno del triangolo. I due lemmi seguenti forniscono questo risultato. Usano solo gli assiomi del Capitolo 1, attraverso il teorema di Pasch (@exr:prf-pasch). Puoi accettarli alla prima lettura e tornare alle loro dimostrazioni più tardi.
@@ -39,9 +39,9 @@ Sia $ABC$ un triangolo e sia $D$ un punto interno all'angolo $\angle BAC$. Allor
 ::: proof
 Per l'assioma del righello esiste un punto $E$ sulla retta $AC$ con $A$ compreso tra $C$ ed $E$. La retta $AD$ incontra il lato $CE$ del triangolo $BCE$ in $A$. Non passa per $B$, $C$ né $E$: il punto $D$ non appartiene alle rette $AB$ e $AC$, quindi la retta $AD$ è diversa da entrambe. Per il teorema di Pasch, la retta $AD$ incontra il lato $BC$ oppure il lato $BE$ in un punto $X$.
 
-Supponi che $X$ appartenga al lato $BE$. Allora $X \ne E$, perché la retta $AD$ incontra la retta $AC$ solo in $A$. Per il @lem:prf-ray-one-side, applicato in $E$ sulla retta $AC$, il punto $X$ sta dal lato di $AC$ che contiene $B$. Anche il punto $D$ sta da quel lato, quindi $X$ appartiene alla semiretta $AD$. Il punto $E$ appartiene alla semiretta opposta rispetto ad $AC$, quindi per lo stesso lemma applicato in $A$ sta dal lato opposto rispetto ad $AB$ rispetto a $C$. Per il lemma applicato in $B$, il punto $X$ del segmento $BE$ sta pure da quel lato. Ma la semiretta $AD$ sta dal lato di $AB$ che contiene $C$. Questo è una contraddizione.
+Supponi che $X$ appartenga al lato $BE$. Allora $X \ne E$, perché la retta $AD$ incontra la retta $AC$ solo in $A$. Per il @lem:prf-ray-one-side, applicato in $E$ sulla retta $AC$, il punto $X$ sta dalla parte di $AC$ che contiene $B$. Anche il punto $D$ sta da quel lato, quindi $X$ appartiene alla semiretta $AD$. Il punto $E$ appartiene alla semiretta opposta rispetto ad $AC$, quindi per lo stesso lemma applicato in $A$ sta dal lato opposto rispetto ad $AB$ rispetto a $C$. Per il lemma applicato in $B$, il punto $X$ del segmento $BE$ sta pure da quel lato. Ma la semiretta $AD$ sta dalla parte di $AB$ che contiene $C$. Questo è una contraddizione.
 
-Quindi $X$ appartiene al lato $BC$, e $X \ne B, C$. Per il @lem:prf-ray-one-side applicato in $B$, il punto $X$ sta dal lato di $AB$ che contiene $C$, e lo stesso valgono per i punti della semiretta $AD$. I punti della semiretta opposta stanno dal lato opposto. Quindi $X$ appartiene alla semiretta $AD$.
+Quindi $X$ appartiene al lato $BC$, e $X \ne B, C$. Per il @lem:prf-ray-one-side applicato in $B$, il punto $X$ sta dalla parte di $AB$ che contiene $C$, e lo stesso valgono per i punti della semiretta $AD$. I punti della semiretta opposta stanno dal lato opposto. Quindi $X$ appartiene alla semiretta $AD$.
 :::
 
 La bisettrice dell'angolo $B$ di un triangolo $ABC$ è una semiretta interna all'angolo $\angle ABC$. Per il lemma essa incontra il lato opposto $AC$ in un punto compreso tra $A$ e $C$. Il teorema della bisettrice del Capitolo 6 (@thm:smr-angle-bisector) ha usato questo fatto senza dimostrarlo.
@@ -61,7 +61,7 @@ La retta $CE$ incontra il lato $AB$ del triangolo $ABD$ in $E$. Non passa per $A
 
 Lo stesso ragionamento per il triangolo $ACE$ e la retta $BD$ dà un punto $I'$ compreso tra $C$ ed $E$ sulla retta $BD$. Sia $I$ che $I'$ appartengono alle rette $BD$ e $CE$, che sono rette diverse. Per il @thm:prf-lines-meet-once, $I = I'$.
 
-Per l'ultima affermazione, $D$ sta dal lato di $AB$ che contiene $C$ (@lem:prf-ray-one-side), e il segmento $DI$ non incontra la retta $AB$. Quindi $I$ sta dal lato di $AB$ che contiene $C$. Allo stesso modo, $I$ è compreso tra $C$ ed $E$, quindi sta dal lato di $AC$ che contiene $B$. Per la @def:prf-angle, $I$ è interno all'angolo $\angle BAC$.
+Per l'ultima affermazione, $D$ sta dalla parte di $AB$ che contiene $C$ (@lem:prf-ray-one-side), e il segmento $DI$ non incontra la retta $AB$. Quindi $I$ sta dalla parte di $AB$ che contiene $C$. Allo stesso modo, $I$ è compreso tra $C$ ed $E$, quindi sta dalla parte di $AC$ che contiene $B$. Per la @def:prf-angle, $I$ è interno all'angolo $\angle BAC$.
 :::
 
 ::: check chk:ctr-concurrent

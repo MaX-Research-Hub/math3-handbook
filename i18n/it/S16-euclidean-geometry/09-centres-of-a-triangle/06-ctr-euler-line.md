@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Ora abbiamo quattro centri di un triangolo: il circocentro $O$, l'incentro $I$, il baricentro $G$ e l'ortocentro $H$. Disegna un triangolo con cura e segna $O$, $G$ e $H$. Sembra che giacciano su una retta, con $G$ compreso tra gli altri due (@fig:ctr-euler). Leonhard Euler scoprì questo negli anni 1760 con un lungo calcolo [@euler1767]. Con i triangoli simili la dimostrazione è breve.
+Ora abbiamo quattro centri di un triangolo: il circocentro $O$, l'incentro $I$, il baricentro $G$ e l'ortocentro $H$. Disegna un triangolo con cura e segna $O$, $G$ e $H$. Sembra che stiano su una retta, con $G$ compreso tra gli altri due (@fig:ctr-euler). Leonhard Euler scoprì questo negli anni 1760 con un lungo calcolo [@euler1767]. Con i triangoli simili la dimostrazione è breve.
 
 ::: theorem thm:ctr-euler-line (La retta di Eulero)
 Sia $ABC$ un triangolo non equilatero. Allora il suo circocentro $O$, il baricentro $G$ e l'ortocentro $H$ sono punti distinti di una retta, $G$ è compreso tra $O$ e $H$, e

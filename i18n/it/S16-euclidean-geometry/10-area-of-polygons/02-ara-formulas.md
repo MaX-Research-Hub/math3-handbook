@@ -31,7 +31,7 @@ e $\operatorname{area}(ABCD) = bh$.
 :::
 
 ::: figure fig:ara-parallelogram {fig=s16-ara-parallelogram width=0.9}
-Il parallelogramma $ABCD$ con il triangolo $BC'C$ forma il trapezio $AC'CD$, e likewise il rettangolo $D'C'CD$ con il triangolo congruente $AD'D$. (a) Un parallelogramma che poggia un po' storto. (b) Uno che poggia molto storto: $D'$ è oltre $B$, i due triangoli si sovrappongono, e la dimostrazione non cambia.
+Il parallelogramma $ABCD$ con il triangolo $BC'C$ forma il trapezio $AC'CD$, e allo stesso modo il rettangolo $D'C'CD$ con il triangolo congruente $AD'D$. (a) Un parallelogramma che poggia un po' storto. (b) Uno che poggia molto storto: $D'$ è oltre $B$, i due triangoli si sovrappongono, e la dimostrazione non cambia.
 :::
 
 La dimostrazione è la figura del taglia-e-incolla di S7 scritta con cura. Lì il triangolo $AD'D$ viene ritagliato e spostato all'altro estremo. Quella figura funziona solo quando $D'$ cade tra $A$ e $B$. Qui aggiungiamo un triangolo invece di spostarne uno, e il caso della @fig:ara-parallelogram (b) non richiede lavoro supplementare.

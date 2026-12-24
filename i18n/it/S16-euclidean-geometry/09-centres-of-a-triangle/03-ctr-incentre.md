@@ -25,7 +25,7 @@ Il punto $I$ sta sulla bisettrice di $\angle B$ e $I \ne B$. Per il @thm:iso-ang
 
 Ora guardiamo il vertice $A$. Il punto $I$ è interno all'angolo $\angle BAC$, e $\angle BAC < 90^\circ$. Per l'@exr:iso-feet-on-arms, i piedi $Z$ e $Y$ stanno sulle semirette $AB$ e $AC$ e sono diversi da $A$. Queste sono le condizioni del @thm:iso-angle-bisector (b), e $IY = IZ$, quindi $I$ sta sulla bisettrice di $\angle A$.
 
-Infine, $X$ sta sulla semiretta $BC$ e sulla semiretta $CB$, quindi sta sul segmento $BC$. Allo stesso modo, $Y$ sta sul lato $CA$ e $Z$ sul lato $AB$. Il punto $I$ è compreso tra $B$ e $D$, quindi sta dal lato di $BC$ che contiene $A$ (@lem:prf-ray-one-side), e analogamente per gli altri due lati: $I$ è interno al triangolo.
+Infine, $X$ sta sulla semiretta $BC$ e sulla semiretta $CB$, quindi sta sul segmento $BC$. Allo stesso modo, $Y$ sta sul lato $CA$ e $Z$ sul lato $AB$. Il punto $I$ è compreso tra $B$ e $D$, quindi sta dalla parte di $BC$ che contiene $A$ (@lem:prf-ray-one-side), e analogamente per gli altri due lati: $I$ è interno al triangolo.
 :::
 
 Il passo della denominazione nella dimostrazione è dove usiamo l'osservazione del Capitolo 4 (@rem:iso-feet). Per un angolo ottuso, i piedi di un punto interno possono cadere fuori dai lati. In un triangolo, due dei tre angoli sono acuti, e la dimostrazione applica la parte (b) solo a un angolo acuto.

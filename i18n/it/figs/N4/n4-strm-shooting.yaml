@@ -1,0 +1,2 @@
+alt:
+  n4-strm-shooting: 'Tre curve partono da 0 con pendenza 1 nell''intervallo da 0 a 1. Per lambda = 14 la curva cresce e poi decresce ma resta positiva in t = 1. Per il primo autovalore, circa 20,8, termina esattamente in 0. Per lambda = 28 attraversa 0 prima di t = 1 e termina sotto l''asse.'

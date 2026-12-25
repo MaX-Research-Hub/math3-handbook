@@ -1,0 +1,6 @@
+'(a)~saddle, $-1$': '(a)~sella, $-1$'
+'(b)~node, $+1$': '(b)~nodo, $+1$'
+'(c)~focus, $+1$': '(c)~fuoco, $+1$'
+'(d)~center, $+1$': '(d)~centro, $+1$'
+alt:
+  n4-phpl-index-types: 'Quattro pannelli quadrati, ciascuno con una circonferenza e dodici frecce. Sella: mentre si percorre la circonferenza le frecce compiono un giro nel verso opposto. Nodo, fuoco e centro: le frecce puntano verso l''interno, verso l''interno a spirale oppure lungo la circonferenza, e compiono un giro nello stesso verso.'

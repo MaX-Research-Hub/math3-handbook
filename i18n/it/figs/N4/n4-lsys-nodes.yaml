@@ -1,0 +1,5 @@
+'(a)~two eigenvalues': '(a)~due autovalori'
+'(b)~star node': '(b)~nodo a stella'
+'(c)~degenerate node': '(c)~nodo degenere'
+alt:
+  n4-lsys-nodes: 'Tre pannelli quadrati di orbite che tendono tutte all''origine. A sinistra: curve che arrivano lungo la diagonale per (1, 1), in colore insieme alla retta per (1, −1). Al centro: raggi rettilinei verso l''origine. A destra: curve che girano e arrivano lungo l''asse orizzontale, l''unica retta degli autovettori.'

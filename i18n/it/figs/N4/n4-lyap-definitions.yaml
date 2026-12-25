@@ -1,0 +1,5 @@
+'(a)~stable': '(a)~stabile'
+'(b)~asymptotically stable': '(b)~asintoticamente stabile'
+'(c)~attracting, not stable': '(c)~attrattivo, non stabile'
+alt:
+  n4-lyap-definitions: 'Tre pannelli quadrati, ciascuno con una circonferenza tratteggiata di raggio eps e un disco ombreggiato più piccolo di raggio delta attorno a un equilibrio. A sinistra: un''ellisse che parte dal disco piccolo e resta dentro la circonferenza tratteggiata. Al centro: una spirale che parte dal disco piccolo e va verso il centro. A destra: la circonferenza goniometrica con l''equilibrio nel suo punto più a destra; una curva parte da lì vicino, compie un giro completo attorno alla circonferenza e vi ritorna, e altre curve si avvicinano alla circonferenza da dentro e da fuori.'

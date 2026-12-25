@@ -1,0 +1,4 @@
+'(a)~against $t$': '(a)~in funzione di $t$'
+'(b)~against $\ln t$': '(b)~in funzione di $\ln t$'
+alt:
+  n4-lvar-euler-cauchy: 'Due pannelli. A sinistra: al variare di t da 0 a 1,5, una curva continua e una tratteggiata che oscillano tra meno 1 e 1 sempre più rapidamente all''avvicinarsi di t a 0, con zeri che si alternano. A destra: le stesse due curve in funzione del logaritmo di t, da meno 12 a 0,5, dove sono un''onda coseno e un''onda seno di periodo 2 pi.'

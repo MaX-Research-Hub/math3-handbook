@@ -1,0 +1,5 @@
+'(a)~the damped pendulum': '(a)~il pendolo smorzato'
+'(b)~linearization at $(0, 0)$': '(b)~lineare in $(0, 0)$'
+'(c)~linearization at $(\pi, 0)$': '(c)~lineare in $(\pi, 0)$'
+alt:
+  n4-lzn-opening: 'Tre pannelli. A sinistra una finestra larga del piano di x1 e x2: le curve vanno a spirale verso il punto (0, 0) oppure verso i punti sul bordo vicino a (più o meno 2 pi, 0). Per i punti (−pi, 0) e (pi, 0), disegnati come cerchi vuoti, passano curve in colore: quelle continue arrivano dall''alto a sinistra e dal basso a destra, quelle tratteggiate escono e vanno a spirale verso gli equilibri vicini. Al centro un quadrato piccolo con curve che vanno a spirale verso il suo centro. A destra un quadrato piccolo con due rette in colore per il centro e curve simili a iperboli tra le rette.'

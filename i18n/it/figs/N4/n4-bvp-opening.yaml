@@ -1,0 +1,2 @@
+alt:
+  n4-bvp-opening: 'Curve che partono tutte dall''altezza 4 in t = 0 con pendenze negative diverse e poi si incurvano verso l''alto. Le curve sottili grigie terminano sopra o sotto il punto bersaglio in t = 1, altezza 1. Due curve spesse terminano esattamente sul bersaglio: una scende dolcemente, l''altra scende fino a circa meno 10,7 prima di risalire.'

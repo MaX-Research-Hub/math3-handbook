@@ -30,7 +30,7 @@ Per altri valori di $\mu$ nessuna delle due serie si interrompe. Il rapporto $a_
 
 ## L'equazione di Airy
 
-L'**equazione di Airy** $y'' = t y$ è l'equazione più semplice le cui soluzioni oscillano da una parte di un punto e crescono o decrescono dall'altra. È il modello di ogni equazione $y'' = Q(t) y$ vicino a uno zero semplice di $Q$. La @sec:frob-ordinary ha trovato le sue due serie $y_1$ e $y_2$ nell'@eq:frob-airy-series.
+L'**equazione di Airy** $y'' = t y$ è l'equazione più semplice le cui soluzioni oscillano da una parte di un punto e crescono o decrescono dall'altra. È il modello di ogni equazione $y'' = Q(t) y$ vicino a uno zero semplice di $Q$. La sezione 6.1 ha trovato le sue due serie $y_1$ e $y_2$ nell'@eq:frob-airy-series.
 
 Le soluzioni usate nella pratica sono altre combinazioni. Sia
 $$ c_1 = \frac{3^{-2/3}}{\Gamma(\frac23)} = 0.355028\ldots , \qquad c_2 = \frac{3^{-1/3}}{\Gamma(\frac13)} = 0.258819\ldots , $$

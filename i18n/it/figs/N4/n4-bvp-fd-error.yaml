@@ -1,0 +1,2 @@
+alt:
+  n4-bvp-fd-error: 'Un grafico con scale logaritmiche dell''errore rispetto al passo h, da 1/4 fino a 1/1024. I punti si dispongono su una retta di pendenza 2, appena sotto una linea tratteggiata che mostra la stima pi alla quarta per h al quadrato, diviso 96.'

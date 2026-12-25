@@ -1,0 +1,3 @@
+'$\text{global}$': '$\text{globale}$'
+alt:
+  n4-dep-local-global: 'Una curva esponenziale continua da (0, 1) a (2, 7,4). Più in basso la spezzata del metodo di Eulero unisce cinque punti. Da ogni punto una curva esponenziale tratteggiata arriva fino al tempo 2, così le curve tratteggiate formano un ventaglio. Brevi segmenti colorati nei punti mostrano l''errore di ogni passo, e una graffa al tempo 2 indica l''errore globale, la somma degli scarti del ventaglio.'

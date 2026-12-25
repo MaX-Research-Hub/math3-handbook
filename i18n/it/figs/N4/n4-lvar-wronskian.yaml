@@ -1,0 +1,5 @@
+'(a)~$t = 0$, area $1.000$': '(a)~$t = 0$, area $1.000$'
+'(b)~$t = 1.5$, area $0.755$': '(b)~$t = 1.5$, area $0.755$'
+'(c)~$t = 3$, area $0.325$': '(c)~$t = 3$, area $0.325$'
+alt:
+  n4-lvar-wronskian: 'Tre pannelli nel piano di y e y''. Ognuno mostra due frecce dall''origine e il parallelogramma che generano. In t = 0 le frecce sono i versori e il parallelogramma è il quadrato di lato 1. In t = 1,5 le frecce ruotano in senso orario e il parallelogramma si è fatto più stretto, di area 0,755. In t = 3 hanno ruotato ulteriormente e il parallelogramma è ancora più stretto, di area 0,325.'

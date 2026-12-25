@@ -1,0 +1,6 @@
+'\texttt{cons}': '\texttt{cons}'
+'\texttt{nil}': '\texttt{nil}'
+'\texttt{=\ List.cons\ 1\ (List.cons\ 2}': '\texttt{=\ List.cons\ 1\ (List.cons\ 2}'
+'\texttt{\ \ \ \ (List.cons\ 3\ List.nil))}': '\texttt{\ \ \ \ (List.cons\ 3\ List.nil))}'
+alt:
+  f4-typ-list-tree: 'Un albero che scende verso destra. Il nodo superiore cons ha due figli: la testa 1 e un secondo nodo cons. Quel nodo ha la testa 2 e un terzo nodo cons, che ha la testa 3 e il nodo nil. Accanto all''albero: [1, 2, 3] = 1 :: 2 :: 3 :: [] = List.cons 1 (List.cons 2 (List.cons 3 List.nil)).'

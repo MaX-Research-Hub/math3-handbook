@@ -1,0 +1,7 @@
+'\textbf{set theory}': '\textbf{teoria degli insiemi}'
+'\textbf{type theory}': '\textbf{teoria dei tipi}'
+'$3 \in \mathbb{N}$, a statement': '$3 \in \mathbb{N}$, un enunciato'
+'a number and its type': 'un numero e il suo tipo'
+'a proof and its statement': 'una dimostrazione e il suo enunciato'
+alt:
+  f4-typ-opening: 'Due pannelli. Il pannello sinistro, teoria degli insiemi, mostra un ovale segnato ℕ con dentro i punti 0, 1, 2, 3 e 4, e sotto l''enunciato «3 ∈ ℕ». Il pannello destro, teoria dei tipi, mostra due righe. Nella prima, il termine 3 ha una freccia verso la casella ℕ: un numero e il suo tipo. Nella seconda, il termine h ha una freccia verso la casella 2 + 2 = 4: una dimostrazione e il suo enunciato.'

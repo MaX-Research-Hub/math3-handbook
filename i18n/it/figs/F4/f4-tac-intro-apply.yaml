@@ -1,0 +1,9 @@
+'\texttt{hpq\ :\ p\ $\to$\ q}': '\texttt{hpq\ :\ p\ $\to$\ q}'
+'\texttt{hqr\ :\ q\ $\to$\ r}': '\texttt{hqr\ :\ q\ $\to$\ r}'
+'\texttt{hp\ :\ p}': '\texttt{hp\ :\ p}'
+'\texttt{intro\ hp}': '\texttt{intro\ hp}'
+'p moves into the context': 'p passa nel contesto'
+'\texttt{apply\ hqr}': '\texttt{apply\ hqr}'
+'r matches; q is left': 'r corrisponde; resta q'
+alt:
+  f4-tac-intro-apply: 'Tre riquadri con l''obiettivo in fila. Il primo: hpq : p → q, hqr : q → r, ⊢ p → r. Una freccia con la scritta intro hp porta al secondo: le stesse due ipotesi, hp : p, e ⊢ r; la p della meta è passata nel contesto. Una freccia con la scritta apply hqr porta al terzo: le stesse ipotesi e ⊢ q; la conclusione r di hqr corrisponde alla meta, e la sua premessa q è la nuova meta.'

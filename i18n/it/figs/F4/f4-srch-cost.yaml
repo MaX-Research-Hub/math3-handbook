@@ -1,0 +1,7 @@
+'imported modules (thousands)': 'moduli importati (migliaia)'
+'seconds': 'secondi'
+'\texttt{Mathlib}': '\texttt{Mathlib}'
+'with \texttt{exact?}': 'con \texttt{exact?}'
+'import only': 'solo import'
+alt:
+  f4-srch-cost: 'Un grafico con il numero di moduli importati, da 0 a 12 000, in orizzontale e il tempo in secondi, da 0 a 100, in verticale. I punti vuoti danno il tempo di un file con i soli import: 6 secondi a 1500 moduli, che sale a 25 secondi a 11 100. I punti pieni danno il tempo dello stesso file con un exact? in più: 11 secondi a 1500 moduli, 49 secondi a 3700 e 98 secondi per tutta Mathlib. Il divario tra le due serie cresce con gli import.'

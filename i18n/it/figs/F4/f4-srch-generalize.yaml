@@ -1,0 +1,7 @@
+'\texttt{theorem\ F4.sq\_sub\_self\_add\_one\_pos\ \{$\alpha$\ :\ Type*\}}': '\texttt{theorem\ F4.sq\_sub\_self\_add\_one\_pos\ \{$\alpha$\ :\ Type*\}}'
+'\texttt{[CommRing\ $\alpha$]\ [LinearOrder\ $\alpha$]\ [IsStrictOrderedRing\ $\alpha$]}': '\texttt{[CommRing\ $\alpha$]\ [LinearOrder\ $\alpha$]\ [IsStrictOrderedRing\ $\alpha$]}'
+'at no cost': 'senza costo'
+'the fact we needed': 'il fatto che serviva'
+'no such order': 'senza ordine'
+alt:
+  f4-srch-generalize: 'Una casella in alto contiene il lemma generale: per ogni tipo α con le classi CommRing, LinearOrder e IsStrictOrderedRing si ha 0 < x ^ 2 - x + 1. Tre frecce scendono verso gli interi, i razionali e i reali, ciascuna con il medesimo enunciato per quel tipo. La casella dei reali è in colore: è il fatto di cui la dimostrazione aveva bisogno. A destra, una casella con gli interi modulo 3 è barrata, perché non ha un ordine di questo tipo e lì l''enunciato fallisce per x = 2.'

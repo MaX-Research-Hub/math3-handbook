@@ -1,0 +1,13 @@
+'the tactic script': 'lo script di tattiche'
+'the proof term so far': 'il termine fin qui'
+'\texttt{by}': '\texttt{by}'
+'\texttt{intro\ hp}': '\texttt{intro\ hp}'
+'\texttt{apply\ hqr}': '\texttt{apply\ hqr}'
+'\texttt{apply\ hpq}': '\texttt{apply\ hpq}'
+'\texttt{exact\ hp}': '\texttt{exact\ hp}'
+'\texttt{fun\ hp\ =>\ ?m}': '\texttt{fun\ hp\ =>\ ?m}'
+'\texttt{fun\ hp\ =>\ hqr\ ?m}': '\texttt{fun\ hp\ =>\ hqr\ ?m}'
+'\texttt{fun\ hp\ =>\ hqr\ (hpq\ ?m)}': '\texttt{fun\ hp\ =>\ hqr\ (hpq\ ?m)}'
+'\texttt{fun\ hp\ =>\ hqr\ (hpq\ hp)}': '\texttt{fun\ hp\ =>\ hqr\ (hpq\ hp)}'
+alt:
+  f4-tac-opening: 'Due colonne. A sinistra lo script di tattiche della dimostrazione di p → r a partire da hpq : p → q e hqr : q → r: by, intro hp, apply hqr, apply hpq, exact hp. A destra, il termine della dimostrazione dopo ogni riga: ?m, poi fun hp => ?m, poi fun hp => hqr ?m, poi fun hp => hqr (hpq ?m), e infine fun hp => hqr (hpq hp), senza più buchi. Una freccia unisce ogni riga dello script al termine che la riga produce.'

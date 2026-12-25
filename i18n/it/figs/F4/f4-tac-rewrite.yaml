@@ -1,0 +1,9 @@
+'\texttt{fun\ \_a\ =>\ \_a\ +\ 1\ =\ b\ +\ 1}': '\texttt{fun\ \_a\ =>\ \_a\ +\ 1\ =\ b\ +\ 1}'
+'abstract the a': 'astrai la a'
+'apply to b': 'applica a b'
+'closed by \texttt{rfl}': 'chiuso da \texttt{rfl}'
+'\texttt{congrArg\ (fun\ \_a\ =>\ $\dots$)\ h}': '\texttt{congrArg\ (fun\ \_a\ =>\ $\dots$)\ h}'
+'\texttt{Eq.mpr\ ($\dots$)\ (Eq.refl\ (b\ +\ 1))}': '\texttt{Eq.mpr\ ($\dots$)\ (Eq.refl\ (b\ +\ 1))}'
+'the old goal is proved from the new one': 'il vecchio obiettivo si dimostra dal nuovo'
+alt:
+  f4-tac-rewrite: 'Tre passaggi dall''alto verso il basso a sinistra. L''obiettivo ⊢ a + 1 = b + 1. Una freccia con la scritta «astrai la a» porta al motive fun _a => _a + 1 = b + 1. Una freccia con la scritta «applica a b» porta al nuovo obiettivo ⊢ b + 1 = b + 1, che rfl chiude. A destra, i termini: congrArg del motive e di h dimostra che (a + 1 = b + 1) è uguale a (b + 1 = b + 1), ed Eq.mpr trasforma la dimostrazione Eq.refl (b + 1) del nuovo obiettivo in una dimostrazione del vecchio obiettivo.'

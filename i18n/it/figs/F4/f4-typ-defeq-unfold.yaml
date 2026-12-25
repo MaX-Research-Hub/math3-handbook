@@ -1,0 +1,7 @@
+'\texttt{succ\ (2\ +\ 1)}': '\texttt{succ\ (2\ +\ 1)}'
+'\texttt{m\ +\ succ\ n\ =\ succ\ (m\ +\ n)}': '\texttt{m\ +\ succ\ n\ =\ succ\ (m\ +\ n)}'
+'\texttt{succ\ (succ\ (2\ +\ 0))}': '\texttt{succ\ (succ\ (2\ +\ 0))}'
+'\texttt{succ\ (succ\ 2)}': '\texttt{succ\ (succ\ 2)}'
+'the numeral 4 is succ (succ 2)': 'il numerale 4 è succ (succ 2)'
+alt:
+  f4-typ-defeq-unfold: 'Una colonna di cinque termini uniti da frecce verso il basso. 2 + 2; poi succ (2 + 1), per la regola m + succ n = succ (m + n); poi succ (succ (2 + 0)), per la stessa regola; poi succ (succ 2), per la regola m + 0 = m; poi 4, il numerale per succ (succ 2).'

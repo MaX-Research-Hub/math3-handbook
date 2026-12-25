@@ -1,0 +1,9 @@
+'a region': 'una regione'
+'a predicate': 'un predicato'
+'\texttt{s\ :\ $\mathbb{N}$\ $\to$\ Prop}': '\texttt{s\ :\ $\mathbb{N}$\ $\to$\ Prop}'
+'\texttt{True}': '\texttt{True}'
+'\texttt{False}': '\texttt{False}'
+'a subtype': 'un sottotipo'
+'a number and a proof': 'numero e dimostrazione'
+alt:
+  f4-sfq-opening: 'Tre pannelli. A sinistra, una regione: i numeri da 0 a 7 come punti in una casella con la scritta «il tipo ℕ», con una regione ombreggiata attorno a 0, 2, 4 e 6 con la scritta s. Al centro, un predicato: i numeri da 0 a 7 in una colonna, ciascuno con una freccia verso True o False; i pari vanno verso True. A destra, un sottotipo: quattro coppie, ⟨0, h0⟩ e così via, in una casella con la scritta ↥s, il tipo degli elementi di s.'

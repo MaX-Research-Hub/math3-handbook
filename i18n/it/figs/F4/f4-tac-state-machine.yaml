@@ -1,0 +1,12 @@
+'\texttt{p\ q\ :\ Prop}': '\texttt{p\ q\ :\ Prop}'
+'\texttt{hp\ :\ p}': '\texttt{hp\ :\ p}'
+'\texttt{hq\ :\ q}': '\texttt{hq\ :\ q}'
+'\texttt{case\ left}': '\texttt{case\ left}'
+'\texttt{case\ right}': '\texttt{case\ right}'
+'same hypotheses in each': 'stesse ipotesi in ciascuno'
+'\texttt{no\ goals}': '\texttt{no\ goals}'
+'\texttt{constructor}': '\texttt{constructor}'
+'\texttt{exact\ hp}': '\texttt{exact\ hp}'
+'\texttt{exact\ hq}': '\texttt{exact\ hq}'
+alt:
+  f4-tac-state-machine: 'Quattro stati da sinistra a destra, uniti da frecce segnate con le tattiche. Il primo stato ha le ipotesi p q : Prop, hp : p, hq : q e la meta ⊢ p ∧ q. La freccia constructor porta a uno stato con due obiettivi, case left ⊢ p e case right ⊢ q, ciascuno con le stesse ipotesi. La freccia exact hp porta a uno stato con il singolo obiettivo ⊢ q, e la freccia exact hq porta allo stato «no goals».'

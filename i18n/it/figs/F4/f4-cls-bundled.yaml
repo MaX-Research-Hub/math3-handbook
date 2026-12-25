@@ -1,0 +1,9 @@
+'unbundled': 'non incapsulata'
+'\texttt{hf\ :\ IsLinearMap\ $\mathbb{R}$\ f}': '\texttt{hf\ :\ IsLinearMap\ $\mathbb{R}$\ f}'
+'about f': 'su f'
+'bundled': 'incapsulata'
+'\texttt{toFun}': '\texttt{toFun}'
+'\texttt{map\_add''}': '\texttt{map\_add''}'
+'\texttt{map\_smul''}': '\texttt{map\_smul''}'
+alt:
+  f4-cls-bundled: 'A sinistra, forma non incapsulata: due caselle separate, f : V → W e hf : IsLinearMap ℝ f, collegate da una linea tratteggiata. A destra, forma incapsulata: una sola casella per f : V →ₗ[ℝ] W con tre campi, toFun : V → W, map_add'' e map_smul'', gli ultimi due con le regole per le somme e i multipli scalari. Una freccia uscente dalla casella incapsulata, segnata ⇑f, porta a una funzione V → W.'

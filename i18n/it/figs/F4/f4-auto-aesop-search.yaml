@@ -1,0 +1,11 @@
+'goal': 'obiettivo'
+'goal after a safe rule': 'dopo una regola sicura'
+'goal, $p = 0.5$': 'obiettivo, $p = 0{,}5$'
+'goal, $p = 0.25$': 'obiettivo, $p = 0{,}25$'
+'safe rule': 'regola sicura'
+'unsafe, 50\%': 'non sicura, 50\%'
+'unsafe, 25\%': 'non sicura, 25\%'
+'no rule proves it: fails': 'nessuna regola lo dimostra: fallisce'
+'proved': 'dimostrato'
+alt:
+  f4-auto-aesop-search: 'Un albero di obiettivi disegnato dall''alto verso il basso. L''obiettivo alla radice porta, tramite una regola sicura, a un obiettivo indicato come passo 1. Da questo partono due regole non sicure: una con probabilità 0,5 porta a un obiettivo a sinistra, indicato come passo 2, e una con probabilità 0,25 porta a un obiettivo a destra, indicato come passo 3. L''obiettivo a sinistra è barrato: nessuna regola lo dimostra. L''obiettivo a destra è chiuso da una regola sicura e il percorso che lo collega alla radice è in colore.'

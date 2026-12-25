@@ -1,0 +1,5 @@
+'\texttt{calc}': '\texttt{calc}'
+'\texttt{:=\ by\ ring}': '\texttt{:=\ by\ ring}'
+'\texttt{:=\ by\ gcongr;\ positivity}': '\texttt{:=\ by\ gcongr;\ positivity}'
+alt:
+  f4-tac-calc-chain: 'Una catena di calcoli disposta su quattro righe lungo la pagina: 2 * a * b, poi = 2 * a * b + 0 per ring, poi ≤ 2 * a * b + (a - b) ^ 2 per gcongr; positivity, poi = a ^ 2 + b ^ 2 per ring. Una graffa a destra unisce i tre passaggi, e il risultato 2 * a * b ≤ a ^ 2 + b ^ 2 è in colore: un solo passaggio ≤ tra uguaglianze rende ≤ tutta la catena.'

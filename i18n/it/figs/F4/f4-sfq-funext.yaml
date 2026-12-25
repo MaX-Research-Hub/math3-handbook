@@ -1,0 +1,8 @@
+'\texttt{fun\ x\ =>\ 0\ +\ x}': '\texttt{fun\ x\ =>\ 0\ +\ x}'
+'\texttt{fun\ x\ =>\ x}': '\texttt{fun\ x\ =>\ x}'
+'not equal by rfl': 'non uguali per rfl'
+'value': 'valore'
+'\texttt{funext}': '\texttt{funext}'
+'one function': 'una funzione'
+alt:
+  f4-sfq-funext: 'Due caselle di codice a sinistra: fun x → 0 + x e fun x → x, con una nota: non uguali per rfl. Ognuna ha una freccia verso la stessa tabella di valori, x da 0 a 4 e il valore uguale a x. Dalla tabella, una freccia con la scritta funext punta a una sola casella: una funzione.'

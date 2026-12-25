@@ -1,0 +1,10 @@
+'\textbf{Grundlagen}, Automath': '\textbf{Grundlagen}, Automath'
+'\textbf{four colour theorem}, Coq': '\textbf{teorema dei quattro colori}, Coq'
+'\textbf{odd order theorem}, Coq': '\textbf{teorema dell''ordine dispari}, Coq'
+'\textbf{Kepler conjecture}, HOL Light, Isabelle': '\textbf{congettura di Keplero}, HOL Light, Isabelle'
+'\textbf{Liquid Tensor Experiment}, Lean 3': '\textbf{Liquid Tensor Experiment}, Lean 3'
+'\textbf{PFR conjecture}, Lean 4': '\textbf{congettura PFR}, Lean 4'
+'\textbf{FLT project}, Lean 4': '\textbf{progetto FLT}, Lean 4'
+'\textbf{FLT by an AI model}, Lean 4': '\textbf{FLT con un modello di IA}, Lean 4'
+alt:
+  f4-blue-timeline: 'Un asse del tempo dal 1965 al 2028 con otto righe. Grundlagen in Automath, un punto nel 1977. Teorema dei quattro colori in Coq, un punto nel 2005. Congettura di Keplero in HOL Light e Isabelle, una barra dal 2003 al 2014. Teorema dell''ordine dispari in Coq, una barra dal 2006 al 2012. Liquid Tensor Experiment in Lean 3, una barra breve dal 2020 al 2022. Congettura PFR in Lean 4, un punto alla fine del 2023. Progetto FLT in Lean 4, una barra dal 2024 con un''estremità aperta. FLT con un modello di intelligenza artificiale in Lean 4, un punto nel 2026.'

@@ -1,0 +1,5 @@
+'a repeat: no Finset': 'una ripetizione: niente Finset'
+'one Finset: the same elements,': 'un solo Finset: stessi elementi,'
+'no repeats, the order forgotten': 'senza ripetizioni, senza ordine'
+alt:
+  f4-sfq-finset: 'In alto: tre liste, 3 1 4, 1 4 3 e 4 3 1, con frecce verso un unico riquadro, il Finset di 3, 1 e 4, con la scritta «stessi elementi, senza ripetizioni». Una quarta lista, 3 1 3, è barrata: contiene una ripetizione. In basso: la somma come una catena di riquadri 0, 3, 4, 8, con frecce segnate «più 3», «più 1», «più 4».'

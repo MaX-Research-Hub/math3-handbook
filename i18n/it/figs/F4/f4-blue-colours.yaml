@@ -1,0 +1,13 @@
+'\textbf{waits}': '\textbf{in attesa}'
+'a node that it uses': 'un nodo che usa'
+'is not proved': 'non è dimostrato'
+'\textbf{ready}': '\textbf{pronto}'
+'all nodes that it uses': 'tutti i nodi che usa'
+'are proved': 'sono dimostrati'
+'\textbf{stated}': '\textbf{enunciato}'
+'statement in Lean,': 'enunciato in Lean,'
+'not ready': 'non pronto'
+'\textbf{proved}': '\textbf{dimostrato}'
+'proof in Lean': 'dimostrazione in Lean'
+alt:
+  f4-blue-colours: 'Quattro caselle in fila. Ciascuna contiene un piccolo nodo sopra due nodi che usa. In attesa: un nodo grigio sopra un nodo verde acqua e un nodo grigio. Pronto: un nodo blu sopra due nodi verde acqua. Enunciato: un nodo con il contorno verde acqua sopra un nodo verde acqua e un nodo con il solo contorno. Dimostrato: un nodo verde acqua sopra due nodi verde acqua.'

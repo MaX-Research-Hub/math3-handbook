@@ -1,0 +1,9 @@
+'Lean and Mathlib': 'Lean e Mathlib'
+'\texttt{Math3Core}: the attribute \texttt{book}': '\texttt{Math3Core}: l''attributo \texttt{book}'
+'school volumes': 'volumi scolastici'
+'no library yet': 'ancora senza libreria'
+'\texttt{Exercises}': '\texttt{Exercises}'
+'\texttt{Solutions}': '\texttt{Solutions}'
+'imports the volumes': 'importa i volumi'
+alt:
+  f4-m3l-libraries: 'Un grafico di caselle. In basso una casella larga, Lean e Mathlib, sopra una casella larga, Math3Core. Sopra questa, i volumi del primo anno F1 e A1, poi N1 e D1, che richiedono F1, quindi P1, A2 e N2. Le frecce indicano i prerequisiti: da A2 ad A1 e N1, da N2 a N1 e A1, da P1 a N1 e D1. Una casella tratteggiata, F4, richiede F1 e A1. A destra, i volumi scolastici S1, S11 e S23 stanno per conto loro. In alto, una casella Exercises porta ai volumi e una casella Solutions porta a Exercises.'

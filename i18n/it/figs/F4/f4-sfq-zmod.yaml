@@ -1,0 +1,2 @@
+alt:
+  f4-sfq-zmod: 'Una spirale di punti segnati da −5 a 9 attorno a un centro, con un giro ogni cinque numeri. Cinque raggi a partire dal centro, segnati con le classi di 0, 1, 2, 3 e 4 modulo 5, passano per i punti con quel resto. Il raggio della classe di 2, con −3, 2 e 7, è in colore.'

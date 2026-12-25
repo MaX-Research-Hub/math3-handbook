@@ -1,0 +1,8 @@
+'source': 'sorgente'
+'8\,712 \texttt{.lean} files, 2.4 million lines, 118 MB': '8712 file \texttt{.lean}, 2{,}4 milioni di righe, 118 MB'
+'compiled': 'compilato'
+'8\,712 \texttt{.olean} files, 5.9 GB': '8712 file \texttt{.olean}, 5{,}9 GB'
+'\texttt{lake build}: compile each file on your computer': '\texttt{lake build}: compila ogni file sul tuo computer'
+'\texttt{lake exe cache get}: download the compiled files': '\texttt{lake exe cache get}: scarica i file compilati'
+alt:
+  f4-ide-cache: 'Due barre orizzontali disegnate in scala. La barra corta è la sorgente di Mathlib: 8712 file Lean, 2,4 milioni di righe, 118 MB. La barra lunga è Mathlib compilata: 8712 file .olean, 5,9 GB, circa 50 volte più grande. Una freccia va dalla barra corta alla barra lunga. Sotto, due righe: lake build compila ogni file sul tuo computer; lake exe cache get scarica i file compilati.'

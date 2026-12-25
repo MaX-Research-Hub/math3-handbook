@@ -1,0 +1,3 @@
+'$\text{no sign}$': '$\text{senza segno}$'
+alt:
+  f4-auto-positivity-tree: 'Un albero disegnato dall''alto. La radice è un più, con il segno maggiore di 0. I suoi figli sono un più, maggiore di 0, e la costante 1, maggiore di 0. Quel più ha come figli un più, maggiore o uguale a 0, ed e alla y, maggiore di 0. Quest''ultimo più ha come figli x al quadrato, maggiore o uguale a 0, e il valore assoluto di x, maggiore o uguale a 0. Per le foglie x, x e y non c''è segno.'

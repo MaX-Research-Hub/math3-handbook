@@ -1,0 +1,6 @@
+'\texttt{Quotient\ s}': '\texttt{Quotient\ s}'
+'\texttt{Quotient.mk\ s}': '\texttt{Quotient.mk\ s}'
+'\texttt{lift\ f\ h}': '\texttt{lift\ f\ h}'
+'\texttt{Quotient.lift\ f\ h\ (Quotient.mk\ s\ a)\ =\ f\ a}': '\texttt{Quotient.lift\ f\ h\ (Quotient.mk\ s\ a)\ =\ f\ a}'
+alt:
+  f4-sfq-quotient-lift: 'A sinistra: una casella α con tre macchie ombreggiate, le classi, che contengono rispettivamente tre, due e tre punti. Alcune frecce segnate Quotient.mk collegano le macchie a tre punti in una casella con la scritta Quotient s in alto a destra. Alcune frecce segnate f collegano le macchie verso il basso a tre valori u, v, w in una casella β in basso a destra. Una freccia tratteggiata in colore con la scritta Quotient.lift f h va da ogni classe al suo valore. In basso: l''equazione lift f h di mk a è uguale a f a, e h: se a è in relazione con b, allora f a è uguale a f b.'

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.63pt" height="139.91pt" viewBox="0 0 375.63 139.91">
 <!-- figure s22-dst-unequal from figs/S22/s22-dst-unequal.py, function unequal; fig:dst-unequal -->
-<metadata id="m3-figure">{"name": "s22-dst-unequal", "source": "figs/S22/s22-dst-unequal.py", "function": "unequal", "labels": ["fig:dst-unequal"], "sha256": "6d06e4822dba0345bc6f49b5e510a51f783a0641603e6af1a86bf526506bb411", "alt": "Two histograms of 116 ozone readings with the classes 0 to 20, 20 to 40, 40 to 60, 60 to 100 and 100 to 170. Left, the heights are the counts 33, 37, 15, 24 and 7, so the wide classes on the right look large. Right, the heights are densities in percent per ppb, 1.42, 1.59, 0.65, 0.52 and 0.09, and the part from 30 to 50 is shaded."}</metadata>
+<metadata id="m3-figure">{"name": "s22-dst-unequal", "source": "figs/S22/s22-dst-unequal.py", "function": "unequal", "labels": ["fig:dst-unequal"], "sha256": "6d06e4822dba0345bc6f49b5e510a51f783a0641603e6af1a86bf526506bb411", "alt": "Due istogrammi di 116 letture di ozono con le classi 0-20, 20-40, 40-60, 60-100 e 100-170. A sinistra, le altezze sono le frequenze 33, 37, 15, 24 e 7, per cui le classi più ampie a destra sembrano grandi. A destra, le altezze sono densità in percentuale per ppb: 1,42, 1,59, 0,65, 0,52 e 0,09, e la parte da 30 a 50 è a tratteggio."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

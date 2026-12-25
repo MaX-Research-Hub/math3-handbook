@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.97pt" height="149.43pt" viewBox="0 0 376.97 149.43">
 <!-- figure s22-dst-opening from figs/S22/s22-dst-opening.py, function opening; fig:dst-opening -->
-<metadata id="m3-figure">{"name": "s22-dst-opening", "source": "figs/S22/s22-dst-opening.py", "function": "opening", "labels": ["fig:dst-opening"], "sha256": "4d39d331828e176403961d5e36276f795968121fb8a2123f9323d6a71c4dfe4a", "alt": "A histogram of 299 waiting times of a geyser, from 40 to 110 minutes. It has two peaks: a lower one at 50 to 55 minutes and a higher one at 75 to 80 minutes, with a dip near 60 to 70 minutes. A dashed line marks the mean, 72.3 minutes."}</metadata>
+<metadata id="m3-figure">{"name": "s22-dst-opening", "source": "figs/S22/s22-dst-opening.py", "function": "opening", "labels": ["fig:dst-opening"], "sha256": "4d39d331828e176403961d5e36276f795968121fb8a2123f9323d6a71c4dfe4a", "alt": "Istogramma di 299 tempi di attesa di un geyser, da 40 a 110 minuti. Presenta due picchi: uno più basso tra 50 e 55 minuti e uno più alto tra 75 e 80 minuti, con un avvallamento vicino a 60-70 minuti. Una linea tratteggiata indica la media, 72,3 minuti."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

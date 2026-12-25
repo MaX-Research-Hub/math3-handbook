@@ -1,2 +1,4 @@
 (a)~one-sided, p = 0.014: (a)~unilaterale, p = 0,014
 (b)~two-sided, p = 0.028: (b)~bilaterale, p = 0,028
+alt:
+  s22-tst-tails: 'Due copie della curva normale standard da -3,5 a 3,5. A sinistra, unilaterale: l''area a destra di z = 2,2 è colorata, con la scritta 0,014. A destra, bilaterale: le aree a sinistra di -2,2 e a destra di 2,2 sono colorate, ciascuna etichettata 0,014, con il totale 0,028.'

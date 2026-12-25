@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.48pt" height="102.01pt" viewBox="0 0 378.48 102.01">
 <!-- figure s22-sty-samples from figs/S22/s22-sty-samples.py, function samples; fig:sty-samples -->
-<metadata id="m3-figure">{"name": "s22-sty-samples", "source": "figs/S22/s22-sty-samples.py", "function": "samples", "labels": ["fig:sty-samples"], "sha256": "36db27bcede03d5c9100b1695133af5c81499b1600328af6e4d0a13961872eb7", "alt": "Two copies of a population of 60 dots in three strata of 1, 2 and 3 rows of 10. In the left copy 12 dots chosen by a simple random sample are filled; the strata get 4, 3 and 5 of them. In the right copy a stratified sample fills 2 dots of the first stratum, 4 of the second and 6 of the third."}</metadata>
+<metadata id="m3-figure">{"name": "s22-sty-samples", "source": "figs/S22/s22-sty-samples.py", "function": "samples", "labels": ["fig:sty-samples"], "sha256": "36db27bcede03d5c9100b1695133af5c81499b1600328af6e4d0a13961872eb7", "alt": "Due copie di una popolazione di 60 punti in tre strati di 1, 2 e 3 righe di 10. Nella copia di sinistra 12 punti scelti con un campione casuale semplice sono pieni; gli strati ne ricevono rispettivamente 4, 3 e 5. Nella copia di destra un campione stratificato riempie 2 punti del primo strato, 4 del secondo e 6 del terzo."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

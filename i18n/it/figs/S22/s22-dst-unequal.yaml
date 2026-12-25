@@ -2,3 +2,5 @@ count: conteggio
 (a)~counts as heights: '(a)~altezze: conteggi'
 \% per ppb: \% per ppb
 (b)~density scale: (b)~scala di densità
+alt:
+  s22-dst-unequal: 'Due istogrammi di 116 letture di ozono con le classi 0-20, 20-40, 40-60, 60-100 e 100-170. A sinistra, le altezze sono le frequenze 33, 37, 15, 24 e 7, per cui le classi più ampie a destra sembrano grandi. A destra, le altezze sono densità in percentuale per ppb: 1,42, 1,59, 0,65, 0,52 e 0,09, e la parte da 30 a 50 è a tratteggio.'

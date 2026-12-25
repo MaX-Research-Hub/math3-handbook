@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.71pt" height="133.5pt" viewBox="0 0 378.71 133.5">
 <!-- figure s22-nor-shapes from figs/S22/s22-nor-shapes.py, function shapes; fig:nor-shapes -->
-<metadata id="m3-figure">{"name": "s22-nor-shapes", "source": "figs/S22/s22-nor-shapes.py", "function": "shapes", "labels": ["fig:nor-shapes"], "sha256": "c65fd5c296ac3dae0859b448fbc5d548d635903a9ab3d65bb9dbeefcd2abfcb8", "alt": "Two histograms on a density scale, each with a normal curve. (a) Heights from 155 to 190 cm: the bars rise to a peak near 170 and fall again, and the curve follows them. (b) Waiting times from 0 to 35 minutes: the tallest bar is from 5 to 10 minutes and a long tail runs to the right; the curve is too low at the peak and runs below 0 on the left."}</metadata>
+<metadata id="m3-figure">{"name": "s22-nor-shapes", "source": "figs/S22/s22-nor-shapes.py", "function": "shapes", "labels": ["fig:nor-shapes"], "sha256": "c65fd5c296ac3dae0859b448fbc5d548d635903a9ab3d65bb9dbeefcd2abfcb8", "alt": "Due istogrammi su scala di densità, ciascuno con una curva normale. (a) Altezze da 155 a 190 cm: le barre salgono fino a un picco intorno a 170 e poi ricadono, e la curva le segue. (b) Tempi di attesa da 0 a 35 minuti: la barra più alta va da 5 a 10 minuti e una lunga coda si estende verso destra; la curva è troppo bassa nel picco e scende sotto 0 a sinistra."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,2 +1,4 @@
 (a)~lines through $(3, 60)$: (a)~rette per $(3, 60)$
 (b)~the sum of squares against the slope: (b)~la somma dei quadrati e la pendenza
+alt:
+  s22-lsl-slope: '(a) Cinque punti con tre rette passanti per il punto (3, 60): una poco ripida di pendenza 2, una intermedia di pendenza 4,5 che segue i punti, e una molto ripida di pendenza 7. (b) Una parabola della somma dei quadrati in funzione della pendenza, con minimo in b = 4,5 e valore 47,5.'

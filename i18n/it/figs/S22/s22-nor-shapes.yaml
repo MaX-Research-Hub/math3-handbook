@@ -1,2 +1,4 @@
 (a)~heights, cm: (a)~altezze, cm
 (b)~waiting times, minutes: (b)~tempi di attesa, minuti
+alt:
+  s22-nor-shapes: 'Due istogrammi su scala di densità, ciascuno con una curva normale. (a) Altezze da 155 a 190 cm: le barre salgono fino a un picco intorno a 170 e poi ricadono, e la curva le segue. (b) Tempi di attesa da 0 a 35 minuti: la barra più alta va da 5 a 10 minuti e una lunga coda si estende verso destra; la curva è troppo bassa nel picco e scende sotto 0 a sinistra.'

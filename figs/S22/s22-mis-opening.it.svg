@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="381.07pt" height="162.8pt" viewBox="0 0 381.07 162.8">
 <!-- figure s22-mis-opening from figs/S22/s22-mis-opening.py, function opening; fig:mis-opening -->
-<metadata id="m3-figure">{"name": "s22-mis-opening", "source": "figs/S22/s22-mis-opening.py", "function": "opening", "labels": ["fig:mis-opening"], "sha256": "456a1f9f95a2bc3242145eafc70e8aaf1748d090cea2304c11ab70b069acff99", "alt": "Admission rates for six departments A to F. In A, men 62 percent and women 82 percent; in B, 63 and 68; in C, 37 and 34; in D, 33 and 35; in E, 28 and 24; in F, 6 and 7. Dashed lines mark the rates over all six departments: 44.5 percent for men and 30.4 percent for women."}</metadata>
+<metadata id="m3-figure">{"name": "s22-mis-opening", "source": "figs/S22/s22-mis-opening.py", "function": "opening", "labels": ["fig:mis-opening"], "sha256": "456a1f9f95a2bc3242145eafc70e8aaf1748d090cea2304c11ab70b069acff99", "alt": "Tassi di ammissione in sei dipartimenti, da A a F. In A, il 62 per cento per gli uomini e l'82 per cento per le donne; in B, 63 e 68; in C, 37 e 34; in D, 33 e 35; in E, 28 e 24; in F, 6 e 7. Le linee tratteggiate indicano i tassi complessivi dei sei dipartimenti: il 44,5 per cento per gli uomini e il 30,4 per cento per le donne."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

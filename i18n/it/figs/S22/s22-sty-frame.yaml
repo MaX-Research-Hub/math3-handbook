@@ -3,3 +3,5 @@ frame: lista
 covered: coperti
 missed: esclusi
 not in: fuori
+alt:
+  s22-sty-frame: Due dischi sovrapposti. Il disco di sinistra è la popolazione e il disco di destra è la lista di campionamento. La loro intersezione è colorata e porta la scritta «coperta»; il resto del disco di sinistra è la parte che manca nella lista, e il resto del disco di destra è la parte che non sta nella popolazione.

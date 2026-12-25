@@ -1,1 +1,3 @@
 fences: soglie
+alt:
+  s22-zsc-quartiles: 'Una curva normale è tagliata da linee verticali in mu meno 0,674 sigma, mu e mu più 0,674 sigma in quattro regioni, ciascuna con area 0,25. Sotto l''asse c''è un diagramma a scatola: la scatola si estende tra i due quartili con una linea in mu, e due segmenti a tratteggio indicano le recinzioni in mu meno e più 2,698 sigma.'

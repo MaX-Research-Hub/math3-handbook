@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.27pt" height="108.29pt" viewBox="0 0 368.27 108.29">
 <!-- figure s22-mis-pvalue from figs/S22/s22-mis-pvalue.py, function pvalue; fig:mis-pvalue -->
-<metadata id="m3-figure">{"name": "s22-mis-pvalue", "source": "figs/S22/s22-mis-pvalue.py", "function": "pvalue", "labels": ["fig:mis-pvalue"], "sha256": "e633cb0aec36fa37eef7d3f7bcddc7312ec88156435251d5d2e4ed8957de18e1", "alt": "A grid of 1000 small squares in 20 rows of 50. The first 100 squares stand for real effects: 80 dark squares are significant and 20 are outlined. The next 45 grey squares are true null hypotheses that gave a significant result. The remaining 855 squares are pale."}</metadata>
+<metadata id="m3-figure">{"name": "s22-mis-pvalue", "source": "figs/S22/s22-mis-pvalue.py", "function": "pvalue", "labels": ["fig:mis-pvalue"], "sha256": "e633cb0aec36fa37eef7d3f7bcddc7312ec88156435251d5d2e4ed8957de18e1", "alt": "Una griglia di 1000 quadratini piccoli disposti in 20 righe di 50. I primi 100 quadratini rappresentano effetti reali: 80 quadratini scuri sono significativi e 20 hanno solo il contorno. I 45 quadratini grigi successivi sono ipotesi nulle vere che hanno dato un risultato significativo. I restanti 855 quadratini sono chiari."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

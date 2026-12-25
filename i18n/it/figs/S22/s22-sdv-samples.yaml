@@ -1,2 +1,4 @@
 mean 1/3: media 1/3
 mean 2/3: media 2/3
+alt:
+  s22-sdv-samples: 'Due diagrammi a punti da 0 a 2. La riga superiore mostra i 9 valori di v, la media dei quadrati degli scarti con divisore 2: tre a 0, quattro a 0,25, due a 1, con media 1/3. La riga inferiore mostra i 9 valori di s al quadrato: tre a 0, quattro a 0,5, due a 2, con media 2/3. Una linea verticale tratteggiata a 2/3 indica la varianza della popolazione.'

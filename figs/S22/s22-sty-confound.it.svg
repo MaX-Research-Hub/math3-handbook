@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.3pt" height="130.61pt" viewBox="0 0 378.3 130.61">
 <!-- figure s22-sty-confound from figs/S22/s22-sty-confound.py, function confound; fig:sty-confound -->
-<metadata id="m3-figure">{"name": "s22-sty-confound", "source": "figs/S22/s22-sty-confound.py", "function": "confound", "labels": ["fig:sty-confound"], "sha256": "780a2e0429918a01c498a86de2a98c50339fc45d86ea99abd3d0ee92ea41d2ae", "alt": "Two panels with bars on a scale from 0 to 12 percent. Left, the coffee drinkers: a bar of width 0.6 and height 12 for the smokers and a bar of width 0.4 and height 4 for the others; a dashed line at 8.8 percent. Right, the others: a bar of width 0.2 and height 12 for the smokers and a bar of width 0.8 and height 4; a dashed line at 5.6 percent."}</metadata>
+<metadata id="m3-figure">{"name": "s22-sty-confound", "source": "figs/S22/s22-sty-confound.py", "function": "confound", "labels": ["fig:sty-confound"], "sha256": "780a2e0429918a01c498a86de2a98c50339fc45d86ea99abd3d0ee92ea41d2ae", "alt": "Due pannelli con barre su una scala da 0 a 12 per cento. A sinistra, chi beve caffè: una barra di larghezza 0,6 e altezza 12 per i fumatori e una barra di larghezza 0,4 e altezza 4 per gli altri; una linea tratteggiata a 8,8 per cento. A destra, gli altri: una barra di larghezza 0,2 e altezza 12 per i fumatori e una barra di larghezza 0,8 e altezza 4; una linea tratteggiata a 5,6 per cento."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

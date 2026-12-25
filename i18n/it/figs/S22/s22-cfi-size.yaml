@@ -1,0 +1,2 @@
+alt:
+  s22-cfi-size: Una curva decrescente che dà la dimensione del campione necessaria in funzione del margine d'errore, da 1% a 10%. Scende rapidamente da 9604 a 1% a 1068 a 3% e 385 a 5%, poi si appiattisce vicino a 100 a 10%.

@@ -1,0 +1,2 @@
+alt:
+  s22-sdi-sqrt: 'Una curva decrescente che rappresenta l''errore standard al variare della dimensione del campione, da 25 a 2000. Punti segnati: 0,05 per n = 100, 0,025 per n = 400 e 0,0125 per n = 1600. Quando il campione diventa quattro volte più grande, l''errore si dimezza.'

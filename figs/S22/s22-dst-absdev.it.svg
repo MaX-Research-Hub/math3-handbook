@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.63pt" height="163.97pt" viewBox="0 0 299.63 163.97">
 <!-- figure s22-dst-absdev from figs/S22/s22-dst-absdev.py, function absdev; fig:dst-absdev -->
-<metadata id="m3-figure">{"name": "s22-dst-absdev", "source": "figs/S22/s22-dst-absdev.py", "function": "absdev", "labels": ["fig:dst-absdev"], "sha256": "6801b310e1529455c6cff89ef4992b8c92d59b92a9f96847e7361fcf3ce479a4", "alt": "The graph of the sum of distances S of c for the list 1, 2, 4, 7, 11, for c from 0 to 12. It falls in straight pieces to its lowest point 15 at c = 4, the median, and rises again. At the mean 5 its value is 16."}</metadata>
+<metadata id="m3-figure">{"name": "s22-dst-absdev", "source": "figs/S22/s22-dst-absdev.py", "function": "absdev", "labels": ["fig:dst-absdev"], "sha256": "6801b310e1529455c6cff89ef4992b8c92d59b92a9f96847e7361fcf3ce479a4", "alt": "Il grafico della somma delle distanze S di c per la lista 1, 2, 4, 7, 11, con c da 0 a 12. Scende a tratti rettilinei fino al suo punto più basso, 15, in c = 4, la mediana, e poi risale. Alla media 5 il suo valore è 16."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

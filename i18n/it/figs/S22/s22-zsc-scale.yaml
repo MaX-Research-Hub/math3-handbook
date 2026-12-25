@@ -1,2 +1,4 @@
 points: punti
 z-score: punteggio z
+alt:
+  s22-zsc-scale: Un diagramma a punti con otto punteggi su una scala da 40 a 80. Sotto, una seconda scala mostra i punteggi z da meno 2 a 2, così che 40 sta sotto meno 2, 50 sotto meno 1, 60 sotto 0, 70 sotto 1 e 80 sotto 2.

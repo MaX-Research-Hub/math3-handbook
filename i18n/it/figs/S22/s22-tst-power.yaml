@@ -1,2 +1,4 @@
 power 0.64: potenza 0,64
 0.05 for p = 0.5: 0,05 per p = 0,5
+alt:
+  s22-tst-power: 'Due curve normali della proporzione campionaria su una scala da 0,35 a 0,75: quella di sinistra ha centro in 0,5 per p = 0,5, quella di destra ha centro in 0,6 per p = 0,6. Una linea verticale in 0,582 è la soglia. Sotto la curva di destra, l''area a destra della soglia è colorata ed etichettata potenza 0,64. Sotto la curva di sinistra, la piccola area a destra della soglia è colorata in grigio ed etichettata 0,05.'

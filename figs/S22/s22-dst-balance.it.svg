@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.3pt" height="121.37pt" viewBox="0 0 376.3 121.37">
 <!-- figure s22-dst-balance from figs/S22/s22-dst-balance.py, function balance; fig:dst-balance -->
-<metadata id="m3-figure">{"name": "s22-dst-balance", "source": "figs/S22/s22-dst-balance.py", "function": "balance", "labels": ["fig:dst-balance"], "sha256": "02f221e60694cd73bb2175902a6abf56717d0c5a41c4895ca67aa70fc9217d1a", "alt": "A beam over a number line from 0 to 12 with weights at 1, 2, 4, 7 and 11. A wedge under the beam sits at 5, the mean. Arrows from 5 to the weights are labelled -4, -3, -1, +2 and +6."}</metadata>
+<metadata id="m3-figure">{"name": "s22-dst-balance", "source": "figs/S22/s22-dst-balance.py", "function": "balance", "labels": ["fig:dst-balance"], "sha256": "02f221e60694cd73bb2175902a6abf56717d0c5a41c4895ca67aa70fc9217d1a", "alt": "Una barra appoggiata su una retta dei numeri da 0 a 12 con pesi in 1, 2, 4, 7 e 11. Un cuneo sotto la barra si trova in 5, la media. Le frecce da 5 ai pesi sono etichettate -4, -3, -1, +2 e +6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

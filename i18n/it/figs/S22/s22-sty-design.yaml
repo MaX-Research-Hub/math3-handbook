@@ -5,3 +5,5 @@ vaccine: vaccino
 placebo: placebo
 compare rates: confronta i tassi
 by chance: a caso
+alt:
+  s22-sty-design: Uno schema di flusso. Una casella dei volontari a sinistra ha due frecce con la scritta «a caso», verso una casella del gruppo di trattamento in alto e una casella del gruppo di controllo in basso. Da qui si passa alle caselle vaccino e placebo, ed entrambe portano a una casella «confronta i tassi» a destra.

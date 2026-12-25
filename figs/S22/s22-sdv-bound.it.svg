@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.13pt" height="169.63pt" viewBox="0 0 300.13 169.63">
 <!-- figure s22-sdv-bound from figs/S22/s22-sdv-bound.py, function bound; fig:sdv-bound -->
-<metadata id="m3-figure">{"name": "s22-sdv-bound", "source": "figs/S22/s22-sdv-bound.py", "function": "bound", "labels": ["fig:sdv-bound"], "sha256": "2ad8d925905af8e890770b68f1468b98db0b2919fdeb1922d4a0b08868414864", "alt": "A graph of percent against k from 1 to 3.2. A falling curve shows the Chebyshev bound 100 over k squared, from 100 at k = 1 to about 11 at k = 3. Hollow points for the geyser waits and filled points for the ozone readings all lie well below the curve."}</metadata>
+<metadata id="m3-figure">{"name": "s22-sdv-bound", "source": "figs/S22/s22-sdv-bound.py", "function": "bound", "labels": ["fig:sdv-bound"], "sha256": "2ad8d925905af8e890770b68f1468b98db0b2919fdeb1922d4a0b08868414864", "alt": "Un grafico delle percentuali in funzione di k da 1 a 3,2. Una curva decrescente mostra il limite di Čebyšëv 100 fratto k al quadrato, da 100 per k = 1 a circa 11 per k = 3. I punti vuoti per le attese del geyser e i punti pieni per le letture dell'ozono si trovano tutti ben sotto la curva."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

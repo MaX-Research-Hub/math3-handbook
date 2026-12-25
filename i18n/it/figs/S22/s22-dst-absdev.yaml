@@ -1,2 +1,4 @@
 median: mediana
 mean: media
+alt:
+  s22-dst-absdev: Il grafico della somma delle distanze S di c per la lista 1, 2, 4, 7, 11, con c da 0 a 12. Scende a tratti rettilinei fino al suo punto più basso, 15, in c = 4, la mediana, e poi risale. Alla media 5 il suo valore è 16.

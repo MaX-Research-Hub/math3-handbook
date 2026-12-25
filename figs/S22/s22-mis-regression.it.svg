@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.87pt" height="183.04pt" viewBox="0 0 301.87 183.04">
 <!-- figure s22-mis-regression from figs/S22/s22-mis-regression.py, function regression; fig:mis-regression -->
-<metadata id="m3-figure">{"name": "s22-mis-regression", "source": "figs/S22/s22-mis-regression.py", "function": "regression", "labels": ["fig:mis-regression"], "sha256": "3cfbb040f8d2cf5dc6910cf4980140b224420b0045cafc218b817ae10b70c8f3", "alt": "Points of mean second score against first score, from first score -1 to 7. The points lie on a line from 1 to 5, flatter than the dashed diagonal line where the second score equals the first. They meet the diagonal at 3, the overall mean."}</metadata>
+<metadata id="m3-figure">{"name": "s22-mis-regression", "source": "figs/S22/s22-mis-regression.py", "function": "regression", "labels": ["fig:mis-regression"], "sha256": "3cfbb040f8d2cf5dc6910cf4980140b224420b0045cafc218b817ae10b70c8f3", "alt": "Punti con il punteggio medio della seconda prova per ogni punteggio della prima, da -1 a 7. I punti si dispongono lungo una retta da 1 a 5, meno ripida della diagonale tratteggiata su cui il punteggio della seconda prova è uguale a quello della prima. Incontrano la diagonale in 3, la media complessiva."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

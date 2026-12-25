@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.52pt" height="127.02pt" viewBox="0 0 371.52 127.02">
 <!-- figure s22-tst-power-n from figs/S22/s22-tst-power-n.py, function power_n; fig:tst-power-n -->
-<metadata id="m3-figure">{"name": "s22-tst-power-n", "source": "figs/S22/s22-tst-power-n.py", "function": "power_n", "labels": ["fig:tst-power-n"], "sha256": "9a5e339c4da4084e677cf410fba298f7aa443d365b867ec0d8155e0eeaeadc06", "alt": "A rising curve of the power against the number of tosses n from 10 to 400. It starts near 0.15, passes 0.64 at n = 100 and 0.89 at n = 200, and is 0.99 at n = 400. The three points are marked."}</metadata>
+<metadata id="m3-figure">{"name": "s22-tst-power-n", "source": "figs/S22/s22-tst-power-n.py", "function": "power_n", "labels": ["fig:tst-power-n"], "sha256": "9a5e339c4da4084e677cf410fba298f7aa443d365b867ec0d8155e0eeaeadc06", "alt": "Una curva crescente della potenza al variare del numero di lanci n da 10 a 400. Parte da vicino a 0,15, passa per 0,64 a n = 100 e per 0,89 a n = 200, ed è 0,99 a n = 400. I tre punti sono contrassegnati."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

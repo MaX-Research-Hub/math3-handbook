@@ -2,3 +2,5 @@ data: dati
 normal: normale
 (a)~heights, cm: (a)~altezze, cm
 (b)~waiting times, minutes: (b)~tempi di attesa, minuti
+alt:
+  s22-zsc-check: 'Due pannelli, ciascuno con due scatole dal quartile inferiore al quartile superiore con una linea al centro. (a) Altezze: la scatola dei dati da 165,5 a 175 con mediana 170 corrisponde quasi alla scatola normale da 165,5 a 175,5 con media 170,5. (b) Tempi di attesa: la scatola dei dati da 4,5 a 13 con mediana 6,5 è spostata a sinistra e asimmetrica rispetto alla scatola normale da 4,5 a 15,5 con centro in 10.'

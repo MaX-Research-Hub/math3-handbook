@@ -1,0 +1,2 @@
+alt:
+  s22-sty-nonresponse: Una banda nel quadrato con il tasso di risposta r da 0 a 1 in orizzontale e la quota p da 0 a 1 in verticale. La banda è delimitata in basso dalla retta p = 0,41r e in alto dalla retta p = 0,41r + 1 - r, quindi parte dall'intero intervallo da 0 a 1 per r = 0 e si chiude nel punto 0,41 per r = 1. Un segmento verticale in r = 0,24 segna la banda da 0,10 a 0,86.

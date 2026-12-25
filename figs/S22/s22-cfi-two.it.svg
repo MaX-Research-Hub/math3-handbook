@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.37pt" height="111.63pt" viewBox="0 0 376.37 111.63">
 <!-- figure s22-cfi-two from figs/S22/s22-cfi-two.py, function two; fig:cfi-two -->
-<metadata id="m3-figure">{"name": "s22-cfi-two", "source": "figs/S22/s22-cfi-two.py", "function": "two", "labels": ["fig:cfi-two"], "sha256": "214eebc27e84096592b2d63639efdb4016b1a3c4aeb134913b2fc05005539b49", "alt": "Two panels. Left: two horizontal 95% intervals on a scale from 0.45 to 0.67. Year 2 has the estimate 0.60 and the interval from 0.557 to 0.643; year 1 has 0.52 and the interval from 0.476 to 0.564. A shaded strip marks their overlap from 0.557 to 0.564. Right: one interval for the difference on a scale from -0.05 to 0.17, with the estimate 0.08 and the interval from 0.019 to 0.141. A dashed vertical line at 0 lies to the left of the whole interval."}</metadata>
+<metadata id="m3-figure">{"name": "s22-cfi-two", "source": "figs/S22/s22-cfi-two.py", "function": "two", "labels": ["fig:cfi-two"], "sha256": "214eebc27e84096592b2d63639efdb4016b1a3c4aeb134913b2fc05005539b49", "alt": "Due pannelli. A sinistra: due intervalli orizzontali al 95% su una scala da 0,45 a 0,67. L'anno 2 ha la stima 0,60 e l'intervallo da 0,557 a 0,643; l'anno 1 ha 0,52 e l'intervallo da 0,476 a 0,564. Una striscia colorata indica la loro sovrapposizione, da 0,557 a 0,564. A destra: un intervallo per la differenza su una scala da -0,05 a 0,17, con la stima 0,08 e l'intervallo da 0,019 a 0,141. Una linea verticale tratteggiata a 0 si trova a sinistra di tutto l'intervallo."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

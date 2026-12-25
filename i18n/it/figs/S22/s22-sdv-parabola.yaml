@@ -1,2 +1,4 @@
 mean: media
 median: mediana
+alt:
+  s22-sdv-parabola: Il grafico della media dei quadrati degli scarti Q di c per la lista 1, 2, 4, 7, 11, al variare di c da 0 a 12. È una parabola con punto più basso 13,2 in c = 5, la media. Alla mediana 4 il suo valore è 14,2.

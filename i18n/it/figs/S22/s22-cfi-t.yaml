@@ -1,2 +1,4 @@
 normal: normale
 2 degrees of freedom: 2 gradi di libertà
+alt:
+  s22-cfi-t: Tre curve a campana centrate in 0 su una scala da -5 a 5. La curva normale standard è la più alta al centro e ha le code più sottili. La curva t tratteggiata con 9 gradi di libertà le sta vicino. La curva t continua e colorata con 2 gradi di libertà è più bassa al centro e ha code molto più spesse.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.96pt" height="128.08pt" viewBox="0 0 367.96 128.08">
 <!-- figure s22-tst-many from figs/S22/s22-tst-many.py, function many; fig:tst-many -->
-<metadata id="m3-figure">{"name": "s22-tst-many", "source": "figs/S22/s22-tst-many.py", "function": "many", "labels": ["fig:tst-many"], "sha256": "41d38531267fb7a0a7baccf240a66991459ffe421f23a19ba5a2ed5b973573e7", "alt": "A bar chart of the chance of at least one significant result among k tests, for k from 1 to 30. The bars rise from 0.05 at k = 1 to 0.23 at k = 5, 0.64 at k = 20 and about 0.79 at k = 30. The bar at k = 20 is in colour."}</metadata>
+<metadata id="m3-figure">{"name": "s22-tst-many", "source": "figs/S22/s22-tst-many.py", "function": "many", "labels": ["fig:tst-many"], "sha256": "41d38531267fb7a0a7baccf240a66991459ffe421f23a19ba5a2ed5b973573e7", "alt": "Un grafico a barre della probabilità di ottenere almeno un risultato significativo tra k test, per k da 1 a 30. Le barre salgono da 0,05 per k = 1 a 0,23 per k = 5, 0,64 per k = 20 e circa 0,79 per k = 30. La barra corrispondente a k = 20 è colorata."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

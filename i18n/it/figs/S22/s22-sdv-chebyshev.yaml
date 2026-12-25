@@ -3,3 +3,5 @@ mean + 2 SD = 107.8: media + 2 DS = 107,8
 7 days, 6.0\%: 7 giorni, 6,0\%
 \% per ppb: \% per ppb
 ppb: ppb
+alt:
+  s22-sdv-chebyshev: Istogramma di 116 letture giornaliere dell'ozono, da 0 a 170 parti per miliardo, con asimmetria verso destra. Una linea tratteggiata indica la media 42,1 e una seconda linea tratteggiata indica 107,8, due deviazioni standard sopra la media. Le barre oltre questa soglia sono più scure; corrispondono a 7 giorni, il 6 per cento dei dati.

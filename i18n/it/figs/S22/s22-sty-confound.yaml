@@ -2,3 +2,5 @@ smoke: fumano
 do not: 'no'
 (a)~coffee drinkers: (a)~bevono caffè
 (b)~others: (b)~altri
+alt:
+  s22-sty-confound: 'Due pannelli con barre su una scala da 0 a 12 per cento. A sinistra, chi beve caffè: una barra di larghezza 0,6 e altezza 12 per i fumatori e una barra di larghezza 0,4 e altezza 4 per gli altri; una linea tratteggiata a 8,8 per cento. A destra, gli altri: una barra di larghezza 0,2 e altezza 12 per i fumatori e una barra di larghezza 0,8 e altezza 4; una linea tratteggiata a 5,6 per cento.'

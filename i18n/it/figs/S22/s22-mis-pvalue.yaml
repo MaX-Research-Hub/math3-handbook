@@ -2,3 +2,5 @@
 'real, missed: 20': 'reale, mancato: 20'
 'null, significant: 45': 'nullo, significativo: 45'
 'null, not significant: 855': 'nullo, non significativo: 855'
+alt:
+  s22-mis-pvalue: 'Una griglia di 1000 quadratini piccoli disposti in 20 righe di 50. I primi 100 quadratini rappresentano effetti reali: 80 quadratini scuri sono significativi e 20 hanno solo il contorno. I 45 quadratini grigi successivi sono ipotesi nulle vere che hanno dato un risultato significativo. I restanti 855 quadratini sono chiari.'

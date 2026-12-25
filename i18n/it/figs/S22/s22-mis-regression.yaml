@@ -1,3 +1,5 @@
 first score: primo voto
 mean second score: secondo voto medio
 same score: stesso voto
+alt:
+  s22-mis-regression: Punti con il punteggio medio della seconda prova per ogni punteggio della prima, da -1 a 7. I punti si dispongono lungo una retta da 1 a 5, meno ripida della diagonale tratteggiata su cui il punteggio della seconda prova è uguale a quello della prima. Incontrano la diagonale in 3, la media complessiva.

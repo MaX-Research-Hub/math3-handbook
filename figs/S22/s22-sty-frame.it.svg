@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="137.39pt" height="110.1pt" viewBox="0 0 137.39 110.1">
 <!-- figure s22-sty-frame from figs/S22/s22-sty-frame.py, function frame; fig:sty-frame -->
-<metadata id="m3-figure">{"name": "s22-sty-frame", "source": "figs/S22/s22-sty-frame.py", "function": "frame", "labels": ["fig:sty-frame"], "sha256": "a95540f42ea524b457d88b9602464dc799d76aed2cc1d3c876f36a6b29a8d774", "alt": "Two overlapping discs. The left disc is the population and the right disc is the sampling frame. Their overlap is shaded and marked covered; the rest of the left disc is marked missed, and the rest of the right disc is marked not in the population."}</metadata>
+<metadata id="m3-figure">{"name": "s22-sty-frame", "source": "figs/S22/s22-sty-frame.py", "function": "frame", "labels": ["fig:sty-frame"], "sha256": "a95540f42ea524b457d88b9602464dc799d76aed2cc1d3c876f36a6b29a8d774", "alt": "Due dischi sovrapposti. Il disco di sinistra è la popolazione e il disco di destra è la lista di campionamento. La loro intersezione è colorata e porta la scritta «coperta»; il resto del disco di sinistra è la parte che manca nella lista, e il resto del disco di destra è la parte che non sta nella popolazione."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

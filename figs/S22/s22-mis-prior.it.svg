@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.66pt" height="170.37pt" viewBox="0 0 298.66 170.37">
 <!-- figure s22-mis-prior from figs/S22/s22-mis-prior.py, function prior; fig:mis-prior -->
-<metadata id="m3-figure">{"name": "s22-mis-prior", "source": "figs/S22/s22-mis-prior.py", "function": "prior", "labels": ["fig:mis-prior"], "sha256": "c0cb58b560050846a4dd90a07bb0827bc8eede6ac8ddf9391e7a6617f8b7c5c3", "alt": "Two falling curves of the fraction of significant results that come from true null hypotheses, against the fraction of tested hypotheses that are false, from 0.01 to 0.5. For the power 0.8 the curve falls from 0.86 to 0.06 and passes through 0.36 at 0.1. For the power 0.2 the curve lies higher, at 0.69 for 0.1."}</metadata>
+<metadata id="m3-figure">{"name": "s22-mis-prior", "source": "figs/S22/s22-mis-prior.py", "function": "prior", "labels": ["fig:mis-prior"], "sha256": "c0cb58b560050846a4dd90a07bb0827bc8eede6ac8ddf9391e7a6617f8b7c5c3", "alt": "Due curve decrescenti della frazione di risultati significativi che provengono da ipotesi nulle vere, in funzione della frazione di ipotesi nulle che sono false, da 0,01 a 0,5. Per la potenza 0,8 la curva scende da 0,86 a 0,06 e passa per 0,36 a 0,1. Per la potenza 0,2 la curva si trova più in alto, a 0,69 per 0,1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

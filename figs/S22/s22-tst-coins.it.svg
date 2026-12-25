@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.29pt" height="135.31pt" viewBox="0 0 374.29 135.31">
 <!-- figure s22-tst-coins from figs/S22/s22-tst-coins.py, function coins; fig:tst-coins -->
-<metadata id="m3-figure">{"name": "s22-tst-coins", "source": "figs/S22/s22-tst-coins.py", "function": "coins", "labels": ["fig:tst-coins"], "sha256": "4beea426331cabcad4bd98b75965f943ac5c2745f038feb4440513e9b19bebf2", "alt": "A bar chart of the number of heads in 1000 simulated runs of 100 tosses of a fair coin, on a scale from 30 to 70. The bars form a bell centred at 50, with a top near 0.08. The bars at 61 and above are in colour; they are short, and together they count 18 runs of 1000. A dashed line marks 61."}</metadata>
+<metadata id="m3-figure">{"name": "s22-tst-coins", "source": "figs/S22/s22-tst-coins.py", "function": "coins", "labels": ["fig:tst-coins"], "sha256": "4beea426331cabcad4bd98b75965f943ac5c2745f038feb4440513e9b19bebf2", "alt": "Istogramma del numero di teste in 1000 simulazioni di 100 lanci di una moneta equilibrata, su una scala da 30 a 70. Le barre formano una campana centrata su 50, con un vertice vicino a 0,08. Le barre a partire da 61 sono colorate; sono corte e insieme corrispondono a 18 simulazioni su 1000. Una linea tratteggiata indica 61."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

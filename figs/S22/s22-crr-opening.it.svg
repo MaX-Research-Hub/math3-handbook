@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="221.54pt" height="149.18pt" viewBox="0 0 221.54 149.18">
 <!-- figure s22-crr-opening from figs/S22/s22-crr-opening.py, function opening; fig:crr-opening -->
-<metadata id="m3-figure">{"name": "s22-crr-opening", "source": "figs/S22/s22-crr-opening.py", "function": "opening", "labels": ["fig:crr-opening"], "sha256": "9d3a4be9e34a5c729fa9bcbf51556f6d4059d0f6b6b397b6885811e6198d161c", "alt": "A scatter plot of 12 points, temperature from 22 to 35 degrees across and cold drinks sold from 95 to 190 up. The points rise from left to right and lie close to a straight line."}</metadata>
+<metadata id="m3-figure">{"name": "s22-crr-opening", "source": "figs/S22/s22-crr-opening.py", "function": "opening", "labels": ["fig:crr-opening"], "sha256": "9d3a4be9e34a5c729fa9bcbf51556f6d4059d0f6b6b397b6885811e6198d161c", "alt": "Un grafico di dispersione di 12 punti, con la temperatura da 22 a 35 gradi sull'asse orizzontale e le bibite fredde vendute da 95 a 190 sull'asse verticale. I punti salgono da sinistra a destra e si dispongono vicino a una retta."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

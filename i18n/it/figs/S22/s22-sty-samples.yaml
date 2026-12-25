@@ -1,2 +1,4 @@
 (a)~simple random sample: (a)~campione casuale semplice
 (b)~stratified sample: (b)~campione stratificato
+alt:
+  s22-sty-samples: Due copie di una popolazione di 60 punti in tre strati di 1, 2 e 3 righe di 10. Nella copia di sinistra 12 punti scelti con un campione casuale semplice sono pieni; gli strati ne ricevono rispettivamente 4, 3 e 5. Nella copia di destra un campione stratificato riempie 2 punti del primo strato, 4 del secondo e 6 del terzo.

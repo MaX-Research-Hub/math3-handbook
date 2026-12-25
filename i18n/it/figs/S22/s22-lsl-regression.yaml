@@ -1,2 +1,4 @@
 second test: secondo test
 first test: primo test
+alt:
+  s22-lsl-regression: 'Grafico di dispersione di 40 alunni: prima prova sull''asse orizzontale, seconda prova sull''asse verticale, entrambi da circa 40 a 80. Una linea tratteggiata sale a 45 gradi attraverso il centro della nuvola di punti e una linea continua sale con pendenza minore. Due punti cerchiati, uno a destra e uno a sinistra, stanno sulla linea continua, più vicini al centro che alla linea tratteggiata.'

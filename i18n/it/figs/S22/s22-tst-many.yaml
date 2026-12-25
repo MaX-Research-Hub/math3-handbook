@@ -1,2 +1,4 @@
 $\text{tests } k$: $\text{test } k$
 $\text{chance}$: $\text{probabilità}$
+alt:
+  s22-tst-many: Un grafico a barre della probabilità di ottenere almeno un risultato significativo tra k test, per k da 1 a 30. Le barre salgono da 0,05 per k = 1 a 0,23 per k = 5, 0,64 per k = 20 e circa 0,79 per k = 30. La barra corrispondente a k = 20 è colorata.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.84pt" height="150.77pt" viewBox="0 0 373.84 150.77">
 <!-- figure s22-sdv-chebyshev from figs/S22/s22-sdv-chebyshev.py, function cheb; fig:sdv-chebyshev -->
-<metadata id="m3-figure">{"name": "s22-sdv-chebyshev", "source": "figs/S22/s22-sdv-chebyshev.py", "function": "cheb", "labels": ["fig:sdv-chebyshev"], "sha256": "8260aa4e9d021974e53af32c80e05218075d8d6fbca1435cd5656a0d77bf0cf7", "alt": "A histogram of 116 daily ozone readings from 0 to 170 parts per billion, skewed to the right. A dashed line marks the mean 42.1, and a second dashed line marks 107.8, two standard deviations above the mean. The bars beyond it are darker; they hold 7 days, 6 percent of the data."}</metadata>
+<metadata id="m3-figure">{"name": "s22-sdv-chebyshev", "source": "figs/S22/s22-sdv-chebyshev.py", "function": "cheb", "labels": ["fig:sdv-chebyshev"], "sha256": "8260aa4e9d021974e53af32c80e05218075d8d6fbca1435cd5656a0d77bf0cf7", "alt": "Istogramma di 116 letture giornaliere dell'ozono, da 0 a 170 parti per miliardo, con asimmetria verso destra. Una linea tratteggiata indica la media 42,1 e una seconda linea tratteggiata indica 107,8, due deviazioni standard sopra la media. Le barre oltre questa soglia sono più scure; corrispondono a 7 giorni, il 6 per cento dei dati."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

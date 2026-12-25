@@ -1,1 +1,3 @@
 $\text{power}$: $\text{potenza}$
+alt:
+  s22-tst-power-n: Una curva crescente della potenza al variare del numero di lanci n da 10 a 400. Parte da vicino a 0,15, passa per 0,64 a n = 100 e per 0,89 a n = 200, ed è 0,99 a n = 400. I tre punti sono contrassegnati.

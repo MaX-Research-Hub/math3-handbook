@@ -1,2 +1,4 @@
 $\text{cups found}$: $\text{tazze trovate}$
 $\text{chance}$: $\text{probabilità}$
+alt:
+  s22-tst-opening: Un grafico a barre del numero di tazze con il latte versato per primo trovate da chi tira a indovinare, da 0 a 4. Le probabilità sono 1, 16, 36, 16 e 1 su 70, quindi le barre sono basse a 0 e 4 e massime a 2. La barra a 4, tutte e quattro indovinate, è colorata ed etichettata 1/70.

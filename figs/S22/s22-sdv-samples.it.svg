@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.5pt" height="132.13pt" viewBox="0 0 376.5 132.13">
 <!-- figure s22-sdv-samples from figs/S22/s22-sdv-samples.py, function samples; fig:sdv-samples -->
-<metadata id="m3-figure">{"name": "s22-sdv-samples", "source": "figs/S22/s22-sdv-samples.py", "function": "samples", "labels": ["fig:sdv-samples"], "sha256": "f5a3d3b6cf762b857479a94245fc253c4e1ba22d1369c29709e35ca2a6a11998", "alt": "Two dot plots from 0 to 2. The top row shows the 9 values of v, the mean square deviation with divisor 2: three at 0, four at 0.25, two at 1, with mean 1/3. The bottom row shows the 9 values of s squared: three at 0, four at 0.5, two at 2, with mean 2/3. A dashed vertical line at 2/3 marks the population variance."}</metadata>
+<metadata id="m3-figure">{"name": "s22-sdv-samples", "source": "figs/S22/s22-sdv-samples.py", "function": "samples", "labels": ["fig:sdv-samples"], "sha256": "f5a3d3b6cf762b857479a94245fc253c4e1ba22d1369c29709e35ca2a6a11998", "alt": "Due diagrammi a punti da 0 a 2. La riga superiore mostra i 9 valori di v, la media dei quadrati degli scarti con divisore 2: tre a 0, quattro a 0,25, due a 1, con media 1/3. La riga inferiore mostra i 9 valori di s al quadrato: tre a 0, quattro a 0,5, due a 2, con media 2/3. Una linea verticale tratteggiata a 2/3 indica la varianza della popolazione."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

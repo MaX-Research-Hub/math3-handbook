@@ -1,3 +1,5 @@
 (a)~level 90\%: (a)~livello 90\%
 (b)~level 95\%: (b)~livello 95\%
 (c)~level 99\%: (c)~livello 99\%
+alt:
+  s22-cfi-levels: 'Tre copie della curva normale standard da -3,5 a 3,5. In ciascuna la regione centrale è colorata: (a) il 90% tra -1,645 e 1,645, (b) il 95% tra -1,96 e 1,96, (c) il 99% tra -2,576 e 2,576. La regione colorata si allarga da sinistra a destra.'

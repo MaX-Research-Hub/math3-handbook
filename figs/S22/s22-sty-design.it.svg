@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.57pt" height="62.49pt" viewBox="0 0 377.57 62.49">
 <!-- figure s22-sty-design from figs/S22/s22-sty-design.py, function design; fig:sty-design -->
-<metadata id="m3-figure">{"name": "s22-sty-design", "source": "figs/S22/s22-sty-design.py", "function": "design", "labels": ["fig:sty-design"], "sha256": "f84786a783f856730a55dfc135ab63c1156540a962b8d8829475632e41065fe2", "alt": "A flow chart. A box of volunteers on the left has two arrows marked by chance, to a box treatment group above and a box control group below. These lead to the boxes vaccine and placebo, and both lead to a box compare the rates on the right."}</metadata>
+<metadata id="m3-figure">{"name": "s22-sty-design", "source": "figs/S22/s22-sty-design.py", "function": "design", "labels": ["fig:sty-design"], "sha256": "f84786a783f856730a55dfc135ab63c1156540a962b8d8829475632e41065fe2", "alt": "Uno schema di flusso. Una casella dei volontari a sinistra ha due frecce con la scritta «a caso», verso una casella del gruppo di trattamento in alto e una casella del gruppo di controllo in basso. Da qui si passa alle caselle vaccino e placebo, ed entrambe portano a una casella «confronta i tassi» a destra."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,3 +1,5 @@
 $\text{heads}$: $\text{teste}$
 $\text{share of runs}$: $\text{frazione di prove}$
 '61 or more: 18 runs': '61 o più: 18 prove'
+alt:
+  s22-tst-coins: Istogramma del numero di teste in 1000 simulazioni di 100 lanci di una moneta equilibrata, su una scala da 30 a 70. Le barre formano una campana centrata su 50, con un vertice vicino a 0,08. Le barre a partire da 61 sono colorate; sono corte e insieme corrispondono a 18 simulazioni su 1000. Una linea tratteggiata indica 61.

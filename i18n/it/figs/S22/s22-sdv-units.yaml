@@ -1,2 +1,4 @@
 SD 3.63: DS 3,63
 SD 7.27: DS 7,27
+alt:
+  s22-sdv-units: Tre diagrammi a punti su un'unica scala da 0 a 23. La riga superiore è la lista 1, 2, 4, 7, 11, con media 5 e una barra da 1,4 a 8,6. La riga centrale è la stessa lista spostata di 5 verso destra, con media 10 e una barra della stessa lunghezza. La riga inferiore è la lista raddoppiata, da 2 a 22, con media 10 e una barra lunga il doppio.

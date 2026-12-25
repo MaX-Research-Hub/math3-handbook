@@ -2,3 +2,5 @@ median 31.5: mediana 31,5
 mean 42.1: media 42,1
 \% per ppb: \% per ppb
 ppb: ppb
+alt:
+  s22-dst-skew: Istogramma di 116 letture di ozono da 0 a 170 ppb. La maggior parte delle barre si trova tra 0 e 50, e una lunga coda sottile si estende verso destra fino a 170. Linee tratteggiate indicano la mediana a 31,5 e la media a 42,1, a destra della mediana.

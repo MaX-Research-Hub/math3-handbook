@@ -66,7 +66,7 @@ Ben deve scegliere tra due giardini. Il primo ha una recinzione di 26 m e il sec
 
 ## Gioco: dodici bastoncini
 
-Un gioco per due giocatori. Ti servono 12 stecchini o 12 striscioline di carta, tutti della stessa lunghezza, e un foglio con quadretti dal lato lungo come un bastoncino. La @fig:perim-game mostra quattro recinzioni che puoi fare.
+Un gioco per due giocatori. Ti servono 12 bastoncini o 12 striscioline di carta, tutti della stessa lunghezza, e un foglio con quadretti dal lato lungo come un bastoncino. La @fig:perim-game mostra quattro recinzioni che puoi fare.
 
 ::: figure fig:perim-game {fig=s7-perim-game width=0.8}
 Quattro figure, ciascuna con una recinzione di 12 bastoncini lungo le linee della carta quadrettata. (a) Un quadrato di 3 per 3, con 9 quadratini dentro. (b) Un rettangolo di 4 per 2, con 8 quadratini. (c) Un quadrato di 3 per 3 senza un quadratino d'angolo, con 8 quadratini. (d) Una croce, con 5 quadratini.

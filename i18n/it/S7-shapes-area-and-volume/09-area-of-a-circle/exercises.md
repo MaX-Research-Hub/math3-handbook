@@ -37,7 +37,7 @@ Calcola l'area delle figure (a), (b) e (c) nella @fig:disc-practice-parts.
 :::
 
 ::: figure fig:disc-practice-parts {fig=s7-disc-practice-parts width=0.85}
-Tre figure formate da rettangoli, quadrati e parti di cerchio. (a) Un rettangolo di 10 cm per 6 cm con un semicerchio sul lato corto. (b) Un quadrato di lato 8 cm con un foro rotondo di raggio 2 cm. (c) Un rettangolo di 10 cm per 8 cm con un semicerchio ritagliata dal lato lungo.
+Tre figure formate da rettangoli, quadrati e parti di cerchio. (a) Un rettangolo di 10 cm per 6 cm con un semicerchio sul lato corto. (b) Un quadrato di lato 8 cm con un buco rotondo di raggio 2 cm. (c) Un rettangolo di 10 cm per 8 cm con un semicerchio ritagliato dal lato lungo.
 :::
 
 ::: exercise exr:disc-pond-path {level=2}

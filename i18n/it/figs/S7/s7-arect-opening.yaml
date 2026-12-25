@@ -3,6 +3,6 @@ decimals: comma
 'door': 'porta'
 '(a)~the floor of the room': '(a)~il pavimento della stanza'
 '50 cm': '50 cm'
-'(b)~four tiles make 1 square metre': '(b)~quattro piastrelle: 1 metro quadrato'
+'(b)~four tiles make 1 square metre': '(b)~quattro tessere: 1 metro quadrato'
 alt:
-  s7-arect-opening: '(a) La pianta di una stanza lunga 3 m e larga 2,5 m, coperta da 5 righe di 6 piastrelle quadrate, con una porta nella parete in basso e una piastrella colorata. (b) Quattro piastrelle quadrate di 50 cm messe insieme formano un quadrato di 1 m per 1 m.'
+  s7-arect-opening: '(a) La pianta di una stanza lunga 3 m e larga 2,5 m, coperta da 5 righe di 6 tessere quadrate, con una porta nella parete in basso e una tessera colorata. (b) Quattro tessere quadrate di 50 cm messe insieme formano un quadrato di 1 m per 1 m.'

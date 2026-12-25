@@ -13,7 +13,7 @@ Un righello misura le lunghezze in centimetri. Un **goniometro** è uno strument
 Guarda la @fig:prot-parts. Il bordo diritto in basso ha una linea, la linea di base. In mezzo alla linea di base c'è un piccolo segno, il segno del centro. Sulla maggior parte dei goniometri, lungo il bordo curvo c'è una tacca per ogni grado, e una tacca più lunga ogni $10^\circ$.
 
 ::: figure fig:prot-parts {fig=s7-prot-parts width=0.95}
-Un goniometro. L'anello esterno di numeri inizia a 0 a sinistra. L'anello interno inizia a 0 a destra. Allo stessa tacca i due anelli mostrano 80 e 100. Il segno del centro è in mezzo alla linea di base.
+Un goniometro. L'anello esterno di numeri inizia a 0 a sinistra. L'anello interno inizia a 0 a destra. Alla stessa tacca i due anelli mostrano 80 e 100. Il segno del centro è in mezzo alla linea di base.
 :::
 
 Il goniometro ha due anelli di numeri. L'anello esterno conta da 0 all'estremità sinistra fino a 180 all'estremità destra. L'anello interno conta nel senso opposto, da 0 all'estremità destra fino a 180 all'estremità sinistra. Quindi ogni tacca ha due numeri, e i due numeri fanno sempre 180. Alla tacca nella figura leggi 80 e 100, e $80 + 100 = 180$.

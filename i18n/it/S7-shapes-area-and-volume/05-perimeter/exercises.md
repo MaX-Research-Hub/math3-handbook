@@ -19,7 +19,7 @@ Guarda la @fig:perim-practice-grid. Ogni quadratino della carta ha lati di 1 cm.
 :::
 
 ::: figure fig:perim-practice-grid {fig=s7-perim-practice-grid width=0.65}
-Tre figure su carta quadrettata. P: una forma a T. Q: una scala a 4 gradini. R: un rettangolo di 5 per 3 con un taglio in mezzo al lato in alto.
+Tre figure su carta quadrettata. P: una figura a T. Q: una scala a 4 gradini. R: un rettangolo di 5 per 3 con un taglio in mezzo al lato in alto.
 :::
 
 ::: exercise exr:perim-rect-list {level=1}

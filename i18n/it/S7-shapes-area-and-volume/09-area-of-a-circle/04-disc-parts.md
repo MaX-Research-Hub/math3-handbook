@@ -40,7 +40,7 @@ Il settore nella @fig:disc-parts (c) ha un angolo di $60^\circ$, e $60 \div 360 
 Una corona circolare, o corona, è la parte tra due cerchi con lo stesso centro. Una rondella, un sentiero intorno a uno stagno rotondo e una ciambella hanno la forma di una corona. Per trovare l'area di una corona, togli il cerchio piccolo dal cerchio grande. Guarda la @fig:disc-ring.
 
 ::: figure fig:disc-ring {fig=s7-disc-ring width=0.8}
-(a) Un cerchio con raggio 4 cm. (b) Un cerchio con raggio 2 cm, tolta dal centro. (c) La corona che resta.
+(a) Un cerchio con raggio 4 cm. (b) Un cerchio con raggio 2 cm, tolto dal centro. (c) La corona che resta.
 :::
 
 ::: example ex:disc-ring (Una corona)

@@ -35,7 +35,7 @@ Una stanza lunga 4 m, larga 3 m e alta 2.5 m. Sul pavimento ci stanno 12 quadrat
 Quanti centimetri cubi ci sono in un metro cubo? Costruisci il metro cubo con cubi da 1 cm, un passo alla volta, come nella @fig:cubv-million.
 
 ::: figure fig:cubv-million {fig=s7-cubv-million width=1}
-(a) Una fila di 100 cubi da 1 cm forma un bastoncino lungo 1 m. (b) 100 bastoncini affiancati formano uno strato di 1 m per 1 m e 1 cm di spessore. (c) 100 strati formano un cubo di 1 m. Le linee sono a 10 cm l'una dall'altra, e lo spessore di 1 cm è disegnato più grande per farlo vedere.
+(a) Una fila di 100 cubi da 1 cm forma un bastoncino lungo 1 m. (b) 100 bastoncini uno accanto all'altro formano uno strato di 1 m per 1 m e 1 cm di spessore. (c) 100 strati formano un cubo di 1 m. Le linee sono a 10 cm l'una dall'altra, e lo spessore di 1 cm è disegnato più grande per farlo vedere.
 :::
 
 ::: proposition prop:cubv-cubic-metre (Un metro cubo in centimetri cubi)

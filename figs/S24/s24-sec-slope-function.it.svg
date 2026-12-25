@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.87pt" height="219.08pt" viewBox="0 0 301.87 219.08">
 <!-- figure s24-sec-slope-function from figs/S24/s24-sec-slope-function.py, function slope_function; fig:sec-slope-function -->
-<metadata id="m3-figure">{"name": "s24-sec-slope-function", "source": "figs/S24/s24-sec-slope-function.py", "function": "slope_function", "labels": ["fig:sec-slope-function"], "sha256": "a76eed629612c4d06c538010935a6cdb4f729a8d77344abe509f7652a7ed6a8e", "alt": "Two panels, one above the other, with the same x-axis from -2 to 2. Above: the cubic y = x cubed minus 3x, rising to a peak at (-1, 2), falling to a valley at (1, -2), and rising again, with short level tangents at the peak and the valley. Below: the parabola y = 3x squared minus 3, positive outside -1 and 1, negative between them, with its lowest point -3 at 0. Dashed upright lines at x = -1 and x = 1 join the panels."}</metadata>
+<metadata id="m3-figure">{"name": "s24-sec-slope-function", "source": "figs/S24/s24-sec-slope-function.py", "function": "slope_function", "labels": ["fig:sec-slope-function"], "sha256": "a76eed629612c4d06c538010935a6cdb4f729a8d77344abe509f7652a7ed6a8e", "alt": "Due pannelli, uno sopra l'altro, con lo stesso asse delle x da -2 a 2. Sopra: la cubica y = x al cubo meno 3x, che sale fino a un massimo in (-1, 2), scende fino a un minimo in (1, -2) e risale, con tangenti orizzontali brevi nel massimo e nel minimo. Sotto: la parabola y = 3 x al quadrato meno 3, positiva fuori da -1 e 1, negativa tra -1 e 1, con il punto più basso -3 in 0. Linee tratteggiate verticali in x = -1 e x = 1 uniscono i due pannelli."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

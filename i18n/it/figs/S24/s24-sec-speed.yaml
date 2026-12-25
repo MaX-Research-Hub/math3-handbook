@@ -1,2 +1,4 @@
 slope 20: pendenza 20
 slope 15: pendenza 15
+alt:
+  s24-sec-speed: Assi con il tempo t da 0 a 3,3 secondi e la distanza d da 0 a 55 metri. La curva d = 5 t al quadrato sale sempre più ripida. Una retta unisce i punti corrispondenti a t = 1 e t = 3, con pendenza 20, e una retta meno ripida unisce i punti corrispondenti a t = 1 e t = 2, con pendenza 15.

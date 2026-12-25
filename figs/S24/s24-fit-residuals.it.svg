@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.07pt" height="137.61pt" viewBox="0 0 300.07 137.61">
 <!-- figure s24-fit-residuals from figs/S24/s24-fit-residuals.py, function residuals; fig:fit-residuals -->
-<metadata id="m3-figure">{"name": "s24-fit-residuals", "source": "figs/S24/s24-fit-residuals.py", "function": "residuals", "labels": ["fig:fit-residuals"], "sha256": "6f70e46fafe999af7cb82b034ccdfb4396700dab9eb6bef11bc1e64cad93c1a2", "alt": "Two panels. Left: the six points of the stopping distances and a straight line d = v minus 18.7 through the point of the means, a hollow dot; short vertical segments join each point to the line. The points at the ends lie above the line and those in the middle below. Right: the residual plot, six dots at the heights 6.7, -1.3, -5.3, -5.3, -1.3 and 6.7 around a dashed zero line, forming a U."}</metadata>
+<metadata id="m3-figure">{"name": "s24-fit-residuals", "source": "figs/S24/s24-fit-residuals.py", "function": "residuals", "labels": ["fig:fit-residuals"], "sha256": "6f70e46fafe999af7cb82b034ccdfb4396700dab9eb6bef11bc1e64cad93c1a2", "alt": "Due pannelli. A sinistra: i sei punti degli spazi di arresto e una retta d = v meno 18,7 passante per il punto delle medie, segnato con un cerchietto vuoto; brevi segmenti verticali uniscono ogni punto alla retta. I punti agli estremi stanno sopra la retta e quelli centrali sotto. A destra: il grafico dei residui, sei punti alle ordinate 6,7, -1,3, -5,3, -5,3, -1,3 e 6,7 attorno a una linea tratteggiata a zero, che formano una U."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

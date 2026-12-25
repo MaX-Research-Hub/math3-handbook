@@ -1,2 +1,4 @@
 (a)~circles: (a)~circonferenze
 (b)~a line: (b)~una retta
+alt:
+  s24-plr-circles-lines: 'Due pannelli. Pannello a: assi con una circonferenza grande di raggio 2 centrata nel polo, una circonferenza di raggio 1 centrata in (1, 0) e una circonferenza di raggio 1 centrata in (0, 1); le due circonferenze piccole passano per il polo. Pannello b: assi con una retta che attraversa il primo e il secondo quadrante. Il segmento da O al punto più vicino N della retta la incontra ad angolo retto, nella direzione dell''angolo pi/3. Un secondo punto P della retta è unito a O.'

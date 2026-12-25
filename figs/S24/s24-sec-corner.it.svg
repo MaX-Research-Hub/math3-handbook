@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="312.98pt" height="130.29pt" viewBox="0 0 312.98 130.29">
 <!-- figure s24-sec-corner from figs/S24/s24-sec-corner.py, function corner; fig:sec-corner -->
-<metadata id="m3-figure">{"name": "s24-sec-corner", "source": "figs/S24/s24-sec-corner.py", "function": "corner", "labels": ["fig:sec-corner"], "sha256": "bfbfdeba4022980f19bbd6e80e25305f3f97d3c293af662beec0b7bbe3ab6872", "alt": "Two panels. Panel a: the V-shaped graph of y = |x| for x from -2 to 2, with dots on both arms; the arm on the right has slope 1 and the arm on the left has slope -1. Panel b: the secant slope against the step h: dots at the height 1 for positive h and at the height -1 for negative h, with two hollow circles at h = 0."}</metadata>
+<metadata id="m3-figure">{"name": "s24-sec-corner", "source": "figs/S24/s24-sec-corner.py", "function": "corner", "labels": ["fig:sec-corner"], "sha256": "bfbfdeba4022980f19bbd6e80e25305f3f97d3c293af662beec0b7bbe3ab6872", "alt": "Due pannelli. Pannello a: il grafico a V di y = |x| per x da -2 a 2, con punti su entrambi i rami; il ramo destro ha pendenza 1 e quello sinistro ha pendenza -1. Pannello b: la pendenza della retta secante in funzione del passo h: punti all'altezza 1 per h positivo e all'altezza -1 per h negativo, con due cerchi vuoti in h = 0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

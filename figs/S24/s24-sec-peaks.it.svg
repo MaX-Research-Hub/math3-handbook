@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.87pt" height="130.17pt" viewBox="0 0 301.87 130.17">
 <!-- figure s24-sec-peaks from figs/S24/s24-sec-peaks.py, function peaks; fig:sec-peaks -->
-<metadata id="m3-figure">{"name": "s24-sec-peaks", "source": "figs/S24/s24-sec-peaks.py", "function": "peaks", "labels": ["fig:sec-peaks"], "sha256": "e00463fbe2cbac635a4bc7625cdbc710d4225c3be81dfd1bc4f247250b66fd60", "alt": "Two panels. Panel a: the cubic x cubed minus 3x with a level dashed tangent on top of its peak at (-1, 2) and another below its valley at (1, -2). Panel b: the cubic x cubed through the origin, where its tangent is the x-axis; the curve is below the axis on the left and above it on the right, a flat point."}</metadata>
+<metadata id="m3-figure">{"name": "s24-sec-peaks", "source": "figs/S24/s24-sec-peaks.py", "function": "peaks", "labels": ["fig:sec-peaks"], "sha256": "e00463fbe2cbac635a4bc7625cdbc710d4225c3be81dfd1bc4f247250b66fd60", "alt": "Due pannelli. Pannello a: la cubica x al cubo meno 3x, con una tangente orizzontale tratteggiata sopra il massimo in (-1, 2) e un'altra sotto il minimo in (1, -2). Pannello b: la cubica x al cubo per l'origine, dove la tangente è l'asse delle x; la curva sta sotto l'asse a sinistra e sopra a destra, un flesso."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="382.83pt" height="101.26pt" viewBox="0 0 382.83 101.26">
 <!-- figure s24-twf-ends from figs/S24/s24-twf-ends.py, function ends; fig:twf-ends -->
-<metadata id="m3-figure">{"name": "s24-twf-ends", "source": "figs/S24/s24-twf-ends.py", "function": "ends", "labels": ["fig:twf-ends"], "sha256": "2642a666028546a490b5c6727af0e43a37076faf98cf687da408615158a275c2", "alt": "Four small graphs side by side, each for x from 0 to 8. First: the curve y = ln x rising slowly without levelling off. Second: the logistic curve levelling off just below a dashed line y = 1. Third: the curve y = 1/x falling towards the x-axis. Fourth: the sine wave going up and down between -1 and 1."}</metadata>
+<metadata id="m3-figure">{"name": "s24-twf-ends", "source": "figs/S24/s24-twf-ends.py", "function": "ends", "labels": ["fig:twf-ends"], "sha256": "2642a666028546a490b5c6727af0e43a37076faf98cf687da408615158a275c2", "alt": "Quattro grafici piccoli affiancati, ciascuno per x da 0 a 8. Primo: la curva y = ln x che cresce lentamente senza appiattirsi. Secondo: la curva logistica che si appiattisce appena sotto una linea tratteggiata y = 1. Terzo: la curva y = 1/x che decresce verso l'asse x. Quarto: l'onda sinusoidale che sale e scende tra -1 e 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,2 @@
+alt:
+  s24-ieq-semicircle: Un semicerchio con diametro orizzontale da A a B di lunghezza 5. Il punto P sul diametro lo divide in un tratto di lunghezza a = 4 a sinistra e b = 1 a destra. Da P sale un segmento verticale di lunghezza radice di ab = 2 fino al punto C sull'arco; il triangolo ACB ha un angolo retto in C. Dal centro O sale un raggio verticale di lunghezza (a + b)/2 = 2,5 fino al punto più alto dell'arco.

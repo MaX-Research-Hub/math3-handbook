@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="306.93pt" height="88.64pt" viewBox="0 0 306.93 88.64">
 <!-- figure s24-con-curves from figs/S24/s24-con-curves.py, function curves; fig:con-curves -->
-<metadata id="m3-figure">{"name": "s24-con-curves", "source": "figs/S24/s24-con-curves.py", "function": "curves", "labels": ["fig:con-curves"], "sha256": "831c43a4d892869c4759c22a71dbb3f6255ad16fece635a60b37f6f5f8500020", "alt": "Four panels with u and v axes. Panel a: a circle of radius about 0.58 about the origin. Panel b: an ellipse, longer along u, from about u = -0.51 to u = 1.46. Panel c: a parabola that opens toward positive u, with its vertex at about u = -0.58. Panel d: a hyperbola with two branches, one opening to the right from about u = -0.78 and one opening to the left from about u = -1.46."}</metadata>
+<metadata id="m3-figure">{"name": "s24-con-curves", "source": "figs/S24/s24-con-curves.py", "function": "curves", "labels": ["fig:con-curves"], "sha256": "831c43a4d892869c4759c22a71dbb3f6255ad16fece635a60b37f6f5f8500020", "alt": "Quattro pannelli con assi u e v. Pannello a: una circonferenza di raggio circa 0,58 centrata nell'origine. Pannello b: un'ellisse, più allungata nella direzione u, da circa u = -0,51 a u = 1,46. Pannello c: una parabola che si apre verso u positivo, con vertice in circa u = -0,58. Pannello d: un'iperbole con due rami, uno che si apre a destra da circa u = -0,78 e uno che si apre a sinistra da circa u = -1,46."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

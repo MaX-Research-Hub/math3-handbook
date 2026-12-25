@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="212.36pt" height="165.76pt" viewBox="0 0 212.36 165.76">
 <!-- figure s24-plr-opening from figs/S24/s24-plr-opening.py, function opening; fig:plr-opening -->
-<metadata id="m3-figure">{"name": "s24-plr-opening", "source": "figs/S24/s24-plr-opening.py", "function": "opening", "labels": ["fig:plr-opening"], "sha256": "48ff53158422aad70de116b9cac85cf420fc1bfa247f1d0e1e0b2de8b0a7536d", "alt": "A spiral of five turns about a centre O, growing from the distance 1.5 to 6.5. A segment from O to a point P of the spiral in the upper right is labelled r, and the angle theta between the polar axis, drawn to the right, and the segment OP is marked. A dashed ray from O to the lower right meets the turns at five equally spaced points."}</metadata>
+<metadata id="m3-figure">{"name": "s24-plr-opening", "source": "figs/S24/s24-plr-opening.py", "function": "opening", "labels": ["fig:plr-opening"], "sha256": "48ff53158422aad70de116b9cac85cf420fc1bfa247f1d0e1e0b2de8b0a7536d", "alt": "Una spirale di cinque giri attorno a un centro O, con la distanza da O che cresce da 1,5 a 6,5. Un segmento da O a un punto P della spirale in alto a destra è indicato con r, ed è indicato l'angolo theta tra l'asse polare, disegnato verso destra, e il segmento OP. Una semiretta tratteggiata da O verso il basso a destra taglia i giri in cinque punti equidistanti."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

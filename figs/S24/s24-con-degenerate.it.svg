@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="292.46pt" height="134.15pt" viewBox="0 0 292.46 134.15">
 <!-- figure s24-con-degenerate from figs/S24/s24-con-degenerate.py, function degenerate; fig:con-degenerate -->
-<metadata id="m3-figure">{"name": "s24-con-degenerate", "source": "figs/S24/s24-con-degenerate.py", "function": "degenerate", "labels": ["fig:con-degenerate"], "sha256": "3fb4633b4c0815f010ea6b987effd281c0a8b77c1309dae9121591507ceb4b69", "alt": "Three panels, each the side view of a double cone as an X through the apex at the origin. Panel a: a horizontal thick line through the apex, which meets the cone only there. Panel b: a thick line through the apex along the right side of the cone. Panel c: a steep thick line through the apex, tilted by 80 degrees, which cuts the cone in two lines through the apex."}</metadata>
+<metadata id="m3-figure">{"name": "s24-con-degenerate", "source": "figs/S24/s24-con-degenerate.py", "function": "degenerate", "labels": ["fig:con-degenerate"], "sha256": "3fb4633b4c0815f010ea6b987effd281c0a8b77c1309dae9121591507ceb4b69", "alt": "Tre pannelli, ciascuno con la vista laterale di un cono a due falde a forma di X attraverso il vertice nell'origine. Pannello a: una linea orizzontale spessa per il vertice, che incontra il cono solo lì. Pannello b: una linea spessa passante per il vertice lungo il lato destro del cono. Pannello c: una linea spessa ripida passante per il vertice, inclinata di 80 gradi, che taglia il cono in due rette per il vertice."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

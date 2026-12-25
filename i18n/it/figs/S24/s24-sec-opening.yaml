@@ -1,3 +1,5 @@
 slope 1: pendenza 1
 slope 0.5: pendenza 0,5
 slope 0.693: pendenza 0,693
+alt:
+  s24-sec-opening: 'La curva crescente y = 2 alla x per x da -1,6 a 1,6, passante per il punto (0, 1). Due rette sottili passano per (0, 1): una verso il punto (1, 2) della curva, con pendenza 1, e una verso il punto (-1, 0,5), con pendenza 0,5. Una retta tratteggiata di pendenza 0,693 tra le due è tangente alla curva in (0, 1).'

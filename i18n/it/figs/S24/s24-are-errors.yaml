@@ -1,3 +1,5 @@
 left sum: somma sinistra
 trapezoid sum: somma dei trapezi
 midpoint sum: somma dei punti medi
+alt:
+  s24-are-errors: Assi con il numero di strisce n da 1 a 12 e l'errore da 0 a 0,3. Tre file di punti. Gli errori della somma sinistra partono da 0,31 e calano lentamente, fino a 0,025 per n = 10. Gli errori della somma dei trapezi partono da 0,057 e quelli della somma dei punti medi da 0,026; entrambi sono quasi 0 già per n = 3 e ci restano.

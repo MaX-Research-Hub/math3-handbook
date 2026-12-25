@@ -2,3 +2,5 @@
 (b)~comes close to $y = 1$: (b)~si avvicina a $y = 1$
 (c)~comes close to $y = 0$: (c)~si avvicina a $y = 0$
 (d)~oscillates: (d)~oscilla
+alt:
+  s24-twf-ends: 'Quattro grafici piccoli affiancati, ciascuno per x da 0 a 8. Primo: la curva y = ln x che cresce lentamente senza appiattirsi. Secondo: la curva logistica che si appiattisce appena sotto una linea tratteggiata y = 1. Terzo: la curva y = 1/x che decresce verso l''asse x. Quarto: l''onda sinusoidale che sale e scende tra -1 e 1.'

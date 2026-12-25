@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.32pt" height="191.15pt" viewBox="0 0 302.32 191.15">
 <!-- figure s24-nfo-machines from figs/S24/s24-nfo-machines.py, function machines; fig:nfo-machines -->
-<metadata id="m3-figure">{"name": "s24-nfo-machines", "source": "figs/S24/s24-nfo-machines.py", "function": "machines", "labels": ["fig:nfo-machines"], "sha256": "f6b8e0f3aedfa0098ebcedefe0d689d0d4c7f8dd7d5312044799cd06f25e23fd", "alt": "Left: three boxes in a column joined by arrows. The number 1.5 enters the first box, square, and 2.25 comes out. It enters the second box, change the sign, and minus 2.25 comes out. It enters the third box, e to the power, and 0.105 comes out. Right: the bell-shaped graph of y = e to the minus x squared, with its top at (0, 1), falling toward the axis on both sides, with the point (1.5, 0.105) marked."}</metadata>
+<metadata id="m3-figure">{"name": "s24-nfo-machines", "source": "figs/S24/s24-nfo-machines.py", "function": "machines", "labels": ["fig:nfo-machines"], "sha256": "f6b8e0f3aedfa0098ebcedefe0d689d0d4c7f8dd7d5312044799cd06f25e23fd", "alt": "A sinistra: tre riquadri in colonna uniti da frecce. Il numero 1,5 entra nel primo riquadro, si eleva al quadrato, ed esce 2,25. Questo entra nel secondo riquadro, si cambia segno, ed esce -2,25. Questo entra nel terzo riquadro, si calcola e elevato a quel numero, ed esce 0,105. A destra: il grafico a campana di y = e elevato a meno x al quadrato, con il massimo in (0, 1), che decresce verso l'asse su entrambi i lati, con il punto (1,5; 0,105) segnalato."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

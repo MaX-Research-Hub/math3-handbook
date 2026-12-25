@@ -1,2 +1,4 @@
 (a)~Three rectangles: (a)~Tre rettangoli
 (b)~The perimeter against the side: (b)~Il perimetro in funzione del lato
+alt:
+  s24-ieq-fixed-area: 'Due pannelli. A sinistra: assi da 0 a 13; la curva xy = 36 da (3, 12) a (12, 3); tre rettangoli con un vertice nell''origine e i vertici opposti in (4, 9), (6, 6) e (9, 4) sulla curva, quello quadrato è colorato. A destra: il grafico del perimetro 2(x + 36/x) per x da 2,5 a 16, una valle con punto più basso (6, 24) e i valori 26 in x = 4 e x = 9 segnati.'

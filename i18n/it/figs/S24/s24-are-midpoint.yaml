@@ -1,0 +1,2 @@
+alt:
+  s24-are-midpoint: Assi con x e y da 0 a 1. La parabola y = x al quadrato su [0, 1] e quattro rettangoli di larghezza 1/4. Ogni rettangolo ha per altezza il valore della curva nel punto medio del suo intervallo, indicato da un punto. In ogni intervallo il rettangolo sporge al di sopra della curva a sinistra e lascia un piccolo vuoto sotto la curva a destra.

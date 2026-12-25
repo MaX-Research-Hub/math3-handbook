@@ -1,2 +1,4 @@
 model: modello
 census: censimento
+alt:
+  s24-fit-extrapolate: Assi con gli anni da 1790 a 1950 in orizzontale e la popolazione da 0 a 300 milioni in verticale. Una curva del modello esponenziale cresce lentamente e poi rapidamente, fino a uscire dal grafico in alto verso il 1936. I punti dei censimenti la seguono fino al 1860 e poi restano sempre più in basso, raggiungendo i 151 milioni nel 1950.

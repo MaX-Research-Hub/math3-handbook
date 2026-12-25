@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="331.28pt" height="104.09pt" viewBox="0 0 331.28 104.09">
 <!-- figure s24-rfc-map from figs/S24/s24-rfc-map.py, function bookmap; fig:rfc-map -->
-<metadata id="m3-figure">{"name": "s24-rfc-map", "source": "figs/S24/s24-rfc-map.py", "function": "bookmap", "labels": ["fig:rfc-map"], "sha256": "037f36061e26963471957167f08266877e7c13a9f7f99dda1eb328aa4ff30773", "alt": "Four boxes in a row: functions, Chapters 1 to 3; curves, Chapters 4 to 7; slopes and areas, Chapters 8 to 10; models and review, Chapters 11 and 12. Below them, three boxes: N1 Calculus, A1 Linear Algebra and F1 Proofs. Arrows go from the first three chapter boxes down to N1, and from the last box to A1 and to F1."}</metadata>
+<metadata id="m3-figure">{"name": "s24-rfc-map", "source": "figs/S24/s24-rfc-map.py", "function": "bookmap", "labels": ["fig:rfc-map"], "sha256": "037f36061e26963471957167f08266877e7c13a9f7f99dda1eb328aa4ff30773", "alt": "Quattro caselle in fila: funzioni, Capitoli 1-3; curve, Capitoli 4-7; pendenze e aree, Capitoli 8-10; modelli e ripasso, Capitoli 11 e 12. Sotto, tre caselle: N1, Analisi; A1, Algebra lineare; F1, Dimostrazioni. Dalle prime tre caselle dei capitoli partono frecce verso N1, dall'ultima verso A1 e verso F1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

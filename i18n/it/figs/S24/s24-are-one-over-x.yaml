@@ -1,0 +1,2 @@
+alt:
+  s24-are-one-over-x: Assi con x da 0 a 2,3 e y da 0 a 1,2. La curva y = 1/x scende da (1, 1) a (2, 1/2). L'intervallo da x = 1 a 2 è diviso in cinque pezzi. In ogni pezzo un rettangolo colorato ha per altezza il valore della curva all'estremo destro e sta sotto la curva, mentre sopra, un rettangolo disegnato con il solo contorno ha per altezza il valore all'estremo sinistro e sporge al di sopra della curva.

@@ -1,2 +1,4 @@
 (a)~Three rectangles: (a)~Tre rettangoli
 (b)~The area against the side: (b)~L'area in funzione del lato
+alt:
+  s24-ieq-opening: 'Due pannelli. A sinistra: assi da 0 a 10. Tre rettangoli hanno un vertice nell''origine: uno alto largo 2 e alto 8, un quadrato 5 per 5 (evidenziato) e uno basso largo 8 e alto 2. I loro vertici opposti stanno sulla retta tratteggiata x + y = 10. A destra: il grafico dell''area x(10 - x) in funzione di x da 0 a 10, una parabola rovesciata con punti per x da 1 a 9 e il vertice in (5, 25).'

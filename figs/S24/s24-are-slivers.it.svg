@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="295.04pt" height="158.71pt" viewBox="0 0 295.04 158.71">
 <!-- figure s24-are-slivers from figs/S24/s24-are-slivers.py, function slivers; fig:are-slivers -->
-<metadata id="m3-figure">{"name": "s24-are-slivers", "source": "figs/S24/s24-are-slivers.py", "function": "slivers", "labels": ["fig:are-slivers"], "sha256": "9ad70458deee0d20db490cc4d98e389cf8cfd1d67085e9ad3b0d84aabf755b33", "alt": "Two panels with the parabola y = x squared on [0, 1] and six strips of width 1/6. Left panel: the left rectangles are outlined, and on top of each a shaded sliver reaches up to the height of the right rectangle. Right panel: the six slivers are slid to the right, into the last strip, where they stack into one column of width 1/6 and height 1."}</metadata>
+<metadata id="m3-figure">{"name": "s24-are-slivers", "source": "figs/S24/s24-are-slivers.py", "function": "slivers", "labels": ["fig:are-slivers"], "sha256": "9ad70458deee0d20db490cc4d98e389cf8cfd1d67085e9ad3b0d84aabf755b33", "alt": "Due pannelli con la parabola y = x al quadrato su [0, 1] e sei strisce di larghezza 1/6. Pannello sinistro: i rettangoli della somma sinistra hanno il solo contorno, e sopra ciascuno un pezzo colorato sale fino all'altezza del rettangolo della somma destra. Pannello destro: i sei pezzi vengono spostati verso destra, nell'ultima striscia, dove si impilano in un'unica colonna di larghezza 1/6 e altezza 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

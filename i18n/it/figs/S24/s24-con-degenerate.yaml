@@ -1,3 +1,5 @@
 (a)~a point: (a)~un punto
 (b)~one line: (b)~una retta
 (c)~two lines: (c)~due rette
+alt:
+  s24-con-degenerate: 'Tre pannelli, ciascuno con la vista laterale di un cono a due falde a forma di X attraverso il vertice nell''origine. Pannello a: una linea orizzontale spessa per il vertice, che incontra il cono solo lì. Pannello b: una linea spessa passante per il vertice lungo il lato destro del cono. Pannello c: una linea spessa ripida passante per il vertice, inclinata di 80 gradi, che taglia il cono in due rette per il vertice.'

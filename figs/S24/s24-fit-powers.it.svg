@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.37pt" height="161.25pt" viewBox="0 0 301.37 161.25">
 <!-- figure s24-fit-powers from figs/S24/s24-fit-powers.py, function powers; fig:fit-powers -->
-<metadata id="m3-figure">{"name": "s24-fit-powers", "source": "figs/S24/s24-fit-powers.py", "function": "powers", "labels": ["fig:fit-powers"], "sha256": "44b22ff6b6000e11c29f5c550d5738d185b6bb0db23fa466821348ecda1b0980", "alt": "Two panels. Left: on ordinary axes with x from 0 to 3, the graphs of x to the minus 1, square root of x, x, x squared and x cubed, all through the point (1, 1). Right: the same functions with log x from minus 0.5 to 0.5 across and log y up; each graph is a straight line through the origin, with slopes minus 1, one half, 1, 2 and 3."}</metadata>
+<metadata id="m3-figure">{"name": "s24-fit-powers", "source": "figs/S24/s24-fit-powers.py", "function": "powers", "labels": ["fig:fit-powers"], "sha256": "44b22ff6b6000e11c29f5c550d5738d185b6bb0db23fa466821348ecda1b0980", "alt": "Due pannelli. A sinistra: su assi ordinari con x da 0 a 3, i grafici di x elevato a -1, radice quadrata di x, x, x al quadrato e x al cubo, tutti passanti per il punto (1, 1). A destra: le stesse funzioni con log x da -0,5 a 0,5 sull'asse orizzontale e log y in verticale; ogni grafico è una retta passante per l'origine, con pendenze -1, un mezzo, 1, 2 e 3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

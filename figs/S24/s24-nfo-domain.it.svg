@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="304.03pt" height="113.76pt" viewBox="0 0 304.03 113.76">
 <!-- figure s24-nfo-domain from figs/S24/s24-nfo-domain.py, function domain; fig:nfo-domain -->
-<metadata id="m3-figure">{"name": "s24-nfo-domain", "source": "figs/S24/s24-nfo-domain.py", "function": "domain", "labels": ["fig:nfo-domain"], "sha256": "6a7ffd2c7c639a7a3e0d01e4100928fc39455b0f77f8a889db32c5ca17810cfd", "alt": "Three number lines from minus 3 to 3, one above the other. Top, labelled 4 minus x squared greater than 0: a thick segment from minus 2 to 2 with open circles at both ends. Middle, labelled x not equal to 1: the whole line thick, with an open circle at 1. Bottom, labelled the domain: thick segments from minus 2 to 1 and from 1 to 2, with open circles at minus 2, 1 and 2."}</metadata>
+<metadata id="m3-figure">{"name": "s24-nfo-domain", "source": "figs/S24/s24-nfo-domain.py", "function": "domain", "labels": ["fig:nfo-domain"], "sha256": "6a7ffd2c7c639a7a3e0d01e4100928fc39455b0f77f8a889db32c5ca17810cfd", "alt": "Tre rette dei numeri da -3 a 3, una sopra l'altra. In alto, con la scritta 4 meno x al quadrato maggiore di 0: un segmento spesso da -2 a 2 con cerchi vuoti a entrambe le estremità. Al centro, con la scritta x diverso da 1: tutta la retta spessa, con un cerchio vuoto in 1. In basso, con la scritta «dominio»: segmenti spessi da -2 a 1 e da 1 a 2, con cerchi vuoti in -2, 1 e 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

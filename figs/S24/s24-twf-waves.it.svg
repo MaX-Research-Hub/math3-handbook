@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="127.9pt" viewBox="0 0 378.1 127.9">
 <!-- figure s24-twf-waves from figs/S24/s24-twf-waves.py, function waves; fig:twf-waves -->
-<metadata id="m3-figure">{"name": "s24-twf-waves", "source": "figs/S24/s24-twf-waves.py", "function": "waves", "labels": ["fig:twf-waves"], "sha256": "007f50c3c0fa565a957cb1f5ed85414d314efcfb0a9678d7c52cf4e0a9533a78", "alt": "Two waves between -1 and 1 over the interval from -2 pi to 2 pi. The sine wave passes through the origin; the cosine wave has a top at (0, 1). A short arrow goes from the top of the sine at pi over 2 to the top of the cosine at 0, showing a shift of pi over 2 to the left. A bracket under the x-axis from 0 to 2 pi is labelled period 2 pi."}</metadata>
+<metadata id="m3-figure">{"name": "s24-twf-waves", "source": "figs/S24/s24-twf-waves.py", "function": "waves", "labels": ["fig:twf-waves"], "sha256": "007f50c3c0fa565a957cb1f5ed85414d314efcfb0a9678d7c52cf4e0a9533a78", "alt": "Due onde tra -1 e 1 sull'intervallo da -2π a 2π. L'onda sinusoidale passa per l'origine; l'onda cosinoidale ha un massimo in (0, 1). Una freccia breve va dal massimo del seno in π/2 al massimo del coseno in 0, mostrando uno spostamento di π/2 a sinistra. Una graffa sotto l'asse x da 0 a 2π porta la scritta «periodo 2π»."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

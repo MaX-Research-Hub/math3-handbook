@@ -7,3 +7,5 @@ Saturn: Saturno
 Uranus: Urano
 Neptune: Nettuno
 $\text{slope } \tfrac32$: $\text{pendenza } \tfrac32$
+alt:
+  s24-fit-kepler: Asse orizzontale con log a da -0,5 a 1,5 e asse verticale con log T da -0,7 a 2,3. Sei punti pieni, Mercurio, Venere, Terra, Marte, Giove e Saturno, e due punti vuoti, Urano e Nettuno, tutti su una retta passante per l'origine con pendenza 1,5.

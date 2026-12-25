@@ -1,2 +1,4 @@
 f rises: f cresce
 f falls: f decresce
+alt:
+  s24-sec-slope-function: 'Due pannelli, uno sopra l''altro, con lo stesso asse delle x da -2 a 2. Sopra: la cubica y = x al cubo meno 3x, che sale fino a un massimo in (-1, 2), scende fino a un minimo in (1, -2) e risale, con tangenti orizzontali brevi nel massimo e nel minimo. Sotto: la parabola y = 3 x al quadrato meno 3, positiva fuori da -1 e 1, negativa tra -1 e 1, con il punto più basso -3 in 0. Linee tratteggiate verticali in x = -1 e x = 1 uniscono i due pannelli.'

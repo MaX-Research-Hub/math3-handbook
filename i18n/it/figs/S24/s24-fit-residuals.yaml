@@ -1,3 +1,5 @@
 point of the means: punto delle medie
 (a)~the line of two groups: (a)~la retta di due gruppi
 (b)~residual plot: (b)~grafico dei residui
+alt:
+  s24-fit-residuals: 'Due pannelli. A sinistra: i sei punti degli spazi di arresto e una retta d = v meno 18,7 passante per il punto delle medie, segnato con un cerchietto vuoto; brevi segmenti verticali uniscono ogni punto alla retta. I punti agli estremi stanno sopra la retta e quelli centrali sotto. A destra: il grafico dei residui, sei punti alle ordinate 6,7, -1,3, -5,3, -5,3, -1,3 e 6,7 attorno a una linea tratteggiata a zero, che formano una U.'

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.1pt" height="129.79pt" viewBox="0 0 377.1 129.79">
 <!-- figure s24-rfc-rectangles from figs/S24/s24-rfc-rectangles.py, function rectangles; fig:rfc-rectangles -->
-<metadata id="m3-figure">{"name": "s24-rfc-rectangles", "source": "figs/S24/s24-rfc-rectangles.py", "function": "rectangles", "labels": ["fig:rfc-rectangles"], "sha256": "5839203437be99cf033076966127f74ba1871f6995288fd41cda5de34fb0fe48", "alt": "Two panels, each with the curve y = 2 to the x for x from 0 to 1.15 and four rectangles of width 1/4 on the interval from 0 to 1. Panel a: the rectangles take their heights at the left ends and stay under the curve, with total area 1.321. Panel b: they take their heights at the right ends and reach over the curve, with total area 1.571."}</metadata>
+<metadata id="m3-figure">{"name": "s24-rfc-rectangles", "source": "figs/S24/s24-rfc-rectangles.py", "function": "rectangles", "labels": ["fig:rfc-rectangles"], "sha256": "5839203437be99cf033076966127f74ba1871f6995288fd41cda5de34fb0fe48", "alt": "Due pannelli, ciascuno con la curva y = 2 alla x per x da 0 a 1,15 e quattro rettangoli di larghezza 1/4 sull'intervallo da 0 a 1. Pannello a: i rettangoli prendono la loro altezza agli estremi sinistri e restano sotto la curva, con area totale 1,321. Pannello b: prendono la loro altezza agli estremi destri e sporgono sopra la curva, con area totale 1,571."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

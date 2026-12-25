@@ -1,2 +1,4 @@
 '$\text{top: } 2$': '$\text{massimo: } 2$'
 $2\pi \approx 6.28 \text{ per arch}$: $2\pi \approx 6.28 \text{ per arco}$
+alt:
+  s24-pmc-opening: 'La linea orizzontale del terreno. Sopra poggiano cinque circonferenze di raggio 1, con centro in x = 0; 1,57; 3,14; 4,71 e 6,28. Su ogni circonferenza un punto segna il catarifrangente: in basso nella prima, a sinistra nella seconda, in alto nella terza, a destra nella quarta e in basso nella quinta. Un arco spesso che passa per questi punti sale dal terreno in x = 0 fino all''altezza 2 in x = 3,14 e torna al terreno in x = 6,28.'

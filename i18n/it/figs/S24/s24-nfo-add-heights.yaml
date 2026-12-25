@@ -1,0 +1,2 @@
+alt:
+  s24-nfo-add-heights: Assi con x da 0 a 4,5 e y da 0 a 5. La retta tratteggiata y = x e la curva tratteggiata y = 1/x si intersecano in (1, 1). La curva continua y = x + 1/x scende dall'alto vicino all'asse y, raggiunge il suo punto più basso (1, 2) e poi risale restando poco sopra la retta y = x. Per x = 1/2, 1 e 3, una barra scura dall'asse fino alla retta y = x regge una barra chiara di altezza 1/x, e la sommità della barra chiara tocca la curva continua.

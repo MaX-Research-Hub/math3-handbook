@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.07pt" height="140.7pt" viewBox="0 0 300.07 140.7">
 <!-- figure s24-fit-stopping from figs/S24/s24-fit-stopping.py, function stopping; fig:fit-stopping -->
-<metadata id="m3-figure">{"name": "s24-fit-stopping", "source": "figs/S24/s24-fit-stopping.py", "function": "stopping", "labels": ["fig:fit-stopping"], "sha256": "cfb85f13ea16ca06f9603d9ef93e0ddcaffb22440177b893ad18694b8ff7a458", "alt": "Two panels. Left: the stopping distance d against the speed v from 0 to 120, six dots from 8 to 108 on a curve that bends upwards. Right: the first differences 12, 16, 20, 24 and 28 drawn at v = 30, 50, 70, 90 and 110; they lie on a straight line."}</metadata>
+<metadata id="m3-figure">{"name": "s24-fit-stopping", "source": "figs/S24/s24-fit-stopping.py", "function": "stopping", "labels": ["fig:fit-stopping"], "sha256": "cfb85f13ea16ca06f9603d9ef93e0ddcaffb22440177b893ad18694b8ff7a458", "alt": "Due pannelli. A sinistra: lo spazio di arresto d in funzione della velocità v da 0 a 120, sei punti con altezze da 8 a 108 su una curva che si piega verso l'alto. A destra: le prime differenze 12, 16, 20, 24 e 28 disegnate per v = 30, 50, 70, 90 e 110; stanno su una retta."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

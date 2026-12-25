@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="295.04pt" height="161.13pt" viewBox="0 0 295.04 161.13">
 <!-- figure s24-are-left-right from figs/S24/s24-are-left-right.py, function left_right; fig:are-left-right -->
-<metadata id="m3-figure">{"name": "s24-are-left-right", "source": "figs/S24/s24-are-left-right.py", "function": "left_right", "labels": ["fig:are-left-right"], "sha256": "a8a7c75c76b763b7620366f3e45f8d1e8a998b3890a42d84ddd036f7f9fc9dcb", "alt": "Two panels, each with the parabola y = x squared on [0, 1] and four rectangles of width 1/4. Left panel, the left sum: each rectangle has the height of the curve at its left edge, so all four lie under the curve and the first has height 0. Right panel, the right sum: each rectangle has the height at its right edge, so all four stick out above the curve and the last has height 1."}</metadata>
+<metadata id="m3-figure">{"name": "s24-are-left-right", "source": "figs/S24/s24-are-left-right.py", "function": "left_right", "labels": ["fig:are-left-right"], "sha256": "a8a7c75c76b763b7620366f3e45f8d1e8a998b3890a42d84ddd036f7f9fc9dcb", "alt": "Due pannelli, ciascuno con la parabola y = x al quadrato su [0, 1] e quattro rettangoli di larghezza 1/4. Pannello di sinistra, la somma sinistra: ogni rettangolo ha per altezza il valore della curva al bordo sinistro, quindi tutti e quattro stanno sotto la curva e il primo ha altezza 0. Pannello di destra, la somma destra: ogni rettangolo ha per altezza il valore al bordo destro, quindi tutti e quattro sporgono sopra la curva e l'ultimo ha altezza 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

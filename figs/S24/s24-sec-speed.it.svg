@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.94pt" height="154.85pt" viewBox="0 0 298.94 154.85">
 <!-- figure s24-sec-speed from figs/S24/s24-sec-speed.py, function speed; fig:sec-speed -->
-<metadata id="m3-figure">{"name": "s24-sec-speed", "source": "figs/S24/s24-sec-speed.py", "function": "speed", "labels": ["fig:sec-speed"], "sha256": "75e1cb4d4b8a91ba998f2aa669d35aac999c73d96e5c15b8053e19e43d8ded71", "alt": "Axes with the time t from 0 to 3.3 seconds and the distance d from 0 to 55 metres. The curve d = 5 t squared rises more and more steeply. A line joins the points at t = 1 and t = 3, with slope 20, and a less steep line joins the points at t = 1 and t = 2, with slope 15."}</metadata>
+<metadata id="m3-figure">{"name": "s24-sec-speed", "source": "figs/S24/s24-sec-speed.py", "function": "speed", "labels": ["fig:sec-speed"], "sha256": "75e1cb4d4b8a91ba998f2aa669d35aac999c73d96e5c15b8053e19e43d8ded71", "alt": "Assi con il tempo t da 0 a 3,3 secondi e la distanza d da 0 a 55 metri. La curva d = 5 t al quadrato sale sempre più ripida. Una retta unisce i punti corrispondenti a t = 1 e t = 3, con pendenza 20, e una retta meno ripida unisce i punti corrispondenti a t = 1 e t = 2, con pendenza 15."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

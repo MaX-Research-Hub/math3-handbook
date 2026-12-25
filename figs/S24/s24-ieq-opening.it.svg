@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.72pt" height="187.69pt" viewBox="0 0 302.72 187.69">
 <!-- figure s24-ieq-opening from figs/S24/s24-ieq-opening.py, function opening; fig:ieq-opening -->
-<metadata id="m3-figure">{"name": "s24-ieq-opening", "source": "figs/S24/s24-ieq-opening.py", "function": "opening", "labels": ["fig:ieq-opening"], "sha256": "45f0062a17ffd7b3c0a2be2b93810cdfb060483aa56a150ba82705c1e04a4c4f", "alt": "Two panels. Left: axes from 0 to 10. Three rectangles share the corner at the origin: a tall one 2 wide and 8 high, a square 5 by 5 (shaded), and a flat one 8 wide and 2 high. Their far corners lie on the dashed line x + y = 10. Right: the graph of the area x(10 - x) against x from 0 to 10, an upside-down parabola with dots at x = 1 to 9 and its top at (5, 25)."}</metadata>
+<metadata id="m3-figure">{"name": "s24-ieq-opening", "source": "figs/S24/s24-ieq-opening.py", "function": "opening", "labels": ["fig:ieq-opening"], "sha256": "45f0062a17ffd7b3c0a2be2b93810cdfb060483aa56a150ba82705c1e04a4c4f", "alt": "Due pannelli. A sinistra: assi da 0 a 10. Tre rettangoli hanno un vertice nell'origine: uno alto largo 2 e alto 8, un quadrato 5 per 5 (evidenziato) e uno basso largo 8 e alto 2. I loro vertici opposti stanno sulla retta tratteggiata x + y = 10. A destra: il grafico dell'area x(10 - x) in funzione di x da 0 a 10, una parabola rovesciata con punti per x da 1 a 9 e il vertice in (5, 25)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

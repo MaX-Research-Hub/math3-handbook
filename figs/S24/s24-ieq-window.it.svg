@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.5pt" height="180.49pt" viewBox="0 0 301.5 180.49">
 <!-- figure s24-ieq-window from figs/S24/s24-ieq-window.py, function window; fig:ieq-window -->
-<metadata id="m3-figure">{"name": "s24-ieq-window", "source": "figs/S24/s24-ieq-window.py", "function": "window", "labels": ["fig:ieq-window"], "sha256": "a8b913798413421bdd63c4be5aec3a00e1e97b56a93411affeb47622cbdc61c4", "alt": "Two panels. Left: the parabola y = x squared for x from 0 to 2.6, with a small shaded box around the point (2, 4). Right: the box enlarged, with x from 1.85 to 2.15 and y from 3.5 to 4.5. The shaded band from y = 3.59 to 4.41 spans x from 1.9 to 2.1, and the parabola crosses the band from (1.9, 3.61) to (2.1, 4.41), staying inside it."}</metadata>
+<metadata id="m3-figure">{"name": "s24-ieq-window", "source": "figs/S24/s24-ieq-window.py", "function": "window", "labels": ["fig:ieq-window"], "sha256": "a8b913798413421bdd63c4be5aec3a00e1e97b56a93411affeb47622cbdc61c4", "alt": "Due pannelli. A sinistra: la parabola y = x al quadrato per x da 0 a 2,6, con un piccolo riquadro colorato attorno al punto (2, 4). A destra: il riquadro ingrandito, con x da 1,85 a 2,15 e y da 3,5 a 4,5. La fascia colorata da y = 3,59 a 4,41 si estende per x da 1,9 a 2,1, e la parabola attraversa la fascia da (1,9; 3,61) a (2,1; 4,41), restando al suo interno."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

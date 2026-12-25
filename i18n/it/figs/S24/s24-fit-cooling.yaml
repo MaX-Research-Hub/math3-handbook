@@ -1,2 +1,4 @@
 (a)~temperature: (a)~temperatura
 (b)~semi-log plot: (b)~grafico semilogaritmico
+alt:
+  s24-fit-cooling: 'Due pannelli. A sinistra: la temperatura T in funzione del tempo t da 0 a 30 minuti, sette punti che scendono da 90 a 46,5 lungo una curva che si appiattisce sopra una linea orizzontale tratteggiata a 20. A destra: i logaritmi. I punti del logaritmo di T meno 20 scendono da 1,85 a 1,42 lungo una retta. I punti del logaritmo di T scendono da 1,95 a 1,67 lungo una curva.'

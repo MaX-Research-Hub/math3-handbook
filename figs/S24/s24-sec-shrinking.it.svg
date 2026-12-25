@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="303.39pt" height="179.87pt" viewBox="0 0 303.39 179.87">
 <!-- figure s24-sec-shrinking from figs/S24/s24-sec-shrinking.py, function shrinking; fig:sec-shrinking -->
-<metadata id="m3-figure">{"name": "s24-sec-shrinking", "source": "figs/S24/s24-sec-shrinking.py", "function": "shrinking", "labels": ["fig:sec-shrinking"], "sha256": "50a700af752ca5f31b74b8227369df1747639b588295d1ee907594bdb7c4c65b", "alt": "The parabola y = x squared for x from -0.2 to 2.2, with the point (1, 1). Five thin lines pass through (1, 1) and second points of the parabola at x = 2, 1.5, 1.25, 0 and 0.5. They fan around a dashed line of slope 2 through (1, 1), which touches the parabola there."}</metadata>
+<metadata id="m3-figure">{"name": "s24-sec-shrinking", "source": "figs/S24/s24-sec-shrinking.py", "function": "shrinking", "labels": ["fig:sec-shrinking"], "sha256": "50a700af752ca5f31b74b8227369df1747639b588295d1ee907594bdb7c4c65b", "alt": "La parabola y = x al quadrato per x da -0,2 a 2,2, con il punto (1, 1). Cinque rette sottili passano per (1, 1) e per i secondi punti della parabola in x = 2; 1,5; 1,25; 0 e 0,5. Si aprono a ventaglio attorno a una retta tratteggiata di pendenza 2 passante per (1, 1), che tocca la parabola in quel punto."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

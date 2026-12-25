@@ -1,0 +1,2 @@
+alt:
+  s24-sql-squeeze: Assi con n da 0 a 30 e l'altezza da -1 a 1. Due file di punti vuoti sulle curve 1/n in alto e -1/n in basso, che si avvicinano entrambe all'asse n. In mezzo, i punti pieni di sin(n)/n saltano su e giù, sempre più stretti attorno a 0.

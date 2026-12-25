@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.07pt" height="187.69pt" viewBox="0 0 301.07 187.69">
 <!-- figure s24-ieq-fixed-area from figs/S24/s24-ieq-fixed-area.py, function fixed_area; fig:ieq-fixed-area -->
-<metadata id="m3-figure">{"name": "s24-ieq-fixed-area", "source": "figs/S24/s24-ieq-fixed-area.py", "function": "fixed_area", "labels": ["fig:ieq-fixed-area"], "sha256": "ba33ef69852df61b82ab4e60d0d05f21620284ec4d02961131590e2a93c555a3", "alt": "Two panels. Left: axes from 0 to 13; the curve xy = 36 from (3, 12) to (12, 3); three rectangles from the origin with far corners (4, 9), (6, 6) and (9, 4) on the curve, the square shaded. Right: the graph of the perimeter 2(x + 36/x) for x from 2.5 to 16, a valley with its lowest point (6, 24) and the values 26 at x = 4 and x = 9 marked."}</metadata>
+<metadata id="m3-figure">{"name": "s24-ieq-fixed-area", "source": "figs/S24/s24-ieq-fixed-area.py", "function": "fixed_area", "labels": ["fig:ieq-fixed-area"], "sha256": "ba33ef69852df61b82ab4e60d0d05f21620284ec4d02961131590e2a93c555a3", "alt": "Due pannelli. A sinistra: assi da 0 a 13; la curva xy = 36 da (3, 12) a (12, 3); tre rettangoli con un vertice nell'origine e i vertici opposti in (4, 9), (6, 6) e (9, 4) sulla curva, quello quadrato è colorato. A destra: il grafico del perimetro 2(x + 36/x) per x da 2,5 a 16, una valle con punto più basso (6, 24) e i valori 26 in x = 4 e x = 9 segnati."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

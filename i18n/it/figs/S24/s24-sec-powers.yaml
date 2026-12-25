@@ -1,2 +1,4 @@
 (a)~slopes 2, 3 and 4: (a)~pendenze 2, 3 e 4
 (b)~slopes $\frac12$ and $-1$: (b)~pendenze $\frac12$ e $-1$
+alt:
+  s24-sec-powers: 'Due pannelli. Pannello a: le curve x al quadrato, x al cubo e x alla quarta per x da 0 a circa 1,3, tutte per il punto (1, 1), con tangenti tratteggiate brevi in quel punto, di pendenze 2, 3 e 4. Pannello b: le curve radice quadrata di x e 1 su x per x da 0,3 a 2,5, che si intersecano in (1, 1), con tangenti tratteggiate di pendenze un mezzo e meno uno.'

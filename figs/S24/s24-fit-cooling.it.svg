@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.94pt" height="147.93pt" viewBox="0 0 298.94 147.93">
 <!-- figure s24-fit-cooling from figs/S24/s24-fit-cooling.py, function cooling; fig:fit-cooling -->
-<metadata id="m3-figure">{"name": "s24-fit-cooling", "source": "figs/S24/s24-fit-cooling.py", "function": "cooling", "labels": ["fig:fit-cooling"], "sha256": "fb8e4dc8cfe05b8353c736b8317333369357697f4537ae26cf41f15f5a526160", "alt": "Two panels. Left: the temperature T against the time t from 0 to 30 minutes, seven dots falling from 90 to 46.5 along a curve that flattens, above a dashed horizontal line at 20. Right: the logarithms. The dots of log of T minus 20 fall from 1.85 to 1.42 along a straight line. The dots of log T fall from 1.95 to 1.67 and bend."}</metadata>
+<metadata id="m3-figure">{"name": "s24-fit-cooling", "source": "figs/S24/s24-fit-cooling.py", "function": "cooling", "labels": ["fig:fit-cooling"], "sha256": "fb8e4dc8cfe05b8353c736b8317333369357697f4537ae26cf41f15f5a526160", "alt": "Due pannelli. A sinistra: la temperatura T in funzione del tempo t da 0 a 30 minuti, sette punti che scendono da 90 a 46,5 lungo una curva che si appiattisce sopra una linea orizzontale tratteggiata a 20. A destra: i logaritmi. I punti del logaritmo di T meno 20 scendono da 1,85 a 1,42 lungo una retta. I punti del logaritmo di T scendono da 1,95 a 1,67 lungo una curva."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

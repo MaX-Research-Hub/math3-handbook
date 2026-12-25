@@ -1,0 +1,2 @@
+alt:
+  s24-pmc-plot: Assi con x da 0 a 4,5 e y da -3 a 3. Una curva con un cappio e due code. Parte in basso a destra vicino a (4,4, -3), passa per (4, -2) con t = -2, sale attraverso (3, 0), raggiunge (1, 2) con t = -1, gira passando per l'origine con t = 0 fino a (1, -2) con t = 1, risale di nuovo per (3, 0) e prosegue fino a (4, 2) con t = 2. Le frecce sulla curva indicano il verso in cui t cresce.

@@ -1,0 +1,2 @@
+alt:
+  s24-sql-e-speed: Asse orizzontale con n da 0 a 20 e un'altezza in scala logaritmica da 10 elevato a -10 a 1. Una fila di punti per l'errore di (1 + 1/n) elevato a n scende lentamente, da circa 0,7 a circa 0,065. Una seconda fila per l'errore delle somme di 1/k! cala rapidamente, sotto 10 elevato a -9 per n = 12.

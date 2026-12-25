@@ -1,0 +1,2 @@
+alt:
+  s24-ieq-sum-distances: Assi con x da -6 a 4 e y da 0 a 9. Il grafico di y = |x - 1| + |x + 3| decresce con pendenza -2 fino al punto (-3, 4), resta orizzontale all'altezza 4 fino al punto (1, 4), poi cresce con pendenza 2. La retta tratteggiata y = 6 lo incontra in (-4, 6) e (2, 6). L'asse delle x è spesso da -4 a 2.

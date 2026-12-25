@@ -1,2 +1,4 @@
 (a)~ordinary axes: (a)~assi ordinari
 (b)~log-log plot: (b)~grafico bilogaritmico
+alt:
+  s24-fit-powers: 'Due pannelli. A sinistra: su assi ordinari con x da 0 a 3, i grafici di x elevato a -1, radice quadrata di x, x, x al quadrato e x al cubo, tutti passanti per il punto (1, 1). A destra: le stesse funzioni con log x da -0,5 a 0,5 sull''asse orizzontale e log y in verticale; ogni grafico è una retta passante per l''origine, con pendenze -1, un mezzo, 1, 2 e 3.'

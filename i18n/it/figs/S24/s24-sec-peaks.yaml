@@ -3,3 +3,5 @@ valley: valle
 (a)~a peak and a valley: (a)~un picco e una valle
 flat point: punto piatto
 (b)~a flat point: (b)~un punto piatto
+alt:
+  s24-sec-peaks: 'Due pannelli. Pannello a: la cubica x al cubo meno 3x, con una tangente orizzontale tratteggiata sopra il massimo in (-1, 2) e un''altra sotto il minimo in (1, -2). Pannello b: la cubica x al cubo per l''origine, dove la tangente è l''asse delle x; la curva sta sotto l''asse a sinistra e sopra a destra, un flesso.'

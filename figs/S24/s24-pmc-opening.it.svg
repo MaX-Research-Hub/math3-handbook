@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.16pt" height="93.54pt" viewBox="0 0 302.16 93.54">
 <!-- figure s24-pmc-opening from figs/S24/s24-pmc-opening.py, function opening; fig:pmc-opening -->
-<metadata id="m3-figure">{"name": "s24-pmc-opening", "source": "figs/S24/s24-pmc-opening.py", "function": "opening", "labels": ["fig:pmc-opening"], "sha256": "de83c17283a1768d6a33d5cff79e2fe6a2886c0b5a4a8a5558e37391ea05903b", "alt": "A horizontal ground line. Five circles of radius 1 stand on it, centred at x = 0, 1.57, 3.14, 4.71 and 6.28. On each circle a dot marks the reflector: at the bottom of the first, at the left of the second, at the top of the third, at the right of the fourth and at the bottom of the fifth. A thick arch through these dots rises from the ground at x = 0 to the height 2 at x = 3.14 and comes back to the ground at x = 6.28."}</metadata>
+<metadata id="m3-figure">{"name": "s24-pmc-opening", "source": "figs/S24/s24-pmc-opening.py", "function": "opening", "labels": ["fig:pmc-opening"], "sha256": "de83c17283a1768d6a33d5cff79e2fe6a2886c0b5a4a8a5558e37391ea05903b", "alt": "La linea orizzontale del terreno. Sopra poggiano cinque circonferenze di raggio 1, con centro in x = 0; 1,57; 3,14; 4,71 e 6,28. Su ogni circonferenza un punto segna il catarifrangente: in basso nella prima, a sinistra nella seconda, in alto nella terza, a destra nella quarta e in basso nella quinta. Un arco spesso che passa per questi punti sale dal terreno in x = 0 fino all'altezza 2 in x = 3,14 e torna al terreno in x = 6,28."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

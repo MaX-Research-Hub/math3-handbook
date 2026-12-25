@@ -1,2 +1,4 @@
 '(a)~left sum: $1.321$': '(a)~somma sinistra: $1.321$'
 '(b)~right sum: $1.571$': '(b)~somma destra: $1.571$'
+alt:
+  s24-rfc-rectangles: 'Due pannelli, ciascuno con la curva y = 2 alla x per x da 0 a 1,15 e quattro rettangoli di larghezza 1/4 sull''intervallo da 0 a 1. Pannello a: i rettangoli prendono la loro altezza agli estremi sinistri e restano sotto la curva, con area totale 1,321. Pannello b: prendono la loro altezza agli estremi destri e sporgono sopra la curva, con area totale 1,571.'

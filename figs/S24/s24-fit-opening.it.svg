@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.29pt" height="154.44pt" viewBox="0 0 300.29 154.44">
 <!-- figure s24-fit-opening from figs/S24/s24-fit-opening.py, function opening; fig:fit-opening -->
-<metadata id="m3-figure">{"name": "s24-fit-opening", "source": "figs/S24/s24-fit-opening.py", "function": "opening", "labels": ["fig:fit-opening"], "sha256": "7d05fed5ddfb8aa7c304cbdeb039f6f7708a0dad5a3a78442527c1d9bcdc51ae", "alt": "Axes with the distance a from 0 to 10 astronomical units across and the period T from 0 to 30 years up. Six dots: Mercury, Venus, Earth and Mars crowd near the origin, Jupiter is at 5.2 and 11.9, and Saturn at 9.5 and 29.5. A thin curve through them bends upwards."}</metadata>
+<metadata id="m3-figure">{"name": "s24-fit-opening", "source": "figs/S24/s24-fit-opening.py", "function": "opening", "labels": ["fig:fit-opening"], "sha256": "7d05fed5ddfb8aa7c304cbdeb039f6f7708a0dad5a3a78442527c1d9bcdc51ae", "alt": "Assi con la distanza da 0 a 10 unità astronomiche in orizzontale e il periodo T da 0 a 30 anni in verticale. Sei punti: Mercurio, Venere, Terra e Marte sono raccolti vicino all'origine, Giove è in (5,2; 11,9) e Saturno in (9,5; 29,5). Una curva sottile che passa per i punti si piega verso l'alto."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

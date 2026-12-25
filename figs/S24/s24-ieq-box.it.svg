@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="304.8pt" height="184.08pt" viewBox="0 0 304.8 184.08">
 <!-- figure s24-ieq-box from figs/S24/s24-ieq-box.py, function box; fig:ieq-box -->
-<metadata id="m3-figure">{"name": "s24-ieq-box", "source": "figs/S24/s24-ieq-box.py", "function": "box", "labels": ["fig:ieq-box"], "sha256": "1be6722774ff20e0a30d3c7c7d92024f124d3fc63f8ac77da8fe5a100aabdf08", "alt": "Two panels. Left: a square sheet of side 12 with a small shaded square of side x = 2 at each corner, cut out, and dashed fold lines around the middle square of side 12 - 2x. Right: the graph of V = x(12 - 2x) squared for x from 0 to 6, a hump with its top at (2, 128), falling to 0 at x = 6."}</metadata>
+<metadata id="m3-figure">{"name": "s24-ieq-box", "source": "figs/S24/s24-ieq-box.py", "function": "box", "labels": ["fig:ieq-box"], "sha256": "1be6722774ff20e0a30d3c7c7d92024f124d3fc63f8ac77da8fe5a100aabdf08", "alt": "Due pannelli. A sinistra: un quadrato di lato 12 con un quadratino colorato di lato x = 2 tagliato in ciascun angolo, e linee tratteggiate di piega attorno al quadrato centrale di lato 12 - 2x. A destra: il grafico di V = x(12 - 2x) al quadrato per x da 0 a 6, una gobba con il massimo in (2, 128), che scende a 0 per x = 6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

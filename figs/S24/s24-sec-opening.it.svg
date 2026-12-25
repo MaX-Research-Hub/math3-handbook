@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="208.78pt" height="168.86pt" viewBox="0 0 208.78 168.86">
 <!-- figure s24-sec-opening from figs/S24/s24-sec-opening.py, function opening; fig:sec-opening -->
-<metadata id="m3-figure">{"name": "s24-sec-opening", "source": "figs/S24/s24-sec-opening.py", "function": "opening", "labels": ["fig:sec-opening"], "sha256": "be6f9feb13862c3df078b96b1439a757a4f0ae798c4113a58207d175e4038fae", "alt": "The rising curve y = 2 to the x for x from -1.6 to 1.6, through the point (0, 1). Two thin lines pass through (0, 1): one to the point (1, 2) of the curve, with slope 1, and one to the point (-1, 0.5), with slope 0.5. A dashed line of slope 0.693 between them touches the curve at (0, 1)."}</metadata>
+<metadata id="m3-figure">{"name": "s24-sec-opening", "source": "figs/S24/s24-sec-opening.py", "function": "opening", "labels": ["fig:sec-opening"], "sha256": "be6f9feb13862c3df078b96b1439a757a4f0ae798c4113a58207d175e4038fae", "alt": "La curva crescente y = 2 alla x per x da -1,6 a 1,6, passante per il punto (0, 1). Due rette sottili passano per (0, 1): una verso il punto (1, 2) della curva, con pendenza 1, e una verso il punto (-1, 0,5), con pendenza 0,5. Una retta tratteggiata di pendenza 0,693 tra le due è tangente alla curva in (0, 1)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

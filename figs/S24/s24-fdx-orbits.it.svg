@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="240.56pt" height="208.75pt" viewBox="0 0 240.56 208.75">
 <!-- figure s24-fdx-orbits from figs/S24/s24-fdx-orbits.py, function orbits; fig:fdx-orbits -->
-<metadata id="m3-figure">{"name": "s24-fdx-orbits", "source": "figs/S24/s24-fdx-orbits.py", "function": "orbits", "labels": ["fig:fdx-orbits"], "sha256": "0e8fc7ba0c54cca214dbb821b4ae0325fae9ccb59e0e8d38e4abcac82346193a", "alt": "The Sun at the centre of four circles of radii 1, 5.2, 9.5 and 30.1, the orbits of Earth, Jupiter, Saturn and Neptune. A long thin ellipse, the orbit of Halley's comet, passes just inside the Earth's orbit near the Sun and stretches out to the left beyond the orbit of Neptune, 35 units from the Sun."}</metadata>
+<metadata id="m3-figure">{"name": "s24-fdx-orbits", "source": "figs/S24/s24-fdx-orbits.py", "function": "orbits", "labels": ["fig:fdx-orbits"], "sha256": "0e8fc7ba0c54cca214dbb821b4ae0325fae9ccb59e0e8d38e4abcac82346193a", "alt": "Il Sole al centro di quattro circonferenze di raggi 1, 5,2, 9,5 e 30,1, le orbite della Terra, Giove, Saturno e Nettuno. Un'ellisse lunga e sottile, l'orbita della cometa di Halley, vicino al Sole passa appena dentro l'orbita della Terra e si estende a sinistra oltre l'orbita di Nettuno, a 35 unità dal Sole."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

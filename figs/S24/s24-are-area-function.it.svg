@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="326.53pt" height="162.39pt" viewBox="0 0 326.53 162.39">
 <!-- figure s24-are-area-function from figs/S24/s24-are-area-function.py, function area_function; fig:are-area-function -->
-<metadata id="m3-figure">{"name": "s24-are-area-function", "source": "figs/S24/s24-are-area-function.py", "function": "area_function", "labels": ["fig:are-area-function"], "sha256": "d7e0baff251fe4ae34f9db0619bf661bcc5e70ed2d8ca9247a34a54469d5028a", "alt": "Two panels. Left panel: the parabola y = t squared for t from 0 to 1.6, with the region under it from 0 to x = 1.3 shaded and marked A(x). Right panel: the graph of A(x) = x cubed over 3 for x from 0 to 1.6, rising slowly and then faster, with the tangent line at the point (1, 1/3); the tangent has slope 1."}</metadata>
+<metadata id="m3-figure">{"name": "s24-are-area-function", "source": "figs/S24/s24-are-area-function.py", "function": "area_function", "labels": ["fig:are-area-function"], "sha256": "d7e0baff251fe4ae34f9db0619bf661bcc5e70ed2d8ca9247a34a54469d5028a", "alt": "Due pannelli. Pannello sinistro: la parabola y = t al quadrato per t da 0 a 1,6, con la regione sotto la curva da 0 fino a x = 1,3 colorata e contrassegnata A(x). Pannello destro: il grafico di A(x) = x al cubo su 3 per x da 0 a 1,6, che cresce lentamente e poi più rapidamente, con la retta tangente nel punto (1, 1/3); la tangente ha pendenza 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

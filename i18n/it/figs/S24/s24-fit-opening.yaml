@@ -2,3 +2,5 @@ Mars: Marte
 Jupiter: Giove
 Saturn: Saturno
 Mercury, Venus, Earth: Mercurio, Venere, Terra
+alt:
+  s24-fit-opening: 'Assi con la distanza da 0 a 10 unità astronomiche in orizzontale e il periodo T da 0 a 30 anni in verticale. Sei punti: Mercurio, Venere, Terra e Marte sono raccolti vicino all''origine, Giove è in (5,2; 11,9) e Saturno in (9,5; 29,5). Una curva sottile che passa per i punti si piega verso l''alto.'

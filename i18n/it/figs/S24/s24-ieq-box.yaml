@@ -1,2 +1,4 @@
 (a)~The sheet: (a)~Il foglio
 (b)~The volume against the cut: (b)~Il volume in funzione del taglio
+alt:
+  s24-ieq-box: 'Due pannelli. A sinistra: un quadrato di lato 12 con un quadratino colorato di lato x = 2 tagliato in ciascun angolo, e linee tratteggiate di piega attorno al quadrato centrale di lato 12 - 2x. A destra: il grafico di V = x(12 - 2x) al quadrato per x da 0 a 6, una gobba con il massimo in (2, 128), che scende a 0 per x = 6.'

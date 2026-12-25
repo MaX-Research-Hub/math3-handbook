@@ -1,2 +1,4 @@
 $\text{square}$: $\text{quadrato}$
 $\text{change the sign}$: $\text{cambia segno}$
+alt:
+  s24-nfo-machines: 'A sinistra: tre riquadri in colonna uniti da frecce. Il numero 1,5 entra nel primo riquadro, si eleva al quadrato, ed esce 2,25. Questo entra nel secondo riquadro, si cambia segno, ed esce -2,25. Questo entra nel terzo riquadro, si calcola e elevato a quel numero, ed esce 0,105. A destra: il grafico a campana di y = e elevato a meno x al quadrato, con il massimo in (0, 1), che decresce verso l''asse su entrambi i lati, con il punto (1,5; 0,105) segnalato.'

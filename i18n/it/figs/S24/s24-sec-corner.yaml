@@ -2,3 +2,5 @@ slope 1: pendenza 1
 slope $-1$: pendenza $-1$
 (a)~the graph of $|x|$: (a)~il grafico di $|x|$
 (b)~the secant slopes: (b)~le pendenze delle secanti
+alt:
+  s24-sec-corner: 'Due pannelli. Pannello a: il grafico a V di y = |x| per x da -2 a 2, con punti su entrambi i rami; il ramo destro ha pendenza 1 e quello sinistro ha pendenza -1. Pannello b: la pendenza della retta secante in funzione del passo h: punti all''altezza 1 per h positivo e all''altezza -1 per h negativo, con due cerchi vuoti in h = 0.'

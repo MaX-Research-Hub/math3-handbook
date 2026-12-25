@@ -1,3 +1,5 @@
 slope 3: pendenza 3
 slope 2: pendenza 2
 slope 1: pendenza 1
+alt:
+  s24-sec-shrinking: La parabola y = x al quadrato per x da -0,2 a 2,2, con il punto (1, 1). Cinque rette sottili passano per (1, 1) e per i secondi punti della parabola in x = 2; 1,5; 1,25; 0 e 0,5. Si aprono a ventaglio attorno a una retta tratteggiata di pendenza 2 passante per (1, 1), che tocca la parabola in quel punto.

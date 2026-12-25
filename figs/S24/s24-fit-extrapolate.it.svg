@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.5pt" height="147.24pt" viewBox="0 0 300.5 147.24">
 <!-- figure s24-fit-extrapolate from figs/S24/s24-fit-extrapolate.py, function extrapolate; fig:fit-extrapolate -->
-<metadata id="m3-figure">{"name": "s24-fit-extrapolate", "source": "figs/S24/s24-fit-extrapolate.py", "function": "extrapolate", "labels": ["fig:fit-extrapolate"], "sha256": "685d80b0959e617b60f8ff50507612a1bd5981e644001e9ae8631a5e88de85d4", "alt": "Axes with the years from 1790 to 1950 across and the population from 0 to 300 million up. A curve of the exponential model rises slowly and then steeply, leaving the top of the frame near 1936. The census dots follow it up to 1860 and then fall further and further below it, reaching 151 million in 1950."}</metadata>
+<metadata id="m3-figure">{"name": "s24-fit-extrapolate", "source": "figs/S24/s24-fit-extrapolate.py", "function": "extrapolate", "labels": ["fig:fit-extrapolate"], "sha256": "685d80b0959e617b60f8ff50507612a1bd5981e644001e9ae8631a5e88de85d4", "alt": "Assi con gli anni da 1790 a 1950 in orizzontale e la popolazione da 0 a 300 milioni in verticale. Una curva del modello esponenziale cresce lentamente e poi rapidamente, fino a uscire dal grafico in alto verso il 1936. I punti dei censimenti la seguono fino al 1860 e poi restano sempre più in basso, raggiungendo i 151 milioni nel 1950."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="304.99pt" height="171.31pt" viewBox="0 0 304.99 171.31">
 <!-- figure s24-fit-kepler from figs/S24/s24-fit-kepler.py, function kepler; fig:fit-kepler -->
-<metadata id="m3-figure">{"name": "s24-fit-kepler", "source": "figs/S24/s24-fit-kepler.py", "function": "kepler", "labels": ["fig:fit-kepler"], "sha256": "d5a3a6bf3c6740ed4602e13e0b7d734e787f5875c0bd15d941914088c01dabf0", "alt": "Axes with log a from minus 0.5 to 1.5 across and log T from minus 0.7 to 2.3 up. Six filled dots, Mercury, Venus, Earth, Mars, Jupiter and Saturn, and two hollow dots, Uranus and Neptune, all on a straight line through the origin with slope 1.5."}</metadata>
+<metadata id="m3-figure">{"name": "s24-fit-kepler", "source": "figs/S24/s24-fit-kepler.py", "function": "kepler", "labels": ["fig:fit-kepler"], "sha256": "d5a3a6bf3c6740ed4602e13e0b7d734e787f5875c0bd15d941914088c01dabf0", "alt": "Asse orizzontale con log a da -0,5 a 1,5 e asse verticale con log T da -0,7 a 2,3. Sei punti pieni, Mercurio, Venere, Terra, Marte, Giove e Saturno, e due punti vuoti, Urano e Nettuno, tutti su una retta passante per l'origine con pendenza 1,5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="279.08pt" height="151.39pt" viewBox="0 0 279.08 151.39">
 <!-- figure s24-plr-circles-lines from figs/S24/s24-plr-circles-lines.py, function circles; fig:plr-circles-lines -->
-<metadata id="m3-figure">{"name": "s24-plr-circles-lines", "source": "figs/S24/s24-plr-circles-lines.py", "function": "circles", "labels": ["fig:plr-circles-lines"], "sha256": "662daddbecd293552c354d935c8da1d13061b81da39e78bd1b489dae6700ee26", "alt": "Two panels. Panel a: axes with a large circle of radius 2 about the pole, a circle of radius 1 centred at (1, 0) and a circle of radius 1 centred at (0, 1); the two small circles pass through the pole. Panel b: axes with a line crossing the first and second quadrants. The segment from O to the nearest point N of the line meets it at a right angle, at the angle pi/3. A second point P of the line is joined to O."}</metadata>
+<metadata id="m3-figure">{"name": "s24-plr-circles-lines", "source": "figs/S24/s24-plr-circles-lines.py", "function": "circles", "labels": ["fig:plr-circles-lines"], "sha256": "662daddbecd293552c354d935c8da1d13061b81da39e78bd1b489dae6700ee26", "alt": "Due pannelli. Pannello a: assi con una circonferenza grande di raggio 2 centrata nel polo, una circonferenza di raggio 1 centrata in (1, 0) e una circonferenza di raggio 1 centrata in (0, 1); le due circonferenze piccole passano per il polo. Pannello b: assi con una retta che attraversa il primo e il secondo quadrante. Il segmento da O al punto più vicino N della retta la incontra ad angolo retto, nella direzione dell'angolo pi/3. Un secondo punto P della retta è unito a O."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

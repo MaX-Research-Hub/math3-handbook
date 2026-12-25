@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.06pt" height="136.35pt" viewBox="0 0 298.06 136.35">
 <!-- figure s24-are-errors from figs/S24/s24-are-errors.py, function errors; fig:are-errors -->
-<metadata id="m3-figure">{"name": "s24-are-errors", "source": "figs/S24/s24-are-errors.py", "function": "errors", "labels": ["fig:are-errors"], "sha256": "2f3c181ccc3f6906f679b2c39d35df52a67ae6eca5692580184970eca447e409", "alt": "Axes with the number of strips n from 1 to 12 and the error from 0 to 0.3. Three rows of dots. The errors of the left sum start at 0.31 and fall slowly, to 0.025 at n = 10. The errors of the trapezoid sum start at 0.057 and the errors of the midpoint sum at 0.026; both drop almost to 0 by n = 3 and stay there."}</metadata>
+<metadata id="m3-figure">{"name": "s24-are-errors", "source": "figs/S24/s24-are-errors.py", "function": "errors", "labels": ["fig:are-errors"], "sha256": "2f3c181ccc3f6906f679b2c39d35df52a67ae6eca5692580184970eca447e409", "alt": "Assi con il numero di strisce n da 1 a 12 e l'errore da 0 a 0,3. Tre file di punti. Gli errori della somma sinistra partono da 0,31 e calano lentamente, fino a 0,025 per n = 10. Gli errori della somma dei trapezi partono da 0,057 e quelli della somma dei punti medi da 0,026; entrambi sono quasi 0 già per n = 3 e ci restano."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

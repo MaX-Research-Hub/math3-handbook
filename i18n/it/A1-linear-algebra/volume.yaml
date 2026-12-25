@@ -1,0 +1,27 @@
+code: A1
+title: 'Algebra lineare'
+slug: linear-algebra
+level: undergraduate
+year: 1
+budget: 560
+prerequisites: [S24]
+lean_lib: A1
+chapters:
+  - 01-vectors
+  - 02-systems
+  - 03-matrices
+  - 04-spaces
+  - 05-dimension
+  - 06-linear-maps
+  - 07-determinants
+  - 08-eigenvalues
+  - 09-markov-graphs-odes
+  - 10-orthogonality
+  - 11-least-squares
+  - 12-symmetric
+  - 13-svd
+  - 14-data-pca
+source: content/A1-linear-algebra/volume.yaml
+source_hash: "e314b1e9"
+translator: agent
+reviewed_by: ""

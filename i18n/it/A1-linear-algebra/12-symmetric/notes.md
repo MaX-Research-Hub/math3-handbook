@@ -1,0 +1,27 @@
+---
+title: Note
+source: content/A1-linear-algebra/12-symmetric/notes.md
+source_hash: "afdd6c7b"
+translator: agent
+reviewed_by: ""
+---
+
+## Storia
+
+Le matrici simmetriche entrarono in matematica attraverso il moto dei pianeti. Negli anni Settanta del Settecento Joseph-Louis Lagrange e Pierre-Simon Laplace studiarono i lenti cambiamenti delle orbite, le perturbazioni secolari, con sistemi di equazioni differenziali lineari i cui coefficienti formano una matrice simmetrica. Le soluzioni dipendono dalle radici di un'equazione polinomiale, il nostro polinomio caratteristico. Se una radice fosse complessa, un'orbita potrebbe crescere senza limite, quindi chiedersi se le radici fossero reali era chiedersi se fosse stabile il sistema solare. Laplace diede un argomento per i pianeti, e Lagrange incontrò la stessa equazione nelle piccole oscillazioni di un sistema meccanico. Nessuno dei due aveva una dimostrazione per una matrice simmetrica qualsiasi [@hawkins1975].
+
+Augustin-Louis Cauchy diede la prima dimostrazione generale nel 1829, per una forma quadratica in un numero qualsiasi di variabili. Trovò i valori estremi della forma sulla sfera unitaria con i moltiplicatori di Lagrange, che è l'idea del @thm:rayleigh, e mostrò che l'equazione che le determina ha solo radici reali. Dimostrò anche che gli assi principali sono perpendicolari, usando i determinanti e i loro minori. Thomas Hawkins descrive questo lavoro e il suo sviluppo successivo in una teoria delle matrici [@hawkins1975]. Prima di loro, Leonhard Euler e Lagrange avevano trovato gli assi principali di un corpo rigido rotante, i tre assi perpendicolari attorno ai quali può ruotare senza oscillare. Questi assi sono gli autovettori di una matrice simmetrica $3 \times 3$, la sua matrice d'inerzia.
+
+Nel 1852 James Joseph Sylvester dimostrò il teorema d'inerzia [@sylvester1852]. Molte modifiche di variabile trasformano una forma quadratica in una somma di quadrati con segni. Il teorema dice che tutte queste trasformazioni danno lo stesso numero di quadrati positivi e lo stesso numero di quadrati negativi. Sia $A = Q\Lambda Q^{\mathsf T}$ che $A = LDL^{\mathsf T}$ sono esempi di tali modifiche di variabile. Quindi il teorema d'inerzia spiega perché i pivot di una matrice simmetrica, quando l'eliminazione non richiede scambi di righe, sono positivi e negativi nello stesso numero dei suoi autovalori.
+
+Carl Gustav Jacobi pubblicò il suo metodo delle rotazioni nel 1846, per calcolare a mano le perturbazioni secolari dei pianeti [@jacobi1846]. Il metodo fu dimenticato quando la teoria si spostò su questioni di esistenza, e tornò circa un secolo dopo con i primi computer elettronici, che avevano bisogno di metodi semplici e stabili. André-Louis Cholesky, un ufficiale e geodeta francese, trovò la sua fattorizzazione intorno al 1910 per i problemi di minimi quadrati nella cartografia. Morì durante la prima guerra mondiale nel 1918, e un collega ufficiale, Ernest Benoit, pubblicò il metodo nel 1924 [@benoit1924]. Il nome teorema spettrale proviene da David Hilbert, che parlò dello spettro di un'equazione integrale nei primi anni del Novecento. Più tardi le righe spettrali degli atomi si rivelarono autovalori di operatori simmetrici della meccanica quantistica.
+
+## Dove porta questo capitolo
+
+Il Capitolo 13 applica il teorema spettrale alle matrici simmetriche $A^{\mathsf T}A$ e $AA^{\mathsf T}$ di una matrice $A$ qualsiasi, quadrata o no. I loro autovalori sono almeno 0 per l'@exr:sym-ata, e le loro radici quadrate sono i valori singolari di $A$. Il risultato, la decomposizione ai valori singolari, è la scomposizione $A = U\Sigma V^{\mathsf T}$ con due matrici ortogonali. Il Capitolo 14 applica il teorema spettrale alla matrice di covarianza di una tabella di dati: i suoi autovettori sono le componenti principali, le direzioni perpendicolari in cui i dati sono più dispersi.
+
+Nell'analisi in più variabili, la matrice delle derivate seconde in un punto critico è simmetrica, e il suo segno decide tra un minimo, un massimo e un punto di sella, come nell'@exr:sym-hessian. Nell'ottimizzazione, una funzione la cui matrice delle derivate seconde è definita positiva ovunque ha al massimo un minimo. La discesa più ripida della @fig:energy-bowl diventa lenta quando il rapporto tra il più grande e il più piccolo autovalore è grande. Il Capitolo 13 misura quel rapporto come numero di condizionamento. L'ultimo capitolo del volume A2 tratta l'algoritmo QR e il metodo di Lanczos, che calcolano gli autovalori di grandi matrici simmetriche. In fisica, l'energia $\mathbf{x}^{\mathsf T}A\mathbf{x}$ è l'energia di un sistema di molle, e gli autovettori sono i suoi modi normali di vibrazione.
+
+## Altri libri
+
+[@axler2024, Chapter 7] dimostra il teorema spettrale per operatori su spazi con prodotto interno, reali e complessi, e tratta operatori positivi e radici quadrate. [@strang2023, Chapter 6] dà i cinque test per le matrici definite positive con molti esempi e figure della conca dell'energia. [@hornjohnson2013, Chapters 4 and 7] contiene le caratterizzazioni variazionali degli autovalori, compreso il teorema di Courant-Fischer dell'@exr:sym-courant-fischer, e un lungo capitolo sulle matrici definite positive. [@trefethenbau1997, Lectures 24-31] spiega come i computer trovano gli autovalori di matrici simmetriche, e [@golubvanloan2013, Chapter 8] tratta il metodo di Jacobi e le sue forme moderne.

@@ -1,0 +1,27 @@
+---
+title: Risposte alla prova
+source: content/A1-linear-algebra/99-back/01-a1-answers.md
+source_hash: "c1544e2c"
+translator: agent
+reviewed_by: ""
+---
+
+## Sei pronto?
+
+Queste sono le risposte alla @sec:a1-are-you-ready all'inizio del libro. Dopo ogni risposta, le parentesi indicano la sezione che insegna quell'abilità. Se hai sbagliato una domanda, leggi quella sezione e poi riprovaci.
+
+1. La seconda equazione dà $x = 1 + y$. Sostituiscila nella prima: $2 + 2y + 3y = 7$, quindi $y = 1$ e $x = 2$. Nel secondo sistema, il doppio della prima equazione è $2x + 4y = 6$, e questo non può essere uguale a $5$, quindi non ci sono soluzioni. Le due rette sono parallele. Con $6$ al posto di $5$, la seconda equazione è il doppio della prima, quindi le due equazioni descrivono un'unica retta, e ogni punto $(3 - 2t, t)$ su di essa è una soluzione. Il Capitolo 2 mostra che questi tre casi sono gli unici possibili per un sistema di qualsiasi dimensione. (S14, Sezioni 6.3, 8.1 e 8.3.)
+2. $3\mathbf{u} - 2\mathbf{v} = (6, 3) - (2, 6) = (4, -3)$, con lunghezza $\sqrt{16 + 9} = 5$. L'equazione $a(2, 1) + b(1, 3) = (8, 9)$ è il sistema $2a + b = 8$, $a + 3b = 9$, con soluzione $a = 3$, $b = 2$. La Sezione 1.3 parte da questa domanda. (S23, Sezioni 1.4, 2.1 e 2.3.)
+3. Il prodotto scalare è $1 \cdot 3 + 2 \cdot 1 = 5$, e le lunghezze sono $\sqrt5$ e $\sqrt{10}$. Quindi $\cos\theta = 5/\sqrt{50} = 1/\sqrt2$, e l'angolo è $45°$. (S23, Sezione 3.3.)
+4. La proiezione è $\dfrac{(4, 2) \cdot (1, 1)}{(1, 1) \cdot (1, 1)}\,(1, 1) = \tfrac62 (1, 1) = (3, 3)$. La differenza $(4, 2) - (3, 3) = (1, -1)$ è perpendicolare a $(1, 1)$, e la distanza è la sua lunghezza $\sqrt2$. I Capitoli 10 e 11 proiettano su piani e su sottospazi di qualsiasi dimensione nello stesso modo. (S23, Sezioni 3.4 e 4.4.)
+5. Una direzione della retta è $(4, 1) - (1, 2) = (3, -1)$, quindi un'equazione vettoriale è $(x, y) = (1, 2) + t(3, -1)$. Il vettore $(1, 3)$ è perpendicolare a $(3, -1)$, quindi è un vettore normale. La retta è $x + 3y = c$, e il punto $(1, 2)$ dà $c = 7$. Controllo con il punto $(4, 1)$: $4 + 3 = 7$. (S23, Sezioni 4.1 e 4.2.)
+6. Il piano $\frac{x}{2} + \frac{y}{3} + \frac{z}{6} = 1$ passa per i tre punti. Moltiplichiamo per $6$: $3x + 2y + z = 6$. Un vettore normale è $(3, 2, 1)$. Il punto $(1, 1, 1)$ dà $3 + 2 + 1 = 6$, quindi appartiene al piano. (S23, Sezione 5.4.)
+7. Per il teorema del coseno, $c^2 = 3^2 + 5^2 - 2 \cdot 3 \cdot 5 \cos 60° = 34 - 15 = 19$, quindi $c = \sqrt{19} \approx 4.36$. La Sezione 1.4 usa questo teorema per trovare l'angolo tra due vettori. (S19, Sezioni 2.1 e 4.3.)
+8. Una rotazione dell'angolo $\theta$ manda $(x, y)$ in $(x\cos\theta - y\sin\theta,\ x\sin\theta + y\cos\theta)$. Con $\cos 60° = \tfrac12$ e $\sin 60° = \tfrac{\sqrt3}{2}$, il punto $(2, 0)$ va in $(1, \sqrt3)$, e $(0, 2)$ va in $(-\sqrt3, 1)$. Il Capitolo 3 scrive questa rotazione come una matrice. (S23, Sezione 8.4; S19, Sezioni 2.2 e 5.2.)
+9. Dividi per $36$: $\dfrac{x^2}{9} + \dfrac{y^2}{4} = 1$. I semiassi hanno lunghezze $3$, lungo l'asse $x$, e $2$, lungo l'asse $y$, e l'ellisse incontra gli assi in $(\pm 3, 0)$ e $(0, \pm 2)$. Il Capitolo 12 trova gli assi di un'ellisse inclinata come $5x^2 + 4xy + 2y^2 = 6$, e il Capitolo 13 parte dall'ellisse in cui una matrice trasforma la circonferenza goniometrica. (S24, Sezione 4.2.)
+10. $\lambda^2 - 7\lambda + 10 = (\lambda - 2)(\lambda - 5)$, quindi le radici sono $2$ e $5$, con somma $7$ e prodotto $10$. Per la seconda equazione, la formula risolutiva dà $\lambda = \dfrac{2 \pm \sqrt{4 - 20}}{2} = 1 \pm 2i$, con somma $2$ e prodotto $1 + 4 = 5$. La prima equazione è l'equazione caratteristica della matrice all'inizio del Capitolo 8, e le sue radici sono gli autovalori di quella matrice. (S15, Sezioni 8.1 e 8.2; S23, Sezioni 6.5 e 11.4.)
+11. $(2 + i)(3 - i) = 6 - 2i + 3i - i^2 = 7 + i$. $\lvert 3 + 4i \rvert = \sqrt{9 + 16} = 5$. $(1 + i)^2 = 2i$, quindi $(1 + i)^8 = (2i)^4 = 16$. In forma polare, $1 + i$ ha modulo $\sqrt2$ e angolo $45°$, quindi $(1 + i)^8$ ha modulo $16$ e angolo $360°$. (S23, Sezioni 6.3, 7.2 e 9.1.)
+12. $1 - 6 + 11 - 6 = 0$, quindi $\lambda = 1$ è una radice, e $\lambda - 1$ è un fattore per il teorema di Ruffini. La divisione dà $\lambda^3 - 6\lambda^2 + 11\lambda - 6 = (\lambda - 1)(\lambda^2 - 5\lambda + 6) = (\lambda - 1)(\lambda - 2)(\lambda - 3)$. Le altre radici sono $2$ e $3$. (S17, Sezioni 8.2 e 9.1.)
+13. $f(g(x)) = 2x^2 + 1$ e $g(f(x)) = (2x + 1)^2 = 4x^2 + 4x + 1$, quindi l'ordine conta. Per invertire $f$, risolvi $y = 2x + 1$ rispetto a $x$: $f^{-1}(y) = (y - 1)/2$. La funzione $g$ non è iniettiva, poiché $g(-1) = g(1) = 1$, quindi nessuna funzione può annullarne l'effetto. Il Capitolo 3 incontra gli stessi fatti per le matrici: il prodotto $AB$ significa «prima $B$, poi $A$», e dipende dall'ordine. (S17, Sezioni 5.1, 5.2, 6.1 e 6.2.)
+14. La somma è $40$, quindi la media è $\bar{x} = 40/8 = 5$. Gli scarti dalla media sono $-3, -1, -1, -1, 0, 0, 2, 4$, e i loro quadrati hanno somma $32$. La varianza è $32/8 = 4$ e la deviazione standard è $2$. La media è $\bar{x} = \frac1n \sum_{i=1}^{n} x_i$. La deviazione standard campionaria è $\sqrt{32/7} \approx 2.14$. Il Capitolo 14 divide per $N - 1$ nello stesso modo. (S22, Sezioni 3.2 e 3.5; S20, Sezione 6.1.)
+15. Per $n = 1$ entrambi i membri valgono $1$. Supponiamo che la formula valga per un certo $n \ge 1$. Allora $1 + 3 + \dots + (2n - 1) + (2n + 1) = n^2 + 2n + 1 = (n + 1)^2$, che è la formula per $n + 1$. Per induzione vale per ogni $n \ge 1$. (S20, Sezioni 8.2 e 8.3.)

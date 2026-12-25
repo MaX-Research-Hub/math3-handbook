@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/S3/s3-eqg-around.py in Italian.
+'(a)~3 boxes of 6': '(a)~3 scatole da 6'
+'(b)~3 packs of 4': '(b)~3 confezioni da 4'
+alt:
+  s3-eqg-around: '(a) 3 scatole di uova affiancate, ognuna con 6 uova disposte in 2 righe di 3. (b) 3 confezioni di yogurt affiancate, ognuna con 4 vasetti disposti in 2 righe di 2.'

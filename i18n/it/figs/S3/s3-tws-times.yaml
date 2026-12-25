@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/S3/s3-tws-times.py in Italian.
+'Ben': 'Ben'
+'Kim': 'Kim'
+alt:
+  s3-tws-times: 'Due barre, con i nomi a sinistra. Ben: una parte segnata 5. Kim, sotto: 3 parti segnate 5, ognuna lunga come la barra di Ben, con una graffa e un punto interrogativo sotto la barra intera.'

@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/S3/s3-arr-game.py in Italian.
+'(a)~Lan: $3 \times 4 = 12$': '(a)~Lan: $3 \times 4 = 12$'
+'(b)~Ben: $2 \times 5 = 10$': '(b)~Ben: $2 \times 5 = 10$'
+alt:
+  s3-arr-game: 'Due pannelli, ognuno con due dadi, uno sopra l''altro, a sinistra di una griglia di 4 righe di 6 quadratini. (a) I dadi di Lan mostrano 3 e 4; in alto a sinistra sono colorate 3 righe di 4 quadratini. (b) I dadi di Ben mostrano 2 e 5; in alto a sinistra sono colorate 2 righe di 5 quadratini.'

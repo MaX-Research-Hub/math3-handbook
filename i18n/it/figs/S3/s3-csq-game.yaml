@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/S3/s3-csq-game.py in Italian.
+'Lan': 'Lan'
+'Ben': 'Ben'
+alt:
+  s3-csq-game: 'Una griglia 10 per 10 con quattro rettangoli, ognuno con la propria area su un''etichetta bianca; una chiave a destra mostra il colore scuro per Lan e quello chiaro per Ben. Scuro: 3 righe di 4 in alto a sinistra, etichetta 12, e 2 righe di 5 più in basso a sinistra, etichetta 10. Chiaro: una colonna di 6 sul bordo destro, etichetta 6, e un quadrato 4 per 4 vicino al centro, etichetta 16.'

@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/S3/s3-bgr-cans.py in Italian.
+'Cans we collected': 'Le lattine raccolte'
+alt:
+  s3-bgr-cans: 'Un grafico a barre su carta a quadretti intitolato «Le lattine raccolte». La scala a sinistra va da 0 a 50 di 5 in 5, un quadratino per ogni 5. Le barre di 3A, 3B, 3C e 3D arrivano a 35, 50, 20 e 45, quindi sono alte rispettivamente 7, 10, 4 e 9 quadratini.'

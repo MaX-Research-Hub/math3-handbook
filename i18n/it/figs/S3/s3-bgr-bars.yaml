@@ -1,0 +1,8 @@
+# The labels and the alt text of figs/S3/s3-bgr-bars.py in Italian.
+'apple': 'mela'
+'banana': 'banana'
+'mango': 'mango'
+'orange': 'arancia'
+'Our party fruit': 'La frutta della festa'
+alt:
+  s3-bgr-bars: 'Un grafico a barre intitolato «La frutta della festa». La scala a sinistra va da 0 a 10 di uno in uno, con una linea per ogni numero. Quattro barre si ergono sulla linea di base: la mela arriva a 6, la banana a 9, il mango a 4 e l''arancia a 7.'

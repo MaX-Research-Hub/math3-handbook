@@ -1,0 +1,8 @@
+# The labels and the alt text of figs/S3/s3-mile-graph.py in Italian.
+'football': 'calcio'
+'swimming': 'nuoto'
+'running': 'corsa'
+'tennis': 'tennis'
+'Our sports': 'I nostri sport'
+alt:
+  s3-mile-graph: 'Un grafico a barre intitolato «I nostri sport». La scala a sinistra va da 0 a 35 di cinque in cinque, con una linea in corrispondenza di ogni tacca. Le barre, da sinistra a destra: il calcio arriva alla linea del 30, il nuoto al 15, la corsa al 20 e il tennis al 10.'

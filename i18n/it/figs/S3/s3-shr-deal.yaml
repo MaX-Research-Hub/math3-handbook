@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/S3/s3-shr-deal.py in Italian.
+'(a)~after 2 rounds': '(a)~dopo 2 giri'
+'(b)~at the end': '(b)~alla fine'
+alt:
+  s3-shr-deal: '(a) dopo 2 giri: una scatola con 6 fragole in 2 righe di 3, e 3 piatti con 2 fragole ognuno. (b) alla fine: la scatola è vuota e i 3 piatti hanno 4 fragole ognuno.'

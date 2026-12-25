@@ -1,0 +1,3 @@
+# The labels and the alt text of figs/S3/s3-mt-sevens.py in Italian.
+alt:
+  s3-mt-sevens: 'Un calendario di 5 righe di 7 quadratini, numerati da 1 a 35 riga per riga: da 1 a 7 nella riga in alto, da 8 a 14 nella successiva, e così via. I quadratini dell''ultima colonna, 7, 14, 21, 28 e 35, sono colorati.'

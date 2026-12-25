@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/S3/s3-tws-practice.py in Italian.
+'Ben': 'Ben'
+'Kim': 'Kim'
+alt:
+  s3-tws-practice: 'Quattro schemi a barre. (a) 4 parti uguali, ognuna 9, con una graffa e un punto interrogativo sul tutto. (b) 6 parti uguali, ognuna con un punto interrogativo, e 42 sul tutto. (c) Ben: una barra di 8; Kim, sotto di essa: 4 parti di 8, con una graffa e un punto interrogativo sotto la barra di Kim. (d) 3 parti di 7 e una parte più corta di 5, con un punto interrogativo sul tutto.'

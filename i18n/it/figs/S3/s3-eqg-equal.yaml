@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/S3/s3-eqg-equal.py in Italian.
+'(a)~equal groups': '(a)~gruppi uguali'
+'(b)~not equal': '(b)~non uguali'
+alt:
+  s3-eqg-equal: 'Due gruppi di 3 piatti della stessa grandezza con tortine tonde sopra. (a) gruppi uguali, a sinistra: 3 tortine su ogni piatto. (b) non uguali, a destra: 2 tortine, poi 4, poi 3.'

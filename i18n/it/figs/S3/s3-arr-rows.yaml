@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/S3/s3-arr-rows.py in Italian.
+'(a)~an array': '(a)~uno schieramento'
+'(b)~not an array': '(b)~non è uno schieramento'
+alt:
+  s3-arr-rows: '(a) uno schieramento: 12 francobolli in 3 righe di 4, allineati in righe e colonne; ogni francobollo è un quadratino colorato in una cornice dentellata. (b) non è uno schieramento: 9 bottoni rotondi con due fori ognuno, in righe di 4, 2 e 3 dall''alto in basso, tutti che iniziano a sinistra.'

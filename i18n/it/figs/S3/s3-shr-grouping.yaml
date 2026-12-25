@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/S3/s3-shr-grouping.py in Italian.
+'(a)~3 plates': '(a)~3 piatti'
+'(b)~bags of 4': '(b)~sacchetti da 4'
+alt:
+  s3-shr-grouping: '(a) 3 piatti: 3 piatti rotondi in riga, ognuno con 4 fragole disposte in 2 righe di 2. (b) sacchetti da 4: 3 sacchetti di carta in riga, ognuno con 4 fragole disposte in 2 righe di 2.'

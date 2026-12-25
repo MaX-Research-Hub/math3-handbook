@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/S3/s3-shr-ones.py in Italian.
+'(a)~1 plate': '(a)~1 piatto'
+'(b)~5 plates': '(b)~5 piatti'
+alt:
+  s3-shr-ones: '(a) 1 piatto: un piatto grande con 5 mele sopra, 3 sopra 2. (b) 5 piatti: 5 piatti più piccoli in fila con 1 mela su ognuno.'

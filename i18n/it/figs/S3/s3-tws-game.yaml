@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/S3/s3-tws-game.py in Italian.
+'pencil': 'matita'
+'rubber': 'gomma'
+alt:
+  s3-tws-game: 'Da sinistra a destra: una matita con un cartellino del prezzo di 4 sopra e la parola matita sotto; una gomma con un cartellino del prezzo di 3 e la parola gomma; e due dadi che mostrano 3 e 5.'

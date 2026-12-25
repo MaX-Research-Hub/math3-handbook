@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/S3/s3-tab-fives.py in Italian.
+'(a)~minutes': '(a)~minuti'
+'(b)~6 fives, 3 tens': '(b)~6 barre da 5, 3 decine'
+alt:
+  s3-tab-fives: '(a) minuti: un orologio con i numeri da 1 a 12; attorno ad esso, in colore, i minuti 5, 10, 15 e così via fino a 60 in corrispondenza del 12. La lancetta lunga indica il 4 e la lancetta corta è appena oltre il 3. (b) 6 barre da 5, 3 decine: 3 strisce di 10 quadratini, ognuna con 5 colorati e 5 bianchi, e 10 in fondo a ogni striscia.'

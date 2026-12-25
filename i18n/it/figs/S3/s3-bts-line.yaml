@@ -1,0 +1,3 @@
+# The labels and the alt text of figs/S3/s3-bts-line.py in Italian.
+alt:
+  s3-bts-line: 'Una linea dei numeri da 0 a 120 con un trattino per ogni decina e i numeri 0, 20, 40 e così via fino a 120. Sopra 80 è scritto 4 per 20, e sopra 120, 4 per 30. Il tratto da 80 a 120 è ombreggiato, e un segno colorato a 92 ha scritto 92.'

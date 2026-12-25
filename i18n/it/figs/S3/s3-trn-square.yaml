@@ -1,0 +1,3 @@
+# The labels and the alt text of figs/S3/s3-trn-square.py in Italian.
+alt:
+  s3-trn-square: 'Una tabella con un segno di moltiplicazione nell''angolo in alto a sinistra, i numeri da 1 a 10 lungo la riga superiore e lungo la colonna di sinistra, e in ogni cella il prodotto tra la sua riga e la sua colonna. Le righe e le colonne del 2, del 5 e del 10 sono scure. Un contorno spesso segue la diagonale: 1, 4, 9, 16, 25, 36, 49, 64, 81, 100.'

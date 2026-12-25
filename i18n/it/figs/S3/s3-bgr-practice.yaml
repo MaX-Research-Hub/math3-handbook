@@ -1,0 +1,8 @@
+# The labels and the alt text of figs/S3/s3-bgr-practice.py in Italian.
+'dog': 'cane'
+'cat': 'gatto'
+'fish': 'pesce'
+'bird': 'uccello'
+'Our pets': 'I nostri animali'
+alt:
+  s3-bgr-practice: 'Un grafico a barre intitolato «I nostri animali». La scala a sinistra va da 0 a 10 di 2 in 2, con una linea orizzontale per ogni tacca. La barra del cane arriva a 8 e quella del gatto a 6; la barra dei pesci finisce a metà tra 2 e 4, e quella degli uccelli a metà tra 4 e 6.'

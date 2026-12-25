@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/S3/s3-csq-cm.py in Italian.
+'4 cm': '4 cm'
+'3 cm': '3 cm'
+alt:
+  s3-csq-cm: 'Un rettangolo diviso da linee in 3 righe di 4 quadratini uguali. 4 cm è scritto sotto il lato lungo e 3 cm sul lato sinistro.'

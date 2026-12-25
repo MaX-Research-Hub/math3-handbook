@@ -1,0 +1,7 @@
+# The labels and the alt text of figs/S3/s3-tws-steps.py in Italian.
+'Step 1': 'Passaggio 1'
+'Step 2': 'Passaggio 2'
+'used': 'usate'
+'remain': 'restano'
+alt:
+  s3-tws-steps: 'Due barre della stessa lunghezza, una sopra l''altra. Passaggio 1: 3 parti uguali, ognuna di 6, con una graffa e un punto interrogativo sul tutto. Passaggio 2: 18 sul tutto; la barra è divisa in una parte di 7, con «usate» sotto, e una parte più lunga con un punto interrogativo, con «restano» sotto.'

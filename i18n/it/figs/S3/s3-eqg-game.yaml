@@ -1,0 +1,7 @@
+# The labels and the alt text of figs/S3/s3-eqg-game.py in Italian.
+'plates': 'piatti'
+'cakes': 'tortine'
+'(a)~roll': '(a)~lancio'
+'(b)~plates and cakes': '(b)~piatti e tortine'
+alt:
+  s3-eqg-game: '(a) lancio: due dadi, uno mostra 5 punti con la parola «piatti» sotto, e uno mostra 2 punti con la parola «tortine» sotto. (b) piatti e tortine: 5 piatti in fila con 2 tortine su ognuno, e 5 per 2 fa 10 sotto di essi.'

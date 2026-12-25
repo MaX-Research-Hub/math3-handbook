@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/S3/s3-rem-game.py in Italian.
+'(a)~the turn': '(a)~il turno'
+'(b)~the track': '(b)~il percorso'
+alt:
+  s3-rem-game: '(a) il turno: una carta con 23 e un dado con 4 punti, e sotto di essi 23 diviso 4 fa 5, resto 3. (b) il percorso: una riga di 16 caselle numerate da 0 a 15; un salto etichettato 3 va dalla casella 4 alla casella 7, dove c''è un gettone.'

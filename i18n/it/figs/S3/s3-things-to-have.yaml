@@ -1,0 +1,9 @@
+# The labels and the alt text of figs/S3/s3-things-to-have.py in Italian.
+'counters': 'gettoni'
+'squared paper': 'carta a quadretti'
+'a die': 'un dado'
+'cards': 'carte'
+'coins': 'monete'
+'ruler': 'righello'
+alt:
+  s3-things-to-have: 'Sei oggetti disposti in due righe, ognuno con il proprio nome sotto. Riga in alto: gettoni, 3 piatti con 4 gettoni ognuno; carta a quadretti con un blocco di 3 righe di 4 quadratini; un dado che mostra 5. Riga in basso: carte 3, 7, 4 e 9; monete da 1, 2, 5 e 10; un righello da 0 a 4.'

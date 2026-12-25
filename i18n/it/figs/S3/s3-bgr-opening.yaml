@@ -1,0 +1,7 @@
+# The labels and the alt text of figs/S3/s3-bgr-opening.py in Italian.
+'apple': 'mela'
+'banana': 'banana'
+'mango': 'mango'
+'orange': 'arancia'
+alt:
+  s3-bgr-opening: 'Un grafico a immagini con 4 righe, ognuna con il nome di un frutto a sinistra e una riga di frutti rotondi, tutti disegnati allo stesso modo: mele 6, banane 9, mango 4 e arance 7. I manghi sono disegnati molto più grandi e più distanziati degli altri frutti.'

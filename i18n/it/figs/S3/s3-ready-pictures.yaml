@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/S3/s3-ready-pictures.py in Italian.
+'(a)~blocks': '(a)~blocchi'
+'(b)~a clock': '(b)~un orologio'
+'(c)~coins': '(c)~monete'
+alt:
+  s3-ready-pictures: '(a) blocchi: 3 grandi piastre, 4 barre e 6 cubetti. (b) un orologio: la lancetta corta è tra il 4 e il 5, e la lancetta lunga colorata indica il 7. (c) monete: 10, 10 e 5 nella riga superiore, 2 e 1 nella riga inferiore.'

@@ -1,0 +1,7 @@
+# The labels and the alt text of figs/S3/s3-bgr-weather.py in Italian.
+'sunny': 'sole'
+'rainy': 'pioggia'
+'cloudy': 'nuvole'
+'The weather in June': 'Il tempo di giugno'
+alt:
+  s3-bgr-weather: 'Un grafico a barre intitolato «Il tempo di giugno». La scala a sinistra va da 0 a 16 di 2 in 2. La barra del sole arriva a 14, la barra della pioggia finisce a metà tra 8 e 10, e la barra delle nuvole a metà tra 6 e 8.'

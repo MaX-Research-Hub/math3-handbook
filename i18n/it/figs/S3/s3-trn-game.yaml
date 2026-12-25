@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/S3/s3-trn-game.py in Italian.
+'(a)~twins': '(a)~gemelle'
+'(b)~not twins': '(b)~non gemelle'
+alt:
+  s3-trn-game: 'Quattro carte bianche in fila, ognuna con una moltiplicazione. (a) gemelle: 3 per 4 e 4 per 3. (b) non gemelle: 2 per 5 e 5 per 3.'

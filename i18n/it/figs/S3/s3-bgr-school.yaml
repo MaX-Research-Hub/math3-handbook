@@ -1,0 +1,8 @@
+# The labels and the alt text of figs/S3/s3-bgr-school.py in Italian.
+'walk': 'a piedi'
+'bus': 'autobus'
+'car': 'auto'
+'bike': 'bici'
+'How we come to school': 'Come veniamo a scuola'
+alt:
+  s3-bgr-school: 'Un grafico a barre orizzontale, intitolato «Come veniamo a scuola». I modi sono elencati a sinistra: a piedi, pullman, auto e bici. La scala in basso va da 0 a 10, di uno in uno. Le barre raggiungono 8, 5, 3 e 2.'

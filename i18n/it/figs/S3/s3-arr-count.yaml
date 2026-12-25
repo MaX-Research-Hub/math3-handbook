@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/S3/s3-arr-count.py in Italian.
+'(a)~by rows': '(a)~per righe'
+'(b)~by columns': '(b)~per colonne'
+alt:
+  s3-arr-count: 'Lo stesso schieramento di 3 righe di 5 gettoni, disegnato due volte. (a) per righe: un anello attorno a ogni riga, con 5, 10 e 15 a destra delle righe. (b) per colonne: un anello attorno a ognuna delle 5 colonne, con 3, 6, 9, 12 e 15 sotto di esse.'

@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/S3/s3-trn-turn.py in Italian.
+'(a)~3 rows of 7': '(a)~3 righe di 7'
+'(b)~7 rows of 3': '(b)~7 righe di 3'
+alt:
+  s3-trn-turn: '(a) 3 righe di 7: uno schieramento largo di gettoni in una cornice. (b) 7 righe di 3: gli stessi gettoni in una cornice alta e stretta.'

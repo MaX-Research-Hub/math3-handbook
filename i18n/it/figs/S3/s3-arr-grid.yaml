@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/S3/s3-arr-grid.py in Italian.
+'(c)~chocolate': '(c)~cioccolato'
+alt:
+  s3-arr-grid: 'Tre blocchi di quadrati affiancati. (a) Un blocco largo, 2 righe di 5 quadratini. (b) Un blocco alto, 4 righe di 3 quadratini. (c) Una tavoletta di cioccolato scura, 3 righe di 6 pezzi, con un quadratino in rilievo in ogni pezzo.'

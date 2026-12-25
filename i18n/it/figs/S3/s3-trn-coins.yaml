@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/S3/s3-trn-coins.py in Italian.
+'(a)~Kim': '(a)~Kim'
+'(b)~Ben': '(b)~Ben'
+alt:
+  s3-trn-coins: '(a) Kim: 5 monete da 10 in una riga. (b) Ben: 10 monete da 5 in 2 righe di 5. Le monete da 10 sono un po'' più grandi.'

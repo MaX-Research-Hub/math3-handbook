@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/S3/s3-tws-check.py in Italian.
+'forward': 'avanti'
+'back': 'a ritroso'
+alt:
+  s3-tws-check: 'Due righe di macchine. Riga in alto, avanti: 6 entra in una macchina con scritto «per 3» e ne esce 18; 18 entra in una macchina con scritto «meno 7» e ne esce 11 a destra. Riga in basso, a ritroso, con macchine tratteggiate e frecce verso sinistra: 11 entra in «più 7» e ne esce 18; 18 entra in «diviso 3» e ne esce 6 a sinistra.'

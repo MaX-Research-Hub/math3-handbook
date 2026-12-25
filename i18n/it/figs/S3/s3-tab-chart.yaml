@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/S3/s3-tab-chart.py in Italian.
+'(a)~steps of 2': '(a)~di 2 in 2'
+'(b)~steps of 5': '(b)~di 5 in 5'
+'(c)~steps of 10': '(c)~di 10 in 10'
+alt:
+  s3-tab-chart: 'Tre tabelle del cento affiancate, ognuna con 10 righe di 10 quadratini numerati da 1 a 100. (a) di 2 in 2: sono colorate le colonne del 2, 4, 6, 8 e 10, una ogni due. (b) di 5 in 5: sono colorate le colonne del 5 e del 10. (c) di 10 in 10: è colorata solo l''ultima colonna, da 10 a 100.'

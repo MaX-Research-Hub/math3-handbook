@@ -1,0 +1,7 @@
+# The labels and the alt text of figs/S3/s3-tab-game.py in Italian.
+'steps': 'passi'
+'table of 10': 'tabellina del 10'
+'(a)~the roll': '(a)~il lancio'
+'(b)~Lan''s card': '(b)~la cartella di Lan'
+alt:
+  s3-tab-game: '(a) il lancio: un dado con 3 punti, con «passi» sotto, e un dado con 5 punti, con «tabellina del 10» sotto; sotto di essi, 3 per 10 fa 30. (b) la cartella di Lan: 3 righe di 3 numeri, 4, 15, 30; 18, 45, 70; 12, 25, 100; il 30 è segnato.'

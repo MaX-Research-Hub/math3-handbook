@@ -1,0 +1,7 @@
+# The labels and the alt text of figs/S3/s3-bgr-books.py in Italian.
+'Books we read': 'I libri letti'
+'Lan': 'Lan'
+'Ben': 'Ben'
+'Kim': 'Kim'
+alt:
+  s3-bgr-books: 'Un grafico a barre intitolato «I libri letti», con le barre di Lan, Ben e Kim da sinistra a destra. La scala a sinistra va da 0 a 14 di due in due, con una linea orizzontale per ogni tacca. La barra di Lan arriva a 12, quella di Kim arriva a 10 e quella di Ben finisce a metà tra le linee del 6 e dell''8.'

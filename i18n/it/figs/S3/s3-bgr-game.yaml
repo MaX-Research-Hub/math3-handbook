@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/S3/s3-bgr-game.py in Italian.
+'20 rolls of a die': '20 lanci di un dado'
+alt:
+  s3-bgr-game: 'Un grafico a barre su carta a quadretti intitolato «20 lanci di un dado». I numeri da 1 a 6 sono in basso e la scala a sinistra va da 0 a 6, un quadratino per ogni lancio. Le barre sono alte 3, 4, 2, 5, 3 e 3 quadratini.'

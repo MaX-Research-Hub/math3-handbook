@@ -39,7 +39,7 @@ Un **ultrafiltro** di $B$ è un filtro proprio $U$ che non è contenuto in alcun
 Quindi un ultrafiltro è un elemento massimale dell'insieme dei filtri propri, ordinato per $\subseteq$. In un'algebra di Boole finita, gli ultrafiltri sono i filtri principali degli atomi (@fig:bool-ultrafilter).
 
 ::: figure fig:bool-ultrafilter {fig=f2-bool-ultrafilter width=0.55}
-Il cubo $\mathcal{P}(\{a, b, c\})$ con l'ultrafiltro degli insiemi che contengono $a$ contrassegnato. È l'insieme degli elementi sopra l'atomo $\{a\}$, e di ogni coppia formata da un insieme $A$ e dal suo complementare contiene esattamente uno.
+Il cubo $\mathcal{P}(\{a, b, c\})$ con l'ultrafiltro degli insiemi che contengono $a$ in colore. È l'insieme degli elementi sopra l'atomo $\{a\}$, e di ogni coppia formata da un insieme $A$ e dal suo complementare contiene esattamente uno.
 :::
 
 ::: proposition prop:bool-ultrafilter-char (Ultrafiltri)

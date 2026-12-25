@@ -25,7 +25,7 @@ La regola ${\exists}\mathrm{I}$ è la seconda parte del @cor:fol-instance letta 
 La @fig:fnd-exists-elim disegna la regola con un riquadro attorno alla derivazione della seconda premessa. Dentro il riquadro, $x$ è il testimone, e possiamo usare $\varphi$ quante volte vogliamo. Fuori dalla riquadro, nulla può dipendere dalla scelta di $x$. Questa è il riquadro del layout in righe della @sec:pnd-checking, con la variabile propria scritta in cima.
 
 ::: figure fig:fnd-exists-elim {fig=f2-fnd-exists-elim width=0.95}
-La regola ${\exists}\mathrm{E}$ come «sia $x$ un testimone». In alto: la derivazione dell'@ex:fnd-exists-and, con un riquadro attorno alla derivazione della seconda premessa; la variabile propria $x$ può essere libera solo dentro il riquadro, dove l'ipotesi $[P(x) \wedge Q(x)]^1$ è in vigore. In basso: la stessa dimostrazione in righe, con il riquadro aperta da «sia $x$ tale che» e chiuso prima della riga 6.
+La regola ${\exists}\mathrm{E}$ come «sia $x$ un testimone». In alto: la derivazione dell'@ex:fnd-exists-and, con un riquadro attorno alla derivazione della seconda premessa; la variabile propria $x$ può essere libera solo dentro il riquadro, dove l'ipotesi $[P(x) \wedge Q(x)]^1$ è in vigore. In basso: la stessa dimostrazione in righe, con il riquadro aperto da «sia $x$ tale che» e chiuso prima della riga 6.
 :::
 
 ::: example ex:fnd-exists-and (Un testimone usato due volte)

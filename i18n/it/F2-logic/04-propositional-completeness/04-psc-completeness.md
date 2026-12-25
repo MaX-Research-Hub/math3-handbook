@@ -34,7 +34,7 @@ Per induzione sulle formule (@thm:plf-induction-formulas). Come nella @sec:psc-s
 Il lemma di verità è il punto in cui derivazioni e verità si incontrano. Ogni parte della @prop:psc-maximal-properties è stata dimostrata con le regole di un connettivo, e ogni caso dell'induzione usa la tavola di verità dello stesso connettivo. La @fig:psc-truth-lemma segue l'induzione su una formula.
 
 ::: figure fig:psc-truth-lemma {fig=f2-psc-truth-lemma width=0.8}
-Il lemma di verità sull'albero di formazione di $(p \wedge \neg q) \to (q \vee r)$, per un insieme coerente massimale $\Gamma^*$ con $p \in \Gamma^*$, $q \notin \Gamma^*$ e $r \notin \Gamma^*$. Le foglie ricevono i loro valori da $v$. Ogni nodo sopra di esse appartiene a $\Gamma^*$ (contrassegnato) esattamente quando il suo valore è $1$, per la parte della @prop:psc-maximal-properties relativa al rispettivo connettivo. La radice non appartiene a $\Gamma^*$, e il suo valore è $0$.
+Il lemma di verità sull'albero di formazione di $(p \wedge \neg q) \to (q \vee r)$, per un insieme coerente massimale $\Gamma^*$ con $p \in \Gamma^*$, $q \notin \Gamma^*$ e $r \notin \Gamma^*$. Le foglie ricevono i loro valori da $v$. Ogni nodo sopra di esse appartiene a $\Gamma^*$ (segnato) esattamente quando il suo valore è $1$, per il punto della @prop:psc-maximal-properties relativo a quel connettivo. La radice non appartiene a $\Gamma^*$, e il suo valore è $0$.
 :::
 
 ## Completezza

@@ -54,7 +54,7 @@ Sia $p$ l'unione di tutti i $p_k$. È un'applicazione, poiché ogni $p_k$ estend
 La @fig:dfn-back-and-forth mostra un passo avanti e un passo indietro. Il metodo si chiama **avanti e indietro**. Una dimostrazione che usa solo passi avanti dà un'applicazione definita su tutto $A$ che conserva l'ordine, ma potrebbe lasciare fuori punti di $B$. I passi indietro rendono l'applicazione suriettiva.
 
 ::: figure fig:dfn-back-and-forth {fig=f2-dfn-back-and-forth width=0.95}
-Due passi della dimostrazione del @thm:dfn-cantor, con due coppie già accoppiate. Avanti: il nuovo punto $a$ di $A$ sta tra il primo e il secondo punto accoppiato, quindi il suo compagno $b$ viene scelto tra i loro compagno in $B$, ed è possibile poiché $B$ è denso. Indietro: il nuovo punto $b'$ di $B$ sta sopra tutti i punti accoppiati, quindi il suo compagno $a'$ viene scelto sopra tutti i punti accoppiati di $A$, ed è possibile poiché $A$ non ha elemento massimo.
+Due passi della dimostrazione del @thm:dfn-cantor, con due coppie già accoppiate. Avanti: il nuovo punto $a$ di $A$ sta tra il primo e il secondo punto accoppiato, quindi il suo compagno $b$ viene scelto tra i loro compagni in $B$, ed è possibile poiché $B$ è denso. Indietro: il nuovo punto $b'$ di $B$ sta sopra tutti i punti accoppiati, quindi il suo compagno $a'$ viene scelto sopra tutti i punti accoppiati di $A$, ed è possibile poiché $A$ non ha elemento massimo.
 :::
 
 ## Teorie categoriche

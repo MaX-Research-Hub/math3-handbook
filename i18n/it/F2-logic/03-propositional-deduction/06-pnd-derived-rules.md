@@ -61,7 +61,7 @@ Sia $D$ una derivazione di $\varphi$ da $\Gamma$, con tutte le ipotesi aperte et
 :::
 
 ::: figure fig:pnd-cut {fig=f2-pnd-cut width=0.95}
-Un taglio. La foglia $p$ della derivazione di $p \wedge r$ da $p$ e $r$ è sostituita dalla derivazione di $p$ da $p \wedge q$. Il risultato deduce $p \wedge r$ da $p \wedge q$ e $r$.
+Un taglio. La foglia $p$ della derivazione di $p \wedge r$ da $p$ e $r$ è sostituita dalla derivazione di $p$ da $p \wedge q$. Il risultato deriva $p \wedge r$ da $p \wedge q$ e $r$.
 :::
 
 Le etichette interne a $D$ non creano problemi: appartengono a regole interne a $D$, e vengono scaricate prima che le coppie di $D$ raggiungano $E$. Le etichette aperte di $D$ potrebbero essere scaricate da una regola di $E$ con la stessa etichetta, e per questo la dimostrazione prima le porta a $0$. La @fig:pnd-cut mostra un caso piccolo. La derivazione $E'$ può essere più grande di $D$ ed $E$ insieme: $D$ viene copiata una volta per ogni foglia $\varphi$ di $E$.

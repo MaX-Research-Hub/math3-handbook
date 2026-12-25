@@ -42,7 +42,7 @@ $$
 :::
 
 ::: figure fig:fol-structure-tables {fig=f2-fol-structure-tables width=0.95}
-La struttura $\mathfrak{A}$ per il linguaggio $\{c, f, R\}$, data tramite tabelle. La costante $c^{\mathfrak{A}}$ è un elemento, e la funzione $f^{\mathfrak{A}}$ è una tabella con una riga. La relazione $R^{\mathfrak{A}}$ è una tabella con un $1$ nella riga $a$ e nella colonna $b$ quando $(a, b) \in R^{\mathfrak{A}}$. La parte a destra mostra gli stessi dati con un disegno: frecce per $R^{\mathfrak{A}}$ e frecce tratteggate per $f^{\mathfrak{A}}$.
+La struttura $\mathfrak{A}$ per il linguaggio $\{c, f, R\}$, data tramite tabelle. La costante $c^{\mathfrak{A}}$ è un elemento, e la funzione $f^{\mathfrak{A}}$ è una tabella con una riga. La relazione $R^{\mathfrak{A}}$ è una tabella con un $1$ nella riga $a$ e nella colonna $b$ quando $(a, b) \in R^{\mathfrak{A}}$. La parte a destra mostra gli stessi dati con un disegno: frecce per $R^{\mathfrak{A}}$ e frecce tratteggiate per $f^{\mathfrak{A}}$.
 :::
 
 ::: figure fig:fol-digraph-structure {fig=f2-fol-digraph-structure width=0.7}

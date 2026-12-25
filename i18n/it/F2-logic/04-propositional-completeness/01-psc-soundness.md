@@ -46,7 +46,7 @@ La variabile $p$ è derivabile da $p \to q$ e $q$? A parole, il passo è «se pi
 :::
 
 ::: figure fig:psc-countermodel {fig=f2-psc-countermodel width=0.7}
-La tavola delle due ipotesi $p \to q$ e $q$ e della conclusione $p$. Nelle righe in cui entrambe le ipotesi hanno valore $1$, la conclusione deve avere valore $1$ perché si tratti di una conseguenza. La riga evidenziata $p = 0$, $q = 1$ lo contraddice. È un contromodello, e per la correttezza non esiste nessuna derivazione di $p$ da $p \to q$ e $q$.
+La tavola delle due ipotesi $p \to q$ e $q$ e della conclusione $p$. Nelle righe in cui entrambe le ipotesi hanno valore $1$, la conclusione deve avere valore $1$ perché si tratti di una conseguenza. La riga in colore $p = 0$, $q = 1$ lo contraddice. È un contromodello, e per la correttezza non esiste nessuna derivazione di $p$ da $p \to q$ e $q$.
 :::
 
 Lo stesso metodo dimostra che le regole del Capitolo 3 non possono derivare $\bot$ senza ipotesi: ogni assegnazione dà a $\bot$ il valore $0$. Un contromodello è un certificato breve di non derivabilità, come una derivazione è un certificato di derivabilità. Un programma trova un contromodello mediante ricerca. Verifica se $\Gamma \cup \{\neg \varphi\}$ è soddisfacibile (@prop:plf-consequence-unsat), con gli strumenti del Capitolo 2.

@@ -26,7 +26,7 @@ $\vdash_{\mathrm{H}} \varphi \to \varphi$, mediante le cinque righe della @fig:p
 :::
 
 ::: figure fig:pnd-hilbert {fig=f2-pnd-hilbert width=0.95}
-La formula $\varphi \to \varphi$ nel sistema di Hilbert (a sinistra), in cinque righe con i rispettivi motivi, e nella deduzione naturale (a destra), in un solo passo di ${\to}\mathrm{I}$. Il programma della figura verifica ogni riga di assioma rispetto al suo schema e ogni riga di modus ponens rispetto alle due righe che essa cita.
+La formula $\varphi \to \varphi$ nel sistema di Hilbert (a sinistra), in cinque righe con i rispettivi motivi, e nella deduzione naturale (a destra), in un solo passo di ${\to}\mathrm{I}$. Il programma della figura verifica ogni riga di assioma rispetto al suo schema e ogni riga di modus ponens rispetto alle due righe che cita.
 :::
 
 ## Il teorema di deduzione

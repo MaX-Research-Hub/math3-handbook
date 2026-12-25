@@ -42,7 +42,7 @@ Le foglie di una derivazione sono le sue ipotesi. Un'ipotesi è **scaricata** se
 La condizione nel passo 2 esclude un difetto: una regola con etichetta $n$ non può incontrare un'ipotesi aperta con etichetta $n$ e una formula diversa. La condizione consente due cose che possono sembrare strane. Una regola può scaricare più ipotesi insieme, se portano la stessa formula e la stessa etichetta. E una regola può non scaricare nulla, se nessuna ipotesi con la sua etichetta è aperta in quella premessa. Entrambi i casi si verificano nella @fig:pnd-discharge.
 
 ::: figure fig:pnd-discharge {fig=f2-pnd-discharge width=0.95}
-A sinistra: l'ipotesi $p$ ha etichetta 1, e la regola ${\to}\mathrm{I}^1$ la scarica. L'ipotesi $q$ non ha nessuna regola con la sua etichetta sotto di essa, quindi resta aperta, e l'albero deriva $p \to (p \wedge q)$ da $q$. A destra: la regola ${\to}\mathrm{I}^2$ non scarica nulla, poiché nessuna ipotesi porta l'etichetta 2, e ${\to}\mathrm{I}^1$ scarica $p$. L'albero non ha ipotesi aperte.
+A sinistra: l'ipotesi $p$ ha etichetta 1, e la regola ${\to}\mathrm{I}^1$ la scarica. L'ipotesi $q$ non ha sotto di sé nessuna regola con la sua etichetta, quindi resta aperta, e l'albero deriva $p \to (p \wedge q)$ da $q$. A destra: la regola ${\to}\mathrm{I}^2$ non scarica nulla, poiché nessuna ipotesi porta l'etichetta 2, e ${\to}\mathrm{I}^1$ scarica $p$. L'albero non ha ipotesi aperte.
 :::
 
 ## Derivabilità

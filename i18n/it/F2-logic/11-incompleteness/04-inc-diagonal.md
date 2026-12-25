@@ -9,7 +9,7 @@ reviewed_by: ""
 L'ragionamento diagonale di Cantor (@thm:cantor-diagonal) elenca le successioni $f(0), f(1), \dots$ e legge la tabella lungo la diagonale, $f(k)_k$. La stessa idea, con formule al posto delle successioni, dà enunciati che parlano del proprio numero di Gödel. Elenchiamo le formule $\chi(x)$ con una variabile libera secondo i loro numeri, e applichiamo ogni formula ai numerali di tutti i numeri. Sulla diagonale si applica la formula di numero $m$ al numerale $\bar{m}$, come fa la funzione $\mathrm{diag}$. La @fig:inc-diagonal mostra le due tabelle.
 
 ::: figure fig:inc-diagonal {fig=f2-inc-diagonal width=0.95}
-Due diagonali. A sinistra: la tabella dell'argomento di Cantor, con la successione $f(k)$ nella riga $k$, e gli elementi diagonali $f(k)_k$ evidenziati. A destra: la tabella delle formule, con la formula $\chi_m(x)$ di numero $m$ nella riga $m$, l'enunciato $\chi_m(\bar{n})$ nella colonna $n$, e gli elementi diagonali $\chi_m(\bar{m})$ evidenziati. La funzione $\mathrm{diag}$ manda il numero di $\chi_m$ nel numero di $\chi_m(\bar{m})$.
+Due diagonali. A sinistra: la tabella dell'argomento di Cantor, con la successione $f(k)$ nella riga $k$, e gli elementi diagonali $f(k)_k$ in colore. A destra: la tabella delle formule, con la formula $\chi_m(x)$ di numero $m$ nella riga $m$, l'enunciato $\chi_m(\bar{n})$ nella colonna $n$, e gli elementi diagonali $\chi_m(\bar{m})$ in colore. La funzione $\mathrm{diag}$ manda il numero di $\chi_m$ nel numero di $\chi_m(\bar{m})$.
 :::
 
 Cantor cambia ogni elemento diagonale e trova una riga che manca. Il lemma diagonale invece applica una formula $\psi$ alla diagonale, e trova una riga in cui l'elemento diagonale dice di sé proprio ciò che dice $\psi$.

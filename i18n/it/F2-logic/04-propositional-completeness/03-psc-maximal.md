@@ -92,7 +92,7 @@ Dopo questi passi l'insieme contiene $q$ e $r$, ed esclude $p$. I valori dell'as
 :::
 
 ::: figure fig:psc-lindenbaum {fig=f2-psc-lindenbaum width=0.95}
-I primi sei passi della dimostrazione del lemma di Lindenbaum per $\Gamma = \{p \vee q, \neg p\}$. Ogni colonna è una formula della lista. Una formula aggiunta è segnalata e si unisce all'insieme crescente sotto di essa. Una formula saltata è barrata, con il motivo sotto. Gli insiemi $\Gamma_0 \subseteq \Gamma_1 \subseteq \dots$ formano la barra in basso.
+I primi sei passi della dimostrazione del lemma di Lindenbaum per $\Gamma = \{p \vee q, \neg p\}$. Ogni colonna è una formula della lista. Una formula aggiunta è in colore e si unisce all'insieme crescente sotto di essa. Una formula saltata è barrata, con il motivo sotto. Gli insiemi $\Gamma_0 \subseteq \Gamma_1 \subseteq \dots$ formano la barra in basso.
 :::
 
 La dimostrazione definisce $\Gamma^*$, ma non fornisce un metodo per calcolarla. Per decidere se $\Gamma_n \cup \{\varphi_n\}$ è coerente, servirebbe sapere se esiste qualche derivazione di $\bot$. Per un $\Gamma$ finito, il @cor:psc-decidable della sezione successiva mostra che una tavola di verità lo decide, e quindi ogni passo è calcolabile. Per un $\Gamma$ infinito, nessun singolo calcolo può esaminare tutto $\Gamma$. Questo non conta per la completezza: la dimostrazione ha bisogno solo che $\Gamma^*$ esista.

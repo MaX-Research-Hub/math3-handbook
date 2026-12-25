@@ -11,5 +11,6 @@
 'Since $f$ is surjective, there is $x \in A$': 'Poiché $f$ è suriettiva, esiste $x \in A$'
 '\quad with $f(x) = y$.': '\quad con $f(x) = y$.'
 'Then $(g \circ f)(x) = g(f(x)) = g(y) = z$.': 'Allora $(g \circ f)(x) = g(f(x)) = g(y) = z$.'
+'So $g \circ f$ is surjective.': 'Dunque $g \circ f$ è suriettiva.'
 alt:
   f1-draft-and-final: 'Due pannelli. (a) Una bozza in appunti brevi: «voglio: z in C è un valore»; una freccia «g suriettiva» verso «y in B, g(y) = z»; una freccia «f suriettiva» verso «x in A, f(x) = y»; poi «g(f(x)) = z» e la parola «fine». (b) La dimostrazione finale in cinque righe: Sia z in C. Poiché g è suriettiva, esiste y in B tale che g(y) = z. Poiché f è suriettiva, esiste x in A tale che f(x) = y. Allora (g dopo f)(x) = g(f(x)) = g(y) = z. Dunque g dopo f è suriettiva.'

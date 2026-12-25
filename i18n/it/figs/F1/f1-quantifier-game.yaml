@@ -1,7 +1,7 @@
 'Doubter': 'Scettico'
 'Prover': 'Sostenitore'
-'$17 + (-17) = 0$: Prover wins': '$17 + (-17) = 0$: vince il Sostenitore'
+'$17 + (-17) = 0$: Prover wins': '$17 - 17 = 0$: vince il Sostenitore'
 'check': 'verifica'
 '$-4 + 5 = 1 \ne 0$: Doubter wins': '$-4 + 5 = 1 \ne 0$: vince lo Scettico'
 alt:
-  f1-quantifier-game: 'Due pannelli, ciascuno con tre caselle dall''alto in basso collegate da frecce. (a) Scettico: per ogni x: x è uguale a 17. Sostenitore: esiste y: y è uguale a meno 17. Verifica: 17 più meno 17 è uguale a 0, il Sostenitore vince. (b) Sostenitore: esiste y: y è uguale a 5. Scettico: per ogni x: x è uguale a meno 4. Verifica: meno 4 più 5 è uguale a 1, non a 0, il Scettico vince.'
+  f1-quantifier-game: 'Due pannelli, ciascuno con tre caselle dall''alto in basso collegate da frecce. (a) Scettico: per ogni x: x è uguale a 17. Sostenitore: esiste y: y è uguale a meno 17. Verifica: 17 più meno 17 è uguale a 0, il Sostenitore vince. (b) Sostenitore: esiste y: y è uguale a 5. Scettico: per ogni x: x è uguale a meno 4. Verifica: meno 4 più 5 è uguale a 1, non a 0, lo Scettico vince.'

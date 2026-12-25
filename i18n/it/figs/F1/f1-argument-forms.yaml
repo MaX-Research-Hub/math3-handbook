@@ -1,7 +1,5 @@
 'given': 'dato'
 'so': 'dunque'
-'given false': 'dato falso'
-'so false': 'dunque falso'
 '(a)~modus ponens': '(a)~modus ponens'
 '(b)~modus tollens': '(b)~modus tollens'
 alt:

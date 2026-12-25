@@ -1,0 +1,4 @@
+'$\text{sink}$': '$\text{pozzo}$'
+'$\text{source}$': '$\text{sorgente}$'
+alt:
+  n4-foe-saddle-node: 'Una parabola aperta verso sinistra nel piano (r, y), con il vertice nell''origine. La metà inferiore è continua, quella superiore tratteggiata. Tre rette di fase verticali in r = −1, 0 e 1. In r = −1 le frecce salgono verso il punto inferiore in −1, scendono dal punto superiore in 1 verso quello inferiore, e salgono allontanandosi dal punto superiore. In r = 0 c''è un solo punto nell''origine, con frecce verso l''alto da entrambe le parti. In r = 1 tutte le frecce vanno verso l''alto.'

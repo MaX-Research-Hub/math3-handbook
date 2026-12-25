@@ -1,0 +1,6 @@
+'$\text{error}$': '$\text{errore}$'
+'$\text{Euler}$': '$\text{Eulero}$'
+'$\text{Heun}$': '$\text{Heun}$'
+'$\text{RK4}$': '$\text{RK4}$'
+alt:
+  n4-foe-rk-errors: 'Tre file di sei punti su assi logaritmici, l''errore in funzione del passo. I punti del metodo di Eulero stanno su una retta di pendenza 1, da circa 0,1 fino a 0,004. I punti del metodo di Heun stanno su una retta di pendenza 2, da 0,004 fino a 0,000004. I punti del metodo di Runge-Kutta stanno su una retta di pendenza 4, da 0,000002 fino a circa 2 per 10 alla −12.'

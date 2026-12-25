@@ -1,0 +1,2 @@
+alt:
+  n4-foe-exact-levels: 'Sette curve, ciascuna grafico di una funzione su tutto l''asse t, su uno sfondo di segmenti grigi. Sono le curve di livello di F(t, y) = t al quadrato per y, più t, più y al cubo. Quelle in alto salgono fino a una gobba a sinistra di t = 0 e poi scendono verso l''asse t. Quelle in basso scendono fino a una valle a destra di t = 0 e poi risalgono verso l''asse. Quella di mezzo, per l''origine, fa entrambe le cose. Il livello per il punto (0, 1) è in colore.'

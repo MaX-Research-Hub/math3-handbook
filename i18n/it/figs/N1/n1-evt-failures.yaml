@@ -1,0 +1,5 @@
+'(a)~$1/x$ on $(0, 1]$': '(a)~$1/x$ su $(0, 1]$'
+'(b)~$x$ on $(0, 1)$': '(b)~$x$ su $(0, 1)$'
+'(c)~a jump at $1$ on $[0, 1]$': '(c)~salto in $1$ su $[0, 1]$'
+alt:
+  n1-evt-failures: 'Tre grafici: una curva che sale rapidamente vicino all''asse y, un segmento di retta crescente con estremità aperte, e un segmento crescente con l''estremità superiore aperta e un punto isolato ad altezza zero sopra 1.'

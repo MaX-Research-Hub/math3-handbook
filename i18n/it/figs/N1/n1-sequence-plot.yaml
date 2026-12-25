@@ -1,0 +1,4 @@
+'(a)~on the number line': '(a)~sulla retta dei numeri'
+'(b)~the points $(n, a_n)$': '(b)~i punti $(n, a_n)$'
+alt:
+  n1-sequence-plot: 'Due pannelli. A sinistra, una retta numerica da 0 a 2 con i punti dei primi termini di una successione: 2, 1/2, 4/3, 3/4 e altri ancora, che si affollano attorno a 1 da entrambe le parti; i primi quattro hanno le etichette da a1 ad a4. A destra, gli stessi termini rappresentati come punti sopra n da 1 a 20, alternati sopra e sotto una linea orizzontale tratteggiata ad altezza 1, e sempre più vicini a essa.'

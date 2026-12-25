@@ -1,0 +1,4 @@
+'(a)~$x^2$: the same $\delta$ everywhere': '(a)~$x^2$: lo stesso $\delta$ ovunque'
+'(b)~$1/x$: $\delta$ shrinks near $0$': '(b)~$1/x$: $\delta$ cala vicino a $0$'
+alt:
+  n1-uniform-continuity: 'A sinistra: una parabola con tre rettangoli ombreggiati di uguale larghezza lungo la curva. A destra: un''iperbole con tre rettangoli ombreggiati di uguale altezza, le cui larghezze si riducono man mano che i rettangoli si avvicinano all''asse y.'

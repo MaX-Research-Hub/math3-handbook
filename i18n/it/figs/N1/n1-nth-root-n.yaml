@@ -1,0 +1,2 @@
+alt:
+  n1-nth-root-n: 'Un grafico con n da 1 a 50. I punti partono da 1, crescono fino a circa 1,44 per n = 3 e poi decrescono lentamente verso la linea orizzontale tratteggiata ad altezza 1. Una curva tratteggiata sopra di essi, la stima 1 più la radice quadrata di 2/(n-1), scende anch''essa verso 1.'

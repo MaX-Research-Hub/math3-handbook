@@ -1,0 +1,4 @@
+'(a)~$1/\sqrt{n}$, $\varepsilon = 0.2$: the prover wins': '(a)~$1/\sqrt{n}$, $\varepsilon = 0.2$: vince il difensore'
+'(b)~$(-1)^n$ and $L = 1$, $\varepsilon = \tfrac12$: the challenger wins': '(b)~$(-1)^n$ e $L = 1$, $\varepsilon = \tfrac12$: vince lo sfidante'
+alt:
+  n1-epsilon-game: 'Due pannelli. A sinistra, i punti di una successione scendono da 1 verso 0 per n da 1 a 40; una fascia ombreggiata da -0,2 a 0,2 circonda l''asse, e una linea verticale tratteggiata in n = 26 indica la risposta N, dopo la quale ogni punto è interno alla fascia. A destra, i punti saltano tra 1 e -1; una fascia ombreggiata da 0,5 a 1,5 circonda l''altezza 1, e i punti a -1, disegnati a colori, continuano a caderne fuori per quanto n sia grande.'

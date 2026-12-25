@@ -1,0 +1,4 @@
+'(a)~the first three midpoints': '(a)~i primi tre punti medi'
+'(b)~the intervals $[a_k, b_k]$': '(b)~gli intervalli $[a_k, b_k]$'
+alt:
+  n1-ivt-bisection: 'A sinistra: una curva cubica crescente che parte sotto l''asse x in 1 e arriva molto sopra in 2, attraversando l''asse vicino a 1,32, con tre punti medi contrassegnati. A destra: sette barre orizzontali, ciascuna lunga la metà della precedente, tutte contenenti la radice.'

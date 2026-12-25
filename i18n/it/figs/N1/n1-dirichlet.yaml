@@ -1,0 +1,4 @@
+'$x \text{ rational}$': '$x \text{ razionale}$'
+'$x \text{ irrational}$': '$x \text{ irrazionale}$'
+alt:
+  n1-dirichlet: 'Molti puntini sulla retta y = 1 e molti puntini sulla retta y = 0, sopra l''intervallo da 0 a 1.'

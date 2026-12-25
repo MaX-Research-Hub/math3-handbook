@@ -1,0 +1,2 @@
+alt:
+  n1-limit-unique: 'Grafico di punti, per n da 1 a 16, che scendono da 2 verso 1. Due fasce orizzontali ombreggiate, una attorno all''altezza 1 e una attorno all''altezza 2, si incontrano solo nella retta 1,5, che non appartiene a nessuna delle due. Da n = 3 in poi, segnato da una retta verticale tratteggiata, ogni punto si trova nella fascia inferiore, quindi nessuno appartiene alla fascia superiore.'

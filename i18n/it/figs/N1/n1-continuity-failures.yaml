@@ -1,0 +1,5 @@
+'$\text{jump}$': '$\text{salto}$'
+'(a)~a jump': '(a)~un salto'
+'(b)~a removable gap': '(b)~eliminabile'
+alt:
+  n1-continuity-failures: 'Tre grafici: una retta che salta di uno in x = 1, una parabola con un buco in x = 1 e il valore disegnato sopra di essa, e una curva che oscilla sempre più rapidamente vicino a 0.'

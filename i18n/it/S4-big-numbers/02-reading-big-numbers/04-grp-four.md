@@ -10,7 +10,7 @@ In tutto il mondo si scrivono i numeri con le stesse dieci cifre. Ma alcune ling
 
 ## Vietnamita: gruppi di tre, con un punto
 
-Il vietnamita legge i numeri grandi in gruppi di tre, come l'italiano. I nomi delle classi sono nghìn (mille), triệu (milione) e tỉ (miliardo). Il vietnamita scrive un punto tra le classi, non una virgola né uno spazio. Quindi il numero sul cartello di Kim in Vietnam è scritto 3 040 500.
+Il vietnamita legge i numeri grandi in gruppi di tre, come l'italiano. I nomi delle classi sono nghìn (mille), triệu (milione) e tỉ (miliardo). Il vietnamita scrive un punto tra le classi, non una virgola né uno spazio. Quindi il numero sul cartello di Kim in Vietnam è scritto 3.040.500.
 
 Si legge «ba triệu không trăm bốn mươi nghìn năm trăm». Parola per parola, è «tre milioni, zero cento quaranta mila, cinquecento». Il vietnamita dice «không trăm», zero cento, per lo 0 davanti alla classe 040.
 
@@ -41,7 +41,7 @@ Quante decine di migliaia ci sono in $250\,000$? Quante decine di migliaia ci so
 *Risposta.* Dividi $250\,000$ in gruppi di quattro da destra: 25 e 0000. Quindi $250\,000$ è 25 万. Un milione è $1\,000\,000$. Diviso in gruppi di quattro: 100 e 0000. Quindi un milione è 100 万.
 :::
 
-Molte persone in Giappone e in Cina scrivono le cifre con le virgole in gruppi di tre, come fa l'inglese: 3 040 500. Ma leggono il numero in gruppi di quattro. Quindi, prima di leggerlo, devono dividerlo di nuovo a mente.
+Molte persone in Giappone e in Cina scrivono le cifre con le virgole in gruppi di tre, come fa l'inglese: 3,040,500. Ma leggono il numero in gruppi di quattro. Quindi, prima di leggerlo, devono dividerlo di nuovo a mente.
 
 Le posizioni non cambiano da una lingua all'altra. Il 3 in $3\,040\,500$ vale sempre $3\,000\,000$. Cambiano solo il modo in cui dividiamo le cifre e i nomi dei gruppi.
 

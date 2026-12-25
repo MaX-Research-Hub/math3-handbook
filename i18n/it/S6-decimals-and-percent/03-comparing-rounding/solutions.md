@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ::: answer chk:rnd-equal
 1. 0.60 e 0.600 sono equivalenti a 0.6. Ma 0.06 è 6 centesimi, e 6.0 è 6.
-2. 2.400; 0.080 e 15.000.
+2. $2.400$; $0.080$ e $15.000$.
 3. 70 caselle: 7 colonne di 10 caselle ciascuna. Le 7 colonne sono 7 decimi, e le 70 caselle sono 70 centesimi. La parte colorata è la stessa, quindi $0.7 = 0.70$.
 :::
 

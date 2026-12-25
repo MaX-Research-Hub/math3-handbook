@@ -177,7 +177,7 @@ a✝ : x ^ 2 < x
 failed
 ```
 
-La tattica `nlinarith` della @pit:ide-false-claim lo dimostra, così come il lemma `Nat.le_self_pow`, che dice che $a \leq a^n$ per $n \neq 0$.
+La tattica `nlinarith` del @pit:ide-false-claim lo dimostra, così come il lemma `Nat.le_self_pow`, che dice che $a \leq a^n$ per $n \neq 0$.
 
 ```lean
 example (x : ℕ) : x ≤ x ^ 2 := by

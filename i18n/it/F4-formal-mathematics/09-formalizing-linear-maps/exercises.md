@@ -55,7 +55,7 @@ Dimostra che `toLinearMap` della Sezione 9.2 manda `LinMap.id` in `LinearMap.id`
 :::
 
 ::: exercise exr:fla-dimension-bounds {level=3 lean=true}
-Dimostra entrambe le metà della @cor:dimension-bounds dal teorema rango-nullità della Sezione 9.6, senza i lemmi di Mathlib sulle applicazioni iniettive e suriettive: se `T` è iniettiva, allora `finrank K V ≤ finrank K W`; se `T` è suriettiva, allora `finrank K W ≤ finrank K V`.
+Dimostra entrambe le metà del @cor:dimension-bounds dal teorema rango-nullità della Sezione 9.6, senza i lemmi di Mathlib sulle applicazioni iniettive e suriettive: se `T` è iniettiva, allora `finrank K V ≤ finrank K W`; se `T` è suriettiva, allora `finrank K W ≤ finrank K V`.
 :::
 
 ::: exercise exr:fla-map-from-basis {level=3 lean=true}

@@ -121,7 +121,7 @@ Simula il navigatore casuale della @sec:pagerank sul web della @fig:pagerank-web
 
 1. Conta le visite a ciascuna pagina in $10^6$ passi, e confronta le quote con il PageRank calcolato dall'@alg:pagerank. Come dipende l'errore dal numero di passi?
 2. Ripeti con $\alpha = 0.99$, e spiega ciò che osservi con la @fig:pagerank-convergence.
-3. Brin e Page descrivono il PageRank come la probabilità che un navigatore casuale visiti una pagina [@brin1998, Section 2.1.2]. Spiega perché la quota di visite in una passeggiata lunga si avvicina allo stato stazionario di $G$.
+3. Brin e Page descrivono il PageRank come la probabilità che un navigatore casuale visiti una pagina [@brin1998, Sezione 2.1.2]. Spiega perché la quota di visite in una passeggiata lunga si avvicina allo stato stazionario di $G$.
 :::
 
 ## Parliamone

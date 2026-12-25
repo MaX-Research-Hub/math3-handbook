@@ -58,7 +58,7 @@ example : ¬ Function.Surjective (fun n : ℕ => n + 1) := by
   simp at hn
 ```
 
-Nell'ultima dimostrazione, `h 0` dà un `n` con `n + 1 = 0`, e `simp` sa che questa equazione è falsa in `ℕ`. La stessa applicazione è suriettiva su `ℤ` e non su `ℕ`: il tipo dell'applicazione fa parte dell'enunciato, come nell'@pit:fun-domain-codomain-matter.
+Nell'ultima dimostrazione, `h 0` dà un `n` con `n + 1 = 0`, e `simp` sa che questa equazione è falsa in `ℕ`. La stessa applicazione è suriettiva su `ℤ` e non su `ℕ`: il tipo dell'applicazione fa parte dell'enunciato, come nel @pit:fun-domain-codomain-matter.
 
 ## Equivalenze
 

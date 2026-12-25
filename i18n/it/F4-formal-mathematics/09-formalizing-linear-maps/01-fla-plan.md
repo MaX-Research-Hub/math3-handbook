@@ -22,19 +22,19 @@ Il Capitolo 6 di A1 ha sette sezioni. Il capitolo formalizza la parte centrale d
 
 | Enunciato di A1 | Che cosa dice | Qui |
 | --- | --- | --- |
-| La @def:linear-map | un'applicazione che conserva somme e multipli scalari | 9.2 |
-| La @prop:linear-map-rules | $T\mathbf{0} = \mathbf{0}$, $T(-\mathbf{v}) = -T\mathbf{v}$, combinazioni | 9.2, l'@exr:fla-linear-map-rules |
-| La @prop:composition-linear | una composizione di applicazioni lineari è lineare | 9.2 |
-| La @def:kernel, la @def:image | i vettori mandati a zero, i valori | 9.3 |
-| La @prop:kernel-image-subspaces | nucleo e immagine sono sottospazi | 9.3 |
-| La @prop:kernel-injective | iniettiva esattamente quando il nucleo è nullo | 9.3 |
-| Il @thm:matrix-of-map | ogni applicazione lineare da $K^n$ a $K^m$ è una matrice | 9.4 |
-| Il @thm:composition-matrix | la matrice di una composizione è il prodotto | 9.4 |
-| La @def:rank-of-map, la @def:nullity | le dimensioni dell'immagine e del nucleo | 9.5 |
-| Il @thm:rank-nullity-maps | $\dim V = \dim \ker T + \dim \operatorname{im} T$ | 9.6 |
+| La @def:linear-map | un'applicazione che conserva somme e multipli scalari | Sezione 9.2 |
+| La @prop:linear-map-rules | $T\mathbf{0} = \mathbf{0}$, $T(-\mathbf{v}) = -T\mathbf{v}$, combinazioni | Sezione 9.2, l'@exr:fla-linear-map-rules |
+| La @prop:composition-linear | una composizione di applicazioni lineari è lineare | Sezione 9.2 |
+| La @def:kernel, la @def:image | i vettori mandati a zero, i valori | Sezione 9.3 |
+| La @prop:kernel-image-subspaces | nucleo e immagine sono sottospazi | Sezione 9.3 |
+| La @prop:kernel-injective | iniettiva esattamente quando il nucleo è nullo | Sezione 9.3 |
+| Il @thm:matrix-of-map | ogni applicazione lineare da $K^n$ a $K^m$ è una matrice | Sezione 9.4 |
+| Il @thm:composition-matrix | la matrice di una composizione è il prodotto | Sezione 9.4 |
+| La @def:rank-of-map, la @def:nullity | le dimensioni dell'immagine e del nucleo | Sezione 9.5 |
+| Il @thm:rank-nullity-maps | $\dim V = \dim \ker T + \dim \operatorname{im} T$ | Sezione 9.6 |
 | Il @cor:dimension-bounds | limiti sulle dimensioni | l'@exr:fla-dimension-bounds |
-| Il @cor:injective-iff-surjective | iniettiva vuol dire suriettiva | 9.7 |
-| Il @thm:isomorphic-iff-dimension | isomorfe esattamente quando hanno la stessa dimensione | 9.7 |
+| Il @cor:injective-iff-surjective | iniettiva vuol dire suriettiva | Sezione 9.7 |
+| Il @thm:isomorphic-iff-dimension | isomorfe esattamente quando hanno la stessa dimensione | Sezione 9.7 |
 
 L'ordine deriva dalle dimostrazioni. Un enunciato si può dimostrare solo dopo gli enunciati che la sua dimostrazione usa, quindi tracciamo una freccia da ogni enunciato a quelli usati nella sua dimostrazione. Le frecce formano un grafo orientato senza cicli, e la @fig:fla-opening lo mostra. Ogni ordine che segue le frecce può essere l'ordine del file. Il capitolo prende l'ordine di A1, con una modifica: i corollari della Sezione 6.3 vengono dopo le matrici della Sezione 6.4, perché hanno bisogno del teorema rango-nullità e di nient'altro.
 

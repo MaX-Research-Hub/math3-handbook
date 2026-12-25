@@ -9486,6 +9486,8 @@ symbols:
         meaning: 'the smallest largest error of a weighted approximation on a compact set'
       - scope: G7/09-blowing-up
         meaning: the exceptional curve of a blow-up
+      - scope: F9/08-easton
+        meaning: an Easton function, a plan for the values of 2^\kappa at regular cardinals
   - latex: '\mathrm{Fin}'
     meaning: the indices with a finite domain, the e with W_e finite
     volume: F5
@@ -16305,3 +16307,17 @@ symbols:
     meaning: 'the least error under q of a set of words of length n whose error under p is at most \varepsilon, as \beta_n(\varepsilon)'
     concept: stein-lemma-testing
     volume: P5
+  # F9 Forcing, Chapter 8
+  - latex: '2^{<\kappa}'
+    meaning: the supremum of 2^\mu for the cardinals \mu < \kappa
+    volume: F9
+  - latex: '\mathbb{P}_E'
+    meaning: the Easton product for the Easton function E
+    concept: easton-support
+    volume: F9
+  - latex: '\mathbb{P}_E^{\le \lambda}'
+    meaning: the lower part of \mathbb{P}_E, with the coordinates \kappa \le \lambda; \mathbb{P}_E^{> \lambda} is the upper part
+    volume: F9
+  - latex: 'G^{\le \lambda}'
+    meaning: the part of the generic filter G in \mathbb{P}_E^{\le \lambda}
+    volume: F9

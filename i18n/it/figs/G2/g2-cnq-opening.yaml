@@ -1,0 +1,6 @@
+'(a)~circle': '(a)~circonferenza'
+'(b)~ellipse': '(b)~ellisse'
+'(c)~parabola': '(c)~parabola'
+'(d)~hyperbola': '(d)~iperbole'
+alt:
+  g2-cnq-opening: 'Quattro copie di un doppio cono attorno a un asse verticale, ciascuna tagliata da un piano colorato. A sinistra un piano orizzontale taglia una circonferenza. Nella seconda un piano poco inclinato taglia un ovale chiuso, un''ellisse. Nella terza un piano parallelo a una generatrice del cono taglia una curva aperta, una parabola. A destra un piano ripido taglia le due metà del cono in un''iperbole con due rami.'

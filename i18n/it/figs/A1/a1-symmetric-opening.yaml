@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/A1/a1-symmetric-opening.py in Italian.
+decimals: comma
+'(a)~the unit circle, enlarged': '(a)~la circonferenza, ingrandita'
+'(b)~its image under $S$': '(b)~l''immagine secondo $S$'
+alt:
+  a1-symmetric-opening: 'La circonferenza goniometrica e la sua immagine tramite S, un''ellisse con asse maggiore lungo (1, 1) e asse minore lungo (-1, 1).'

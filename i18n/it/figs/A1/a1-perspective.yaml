@@ -1,0 +1,8 @@
+# The labels and the alt text of figs/A1/a1-perspective.py in Italian.
+decimals: comma
+'$\text{eye}$': '$\text{occhio}$'
+'(a)~the side view': '(a)~vista di lato'
+'vanishing point': 'punto di fuga'
+'(b)~a floor and its vanishing point': '(b)~un pavimento e il suo punto di fuga'
+alt:
+  a1-perspective: '(a) L''occhio a sinistra sull''asse meno z, la linea dello schermo a distanza d, e due barre uguali in 2 e 4; i raggi dall''occhio alle loro cime attraversano lo schermo in 0,6 e 0,3. (b) Le linee del pavimento convergono in un punto segnato punto di fuga su un orizzonte tratteggiato, e le linee trasversali si infittiscono verso il punto.'

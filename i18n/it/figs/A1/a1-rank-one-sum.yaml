@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/A1/a1-rank-one-sum.py in Italian.
+decimals: comma
+alt:
+  a1-rank-one-sum: 'Riga superiore: tre griglie di quadretti colorati, unite da segni più, e con un segno uguale una griglia che mostra una finestra. Riga inferiore: le somme parziali, una cornice sfocata dopo un pezzo, una più nitida dopo due, e la finestra esatta dopo tre.'

@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/A1/a1-circle-fit.py in Italian.
+decimals: comma
+alt:
+  a1-circle-fit: 'Cinque punti: quattro sulla circonferenza goniometrica, dove incontra gli assi, e uno in (1, 1), fuori. Una circonferenza colorata passa vicino a tutti e cinque i punti; il suo centro, segnato da una crocetta, è un po'' in alto e a destra dell''origine, e il suo raggio è circa 1,07.'

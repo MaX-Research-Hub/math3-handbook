@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/A1/a1-fiedler-split.py in Italian.
+decimals: comma
+alt:
+  a1-fiedler-split: 'Dieci dischi uniti da archi in due gruppi di cinque, con due archi tra i due gruppi. I dischi del gruppo sinistro sono pieni, quelli del gruppo destro sono vuoti, e i dischi più lontani dal centro sono i più grandi. Una linea tratteggiata taglia i due archi centrali.'

@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/A1/a1-residuals-squares.py in Italian.
+decimals: comma
+'$y = 0.9 + 0.9t$: area $0.70$': '$y = 0.9 + 0.9t$: area $0.70$'
+'$y = 1 + 0.8t$: area $0.76$': '$y = 1 + 0.8t$: area $0.76$'
+alt:
+  a1-residuals-squares: 'Due copie dei quattro punti, con una retta passante per ciascuna copia. Ogni punto ha un quadrato colorato il cui lato è la sua distanza verticale dalla retta. A sinistra, per la retta migliore, i quadrati hanno area totale 0,70. A destra, per la retta y = 1 + 0,8 t, hanno area totale 0,76.'

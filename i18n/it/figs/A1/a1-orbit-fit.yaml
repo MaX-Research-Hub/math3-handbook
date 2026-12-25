@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/A1/a1-orbit-fit.py in Italian.
+decimals: comma
+'sun': 'Sole'
+'observations': 'osservazioni'
+alt:
+  a1-orbit-fit: 'Un''ellisse tratteggiata, l''orbita vera, con il Sole in un fuoco nell''origine. Quindici punti, le osservazioni, stanno sulla parte destra e in alto. Un''ellisse a tratto pieno adattata ai punti segue da vicino l''orbita vera dove ci sono i punti e se ne discosta un po'' dal lato opposto, dove non ci sono punti.'

@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/A1/a1-orthogonality-opening.py in Italian.
+decimals: comma
+alt:
+  a1-orthogonality-opening: 'Un piano inclinato W passante per l''origine. Una freccia b parte dall''origine e termina sopra il piano. La sua ombra p giace nel piano, e il breve errore e va dalla punta di p alla punta di b, perpendicolare al piano.'

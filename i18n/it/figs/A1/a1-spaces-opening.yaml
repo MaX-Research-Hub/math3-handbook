@@ -1,0 +1,7 @@
+# The labels and the alt text of figs/A1/a1-spaces-opening.py in Italian.
+decimals: comma
+'(a)~arrows': '(a)~frecce'
+'(b)~functions': '(b)~funzioni'
+'(c)~sequences': '(c)~successioni'
+alt:
+  a1-spaces-opening: 'Tre pannelli. Due frecce nel piano e la loro somma; due funzioni e la loro somma; due successioni e la loro somma, termine per termine.'

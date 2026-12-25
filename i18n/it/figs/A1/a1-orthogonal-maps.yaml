@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/A1/a1-orthogonal-maps.py in Italian.
+decimals: comma
+'rotation, $\det Q = 1$': 'rotazione, $\det Q = 1$'
+'reflection, $\det Q = -1$': 'riflessione, $\det Q = -1$'
+alt:
+  a1-orthogonal-maps: 'Due pannelli con una piccola bandiera vicino all''origine. A sinistra la bandiera ruota di 60 gradi attorno all''origine e mantiene la stessa orientazione. A destra è riflessa rispetto a una linea tratteggiata a 30 gradi, e la bandiera riflessa punta nel verso opposto.'

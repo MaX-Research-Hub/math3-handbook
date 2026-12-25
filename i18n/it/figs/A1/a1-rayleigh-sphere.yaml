@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/A1/a1-rayleigh-sphere.py in Italian.
+decimals: comma
+alt:
+  a1-rayleigh-sphere: 'Una sfera colorata in base al valore del quoziente di Rayleigh: più scura nei punti sul primo asse, più chiara ai poli sul terzo asse, con un punto di sella sul secondo asse.'

@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/A1/a1-power-convergence.py in Italian.
+decimals: comma
+'error': 'errore'
+alt:
+  a1-power-convergence: 'Tre linee decrescenti su una scala di potenze di dieci rispetto al numero di passi. La più ripida raggiunge circa 10 alla meno 12 dopo 30 passi, quella intermedia 10 alla meno 9, e la più piatta solo circa 10 alla meno 1,5.'

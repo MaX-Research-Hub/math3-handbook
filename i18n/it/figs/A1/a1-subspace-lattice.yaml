@@ -1,0 +1,8 @@
+# The labels and the alt text of figs/A1/a1-subspace-lattice.py in Italian.
+decimals: comma
+'(a)~$\{\mathbf{0}\}$, dim 0': '(a)~$\{\mathbf{0}\}$, dim 0'
+'(b)~a line, dim 1': '(b)~una retta, dim 1'
+'(c)~a plane, dim 2': '(c)~un piano, dim 2'
+'(d)~$\mathbb{R}^3$, dim 3': '(d)~$\mathbb{R}^3$, dim 3'
+alt:
+  a1-subspace-lattice: 'Quattro pannelli nello spazio. Un singolo punto nell''origine; una retta per l''origine; un piano inclinato per l''origine che contiene la retta; e un cubo colorato attorno all''origine, che rappresenta tutto lo spazio, con il piano e la retta al suo interno.'

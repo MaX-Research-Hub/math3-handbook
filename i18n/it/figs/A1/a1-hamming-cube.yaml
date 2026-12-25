@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/A1/a1-hamming-cube.py in Italian.
+decimals: comma
+alt:
+  a1-hamming-cube: 'Un triangolo con i suoi tre vertici, i punti medi dei lati e il centro: sette punti segnati da 1 a 7. Sette linee li collegano: i tre lati, le tre mediane e la circonferenza passante per i punti medi. Il lato passante per 1, 3 e 2 è colorato.'

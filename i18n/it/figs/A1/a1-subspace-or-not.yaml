@@ -1,0 +1,8 @@
+# The labels and the alt text of figs/A1/a1-subspace-or-not.py in Italian.
+decimals: comma
+'(a)~a subspace': '(a)~un sottospazio'
+'(b)~misses 0': '(b)~manca lo 0'
+'(c)~two axes': '(c)~due assi'
+'(d)~a quarter plane': '(d)~un quarto di piano'
+alt:
+  a1-subspace-or-not: 'Quattro piccole immagini del piano. Una retta per l''origine con due punti e la loro somma su di essa. Una retta che non passa per l''origine, con due suoi punti la cui somma non è sulla retta. I due assi, con un punto su ciascuno e la loro somma fuori da entrambi. Il quarto di piano, con un vettore al suo interno e il suo opposto all''esterno.'

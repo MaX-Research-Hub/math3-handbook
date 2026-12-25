@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/A1/a1-least-squares-opening.py in Italian.
+decimals: comma
+alt:
+  a1-least-squares-opening: 'Un piano inclinato passante per l''origine, lo spazio delle colonne di A, con le due colonne a1 e a2 disegnate al suo interno. La freccia b parte dall''origine e termina sopra il piano. Il punto p = A x-hat giace nel piano, sotto b, e il breve residuo r va da p a b, perpendicolare al piano.'

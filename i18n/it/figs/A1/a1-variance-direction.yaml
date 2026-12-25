@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/A1/a1-variance-direction.py in Italian.
+decimals: comma
+alt:
+  a1-variance-direction: 'A sinistra: cinque punti attorno all''origine e una curva chiusa a forma di arachide, allungata lungo la retta y = x, dove raggiunge la distanza 3, e stretta lungo y = -x, dove raggiunge la distanza un terzo. A destra: un''onda che parte da 5 all''angolo 0, sale a 9 a 45 gradi, scende a 1 a 135 gradi e torna a 5 a 180 gradi.'

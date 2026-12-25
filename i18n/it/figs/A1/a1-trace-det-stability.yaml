@@ -1,0 +1,11 @@
+# The labels and the alt text of figs/A1/a1-trace-det-stability.py in Italian.
+decimals: comma
+'stable': 'stabile'
+'unstable': 'instabile'
+'saddles': 'selle'
+'$\text{saddle}$': '$\text{sella}$'
+'$\text{node}$': '$\text{nodo}$'
+'$\text{spiral}$': '$\text{spirale}$'
+'$\text{center}$': '$\text{centro}$'
+alt:
+  a1-trace-det-stability: 'Il piano delle tracce e dei determinanti con una parabola con la concavità verso l''alto passante per l''origine. Il quadrante in alto a sinistra è colorato e segnato stabile. Quattro punti indicano una sella sotto l''asse orizzontale, un nodo, una spirale e un centro.'

@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/A1/a1-dynamics-opening.py in Italian.
+decimals: comma
+alt:
+  a1-dynamics-opening: 'Curve nel piano che arrivano lungo una retta passante per l''origine e se ne vanno lungo una seconda retta. Le due rette sono evidenziate, con frecce verso l''esterno sull''una e verso l''interno sull''altra.'

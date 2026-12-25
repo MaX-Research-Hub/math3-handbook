@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/A1/a1-rank-nullity.py in Italian.
+decimals: comma
+'rank 4': 'rango 4'
+'nullity 4': 'nullità 4'
+alt:
+  a1-rank-nullity: 'Cinque barre di lunghezza 4 su una scala da 0 a 4, ciascuna suddivisa in una parte colorata di rango e una parte grigia di nullità: 4 e 0, segnata rango 4; 3 e 1; 2 e 2; 1 e 3; 0 e 4, segnata nullità 4.'

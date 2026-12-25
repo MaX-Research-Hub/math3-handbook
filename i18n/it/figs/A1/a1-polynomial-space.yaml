@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/A1/a1-polynomial-space.py in Italian.
+decimals: comma
+'(a)~a sum': '(a)~una somma'
+'(b)~multiples': '(b)~multipli'
+alt:
+  a1-polynomial-space: 'A sinistra: due parabole e la retta che è la loro somma. A destra: una parabola e i suoi multipli per 2, per un mezzo e per meno uno.'

@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/A1/a1-graph-laplacian.py in Italian.
+decimals: comma
+'(a)~the graph': '(a)~il grafo'
+alt:
+  a1-graph-laplacian: 'A sinistra: quattro nodi agli angoli di un quadrato con frecce lungo i quattro lati e una diagonale. A destra: la matrice laplaciana 4 per 4 con i gradi 3, 2, 3, 2 sulla diagonale colorata e -1 oppure 0 negli altri elementi.'

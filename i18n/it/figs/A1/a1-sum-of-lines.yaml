@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/A1/a1-sum-of-lines.py in Italian.
+decimals: comma
+alt:
+  a1-sum-of-lines: 'Due rette per l''origine nello spazio, U e W, disegnate in colore, e il piano che le contiene, in chiaro. Una freccia u su U e una freccia w su W danno come somma la freccia u + w nel piano.'

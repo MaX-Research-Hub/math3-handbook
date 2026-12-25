@@ -1,0 +1,7 @@
+# The labels and the alt text of figs/A1/a1-level-sets.py in Italian.
+decimals: comma
+'(a)~ellipses': '(a)~ellissi'
+'(b)~hyperbolas': '(b)~iperboli'
+'(c)~parallel lines': '(c)~rette parallele'
+alt:
+  a1-level-sets: 'Tre pannelli di curve di livello: ellissi una dentro l''altra; iperboli attorno a due rette incidenti; rette parallele ai due lati di una retta.'

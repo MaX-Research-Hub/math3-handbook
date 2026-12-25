@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/A1/a1-rotation-scaling.py in Italian.
+decimals: comma
+'(a)~usual coordinates': '(a)~coordinate solite'
+'(b)~coordinates of $\mathbf{x}, \mathbf{y}$': '(b)~coordinate in $\mathbf{x}, \mathbf{y}$'
+alt:
+  a1-rotation-scaling: 'Due pannelli. A sinistra: punti che girano a spirale verso l''interno su ellissi una dentro l''altra. A destra: gli stessi punti in altre coordinate, che girano a spirale verso l''interno su circonferenze una dentro l''altra.'

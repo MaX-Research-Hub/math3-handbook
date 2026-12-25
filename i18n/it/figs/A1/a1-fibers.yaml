@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/A1/a1-fibers.py in Italian.
+decimals: comma
+alt:
+  a1-fibers: 'Assi x e y con sei rette parallele inclinate verso il basso a destra, che intersecano l''asse x in punti corrispondenti a meno 2, meno 1, 0, 1, 2 e 3. La retta spessa passante per l''origine è segnata ker T; la retta passante per 3 è segnata w = 3.'

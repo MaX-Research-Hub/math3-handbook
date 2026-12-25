@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/A1/a1-best-approximation.py in Italian.
+decimals: comma
+alt:
+  a1-best-approximation: 'Il piano W, il punto b al di sopra di esso e la sua proiezione p su di esso. Un secondo punto w di W sta su una circonferenza tratteggiata di centro p. I segmenti da b a p, da p a w e da b a w formano un triangolo rettangolo con l''angolo retto in p, quindi b-w è il lato lungo ed è più lungo di b-p.'

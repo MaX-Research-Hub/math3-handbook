@@ -1,0 +1,7 @@
+# The labels and the alt text of figs/A1/a1-fourier-square-wave.py in Italian.
+decimals: comma
+'terms up to $\sin t$': 'termini fino a $\sin t$'
+'terms up to $\sin 3t$': 'termini fino a $\sin 3t$'
+'terms up to $\sin 7t$': 'termini fino a $\sin 7t$'
+alt:
+  a1-fourier-square-wave: 'Tre pannelli con gli stessi 32 punti di un''onda quadra: in alto a 1 nel primo semiperiodo e in basso a -1 nel secondo. La curva liscia di ogni pannello è una somma parziale di Fourier: un seno a sinistra, due al centro, quattro a destra, e segue i salti sempre più da vicino.'

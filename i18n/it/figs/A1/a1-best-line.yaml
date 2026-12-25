@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/A1/a1-best-line.py in Italian.
+decimals: comma
+'(a)~PCA: $\sum d_i^2 = 4$': '(a)~PCA: $\sum d_i^2 = 4$'
+'(b)~regression: $\sum g_i^2 = 7.2$': '(b)~regressione: $\sum g_i^2 = 7.2$'
+alt:
+  a1-best-line: 'Due pannelli con gli stessi cinque punti. A sinistra: la retta y = x + 1 e brevi segmenti perpendicolari dai punti alla retta. A destra: una retta più piatta y = 0,8x + 1,8 con segmenti verticali dai punti alla retta, una retta tratteggiata più ripida e una retta sottile fra le due; tutte e tre le rette si incontrano nel punto (4, 5).'

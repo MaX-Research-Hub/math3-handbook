@@ -1,0 +1,7 @@
+# The labels and the alt text of figs/A1/a1-markov-convergence.py in Italian.
+decimals: comma
+'sunny $(1, 0, 0)$': 'sereno $(1, 0, 0)$'
+'cloudy $(0, 1, 0)$': 'nuvoloso $(0, 1, 0)$'
+'rainy $(0, 0, 1)$': 'piovoso $(0, 0, 1)$'
+alt:
+  a1-markov-convergence: 'Un triangolo con i vertici segnati sereno, nuvoloso e piovoso. Da ogni vertice una fila di punti si dispone lungo una retta fino a un punto comune interno, segnato q, e i punti si infittiscono vicino a q.'

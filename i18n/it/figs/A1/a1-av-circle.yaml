@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/A1/a1-av-circle.py in Italian.
+decimals: comma
+alt:
+  a1-av-circle: 'Una circonferenza con frecce che partono da punti su di essa. Quasi tutte le frecce sono inclinate rispetto al raggio; su due rette per il centro sono dirette proprio lungo il raggio.'

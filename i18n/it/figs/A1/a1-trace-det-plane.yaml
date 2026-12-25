@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/A1/a1-trace-det-plane.py in Italian.
+decimals: comma
+'complex': 'complessi'
+'real': 'reali'
+alt:
+  a1-trace-det-plane: 'Una parabola con concavità verso l''alto passante per l''origine nel piano della traccia e del determinante. L''interno della parabola è colorato ed segnato «complesso»; sotto di essa è segnato «reale». Cinque matrici sono indicate come punti.'

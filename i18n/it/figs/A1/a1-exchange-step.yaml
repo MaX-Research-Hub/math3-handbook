@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/A1/a1-exchange-step.py in Italian.
+decimals: comma
+'(b)~$\mathbf{u}$ in place of $\mathbf{w}_1$': '(b)~$\mathbf{u}$ al posto di $\mathbf{w}_1$'
+alt:
+  a1-exchange-step: 'Due pannelli che mostrano lo stesso piano inclinato W. A sinistra: le frecce w1 e w2 nel piano e la loro somma u. A destra: w1 è tratteggiata, e restano le frecce u e w2; queste generano lo stesso piano.'

@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/A1/a1-components-nullspace.py in Italian.
+decimals: comma
+alt:
+  a1-components-nullspace: 'Due copie di un grafo formato da un triangolo e un cammino separato di tre vertici, con i valori 1 su un pezzo e 0 sull''altro, e la matrice laplaciana 6 per 6 formata da due blocchi diagonali.'

@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/A1/a1-homogeneous-translation.py in Italian.
+decimals: comma
+alt:
+  a1-homogeneous-translation: 'Due piani orizzontali, z = 0 in basso con gli assi, e z = 1 in alto. Sul piano z = 1 un quadrato unitario tratteggiato sta sopra l''origine, con una copia traslata a tratto pieno; una freccia segnata (a, b) unisce due vertici corrispondenti. Una retta tratteggiata parte dall''origine e passa per un punto nel vertice traslato.'

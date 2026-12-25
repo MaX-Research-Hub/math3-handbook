@@ -1,0 +1,7 @@
+# The labels and the alt text of figs/A1/a1-conic-classification.py in Italian.
+decimals: comma
+'ellipses': 'ellissi'
+'no points': 'nessun punto'
+'hyperbolas': 'iperboli'
+alt:
+  a1-conic-classification: 'Il piano (a, c) con l''iperbole ac = 1. La regione sopra il suo ramo destro è colorata ed segnata ellissi; la regione sotto il suo ramo sinistro è segnata nessun punto; il resto è segnato iperboli.'

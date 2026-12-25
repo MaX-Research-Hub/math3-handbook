@@ -1,0 +1,7 @@
+# The labels and the alt text of figs/A1/a1-normal-vs-qr.py in Italian.
+decimals: comma
+'relative error': 'errore relativo'
+'normal equations': 'equazioni normali'
+'QR': 'QR'
+alt:
+  a1-normal-vs-qr: 'Grafico con scale di potenze di 10: in orizzontale il numero di condizionamento della matrice, da circa 1 fino a 10 alla decima, e in verticale l''errore relativo. I punti della QR crescono lentamente e restano sotto 10 alla meno sesta. I punti delle equazioni normali crescono circa due volte più in fretta e a destra raggiungono errori vicini a 1 e superiori.'

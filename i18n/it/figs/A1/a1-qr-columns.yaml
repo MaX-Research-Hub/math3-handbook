@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/A1/a1-qr-columns.py in Italian.
+decimals: comma
+alt:
+  a1-qr-columns: 'Tre blocchi di quadretti: un blocco alto A di 5 righe e 3 colonne, un segno di uguale, un blocco alto Q della stessa forma e un blocco quadrato R di 3 per 3 con zeri sotto la diagonale. La colonna 2 di A, le colonne 1 e 2 di Q e i due elementi in alto della colonna 2 di R sono colorate.'

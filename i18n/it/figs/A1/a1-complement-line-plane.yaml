@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/A1/a1-complement-line-plane.py in Italian.
+decimals: comma
+alt:
+  a1-complement-line-plane: 'Un piano orizzontale per l''origine e una retta L perpendicolare al piano. Una freccia v = (3, 3, 0) parte dall''origine. Linee tratteggiate la scompongono in un pezzo (1, 2, 2) lungo L e un pezzo (2, 1, -2) nel piano.'

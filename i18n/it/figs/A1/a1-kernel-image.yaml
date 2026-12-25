@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/A1/a1-kernel-image.py in Italian.
+decimals: comma
+'(a)~the kernel, in the domain': '(a)~il nucleo, nel dominio'
+'(b)~the image, in the target': '(b)~l''immagine, nel codominio'
+alt:
+  a1-kernel-image: '(a) Assi x, y, z e una retta segnata ker A passante per l''origine, con una freccia che punta a (1, 1, meno 1). (b) Un piano inclinato colorato segnato im A passante per l''origine, contenente le frecce A e1, A e2 e A e3.'

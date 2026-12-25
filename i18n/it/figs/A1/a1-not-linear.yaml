@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/A1/a1-not-linear.py in Italian.
+decimals: comma
+alt:
+  a1-not-linear: 'Una griglia quadrata grigia si trova dietro entrambi i pannelli. (a) da v a v + (1; 0,5): una griglia quadrata, traslata; un cerchietto vuoto nell''origine, un punto in (1; 0,5). (b) da (x, y) a (x, y + x al quadrato diviso 4): le rette verticali restano, le rette orizzontali diventano parabole rivolte verso l''alto; un punto nell''origine.'

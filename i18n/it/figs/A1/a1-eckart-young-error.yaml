@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/A1/a1-eckart-young-error.py in Italian.
+decimals: comma
+alt:
+  a1-eckart-young-error: 'Due curve decrescenti in k da 0 a 66: l''errore di Frobenius parte da 1 e l''errore spettrale parte da 1; dopo k = 1 entrambi scendono sotto 0,3 e tendono a 0, con la curva di Frobenius al di sopra di quella spettrale. I punti per k = 1, 5, 20, 50 sono segnati.'

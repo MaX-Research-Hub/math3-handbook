@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/A1/a1-null-space-plane.py in Italian.
+decimals: comma
+alt:
+  a1-null-space-plane: 'Un piano inclinato passante per l''origine nello spazio, con due frecce nel piano, s1 e s2, e una terza freccia, la riga di A, perpendicolare al piano.'

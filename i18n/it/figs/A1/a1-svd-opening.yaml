@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/A1/a1-svd-opening.py in Italian.
+decimals: comma
+alt:
+  a1-svd-opening: 'Quattro pannelli. La circonferenza goniometrica con v1 e v2; la stessa circonferenza ruotata in modo che v1 e v2 giacciano sugli assi; un''ellisse dilatata lungo gli assi; l''ellisse ruotata in modo che i suoi assi giacciano lungo u1 e u2.'

@@ -1,0 +1,7 @@
+# The labels and the alt text of figs/A1/a1-quadratic-surfaces.py in Italian.
+decimals: comma
+'(a)~bowl: positive definite': '(a)~conca: definita positiva'
+'(b)~saddle: indefinite': '(b)~sella: indefinita'
+'(c)~trough: semidefinite': '(c)~grondaia: semidefinita'
+alt:
+  a1-quadratic-surfaces: 'Tre superfici su un quadrato: una conca che cresce in ogni direzione, una sella che cresce in una direzione e decresce nell''altra, e una grondaia piatta lungo una retta.'

@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/A1/a1-polynomial-basis.py in Italian.
+decimals: comma
+'(a)~monomials': '(a)~monomi'
+'(b)~Lagrange basis for 0, 1, 2': '(b)~base di Lagrange per 0, 1, 2'
+alt:
+  a1-polynomial-basis: 'Due pannelli di grafici. A sinistra: la costante 1, la retta x e la parabola x al quadrato. A destra: tre parabole L0, L1 e L2; ciascuna vale 1 in uno dei punti 0, 1, 2 e vale 0 negli altri due, segnati con dei punti.'

@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/A1/a1-eigenvalues-opening.py in Italian.
+decimals: comma
+'(a)~before': '(a)~prima'
+'(b)~after $A$': '(b)~dopo $A$'
+alt:
+  a1-eigenvalues-opening: 'Due pannelli. A sinistra: una griglia quadrata con due rette per l''origine e tre frecce brevi. A destra: la griglia dopo la matrice, inclinata; le frecce sulle due rette si dilatano lungo di esse, la terza freccia abbandona la propria retta.'

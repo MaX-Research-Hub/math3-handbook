@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/A1/a1-diagonal-powers.py in Italian.
+decimals: comma
+'(a)~coordinates $x, y$': '(a)~coordinate $x, y$'
+'(b)~coordinates $c_1, c_2$': '(b)~coordinate $c_1, c_2$'
+alt:
+  a1-diagonal-powers: 'Due pannelli. A sinistra: nove punti che partono dall''asse verticale e si curvano verso una retta diagonale. A destra: gli stessi nove punti nelle coordinate degli autovettori, che si spostano a destra e verso l''asse orizzontale lungo una curva liscia.'

@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/A1/a1-linear-maps-opening.py in Italian.
+decimals: comma
+'(a)~the face': '(a)~la faccia'
+'(b)~its image under $A$': '(b)~l''immagine secondo $A$'
+alt:
+  a1-linear-maps-opening: '(a) Una faccia rotonda con due occhi, un naso a triangolo e un sorriso, su una griglia quadrata, con le frecce e1 ed e2. (b) La faccia come un ovale inclinato con gli stessi lineamenti, su una griglia obliqua, con le frecce A e1, verso destra e leggermente in basso, e A e2, verso l''alto e a destra.'

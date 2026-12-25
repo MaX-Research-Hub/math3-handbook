@@ -1,0 +1,7 @@
+# The labels and the alt text of figs/A1/a1-matrix-columns.py in Italian.
+decimals: comma
+'(a)~the basis of $\mathbb{R}^3$': '(a)~la base di $\mathbb{R}^3$'
+'(b)~the images in $\mathbb{R}^2$': '(b)~le immagini in $\mathbb{R}^2$'
+'(c)~the matrix': '(c)~la matrice'
+alt:
+  a1-matrix-columns: '(a) Assi x, y, z con le frecce e1, e2, e3 lungo di essi. (b) Piano con gli assi e le frecce T e1, verso il basso e a destra, T e2, lungo l''asse orizzontale, e T e3, verso l''alto. (c) Una matrice colorata con righe 1 2 0 e meno 1 0 3, le cui colonne sono segnate T e1, T e2, T e3.'

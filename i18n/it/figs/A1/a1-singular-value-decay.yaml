@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/A1/a1-singular-value-decay.py in Italian.
+decimals: comma
+'noise': 'rumore'
+'picture': 'immagine'
+alt:
+  a1-singular-value-decay: 'Due sequenze decrescenti di punti su scala logaritmica rispetto a k da 1 a 128. I valori dell''immagine scendono sotto un millesimo del primo dopo k = 50 e si fermano a k = 66. I valori del rumore calano una volta dopo il primo, poi restano tra un decimo e un millesimo del primo fino a k = 128.'

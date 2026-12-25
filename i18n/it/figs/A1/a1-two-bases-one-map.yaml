@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/A1/a1-two-bases-one-map.py in Italian.
+decimals: comma
+'(a)~standard basis: $\begin{bmatrix} 2 & 1 \\ 1 & 2 \end{bmatrix}$': '(a)~base canonica: $\begin{bmatrix} 2 & 1 \\ 1 & 2 \end{bmatrix}$'
+'(b)~basis $\mathbf{v}_1, \mathbf{v}_2$: $\begin{bmatrix} 3 & 0 \\ 0 & 1 \end{bmatrix}$': '(b)~base $\mathbf{v}_1, \mathbf{v}_2$: $\begin{bmatrix} 3 & 0 \\ 0 & 1 \end{bmatrix}$'
+alt:
+  a1-two-bases-one-map: '(a) Una griglia quadrata, il quadrato unitario tratteggiato e un parallelogramma colorato costruito sui vettori A e1, A e2. (b) Una griglia diagonale, un quadrato tratteggiato su v1, in alto e a destra, e su v2, in basso e a destra, e un rettangolo colorato costruito su A v1 = 3 v1 e A v2 = v2. Le etichette riportano le due matrici.'

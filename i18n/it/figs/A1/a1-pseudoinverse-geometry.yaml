@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/A1/a1-pseudoinverse-geometry.py in Italian.
+decimals: comma
+'(a)~in $\mathbb{R}^n$: the shortest solution': '(a)~in $\mathbb{R}^n$: la soluzione più corta'
+'(b)~in $\mathbb{R}^m$: the projection of $\mathbf{b}$': '(b)~in $\mathbb{R}^m$: la proiezione di $\mathbf{b}$'
+alt:
+  a1-pseudoinverse-geometry: 'A sinistra: lo spazio delle righe e lo spazio nullo di A come due rette perpendicolari, la retta delle soluzioni di A x = p parallela allo spazio nullo, e x+ al piede della perpendicolare da 0. A destra: la retta dello spazio delle colonne, il punto b fuori dalla retta, e la sua proiezione p.'

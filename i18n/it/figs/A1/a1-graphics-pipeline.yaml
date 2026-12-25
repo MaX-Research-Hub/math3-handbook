@@ -1,0 +1,7 @@
+# The labels and the alt text of figs/A1/a1-graphics-pipeline.py in Italian.
+decimals: comma
+'(a)~model': '(a)~modello'
+'(b)~view': '(b)~vista'
+'(c)~screen': '(c)~schermo'
+alt:
+  a1-graphics-pipeline: '(a) Un cubo a fil di ferro sugli assi x, y, z, con gli spigoli nascosti tratteggiati. (b) Un punto segnato «telecamera» con assi x, y e meno z; raggi sottili lo collegano ai vertici del cubo e la faccia più vicina è colorata. (c) Il cubo in prospettiva, con la faccia vicina colorata grande e la faccia lontana piccola.'

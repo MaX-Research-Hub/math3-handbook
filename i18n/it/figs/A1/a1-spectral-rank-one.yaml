@@ -1,0 +1,7 @@
+# The labels and the alt text of figs/A1/a1-spectral-rank-one.py in Italian.
+decimals: comma
+'(a)~split along $\mathbf{q}_1, \mathbf{q}_2$': '(a)~scomponi lungo $\mathbf{q}_1, \mathbf{q}_2$'
+'(b)~stretch by 4 and 2': '(b)~dilata di 4 e di 2'
+'(c)~add': '(c)~somma'
+alt:
+  a1-spectral-rank-one: 'Tre pannelli. Il vettore x = (1, 0) è scomposto nelle sue parti lungo q1 e q2; le parti vengono dilatate rispettivamente del fattore 4 e del fattore 2; le parti dilatate si sommano dando S x = (3, 1).'

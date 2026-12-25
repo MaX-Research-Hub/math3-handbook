@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/A1/a1-householder-mirror.py in Italian.
+decimals: comma
+'$\text{mirror}$': '$\text{specchio}$'
+alt:
+  a1-householder-mirror: 'Due pannelli con la freccia x = (3, 4). A sinistra uno specchio tratteggiato per l''origine, perpendicolare a v = (-2, 4), che riflette x in (5, 0). A destra un altro specchio, perpendicolare a v = (8, 4), che riflette x in (-5, 0). In ogni pannello un arco di raggio 5 unisce x alla sua immagine.'

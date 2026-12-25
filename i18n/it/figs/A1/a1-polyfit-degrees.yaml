@@ -1,0 +1,7 @@
+# The labels and the alt text of figs/A1/a1-polyfit-degrees.py in Italian.
+decimals: comma
+'degree 1: sum $2.48$': 'grado 1: somma $2.48$'
+'degree 3: sum $0.18$': 'grado 3: somma $0.18$'
+'degree 9: sum $0$': 'grado 9: somma $0$'
+alt:
+  a1-polyfit-degrees: 'Tre pannelli con gli stessi dieci punti che seguono un periodo di un''onda del seno con un po'' di rumore. A sinistra una retta non segue l''onda. Al centro una cubica segue l''onda da vicino. A destra un polinomio di grado 9 passa per ogni punto ma oscilla verso l''alto e verso il basso tra i punti vicino agli estremi.'

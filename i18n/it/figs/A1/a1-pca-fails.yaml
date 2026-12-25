@@ -1,0 +1,7 @@
+# The labels and the alt text of figs/A1/a1-pca-fails.py in Italian.
+decimals: comma
+'(a)~no preferred direction': '(a)~nessuna direzione preferita'
+'(b)~a curve': '(b)~una curva'
+'(c)~an outlier': '(c)~un valore anomalo'
+alt:
+  a1-pca-fails: 'Tre pannelli. A sinistra: dodici punti equidistanti su una circonferenza, una circonferenza che li contiene e due frecce perpendicolari di uguale lunghezza. Al centro: diciannove punti sui tre quarti di una circonferenza, aperta in basso, con una freccia orizzontale lunga e una freccia verticale più corta che partono dalla media, situata all''interno dell''arco. A destra: i cinque punti che salgono verso destra e un punto lontano in (10, 0); la freccia lunga ora punta verso il basso a destra.'

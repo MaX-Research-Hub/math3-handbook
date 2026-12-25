@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/A1/a1-derivative-matrix.py in Italian.
+decimals: comma
+'(a)~$p$ and $p''$': '(a)~$p$ e $p''$'
+'(b)~the same step in coordinates': '(b)~lo stesso passo in coordinate'
+alt:
+  a1-derivative-matrix: '(a) Per x da meno 3 a 1 e y da meno 4 a 8: p a tratto pieno, p primo tratteggiato. (b) La matrice 4 per 4 [D]B, righe segnate 1, x, x al quadrato, x al cubo, con gli elementi colorati 1, 2, 3 sopra la diagonale e zeri altrove, moltiplicata per la colonna 2, meno 1, 3, 1, dà la colonna meno 1, 6, 3, 0.'

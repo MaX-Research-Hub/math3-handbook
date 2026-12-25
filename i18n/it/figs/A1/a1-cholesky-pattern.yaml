@@ -1,0 +1,7 @@
+# The labels and the alt text of figs/A1/a1-cholesky-pattern.py in Italian.
+decimals: comma
+'(b)~$L$: 21 new entries': '(b)~$L$: 21 elementi nuovi'
+'(c)~$A$ reordered': '(c)~$A$ riordinata'
+'(d)~$L$: no new entries': '(d)~$L$: nessuno nuovo'
+alt:
+  a1-cholesky-pattern: 'Quattro griglie di 8 per 8 quadretti. Una matrice con riga e colonna piene in prima posizione, e il suo fattore di Cholesky, che è pieno sotto la diagonale. La stessa matrice con riga e colonna piene in ultima posizione, e il suo fattore, che ha gli stessi zeri della matrice.'

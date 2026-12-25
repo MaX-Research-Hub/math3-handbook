@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/A1/a1-similarity-diagram.py in Italian.
+decimals: comma
+alt:
+  a1-similarity-diagram: 'Quattro etichette agli angoli di un quadrato. In alto: [v] in B, una freccia A = [T] in B, poi [T v] in B. In basso: [v] in B primo, una freccia A primo = [T] in B primo, poi [T v] in B primo. Una freccia P sale lungo il lato sinistro, P inversa scende lungo quello destro.'

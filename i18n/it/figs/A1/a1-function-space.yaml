@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/A1/a1-function-space.py in Italian.
+decimals: comma
+'(a)~a function on three points': '(a)~una funzione su tre punti'
+'(b)~a function on [0, 1]': '(b)~una funzione su [0, 1]'
+alt:
+  a1-function-space: 'A sinistra: tre punti sopra i valori 1, 2, 3 con altezze 2, -1 e 1,5. A destra: un''onda nell''intervallo da 0 a 1 e la stessa onda con altezza doppia.'

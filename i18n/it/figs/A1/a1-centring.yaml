@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/A1/a1-centring.py in Italian.
+decimals: comma
+'(a)~the data': '(a)~i dati'
+'(b)~the centred data': '(b)~i dati centrati'
+alt:
+  a1-centring: 'Due pannelli con la stessa nuvola di 150 punti. Nel pannello sinistro gli assi partono da 0 e la nuvola si trova lontana dall''origine, con la sua media indicata da un punto vuoto vicino a (3,8; 5,8). Nel pannello destro la nuvola ha la stessa forma, ma la sua media è nell''origine.'

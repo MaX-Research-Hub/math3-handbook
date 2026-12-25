@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/A1/a1-charpoly-graph.py in Italian.
+decimals: comma
+alt:
+  a1-charpoly-graph: 'Il grafico di un polinomio di terzo grado. Cresce dal basso, attraversa l''asse orizzontale in 1, piega verso il basso, attraversa in 2, piega verso l''alto e attraversa in 4. Incontra l''asse verticale in -8.'

@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/A1/a1-projection-line.py in Italian.
+decimals: comma
+'$\text{line through } \mathbf{a}$': '$\text{retta per } \mathbf{a}$'
+alt:
+  a1-projection-line: 'Una retta per l''origine nella direzione del vettore a = (2, 1), e una freccia b = (1, 3) fuori dalla retta. Un tratto tratteggiato, l''errore e, scende dalla punta di b fino al punto p sulla retta, che incontra ad angolo retto; qui p coincide proprio con a.'

@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/A1/a1-function-angle.py in Italian.
+decimals: comma
+alt:
+  a1-function-angle: 'Due grafici sull''intervallo da 0 a 1. A sinistra la funzione costante 1 e la retta x, con il triangolo sotto la retta colorato: la sua area 1/2 è il prodotto interno. A destra la funzione costante 1 e la retta x meno 1/2; il triangolo colorato sotto l''asse annulla quello sopra, quindi il prodotto interno è 0.'

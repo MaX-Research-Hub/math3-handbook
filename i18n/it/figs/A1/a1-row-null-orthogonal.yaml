@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/A1/a1-row-null-orthogonal.py in Italian.
+decimals: comma
+alt:
+  a1-row-null-orthogonal: 'Un piano orizzontale, lo spazio delle righe di A, contiene le due righe r1 = (1, 0, -1) e r2 = (1, 1, 1) come frecce. Una retta, lo spazio nullo N(A), è perpendicolare al piano, con la freccia x = (1, -2, 1) lungo di essa.'

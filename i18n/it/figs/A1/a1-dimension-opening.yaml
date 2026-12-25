@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/A1/a1-dimension-opening.py in Italian.
+decimals: comma
+'(a)~$\mathbf{w}$ in the plane: a plane': '(a)~$\mathbf{w}$ nel piano: un piano'
+'(b)~$\mathbf{w}$ off the plane: all of $\mathbb{R}^3$': '(b)~$\mathbf{w}$ fuori dal piano: tutto $\mathbb{R}^3$'
+alt:
+  a1-dimension-opening: 'Due pannelli nello spazio. A sinistra: un piano inclinato contiene tre frecce u, v e w, quindi generano soltanto quel piano. A destra: lo stesso piano contiene u e v, mentre una terza freccia w ne esce fuori, quindi le tre generano tutto lo spazio.'

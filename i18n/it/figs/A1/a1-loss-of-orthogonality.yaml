@@ -1,0 +1,7 @@
+# The labels and the alt text of figs/A1/a1-loss-of-orthogonality.py in Italian.
+decimals: comma
+'classical': 'classico'
+'modified': 'modificato'
+'Householder': 'Householder'
+alt:
+  a1-loss-of-orthogonality: 'Un grafico con scala di potenze di 10 della perdita di ortogonalità in funzione della dimensione n della matrice di Hilbert, da 2 a 12. Il Gram-Schmidt classico cresce più rapidamente e raggiunge circa 1 per n = 7. Il Gram-Schmidt modificato cresce più lentamente. Il metodo di Householder resta piatto vicino a 10 alla potenza -15.'

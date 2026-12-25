@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/A1/a1-shear-defective.py in Italian.
+decimals: comma
+alt:
+  a1-shear-defective: 'Due pannelli con frecce che partono da punti di una circonferenza. A sinistra: ogni freccia punta direttamente verso l''esterno dal centro. A destra: le frecce si inclinano a destra sopra il centro e a sinistra sotto di esso, tranne nei due punti sull''asse orizzontale.'

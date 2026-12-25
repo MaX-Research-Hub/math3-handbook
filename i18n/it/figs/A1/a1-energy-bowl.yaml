@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/A1/a1-energy-bowl.py in Italian.
+decimals: comma
+'(a)~ratio 2: 4 steps': '(a)~rapporto 2: 4 passi'
+'(b)~ratio 10: 35 steps': '(b)~rapporto 10: 35 passi'
+alt:
+  a1-energy-bowl: 'Due pannelli di ellissi di livello con un percorso a zigzag verso il centro. Nella conca rotonda il percorso arriva al centro in pochi passi; in quella allungata va a zigzag molte volte.'

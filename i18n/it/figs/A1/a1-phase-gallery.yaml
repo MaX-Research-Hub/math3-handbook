@@ -1,0 +1,8 @@
+# The labels and the alt text of figs/A1/a1-phase-gallery.py in Italian.
+decimals: comma
+'(a)~saddle': '(a)~sella'
+'(b)~node': '(b)~nodo'
+'(c)~spiral': '(c)~spirale'
+'(d)~center': '(d)~centro'
+alt:
+  a1-phase-gallery: 'Quattro ritratti di fase affiancati: una sella con curve che si allontanano lungo una retta, un nodo con curve che convergono nell''origine, una spirale che gira verso l''origine e un centro con ellissi chiuse.'

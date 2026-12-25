@@ -1,0 +1,8 @@
+# The labels and the alt text of figs/A1/a1-eigen-gallery.py in Italian.
+decimals: comma
+'(a)~projection, $1$ and $0$': '(a)~proiezione, $1$ e $0$'
+'(b)~reflection, $1$ and $-1$': '(b)~riflessione, $1$ e $-1$'
+'(c)~shear, $1$ only': '(c)~scorrimento, solo $1$'
+'(d)~rotation, none': '(d)~rotazione, nessuno'
+alt:
+  a1-eigen-gallery: 'Quattro pannelli piccoli: una proiezione su una retta, una riflessione rispetto alla retta, uno scorrimento e un quarto di giro. Le frecce che mantengono la loro retta sono colorate; la rotazione non ne ha nessuna.'

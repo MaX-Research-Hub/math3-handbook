@@ -1,0 +1,7 @@
+# The labels and the alt text of figs/A1/a1-svd-factors.py in Italian.
+decimals: comma
+'tall': 'alta'
+'square': 'quadrata'
+'wide': 'larga'
+alt:
+  a1-svd-factors: 'Tre file di immagini a blocchi A = U Sigma V trasposta: una matrice alta, una quadrata e una larga. In U le prime r colonne sono scure, in V trasposta le prime r righe sono scure e Sigma ha r quadretti scuri sulla diagonale.'

@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/A1/a1-fibonacci-growth.py in Italian.
+decimals: comma
+'(a)~the vectors $\mathbf{u}_k$': '(a)~i vettori $\mathbf{u}_k$'
+'(b)~the ratios $F_{k+1}/F_k$': '(b)~i rapporti $F_{k+1}/F_k$'
+alt:
+  a1-fibonacci-growth: 'Due pannelli. A sinistra: otto punti nel primo quadrante che si trovano vicino a una retta per l''origine, a lati alterni. A destra: dodici rapporti che saltano al di sopra e al di sotto di un livello tratteggiato vicino a 1,618 e gli si avvicinano.'

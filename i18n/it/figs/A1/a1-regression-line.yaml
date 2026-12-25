@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/A1/a1-regression-line.py in Italian.
+decimals: comma
+alt:
+  a1-regression-line: 'Quattro punti nel piano in t = 0, 1, 2 e 3 con altezze 1, 2, 2 e 4, e la retta y = 0,9 + 0,9 t. Un breve segmento verticale unisce ogni punto alla retta; i segmenti sono segnati con i residui 0,1, 0,2, -0,7 e 0,4. Un punto vuoto sulla retta segna il punto delle medie (1,5; 2,25).'

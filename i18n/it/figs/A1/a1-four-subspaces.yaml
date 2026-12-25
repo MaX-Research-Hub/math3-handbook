@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/A1/a1-four-subspaces.py in Italian.
+decimals: comma
+alt:
+  a1-four-subspaces: 'Due croci di rettangoli. A sinistra, in R^n, lo spazio delle righe di dimensione r si trova sopra l''origine e lo spazio nullo di dimensione n - r si trova sotto, perpendicolarmente. A destra, in R^m, lo spazio delle colonne di dimensione r si trova sopra e lo spazio nullo sinistro di dimensione m - r sotto. Le frecce segnate A e A trasposta vanno da una croce all''altra.'

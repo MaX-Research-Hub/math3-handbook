@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/A1/a1-euler-vs-exact.py in Italian.
+decimals: comma
+alt:
+  a1-euler-vs-exact: 'Una circonferenza goniometrica con punti equidistanti, e due spirali di punti e segmenti che partono da (1, 0) e girano verso l''esterno allontanandosi dalla circonferenza; quella con il passo maggiore cresce più rapidamente.'

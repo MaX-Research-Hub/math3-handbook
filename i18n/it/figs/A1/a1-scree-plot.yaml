@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/A1/a1-scree-plot.py in Italian.
+decimals: comma
+'(a)~raw data': '(a)~dati grezzi'
+'(b)~standardized data': '(b)~dati standardizzati'
+alt:
+  a1-scree-plot: 'Due grafici con quattro barre ciascuno e una linea crescente per il totale cumulato. A sinistra, dati grezzi: una barra alta del 92,5 per cento e tre barre corte. A destra, dati standardizzati: barre del 73,0, 22,9, 3,7 e 0,5 per cento.'

@@ -1,0 +1,7 @@
+# The labels and the alt text of figs/A1/a1-markov-weather.py in Italian.
+decimals: comma
+'sunny': 'sereno'
+'cloudy': 'nuvoloso'
+'rainy': 'piovoso'
+alt:
+  a1-markov-weather: 'Tre cerchi segnati sereno, nuvoloso e piovoso, uniti a coppie da frecce curve in entrambe le direzioni, ciascuna con una probabilità, e un cappio con una probabilità su ogni cerchio.'

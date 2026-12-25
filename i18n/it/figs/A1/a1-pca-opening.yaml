@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/A1/a1-pca-opening.py in Italian.
+decimals: comma
+'$\text{petal length}$': '$\text{lunghezza petalo}$'
+'$\text{sepal length}$': '$\text{lunghezza sepalo}$'
+alt:
+  a1-pca-opening: 'Una nuvola di 150 punti con la lunghezza del petalo da 1 a 7 cm sull''asse orizzontale e la lunghezza del sepalo da 4,3 a 7,9 cm sull''asse verticale. Un piccolo gruppo si trova in basso a sinistra e una striscia più allungata sale verso destra. Dalla media una freccia colorata lunga indica l''asse della striscia, mentre una freccia nera corta è perpendicolare. Un''ellisse sottile circonda la maggior parte dei punti.'

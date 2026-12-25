@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/A1/a1-svd-sphere-3d.py in Italian.
+decimals: comma
+'(a)~the unit sphere': '(a)~la sfera unitaria'
+'(b)~its image under $A$': '(b)~l''immagine secondo $A$'
+alt:
+  a1-svd-sphere-3d: 'A sinistra: una sfera a reticolo con tre versori mutuamente perpendicolari v1, v2, v3. A destra: un ellissoide a reticolo, allungato in una direzione, intermedio in un''altra e sottile nella terza, con i suoi tre assi sigma_i u_i.'

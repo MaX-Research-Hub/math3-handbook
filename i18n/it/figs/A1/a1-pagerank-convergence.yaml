@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/A1/a1-pagerank-convergence.py in Italian.
+decimals: comma
+'error': 'errore'
+alt:
+  a1-pagerank-convergence: 'Tre linee discendenti su una scala di potenze di dieci rispetto al numero di passi. La più ripida, relativa a 0,85, raggiunge circa 10 alla meno 9 dopo 120 passi; la linea relativa a 0,99 cala solo leggermente.'

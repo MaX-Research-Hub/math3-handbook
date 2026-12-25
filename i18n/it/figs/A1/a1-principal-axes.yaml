@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/A1/a1-principal-axes.py in Italian.
+decimals: comma
+alt:
+  a1-principal-axes: 'A sinistra, un''ellisse inclinata nel piano x, y con i suoi due assi disegnati come gli assi u e v. A destra, la stessa ellisse nel piano u, v, dove i suoi assi stanno sugli assi coordinati.'

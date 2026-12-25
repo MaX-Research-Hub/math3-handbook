@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/A1/a1-basis-grid.py in Italian.
+decimals: comma
+'(b)~standard coordinates $(4, 5)$': '(b)~coordinate canoniche $(4, 5)$'
+alt:
+  a1-basis-grid: 'Due pannelli. A sinistra: una griglia obliqua formata dalle frecce b1 = (2, 1) e b2 = (1, 2), con un cammino di un passo lungo b1 e due passi lungo b2 fino al punto x = (4, 5). A destra: la griglia quadrata, con un cammino di quattro passi a destra e cinque passi in alto fino allo stesso punto.'

@@ -1,0 +1,23 @@
+# The labels and the alt text of figs/A1/a1-front-chapter-graph.py in Italian.
+decimals: comma
+'Part I Vectors and systems': 'Parte I Vettori e sistemi'
+'1 Vectors': '1 Vettori'
+'2 Systems of linear equations': '2 Sistemi lineari'
+'3 Matrices': '3 Matrici'
+'Part II Spaces and maps': 'Parte II Spazi e applicazioni'
+'4 Vector spaces and subspaces': '4 Spazi e sottospazi'
+'5 Independence, basis and dimension': '5 Base e dimensione'
+'6 Linear maps': '6 Applicazioni lineari'
+'Part III Determinants and eigenvalues': 'Parte III Determinanti e autovalori'
+'7 Determinants': '7 Determinanti'
+'8 Eigenvalues and eigenvectors': '8 Autovalori e autovettori'
+'9 Markov chains, graphs and ODEs': '9 Catene di Markov, grafi, EDO'
+'Part IV Orthogonality': 'Parte IV Ortogonalità'
+'10 Inner products and orthogonality': '10 Prodotti interni e ortogonalità'
+'11 Least squares': '11 Minimi quadrati'
+'Part V Symmetric matrices and the SVD': 'Parte V Matrici simmetriche e SVD'
+'12 Symmetric matrices': '12 Matrici simmetriche'
+'13 The singular value decomposition': '13 Decomposizione ai valori singolari'
+'14 Data and principal components': '14 Dati e componenti principali'
+alt:
+  a1-front-chapter-graph: 'Cinque riquadri arrotondati, uno per ciascuna parte del libro, con i numeri e i titoli dei capitoli. La Parte I è una striscia larga lungo la parte inferiore, sotto le altre quattro parti. Al di sopra di essa, la Parte II si trova a sinistra e la Parte III a destra, con una freccia dalla Parte II alla Parte III. Nella riga superiore, la Parte IV si trova a sinistra e la Parte V a destra, con una freccia dalla Parte IV alla Parte V. Delle frecce vanno verticalmente dalla Parte II alla Parte IV e dalla Parte III alla Parte V, e due frecce che si incrociano vanno dalla Parte II alla Parte V e dalla Parte III alla Parte IV.'

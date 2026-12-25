@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/A1/a1-dependent-planar.py in Italian.
+decimals: comma
+alt:
+  a1-dependent-planar: 'Tre frecce dall''origine nel piano, u, v e w. Un percorso tratteggiato va lungo u fino a due volte u, poi torna indietro lungo meno v, e termina sulla punta di w.'

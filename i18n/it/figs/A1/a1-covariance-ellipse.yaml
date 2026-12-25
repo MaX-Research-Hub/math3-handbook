@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/A1/a1-covariance-ellipse.py in Italian.
+decimals: comma
+alt:
+  a1-covariance-ellipse: 'Cinque punti su una griglia attorno all''origine, e un''ellisse inclinata centrata nell''origine con l''asse maggiore lungo la retta y = x. Due frecce dall''origine indicano i semiassi: uno di lunghezza 3 lungo (1, 1) e uno di lunghezza 1 lungo (-1, 1).'

@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/A1/a1-orthogonal-eigenvectors.py in Italian.
+decimals: comma
+'(a)~$S = \left[\begin{smallmatrix} 2 & 1 \\ 1 & 2 \end{smallmatrix}\right]$, symmetric': '(a)~$S = \left[\begin{smallmatrix} 2 & 1 \\ 1 & 2 \end{smallmatrix}\right]$, simmetrica'
+'(b)~$A = \left[\begin{smallmatrix} 2 & 1 \\ 0 & 1 \end{smallmatrix}\right]$, not symmetric': '(b)~$A = \left[\begin{smallmatrix} 2 & 1 \\ 0 & 1 \end{smallmatrix}\right]$, non simmetrica'
+alt:
+  a1-orthogonal-eigenvectors: 'A sinistra, le due rette degli autovettori di una matrice simmetrica si intersecano ad angolo retto. A destra, le rette degli autovettori di una matrice non simmetrica si intersecano a 45 gradi.'

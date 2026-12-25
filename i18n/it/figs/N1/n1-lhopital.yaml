@@ -1,0 +1,4 @@
+'(a)~$f$ and $g$': '(a)~$f$ e $g$'
+'(b)~$f/g$ and $f''/g''$': '(b)~$f/g$ e $f''/g''$'
+alt:
+  n1-lhopital: 'A sinistra, una retta per l''origine e una curva poco piegata, anch''essa per l''origine e lì vicina a una retta tratteggiata di pendenza metà. A destra, due curve che scendono e si incontrano ad altezza un mezzo sopra x = 0; una delle due ha lì un punto vuoto.'

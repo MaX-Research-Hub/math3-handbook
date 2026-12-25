@@ -1,0 +1,5 @@
+# The labels of figs/S1/s1-tally-cars.py in Italian.
+'(a)~the cars': '(a)~le automobili'
+'(b)~the marks': '(b)~i tratti'
+alt:
+  s1-tally-cars: 'Una strada con due corsie e 4 automobili in ogni corsia, 8 automobili in tutto. Accanto, i tratti di conteggio: 4 tratti verticali con un quinto tratto che li attraversa, poi altri 3 tratti.'

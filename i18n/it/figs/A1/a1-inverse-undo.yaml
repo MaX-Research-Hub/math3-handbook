@@ -1,0 +1,5 @@
+'(a)~before': '(a)~prima'
+'(b)~after $A$': '(b)~dopo $A$'
+'(c)~after $A^{-1}$': '(c)~dopo $A^{-1}$'
+alt:
+  a1-inverse-undo: 'Tre griglie con una casa colorata e la sua porta. (a) La casa in piedi. (b) La casa schiacciata in una figura sottile e obliqua su una griglia obliqua, con la casa di partenza tratteggiata. (c) La casa di nuovo in piedi, con la figura obliqua tratteggiata.'

@@ -1,0 +1,5 @@
+'(a)~the system': '(a)~il sistema'
+'(b)~column 1 cleared': '(b)~colonna 1 azzerata'
+'(c)~echelon form': '(c)~forma a scala'
+alt:
+  a1-elimination-steps: 'Tre riquadri con piccoli assi, ciascuno con tre piani che passano per uno stesso punto, uno colorato e due grigi. (a) I piani hanno inclinazioni diverse. (b) Colonna 1 azzerata: i piani grigi corrono lungo la direzione x, uno quasi verticale, uno quasi orizzontale. (c) Forma a scala: quello quasi verticale è diventato orizzontale.'

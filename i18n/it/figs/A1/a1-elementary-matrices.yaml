@@ -1,0 +1,5 @@
+'(a)~swap $P_{12}$': '(a)~scambio $P_{12}$'
+'(b)~scaling $D_1(2)$': '(b)~riscalamento $D_1(2)$'
+'(c)~shear $E_{12}(1)$': '(c)~scorrimento $E_{12}(1)$'
+alt:
+  a1-elementary-matrices: 'Ogni riquadro mostra su una griglia la casa tratteggiata e la sua immagine colorata. (a) La casa è coricata sul fianco, tetto a destra. (b) È larga il doppio. (c) È inclinata verso destra, su una griglia di rette oblique.'

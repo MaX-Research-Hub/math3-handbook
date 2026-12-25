@@ -1,0 +1,6 @@
+'$\mathbf{u}\ \text{first}$': '$\mathbf{u}\ \text{per primo}$'
+'(a)~counterclockwise, $+5$': '(a)~antiorario, $+5$'
+'$\mathbf{v}\ \text{first}$': '$\mathbf{v}\ \text{per primo}$'
+'(b)~clockwise, $-5$': '(b)~orario, $-5$'
+alt:
+  a1-signed-area: 'Due copie di un parallelogramma colorato sulle frecce u, la meno ripida, e v. (a) La scritta dice «u per primo»; una freccia curva gira da u a v; all''interno c''è 5. (b) La scritta dice «v per primo»; una freccia curva gira da v a u; all''interno c''è −5.'

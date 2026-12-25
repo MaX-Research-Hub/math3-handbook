@@ -1,0 +1,5 @@
+'(a)~area 1': '(a)~area 1'
+'(b)~$B$: area $2$': '(b)~$B$: area $2$'
+'(c)~$AB$: area $1.5 \cdot 2 = 3$': '(c)~$AB$: area $1.5 \cdot 2 = 3$'
+alt:
+  a1-product-rule: 'Tre griglie a partire dall''origine. (a) Il quadrato unitario colorato, con il numero 1. (b) Un parallelogramma inclinato a destra, base 1 e altezza 2, con il numero 2. (c) Un parallelogramma obliquo più grande, con il numero 3.'

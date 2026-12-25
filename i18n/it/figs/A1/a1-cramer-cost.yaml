@@ -1,0 +1,6 @@
+'seconds': 'secondi'
+'cofactors, $n!$': 'cofattori, $n!$'
+'Cramer': 'Cramer'
+'elimination': 'eliminazione'
+alt:
+  a1-cramer-cost: 'Scale logaritmiche: in orizzontale n da 2 a 256, che raddoppia ogni volta; in verticale i secondi, da 10 alla −7 a 10. La curva dei cofattori, n fattoriale, si impenna fino a circa 20 per n = 11. Quella di Cramer sale a circa 4 per n = 256, quella dell''eliminazione a circa 0,015. Le linee tratteggiate portano le scritte n alla quarta e n al cubo.'

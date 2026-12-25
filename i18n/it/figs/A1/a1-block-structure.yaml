@@ -1,0 +1,4 @@
+'(a)~the cuts match': '(a)~i tagli combaciano'
+'(b)~one block of the product': '(b)~un blocco del prodotto'
+alt:
+  a1-block-structure: '(a) Griglia A, 5 per 4, tagliata dopo la riga 2 e la colonna 3, con i numeri 3 e 1 in alto; griglia B, 4 per 4, tagliata dopo la riga 3 e la colonna 3, con i numeri 3 e 1 a sinistra; griglia AB, tagliata come A. I blocchi in alto a sinistra A11, B11 e (AB)11 sono colorati. (b) Il blocco colorato (AB)11, 2 per 3, è uguale ad A11, 2 per 3, per B11, 3 per 3, più A12, 2 per 1, per B21, 1 per 3.'

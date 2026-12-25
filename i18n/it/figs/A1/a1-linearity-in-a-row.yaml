@@ -1,0 +1,4 @@
+'(a)~areas $3$ and $4.5$': '(a)~aree $3$ e $4.5$'
+'(b)~area $3 + 4.5 = 7.5$': '(b)~area $3 + 4.5 = 7.5$'
+alt:
+  a1-linearity-in-a-row: '(a) Una freccia u su una retta di base, v con lo stesso inizio, w dalla punta di v. Un parallelogramma grigio su u e v porta il numero 3; sopra di esso uno colorato su u e w, 4,5. Una scala a lato segna le altezze 1 e 1,5. (b) Un solo parallelogramma su u e v + w, con il numero 7,5 e la stessa scala.'

@@ -109,7 +109,7 @@ Nell'accordatura abituale di un pianoforte, ogni semitono moltiplica la frequenz
 :::
 
 ::: exercise exr:rtx-irrational {level=3}
-Dimostra che $\sqrt[3]{2}$ non è una frazione. Segui la dimostrazione del @thm:surd-root2 in S15.
+Dimostra che $\sqrt[3]{2}$ non è una frazione. Segui la dimostrazione del @thm:surd-root2.
 :::
 
 ::: exercise exr:rtx-nested {level=3}

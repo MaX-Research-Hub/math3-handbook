@@ -51,7 +51,7 @@ $$ \frac{(a + h)^2 - a^2}{h} = \frac{2ah + h^2}{h} = 2a + h. $$
 Sia $h_n \ne 0$ e $h_n \to 0$. Per il @thm:sql-rules, $2a + h_n \to 2a + 0 = 2a$. La tangente è $y = a^2 + 2a(x - a) = 2ax - a^2$.
 :::
 
-Questa è la tangente della @prop:sys-tangent-slope in S15, dove era l'unica retta con quella pendenza che incontra la parabola in un solo punto. La nuova definizione non richiede la forma particolare di una parabola, quindi funziona per ogni curva.
+Questa è la tangente della @prop:sys-tangent-slope, dove era l'unica retta con quella pendenza che incontra la parabola in un solo punto. La nuova definizione non richiede la forma particolare di una parabola, quindi funziona per ogni curva.
 
 L'idea è la stessa della velocità nella @sec:pmc-speed, dove l'intervallo di tempo diventava sempre più piccolo. Per il sasso che cade nella @sec:sec-average-rate, la velocità media tra $1$ e $1 + h$ secondi è $10 + 5h$, che tende a 10 per ogni successione di passi $h_n \to 0$. Quindi nell'istante $t = 1$ il sasso cade a 10 metri al secondo. È quello che segnerebbe un tachimetro, se un sasso ne avesse uno.
 

@@ -17,7 +17,7 @@ Le pendenze da destra decrescono e quelle da sinistra crescono, ed entrambe si s
 
 ## La pendenza di $e$ elevato a $x$
 
-Le corde della @prop:enum-chord in S18 vengono dalle due successioni $\left(1 + \frac1k\right)^k$ e $\left(1 + \frac1k\right)^{k+1}$, che tendono a $e$ per la @prop:sql-e-limit. Danno le stime $1 < \frac{e^h - 1}{h} < \frac{1}{1 - h}$ per i passi $h = \frac1k$. Gli altri passi stanno tra due di questi.
+Le corde della @prop:enum-chord vengono dalle due successioni $\left(1 + \frac1k\right)^k$ e $\left(1 + \frac1k\right)^{k+1}$, che tendono a $e$ per la @prop:sql-e-limit. Danno le stime $1 < \frac{e^h - 1}{h} < \frac{1}{1 - h}$ per i passi $h = \frac1k$. Gli altri passi stanno tra due di questi.
 
 ::: lemma lem:sec-exp-bounds (Stime per le corde di $e$ elevato a $x$)
 Sia $0 < |h| \le \frac12$ e sia $k$ il numero intero tale che $k \le \frac{1}{|h|} < k + 1$. Allora $k \ge 2$ e

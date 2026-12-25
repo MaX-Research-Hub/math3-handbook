@@ -101,7 +101,7 @@ La @fig:fit-cooling mostra perché il livello conta. I logaritmi di $T - 20$ sta
 :::
 
 ::: pitfall pit:fit-level (Sottrai prima il livello)
-Una grandezza che tende a un valore $L \ne 0$ non è esponenziale, ma la sua distanza $|y - L|$ dal livello può esserlo. Prendi il logaritmo di $y - L$, non di $y$. Allo stesso modo, un grafico semilogaritmico non può rappresentare valori uguali a 0 o negativi, come avverte il @pit:hlf-no-zero in S18.
+Una grandezza che tende a un valore $L \ne 0$ non è esponenziale, ma la sua distanza $|y - L|$ dal livello può esserlo. Prendi il logaritmo di $y - L$, non di $y$. Allo stesso modo, un grafico semilogaritmico non può rappresentare valori uguali a 0 o negativi, come avverte il @pit:hlf-no-zero.
 :::
 
 ::: check chk:fit-ratios

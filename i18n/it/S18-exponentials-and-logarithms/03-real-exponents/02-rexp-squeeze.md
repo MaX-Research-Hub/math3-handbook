@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Il numero $\sqrt{2}$ non è una frazione (S15, @thm:surd-root2). Quindi il Capitolo 2 non dà alcun significato a $2^{\sqrt{2}}$. In questa sezione stringiamo questo numero tra potenze con esponenti razionali e mostriamo che la morsa si chiude su un solo numero.
+Il numero $\sqrt{2}$ non è una frazione (@thm:surd-root2). Quindi il Capitolo 2 non dà alcun significato a $2^{\sqrt{2}}$. In questa sezione stringiamo questo numero tra potenze con esponenti razionali e mostriamo che la morsa si chiude su un solo numero.
 
 ## Decimali dell'esponente
 

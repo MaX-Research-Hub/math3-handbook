@@ -2,4 +2,4 @@
 '(a)~6 groups of 5': '(a)~6 gruppi di 5'
 '(b)~6 hops of 5': '(b)~6 salti di 5'
 alt:
-  s3-eqg-skip: '(a) 6 piatti con 5 gettoni ognuno, disposti in 2 righe di 3 piatti, con 5, 10, 15 sotto la fila superiore e 20, 25, 30 sotto la fila inferiore. (b) Una linea dei numeri da 0 a 30 con un trattino per ogni numero e 0, 5, 10 e così via fino a 30 scritti; 6 salti uguali vanno da 0 a 30, ognuno da un numero scritto al successivo.'
+  s3-eqg-skip: '(a) 6 piatti con 5 gettoni ognuno, disposti in 2 righe di 3 piatti, con 5, 10, 15 sotto la riga superiore e 20, 25, 30 sotto la riga inferiore. (b) Una linea dei numeri da 0 a 30 con un trattino per ogni numero e 0, 5, 10 e così via fino a 30 scritti; 6 salti uguali vanno da 0 a 30, ognuno da un numero scritto al successivo.'

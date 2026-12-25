@@ -33,7 +33,7 @@ Kim ha 12 conchiglie. Ha 4 conchiglie in più di Ben. Quante conchiglie ha Ben? 
 Un gioco per due giocatori, con due dadi, carta e una matita. Al negozio della classe una matita costa 4 e una gomma costa 3, come nella @fig:tws-game. Ogni giocatore ha 30 da spendere. A turno, lanciate i due dadi. Scegliete quale dado dà il numero di matite e quale il numero di gomme. Calcolate il costo, e scrivete tutti i passaggi. Se il costo supera 30, non comprate niente. Vince il turno chi spende la cifra più vicina a 30. Giocate 5 turni.
 
 ::: figure fig:tws-game {fig=s3-tws-game width=0.8}
-Il negozio della classe: una matita costa 4 e una gomma costa 3. a Lan escono 3 e 5.
+Il negozio della classe: una matita costa 4 e una gomma costa 3. A Lan escono 3 e 5.
 :::
 
 ::: check chk:tws-choose

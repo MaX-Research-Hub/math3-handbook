@@ -1,4 +1,4 @@
 # The labels and the alt text of figs/S5/s5-line-game.py in Italian.
-'guess': 'stima'
+'guess': 'tentativo'
 alt:
-  s5-line-game: 'Una carta con cinque quarti, e una linea dei numeri da 0 a 2 che porta solo 0, 1 e 2. Un cerchietto segna la stima, poco a destra del punto che segna cinque quarti.'
+  s5-line-game: 'Una carta con cinque quarti, e una linea dei numeri da 0 a 2 che porta solo 0, 1 e 2. Un cerchietto segna il tentativo, poco a destra del punto che segna cinque quarti.'

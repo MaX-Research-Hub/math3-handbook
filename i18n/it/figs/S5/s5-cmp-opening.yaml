@@ -1,5 +1,5 @@
 # The labels and the alt text of figs/S5/s5-cmp-opening.py in Italian.
-'(a)~jug A': '(a)~caraffa A'
-'(b)~jug B': '(b)~caraffa B'
+'(a)~jug A': '(a)~brocca A'
+'(b)~jug B': '(b)~brocca B'
 alt:
-  s5-cmp-opening: 'Due caraffe della stessa grandezza con del succo. La caraffa A ha tacche ogni quarto ed è riempita fino alla terza tacca. La caraffa B ha tacche ogni settimo ed è riempita fino alla quinta tacca. I due livelli sembrano quasi uguali.'
+  s5-cmp-opening: 'Due brocche della stessa grandezza con del succo. La brocca A ha tacche ogni quarto ed è riempita fino alla terza tacca. La brocca B ha tacche ogni settimo ed è riempita fino alla quinta tacca. I due livelli sembrano quasi uguali.'

@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/N1/n1-abel-limit.py in Italian.
+decimals: comma
+alt:
+  n1-abel-limit: 'Due pannelli. A sinistra, una curva nera sale da 0 in x = 0 fino a ln 2 in x = 1, e alla sua destra otto punti saltano al di sopra e al di sotto del livello tratteggiato ln 2 avvicinandosi a esso. A destra, una curva nera scende da 1 in x = 0 fino a 1/2 in x = 1, e alla sua destra otto punti alternano tra 1 e 0 attorno al livello tratteggiato 1/2.'

@@ -1,0 +1,7 @@
+# The labels and the alt text of figs/N1/n1-newton-tangents.py in Italian.
+decimals: comma
+'(a)~step 1': '(a)~passo 1'
+'(b)~step 2': '(b)~passo 2'
+'(c)~step 3': '(c)~passo 3'
+alt:
+  n1-newton-tangents: 'Tre pannelli, ciascuno con una curva cubica crescente. In ognuno, una retta tangente tocca la curva nel punto corrente e incontra l''asse x nel punto successivo, che si trova più vicino alla radice. Da un pannello all''altro la finestra ingrandisce sempre di più.'

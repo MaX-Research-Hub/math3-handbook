@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/N1/n1-romberg-table.py in Italian.
+decimals: comma
+alt:
+  n1-romberg-table: 'Un triangolo di celle su sei righe. La riga k ha k + 1 celle. Ogni cella mostra il numero di cifre corrette della sua voce. La prima colonna va da 1,2 a 4,2 cifre; lungo ogni riga le cifre crescono, e l''ultima cella dell''ultima riga ha 11,6 cifre. Le celle più scure hanno più cifre.'

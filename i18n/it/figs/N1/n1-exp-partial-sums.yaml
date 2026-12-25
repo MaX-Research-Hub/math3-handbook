@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/N1/n1-exp-partial-sums.py in Italian.
+decimals: comma
+alt:
+  n1-exp-partial-sums: 'Il grafico di exp(x) su [-4, 3] e cinque polinomi. La retta 1 + x tocca exp in 0; i polinomi di grado 2, 3 e 6 seguono exp su intervalli sempre più lunghi, e quello di grado 6 è vicino a exp nella maggior parte della finestra ma si allontana vicino a x = -4.'

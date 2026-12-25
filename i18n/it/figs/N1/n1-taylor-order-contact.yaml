@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/N1/n1-taylor-order-contact.py in Italian.
+decimals: comma
+alt:
+  n1-taylor-order-contact: 'Tre curve passanti per l''origine che vi toccano l''asse delle ascisse: una parabola, una cubica che attraversa l''asse, e una quartica che è più piatta della parabola vicino all''origine.'

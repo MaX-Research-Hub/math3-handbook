@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/N1/n1-harmonic-blocks.py in Italian.
+decimals: comma
+alt:
+  n1-harmonic-blocks: 'Barre di altezza 1/k, raggruppate in blocchi di 1, 2, 4 e 8 barre, ciascun blocco con un rettangolo colorato di area un mezzo.'

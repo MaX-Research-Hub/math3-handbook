@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/N1/n1-rational-between.py in Italian.
+decimals: comma
+alt:
+  n1-rational-between: 'Una retta numerica da 0 a 1 con tacche nei multipli di 1/6. Sono segnati i punti x = 0,41 e y = 0,58, e il tratto che li congiunge è colorato. Il punto della griglia 3/6 = 1/2 si trova all''interno del tratto colorato ed è disegnato in colore.'

@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/N1/n1-quadrature-errors.py in Italian.
+decimals: comma
+'$\log_{10} \text{error}$': '$\log_{10} \text{errore}$'
+alt:
+  n1-quadrature-errors: 'Un grafico del logaritmo dell''errore rispetto al numero di pannelli, raddoppiato a ogni passo. Due file di punti scendono verso destra: gli errori dei trapezi con una pendenza moderata, gli errori di Simpson con pendenza doppia. Ciascuna fila di punti si trova appena sotto una linea tratteggiata, la sua stima dell''errore.'

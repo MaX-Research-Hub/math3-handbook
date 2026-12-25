@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/N1/n1-dedekind-cut.py in Italian.
+decimals: comma
+'(a)~the cut $r^*$': '(a)~la sezione $r^*$'
+'(b)~the cut of $\sqrt{2}$': '(b)~la sezione di $\sqrt{2}$'
+alt:
+  n1-dedekind-cut: 'Due rette numeriche da 0 a 3 con punti in molte frazioni. Sulla prima, i punti minori di 3/2 sono colorati e gli altri sono grigi, e 3/2 è un punto grigio più grande, il primo dei grigi. Sulla seconda, i punti il cui quadrato è minore di 2 sono colorati e gli altri sono grigi, e un cerchio vuoto sulla radice quadrata di 2 segna il punto compreso tra loro, che non è una frazione.'

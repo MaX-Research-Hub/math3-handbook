@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/N1/n1-geometric-partial-sums.py in Italian.
+decimals: comma
+alt:
+  n1-geometric-partial-sums: 'Due pannelli. A sinistra, il grafico nero di 1/(1 - x) sale ripidamente verso una linea verticale tratteggiata in x = 1, e tre curve polinomiali lo seguono nell''intervallo da -1 a 1; a sinistra di -1 si impennano e oscillano allontanandosi da esso. A destra, il grafico nero a campana di 1/(1 + x^2) e tre curve polinomiali che coincidono con esso tra le linee tratteggiate in -1 e 1 e se ne allontanano bruscamente fuori.'

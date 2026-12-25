@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/N1/n1-exp-growth.py in Italian.
+decimals: comma
+alt:
+  n1-exp-growth: 'Due curve su assi con l''altezza in logaritmo in base 10. La retta log10(e^x) e la curva log10(x^10) si incrociano vicino a x = 1,12; la curva sta sopra la retta fino a x = 35,77, dove la retta la supera di nuovo e resta sopra.'

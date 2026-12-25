@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/N1/n1-bisection-bw.py in Italian.
+decimals: comma
+alt:
+  n1-bisection-bw: 'Sei copie di una retta numerica da -2 a 2, una sotto l''altra, ciascuna con tacche grigie nei termini di una successione che si addensano attorno a -1/2 e 1/2. Una barra spessa su ogni retta mostra l''intervallo mantenuto: la retta intera, poi [-2, 0], [-1, 0], [-1, -1/2], [-3/4, -1/2] e [-5/8, -1/2]. Su ogni retta dalla seconda in poi, un punto pieno all''interno della barra è segnato con il suo indice: 1, 3, 5, 7 e 9.'

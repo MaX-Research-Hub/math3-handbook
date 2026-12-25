@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/N1/n1-peak-points.py in Italian.
+decimals: comma
+'(a)~peaks: a decreasing subsequence': '(a)~vette: sottosuccessione decrescente'
+'(b)~no peaks: an increasing subsequence': '(b)~senza vette: sottosuccessione crescente'
+alt:
+  n1-peak-points: 'Due grafici per n da 1 a 14. Nel primo, i punti con n pari stanno più in alto dei loro vicini dispari e decrescono verso 0; da ogni punto pari parte una sottile linea orizzontale verso destra senza incontrare un punto più alto. Nel secondo, la figura è capovolta: i punti stanno sotto l''asse e crescono verso 0, e i punti con n dispari sono pieni e formano una catena crescente.'

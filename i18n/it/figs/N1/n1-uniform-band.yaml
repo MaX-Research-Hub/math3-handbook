@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/N1/n1-uniform-band.py in Italian.
+decimals: comma
+'(b)~$x^n$ leaves the band near 1': '(b)~$x^n$ esce dalla fascia vicino a 1'
+alt:
+  n1-uniform-band: 'Sinistra: una fascia a V colorata attorno al grafico del valore assoluto nell''intervallo da -1 a 1, con due curve lisce sopra la V; la curva inferiore resta nella fascia, quella superiore la lascia vicino a 0. Destra: una fascia orizzontale colorata attorno all''asse x da 0 a 1 e due curve di potenza che lasciano la fascia in punti segnalati vicino a 0,72 e 0,92.'

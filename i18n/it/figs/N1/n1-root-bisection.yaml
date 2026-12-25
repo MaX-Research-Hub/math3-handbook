@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/N1/n1-root-bisection.py in Italian.
+decimals: comma
+'(b)~bisection steps': '(b)~passi di bisezione'
+alt:
+  n1-root-bisection: 'Due pannelli. A sinistra, la parabola y = t al quadrato sale dall''origine, una linea orizzontale tratteggiata indica y = 2 e il pezzo di asse t da 0 alla radice quadrata di 2 è disegnato in grassetto; il punto d''intersezione è segnalato. A destra, sette segmenti orizzontali uno sotto l''altro, ciascuno lungo la metà del precedente, tutti contenenti una linea verticale tratteggiata in corrispondenza della radice quadrata di 2, circa 1,414.'

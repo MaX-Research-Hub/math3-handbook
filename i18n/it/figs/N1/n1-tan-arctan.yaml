@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/N1/n1-tan-arctan.py in Italian.
+decimals: comma
+alt:
+  n1-tan-arctan: 'Due pannelli. A sinistra: il grafico di tan x tra le rette verticali tratteggiate x = -pi/2 e x = pi/2; cresce da meno infinito a più infinito passando per l''origine. A destra: il grafico di arctan x per x da -6 a 6; cresce passando per l''origine e si appiattisce verso le rette tratteggiate y = pi/2 e y = -pi/2.'

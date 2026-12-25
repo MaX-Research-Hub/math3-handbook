@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/N1/n1-trapezoid.py in Italian.
+decimals: comma
+alt:
+  n1-trapezoid: 'Tre pannelli. A sinistra e al centro: il grafico di 1 su x da 1 a 2, con dapprima due e poi quattro trapezi colorati sotto di esso; i lati superiori dei trapezi si trovano un po'' sopra la curva. A destra: una parabola con concavità verso l''alto, nulla agli estremi del pannello e sotto l''asse tra essi, con la regione compresa tra la curva e l''asse colorata.'

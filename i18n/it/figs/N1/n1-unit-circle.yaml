@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/N1/n1-unit-circle.py in Italian.
+decimals: comma
+alt:
+  n1-unit-circle: 'La circonferenza goniometrica con dodici punti equidistanti negli angoli k pi/6. Il punto (cos 1, sin 1) è unito all''origine; da esso scende un segmento verticale sull''asse x in cos 1, quindi il cateto orizzontale ha lunghezza cos 1 e quello verticale lunghezza sin 1.'

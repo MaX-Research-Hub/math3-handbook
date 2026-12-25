@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/N1/n1-power-family.py in Italian.
+decimals: comma
+alt:
+  n1-power-family: 'Cinque grafici passanti per il punto (0, 1): la curva decrescente (1/2)^x, la retta orizzontale 1^x e le curve crescenti 2^x, e^x e 10^x, sempre più ripide in quest''ordine a destra dell''asse y e più basse a sinistra di esso.'

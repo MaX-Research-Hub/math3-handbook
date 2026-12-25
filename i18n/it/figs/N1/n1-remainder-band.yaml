@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/N1/n1-remainder-band.py in Italian.
+decimals: comma
+alt:
+  n1-remainder-band: 'Una fascia colorata molto sottile attorno all''origine che si allarga verso le due estremità; una sinusoide corre al suo interno e una cubica tratteggiata segue la linea media della fascia.'

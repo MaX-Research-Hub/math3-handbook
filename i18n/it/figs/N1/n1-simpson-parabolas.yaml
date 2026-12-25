@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/N1/n1-simpson-parabolas.py in Italian.
+decimals: comma
+alt:
+  n1-simpson-parabolas: 'Due pannelli con il grafico di 1 su x da un mezzo a cinque mezzi. A sinistra: una parabola per tre punti del grafico contrassegnati, che tra loro si discosta visibilmente dal grafico. A destra: due parabole, ciascuna per tre punti contrassegnati, che quasi coprono il grafico.'

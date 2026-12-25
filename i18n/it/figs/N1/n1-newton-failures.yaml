@@ -1,0 +1,7 @@
+# The labels and the alt text of figs/N1/n1-newton-failures.py in Italian.
+decimals: comma
+'(a)~a cycle': '(a)~un ciclo'
+'(b)~a flat tangent': '(b)~una tangente piatta'
+'(c)~a runaway': '(c)~una fuga'
+alt:
+  n1-newton-failures: 'Tre pannelli. A sinistra: una curva cubica, con due rette tangenti che mandano 0 in 1 e 1 di nuovo in 0, un ciclo chiuso. Al centro: una curva cubica con una tangente quasi piatta in 0,5 che incontra l''asse molto a sinistra, in -5. A destra: la curva della radice cubica, con tangenti che mandano 1 in -2 e -2 in 4, sempre più lontani da 0 a ogni passo.'

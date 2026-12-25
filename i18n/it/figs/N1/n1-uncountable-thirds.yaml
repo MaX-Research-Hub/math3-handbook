@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/N1/n1-uncountable-thirds.py in Italian.
+decimals: comma
+alt:
+  n1-uncountable-thirds: 'Quattro righe. Ciascuna riga è un intervallo suddiviso in tre parti uguali da tacche piccole, con un punto che indica uno degli elementi della lista e un terzo disegnato con un tratto spesso e colorato: il terzo più a sinistra che non contiene il punto. Delle linee tratteggiate collegano gli estremi del terzo colorato agli estremi della riga successiva, che mostra quel terzo ingrandito. Le righe partono da [0, 1], poi [1/3, 2/3], poi [1/3, 4/9], poi [10/27, 11/27].'

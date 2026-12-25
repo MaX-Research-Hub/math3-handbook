@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/N1/n1-weierstrass-function.py in Italian.
+decimals: comma
+'(b)~$W_6$, within $0.032$ of $W$': '(b)~$W_6$, a meno di $0{,}032$ da $W$'
+alt:
+  n1-weierstrass-function: 'Sinistra: un''onda del coseno nell''intervallo da 0 a 2 e due curve che vi aggiungono sopra onde più piccole e più rapide. Destra: una curva con onde su molte scale, irregolare ovunque, che parte da 2 in 0, scende a -2 in 1 e risale a 2 in 2.'

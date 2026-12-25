@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/N1/n1-taylor-polys-sin.py in Italian.
+decimals: comma
+alt:
+  n1-taylor-polys-sin: 'Un''onda sinusoidale su due periodi e cinque curve polinomiali di grado dispari passanti per l''origine; ciascuna segue l''onda per un tratto e poi se ne allontana verso l''alto o verso il basso, i gradi più alti più tardi.'

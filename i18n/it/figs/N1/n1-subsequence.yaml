@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/N1/n1-subsequence.py in Italian.
+decimals: comma
+alt:
+  n1-subsequence: 'Un grafico con n da 1 a 20. I punti pieni a valori pari di n stanno sopra l''asse e decrescono verso una linea tratteggiata all''altezza 1; i primi tre sono segnati k = 1, 2, 3. I punti vuoti a valori dispari di n stanno sotto l''asse e crescono verso una linea tratteggiata all''altezza -1.'

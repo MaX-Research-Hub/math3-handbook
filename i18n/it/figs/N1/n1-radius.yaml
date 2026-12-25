@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/N1/n1-radius.py in Italian.
+decimals: comma
+alt:
+  n1-radius: 'Quattro rette numeriche orizzontali da -2 a 2, una per ogni serie, segnate a sinistra. Su ogni retta il tratto tra -1 e 1 è spesso. In -1 e 1 ci sono piccoli cerchi: sulla prima retta entrambi sono aperti, sulla seconda il cerchio in -1 è pieno, sulla terza il cerchio in 1 è pieno, e sulla quarta entrambi sono pieni.'

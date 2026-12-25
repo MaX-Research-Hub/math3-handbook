@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/N1/n1-little-o.py in Italian.
+decimals: comma
+alt:
+  n1-little-o: 'A sinistra, sull''intervallo da -1 a 1, una retta per l''origine, una parabola e una cubica, tutte e tre di altezza simile. A destra, le stesse tre curve sull''intervallo da -0,1 a 0,1: la retta sale attraverso il disegno, mentre la parabola e la cubica giacciono quasi sull''asse.'

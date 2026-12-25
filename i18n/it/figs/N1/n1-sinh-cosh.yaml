@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/N1/n1-sinh-cosh.py in Italian.
+decimals: comma
+alt:
+  n1-sinh-cosh: 'Due pannelli. A sinistra: il grafico di cosh x, una forma a U con punto più basso (0, 1), e il grafico di sinh x, crescente per l''origine; per x grande entrambi si avvicinano alla curva tratteggiata e^x/2. A destra: il ramo destro dell''iperbole x^2 - y^2 = 1, con il punto (cosh 1, sinh 1) segnalato e gli asintoti y = x e y = -x in linea tratteggiata.'

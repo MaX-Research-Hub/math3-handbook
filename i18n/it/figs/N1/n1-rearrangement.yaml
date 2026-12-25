@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/N1/n1-rearrangement.py in Italian.
+decimals: comma
+alt:
+  n1-rearrangement: 'Somme parziali di una serie riordinata che salgono al valore 2 e vi restano vicine, mentre le somme originali sono vicino a 0,69.'

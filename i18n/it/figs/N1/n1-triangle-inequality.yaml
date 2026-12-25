@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/N1/n1-triangle-inequality.py in Italian.
+decimals: comma
+alt:
+  n1-triangle-inequality: 'Due rette numeriche con frecce sopra di esse. Sulla prima, una freccia da 0 a 3 è segnata x e una freccia da 3 a 5 è segnata y; sotto di esse una freccia da 0 a 5 è segnata x + y. Sulla seconda, una freccia da 0 a 5 è segnata x, una freccia da 5 a 3 (indietro) è segnata y, e la freccia relativa a x + y va solo da 0 a 3.'

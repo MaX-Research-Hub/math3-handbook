@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/N1/n1-arctan-series.py in Italian.
+decimals: comma
+alt:
+  n1-arctan-series: 'Un pannello. Il grafico nero di arctan x sale dolcemente per l''origine. Quattro curve polinomiali coincidono con esso vicino a 0, dove un punto contrassegna x = 1/5; tra le rette verticali tratteggiate in -1 e 1 gli restano vicine, e fuori da queste rette si incurvano bruscamente verso l''alto o verso il basso.'

@@ -1,0 +1,8 @@
+# The labels and the alt text of figs/N1/n1-newton-error-log.py in Italian.
+decimals: comma
+'$\text{Newton}$': '$\text{Newton}$'
+'$\text{fixed point}$': '$\text{punto fisso}$'
+'$\text{bisection}$': '$\text{bisezione}$'
+'$\text{digits}$': '$\text{cifre}$'
+alt:
+  n1-newton-error-log: 'Grafico del numero di cifre corrette in funzione del passo n. I punti del metodo di bisezione crescono lentamente e in modo irregolare, raggiungendo circa 7 cifre dopo 24 passi. L''iterazione di punto fisso cresce lungo una retta fino a 16 cifre dopo circa 20 passi. Il metodo di Newton raggiunge 16 cifre dopo 5 passi, lungo una curva che si piega verso l''alto.'

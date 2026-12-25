@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/N1/n1-binomial-series.py in Italian.
+decimals: comma
+alt:
+  n1-binomial-series: 'Un pannello. Il grafico nero della radice quadrata di 1 + x parte da 0 in x = -1 con una tangente verticale e cresce lentamente fino a circa 1,7 in x = 2. Quattro curve polinomiali lo seguono tra -1 e 1; vicino a -1 restano al di sopra di esso e, a destra di una retta verticale tratteggiata in x = 1, le curve di grado 5 e 10 si allontanano bruscamente da esso.'

@@ -120,5 +120,5 @@ Sia $p$ un polinomio e $a$ un numero.
 :::
 
 ::: exercise exr:der-baire {level=4 source=baire1899}
-Sia $f$ derivabile su un intervallo aperto $I$. La derivata $f'$ può non essere continua (@exr:der-x2-sin). Dimostra che i punti di $I$ in cui $f'$ è continua sono densi in $I$: ogni intervallo aperto contenuto in $I$ contiene almeno uno di questi punti. Usa il fatto che $f'$ è il limite delle funzioni continue $g_n(x) = n\big(f(x + 1/n) - f(x)\big)$, e la proprietà degli intervalli incassati del Capitolo 1.
+Sia $f$ derivabile su un intervallo aperto $I$. La derivata $f'$ può non essere continua (@exr:der-x2-sin). Dimostra che i punti di $I$ in cui $f'$ è continua sono densi in $I$: ogni intervallo aperto contenuto in $I$ contiene almeno uno di questi punti. Usa il fatto che $f'$ è il limite delle funzioni continue $g_n(x) = n\big(f(x + 1/n) - f(x)\big)$, e la proprietà degli intervalli incapsulati del Capitolo 1.
 :::

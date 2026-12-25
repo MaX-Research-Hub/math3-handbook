@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/N1/n1-geometric-squares.py in Italian.
+decimals: comma
+alt:
+  n1-geometric-squares: 'Un quadrato unità diviso in una metà, un quarto, un ottavo e così via.'

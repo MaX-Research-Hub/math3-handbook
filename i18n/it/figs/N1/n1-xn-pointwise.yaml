@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/N1/n1-xn-pointwise.py in Italian.
+decimals: comma
+alt:
+  n1-xn-pointwise: 'I grafici di x elevato alle potenze 1, 2, 4, 8 e 32 nell''intervallo da 0 a 1. Tutti partono da 0 e terminano nel punto (1, 1); più grande è la potenza, più a lungo il grafico resta vicino all''asse prima di salire. Una linea grigia spessa sull''asse da 0 a 1 termina con un punto vuoto, e un punto pieno si trova in (1, 1).'

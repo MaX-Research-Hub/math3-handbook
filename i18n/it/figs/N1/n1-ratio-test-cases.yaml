@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/N1/n1-ratio-test-cases.py in Italian.
+decimals: comma
+'(b)~$1/n$ and $1/n^2$': '(b)~$1/n$ e $1/n^2$'
+alt:
+  n1-ratio-test-cases: 'Tre grafici dei rapporti tra termini consecutivi: uno tende a un mezzo, una coppia tende a 1, uno tende a 2.'

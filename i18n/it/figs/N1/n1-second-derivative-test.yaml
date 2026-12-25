@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/N1/n1-second-derivative-test.py in Italian.
+decimals: comma
+alt:
+  n1-second-derivative-test: 'A sinistra, una cubica con una gobba in x = -1 e un avvallamento in x = 1, con una parabola rivolta verso il basso che tocca la gobba e una parabola rivolta verso l''alto che tocca l''avvallamento. A destra, tre curve per l''origine, tutte piatte nell''origine: una crescente che la attraversa, una a coppa sopra l''asse e una a cappello sotto l''asse.'

@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/N1/n1-leibniz-partial-sums.py in Italian.
+decimals: comma
+alt:
+  n1-leibniz-partial-sums: 'Trenta punti, uno per ogni n da 1 a 30, all''altezza di 4 S_n. Si alternano sopra e sotto una linea orizzontale tratteggiata a pi, partendo da 4, poi 2,67, poi 3,47, e si avvicinano lentamente alla linea. Due curve sottili, pi più e pi meno 4/(2n+1), racchiudono tutti i punti.'

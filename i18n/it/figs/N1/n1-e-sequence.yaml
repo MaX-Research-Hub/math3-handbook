@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/N1/n1-e-sequence.py in Italian.
+decimals: comma
+alt:
+  n1-e-sequence: 'Un grafico con n da 1 a 30. Una fila di punti parte da 2 e cresce; una seconda fila parte da 4 e decresce. Entrambe le file si avvicinano a una linea orizzontale tratteggiata a circa 2,718, indicata con e: la fila inferiore da sotto e la superiore da sopra.'

@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/N1/n1-abs-distance.py in Italian.
+decimals: comma
+alt:
+  n1-abs-distance: 'Due rette numeriche. Sulla prima, i punti -2 e 3 sono uniti da un segmento spesso con una graffa che porta il numero 5. Sulla seconda, l''intervallo aperto da -1 a 3 è disegnato con un tratto spesso e cerchietti vuoti agli estremi, il centro 1 è segnato, e due graffe di lunghezza 2 vanno dal centro agli estremi.'

@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/N1/n1-monotone-bounded.py in Italian.
+decimals: comma
+alt:
+  n1-monotone-bounded: 'Grafico di punti con n da 1 a 24 che crescono da 1 verso una linea orizzontale tratteggiata all''altezza 2, indicata con s. Una fascia colorata si trova tra le altezze 1,75 e 2. Una linea verticale tratteggiata in n = 8 segna il primo punto all''interno della fascia; tutti i punti successivi sono anch''essi all''interno.'

@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/N1/n1-blancmange.py in Italian.
+decimals: comma
+'(a)~$T_1$, $T_2$, $T_3$ and $T$': '(a)~$T_1$, $T_2$, $T_3$ e $T$'
+'(b)~$T$ on $[\tfrac14, \tfrac12]$': '(b)~$T$ su $[\tfrac14, \tfrac12]$'
+alt:
+  n1-blancmange: 'Sinistra: una tenda, poi curve con sempre più angoli sopra di essa, e infine la curva frastagliata di Takagi, con i punti più alti vicino a un terzo e a due terzi. Destra: la parte della curva frastagliata compresa tra un quarto e la metà, che somiglia alla curva intera posta su una linea orizzontale tratteggiata all''altezza di un mezzo.'

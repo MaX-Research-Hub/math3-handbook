@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/N1/n1-archimedes.py in Italian.
+decimals: comma
+alt:
+  n1-archimedes: 'Una retta numerica da 0 a 5. Sette frecce di uguale lunghezza 0,7 si susseguono a partire da 0; le prime sei terminano prima del punto segnato b = 4,5, mentre la settima, disegnata a colori, termina in 4,9, oltre b.'

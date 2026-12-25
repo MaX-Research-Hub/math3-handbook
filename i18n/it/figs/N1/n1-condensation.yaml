@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/N1/n1-condensation.py in Italian.
+decimals: comma
+alt:
+  n1-condensation: 'Barre di una successione decrescente, raggruppate in blocchi di 1, 2, 4 e 8 barre, ciascun blocco sotto un rettangolo tratteggiato alto quanto la sua prima barra.'

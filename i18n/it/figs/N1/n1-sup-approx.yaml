@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/N1/n1-sup-approx.py in Italian.
+decimals: comma
+alt:
+  n1-sup-approx: 'Due copie di una retta numerica da 0,5 a 1, con gli elementi 1/2, 2/3, 3/4 e altri elementi dell''insieme che si addensano verso 1. Nella prima una fascia colorata va da 0,7 a 1 e l''elemento 3/4 vi è segnato. Nella seconda la fascia va da 0,9 a 1 e vi è segnato l''elemento 10/11.'

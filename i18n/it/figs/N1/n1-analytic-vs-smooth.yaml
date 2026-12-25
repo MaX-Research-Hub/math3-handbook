@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/N1/n1-analytic-vs-smooth.py in Italian.
+decimals: comma
+'(a)~$e^x$, analytic': '(a)~$e^x$, analitica'
+'(b)~$e^{-1/x^2}$, smooth only': '(b)~$e^{-1/x^2}$, solo liscia'
+alt:
+  n1-analytic-vs-smooth: 'Due pannelli. A sinistra, il grafico nero di e^x sale da vicino a 0 fino a circa 7,4, e tre curve polinomiali lo seguono, quella di grado 4 quasi sovrapponendosi. A destra, il grafico nero di e^(-1/x^2): è piatto e sull''asse vicino a 0 e sale su entrambi i lati verso 1, mentre il polinomio nullo sta lungo l''asse.'

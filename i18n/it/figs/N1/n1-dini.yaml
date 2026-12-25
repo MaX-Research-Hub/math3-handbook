@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/N1/n1-dini.py in Italian.
+decimals: comma
+'(a)~$p_n \uparrow \sqrt{x}$: uniform': '(a)~$p_n \uparrow \sqrt{x}$: uniforme'
+'(b)~$h_n \to 0$, peaks $\tfrac12$: not uniform': '(b)~$h_n \to 0$, vette $\tfrac12$: non uniforme'
+alt:
+  n1-dini: 'Sinistra: la curva radice quadrata sull''intervallo da 0 a 1, con quattro curve polinomiali sotto di essa che si avvicinano ad essa salendo. Destra: tre gobbe di altezza un mezzo, che diventano sempre più strette e si avvicinano all''asse y.'

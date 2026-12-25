@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/N1/n1-m-test.py in Italian.
+decimals: comma
+'(a)~$s_n$ and the sum $f$': '(a)~$s_n$ e la somma $f$'
+'(b)~error and the bound $1/n$': '(b)~errore e stima $1/n$'
+alt:
+  n1-m-test: 'A sinistra: tre curve polinomiali e la curva della somma sull''intervallo da -1 a 1; esse coincidono vicino a 0 e si allontanano vicino a 1. A destra: i punti dell''errore uniforme delle somme parziali al variare di n, tutti al di sotto dei punti vuoti che rappresentano la stima 1/n.'

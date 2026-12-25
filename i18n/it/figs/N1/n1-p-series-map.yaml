@@ -1,0 +1,8 @@
+# The labels and the alt text of figs/N1/n1-p-series-map.py in Italian.
+decimals: comma
+'(a)~partial sums': '(a)~somme parziali'
+'diverges': 'diverge'
+'converges': 'converge'
+'(b)~the line of $p$': '(b)~la retta di $p$'
+alt:
+  n1-p-series-map: 'Somme parziali di tre serie p, e la retta dei valori di p, divisa in 1 tra divergenza e convergenza.'

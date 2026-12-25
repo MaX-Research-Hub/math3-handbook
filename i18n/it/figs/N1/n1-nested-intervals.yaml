@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/N1/n1-nested-intervals.py in Italian.
+decimals: comma
+'(a)~closed and bounded': '(a)~chiusi e limitati'
+'(b)~$(0, 1/n)$: open': '(b)~$(0, 1/n)$: aperti'
+alt:
+  n1-nested-intervals: 'Due pannelli. A sinistra, cinque intervalli chiusi disegnati uno sotto l''altro, ciascuno più corto e contenuto in quello sovrastante, con punti pieni alle loro estremità; una linea verticale tratteggiata li attraversa tutti nel punto s. A destra, sei intervalli che tutti cominciano in 0 con cerchi vuoti e terminano in 1, 1/2, 1/3 e così via; una linea verticale tratteggiata in 0 attraversa i cerchi vuoti e nessun intervallo.'

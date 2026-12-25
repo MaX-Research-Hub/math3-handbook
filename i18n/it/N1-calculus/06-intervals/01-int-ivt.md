@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Prendiamo $f(x) = x^3 - x - 1$ su $[1, 2]$. Allora $f(1) = -1$ e $f(2) = 5$. Il punto medio dà $f(1.5) = 0.875 > 0$, quindi il segno cambia su $[1, 1.5]$. Il punto medio successivo dà $f(1.25) = -0.296875 < 0$, quindi il segno cambia su $[1.25, 1.5]$. Ogni passo dimezza l'intervallo e conserva un cambio di segno. Gli intervalli si restringono a un punto $c$, e la domanda è se $f(c) = 0$.
 
-Sui numeri razionali la risposta può essere no. Il polinomio $g(x) = x^2 - 2$ è continuo su $\mathbb{Q}$, con $g(1) = -1 < 0 < 2 = g(2)$, e la bisezione applicata a $g$ dà gli intervalli della tabella del Capitolo 1. Si restringono a $\sqrt 2$, che non sta in $\mathbb{Q}$, e nessun $x$ razionale ha $g(x) = 0$. Quindi il teorema qui sotto richiede la completezza di $\mathbb{R}$, attraverso la proprietà degli intervalli incassati.
+Sui numeri razionali la risposta può essere no. Il polinomio $g(x) = x^2 - 2$ è continuo su $\mathbb{Q}$, con $g(1) = -1 < 0 < 2 = g(2)$, e la bisezione applicata a $g$ dà gli intervalli della tabella del Capitolo 1. Si restringono a $\sqrt 2$, che non sta in $\mathbb{Q}$, e nessun $x$ razionale ha $g(x) = 0$. Quindi il teorema qui sotto richiede la completezza di $\mathbb{R}$, attraverso la proprietà degli intervalli incapsulati.
 
 ::: theorem thm:intermediate-value (Teorema dei valori intermedi)
 Sia $f$ continua su $[a, b]$ e sia $y$ un numero compreso tra $f(a)$ e $f(b)$. Allora esiste un $c \in [a, b]$ tale che $f(c) = y$.
@@ -19,7 +19,7 @@ Se $y = f(a)$ oppure $y = f(b)$, prendiamo $c = a$ oppure $c = b$. Altrimenti $y
 
 Poniamo $a_0 = a$ e $b_0 = b$. Dato $[a_k, b_k]$ con $g(a_k) < 0 \le g(b_k)$, poniamo $m = (a_k + b_k)/2$. Se $g(m) < 0$, poniamo $[a_{k+1}, b_{k+1}] = [m, b_k]$; altrimenti poniamo $[a_{k+1}, b_{k+1}] = [a_k, m]$. In entrambi i casi $g(a_{k+1}) < 0 \le g(b_{k+1})$, il nuovo intervallo è contenuto nel precedente e $b_k - a_k = (b - a)/2^k$.
 
-Gli intervalli sono incassati e, poiché $2^k > k$, le loro lunghezze diventano minori di ogni $\varepsilon > 0$ per il @cor:reals-one-over-n. Per la @prop:reals-nested-intervals hanno esattamente un punto comune $c$, e $c \in [a, b]$.
+Gli intervalli sono incapsulati e, poiché $2^k > k$, le loro lunghezze diventano minori di ogni $\varepsilon > 0$ per il @cor:reals-one-over-n. Per la @prop:reals-nested-intervals hanno esattamente un punto comune $c$, e $c \in [a, b]$.
 
 Supponiamo che sia $g(c) < 0$. Per la @prop:cont-sign esiste un $\delta > 0$ tale che $g(x) < 0$ per ogni $x \in [a, b]$ con $|x - c| < \delta$. Prendiamo $k$ con $(b - a)/2^k < \delta$. Poiché $c \in [a_k, b_k]$, si ha $|b_k - c| < \delta$, quindi $g(b_k) < 0$, il che è falso. Supponiamo che sia $g(c) > 0$. Lo stesso ragionamento con $a_k$ dà $g(a_k) > 0$, il che è falso. Quindi $g(c) = 0$.
 :::

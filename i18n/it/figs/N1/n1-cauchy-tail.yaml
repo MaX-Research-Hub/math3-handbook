@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/N1/n1-cauchy-tail.py in Italian.
+decimals: comma
+alt:
+  n1-cauchy-tail: 'Grafico di punti con n da 1 a 30 che salgono e scendono con salti via via più piccoli, a partire da 1 e 0,5. Una linea verticale tratteggiata in n = 10 segna N. Alla sua destra una fascia colorata compresa tra le altezze del decimo e dell''undicesimo punto contiene tutti i punti successivi. Una graffa a destra indica l''altezza della fascia, inferiore a epsilon.'

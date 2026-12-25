@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/N1/n1-heron-iteration.py in Italian.
+decimals: comma
+'(a)~$x_n$ and $2/x_n$': '(a)~$x_n$ e $2/x_n$'
+'(b)~rectangles of area 2': '(b)~rettangoli di area 2'
+alt:
+  n1-heron-iteration: 'Due pannelli. A sinistra, i punti pieni per n da 1 a 5 decrescono da 2 verso una linea tratteggiata alla radice quadrata di 2, mentre i punti vuoti crescono da 1 verso la stessa linea. A destra, tre rettangoli con in comune l''angolo in basso a sinistra: uno largo e basso di 2 per 1, poi di 3/2 per 4/3, poi di 17/12 per 24/17, che sembra quasi un quadrato.'

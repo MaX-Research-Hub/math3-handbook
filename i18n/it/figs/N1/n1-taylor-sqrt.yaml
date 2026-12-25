@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/N1/n1-taylor-sqrt.py in Italian.
+decimals: comma
+alt:
+  n1-taylor-sqrt: 'La curva di una radice quadrata che parte dall''asse x in x = -1 con tangente verticale e cresce lentamente; tre curve polinomiali coincidono con essa vicino a 0 e si separano da essa vicino a -1 e verso destra.'

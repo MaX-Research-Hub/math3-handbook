@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/N1/n1-number-line.py in Italian.
+decimals: comma
+alt:
+  n1-number-line: 'Quattro rette numeriche, una sopra l''altra. La prima retta ha punti in 0, 1, 2, 3 e 4, la seconda ha punti negli interi da -3 a 4, e la terza ha molti punti in frazioni con denominatori piccoli. La quarta retta ingrandisce la parte da 1,40 a 1,43 e mostra lì altre frazioni. Un cerchio aperto sulla terza e sulla quarta retta contrassegna la radice quadrata di 2, che non è una frazione.'

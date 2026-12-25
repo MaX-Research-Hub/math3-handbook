@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/N1/n1-cauchy-product-grid.py in Italian.
+decimals: comma
+alt:
+  n1-cauchy-product-grid: 'Una griglia quadrata di punti con le antidiagonali che li attraversano, segnate da c_0 a c_4.'

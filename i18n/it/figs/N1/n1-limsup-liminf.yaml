@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/N1/n1-limsup-liminf.py in Italian.
+decimals: comma
+alt:
+  n1-limsup-liminf: 'Un grafico con n da 1 a 24 mostra punti che si alternano sopra e sotto l''asse e si avvicinano ai valori 1 e -1. Una scala a gradini sopra i punti scende verso una linea tratteggiata a 1, segnata limsup; una scala a gradini sotto i punti sale verso una linea tratteggiata a -1, segnata liminf.'

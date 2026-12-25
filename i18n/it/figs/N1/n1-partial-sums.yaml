@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/N1/n1-partial-sums.py in Italian.
+decimals: comma
+alt:
+  n1-partial-sums: 'Due scalinate di somme parziali: una si appiattisce sotto 1, l''altra continua a salire.'

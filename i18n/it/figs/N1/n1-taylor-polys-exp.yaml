@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/N1/n1-taylor-polys-exp.py in Italian.
+decimals: comma
+alt:
+  n1-taylor-polys-exp: 'Una curva exponenziale crescente e cinque curve polinomiali che la seguono vicino all''origine e si allontanano da essa procedendo verso sinistra e verso destra; più alto è il grado del polinomio, più a lungo il polinomio segue la curva.'

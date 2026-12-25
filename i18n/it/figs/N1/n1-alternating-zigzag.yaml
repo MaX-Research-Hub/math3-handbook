@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/N1/n1-alternating-zigzag.py in Italian.
+decimals: comma
+alt:
+  n1-alternating-zigzag: 'Somme parziali che saltano su e giù attorno a una linea orizzontale tratteggiata, con salti sempre più piccoli.'

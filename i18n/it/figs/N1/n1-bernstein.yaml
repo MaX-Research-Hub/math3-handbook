@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/N1/n1-bernstein.py in Italian.
+decimals: comma
+'(a)~$f = |x - \tfrac12|$ and $B_n f$': '(a)~$f = |x - \tfrac12|$ e $B_n f$'
+'(b)~the error $B_n f - f$': '(b)~l''errore $B_n f - f$'
+alt:
+  n1-bernstein: 'Sinistra: un grafico a V con il vertice in un mezzo, e sopra di esso tre curve lisce che si avvicinano alla V quando il grado cresce. Destra: tre gobbe di errore centrate in un mezzo, di altezza circa 0,19, 0,09 e 0,04.'

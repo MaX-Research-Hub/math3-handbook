@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/N1/n1-niven-integrand.py in Italian.
+decimals: comma
+alt:
+  n1-niven-integrand: 'Quattro curve a gobba su [0, pi]: f_n(x) sin x per n = 1, 2, 4 e 6, ciascuna con il massimo in pi/2. Le altezze del massimo sono 2,47, 3,04, 1,54 e 0,31: l''altezza prima cresce e poi decresce tendendo a 0, e la gobba si stringe quando n cresce.'

@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/N1/n1-log-area.py in Italian.
+decimals: comma
+alt:
+  n1-log-area: 'L''iperbole y = 1/t per t da 0,3 a 4,2. La regione sotto di essa da t = 1 a t = 2 è colorata e contrassegnata ln 2; la regione da t = 2 a t = 3 è colorata più leggermente e contrassegnata ln(3/2). Insieme formano ln 3.'

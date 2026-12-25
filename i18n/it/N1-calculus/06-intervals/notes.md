@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Storia
 
-Bernard Bolzano dimostrò il teorema dei valori intermedi in un articolo del 1817. Il titolo annuncia una dimostrazione puramente analitica: voleva una dimostrazione che non usasse né la geometria né l'intuizione del movimento, ma solo le proprietà dei numeri [@russ1980]. Per ottenere il punto $c$ gli serviva una forma di completezza: prese l'estremo superiore di un insieme limitato, in modo simile al metodo della @sec:int-evt [@oconnor2005b]. La dimostrazione per bisezione della @sec:int-ivt usa invece la proprietà degli intervalli incassati del Capitolo 1.
+Bernard Bolzano dimostrò il teorema dei valori intermedi in un articolo del 1817. Il titolo annuncia una dimostrazione puramente analitica: voleva una dimostrazione che non usasse né la geometria né l'intuizione del movimento, ma solo le proprietà dei numeri [@russ1980]. Per ottenere il punto $c$ gli serviva una forma di completezza: prese l'estremo superiore di un insieme limitato, in modo simile al metodo della @sec:int-evt [@oconnor2005b]. La dimostrazione per bisezione della @sec:int-ivt usa invece la proprietà degli intervalli incapsulati del Capitolo 1.
 
 Karl Weierstrass rese standard le dimostrazioni di questo capitolo nelle sue lezioni a Berlino [@oconnor1998w]. Il suo metodo di scelta di una successione convergente, il teorema di Bolzano-Weierstrass del Capitolo 3, è lo strumento delle dimostrazioni del teorema di Weierstrass e del teorema di Heine-Cantor.
 

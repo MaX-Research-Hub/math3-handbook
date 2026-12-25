@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/N1/n1-float-difference.py in Italian.
+decimals: comma
+'$\log_{10} \text{error}$': '$\log_{10} \text{errore}$'
+alt:
+  n1-float-difference: 'Grafico dell''errore di un rapporto incrementale rispetto al passo h, entrambi su scala di potenze di dieci. I punti si dispongono lungo una retta mentre h diminuisce da 1 fino a circa 10 alla meno 8, poi risalgono, sparsi, lungo una seconda retta mentre h diminuisce ulteriormente fino a 10 alla meno 15. Il grafico ha la forma di una V.'

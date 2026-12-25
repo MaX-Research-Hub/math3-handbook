@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/N1/n1-first-zero-cos.py in Italian.
+decimals: comma
+alt:
+  n1-first-zero-cos: 'Sull''intervallo [0, 2] il grafico di cos x si trova tra la parabola 1 - x^2/2, che sta sotto, e la quartica 1 - x^2/2 + x^4/24, che sta sopra. Le tre curve attraversano l''asse x in circa 1,414, 1,571 e 1,592, quindi lo zero del coseno è compreso tra gli zeri dei due polinomi.'

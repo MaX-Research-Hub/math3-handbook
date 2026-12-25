@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/N1/n1-moving-bump.py in Italian.
+decimals: comma
+'(a)~$g_1$, $g_2$, $g_4$: area 1 each': '(a)~$g_1$, $g_2$, $g_4$: tutte di area 1'
+alt:
+  n1-moving-bump: 'Sinistra: tre triangoli sull''asse x, ognuno alto il doppio e largo la metà del precedente, tutti a partire da 0. Destra: i punti che rappresentano i valori dei triangoli in x = 0,3 al variare di n, cioè 1,2, 3,2, 1,2 e poi 0, sotto una linea tratteggiata all''altezza 1 che indica le aree.'

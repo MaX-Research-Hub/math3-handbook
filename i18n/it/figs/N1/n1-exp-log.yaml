@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/N1/n1-exp-log.py in Italian.
+decimals: comma
+alt:
+  n1-exp-log: 'Due curve nel piano. La curva exponenziale cresce da vicino all''asse x negativo passando per i punti (0, 1) e (1, e). La curva logaritmo cresce da vicino all''asse y negativo passando per i punti (1, 0) e (e, 1). Una retta tratteggiata diagonale y = x si trova tra loro, e segmenti punteggiati collegano ciascun punto segnato alla sua immagine speculare.'

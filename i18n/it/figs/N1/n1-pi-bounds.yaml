@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/N1/n1-pi-bounds.py in Italian.
+decimals: comma
+alt:
+  n1-pi-bounds: 'Due pannelli, ciascuno con una circonferenza goniometrica, un poligono regolare inscritto, con i vertici sulla circonferenza, e un poligono regolare circoscritto, con i lati tangenti alla circonferenza. Il pannello di sinistra usa esagoni, quello di destra dodecagoni, che abbracciano la circonferenza più da vicino.'

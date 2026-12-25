@@ -1,0 +1,7 @@
+# The labels and the alt text of figs/N1/n1-sup-inf.py in Italian.
+decimals: comma
+'upper bounds': 'maggioranti'
+'lower bounds': 'minoranti'
+'the set $A$': 'l''insieme $A$'
+alt:
+  n1-sup-inf: 'Una retta numerica da -0,5 a 1,5 con punti in 0, 1/2, 2/3, 3/4 e altri punti che si addensano verso 1. Una semiretta spessa da 1 verso destra è contrassegnata come maggioranti, con un cerchio aperto in 1 segnato sup A. Una semiretta spessa grigia da 0 verso sinistra è contrassegnata come minoranti, con un punto pieno in 0 segnato inf A.'

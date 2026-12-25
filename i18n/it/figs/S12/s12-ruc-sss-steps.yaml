@@ -1,0 +1,8 @@
+(a)~draw AB: (a)~disegna AB
+(b)~arc about A: (b)~arco di centro A
+(c)~arc about B, join C: (c)~arco di centro B, unisci C
+4 cm: 4 cm
+5 cm: 5 cm
+6 cm: 6 cm
+alt:
+  s12-ruc-sss-steps: Tre passi. Prima un segmento AB di 6 centimetri. Poi un arco con centro in A e raggio 5 centimetri. Poi un arco con centro in B e raggio 4 centimetri; i due archi si incontrano in C e si disegna il triangolo ABC.

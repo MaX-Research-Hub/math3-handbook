@@ -1,0 +1,4 @@
+(a)~the same three angles: (a)~gli stessi tre angoli
+(b)~two sides and an angle not between: (b)~due lati e un angolo non compreso
+alt:
+  s12-cng-not-tests: 'Due pannelli. Primo: un triangolo piccolo e uno grande con gli stessi angoli di 40, 60 e 80 gradi. Secondo: un angolo di 30 gradi in A con AB uguale a 6; una circonferenza di centro B e raggio 4 taglia l''altro lato dell''angolo in C e in C primo, quindi due triangoli diversi hanno gli stessi due lati e lo stesso angolo in A.'

@@ -1,0 +1,3 @@
+base: base
+alt:
+  s12-cone-sections: Una piramide a base quadrata di altezza h tagliata da un piano parallelo alla base all'altezza z. Il taglio è un quadrato scuro, più piccolo della base. Le misure sul lato indicano z dalla base al taglio e h meno z dal taglio al vertice.

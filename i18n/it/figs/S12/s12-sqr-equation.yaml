@@ -1,0 +1,5 @@
+'(a)~$c = 4$: two solutions': '(a)~$c = 4$: due soluzioni'
+'(b)~$c = 0$: one solution': '(b)~$c = 0$: una soluzione'
+'(c)~$c = -1$: no solution': '(c)~$c = -1$: nessuna soluzione'
+alt:
+  s12-sqr-equation: Tre copie della curva y uguale x al quadrato. Nella prima una linea all'altezza 4 la incontra in x uguale meno 2 e x uguale 2. Nella seconda la linea all'altezza 0 la tocca solo nell'origine. Nella terza una linea all'altezza meno 1 non la incontra.

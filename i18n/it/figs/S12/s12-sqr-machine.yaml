@@ -1,0 +1,4 @@
+(a)~$7$ comes back: (a)~$7$ ritorna
+(b)~$-7$ does not come back: (b)~$-7$ non ritorna
+alt:
+  s12-sqr-machine: Due file di due macchine. La prima macchina eleva al quadrato, la seconda prende la radice quadrata. Nella prima fila entra 7, esce 49, poi esce 7. Nella seconda fila entra meno 7, esce 49, poi esce 7, non meno 7.

@@ -1,0 +1,2 @@
+alt:
+  s12-mov-quarter-turn: Un piano cartesiano. Un percorso parte dall'origine, si sposta di 4 verso destra fino a E e poi di 2 verso l'alto fino a P(4, 2). Dopo un quarto di giro attorno all'origine, il percorso si sposta di 4 verso l'alto fino a E primo e poi di 2 verso sinistra fino a P primo(-2, 4). Un arco tratteggiato va da P a P primo, e l'angolo nell'origine è un angolo retto.

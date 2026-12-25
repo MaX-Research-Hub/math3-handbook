@@ -1,0 +1,4 @@
+harbour: porto
+ship: nave
+alt:
+  s12-dist-opening: Un piano cartesiano da -4 a 10 in orizzontale e da -1 a 7 in verticale, con una griglia di quadrati di 1 km. Il porto H si trova in (-3, 1) e la nave S in (9, 6). Una linea tratteggiata le unisce.

@@ -1,0 +1,2 @@
+alt:
+  s12-pyth-spiral: Una spirale di triangoli rettangoli attorno a un punto centrale. Il primo triangolo ha i cateti 1 e 1. Ogni triangolo successivo ha come cateto l'ipotenusa del precedente e 1 come altro cateto. I raggi a partire dal centro hanno per lunghezza la radice quadrata di 2 fino alla radice quadrata di 10.

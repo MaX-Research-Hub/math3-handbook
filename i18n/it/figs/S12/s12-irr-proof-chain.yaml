@@ -1,0 +1,9 @@
+$\frac{p}{q} = \sqrt{2}$ in simplest form: $\frac{p}{q} = \sqrt{2}$ ai minimi termini
+$\frac{p}{q}$ is not in simplest form: $\frac{p}{q}$ non è ai minimi termini
+'$p$ is even: $p = 2m$': '$p$ è pari: $p = 2m$'
+$p^2 = 2q^2$ is even: $p^2 = 2q^2$ è pari
+$q$ is even: $q$ è pari
+$q^2 = 2m^2$ is even: $q^2 = 2m^2$ è pari
+contradiction: contraddizione
+alt:
+  s12-irr-proof-chain: 'Sei caselle disposte su due righe, collegate da frecce. Riga superiore: p su q è uguale a radice di 2, ai minimi termini; p al quadrato è uguale a 2 q al quadrato, quindi è pari; p è pari, p è uguale a 2 m. Riga inferiore, da destra a sinistra: q al quadrato è uguale a 2 m al quadrato, quindi è pari; q è pari; p su q non è ai minimi termini. Una freccia tratteggiata dall''ultima casella alla prima reca la scritta «contraddizione».'

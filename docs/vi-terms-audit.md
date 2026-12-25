@@ -4588,6 +4588,8 @@ Terms that the plan homes, by chapter:
 | 7 | sharp isoperimetric inequality; Knothe map; Wulff shape | bất đẳng thức đẳng chu với hằng số tốt nhất; ánh xạ Knothe; hình Wulff |
 | 7 | Brunn-Minkowski inequality; Prékopa-Leindler inequality; Pólya-Szegő inequality | bất đẳng thức Brunn-Minkowski; bất đẳng thức Prékopa-Leindler; bất đẳng thức Pólya-Szegő |
 | 7 | symmetric decreasing rearrangement | bản sắp xếp lại giảm đối xứng, next to bản sắp xếp lại giảm of N13 |
+| 7 | Steiner symmetrization; layer-cake formula; triangular map; support function | phép đối xứng hóa Steiner; công thức bánh nhiều tầng; ánh xạ tam giác; hàm tựa |
+| 7 | log-concave; case of equality; standard double bubble; honeycomb conjecture | log-lõm (log-concave); trường hợp dấu bằng; bong bóng kép chuẩn; giả thuyết tổ ong |
 | 8 | comass; current; mass of a current; normal current; integral current | đối khối lượng; dòng; khối lượng của dòng; dòng chuẩn tắc; dòng nguyên |
 | 8 | constancy theorem; slice of a current; flat norm | định lý hằng số; lát cắt của dòng; chuẩn phẳng |
 | 8 | sheet; lid; tooth; tentacle; cone over a current; filling of a cycle | tấm; nắp; răng; xúc tu; nón trên một dòng; phần lấp của một chu trình |
@@ -4595,12 +4597,27 @@ Terms that the plan homes, by chapter:
 | 8 | price of a decomposition; gain of an arc; polyhedral chain; winding number | chi phí của một phân tích; lợi ích của một cung; xích đa diện; số vòng quấn |
 | 9 | deformation theorem; Federer-Fleming compactness theorem; closure theorem | định lý biến dạng; định lý compact Federer-Fleming; định lý đóng |
 | 9 | mass-minimizing current; calibration; calibrated current; Wirtinger's inequality for forms | dòng cực tiểu hóa khối lượng; dạng định cỡ; dòng được định cỡ; bất đẳng thức Wirtinger cho dạng |
+| 9 | special Lagrangian; totally unimodular; nearest point map | Lagrange đặc biệt; hoàn toàn đơn modula; ánh xạ điểm gần nhất |
+| 9 | m-skeleton, dual skeleton; grid chain; to dissolve; whole and real multiplicity | khung $m$ chiều, khung đối ngẫu; xích trên lưới; tan ra; số bội nguyên và số bội thực |
 | 10 | varifold; rectifiable varifold; stationary varifold; first variation of a varifold | varifold; varifold khả trường; varifold dừng; biến phân bậc nhất của varifold |
 | 10 | generalized mean curvature; monotonicity formula for area; tilt excess; Allard's regularity theorem | độ cong trung bình suy rộng; công thức đơn điệu cho diện tích; độ dôi nghiêng; định lý chính quy Allard |
+| 10 | weight of a varifold; at rest, balance; outer conormal; edge of a varifold | độ đo trọng lượng; ở trạng thái cân bằng, sự cân bằng; đối pháp tuyến ngoài; bờ |
+| 10 | tilt, height; decay of the excess; nearly flat; Lipschitz approximation, harmonic approximation | độ nghiêng, độ cao; sự giảm của độ dôi; gần phẳng; xấp xỉ Lipschitz, xấp xỉ điều hòa |
+| 10 | triple point; star; network, node; zigzag; triangulated surface | điểm nối ba; hình sao; mạng, nút; đường răng cưa; mặt được chia tam giác |
 | 11 | perimeter minimizer; almost minimizer; blow-up cone; minimizing cone | tập cực tiểu hóa chu vi; tập gần cực tiểu hóa; nón phóng to; nón cực tiểu hóa |
 | 11 | epsilon-regularity theorem; Federer's dimension reduction; singular set of a minimizer | định lý chính quy epsilon; phép giảm số chiều Federer; tập kỳ dị của một tập cực tiểu hóa |
+| 11 | competitor (of a minimizer); oriented excess; blow-down; wedge, prism | tập so sánh; độ dôi có định hướng; nón thu nhỏ; hình nêm, lăng trụ |
+| 11 | cut through a corner, saving; repair; volume constraint, obstacle; surface of Scherk | nhát cắt qua một góc, phần tiết kiệm; phép sửa; ràng buộc thể tích, vật cản; mặt Scherk |
+| 11 | one-sided and two-sided boundary point; density gap; frozen coefficients | điểm một phía và điểm hai phía; khe mật độ; hệ số đóng băng |
 | 12 | second variation of area; stable minimal hypersurface; Simons' identity; Simons cone | biến phân bậc hai của diện tích; siêu mặt cực tiểu ổn định; đồng nhất thức Simons; nón Simons |
 | 12 | sub-calibration; entire minimal graph; Bernstein problem | định cỡ dưới; đồ thị cực tiểu toàn cục; bài toán Bernstein |
+| 12 | second fundamental form; principal curvature, principal direction; unit normal field | dạng cơ bản thứ hai; độ cong chính, phương chính; trường pháp tuyến đơn vị |
+| 12 | equation of Codazzi; moving frame; conformal change | phương trình Codazzi; mục tiêu động; phép biến đổi bảo giác |
+| 12 | stability inequality; stability test; test function; bump | bất đẳng thức ổn định; phép thử tính ổn định; hàm thử; bướu |
+| 12 | quarter plane; profile; cost of a curve, price of a segment; catenoid | góc phần tư; biên dạng; chi phí của một đường cong, giá của một đoạn; mặt dây xích |
+| 12 | singular minimizing cone; isolated singular point; sharp (dimension) | nón cực tiểu hóa kỳ dị; điểm kỳ dị cô lập; (số chiều) là tốt nhất |
+| 12 | tangent cone; homology class; preprint, claim, refereed | nón tiếp xúc; lớp đồng điều; bản thảo, tuyên bố, được bình duyệt |
+| 12 | reach (of a grid step); polygon (as a curve); pivot; tridiagonal; first eigenvalue | tầm với; đường gấp khúc; phần tử trụ; ba đường chéo; trị riêng đầu tiên |
 
 Volumes named in the front and back matter: N33 Bài toán biên tự do; N34 Mặt cực tiểu và lý thuyết min-max; G44 Mặt cực tiểu và độ cong vô hướng; N46 Giải tích hình học tiệm cận; N52 Độ đo điều hòa và tính khả trường.
 

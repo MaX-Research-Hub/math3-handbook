@@ -1,0 +1,3 @@
+# The labels and the alt text of figs/S2/s2-count-practice.py in Italian.
+alt:
+  s2-count-practice: 'Due linee dei numeri, una sopra l''altra, con frecce che indicano i segni. (a) Da 300 a 400 con 10 spazi uguali e solo le estremità numerate: A indica il 2° segno dopo 300, B il 7° e C il 9°. (b) Da 0 a 1000 con 10 spazi uguali e i numeri 0, 500 e 1000: D indica il 3° segno, E a metà tra il 6° e il 7° segno, e F il 9° segno.'

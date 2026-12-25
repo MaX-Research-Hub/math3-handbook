@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/S2/s2-est-opening.py in Italian.
+'(a)~Ben''s work': '(a)~il lavoro di Ben'
+'(b)~Lan''s estimate': '(b)~la stima di Lan'
+alt:
+  s2-est-opening: '(a) Il lavoro di Ben: 286 più 315 in colonna, senza riporti, con 5911 sotto la linea. (b) La stima di Lan: una linea dei numeri da 0 a 1000 con un segno per ogni cento, e due salti di +300, da 0 a 300 e da 300 a un punto a 600.'

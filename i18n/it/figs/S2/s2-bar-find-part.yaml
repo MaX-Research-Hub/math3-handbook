@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/S2/s2-bar-find-part.py in Italian.
+'(a)~stickers': '(a)~adesivi'
+'(b)~marbles': '(b)~biglie'
+alt:
+  s2-bar-find-part: 'Due barre, ognuna con una graffa sopra. (a) Adesivi: il totale 500 sta sopra una barra divisa in una parte colorata 326 e una parte con un punto interrogativo. (b) Biglie: il totale 81 sta sopra una barra divisa in una parte colorata con un punto interrogativo e una parte 27.'

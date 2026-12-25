@@ -1,0 +1,9 @@
+# The labels and the alt text of figs/S2/s2-things-to-have.py in Italian.
+'blocks': 'blocchi'
+'sticks': 'bastoncini'
+'clock': 'orologio'
+'ruler': 'righello'
+'coins': 'monete'
+'squared paper': 'carta a quadretti'
+alt:
+  s2-things-to-have: 'Sei oggetti disposti in due file, ognuno con il proprio nome sotto. File superiore: blocchi, 1 piastra, 3 barre e 4 cubetti; bastoncini, 2 mazzi da dieci e 3 bastoncini sciolti; un orologio che segna le 3. File inferiore: un righello da 0 a 6; monete da 1, 2, 5 e 10; e carta a quadretti con 34 più 25 fa 59 scritto in colonna.'

@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/S2/s2-time-elapsed.py in Italian.
+'$20$ min': '$20$ min'
+'$15$ min': '$15$ min'
+alt:
+  s2-time-elapsed: 'Una linea del tempo dalle 3:30 a oltre le 4:15, con un segno ogni 5 minuti, e sotto di essa gli orari 3:30, 3:40, 4:00 e 4:15. Dei punti contrassegnano le 3:40 e le 4:15; un salto di 20 minuti va dalle 3:40 alle 4:00, poi un salto di 15 minuti dalle 4:00 alle 4:15.'

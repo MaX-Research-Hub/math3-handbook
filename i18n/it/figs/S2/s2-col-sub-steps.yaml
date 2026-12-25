@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/S2/s2-col-sub-steps.py in Italian.
+'(a)~ones': '(a)~unità'
+'(b)~tens': '(b)~decine'
+'(c)~hundreds': '(c)~centinaia'
+alt:
+  s2-col-sub-steps: '724 meno 358 in colonna, tre volte affiancate, con una colonna colorata ogni volta. (a) Unità colorate: il 2 viene cancellato e diventa 1 e il 4 diventa 14, e il risultato mostra 6. (b) Decine colorate: il 7 viene cancellato e diventa 6 e le decine ora mostrano 11, e il risultato mostra 66. (c) Centinaia colorate: il risultato completo è 366.'

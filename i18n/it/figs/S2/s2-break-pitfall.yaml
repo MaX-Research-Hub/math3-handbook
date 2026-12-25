@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/S2/s2-break-pitfall.py in Italian.
+'(a)~Ben''s answer': '(a)~la risposta di Ben'
+'(b)~add back': '(b)~il controllo'
+alt:
+  s2-break-pitfall: '(a) La risposta di Ben: 52 meno 17 in colonna, con 45 sotto la linea. (b) Verifica: 45 più 17 in colonna, con un piccolo riporto 1 sulle decine e 62 sotto la linea.'

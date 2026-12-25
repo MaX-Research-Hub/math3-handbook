@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/S2/s2-money-bar.py in Italian.
+'ball 46': 'palla 46'
+'book 38': 'libro 38'
+alt:
+  s2-money-bar: 'Una barra divisa in due parti: una parte colorata etichettata 46 a sinistra e una parte più corta etichettata 38 a destra. Una graffa sopra la barra intera ha un punto interrogativo.'

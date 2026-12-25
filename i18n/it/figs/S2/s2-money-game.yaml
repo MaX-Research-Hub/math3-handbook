@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/S2/s2-money-game.py in Italian.
+'price': 'prezzo'
+'paid': 'dati'
+'change: 27': 'resto: 27'
+alt:
+  s2-money-game: 'Tre gruppi da sinistra a destra: prezzo, un''etichetta con scritto 23; dati, una banconota da 50; resto: 27, una banconota da 20 e le monete da 5 e da 2.'

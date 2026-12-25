@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/S2/s2-carry-ten-steps.py in Italian.
+'(a)~6 tens, 13 ones': '(a)~6 decine, 13 unità'
+'(b)~7 tens, 3 ones': '(b)~7 decine, 3 unità'
+alt:
+  s2-carry-ten-steps: '(a) 6 decine, 13 unità: 6 barre e 13 cubetti piccoli, con una linea tratteggiata intorno a 10 dei cubetti piccoli. (b) 7 decine, 3 unità: 7 barre, l''ultima bianca, e 3 cubetti piccoli.'

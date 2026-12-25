@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/S2/s2-est-game.py in Italian.
+'Lan: 80': 'Lan: 80'
+'Ben: 90': 'Ben: 90'
+'(b)~the estimates and the answer': '(b)~le stime e la risposta'
+alt:
+  s2-est-game: '(a) Quattro carte formano 46 + 38: le carte 4 e 6, un segno più, poi le carte 3 e 8. (b) Una linea dei numeri da 70 a 100 con un trattino per ogni unità: punti per Lan: 80 e Ben: 90 sopra la linea, e un punto scuro a 84 con 84 sotto.'

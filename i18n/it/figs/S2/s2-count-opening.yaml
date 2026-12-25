@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/S2/s2-count-opening.py in Italian.
+'(a)~735 caps': '(a)~735 tappi'
+'(b)~how far to 1000?': '(b)~quanto manca a 1000?'
+alt:
+  s2-count-opening: '(a) 735 tappi: 7 sacchetti contrassegnati 100, 3 bicchieri contrassegnate 10 e 5 tappi sciolti. (b) Quanto manca a 1000: una linea dei numeri da 0 a 1000 con un segno per ogni centinaio, un punto a 735 e una bandierina a 1000.'

@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/S2/s2-graph-uneven.py in Italian.
+'apple': 'mela'
+'banana': 'banana'
+alt:
+  s2-graph-uneven: 'Due file di frutti senza griglia. La fila delle mele ha 5 mele distanziate su tutta la larghezza. La fila delle banane sotto ha 6 banane ravvicinate e finisce ben prima della fila delle mele.'

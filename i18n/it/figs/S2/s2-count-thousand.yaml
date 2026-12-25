@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/S2/s2-count-thousand.py in Italian.
+'(a)~ten flats': '(a)~dieci piastre'
+'(b)~a thousand': '(b)~mille'
+alt:
+  s2-count-thousand: '(a) Dieci piastre disegnate in 3D, impilate una sull''altra. (b) Un grande cubo di mille, largo e profondo quanto una piastra e alto quanto la pila di dieci.'

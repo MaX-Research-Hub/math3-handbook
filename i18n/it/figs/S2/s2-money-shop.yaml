@@ -1,0 +1,7 @@
+# The labels and the alt text of figs/S2/s2-money-shop.py in Italian.
+'ball': 'palla'
+'book': 'libro'
+'kite': 'aquilone'
+'cap': 'berretto'
+alt:
+  s2-money-shop: 'Quattro cartellini con i prezzi in fila, con un nome sotto ognuno: palla 46, libro 38, aquilone 75 e berretto 29.'

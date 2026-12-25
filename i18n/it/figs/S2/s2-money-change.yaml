@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/S2/s2-money-change.py in Italian.
+'price 36': 'prezzo 36'
+'paid 50': 'dati 50'
+alt:
+  s2-money-change: 'Una linea dei numeri da 30 a oltre 50, con un trattino per ogni unità e i numeri 30, 40 e 50. Un punto a 36 è etichettato «prezzo 36» e un punto a 50 è etichettato «dati 50»; un salto di 4 va da 36 a 40, poi un salto di 10 da 40 a 50.'

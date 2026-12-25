@@ -1,0 +1,8 @@
+# The labels and the alt text of figs/S2/s2-mile-graph.py in Italian.
+'Monday': 'lunedì'
+'Tuesday': 'martedì'
+'Wednesday': 'mercoledì'
+'Apples we picked': 'Le mele raccolte'
+'= 2 apples': '= 2 mele'
+alt:
+  s2-mile-graph: 'Un grafico a immagini intitolato Le mele raccolte, con una fila di mele per ogni giorno: lunedì 3 mele, martedì 4 mele e mezza mela, mercoledì 2 mele. Sotto il grafico, una legenda mostra una mela = 2 mele.'

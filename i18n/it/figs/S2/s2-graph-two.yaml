@@ -1,0 +1,9 @@
+# The labels and the alt text of figs/S2/s2-graph-two.py in Italian.
+'walk': 'a piedi'
+'bus': 'autobus'
+'car': 'macchina'
+'bike': 'bicicletta'
+'How we come to school': 'Come veniamo a scuola'
+'= 2 children': '= 2 bambini'
+alt:
+  s2-graph-two: 'Un grafico a immagini intitolato Come veniamo a scuola, con una fila di facce sorridenti per ogni mezzo: a piedi 4 facce, autobus 6 facce, macchina 3 facce bicicletta 2 facce e mezza faccia. Sotto il grafico, una legenda mostra che una faccia vale 2 bambini.'

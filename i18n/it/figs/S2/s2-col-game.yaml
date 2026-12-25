@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/S2/s2-col-game.py in Italian.
+'(a)~Lan''s cards': '(a)~le carte di Lan'
+'(b)~Lan''s sum': '(b)~la somma di Lan'
+alt:
+  s2-col-game: '(a) Le carte di Lan: sei carte con cifre disposte su due righe, 2, 3, 4 e 5, 6, 8. (b) La somma di Lan: 538 più 462 in colonna, con piccoli riporti 1 sopra le decine, le centinaia e le migliaia, e 1000 sotto la linea.'

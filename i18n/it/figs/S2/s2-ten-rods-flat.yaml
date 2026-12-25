@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/S2/s2-ten-rods-flat.py in Italian.
+'(a)~ten tens': '(a)~dieci decine'
+'(b)~a hundred': '(b)~un centinaio'
+alt:
+  s2-ten-rods-flat: '(a) Dieci decine: 10 barre in piedi, affiancate, con spazi tra loro. (b) Un centinaio: le stesse 10 barre spinte insieme, che formano una piastra.'

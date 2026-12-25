@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/S2/s2-len-cubes.py in Italian.
+'(a)~9 cubes: 9 cm': '(a)~9 cubetti: 9 cm'
+'10 cm': '10 cm'
+'(b)~a rod: 10 cm': '(b)~una barra: 10 cm'
+alt:
+  s2-len-cubes: '(a) Una matita è appoggiata sopra una fila di 9 cubetti piccoli ed è lunga esattamente quanto la fila; l''etichetta dice 9 cubetti: 9 cm. (b) Una barra di 10 cubetti distesa, con una graffa sotto che dice 10 cm.'

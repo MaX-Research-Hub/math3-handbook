@@ -1,0 +1,8 @@
+# The labels and the alt text of figs/S2/s2-break-written.py in Italian.
+'hundreds': 'centinaia'
+'tens': 'decine'
+'ones': 'unità'
+'(a)~after the break': '(a)~dopo il cambio'
+'(b)~in columns': '(b)~in colonna'
+alt:
+  s2-break-written: '(a) Una tabella del valore posizionale con le colonne centinaia, decine e unità: le centinaia sono vuote, le decine contengono 4 barre e le unità contengono 12 cubetti piccoli, 10 dei quali bianchi; sotto ci sono le cifre 4 e 12. (b) 52 meno 17 in colonna, con il 5 cancellato e diventato 4, il 2 cancellato e diventato 12, e 35 sotto la linea.'

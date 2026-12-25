@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/S2/s2-head-two-ways.py in Italian.
+'(a) Lan': '(a) Lan'
+'(b) Kim': '(b) Kim'
+alt:
+  s2-head-two-ways: 'Due linee dei numeri vuote da 58 a 94, una sopra l''altra. (a) Lan: un grande salto +30 da 58 a 88, poi +2 a 90, poi +4 a 94. (b) Kim: un salto +2 da 58 a 60, poi un grande salto +30 a 90, poi +4 a 94.'

@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/S2/s2-col-line-up.py in Italian.
+'(a)~wrong': '(a)~sbagliato'
+'(b)~right': '(b)~giusto'
+alt:
+  s2-col-line-up: '(a) Sbagliato: 307 con 46 scritto sotto il suo 3 e il suo 0, e 767 sotto la linea. (b) Corretto: 307 con 46 scritto sotto il suo 0 e il suo 7, un piccolo 1 di riporto sulle decine, e 353 sotto la linea.'

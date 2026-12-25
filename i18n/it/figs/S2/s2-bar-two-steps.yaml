@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/S2/s2-bar-two-steps.py in Italian.
+'morning': 'mattina'
+'afternoon': 'pomeriggio'
+'left': 'restano'
+alt:
+  s2-bar-two-steps: 'Una barra con 400 sopra una graffa in alto, divisa in tre parti: 125 con mattina sotto, 168 con pomeriggio sotto e un punto interrogativo con «restano» sotto.'

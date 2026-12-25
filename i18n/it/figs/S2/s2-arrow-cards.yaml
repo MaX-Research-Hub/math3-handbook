@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/S2/s2-arrow-cards.py in Italian.
+'(a)~three cards': '(a)~tre carte'
+'(b)~on top of each other': '(b)~una sull''altra'
+alt:
+  s2-arrow-cards: '(a) Tre carte in fila, che mostrano 200, 40 e 6. (b) Le stesse tre carte sovrapposte con i bordi destri allineati, così le cifre visibili formano 2, 4, 6.'

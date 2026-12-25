@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/S2/s2-chart-246.py in Italian.
+'hundreds': 'centinaia'
+'tens': 'decine'
+'ones': 'unità'
+alt:
+  s2-chart-246: 'Una tabella del valore posizionale con tre colonne: centinaia, decine e unità. Le centinaia contengono 2 piastre, le decine contengono 4 barre e le unità contengono 6 cubetti piccoli, con le cifre 2, 4 e 6 sotto le colonne.'

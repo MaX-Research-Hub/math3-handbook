@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/S2/s2-other-ways-246.py in Italian.
+'(a)~2 hundreds, 4 tens, 6 ones': '(a)~2 centinaia, 4 decine, 6 unità'
+'(b)~1 hundred, 14 tens, 6 ones': '(b)~1 centinaio, 14 decine, 6 unità'
+'(c)~24 tens, 6 ones': '(c)~24 decine, 6 unità'
+alt:
+  s2-other-ways-246: 'Tre file di blocchi. (a) 2 centinaia, 4 decine, 6 unità: 2 piastre, 4 barre e 6 cubetti piccoli. (b) 1 centinaio, 14 decine, 6 unità: 1 piastra, 14 barre, delle quali le ultime 10 sono bianche, e 6 cubetti piccoli. (c) 24 decine, 6 unità: 24 barre e 6 cubetti piccoli.'

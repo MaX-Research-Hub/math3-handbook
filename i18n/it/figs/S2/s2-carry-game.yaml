@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/S2/s2-carry-game.py in Italian.
+'(a)~38, then 5 and 4': '(a)~38, poi 5 e 4'
+'(b)~3 tens, 17 ones': '(b)~3 decine, 17 unità'
+'(c)~carry: 47': '(c)~riporto: 47'
+alt:
+  s2-carry-game: 'Tre gruppi di blocchi. (a) 3 barre e 8 cubetti piccoli, e due dadi che mostrano 5 e 4. (b) 3 barre e 17 cubetti piccoli, 9 dei quali bianchi. (c) 4 barre, l''ultima delle quali bianca, e 7 cubetti piccoli; l''etichetta dice riporto: 47.'

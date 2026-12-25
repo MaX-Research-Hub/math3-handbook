@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/S2/s2-len-game.py in Italian.
+'14 cm': '14 cm'
+'Lan: 12': 'Lan: 12'
+'Ben: 16': 'Ben: 16'
+alt:
+  s2-len-game: 'Una linea da 0 a 20 con un trattino per ogni centimetro e i numeri 0, 5, 10, 15 e 20. Punti colorati sopra indicano Lan: 12 e Ben: 16, e un punto scuro a 14 ha 14 cm sotto.'

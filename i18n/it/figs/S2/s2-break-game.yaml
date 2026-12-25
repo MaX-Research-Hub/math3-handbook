@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/S2/s2-break-game.py in Italian.
+'(a)~43, and the die shows 5': '(a)~43, e il dado mostra 5'
+'(b)~break a ten, take 5': '(b)~scomponi una decina, togli 5'
+alt:
+  s2-break-game: '(a) 4 barre e 3 cubetti piccoli, e un dado con 5 punti; l''etichetta dice 43, e il dado mostra 5. (b) 3 barre e 13 cubetti piccoli, 10 dei quali bianchi, con 5 cubetti piccoli cancellati; l''etichetta dice scomponi una decina, togli 5.'

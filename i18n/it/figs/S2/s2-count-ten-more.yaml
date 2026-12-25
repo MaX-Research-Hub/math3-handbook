@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/S2/s2-count-ten-more.py in Italian.
+'(b)~ten more: 256': '(b)~dieci in più: 256'
+'(c)~a hundred more: 346': '(c)~cento in più: 346'
+alt:
+  s2-count-ten-more: 'Tre gruppi di blocchi affiancati. (a) 246: 2 piastre, 4 barre e 6 cubetti piccoli. (b) Dieci in più, 256: una barra in più, bianca. (c) Cento in più, 346: una piastra in più, bianca, con le 4 barre e i 6 cubetti piccoli.'

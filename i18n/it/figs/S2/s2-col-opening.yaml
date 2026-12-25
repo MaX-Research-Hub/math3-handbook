@@ -1,0 +1,9 @@
+# The labels and the alt text of figs/S2/s2-col-opening.py in Italian.
+'Lan': 'Lan'
+'Ben': 'Ben'
+'Tickets sold': 'Biglietti venduti'
+'Saturday': 'sabato'
+'Sunday': 'domenica'
+'In all': 'In tutto'
+alt:
+  s2-col-opening: 'Lan e Ben sono in piedi a sinistra, accanto a una lavagna intitolata Biglietti venduti. Sulla lavagna sono scritti sabato 468 e domenica 357 e, sotto una linea, In tutto con un punto interrogativo.'

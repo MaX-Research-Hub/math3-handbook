@@ -1,0 +1,3 @@
+# The labels and the alt text of figs/S2/s2-est-practice.py in Italian.
+alt:
+  s2-est-practice: 'Una linea dei numeri da 0 a 1000, con un numero per ogni centinaio e un trattino breve per ogni cinquanta. Quattro punti con le lettere: A poco dopo 100, B poco prima di 500, C sul trattino a metà tra 600 e 700, e D poco dopo 900.'

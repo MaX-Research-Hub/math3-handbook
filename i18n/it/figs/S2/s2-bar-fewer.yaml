@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/S2/s2-bar-fewer.py in Italian.
+'Ben': 'Ben'
+'Kim': 'Kim'
+alt:
+  s2-bar-fewer: 'Due barre che iniziano nello stesso punto a sinistra. La barra di Ben, in alto, è più lunga e contiene un punto interrogativo. La barra di Kim, sotto, mostra 60 e dopo di essa una casella tratteggiata con una graffa sotto mostra 25.'

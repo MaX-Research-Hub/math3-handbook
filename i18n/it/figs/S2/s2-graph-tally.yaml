@@ -1,0 +1,10 @@
+# The labels and the alt text of figs/S2/s2-graph-tally.py in Italian.
+'Fruit': 'Frutto'
+'Tally': 'Tratti'
+'Number': 'Numero'
+'apple': 'mela'
+'banana': 'banana'
+'orange': 'arancia'
+'grapes': 'uva'
+alt:
+  s2-graph-tally: 'Una tabella con tre colonne: Frutto, Tratti e Numero. Mele: un gruppo di 4 tratti attraversati da un quinto, poi 2 tratti, numero 7. Banane: un gruppo di 5, numero 5. Arance: 3 tratti, numero 3. Uva: un gruppo di 5 e 1 tratto, numero 6.'

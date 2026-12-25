@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/S2/s2-len-add.py in Italian.
+'? cm': '? cm'
+'245 cm': '245 cm'
+'130 cm': '130 cm'
+alt:
+  s2-len-add: 'Una barra divisa in due parti: una parte colorata di 245 cm a sinistra e una parte più corta di 130 cm a destra. Una graffa sotto la barra intera indica ? cm.'

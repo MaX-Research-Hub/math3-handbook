@@ -1,0 +1,8 @@
+# The labels and the alt text of figs/S2/s2-carry-written.py in Italian.
+'hundreds': 'centinaia'
+'tens': 'decine'
+'ones': 'unità'
+'(a)~after the carry': '(a)~dopo il riporto'
+'(b)~in columns': '(b)~in colonna'
+alt:
+  s2-carry-written: '(a) Una tabella del valore posizionale con le colonne centinaia, decine e unità: le centinaia sono vuote, le decine contengono 7 barre, l''ultima delle quali bianca, e le unità contengono 3 cubetti piccoli; sotto ci sono le cifre 7 e 3. (b) 47 più 26 in colonna, con un piccolo riporto 1 sopra le decine e 73 sotto la linea.'

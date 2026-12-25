@@ -1,0 +1,3 @@
+# The labels and the alt text of figs/S2/s2-count-tens-line.py in Italian.
+alt:
+  s2-count-tens-line: 'Una linea dei numeri con punti a 365, 375, 385, 395, 405, 415 e 425, e sei salti di +10 da un punto al successivo. Un segno lungo per 400 sta tra 395 e 405, e il salto da 395 a 405 lo scavalca.'

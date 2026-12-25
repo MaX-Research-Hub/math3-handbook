@@ -1,0 +1,14 @@
+# The labels and the alt text of figs/S2/s2-time-week.py in Italian.
+'Mon': 'lun'
+'Tue': 'mar'
+'Wed': 'mer'
+'Thu': 'gio'
+'Fri': 'ven'
+'Sat': 'sab'
+'Sun': 'dom'
+'$7$ days': '$7$ giorni'
+'$3$ days': '$3$ giorni'
+'today': 'oggi'
+'birthday': 'compleanno'
+alt:
+  s2-time-week: 'Una striscia di 14 caselle per due settimane, da lunedì a domenica due volte. Il primo martedì è colorato e contrassegnato come oggi; un salto di 7 giorni porta da lì al martedì successivo, e un salto di 3 giorni prosegue fino al venerdì, contrassegnato come compleanno.'

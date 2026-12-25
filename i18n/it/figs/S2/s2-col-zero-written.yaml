@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/S2/s2-col-zero-written.py in Italian.
+'(a)~right': '(a)~giusto'
+'(b)~Kim': '(b)~Kim'
+alt:
+  s2-col-zero-written: 'Due copie di 403 meno 168 in colonna. (a) A destra: il 4 è cancellato e diventa 3, lo 0 diventa 9 e il 3 diventa 13, e 235 sta sotto la linea. (b) Kim: il 4 è cancellato e diventa 3, lo 0 diventa 10 e il 3 diventa 13, e 245 sta sotto la linea.'

@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/S2/s2-money-opening.py in Italian.
+'Ben''s coins': 'le monete di Ben'
+'the toy car': 'l''automobilina'
+alt:
+  s2-money-opening: 'A sinistra, le monete di Ben in fila: 10, 10, 5, 5, 2, 2 e 1. A destra, l''automobilina con un cartellino del prezzo di 35.'

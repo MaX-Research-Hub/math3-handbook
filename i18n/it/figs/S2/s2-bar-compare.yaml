@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/S2/s2-bar-compare.py in Italian.
+'Lan': 'Lan'
+'Ben': 'Ben'
+alt:
+  s2-bar-compare: 'Due barre che iniziano nello stesso punto a sinistra. La barra di Lan, in alto, è più lunga e indica 132. La barra di Ben, sotto, indica 87 e dopo di essa una casella tratteggiata arriva fino alla fine della barra di Lan, con una graffa sotto e un punto interrogativo.'

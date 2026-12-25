@@ -1,0 +1,8 @@
+# The labels and the alt text of figs/S2/s2-graph-picture.py in Italian.
+'apple': 'mela'
+'banana': 'banana'
+'orange': 'arancia'
+'grapes': 'uva'
+'Our favourite fruit': 'Il nostro frutto preferito'
+alt:
+  s2-graph-picture: 'Un grafico a immagini intitolato Il nostro frutto preferito, con una riga per ogni frutto e le immagini allineate in colonne: mela 7 immagini, banana 5, arancia 3 e uva 6.'

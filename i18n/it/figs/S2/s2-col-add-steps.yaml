@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/S2/s2-col-add-steps.py in Italian.
+'(a)~ones': '(a)~unità'
+'(b)~tens': '(b)~decine'
+'(c)~hundreds': '(c)~centinaia'
+alt:
+  s2-col-add-steps: '468 più 357 in colonna, tre volte affiancate, con una colonna colorata ogni volta. (a) Unità colorate: un riporto di 1 sulle decine e solo 5 nel risultato. (b) Decine colorate: riporti di 1 sulle decine e sulle centinaia, e 25 nel risultato. (c) Centinaia colorate: il risultato completo 825.'

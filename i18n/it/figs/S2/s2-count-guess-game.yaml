@@ -1,0 +1,10 @@
+# The labels and the alt text of figs/S2/s2-count-guess-game.py in Italian.
+'1. less': '1. meno'
+'2. more': '2. più'
+'3. less': '3. meno'
+'4. more': '4. più'
+'5. less': '5. meno'
+'6. more': '6. più'
+'7. yes': '7. sì'
+alt:
+  s2-count-guess-game: 'Sette linee dei numeri da 0 a 1000, una sotto l''altra, ognuna con un segno ogni cento. Ogni linea ha un punto sul numero detto e una parte colorata che diventa sempre più corta di linea in linea: 1. meno a 500, 2. più a 250, 3. meno a 380, 4. più a 320, 5. meno a 350, 6. più a 335, e 7. sì a 340.'

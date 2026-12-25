@@ -1,0 +1,9 @@
+# The labels and the alt text of figs/S2/s2-graph-books.py in Italian.
+'Monday': 'lunedì'
+'Tuesday': 'martedì'
+'Wednesday': 'mercoledì'
+'Thursday': 'giovedì'
+'Friday': 'venerdì'
+'Books we read this week': 'I libri letti questa settimana'
+alt:
+  s2-graph-books: 'Un grafico a immagini intitolato I libri letti questa settimana, con una riga per ogni giorno e una piccola immagine di un libro per ogni libro: lunedì 4 libri, martedì 6, mercoledì 3, giovedì 7 e venerdì 5.'

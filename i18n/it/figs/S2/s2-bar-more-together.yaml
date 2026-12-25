@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/S2/s2-bar-more-together.py in Italian.
+'Lan': 'Lan'
+'Ben': 'Ben'
+alt:
+  s2-bar-more-together: 'La barra di Lan indica 36. Sotto, la barra di Ben ha una parte lunga esattamente uguale, cioè 36, e poi una parte di 18. Una graffa a destra racchiude entrambe le barre e ha un punto interrogativo.'

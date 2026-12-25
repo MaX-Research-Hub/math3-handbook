@@ -1,0 +1,7 @@
+# The labels and the alt text of figs/S2/s2-len-metre.py in Italian.
+'0 cm': '0 cm'
+'50 cm': '50 cm'
+'100 cm': '100 cm'
+'Lan': 'Lan'
+alt:
+  s2-len-metre: 'Un metro a nastro è in piedi accanto a Lan, con «1 m» scritto sotto. Il metro ha 10 parti in due tonalità alternate e reca le indicazioni 0 cm, 50 cm e 100 cm sul lato sinistro; la testa di Lan arriva poco sopra la cima del metro.'

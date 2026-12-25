@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/S2/s2-head-470-50.py in Italian.
+'(a)~4 hundreds and 12 tens': '(a)~4 centinaia e 12 decine'
+'(b)~5 hundreds and 2 tens': '(b)~5 centinaia e 2 decine'
+alt:
+  s2-head-470-50: '(a) 4 centinaia e 12 decine: 4 piastre e 12 barre, le ultime 5 barre bianche. (b) 5 centinaia e 2 decine: 5 piastre, l''ultima bianca, e 2 barre.'

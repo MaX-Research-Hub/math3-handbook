@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/S2/s2-carry-hundred-steps.py in Italian.
+'(a)~3 hundreds, 12 tens, 6 ones': '(a)~3 centinaia, 12 decine, 6 unità'
+'(b)~4 hundreds, 2 tens, 6 ones': '(b)~4 centinaia, 2 decine, 6 unità'
+alt:
+  s2-carry-hundred-steps: '(a) 3 piastre, 12 barre e 6 cubetti piccoli, con una linea tratteggiata intorno a 10 delle barre. (b) 4 piastre, l''ultima bianca, 2 barre e 6 cubetti piccoli.'

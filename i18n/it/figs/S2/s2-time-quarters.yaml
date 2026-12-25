@@ -1,0 +1,7 @@
+# The labels and the alt text of figs/S2/s2-time-quarters.py in Italian.
+'(a)~3 o''clock': '(a)~le 3 in punto'
+'(b)~quarter past 3': '(b)~le 3 e un quarto'
+'(c)~half past 3': '(c)~le 3 e mezza'
+'(d)~quarter to 4': '(d)~le 4 meno un quarto'
+alt:
+  s2-time-quarters: 'Quattro quadranti di orologio in fila. (a) Le 3 in punto: la lancetta lunga sul 12, la lancetta corta sul 3. (b) Le 3 e un quarto: la lancetta lunga sul 3, la lancetta corta appena oltre il 3. (c) Le 3 e mezza: la lancetta lunga sul 6, la lancetta corta a metà tra il 3 e il 4. (d) Le 4 meno un quarto: la lancetta lunga sul 9, la lancetta corta vicino al 4.'

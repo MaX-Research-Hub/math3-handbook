@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/S2/s2-break-hundred-steps.py in Italian.
+'(b)~break a hundred, then take away 172': '(b)~scomponi un centinaio, poi togli 172'
+alt:
+  s2-break-hundred-steps: '(a) 325 come 3 piastre, 2 barre e 5 cubetti. (b) 2 piastre, 12 barre, 10 delle quali bianche, e 5 cubetti; 1 piastra, 7 barre e 2 cubetti sono cancellati, e l''etichetta dice scomponi un centinaio, poi togli 172.'

@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/S2/s2-money-ways.py in Italian.
+'3 pieces': '3 pezzi'
+'2 pieces': '2 pezzi'
+'5 pieces': '5 pezzi'
+alt:
+  s2-money-ways: 'Tre file di denaro, ognuna con il conteggio a destra. (a) Le monete 10, 10 e 5: 3 pezzi. (b) Una banconota da 20 e una moneta da 5: 2 pezzi, a colori. (c) Cinque monete da 5: 5 pezzi.'

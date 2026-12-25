@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/S2/s2-ready-pictures.py in Italian.
+'(a)~sticks': '(a)~bastoncini'
+'(b)~a clock': '(b)~un orologio'
+'(c)~a pencil and clips': '(c)~una matita e graffette'
+alt:
+  s2-ready-pictures: 'Tre immagini affiancate. (a) Bastoncini: 3 mazzi da dieci e 6 bastoncini sciolti. (b) Un orologio: la lancetta lunga indica il 6 e la lancetta corta è a metà tra il 4 e il 5. (c) Una matita e graffette: una matita appoggiata sopra una fila di 5 graffette messe una dopo l''altra, lunga quanto la fila.'

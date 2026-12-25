@@ -1,0 +1,9 @@
+# The labels and the alt text of figs/S2/s2-bar-opening.py in Italian.
+'Lan': 'Lan'
+'52 cards': '52 carte'
+'Ben': 'Ben'
+'? cards': '? carte'
+'(a)~the story': '(a)~la storia'
+'(b)~the bar model': '(b)~lo schema a barre'
+alt:
+  s2-bar-opening: '(a) La storia: Lan, con due chignon, e Ben, con un berretto, stanno fianco a fianco; sotto Lan è scritto 52 carte e sotto Ben ? carte. (b) Lo schema a barre: la barra di Lan mostra 52 ed è più lunga; la barra di Ben sotto ha un punto interrogativo, e una casella tratteggiata dopo di essa, con una graffa sotto, mostra 17.'

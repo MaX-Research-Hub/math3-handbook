@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/S2/s2-col-which-way.py in Italian.
+'(a)~count up': '(a)~conta in avanti'
+'(b)~a nearby hundred': '(b)~il centinaio vicino'
+'(c)~columns': '(c)~in colonna'
+alt:
+  s2-col-which-way: 'Tre pannelli. (a) Contare in avanti: una linea breve con un salto +2 da 298 a 300. (b) Il centinaio vicino: una linea con i segni 46, 145 e 146, un grande salto +100 sopra di essa da 46 a 146 e un piccolo salto −1 sotto di essa per tornare a 145. (c) In colonna: 527 più 386 con i riporti 1 sopra le centinaia e le decine, e 913 sotto la linea.'

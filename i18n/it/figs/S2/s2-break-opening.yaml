@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/S2/s2-break-opening.py in Italian.
+'(a)~52 sticks': '(a)~52 bastoncini'
+'(b)~one bundle opened': '(b)~un mazzo aperto'
+alt:
+  s2-break-opening: '(a) 52 bastoncini: 5 mazzi da dieci, ognuno legato da un elastico, e 2 bastoncini sciolti. (b) Un mazzo aperto: 4 mazzi e 12 bastoncini sciolti, di cui 10 sono bianchi.'

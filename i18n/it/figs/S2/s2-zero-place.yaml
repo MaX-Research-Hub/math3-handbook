@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/S2/s2-zero-place.py in Italian.
+'hundreds': 'centinaia'
+'tens': 'decine'
+'ones': 'unità'
+alt:
+  s2-zero-place: 'Tre tabelle del valore posizionale con le colonne centinaia, decine e unità. (a) 305: 3 piastre, una colonna delle decine vuota e 5 cubetti piccoli, con 3, 0 e 5 sotto le colonne. (b) 350: 3 piastre, 5 barre e una colonna delle unità vuota, con 3, 5 e 0 sotto di essa. (c) 35: una colonna delle centinaia vuota, 3 barre e 5 cubetti piccoli, con solo 3 e 5 sotto di essa.'

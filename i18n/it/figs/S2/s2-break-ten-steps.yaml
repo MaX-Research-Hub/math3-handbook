@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/S2/s2-break-ten-steps.py in Italian.
+'(b)~4 tens, 12 ones': '(b)~4 decine, 12 unità'
+'(c)~take away 17': '(c)~togli 17'
+alt:
+  s2-break-ten-steps: 'Tre gruppi di blocchi affiancati. (a) 52: 5 barre e 2 cubetti piccoli. (b) 4 decine, 12 unità: 4 barre e 12 cubetti piccoli, 10 dei quali bianchi. (c) Togli 17: gli stessi blocchi con 1 barra e 7 cubetti piccoli cancellati.'

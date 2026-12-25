@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/S2/s2-money-set.py in Italian.
+'(a)~coins': '(a)~monete'
+'(b)~notes': '(b)~banconote'
+alt:
+  s2-money-set: '(a) Monete: quattro monete tonde, 1, 2, 5 e 10, ognuna un po'' più grande della precedente. (b) Banconote: tre banconote, 20, 50 e 100.'

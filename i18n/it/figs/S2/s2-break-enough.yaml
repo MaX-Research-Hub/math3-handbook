@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/S2/s2-break-enough.py in Italian.
+'(a)~take away 2 tens and 3 ones': '(a)~togli 2 decine e 3 unità'
+'(b)~in columns': '(b)~in colonna'
+alt:
+  s2-break-enough: '(a) Blocchi in base dieci: 5 barre e 8 cubetti piccoli, con le ultime 2 barre e 3 dei cubetti piccoli cancellati; l''etichetta dice togli 2 decine e 3 unità. (b) La sottrazione in colonna: 58 meno 23, con il risultato 35 sotto la linea.'

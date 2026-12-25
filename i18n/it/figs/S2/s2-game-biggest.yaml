@@ -1,0 +1,8 @@
+# The labels and the alt text of figs/S2/s2-game-biggest.py in Italian.
+'(a)~roll three dice': '(a)~tira tre dadi'
+'hundreds': 'centinaia'
+'tens': 'decine'
+'ones': 'unità'
+'(b)~make the biggest number': '(b)~forma il numero più grande'
+alt:
+  s2-game-biggest: '(a) Tira tre dadi: i dadi mostrano 2, 5 e 4. (b) Forma il numero più grande: tre caselle intitolate centinaia, decine e unità contengono le cifre 5, 4 e 2.'

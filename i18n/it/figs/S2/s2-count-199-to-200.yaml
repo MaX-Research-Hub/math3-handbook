@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/S2/s2-count-199-to-200.py in Italian.
+'(a)~199 and one more': '(a)~199 e uno in più'
+'(b)~ten ones make a ten': '(b)~dieci unità fanno una decina'
+'(c)~ten tens make a hundred': '(c)~dieci decine fanno un centinaio'
+alt:
+  s2-count-199-to-200: 'Tre gruppi di blocchi affiancati. (a) 199 e uno in più: 1 piastra, 9 barre e 10 cubetti piccoli, l''ultimo cubetto bianco. (b) Dieci unità fanno una decina: 1 piastra e 10 barre, l''ultima barra bianca. (c) Dieci decine fanno un centinaio: 2 piastre, la seconda bianca.'

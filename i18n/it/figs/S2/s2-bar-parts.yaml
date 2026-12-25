@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/S2/s2-bar-parts.py in Italian.
+'Year 1': 'classe 1'
+'Year 2': 'classe 2'
+alt:
+  s2-bar-parts: 'Una barra divisa in due parti: una parte colorata 236 a sinistra con classe 1 sotto, e una parte più lunga 358 a destra con classe 2 sotto. Una graffa sopra la barra intera ha un punto interrogativo.'

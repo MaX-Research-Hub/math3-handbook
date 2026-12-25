@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/S2/s2-hundreds-opening.py in Italian.
+'(a)~a heap of sticks': '(a)~un mucchio di bastoncini'
+'(b)~in bundles': '(b)~in mazzi'
+alt:
+  s2-hundreds-opening: '(a) Un mucchio di bastoncini: un groviglio di molti bastoncini gettati in tutte le direzioni. (b) In mazzi: 2 mazzi grandi di cento, ognuno legato con due elastici, 4 mazzi da dieci e 6 bastoncini sciolti.'

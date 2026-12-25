@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/S2/s2-col-zero-blocks.py in Italian.
+'(b)~break a hundred: 3 hundreds, 10 tens, 3 ones': '(b)~scomponi un centinaio: 3 centinaia, 10 decine, 3 unità'
+'(c)~break a ten: 3 hundreds, 9 tens, 13 ones': '(c)~scomponi una decina: 3 centinaia, 9 decine, 13 unità'
+alt:
+  s2-col-zero-blocks: 'Tre file di blocchi. (a) 403: 4 piastre e 3 cubetti piccoli, nessuna barra. (b) scomponi un centinaio: 3 piastre, 10 barre bianche e 3 cubetti piccoli. (c) scomponi una decina: 3 piastre, 9 barre e 13 cubetti piccoli, 10 dei quali bianchi.'

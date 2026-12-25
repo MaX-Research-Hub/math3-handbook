@@ -1,0 +1,7 @@
+1 hour: 1 ora
+2 hours: 2 ore
+3 hours: 3 ore
+4 hours: 4 ore
+5 hours: 5 ore
+alt:
+  s10-pwr-opening: 'Cinque gruppi di punti, per 1, 2, 3, 4 e 5 ore. I gruppi hanno 2, 4, 8, 16 e 32 punti, disposti in griglie rispettivamente di 1 per 2, 2 per 2, 2 per 4, 4 per 4 e 4 per 8. Sotto: 2, 2 al quadrato fa 4, 2 al cubo fa 8, 2 alla quarta fa 16, 2 alla quinta fa 32.'

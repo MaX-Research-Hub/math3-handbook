@@ -1,0 +1,3 @@
+hours: ore
+alt:
+  s10-quad-temperature: 'Un grafico con il tempo in ore sull''asse orizzontale, da 0 a 21 con passi di 3, e la temperatura in gradi sull''asse verticale, da -7 a 5. Otto punti uniti da segmenti: (0, -4), (3, -6), (6, -5), (9, -1), (12, 3), (15, 4), (18, 1) e (21, -2). La linea attraversa l''asse del tempo tra le 9 e le 12 ore e di nuovo tra le 18 e le 21 ore.'

@@ -1,0 +1,5 @@
+(a)~one counter each: (a)~i due gettoni
+(b)~a zero pair: (b)~una coppia che si annulla
+(c)~three zero pairs: (c)~tre coppie che si annullano
+alt:
+  s10-iad-zero-pair: Gettoni. Un gettone pieno con un più vale 1 e un cerchio vuoto con un meno vale -1. Un gettone positivo e uno negativo in un anello tratteggiato formano una coppia che si annulla. Anche tre coppie così, insieme, valgono 0.

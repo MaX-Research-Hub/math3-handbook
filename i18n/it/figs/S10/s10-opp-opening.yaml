@@ -1,0 +1,7 @@
+$\text{bus stop}$: $\text{fermata}$
+$\text{Leo}$: $\text{Leo}$
+$\text{Mai}$: $\text{Mai}$
+east: est
+west: ovest
+alt:
+  s10-opp-opening: Una strada rappresentata come retta dei numeri in chilometri da -4 a 4, con la fermata dell'autobus in 0, Leo in -3 e Mai in 3. Le graffe sotto la retta mostrano che ciascuno dista 3 km dalla fermata.

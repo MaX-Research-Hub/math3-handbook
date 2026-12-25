@@ -1,0 +1,2 @@
+alt:
+  s10-imu-grid: Una tavola pitagorica per i numeri da -3 a 3. Le caselle con un prodotto negativo sono colorate; si trovano negli angoli in alto a sinistra e in basso a destra, dove i segni dei due fattori sono diversi. Le caselle con un prodotto positivo sono negli altri due angoli. La riga e la colonna centrali sono tutte 0.

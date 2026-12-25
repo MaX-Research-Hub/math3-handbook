@@ -1,0 +1,8 @@
+east: est
+north: nord
+town hall: municipio
+$\text{school}\ (3, 2)$: $\text{scuola}\ (3, 2)$
+$\text{park}\ (-3, 2)$: $\text{parco}\ (-3, 2)$
+$\text{pond}\ (-2, -3)$: $\text{stagno}\ (-2, -3)$
+alt:
+  s10-quad-opening: 'Una mappa con una griglia. Due strade si incrociano nel municipio al centro; l''est è a destra e il nord è in alto. La scuola si trova 3 segnali a est e 2 segnali a nord, il parco 3 segnali a ovest e 2 segnali a nord, lo stagno 2 segnali a ovest e 3 segnali a sud. Le frecce indicano il percorso per arrivare alla scuola: 3 a est, poi 2 a nord.'

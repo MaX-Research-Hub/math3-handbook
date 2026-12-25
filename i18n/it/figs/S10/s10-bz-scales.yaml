@@ -1,0 +1,9 @@
+ground: suolo
+(a)~floors of a building: (a)~i piani di un edificio
+a bird, $12$ m: un uccello, $12$ m
+a boat, $0$ m: una barca, $0$ m
+a diver, $-12$ m: un sub, $-12$ m
+a fish, $-33$ m: un pesce, $-33$ m
+(b)~heights above and below the sea: (b)~quote sopra e sotto il mare
+alt:
+  s10-bz-scales: Un edificio con piani da 0 a 3 sopra il suolo e piani -1 e -2 sotto, e una scala di profondità da 20 a -40 metri con un uccello a 12, una barca a 0, un sub a -12 e un pesce a -33.

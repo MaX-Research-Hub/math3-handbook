@@ -1,0 +1,5 @@
+sea level: livello del mare
+gull: gabbiano
+fish: pesce
+alt:
+  s10-isb-heights: Una scala verticale delle quote da -12 a 15 metri, con 0 al livello del mare. Un punto a 12 indica un gabbiano e un punto a -9 un pesce. Una graffa accanto alla scala da -9 a 12 porta la scritta 21 m.

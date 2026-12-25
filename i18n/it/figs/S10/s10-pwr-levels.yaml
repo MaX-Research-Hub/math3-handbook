@@ -1,0 +1,6 @@
+'1. Brackets: work out the inside of ( ) first.': '1. Parentesi: prima calcola dentro ( ).'
+2. Powers, as $3^{2}$ or $(-2)^{3}$.: 2. Potenze, come $3^{2}$ o $(-2)^{3}$.
+3. Multiply and divide, from left to right.: 3. Moltiplica e dividi, da sinistra a destra.
+4. Add and subtract, from left to right.: 4. Addiziona e sottrai, da sinistra a destra.
+alt:
+  s10-pwr-levels: 'Quattro riquadri uno sotto l''altro, collegati da frecce verso il basso: 1, prima le parentesi; 2, le potenze; 3, moltiplicazioni e divisioni da sinistra a destra; 4, addizioni e sottrazioni da sinistra a destra.'

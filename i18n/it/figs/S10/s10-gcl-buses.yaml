@@ -1,0 +1,4 @@
+every 4: ogni 4
+every 6: ogni 6
+alt:
+  s10-gcl-buses: 'Una linea dei minuti da 0 a 36. Archi pieni sopra la retta con salti di 4: 0, 4, 8 e così via. Archi tratteggiati sotto la retta con salti di 6: 0, 6, 12 e così via. Gli archi si incontrano in 0, 12, 24 e 36, che sono cerchiati.'

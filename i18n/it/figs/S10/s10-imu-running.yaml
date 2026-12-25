@@ -1,0 +1,4 @@
+factor: fattore
+product so far: prodotto parziale
+alt:
+  s10-imu-running: 'In alto una riga di quattro caselle con i fattori -2, 3, -1 e -4. Sotto ciascuna, una casella con il prodotto parziale: -2, -6, 6 e -24. Delle frecce collegano ogni prodotto al successivo. Le caselle con i numeri negativi sono colorate.'

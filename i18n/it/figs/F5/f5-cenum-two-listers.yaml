@@ -1,0 +1,7 @@
+'$\text{HaltsIfEven}$': '$\text{HaltsIfEven}$'
+'$\text{HaltsIfOdd}$': '$\text{HaltsIfOdd}$'
+'$\text{stage}$': '$\text{fase}$'
+'$\text{decide } x = 7$': '$\text{decidi } x = 7$'
+'$\text{answer: odd}$': '$\text{risposta: dispari}$'
+alt:
+  f5-cenum-two-listers: 'Due linee del tempo orizzontali con le fasi da 0 a 20. Sulla linea superiore l''elencatore di HaltsIfEven segna 0, 2, 4 e 6 nelle fasi 1, 6, 11 e 16. Sulla linea inferiore l''elencatore di HaltsIfOdd segna 1, 3, 5 e 7 nelle fasi 3, 8, 13 e 18. A destra una casella, il programma che decide se x = 7 è pari o dispari, attende su entrambe le linee; una linea tratteggiata nella fase 18 incontra il segno 7 sulla linea inferiore, e la risposta è «dispari».'

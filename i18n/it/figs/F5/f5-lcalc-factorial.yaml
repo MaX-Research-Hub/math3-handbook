@@ -1,0 +1,3 @@
+'steps': 'passi'
+alt:
+  f5-lcalc-factorial: 'Un grafico con n da 0 a 6 in orizzontale e una scala logaritmica da 1 a un milione in verticale. Sette punti per i valori di c_n salgono quasi su una retta, da 12 a n = 0 fino a 666 652 a n = 6. Una linea tratteggiata per il fattoriale di n sta sotto di essi, da 1 a 720, e cresce un po'' più lentamente.'

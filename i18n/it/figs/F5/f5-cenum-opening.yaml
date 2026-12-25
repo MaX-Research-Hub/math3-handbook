@@ -1,0 +1,5 @@
+'numbers': 'numeri'
+'listed': 'elencati'
+'$\text{never halts}$': '$\text{non si ferma mai}$'
+alt:
+  f5-cenum-opening: 'Due righe di numeri. La riga superiore contiene i numeri da 0 a 29 in ordine; quella inferiore contiene i 29 elementi di K nell''ordine in cui l''esecuzione intrecciata li elenca nelle fasi da 0 a 30. Una linea collega ogni numero alla sua posizione sotto. Le linee sono verticali tranne per 9 e 10, 20 e 21, 27 e 28, dove si incrociano. Il 22 non ha linea e porta la scritta «non si ferma mai».'

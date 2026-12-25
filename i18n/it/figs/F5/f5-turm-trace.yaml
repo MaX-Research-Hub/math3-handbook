@@ -1,0 +1,4 @@
+'the machine Add': 'la macchina Add'
+'$\text{the run on } \mathtt{11}\sqcup\mathtt{1}$': '$\text{l''esecuzione su } \mathtt{11}\sqcup\mathtt{1}$'
+alt:
+  f5-turm-trace: 'A sinistra, le sette transizioni della macchina Add. A destra, undici righe numerate da 0 a 10, ciascuna una configurazione: q0 11_1; 1 q0 1_1; 11 q0 _1; 111 q1 1; 1111 q1 _; 111 q2 1; 11 q3 1; 1 q3 11; q3 111; q3 _111; h 111.'

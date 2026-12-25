@@ -1,0 +1,5 @@
+'$\text{Pal}$': '$\text{Pal}$'
+'$\text{Pal2}$': '$\text{Pal2}$'
+'$\text{simulation of Pal2}$': '$\text{simulazione di Pal2}$'
+alt:
+  f5-pnp-steps: 'Grafico con assi logaritmici, n da 1 a 64 in orizzontale e passi da 1 a 100 000 in verticale. Le linee tratteggiate sono n e n al quadrato. I passi di Pal2 con due nastri crescono lungo una retta di pendenza 1 fino a 196. I passi di Pal con un nastro arrivano a 2146 e quelli della simulazione a un nastro di Pal2 a 26 467, entrambi lungo pendenza 2.'

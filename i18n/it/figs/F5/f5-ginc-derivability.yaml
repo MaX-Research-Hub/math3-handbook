@@ -1,0 +1,5 @@
+'$\text{a theorem about } T$': '$\text{un teorema su } T$'
+'$\text{modus ponens in } T$': '$\text{modus ponens in } T$'
+'$\mdlgwhtsquare \varphi \text{ is } \Sigma_1 \text{ in } \mathsf{PA}$': '$\mdlgwhtsquare \varphi \text{ è } \Sigma_1 \text{ in } \mathsf{PA}$'
+alt:
+  f5-ginc-derivability: 'Tre pannelli affiancati. D1: da «T dimostra phi» una freccia porta a «T dimostra Box phi», con la scritta «un teorema su T». D2: da Box di phi implica psi e da Box phi una freccia porta a Box psi, con la scritta «modus ponens in T». D3: da Box phi una freccia porta a Box Box phi, che è D1 dentro T, poiché Box phi è Sigma_1 in PA.'

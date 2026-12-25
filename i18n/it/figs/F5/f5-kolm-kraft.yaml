@@ -1,0 +1,2 @@
+alt:
+  f5-kolm-kraft: 'Un albero binario disegnato verso il basso a partire dalla radice, a sinistra per 0 e a destra per 1. Le sue foglie sono i sette codici 0, 100, 101, 11000, 11001, 11010 e 11011, e il nodo 111 è disegnato tratteggiato per i codici di e a partire da 7. Sotto l''albero c''è una barra che rappresenta l''intervallo da 0 a 1, divisa negli intervalli delle foglie: metà per 0, due ottavi, quattro trentaduesimi. Insieme coprono 7/8, e l''ultimo ottavo appartiene a 111.'

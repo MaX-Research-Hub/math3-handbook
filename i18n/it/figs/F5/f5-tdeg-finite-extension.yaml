@@ -1,0 +1,5 @@
+'$\text{step}$': '$\text{passo}$'
+'$\text{program}$': '$\text{programma}$'
+'$\text{out}$': '$\text{uscita}$'
+alt:
+  f5-tdeg-finite-extension: 'Una tabella di otto righe, passi da 0 a 7. Colonne: passo, programma, x, la stringa sigma, la stringa tau e l''uscita. Sigma cresce 1, 11, 111, 111, 1110, 11101, 111010, 111010; tau cresce 1, 11, 11, 111, 1111, 11110, 11110, 111100. Le uscite sono 0, 0, 0, 0, 3, 4, trattino, trattino. Il nuovo bit della stringa di turno è racchiuso in un riquadro, mentre i bit fissati nell''altra stringa sono ombreggiati.'

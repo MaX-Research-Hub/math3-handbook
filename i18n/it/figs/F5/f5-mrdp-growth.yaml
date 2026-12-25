@@ -1,0 +1,2 @@
+alt:
+  f5-mrdp-growth: 'Un grafico con n da 1 a 12 in orizzontale e y_n(a) in verticale, su scala logaritmica da 1 a 10 alla 15. Tre file di punti, per a = 2, 4 e 10, ognuna quasi su una retta, tanto più ripida quanto maggiore è a. Attorno a ogni fila una fascia sottile compresa tra le rette (2a − 1) alla (n − 1) e (2a) alla (n − 1).'

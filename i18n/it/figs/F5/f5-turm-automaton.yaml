@@ -1,0 +1,3 @@
+'$\text{the machine on } \mathtt{1001}$': '$\text{la macchina su } \mathtt{1001}$'
+alt:
+  f5-turm-automaton: 'A sinistra uno schema con due cerchi, e ed o, dove e è segnato come stato iniziale e come stato accettante: ogni stato ha un cappio su 0, mentre 1 porta da e a o e da o a e. A destra cinque copie del nastro con la parola 1001: in ogni riga la testina avanza di una cella verso destra, il nastro non cambia mai e gli stati sono e, o, o, o, e.'

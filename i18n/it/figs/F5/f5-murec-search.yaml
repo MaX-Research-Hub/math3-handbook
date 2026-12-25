@@ -1,0 +1,5 @@
+'the first 0: the search stops, the value is 3': 'il primo 0: la ricerca si ferma, il valore è 3'
+'the search waits at y = 1 for ever:': 'la ricerca aspetta per sempre a y = 1:'
+'the value is undefined, although f(x, 2) = 0': 'il valore non è definito, anche se f(x, 2) = 0'
+alt:
+  f5-murec-search: 'Due file di celle. In alto, per y = 0, 1, 2, 3 i valori 10, 7, 2 e 0 di (x + 1) meno (y + 1) al quadrato con x = 10; la cella 0 in y = 3 è colorata e una freccia dice che la ricerca si ferma: il valore è 3. In basso, per y = 0, 1, 2 i valori 2, non definito, 0; la ricerca si ferma in y = 1 e attende per sempre, quindi il valore non è definito benché la funzione valga 0 in y = 2.'

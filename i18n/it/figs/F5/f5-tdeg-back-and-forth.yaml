@@ -1,0 +1,2 @@
+alt:
+  f5-tdeg-back-and-forth: 'Due file di celle numerate. La fila superiore, da 0 a 17, ha in risalto i numeri pari; quella inferiore, da 0 a 11, i multipli di 3. Dieci linee collegano le coppie corrispondenti, ognuna con il numero del proprio passo: 1 collega 0 a 0, 2 collega 3 a 1, 3 collega 1 a 4, 4 collega 5 a 2, 5 collega 2 a 3, 6 collega 11 a 5, 7 collega 4 a 6, 8 collega 15 a 7, 9 collega 6 a 9 e 10 collega 17 a 8. I passi dispari sono a tratto continuo, quelli pari tratteggiati.'

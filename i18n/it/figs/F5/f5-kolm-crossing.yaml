@@ -1,0 +1,3 @@
+'$\text{crossings at boundary } b$': '$\text{attraversamenti del confine } b$'
+alt:
+  f5-kolm-crossing: 'A sinistra: il nastro 011000000110 e, sotto di esso, il percorso a zigzag della testina lungo 92 passi, con il tempo che scorre verso il basso: la testina va verso l''estremità destra e ritorna, con tragitti sempre più corti. A destra: un istogramma del numero di attraversamenti ai confini da 0 a 12: 0, 3, 5, 7, 9, 11, 15, 12, 10, 8, 6, 4, 2. La barra corrispondente al confine centrale 6 è la più alta, con 15, ed è segnalata la zona da 3 a 9, con la barra più bassa pari a 7.'

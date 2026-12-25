@@ -1,0 +1,12 @@
+'UnpairFst: $z$ in $R_1$, the point in $R_0, R_2$': 'UnpairFst: $z$ in $R_1$, il punto in $R_0, R_2$'
+'$1\quad \mathrm{dec}(1, 9)$': '$1\quad \mathrm{dec}(1, 9)$'
+'$2\quad \mathrm{dec}(0, 5)$': '$2\quad \mathrm{dec}(0, 5)$'
+'$3\quad \mathrm{inc}(2)$': '$3\quad \mathrm{inc}(2)$'
+'$4\quad \mathrm{dec}(3, 1)$': '$4\quad \mathrm{dec}(3, 1)$'
+'$5\quad \mathrm{inc}(2)$': '$5\quad \mathrm{inc}(2)$'
+'$6\quad \mathrm{dec}(2, 1)$': '$6\quad \mathrm{dec}(2, 1)$'
+'$7\quad \mathrm{inc}(0)$': '$7\quad \mathrm{inc}(0)$'
+'$8\quad \mathrm{dec}(3, 6)$': '$8\quad \mathrm{dec}(3, 6)$'
+'$9\quad \mathrm{halt}$': '$9\quad \mathrm{halt}$'
+alt:
+  f5-rgm-pairing: 'A sinistra: i punti (m, n) con m + n al più 4, ognuno con il proprio numero; le frecce percorrono ogni diagonale dall''asse m all''asse n e poi saltano alla diagonale successiva. A destra: le nove istruzioni di UnpairFst, con le istruzioni da 2 a 4 segnate da m > 0, che portano a (m - 1, n + 1), e da 5 a 8 segnate da m = 0, che portano a (n + 1, 0).'

@@ -1,0 +1,5 @@
+'yes': 'sì'
+'no: try s + 1': 'no: prova s + 1'
+'shaded: primitive recursive; only the loop is unbounded': 'in colore: ricorsivo primitivo; solo il ciclo è illimitato'
+alt:
+  f5-murec-normal-form: 'Uno schema da sinistra a destra. Una casella s = 0, 1, 2, ... alimenta un test a forma di rombo T_k(e, x, s), con e e x che entrano dall''alto. La freccia con la scritta no torna al contatore come s + 1; la freccia con la scritta sì prosegue verso una casella U(s), che produce il valore. Il test e U sono ombreggiati come ricorsivi primitivi; solo il ciclo è illimitato.'

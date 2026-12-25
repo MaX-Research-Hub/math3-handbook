@@ -1,0 +1,12 @@
+'$\text{tape }1$': '$\text{nastro }1$'
+'$\text{tape }2$': '$\text{nastro }2$'
+'$\text{tape }3$': '$\text{nastro }3$'
+'$\text{as one tape}$': '$\text{su un nastro solo}$'
+'$\text{symbols of tape }1$': '$\text{simboli del nastro }1$'
+'$\text{head of tape }1$': '$\text{testina del nastro }1$'
+'$\text{symbols of tape }2$': '$\text{simboli del nastro }2$'
+'$\text{head of tape }2$': '$\text{testina del nastro }2$'
+'$\text{symbols of tape }3$': '$\text{simboli del nastro }3$'
+'$\text{head of tape }3$': '$\text{testina del nastro }3$'
+alt:
+  f5-turm-multitape: 'In alto, tre nastri che contengono 0110, 01 e 1, con le testine sulle celle 2, 0 e 3. In basso, un singolo nastro le cui celle sono divise in sei piste, due per ogni nastro: i simboli del nastro i e, sotto, un punto nella colonna della testina del nastro i. Due segni, a sinistra e a destra, delimitano le colonne.'

@@ -1,0 +1,3 @@
+'$\text{witness } 7$': '$\text{testimone } 7$'
+alt:
+  f5-ginc-sigma-one: 'Due file di celle per x da 0 a 9. Nella fila superiore, per l''enunciato «esiste x tale che x per x è uguale a 49», le celle mostrano i quadrati 0, 1, 4, 9, 16, 25, 36 cancellati e 49 segnato come testimone in x uguale a 7; le celle successive sono vuote. Nella fila inferiore, per 50, ogni quadrato fino a 81 è cancellato e i punti dicono che la ricerca continua.'

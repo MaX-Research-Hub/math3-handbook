@@ -1,0 +1,2 @@
+alt:
+  f5-prec-ackermann-stack: 'Quindici colonne di celle impilate, per i passi da 0 a 14, con la base di ogni pila allineata in basso. La prima colonna contiene 2, 1; le pile crescono fino a cinque celle nei passi 9 e 10, contenendo 0, 0, 0, 1, 0 e 0, 0, 0, 0, 1, e si riducono alla cella singola 5 nel passo 14. Le due celle superiori di ogni colonna sono in colore.'

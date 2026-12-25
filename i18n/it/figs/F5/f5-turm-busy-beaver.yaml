@@ -1,0 +1,4 @@
+'$\text{longest run: } S(3) = 21$': '$\text{esecuzione più lunga: } S(3) = 21$'
+'$\text{most 1s: } \Sigma(3) = 6$': '$\text{più } 1\text{: } \Sigma(3) = 6$'
+alt:
+  f5-turm-busy-beaver: 'Due diagrammi spaziotemporali con celle riempite per 1. A sinistra, 22 righe (passi da 0 a 21) della macchina che dura più a lungo: il blocco di 1 cresce e si riduce mentre la testina si muove a sinistra e a destra, e la macchina si ferma con quattro 1. A destra, 15 righe (passi da 0 a 14) della macchina che lascia sei 1 in fila.'

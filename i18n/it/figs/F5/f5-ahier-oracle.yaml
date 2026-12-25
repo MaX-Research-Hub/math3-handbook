@@ -1,0 +1,6 @@
+'$\text{no}$': '$\text{no}$'
+'$\text{yes}$': '$\text{sì}$'
+'$\text{output } 11$': '$\text{uscita } 11$'
+'$44 \text{ steps}$': '$44 \text{ passi}$'
+alt:
+  f5-ahier-oracle: 'Una fila di 16 celle numerate da 0 a 15; le celle dei numeri primi 2, 3, 5, 7, 11 e 13 sono in grigio. Alcune frecce dall''alto indicano 8, 9 e 10 con la risposta no, e 11 con la risposta sì. A sinistra c''è il programma NextIn. A destra: uscita 11 dopo 44 passi.'

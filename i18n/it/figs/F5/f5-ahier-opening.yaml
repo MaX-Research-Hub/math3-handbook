@@ -1,0 +1,3 @@
+'$\text{decidable}$': '$\text{decidibili}$'
+alt:
+  f5-ahier-opening: 'Diagramma di inclusione su tre livelli. In basso c''è Delta_1, gli insiemi decidibili. Sopra, Sigma_1 a sinistra e Pi_1 a destra, entrambi sotto Delta_2, che sta sotto Sigma_2 e Pi_2, poi Delta_3, poi Sigma_3 e Pi_3. Accanto alle classi: K in Sigma_1, Fin in Sigma_2, Tot in Pi_2 e Cof in Sigma_3.'

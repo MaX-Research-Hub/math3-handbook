@@ -1,0 +1,8 @@
+'undecidable': 'indecidibili'
+'$\text{rings}$': '$\text{anelli}$'
+'$\text{fields}$': '$\text{campi}$'
+'$\text{four squares}$': '$\text{quattro quadrati}$'
+'$\text{J. Robinson}$': '$\text{J. Robinson}$'
+'decidable': 'decidibili'
+alt:
+  f5-ginc-interpretations: 'A sinistra, una regione ombreggiata segnata come indecidibile, con tre nodi dal basso verso l''alto: N con Q, Z con gli anelli commutativi e Q con i campi. Una freccia con la scritta «quattro quadrati» va da N a Z, e una freccia con la scritta «J. Robinson» va da Z a Q. A destra, una regione separata segnata come decidibile contiene l''aritmetica di Presburger Pr su (N, 0, S, +, <) e il campo reale (R, +, volte).'

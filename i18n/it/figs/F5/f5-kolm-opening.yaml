@@ -1,0 +1,5 @@
+'$\text{pattern}$': '$\text{schema}$'
+'$\text{flips}$': '$\text{lanci}$'
+'$\text{64 bits each}$': '$\text{64 bit ciascuna}$'
+alt:
+  f5-kolm-opening: 'Tre file di 64 celle piccole, piene dove il bit è 1: lo schema 0101 e così via, le cifre binarie di pi greco e 64 bit al posto dei lanci di moneta. A destra di ogni fila una barra con la lunghezza del suo programma più breve in D: 14 bit per lo schema, 65 bit per pi greco e 65 bit per i lanci.'

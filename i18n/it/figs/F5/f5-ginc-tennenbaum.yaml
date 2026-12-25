@@ -1,0 +1,4 @@
+'$A \cap B = \emptyset \text{ below } N$': '$A \cap B = \emptyset \text{ sotto } N$'
+'$\text{copies of } \mathbb{Z}$': '$\text{copie di } \mathbb{Z}$'
+alt:
+  f5-ginc-tennenbaum: 'Una retta orizzontale. A sinistra, i numeri standard 0, 1, 2 e così via, con i punti in 0, 1, 3, 4, 6 e 7 pieni, per i membri di A, e i punti in 2 e 5 vuoti, per i membri di B; 0 è segnato in A e 2 è segnato in B. Una striscia ombreggiata sopra la parte standard è segnata C: gli n tali che p_n divide a. A destra, dopo un intervallo, due blocchi di punti rappresentano copie di Z; l''elemento N sta nel primo blocco e l''elemento a nel secondo. Una graffa da 0 a N dice che A e B sono disgiunti sotto N.'

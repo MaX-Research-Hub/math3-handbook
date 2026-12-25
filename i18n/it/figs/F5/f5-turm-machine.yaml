@@ -1,0 +1,7 @@
+'$\text{state } \mathit{right}$': '$\text{stato } \mathit{right}$'
+'tape: cells without end, all but finitely many blank': 'nastro: celle senza fine, quasi tutte vuote'
+'head: reads and writes one cell': 'testina: legge e scrive una cella'
+'finite control: one of finitely many states;': 'controllo: un numero finito di stati;'
+'a step reads, writes, moves L or R, changes state': 'un passo legge, scrive, va a L o R, cambia stato'
+alt:
+  f5-turm-machine: 'Una fila di otto celle, con dei puntini alle due estremità a indicare che il nastro prosegue: vuoto, vuoto, 1, 0, 1, 1, vuoto, vuoto. Un triangolo sotto la quinta cella, la testina, è collegato a una casella sottostante, il controllo, che mostra lo stato corrente e il passo: leggi un simbolo, scrivi un simbolo, muoviti a sinistra o a destra, passa a uno stato.'

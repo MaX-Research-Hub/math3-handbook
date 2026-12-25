@@ -1,0 +1,2 @@
+alt:
+  f5-halt-busy-beaver: 'Un grafico del logaritmo in base 10 rispetto a n, da 1 a 5. La curva 2^n sale fino a 32 e quella n! fino a 120. La curva Sigma(n) assume i valori 1, 4, 6, 13, sotto entrambe in n = 4, poi salta a 4098 in n = 5. La curva S(n) vale 1, 6, 21, 107 e poi 47 176 870, in alto intorno a 7,7.'

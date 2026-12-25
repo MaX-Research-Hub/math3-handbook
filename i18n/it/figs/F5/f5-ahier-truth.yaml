@@ -1,0 +1,6 @@
+'$\text{level } 1$': '$\text{livello } 1$'
+'$\text{level } 2$': '$\text{livello } 2$'
+'$\text{level } 3$': '$\text{livello } 3$'
+'$\mathrm{Tr} \text{ meets every level and lies in none}$': '$\mathrm{Tr} \text{ incontra ogni livello e non sta in nessuno}$'
+alt:
+  f5-ahier-truth: 'Tre colonne, per i livelli 1, 2 e 3. Livello 1: esiste x tale che x per x è uguale a 4, un enunciato Sigma_1, e per ogni x zero più x è uguale a x, un enunciato Pi_1. Livello 2: esiste x tale che per ogni y x è al più y, Sigma_2, e per ogni x esiste y con x minore di y, Pi_2. Livello 3: esiste x tale che per ogni y esiste z con x più y minore di z, Sigma_3. Una striscia sotto tutte e tre le colonne porta la scritta Tr.'

@@ -1,0 +1,3 @@
+'$h(x, 0) = f(x), \quad h(x, y + 1) = g(x, y, h(x, y)); \quad \text{here } f = \operatorname{zero},\ g(x, y, z) = \operatorname{add}(z, x)$': '$h(x, 0) = f(x), \quad h(x, y + 1) = g(x, y, h(x, y)); \quad \text{qui } f = \operatorname{zero},\ g(x, y, z) = \operatorname{add}(z, x)$'
+alt:
+  f5-prec-schema: 'Una catena di cinque caselle da sinistra a destra: f(x) dà h(x, 0) = 0, poi le frecce con la scritta g(x, 0, .), g(x, 1, .), g(x, 2, .), g(x, 3, .) portano a h(x, 1) = 3, h(x, 2) = 6, h(x, 3) = 9 e h(x, 4) = 12, per x = 3 e h = moltiplicazione.'

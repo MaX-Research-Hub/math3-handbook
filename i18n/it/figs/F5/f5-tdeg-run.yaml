@@ -1,0 +1,7 @@
+'$\text{stage}$': '$\text{fase}$'
+'$\text{acts}$': '$\text{agisce}$'
+'$\text{puts in}$': '$\text{inserisce}$'
+'$\text{use}$': '$\text{uso}$'
+'$\text{injures}$': '$\text{danneggia}$'
+alt:
+  f5-tdeg-run: 'Una tabella con otto righe. Fase 3: R_2 mette 3 in A, usa 0. Fase 4: R_3 mette 4 in B, usa 0. Fase 5: R_1 mette 2 in B, usa 4, danneggia R_2 e R_3. Fase 6: R_0 mette 1 in A, usa 3, danneggia R_1. Fase 7: R_2 mette 11 in A, usa 0. Fase 8: R_1 mette 10 in B, usa 12, danneggia R_2. Fase 9: R_2 mette 21 in A, usa 0. Fase 10: R_3 mette 27 in B, usa 0.'

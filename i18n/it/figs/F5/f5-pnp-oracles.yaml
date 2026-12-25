@@ -1,0 +1,10 @@
+'oracle machine $M$': 'macchina con oracolo $M$'
+'query tape: $w$': 'nastro di interrogazione: $w$'
+'$B$, built in stages': '$B$, costruito per fasi'
+'yes, no': 'sì, no'
+'one query settles': 'una domanda decide'
+'an exponential run': 'un''esecuzione esponenziale'
+'the witness hides': 'il testimone è nascosto'
+'among $2^n$ words': 'tra $2^n$ parole'
+alt:
+  f5-pnp-oracles: 'Al centro una casella: la macchina con oracolo M, con un nastro di interrogazione. Alcune frecce con «w» e «sì, no» la collegano a una casella a sinistra, A = BH_2, dove una sola domanda decide un''esecuzione di lunghezza esponenziale e P^A = NP^A, e a una casella a destra, B costruito per fasi, dove il testimone è nascosto tra 2 alla n parole e P^B è diverso da NP^B.'

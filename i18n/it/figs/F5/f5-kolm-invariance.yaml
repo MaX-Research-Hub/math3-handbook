@@ -1,0 +1,3 @@
+'$\lvert \hat{e} \rvert \text{ bits, the same for every } x$': '$\lvert \hat{e} \rvert \text{ bit per ogni } x$'
+alt:
+  f5-kolm-invariance: 'Due righe. In alto: una casella con il programma p, una freccia verso la macchina M_e, una freccia verso la stringa x. In basso: una casella con il codice di e seguito da p, una freccia verso la macchina universale U, una freccia verso la stessa x. Una graffa sopra il codice di e indica che la sua lunghezza è la stessa per ogni x.'

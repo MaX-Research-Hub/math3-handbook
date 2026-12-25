@@ -1,0 +1,10 @@
+'input $e$': 'ingresso $e$'
+'decider: does $P_e$ halt on $e$?': 'decide: $P_e$ si ferma su $e$?'
+'yes': 'sì'
+'Loop: never halt': 'Loop: non si ferma mai'
+'no': 'no'
+'halt with output $0$': 'si ferma con uscita $0$'
+'on $d$, yes: $P_d$ halts on $d$, but $D$ loops': 'su $d$, sì: $P_d$ si ferma su $d$, ma $D$ gira per sempre'
+'on $d$, no: $P_d$ does not halt on $d$, but $D$ halts': 'su $d$, no: $P_d$ non si ferma su $d$, ma $D$ si ferma'
+alt:
+  f5-halt-diagonal: 'Uno schema di D. L''ingresso e entra in una casella: P_e si ferma su e? Una freccia con «sì» porta a una casella Loop, non si ferma mai; una freccia con «no» porta a una casella che si ferma con uscita 0. Una cornice tratteggiata attorno alle tre caselle porta la scritta D = P_d. Sotto, due righe: se la risposta su d è sì, allora P_d si ferma su d, ma D gira per sempre; se la risposta è no, allora P_d non si ferma su d, ma D si ferma.'

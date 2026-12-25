@@ -1,0 +1,11 @@
+'$\text{Pell sequences}$': '$\text{successioni di Pell}$'
+'$m = n^k \text{ is Diophantine}$': '$m = n^k \text{ è diofantea}$'
+'$\text{Matiyasevich 1970}$': '$\text{Matiyasevich 1970}$'
+'$\text{bounded } \forall \text{ in one number}$': '$\forall \text{ limitato in un numero}$'
+'$\text{Davis, Putnam, Robinson 1961}$': '$\text{Davis, Putnam, Robinson 1961}$'
+'$\text{register machines}$': '$\text{macchine a registri}$'
+'$\text{Jones, Matiyasevich 1984}$': '$\text{Jones, Matiyasevich 1984}$'
+'$\text{c.e.} = \text{Diophantine}$': '$\text{r.e.} = \text{diofanteo}$'
+'$\text{MRDP theorem}$': '$\text{teorema MRDP}$'
+alt:
+  f5-mrdp-opening: 'Cinque riquadri uniti da frecce. Le successioni di Pell x_n(a), y_n(a) portano al fatto che m = n^k è diofantea, Matiyasevich 1970. Quel riquadro e il riquadro del quantificatore universale limitato racchiuso in un numero, Davis, Putnam, Robinson 1961, portano entrambi a r.e. = diofanteo, il teorema MRDP. Una freccia tratteggiata dalle macchine a registri, Jones e Matiyasevich 1984, porta allo stesso riquadro.'

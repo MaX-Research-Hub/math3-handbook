@@ -1,0 +1,4 @@
+'registers': 'registri'
+'after inc(2)': 'dopo inc(2)'
+alt:
+  f5-turm-regm-on-tape: 'Due nastri. Il primo contiene $ 1 1 1 # 1 1 # # 1 #, con graffe sotto i blocchi con la scritta R0 = 3, R1 = 2, R2 = 0 e R3 = 1. Il secondo, dopo inc(2), contiene $ 1 1 1 # 1 1 # 1 # 1 #: un 1 viene inserito all''inizio del blocco di R2 e le celle alla sua destra si sono spostate di una posizione.'

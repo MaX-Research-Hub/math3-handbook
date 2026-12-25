@@ -1,0 +1,3 @@
+'$\text{[k]: arity}$': '$\text{[k]: arità}$'
+alt:
+  f5-prec-tree: 'Un albero con radice Rec, arità 2, con la scritta mult. Il suo figlio sinistro è zero, arità 1; il figlio destro è una composizione, arità 3, i cui figli sono add, proj 3 3 e proj 3 1. Il nodo add è Rec, arità 2, con figli proj 1 1 e una composizione di succ con proj 3 3.'

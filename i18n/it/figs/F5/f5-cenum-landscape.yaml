@@ -1,0 +1,7 @@
+'$\text{all sets}$': '$\text{tutti gli insiemi}$'
+'$\text{co-c.e.}$': '$\text{co-r.e.}$'
+'$\text{decidable}$': '$\text{decidibili}$'
+'$\text{evens}$': '$\text{pari}$'
+'$\text{c.e.}$': '$\text{r.e.}$'
+alt:
+  f5-cenum-landscape: 'Un grande riquadro con la scritta «tutti gli insiemi» contiene due ellissi sovrapposte, a sinistra gli insiemi r.e. e a destra i co-r.e. L''intersezione porta la scritta «decidibili» e contiene l''insieme vuoto e i numeri pari. La parte sinistra contiene K e K_0; la parte destra contiene i complementari di K e K_0 ed E. Fuori da entrambe le ellissi, ma dentro il riquadro, ci sono Tot e Fin.'

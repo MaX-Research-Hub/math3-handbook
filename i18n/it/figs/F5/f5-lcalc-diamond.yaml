@@ -1,0 +1,2 @@
+alt:
+  f5-lcalc-diamond: 'Tre pannelli. A sinistra: un rombo il cui vertice superiore è il termine M, con un passo verso sinistra al termine con l''argomento copiato e un passo verso destra a (lambda x. x x) z; il lato sinistro richiede due passi verso il basso fino a z z e quello destro ne richiede uno. Al centro: un triangolo, M con un passo parallelo a N, e sia M sia N con passi paralleli a M stella. A destra: una griglia di piccoli rombi fra due riduzioni a partire da M, lungo il bordo superiore e quello sinistro, riempita riga per riga fino all''angolo opposto P.'

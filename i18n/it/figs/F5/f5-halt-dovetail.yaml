@@ -1,0 +1,2 @@
+alt:
+  f5-halt-dovetail: 'Una griglia con colonne x da 0 a 11 e righe t da 0 a 11, con t che cresce verso il basso. Ogni cella visitata contiene la propria fase x + t, quindi le fasi scorrono lungo le diagonali. La colonna 0 si ferma a t = 1, la colonna 2 a t = 4 e la colonna 4 a t = 7, dove le celle piene segnano gli arresti; le altre colonne sono visitate fino alla diagonale x + t = 11. Le colonne dispari sono in grigio.'

@@ -1,0 +1,5 @@
+'rule 110': 'regola 110'
+'row': 'riga'
+'next': 'dopo'
+alt:
+  f5-murec-gandy: 'In alto, una tabella di otto colonne, i contesti 111, 110, 101, 100, 011, 010, 001 e 000, ciascuno disegnato come tre celle piccole, con il nuovo valore centrale sotto: 0, 1, 1, 0, 1, 1, 1, 0. In basso, una riga di 16 celle, 0001001101111100, e sotto di essa la riga dopo un passo, 0011011111000100. Sottili linee che partono da tre celle della riga superiore convergono su una cella della riga inferiore, per mostrare che ogni nuova cella dipende dalle tre celle sopra di essa.'

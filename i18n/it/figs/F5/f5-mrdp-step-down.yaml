@@ -1,0 +1,2 @@
+alt:
+  f5-mrdp-step-down: 'Due file di 12 celle. In alto: j da 0 a 11. In basso: j modulo 26, cioè 1, 2, 7, 0, 19, 24, 25, 24, 19, 0, 7, 2. Archi sotto collegano le celle j e 12 − j, che contengono residui uguali. Le celle j = 2 e j = 10, con residuo 7, sono messe in risalto.'

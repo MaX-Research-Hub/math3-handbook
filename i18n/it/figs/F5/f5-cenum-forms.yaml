@@ -1,0 +1,6 @@
+'$3.\ A = \emptyset \text{ or } A = \operatorname{ran} f, \ f \text{ total}$': '$3.\ A = \emptyset \text{ o } A = \operatorname{ran} f, \ f \text{ totale}$'
+'$\text{Kleene''s } T$': '$T \text{ di Kleene}$'
+'$\text{total is partial}$': '$\text{totale è parziale}$'
+'$\text{search over } (u, t)$': '$\text{ricerca su } (u, t)$'
+alt:
+  f5-cenum-forms: 'Quattro caselle disposte a quadrato. In alto a sinistra: 1, il dominio di una funzione calcolabile parziale. In alto a destra: 4, l''insieme degli x per cui esiste un y tale che R(x, y), con R decidibile. In basso a destra: 3, vuoto oppure l''immagine di una funzione calcolabile totale. In basso a sinistra: 2, l''immagine di una funzione calcolabile parziale. Le frecce fanno il giro del quadrato: da 1 a 4 tramite il predicato T di Kleene, da 4 a 3 tramite f(pi(x, y)) = x, da 3 a 2 perché una funzione totale è anche parziale, e da 2 a 1 tramite una ricerca sulle coppie (u, t).'

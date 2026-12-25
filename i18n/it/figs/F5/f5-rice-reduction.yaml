@@ -1,0 +1,6 @@
+'$\text{decider for } A$': '$\text{decide } A$'
+'$\text{decider for } B$': '$\text{decide } B$'
+'yes': 'sì'
+'no': 'no'
+alt:
+  f5-rice-reduction: 'A sinistra, due rettangoli con la scritta N, ciascuno con un disco dentro, A nel primo e B nel secondo. Alcune frecce f partono da tre punti di A e arrivano a due punti di B, due delle quali sullo stesso punto, e da due punti fuori da A arrivano a due punti fuori da B. A destra, uno schema: x entra in una casella f, l''uscita f(x) entra in una casella che decide B e risponde sì o no; una cornice attorno a entrambe le caselle porta la scritta «decide A».'

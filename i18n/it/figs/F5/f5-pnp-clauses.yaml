@@ -1,0 +1,5 @@
+'(a) for each cell: $67$ clauses': '(a) per ogni cella: $67$ clausole'
+'(c) for each inner cell and step: $270$': '(c) per ogni cella interna e passo: $270$'
+'(c) for the cells $0$ and $T$: $63$': '(c) per le celle $0$ e $T$: $63$'
+alt:
+  f5-pnp-clauses: 'A sinistra: tre celle della riga 1, contenenti 1, 0 con la testina nello stato O, e 1, e sotto quella centrale la cella della riga 2, contenente 0 senza la testina. A destra: la clausola non z per (1, 0, (-, 1)) oppure non z per (1, 1, (O, 0)) oppure non z per (1, 2, (-, 1)) oppure z per (2, 1, (-, 0)). Sotto tre conti: 67 clausole (a) per ogni cella, 270 clausole (c) per ogni cella interna e passo, 63 per le celle 0 e T.'

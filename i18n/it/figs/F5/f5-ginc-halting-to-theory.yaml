@@ -1,0 +1,5 @@
+'list the theorems of T': 'elenca i teoremi di T'
+'$\mathsf{Q} \vdash \kappa(\bar{e}) \text{ for each } e \in K$': '$\mathsf{Q} \vdash \kappa(\bar{e}) \text{ per ogni } e \in K$'
+'$\text{always? then } K \text{ is decidable}$': '$\text{sempre? allora } K \text{ è decidibile}$'
+alt:
+  f5-ginc-halting-to-theory: 'Un numero e entra in una casella che elenca i teoremi di T. Dalla casella escono due frecce. Quella superiore, con la scritta «kappa di e trovato», porta a «e in K», e una nota dice che Q dimostra kappa di e per ogni e in K. Quella inferiore, con la scritta «kappa di e non trovato», porta a «e non in K» ed è barrata: se si attivasse sempre, K sarebbe decidibile.'

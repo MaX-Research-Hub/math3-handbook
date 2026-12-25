@@ -1,0 +1,5 @@
+'$C \text{, decidable}$': '$C \text{, decidibile}$'
+'$c \in C\text{: then } \varphi_c(c) = 1 \text{, so } c \in B$': '$c \in C\text{: allora } \varphi_c(c) = 1 \text{, quindi } c \in B$'
+'$c \notin C\text{: then } \varphi_c(c) = 0 \text{, so } c \in A$': '$c \notin C\text{: allora } \varphi_c(c) = 0 \text{, quindi } c \in A$'
+alt:
+  f5-cenum-inseparable: 'Una striscia lunga segnata N. La sua parte sinistra è ombreggiata e segnata C, decidibile. Punti segnati A sono dentro C, e punti segnati B all''esterno, nella parte destra. Un punto vuoto segnato c sta sul bordo di C con un punto interrogativo. Una freccia verso C dice: allora phi_c(c) = 1, quindi c appartiene a B. Una freccia verso l''esterno di C dice: allora phi_c(c) = 0, quindi c appartiene ad A.'

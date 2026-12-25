@@ -1,0 +1,8 @@
+'$\mathrm{dec}(1, 4)$': '$\mathrm{dec}(1, 4)$'
+'$\mathrm{inc}(0)$': '$\mathrm{inc}(0)$'
+'$\mathrm{dec}(3, 1)$': '$\mathrm{dec}(3, 1)$'
+'$\mathrm{dec}(2, 7)$': '$\mathrm{dec}(2, 7)$'
+'$s = \operatorname{code}(7502, 2413, 3318, 3159, 3399, 3648) = 104118775254\ldots164599\quad (210 \text{ digits})$': '$s = \operatorname{code}(7502, 2413, 3318, 3159, 3399, 3648) = 104118775254\ldots164599\quad (210 \text{ cifre})$'
+'$T_2(e, (1, 0), s) \text{ holds, and } U(s) = 1$': '$\text{vale } T_2(e, (1, 0), s) \text{, e } U(s) = 1$'
+alt:
+  f5-murec-t-predicate: 'Sei caselle in fila, le configurazioni dell''esecuzione di Add su 1, 0: (1; 0, 1, 0, 0) con codice 7502, (2; 0, 0, 0, 0) con codice 2413, (3; 1, 0, 0, 0) con codice 3318, (1; 1, 0, 0, 0) con codice 3159, (4; 1, 0, 0, 0) con codice 3399 e l''arresto (7; 1, 0, 0, 0) con codice 3648. Ogni freccia porta l''istruzione eseguita. Sotto, il codice s dell''esecuzione, il codice dei sei numeri, ha 210 cifre, e U(s) = 1.'

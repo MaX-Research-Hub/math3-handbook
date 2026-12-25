@@ -1,0 +1,3 @@
+'$\text{stage}$': '$\text{fase}$'
+alt:
+  f5-tdeg-injury: 'Una linea del tempo sulle fasi da 1 a 12 con righe da R_0 a R_3. R_0 ha il testimone 1 dalla fase 1 e agisce nella fase 6. R_1 ha 2 dalla fase 2, agisce nella fase 5 e viene danneggiato nella fase 6; poi ha 10 e agisce nella fase 8. R_2 ha 3, agisce nella fase 3, viene danneggiato nella fase 5, ha 6 solo nella fase 6, poi 11, agisce nella fase 7, viene danneggiato nella fase 8, e ha 21 dalla fase 9, in cui agisce. R_3 ha 4, agisce nella fase 4, viene danneggiato nella fase 5, poi ha 7, 12, 16 e 22 per una fase ciascuno e 27 dalla fase 10, in cui agisce.'

@@ -1,0 +1,2 @@
+alt:
+  f5-kolm-counting: 'A sinistra: due colonne di stringhe. Le 7 stringhe di lunghezza minore di 3, dalla stringa vuota a 11, ognuna con una freccia verso una diversa stringa di lunghezza 3, da 000 a 110. La stringa 111 non ha frecce. A destra: un grafico per n da 1 a 16, su una scala di potenze di 2. Il limite 2 alla n meno 1 cresce come una retta. Il numero di stringhe di lunghezza n con un programma più breve è zero fino a n = 9, poi vale 34, 2, 76, 2, 130, 38 e 256, ben al di sotto della retta.'

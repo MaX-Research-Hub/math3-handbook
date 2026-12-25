@@ -1,0 +1,5 @@
+'$1 \text{ at stage } 2$': '$1 \text{ nella fase } 2$'
+'$6 \text{ at stage } 10$': '$6 \text{ nella fase } 10$'
+'$9 \text{ at stage } 14$': '$9 \text{ nella fase } 14$'
+alt:
+  f5-tdeg-simple: 'Cinque righe, per e da 0 a 4, sui numeri da 0 a 15, con il nome del programma di ogni riga a sinistra. I punti segnano gli elementi di W_e: tutti i numeri nella riga 0, nessuno nella riga 1, i numeri pari nella riga 2, da 0 a 3 nella riga 3 e i numeri dispari nella riga 4. Una barra nella riga e sta subito a destra di 2e. Tre numeri sono cerchiati: 1 nella riga 0 nella fase 2, 6 nella riga 2 nella fase 10 e 9 nella riga 4 nella fase 14.'

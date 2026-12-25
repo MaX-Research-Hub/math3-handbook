@@ -1,0 +1,8 @@
+'start': 'inizio'
+'$\mathrm{halt}$': '$\mathrm{halt}$'
+'yes': 'sì'
+'$\text{no, } R_1 - 1$': '$\text{no, } R_1 - 1$'
+'$\text{no, } R_2 - 1$': '$\text{no, } R_2 - 1$'
+'$\text{no, } R_3 - 1$': '$\text{no, } R_3 - 1$'
+alt:
+  f5-rgm-flowchart: 'Uno schema di flusso. Dal punto di partenza una freccia porta a una casella di test R1 = 0?. La freccia con la scritta sì scende verso la fine; quella con la scritta no, sottrai 1 da R1, va verso destra a una casella di test R2 = 0?. Da lì la freccia no scende a una casella aggiungi 1 a R0 e R3, che risale; la freccia sì va verso destra a una casella di test R3 = 0?. Da lì la freccia no scende a una casella aggiungi 1 a R2, che risale; la freccia sì procede lungo la parte superiore tornando al primo test.'

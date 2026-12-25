@@ -1,0 +1,5 @@
+'$\text{unit cost}$': '$\text{costo unitario}$'
+'$\text{digits of the output}$': '$\text{cifre dell''uscita}$'
+'$\text{logarithmic cost}$': '$\text{costo logaritmico}$'
+alt:
+  f5-pnp-unit-cost: 'Un grafico con n da 0 a 10 in orizzontale e una scala logaritmica da 1 a 10 000 in verticale. Tre file di punti. Il costo unitario cresce lentamente da 4 a 34. La lunghezza binaria dell''uscita cresce da 2 a 1025 e il costo logaritmico da 7 a 4188, entrambi lungo rette che raddoppiano a ogni n.'

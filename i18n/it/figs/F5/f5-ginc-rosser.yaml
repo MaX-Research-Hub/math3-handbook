@@ -1,0 +1,9 @@
+'$\text{stage}$': '$\text{fase}$'
+'$\text{empty}$': '$\text{vuoto}$'
+'$\text{proof, output } 1$': '$\text{dimostrato, uscita } 1$'
+'$\mathrm{inc}(0)$': '$\mathrm{inc}(0)$'
+'$\text{refutation, output } 0$': '$\text{confutato, uscita } 0$'
+'$\mathrm{dec}(0, 1)$': '$\mathrm{dec}(0, 1)$'
+'$\text{nothing}$': '$\text{niente}$'
+alt:
+  f5-ginc-rosser: 'Tre linee del tempo orizzontali con le fasi da 0 a 50, una per ogni e. Per e = 0, il programma vuoto, un punto pieno nella fase 0, e alla fine della linea la scritta «dimostrato, uscita 1». Per e = 2, il programma inc(0), un punto nella fase 1 e la scritta «confutato, uscita 0». Per e = 22, il programma dec(0, 1), la linea è tratteggiata fino alla fase 50 senza alcun punto, e la scritta dice «niente».'

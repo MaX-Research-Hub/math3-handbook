@@ -1,0 +1,8 @@
+'yes': 'sì'
+'$\text{return } R_0$': '$\text{restituisci } R_0$'
+'no': 'no'
+'$c\ \text{odd}?$': '$c\ \text{dispari}?$'
+'$\mathrm{inc}(r)\colon\ G \leftarrow G \cdot p_{r+1},\ \ell \leftarrow \ell + 1$': '$\mathrm{inc}(r)\colon\ G \leftarrow G \cdot p_{r+1},\ \ell \leftarrow \ell + 1$'
+'$\mathrm{dec}(r, j)\colon\ G \leftarrow G / p_{r+1},\ \ell \leftarrow \ell + 1$': '$\mathrm{dec}(r, j)\colon\ G \leftarrow G / p_{r+1},\ \ell \leftarrow \ell + 1$'
+alt:
+  f5-halt-universal: 'Un diagramma di flusso. La casella iniziale pone G uguale a 3 alla x_1 per 5 alla x_2 e così via, e l uguale a 1. Una casella di lettura pone c uguale a entry(e, l). Un test «c = 0?» porta, con sì, a una casella che restituisce R_0, l''esponente di 2 in G. Con no si arriva a un test «c dispari?», che con sì porta a una casella inc(r): G per p_(r+1), l più 1. Con no si arriva a un test «p_(r+1) divide G?»: con sì si divide G per p_(r+1) e si aggiunge 1 a l, con no si pone l uguale a j. Dalle tre caselle partono frecce che tornano alla lettura.'

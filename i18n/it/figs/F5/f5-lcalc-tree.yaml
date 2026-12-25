@@ -1,0 +1,2 @@
+alt:
+  f5-lcalc-tree: 'Due alberi. A sinistra: il numerale due, un nodo lambda f sopra un nodo lambda x sopra un nodo di applicazione le cui figlie sono la foglia f e un''altra applicazione di f a x; archi tratteggiati collegano le due foglie f con lambda f e la foglia x con lambda x, e gli indici sotto le foglie sono 1, 1 e 0. A destra: un nodo di applicazione con gli alberi di lambda x. x x e di lambda y. y; ogni foglia ha indice 0.'

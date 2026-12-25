@@ -1,0 +1,2 @@
+alt:
+  f5-rice-wang: 'A sinistra, quattro tessere quadrate, ciascuna tagliata dalle diagonali in quattro triangoli segnati con 0 o 1, con gli 1 in grigio: nord 0, est 0, sud 0, ovest 0; nord 1, est 1, sud 0, ovest 0; nord 1, est 0, sud 1, ovest 0; nord 0, est 1, sud 1, ovest 1. A destra, un rettangolo di 8 file di 4 tessere di questo tipo, con bordo inferiore 0000 e un riporto 1 che entra sulla destra di ogni riga. Accanto a ogni fila il numero che i suoi bordi nord formano: da 1 a 8 dal basso verso l''alto.'

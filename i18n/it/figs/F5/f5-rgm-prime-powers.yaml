@@ -1,0 +1,4 @@
+'powers of primes (F2)': 'potenze di primi (F2)'
+'iterated pairing, from the last entry': 'coppie ripetute, dall''ultimo termine'
+alt:
+  f5-rgm-prime-powers: 'La successione 1, 0, 2 a sinistra. Una freccia superiore porta a 2 al quadrato per 3 per 5 al cubo, cioè 1500. Una riga inferiore di tre caselle costruisce il secondo codice dalla fine: 1 più pi di 2 e 0 è 4, 1 più pi di 0 e 4 è 15, 1 più pi di 1 e 15 è 152.'

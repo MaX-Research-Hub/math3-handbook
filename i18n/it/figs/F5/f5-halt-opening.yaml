@@ -1,0 +1,2 @@
+alt:
+  f5-halt-opening: 'Una griglia di 12 righe e 12 colonne, entrambe con i numeri 0, 1, 2, 22, 24, 30, 56, 68, 2268, 2832, 3566, 4847. Le celle piene segnano le esecuzioni che si fermano: le righe 0, 1, 2 e 24 sono piene, le righe 22 e 30 sono vuote, le righe 56 e 68 sono vuote nella colonna 0, le righe 2268 e 2832 sono vuote nelle colonne 0 e 1, le righe 3566 e 4847 sono piene solo nella colonna 0. Le celle sulla diagonale sono incorniciate. Sotto, una riga D è piena esattamente dove la diagonale è vuota: in 22, 30, 3566 e 4847.'

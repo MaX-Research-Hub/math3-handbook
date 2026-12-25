@@ -1,0 +1,8 @@
+'$\text{run } P_x \text{ on } x$': '$\text{esegui } P_x \text{ su } x$'
+'$\text{run } P_a \text{ on } y$': '$\text{esegui } P_a \text{ su } y$'
+'$\text{halts}$': '$\text{si ferma}$'
+'$\text{runs forever if } x \notin K$': '$\text{gira per sempre se } x \notin K$'
+'$x \in K: \ \varphi_{h(x)} = \varphi_a, \text{ so } h(x) \in A$': '$x \in K: \ \varphi_{h(x)} = \varphi_a, \text{ quindi } h(x) \in A$'
+'$x \notin K: \ \varphi_{h(x)} = \varphi_u, \text{ so } h(x) \notin A$': '$x \notin K: \ \varphi_{h(x)} = \varphi_u, \text{ quindi } h(x) \notin A$'
+alt:
+  f5-rice-rice: 'Una cornice tratteggiata con la scritta P_h(x) contiene due caselle in riga: esegui P_x su x, poi esegui P_a su y. L''ingresso y entra nella cornice da sinistra e phi_a(y) esce da destra. Una freccia ad anello sotto la prima casella porta la scritta: gira per sempre se x non appartiene a K. A destra, due righe: se x appartiene a K allora phi_h(x) = phi_a, quindi h(x) appartiene ad A; se x non appartiene a K allora phi_h(x) = phi_u, quindi h(x) non appartiene ad A.'

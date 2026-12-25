@@ -1,0 +1,11 @@
+'$P_{d(x)} \text{ on } y$': '$P_{d(x)} \text{ su } y$'
+'$\text{run } P_x \text{ on } x$': '$\text{esegui } P_x \text{ su } x$'
+'$\text{run } P_z \text{ on } y$': '$\text{esegui } P_z \text{ su } y$'
+'$P_v \text{ on } x$': '$P_v \text{ su } x$'
+'$\text{output } f(d(x))$': '$\text{uscita } f(d(x))$'
+'$e = d(v) \text{ on } y$': '$e = d(v) \text{ su } y$'
+'$\text{run } P_v \text{ on } v$': '$\text{esegui } P_v \text{ su } v$'
+'$\text{run } P_{f(e)} \text{ on } y$': '$\text{esegui } P_{f(e)} \text{ su } y$'
+'$\text{so } \varphi_e = \varphi_{f(e)}$': '$\text{quindi } \varphi_e = \varphi_{f(e)}$'
+alt:
+  f5-cenum-recursion: 'Tre file di caselle. Riga 1, P_d(x) su y: una casella con P_x su x, una freccia con la scritta z, una casella con P_z su y. Riga 2, P_v su x: una casella con uscita f(d(x)). Riga 3, il punto fisso e = d(v) su y: una casella con P_v su v, una freccia con la scritta f(e), una casella con P_f(e) su y. Una nota: dunque phi_e = phi_f(e).'

@@ -1,0 +1,3 @@
+'$\text{code}$': '$\text{codice}$'
+alt:
+  f5-prec-diagonal: 'Una tabella con righe da f_0 a f_6, i cui termini sono zero, succ, proj 1 1, zero dopo zero, succ dopo zero, zero dopo succ e succ dopo succ, con i rispettivi codici 1, 2, 76, 88, 150, 297, 462, e colonne x = 0 a 6. Le celle sulla diagonale sono messe in risalto: 0, 2, 2, 0, 1, 0, 8. Un''ultima riga d dà 1, 3, 3, 1, 2, 1, 9, ciascuno ottenuto sommando 1 alla cella diagonale corrispondente sovrastante.'

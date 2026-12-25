@@ -1,0 +1,5 @@
+'$\mathcal{C} = \{ \psi : \psi \text{ takes the value } 0 \}$': '$\mathcal{C} = \{ \psi : \psi \text{ assume il valore } 0 \}$'
+'$\theta = \psi \text{ on } \{0, 1, 2\}$': '$\theta = \psi \text{ su } \{0, 1, 2\}$'
+'$\theta(2) = 0, \text{ so } \theta \in \mathcal{C}$': '$\theta(2) = 0, \text{ quindi } \theta \in \mathcal{C}$'
+alt:
+  f5-cenum-rice-shapiro: 'Assi con x da 0 a 9 e valori da 0 a 6. I punti segnano psi(x) = (x^2 + 3) modulo 7: 3, 4, 0, 5, 5, 0, 4, 3, 4, 0. I punti in x = 0, 1, 2 sono pieni e sono in una fascia ombreggiata segnata theta; gli altri sono vuoti. Il punto in (2, 0) è cerchiato e porta la scritta: theta assume il valore 0, quindi theta appartiene a C.'

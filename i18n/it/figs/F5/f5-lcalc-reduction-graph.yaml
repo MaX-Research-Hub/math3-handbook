@@ -1,0 +1,6 @@
+'normal order, 3 steps': 'ordine normale, 3 passi'
+'applicative order, 2 steps': 'ordine applicativo, 2 passi'
+'applicative': 'applicativo'
+'normal': 'normale'
+alt:
+  f5-lcalc-reduction-graph: 'A sinistra: sei termini uniti da sette frecce. Dal termine in alto, lambda x. x x applicato a (lambda y. y) z, una freccia va a sinistra verso il termine con l''argomento copiato e una a destra verso (lambda x. x x) z. Il termine copiato ha due frecce verso il basso, una per ciascuna copia del redex interno, e tutti i cammini terminano in z z in fondo. Il cammino di sinistra è segnato come ordine normale, tre passi; quello di destra come ordine applicativo, due passi. A destra: Omega con una freccia che torna a sé stesso, e (lambda x. y) Omega con una freccia verso y, segnata come normale, e un anello che torna a sé stesso, segnato come applicativo.'

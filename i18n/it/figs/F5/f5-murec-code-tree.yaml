@@ -1,0 +1,10 @@
+'$\texttt{prec}$': '$\texttt{prec}$'
+'$\texttt{pair}$': '$\texttt{pair}$'
+'$\texttt{comp}$': '$\texttt{comp}$'
+'$\texttt{left}$': '$\texttt{left}$'
+'$\texttt{right}$': '$\texttt{right}$'
+'$\texttt{succ}$': '$\texttt{succ}$'
+'Code.id': 'Code.id'
+'$\texttt{eval}\ (\texttt{Nat.pair 3 4} = 19) = 7$': '$\texttt{eval}\ (\texttt{Nat.pair 3 4} = 19) = 7$'
+alt:
+  f5-murec-code-tree: 'Un albero con radice prec, numerata 1215777621. Il suo figlio sinistro è pair, numerato 48, con foglie left (2) e right (3); questa è Code.id. Il suo figlio destro è comp, numerato 17434, con figli succ (1) e un secondo comp, numerato 66, le cui foglie sono right (3) e right (3). Sotto l''albero: eval su Nat.pair 3 4 = 19 dà 7.'

@@ -1,0 +1,5 @@
+'rank 2': 'rango 2'
+'rank 1': 'rango 1'
+'rank 0': 'rango 0'
+alt:
+  f5-rice-mortality: 'Sei griglie 3 per 3 in fila, con le scritte B, BA, BAB, BABB, BABBA e BABBAB, con i ranghi 2, 2, 1, 1, 1 e 0 sotto. B ha righe (0, 1, 0), (-1, 1, 0), (1, 0, 0); BA ha righe (0, 1, 1), (-1, 1, 1), (1, 0, 0); BAB ha righe (0, 1, 0), (0, 0, 0), (0, 1, 0); BABB ha righe (-1, 1, 0), (0, 0, 0), (-1, 1, 0); BABBA ha righe (-1, 1, 1), (0, 0, 0), (-1, 1, 1); BABBAB è la matrice nulla, una griglia vuota.'

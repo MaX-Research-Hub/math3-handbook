@@ -1,0 +1,3 @@
+'$\text{steps}$': '$\text{passi}$'
+alt:
+  f5-halt-collatz: 'Un grafico a punti del numero di passi in funzione di n da 1 a 1000. I punti riempiono una fascia che sale lentamente, da vicino a 0 fino a circa 100 per la maggior parte dei valori di n, con qualche punto alto. Il più alto, 178, si ha per n = 871, ed è segnalato il punto per n = 27, che vale 111.'

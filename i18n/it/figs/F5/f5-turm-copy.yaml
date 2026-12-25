@@ -1,0 +1,4 @@
+'steps 0 to 16': 'passi da 0 a 16'
+'steps 17 to 32': 'passi da 17 a 32'
+alt:
+  f5-turm-copy: 'Due griglie affiancate, i passi da 0 a 16 e da 17 a 32 dell''esecuzione di Copy su 011, una riga per ogni passo, otto celle di larghezza, con la cella sotto la testina incorniciata e lo stato a destra. La testina va e viene tra il simbolo segnato a sinistra (X oppure Y) e la fine della copia a destra, in viaggi sempre più lunghi, e l''ultima riga mostra 011, una cella vuota, 011.'

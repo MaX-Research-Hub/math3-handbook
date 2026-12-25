@@ -1,0 +1,10 @@
+'$\text{decidable}$': '$\text{decidibili}$'
+'$\text{c.e. in } \emptyset$': '$\text{r.e. in } \emptyset$'
+'$\text{use}$': '$\text{uso}$'
+'$\emptyset'' \text{ complete}$': '$\emptyset'' \text{ completo}$'
+'$\text{c.e. in } \emptyset''$': '$\text{r.e. in } \emptyset''$'
+'$\emptyset'''' \text{ complete}$': '$\emptyset'''' \text{ completo}$'
+'$\text{c.e. in } \emptyset''''$': '$\text{r.e. in } \emptyset''''$'
+'$\emptyset'''''' \text{ complete}$': '$\emptyset'''''' \text{ completo}$'
+alt:
+  f5-ahier-post: 'Tre righe, per n = 0, 1, 2. Ogni riga ha tre caselle: Pi_n (decidibili per n = 0), poi r.e. nell''n-esimo salto dell''insieme vuoto, poi Sigma_{n+1}. Una freccia con la scritta «esiste» va dalla prima alla seconda casella, e una doppia freccia con la scritta «uso» unisce la seconda e la terza. Accanto alla terza casella: l''(n+1)-esimo salto dell''insieme vuoto è completo per Sigma_{n+1}.'

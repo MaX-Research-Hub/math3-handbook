@@ -1,0 +1,10 @@
+'$\text{all sets}$': '$\text{tutti gli insiemi}$'
+'$\text{decidable}$': '$\text{decidibili}$'
+'$\text{NP}$': '$\text{NP}$'
+'$\text{palindromes}$': '$\text{palindromi}$'
+'$\text{SAT}$': '$\text{SAT}$'
+'$\text{NP-complete}$': '$\text{NP-completi}$'
+'$\text{Presburger}$': '$\text{Presburger}$'
+'$\text{c.e.}$': '$\text{r.e.}$'
+alt:
+  f5-pnp-classes: 'Quattro regioni arrotondate annidate dentro una cornice con la scritta «tutti gli insiemi». La più interna è P, con i palindromi e BH. Attorno a essa NP, con SAT segnato come NP-completo. Attorno a quella gli insiemi decidibili, con l''aritmetica di Presburger. La più esterna è quella degli insiemi r.e., con K. Fuori da essa, dentro la cornice, il complementare di K.'

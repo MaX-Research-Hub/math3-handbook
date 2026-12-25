@@ -1,0 +1,2 @@
+alt:
+  f5-mrdp-bounded: 'Una tabella con tre colonne, k = 1, 2, 3. Riga 1 + 6k: 7, 13, 19. Riga c mod: 1, 2, 3. Riga e mod: 1, 4, 9. Una freccia porta a una casella: 1 + 6c = 1729 divide e meno c al quadrato, con c = 288 ed e = 1681.'

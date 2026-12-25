@@ -1,0 +1,11 @@
+'computability': 'calcolabilità'
+'complexity': 'complessità'
+'decidable sets': 'insiemi decidibili'
+'c.e. sets': 'insiemi r.e.'
+'NP': 'NP'
+'the halting set $K$': 'l''insieme di arresto $K$'
+'SAT': 'SAT'
+'many-one reductions': 'riduzioni molti-uno'
+'reductions in polynomial time': 'riduzioni in tempo polinomiale'
+alt:
+  f5-pnp-opening: 'Due colonne di quattro riquadri, calcolabilità a sinistra e complessità a destra, collegate riga per riga da linee: gli insiemi decidibili con P, gli insiemi r.e. con NP, l''insieme di arresto K con SAT, le riduzioni molti-uno con le riduzioni in tempo polinomiale.'

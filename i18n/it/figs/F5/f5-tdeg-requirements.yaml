@@ -1,0 +1,3 @@
+'$\text{higher priority}$': '$\text{priorità più alta}$'
+alt:
+  f5-tdeg-requirements: 'Otto caselle in fila, da R_0 a R_7. R_0 dice che chi_A differisce da phi^B_0, R_1 dice che chi_B differisce da phi^A_0, e così via fino a R_7, dove chi_B differisce da phi^A_3. Una freccia sotto punta a sinistra, con la scritta «priorità più alta».'

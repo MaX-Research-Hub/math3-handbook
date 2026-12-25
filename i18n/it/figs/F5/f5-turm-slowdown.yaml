@@ -1,0 +1,7 @@
+'$\text{one tape}$': '$\text{un nastro}$'
+'$\text{two tapes}$': '$\text{due nastri}$'
+'$\text{steps of Pal and Pal2}$': '$\text{passi di Pal e Pal2}$'
+'$\text{simulation}$': '$\text{simulazione}$'
+'$\text{steps of the one-tape simulation}$': '$\text{passi della simulazione su un nastro}$'
+alt:
+  f5-turm-slowdown: 'Due grafici in funzione di n, da 0 a 40. A sinistra: i passi della macchina con un nastro crescono come una parabola fino a 862, quelli della macchina con due nastri crescono come una retta fino a 124. A destra: i passi della simulazione con un nastro della macchina con due nastri crescono fino a 10 795, poco sotto la curva tratteggiata t al quadrato, che arriva a 15 376.'

@@ -1,0 +1,12 @@
+'register programs': 'programmi a registri'
+'Turing machines': 'macchine di Turing'
+'partial recursive functions': 'funzioni ricorsive parziali'
+'λ-calculus': 'λ-calcolo'
+'Chapter 2: the registers on a tape': 'Capitolo 2: i registri su un nastro'
+'Chapter 2: the tape in registers': 'Capitolo 2: il nastro nei registri'
+'compiler': 'compilatore'
+'normal form': 'forma normale'
+'a term for each function': 'un termine per ogni funzione'
+'a search for the normal form': 'una ricerca della forma normale'
+alt:
+  f5-lcalc-opening: 'Quattro riquadri arrotondati disposti a quadrato: i programmi a registri in alto a sinistra, le macchine di Turing in alto a destra, le funzioni ricorsive parziali in basso a sinistra e il λ-calcolo in basso a destra. Alcune frecce nei due versi collegano ogni coppia di riquadri vicini: in alto le due simulazioni del Capitolo 2, a sinistra il compilatore e la forma normale del Capitolo 4, in basso i due risultati di questo capitolo, un termine per ogni funzione e una ricerca della forma normale.'

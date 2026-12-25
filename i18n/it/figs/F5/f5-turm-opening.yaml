@@ -1,0 +1,6 @@
+'the tape after t steps, time going down': 'il nastro dopo t passi, il tempo va verso il basso'
+'walk right to the end': 'va a destra fino in fondo'
+'add 1 from the right, with a carry': 'somma 1 da destra, con il riporto'
+'walk back to the first symbol': 'torna al primo simbolo'
+alt:
+  f5-turm-opening: 'Una griglia di 11 righe e 6 colonne. La riga 0 mostra il nastro _1011_ con la testina sul primo 1, nello stato right. Nelle righe da 1 a 4 la testina si sposta di una cella a destra per ogni riga finché raggiunge la cella vuota dopo l''ingresso; nelle righe da 5 a 7 va a sinistra, trasformando 1, 1 in 0, 0 e poi lo 0 in 1 (stato carry); nelle righe 8 e 9 torna a sinistra (stato back) fino alla cella vuota prima della parola, e la riga 10 mostra 1100 con la testina sul primo 1 nello stato h.'

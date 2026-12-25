@@ -1,0 +1,2 @@
+alt:
+  f5-mrdp-register: 'Una tabella con otto colonne, t da 0 a 7, e nove righe. R_1: 4, 3, 2, 2, 1, 0, 0, 0. Z_1: 1 nei primi cinque passi. L_1, L_2, L_3, L_4: un singolo 1 in ogni colonna, sulla riga del passo corrispondente, con L_4 presente solo a t = 7. M_1: 1 a t = 0 e t = 3. X_1: 1 a t = 1, 2, 4 e 6. A destra di R_1 il suo valore 1116260 in base 32.'

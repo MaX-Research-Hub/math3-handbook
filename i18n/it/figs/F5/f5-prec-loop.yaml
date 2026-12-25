@@ -1,0 +1,4 @@
+'$\text{after each pass, on the input } R_1 = 4:$': '$\text{dopo ogni giro, sull''ingresso } R_1 = 4:$'
+'$\text{63 instructions in all; loop depth } 3$': '$\text{63 istruzioni in tutto; profondità dei cicli } 3$'
+alt:
+  f5-prec-loop: 'A sinistra, un programma LOOP di 13 righe: R0 prende 1, R2 prende 0, e un ciclo su R1 aggiunge 1 a R2, copia R0 in R3, pone R0 a 0 e aggiunge R2 volte R3 a R0 mediante due cicli annidati. A destra, la definizione fact(0) = 1, fact(y + 1) = mult(y + 1, fact(y)), e una tabella dei valori di R2 e R0 dopo ogni passaggio con ingresso 4: 1 e 1, 2 e 2, 3 e 6, 4 e 24.'

@@ -1,0 +1,5 @@
+'$\text{more than half}$': '$\text{più della metà}$'
+'$T \text{ proves } C(x) > L \text{ only here}$': '$T \text{ dimostra } C(x) > L \text{ solo qui}$'
+'$\text{true, unprovable in } T$': '$\text{vero, indimostrabile in } T$'
+alt:
+  f5-kolm-chaitin: 'Grafico schematico di C(x) in funzione della lunghezza n. La fascia compresa tra la retta n − 1 e la retta n + c è in grigio: più della metà delle stringhe di ogni lunghezza vi appartiene. Una retta orizzontale all''altezza L_T attraversa la fascia. Sotto di essa c''è la regione in cui la teoria T può dimostrare enunciati C(x) > L; sopra, gli enunciati veri C(x) > L_T che T non può dimostrare.'

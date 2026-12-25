@@ -1,0 +1,4 @@
+'$\text{code of } B$': '$\text{codice di } B$'
+'$\text{prints } x_L \text{ with } C(x_L) > L$': '$\text{stampa } x_L \text{ con } C(x_L) > L$'
+alt:
+  f5-kolm-berry: 'A sinistra: una barra divisa in due parti, il codice della macchina B e poi il numero L in binario. A destra: un grafico con L che va da 0 a 24. La retta L e la curva che cresce lentamente, il logaritmo in base 2 di L più 1 più c_B con c_B = 10, si incontrano vicino a L = 14, indicato con L_B. A destra di L_B la retta sta sopra la curva.'

@@ -1,0 +1,11 @@
+'$\beta \text{ function}$': '$\text{funzione } \beta$'
+'$\text{representability}$': '$\text{rappresentabilità}$'
+'$\text{diagonal lemma}$': '$\text{lemma diagonale}$'
+'$\text{Chapter 9}$': '$\text{Capitolo 9}$'
+'$\Sigma_1\text{-completeness}$': '$\text{completezza } \Sigma_1$'
+'$\text{inseparable sets}$': '$\text{insiemi inseparabili}$'
+'$\text{I am not provable}$': '$\text{non sono dimostrabile}$'
+'$\text{Rosser''s form}$': '$\text{forma di Rosser}$'
+'$\text{c.e.} = \Sigma_1$': '$\text{r.e.} = \Sigma_1$'
+alt:
+  f5-ginc-opening: 'Due file di tre riquadri collegati da frecce. La fila superiore, con la scritta F2: funzione beta, rappresentabilità, lemma diagonale, poi l''enunciato «non sono dimostrabile». La fila inferiore, con la scritta Capitolo 9: r.e. equivale a Sigma_1, completezza Sigma_1, insiemi inseparabili. Entrambe le file portano a un unico riquadro a destra: la forma di Rosser del primo teorema.'

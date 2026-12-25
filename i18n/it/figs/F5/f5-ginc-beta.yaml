@@ -1,0 +1,4 @@
+'$\text{place}$': '$\text{posto}$'
+'$60 \text{ entries } \beta(c, d, i), \quad d = 59!, \quad c \text{ of } 4891 \text{ digits}$': '$60 \text{ valori } \beta(c, d, i), \quad d = 59!, \quad c \text{ di } 4891 \text{ cifre}$'
+alt:
+  f5-ginc-beta: 'Una tabella con 12 colonne, da c_0 a c_11, e 5 righe: l''etichetta l e i registri R_0 a R_3. La colonna c_0 contiene 1, 0, 2, 1, 0 e l''ultima colonna c_11 contiene 7, 3, 0, 0, 0, e la macchina si ferma con 3 in R_0. Sotto le colonne sono indicate le posizioni 0, 5, 10, fino a 55, dove inizia ciascuna configurazione. Una riga sotto dice che le 60 voci sono beta(c, d, i) con d = 59 fattoriale e con un numero c di 4891 cifre.'

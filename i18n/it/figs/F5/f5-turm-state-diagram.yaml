@@ -1,0 +1,3 @@
+'$\sqcup/1,L\quad\text{(and } t_0 \text{ on } \sqcup)$': '$\sqcup/1,L\quad\text{(e } t_0 \text{ su } \sqcup)$'
+alt:
+  f5-turm-state-diagram: 'Diagramma a stati con nove cerchi. q0, a sinistra, ha frecce verso r0 in alto (0/vuoto, R) e r1 in basso (1/vuoto, R), e una freccia lunga in alto verso f (vuoto/1, L). r0 e r1 hanno un cappio su 0 e 1 che va a destra, e su una cella vuota passano a t0 e t1. t0 su 0 e t1 su 1 cancellano e passano a b, in mezzo, che ha un cappio verso sinistra e su una cella vuota ritorna a q0. t0 su 1 e t1 su 0 passano a x, che cancella verso sinistra e su una cella vuota scrive 0 e passa a f. t0 e t1 su una cella vuota scrivono 1 e passano a f. f va a destra nello stato di arresto h.'

@@ -1,0 +1,9 @@
+'input $u$': 'ingresso $u$'
+'write $z(u)$': 'scrivi $z(u)$'
+'$D$: is $z(u) \in \mathrm{BH}_2$?': '$D$: vale $z(u) \in \mathrm{BH}_2$?'
+'Loop: never halt': 'Loop: non si ferma mai'
+'halt': 'si ferma'
+'at the code $u$ of $N$, on $1$: $z(u) \in \mathrm{BH}_2$, so $N$ halts on $u$, but $N$ loops': 'sul codice $u$ di $N$, con $1$: $z(u) \in \mathrm{BH}_2$, quindi $N$ si ferma su $u$, ma $N$ gira per sempre'
+'on $0$: $N$ halts within $p(|u|) < 2^{|u|}$ steps, so $z(u) \in \mathrm{BH}_2$, but $D$ said no': 'con $0$: $N$ si ferma entro $p(|u|) < 2^{|u|}$ passi, quindi $z(u) \in \mathrm{BH}_2$, ma $D$ ha detto no'
+alt:
+  f5-pnp-hierarchy: 'Un diagramma di N. L''ingresso u entra in una casella: scrivi z(u). Una freccia porta a una casella: D, z(u) appartiene a BH_2? Una freccia con 1 porta a una casella Loop, non si ferma mai; una freccia con 0 porta a una casella «si ferma». Una cornice tratteggiata attorno alle caselle porta la scritta N. Sotto, due righe: sul codice u di N, con 1, z(u) sta in BH_2, quindi N si ferma su u, ma N gira per sempre; con 0, N si ferma entro p(|u|) passi, meno di 2 alla |u|, quindi z(u) sta in BH_2, ma D aveva detto di no.'

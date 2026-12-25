@@ -1,0 +1,7 @@
+'$\text{diagonal lemma}$': '$\text{lemma diagonale}$'
+'$\text{theorems of } T$': '$\text{teoremi di } T$'
+'$\text{hypothesis}$': '$\text{ipotesi}$'
+'$\text{choice of } L$': '$\text{scelta di } L$'
+'$\text{modus ponens}$': '$\text{modus ponens}$'
+alt:
+  f5-ginc-lob: 'Sei caselle in due file di tre, collegate da frecce, ciascuna un teorema di T. Fila superiore: L se e solo se Box L implica phi, per il lemma diagonale; poi Box L implica Box phi, per D1, D2 e D3; poi Box L implica phi, per l''ipotesi. Fila inferiore: L, per la scelta di L; poi Box L, per D1; poi phi, per modus ponens.'

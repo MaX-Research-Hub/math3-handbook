@@ -1,0 +1,2 @@
+alt:
+  f5-kolm-omega: 'Una scala che sale. La fase s va da 1 a 1024 su scala logaritmica e l''altezza è Omega_{H, s}, da 0,5 a 1. All''inizio i gradini sono grandi: 1/2 a s = 1, 25/32 a s = 4, 8017/8192 a s = 64. Più avanti sono piccoli, e a s = 1024 l''altezza è circa 0,991042, sotto la linea tratteggiata a 1.'

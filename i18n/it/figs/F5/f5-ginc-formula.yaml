@@ -1,0 +1,9 @@
+'$1\colon \mathrm{dec}(1, 4)$': '$1\colon \mathrm{dec}(1, 4)$'
+'$2\colon \mathrm{inc}(0)$': '$2\colon \mathrm{inc}(0)$'
+'$3\colon \mathrm{dec}(3, 1)$': '$3\colon \mathrm{dec}(3, 1)$'
+'$4\colon \mathrm{dec}(2, 7)$': '$4\colon \mathrm{dec}(2, 7)$'
+'$5\colon \mathrm{inc}(0)$': '$5\colon \mathrm{inc}(0)$'
+'$6\colon \mathrm{dec}(3, 4)$': '$6\colon \mathrm{dec}(3, 4)$'
+'$\text{total } 76$': '$\text{totale } 76$'
+alt:
+  f5-ginc-formula: 'Un albero. La radice è esiste c esiste d esiste t, su una congiunzione con tre figli: Init con 5 atomi, per ogni s < t su una disgiunzione, e Fin con 3 atomi. La disgiunzione ha sei figli, i passi delle istruzioni da 1 a 6: dec(1, 4) con 12 atomi, inc(0) con 10, dec(3, 1) con 12, dec(2, 7) con 12, inc(0) con 10 e dec(3, 4) con 12. L''arresto, istruzione 7, non ha passi. Il totale è di 76 atomi.'

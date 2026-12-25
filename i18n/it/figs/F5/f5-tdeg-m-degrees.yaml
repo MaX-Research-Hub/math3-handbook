@@ -1,0 +1,3 @@
+'$\text{evens}$': '$\text{pari}$'
+alt:
+  f5-tdeg-m-degrees: 'Un diagramma di sette nodi disposti su cinque righe. In basso, affiancati, gli m-gradi dell''insieme vuoto e di N. Da ciascuno sale un segmento verso il grado dei numeri pari. Da lì salgono due segmenti, verso K a sinistra e verso il complementare di K a destra. Da ciascuno di questi un segmento sale al loro join, e dal join un segmento sale a Tot, in cima.'

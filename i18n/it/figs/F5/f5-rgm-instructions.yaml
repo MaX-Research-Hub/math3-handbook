@@ -1,0 +1,6 @@
+'$\mathrm{inc}(r)$': '$\mathrm{inc}(r)$'
+'$\mathrm{dec}(r, k)$': '$\mathrm{dec}(r, k)$'
+'$\mathrm{halt}$': '$\mathrm{halt}$'
+'stop': 'fine'
+alt:
+  f5-rgm-instructions: 'Tre pannelli. A sinistra: una casella inc(r) alla casella j, con una freccia verso il basso alla casella j + 1 con la scritta R_r più 1. Al centro: una casella dec(r, k) alla casella j con due frecce, una verso il basso alla casella j + 1 con la scritta R_r maggiore di 0, decrementa 1, e una verso destra alla casella k con la scritta R_r uguale a 0. A destra: una casella halt senza frecce in uscita, con la scritta stop.'

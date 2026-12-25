@@ -1,0 +1,4 @@
+'$\text{reads } a = R \bmod 3 = 1$': '$\text{legge } a = R \bmod 3 = 1$'
+'$\text{writes } b = 2,\ \text{moves right}$': '$\text{scrive } b = 2,\ \text{va a destra}$'
+alt:
+  f5-turm-tape-as-numbers: 'Due nastri sulle celle da -3 a 3. In alto, il nastro 1 2 [1] 0 2 con la testina sull''1 centrale: le celle a sinistra della testina danno L = 5, le celle dalla testina in poi danno R = 19, e la testina legge R modulo 3 = 1. In basso, dopo aver scritto 2 e spostato a destra, il nastro 1 2 2 [0] 2 dà L = 17 = 3 volte 5 più 2 e R = 6 = (19 - 1 + 2) div 3.'

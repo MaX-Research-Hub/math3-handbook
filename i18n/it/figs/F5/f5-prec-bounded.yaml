@@ -1,0 +1,4 @@
+'$\text{first } y > 7 \text{ that is prime: } 11$': '$\text{primo } y > 7 \text{ che è primo: } 11$'
+'$\mu y \le 7! + 1\, [\, y > 7 \wedge y \text{ prime} \,] = 11; \quad \text{shaded: primes;} \quad \times\text{: the test fails}$': '$\mu y \le 7! + 1\, [\, y > 7 \wedge y \text{ primo} \,] = 11; \quad \text{in colore: primi;} \quad \times\text{: il test fallisce}$'
+alt:
+  f5-prec-bounded: 'Una fila di celle per y da 0 a 13, poi dei puntini e un''ultima cella 5041. Le celle 2, 3, 5 e 7 sono segnate come prime ma non soddisfano y > 7; le celle 8, 9 e 10 non superano il test; la cella 11 è piena, è il primo successo, e la ricerca si ferma lì. Dal limite 5041 una freccia dice che la ricerca si ferma al più tardi qui.'

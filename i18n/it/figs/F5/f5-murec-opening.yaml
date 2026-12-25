@@ -1,0 +1,13 @@
+'register programs': 'programmi a registri'
+'Turing machines': 'macchine di Turing'
+'partial recursive functions': 'funzioni ricorsive parziali'
+'Chapter 2: the registers on a tape': 'Capitolo 2: i registri su un nastro'
+'Chapter 2: the tape in registers': 'Capitolo 2: il nastro nei registri'
+'compiler': 'compilatore'
+'a program for each term': 'un programma per ogni termine'
+'normal form': 'forma normale'
+'a search for the run': 'una ricerca dell''esecuzione'
+'λ-calculus': 'λ-calcolo'
+'Chapter 5': 'Capitolo 5'
+alt:
+  f5-murec-opening: 'Tre riquadri arrotondati disposti a triangolo: i programmi a registri in alto a sinistra, le macchine di Turing in alto a destra e le funzioni ricorsive parziali in basso. Frecce nei due versi collegano i programmi a registri alle macchine di Turing, con le due simulazioni del Capitolo 2. Frecce nei due versi collegano le funzioni ricorsive parziali ai programmi a registri: il compilatore di questo capitolo in un verso, e la forma normale di Kleene nell''altro. Un riquadro tratteggiato per il λ-calcolo in basso a destra, unito da frecce tratteggiate, è il Capitolo 5.'

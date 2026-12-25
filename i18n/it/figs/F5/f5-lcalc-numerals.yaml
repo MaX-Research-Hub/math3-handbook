@@ -1,0 +1,2 @@
+alt:
+  f5-lcalc-numerals: 'Sette righe di termini lambda, numerate da 0 a 6. La riga 0 è il numerale due applicato a sé stesso, tutto sottolineato. Ciascuna riga successiva è il risultato della contrazione del redex sottolineato della riga precedente, e il redex si sposta verso l''interno sotto i lambda di x x''. La riga 6 è lambda x x''. x (x (x (x x''))), il numerale quattro.'

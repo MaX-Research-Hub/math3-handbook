@@ -1,0 +1,4 @@
+'$\text{jump}$': '$\text{salto}$'
+'$\text{degrees} \le \mathbf{0}''$': '$\text{gradi} \le \mathbf{0}''$'
+alt:
+  f5-tdeg-degrees: 'Una catena verticale 0, 0'', 0'''' con una freccia «salto» da ciascun elemento al successivo. Un rombo in grigio va da 0 a 0'' e porta la scritta «gradi minori o uguali a 0''». Al suo interno ci sono a a sinistra e b a destra, entrambi collegati a 0 in basso e al loro join in alto, che sta sotto 0''. Un rombo tratteggiato da 0'' a 0'''' contiene i gradi compresi tra 0'' e 0''''.'

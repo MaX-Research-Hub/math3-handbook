@@ -1,0 +1,2 @@
+alt:
+  f5-pnp-tableau: 'Una griglia di 6 righe e 6 colonne, con le righe da R_0 a R_5 dall''alto in basso e le celle da 0 a 5 da sinistra a destra. La riga 0 contiene 1, 0, 1, 1, vuoto, vuoto, e le altre righe contengono gli stessi simboli. La testina, in risalto, si sposta di una cella a destra per ogni riga, negli stati E, O, O, E, O, e nella riga 5 è di nuovo sulla cella 3, nello stato H. Le celle da 0 a 2 della riga 1 e la cella 1 della riga 2 sono incorniciate.'

@@ -84,7 +84,7 @@ Scegliamo $n$ abbastanza grande perché la stima del punto 4 sia minore di 1. Pe
 La @fig:elem-niven-integrand mostra la funzione integranda del punto 4, con $a = \pi$ e $b = 1$ (non esistono interi $a$ e $b$, ma la forma è la stessa). La vetta è in $\pi/2$, e ha altezza $(\pi^2/4)^n/n!$: 2.467, 3.044, 1.544 e 0.313 per $n = 1, 2, 4, 6$. Il fattoriale alla fine vince, come nella @prop:exp-dominates-polynomials.
 
 ::: figure fig:elem-niven-integrand {fig=n1-niven-integrand width=0.8}
-La funzione integranda $f(x) \sin x$ della dimostrazione di Niven, disegnata con $a = \pi$ e $b = 1$, per $n = 1, 2, 4, 6$. È positivo su $(0, \pi)$ e simmetrico rispetto a $\pi/2$. La sua altezza cresce dapprima e poi decade a 0 come $(\pi^2/4)^n / n!$.
+La funzione integranda $f(x) \sin x$ della dimostrazione di Niven, disegnata con $a = \pi$ e $b = 1$, per $n = 1, 2, 4, 6$. È positiva su $(0, \pi)$ e simmetrica rispetto a $\pi/2$. La sua altezza cresce dapprima e poi decade a 0 come $(\pi^2/4)^n / n!$.
 :::
 
 La positività nel punto 4 usa questo fatto: una funzione continua che è almeno 0 su $[c, d]$ e positiva in un punto ha integrale positivo. La funzione è maggiore della metà del suo valore in quel punto su un intervallo breve, per continuità, e il @thm:integral-properties dà una stima dal basso dell'integrale con l'integrale su quell'intervallo.

@@ -44,5 +44,5 @@ L'integrale di Riemann ha una seconda debolezza, che condusse Lebesgue a un nuov
 ::: check chk:ri-not-integrable
 1. Sia $f(x) = x$ per $x$ razionale e $f(x) = 0$ per $x$ irrazionale, su $[0, 1]$. Calcola $U(f, P_n)$ e $L(f, P_n)$ per $n$ pezzi uguali. La funzione $f$ è integrabile?
 2. Dimostra che l'insieme $\{1, \tfrac12, \tfrac13, \dots\}$ ha misura zero costruendo una copertura.
-3. Usa il @rem:ri-lebesgue per stabilire se la funzione che vale 1 su $\{1, \tfrac12, \tfrac13, \dots\}$ e 0 altrove su $[0, 1]$ è integrabile.
+3. Usa l'@rem:ri-lebesgue per stabilire se la funzione che vale 1 su $\{1, \tfrac12, \tfrac13, \dots\}$ e 0 altrove su $[0, 1]$ è integrabile.
 :::

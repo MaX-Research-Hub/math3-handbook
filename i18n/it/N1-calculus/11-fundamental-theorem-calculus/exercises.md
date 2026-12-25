@@ -156,7 +156,7 @@ Nel 1881 Vito Volterra, allora studente a Pisa, costruì una funzione $V$ su $[0
 2. Sia $k(x) = x^2 \sin(1/x)$ per $x > 0$ e $k(0) = 0$. Su un intervallo rimosso $(\alpha, \beta)$, sia $\gamma$ il più grande punto in $(\alpha, \tfrac{\alpha + \beta}{2}]$ tale che $k'(\gamma - \alpha) = 0$. Definisci $V(x) = k(x - \alpha)$ su $(\alpha, \gamma]$, $V(x) = k(\gamma - \alpha)$ su $[\gamma, \alpha + \beta - \gamma]$, e $V(x) = k(\beta - x)$ su $[\alpha + \beta - \gamma, \beta)$. Sia $V = 0$ su $C$. Dimostra che $V$ è derivabile su ogni intervallo rimosso, con $|V'| \le 3$.
 3. Dimostra che $V'(c) = 0$ in ogni $c \in C$. Usa $|V(x)| \le (x - c)^2$, che vale poiché la distanza da $x$ all'estremo più vicino del suo intervallo rimosso è al massimo $|x - c|$.
 4. Dimostra che intorno a ogni punto di $C$ ci sono punti in cui $V'$ è vicino a 1 e punti in cui $V'$ è vicino a $-1$. Deduci che $M_k - m_k \ge 1$ su ogni pezzo di una partizione che contiene un punto di $C$ al suo interno.
-5. I pezzi che non contengono punti di $C$ stanno in intervalli rimossi, quindi la loro lunghezza totale è al massimo $\tfrac12$. Deduci che $U(V', P) - L(V', P)$ è almeno circa $\tfrac12$ per ogni partizione $P$, dunque $V'$ non è integrabile. Confronta con il @rem:ri-lebesgue.
+5. I pezzi che non contengono punti di $C$ stanno in intervalli rimossi, quindi la loro lunghezza totale è al massimo $\tfrac12$. Deduci che $U(V', P) - L(V', P)$ è almeno circa $\tfrac12$ per ogni partizione $P$, dunque $V'$ non è integrabile. Confronta con l'@rem:ri-lebesgue.
 :::
 
 ## Parliamone

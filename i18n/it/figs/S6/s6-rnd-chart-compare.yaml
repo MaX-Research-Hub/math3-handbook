@@ -1,0 +1,11 @@
+# The labels and the alt text of figs/S6/s6-rnd-chart-compare.py in Italian.
+decimals: comma
+points: comma
+'ones': 'unità'
+'tenths': 'decimi'
+'hundredths': 'centesimi'
+'Lan': 'Lan'
+'Ben': 'Ben'
+'Kim': 'Kim'
+alt:
+  s6-rnd-chart-compare: 'Una tabella del valore posizionale con unità, decimi e centesimi. Le righe sono Lan 2,30, Ben 2,25 e Kim 2,08. Lo 0 alla fine di 2,30 è grigio. La colonna dei decimi è dentro una cornice.'

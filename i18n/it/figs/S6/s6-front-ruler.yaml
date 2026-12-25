@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/S6/s6-front-ruler.py in Italian.
+decimals: comma
+'cm': 'cm'
+alt:
+  s6-front-ruler: 'Un righello da 0 a 10 centimetri con le tacche dei millimetri. Una matita va da 0 a 7,3 centimetri. Una graffa mostra che 1 centimetro è 10 millimetri.'

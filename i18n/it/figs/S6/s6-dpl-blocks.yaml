@@ -1,0 +1,8 @@
+# The labels and the alt text of figs/S6/s6-dpl-blocks.py in Italian.
+decimals: comma
+'one': 'uno'
+'one tenth': 'un decimo'
+'one hundredth': 'un centesimo'
+'one thousandth': 'un millesimo'
+alt:
+  s6-dpl-blocks: 'Quattro blocchi in base dieci: un cubo grande etichettato 1, una piastra etichettata 0,1, una barra etichettata 0,01 e un cubetto etichettato 0,001.'

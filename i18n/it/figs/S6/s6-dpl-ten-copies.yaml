@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/S6/s6-dpl-ten-copies.py in Italian.
+decimals: comma
+alt:
+  s6-dpl-ten-copies: 'Due quadrati da cento. Nel primo, 4 caselle in cima a ciascuna delle 10 colonne sono colorate: dieci copie di 0,04. Nel secondo le stesse 40 caselle riempiono 4 colonne intere: 0,4.'

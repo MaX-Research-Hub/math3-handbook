@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/S6/s6-rep-sixth.py in Italian.
+decimals: comma
+points: comma
+alt:
+  s6-rep-sixth: 'La divisione in colonna di 1,0000 per 6. Il quoziente è 0,1666. Il primo resto è 4 e dopo ogni passo il resto è di nuovo 4.'

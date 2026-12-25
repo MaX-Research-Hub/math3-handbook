@@ -1,0 +1,7 @@
+# The labels and the alt text of figs/S6/s6-lgraph-opening.py in Italian.
+decimals: comma
+'time': 'ora'
+'time (o''clock)': 'ora'
+'temperature in °C': 'temperatura in °C'
+alt:
+  s6-lgraph-opening: 'Una tabella delle temperature alle 6, 8, 10, 12, 14, 16 e 18: 12, 16, 20, 24, 26, 21 e 18 gradi, e una griglia con le prime tre letture segnate come punti.'

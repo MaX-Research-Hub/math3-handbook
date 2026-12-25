@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/S6/s6-dpl-zoom.py in Italian.
+decimals: comma
+alt:
+  s6-dpl-zoom: 'Tre linee dei numeri. Quella in alto va da 0 a 1 in decimi. Quella in mezzo va da 0,3 a 0,4 in centesimi. Quella in basso va da 0,34 a 0,35 in millesimi e ha un punto a 0,347.'

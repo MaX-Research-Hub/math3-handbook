@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/S6/s6-rnd-squares-compare.py in Italian.
+decimals: comma
+alt:
+  s6-rnd-squares-compare: 'Due quadrati da cento. Il primo mostra 0,3 con 3 colonne intere colorate. Il secondo mostra 0,25 con 2 colonne intere e altre 5 caselle colorate. La parte colorata del primo è più grande.'

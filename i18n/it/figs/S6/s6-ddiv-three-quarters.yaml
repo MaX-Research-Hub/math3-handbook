@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/S6/s6-ddiv-three-quarters.py in Italian.
+decimals: comma
+'(a)~3 wholes': '(a)~3 interi'
+'(b)~one share': '(b)~una parte'
+alt:
+  s6-ddiv-three-quarters: 'Tre quadrati da cento, ognuno diviso in quattro blocchi uguali di 25 caselle, con un blocco colorato in ciascuno. I tre blocchi colorati riempiono tre quarti di un quadrato da cento: 75 caselle.'

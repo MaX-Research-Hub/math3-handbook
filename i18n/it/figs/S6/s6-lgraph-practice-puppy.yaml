@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/S6/s6-lgraph-practice-puppy.py in Italian.
+decimals: comma
+'age in months': 'età in mesi'
+'mass in kg': 'massa in kg'
+alt:
+  s6-lgraph-practice-puppy: 'Un grafico a linee della massa di un cucciolo dal secondo al settimo mese, con una scala da 0 a 8 chilogrammi e una linea per ogni mezzo chilogrammo.'

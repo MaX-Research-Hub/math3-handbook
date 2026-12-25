@@ -1,0 +1,8 @@
+# The labels and the alt text of figs/S6/s6-tenth-count.py in Italian.
+decimals: comma
+'3 full columns: 3 tenths,': '3 colonne intere: 3 decimi,'
+'that is 30 hundredths.': 'cioè 30 centesimi.'
+'5 more cells: 5 hundredths.': 'Altre 5 caselle: 5 centesimi.'
+'In all: 35 hundredths, 0.35.': 'In tutto: 35 centesimi, 0.35.'
+alt:
+  s6-tenth-count: 'Un quadrato da cento con 3 colonne e altre 5 caselle colorate. Le colonne si contano 10, 20, 30 e le caselle in più 31-35. Il testo dice 3 decimi e 5 centesimi, in tutto 35 centesimi.'

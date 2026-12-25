@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/S6/s6-dpl-game-cards.py in Italian.
+decimals: comma
+alt:
+  s6-dpl-game-cards: 'Sei carte colorate: per 10, per 100, per 1000, diviso 10, diviso 100 e diviso 1000. Sotto di esse, una carta con il numero 4,8, una carta girata e una carta con il numero 0,048.'

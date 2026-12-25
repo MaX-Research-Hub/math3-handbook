@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/S6/s6-lgraph-game.py in Italian.
+decimals: comma
+'time in minutes': 'tempo in minuti'
+'depth in cm': 'profondità in cm'
+alt:
+  s6-lgraph-game: 'Un grafico della profondità dell''acqua in una vasca per 18 minuti in sei tratti: A sale a 20, B è piatto, C sale a 28, D è piatto, E scende a 20, F scende a 0.'

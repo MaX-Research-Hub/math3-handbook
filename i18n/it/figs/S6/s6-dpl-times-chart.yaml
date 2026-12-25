@@ -1,0 +1,11 @@
+# The labels and the alt text of figs/S6/s6-dpl-times-chart.py in Italian.
+decimals: comma
+points: comma
+'hundreds': 'centinaia'
+'tens': 'decine'
+'ones': 'unità'
+'tenths': 'decimi'
+'hundredths': 'centesimi'
+'thousandths': 'millesimi'
+alt:
+  s6-dpl-times-chart: 'Una tabella del valore posizionale dalle centinaia ai millesimi, con le righe 0,347; 3,47; 34,7 e 347. Delle frecce collegano ogni cifra alla stessa cifra una posizione a sinistra nella riga successiva, con l''etichetta per 10.'

@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/S6/s6-lgraph-steep.py in Italian.
+decimals: comma
+'week': 'settimana'
+'height in cm': 'altezza in cm'
+alt:
+  s6-lgraph-steep: 'Il grafico a linee della pianta di fagiolo. Sotto ogni tratto un gradino tratteggiato mostra la crescita di quella settimana: 1,5; 2,5; 4,5; 3,5; 1,5 e 0,5 centimetri. Il tratto dalla settimana 2 alla settimana 3 è il più ripido.'

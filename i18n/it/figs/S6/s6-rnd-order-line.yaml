@@ -1,0 +1,7 @@
+# The labels and the alt text of figs/S6/s6-rnd-order-line.py in Italian.
+decimals: comma
+'Kim': 'Kim'
+'Ben': 'Ben'
+'Lan': 'Lan'
+alt:
+  s6-rnd-order-line: 'Una linea dei numeri da 2 a 2,5 in centesimi. Punti a 2,08 per Kim, 2,25 per Ben e 2,3 per Lan, in questo ordine da sinistra a destra.'

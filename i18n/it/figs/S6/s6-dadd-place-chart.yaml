@@ -1,0 +1,8 @@
+# The labels and the alt text of figs/S6/s6-dadd-place-chart.py in Italian.
+decimals: comma
+points: comma
+'ones': 'unità'
+'tenths': 'decimi'
+'hundredths': 'centesimi'
+alt:
+  s6-dadd-place-chart: 'Una tabella del valore posizionale con le colonne unità, decimi e centesimi. Le righe sono 2,35; 1,4 e la somma 3,75.'

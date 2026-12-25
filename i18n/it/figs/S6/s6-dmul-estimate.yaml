@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/S6/s6-dmul-estimate.py in Italian.
+decimals: comma
+alt:
+  s6-dmul-estimate: 'Una linea dei numeri da 10 a 22. Punti vuoti a 12 e 20 con scritto 3 per 4 e 4 per 5. Un punto pieno a 14,4 tra i due con scritto 3,2 per 4,5.'

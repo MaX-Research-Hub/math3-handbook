@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/S6/s6-ddiv-shrink.py in Italian.
+decimals: comma
+alt:
+  s6-ddiv-shrink: 'Cinque barre per 3 diviso 3; 1,5; 1; 0,5 e 0,25. Sono lunghe 1, 2, 3, 6 e 12. Una linea tratteggiata a 3 mostra che le ultime due barre sono più lunghe di 3.'

@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/S6/s6-dmul-split.py in Italian.
+decimals: comma
+alt:
+  s6-dmul-split: 'Un rettangolo largo 2,3 e alto 1,4, diviso in quattro parti dalle larghezze 2 e 0,3 e dalle altezze 1 e 0,4. Le parti sono 2; 0,3; 0,8 e 0,12.'

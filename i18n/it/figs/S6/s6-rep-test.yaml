@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/S6/s6-rep-test.py in Italian.
+decimals: comma
+'ends': 'finisce'
+'does not end': 'non finisce'
+alt:
+  s6-rep-test: 'Due catene di divisioni. A sinistra: 40, poi diviso 2 fa 20, diviso 2 fa 10, diviso 2 fa 5, diviso 5 fa 1, quindi il decimale finisce. A destra: 12, poi diviso 2 fa 6, diviso 2 fa 3, e 3 non si può dividere né per 2 né per 5, quindi il decimale non finisce.'

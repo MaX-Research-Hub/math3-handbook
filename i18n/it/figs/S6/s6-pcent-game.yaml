@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/S6/s6-pcent-game.py in Italian.
+decimals: comma
+alt:
+  s6-pcent-game: 'Nove carte in una griglia, mescolate. Mostrano tre quarti; 0,75; 75 per cento; un quinto; 0,2; 20 per cento; un decimo; 0,1 e 10 per cento.'

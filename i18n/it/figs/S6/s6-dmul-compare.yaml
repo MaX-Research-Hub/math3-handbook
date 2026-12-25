@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/S6/s6-dmul-compare.py in Italian.
+decimals: comma
+alt:
+  s6-dmul-compare: 'Una linea dei numeri da 0 a 13. Tre frecce partono da 0. La prima finisce a 4 e rappresenta 8 per 0,5. La seconda finisce a 8 e rappresenta 8 per 1. La terza finisce a 12 e rappresenta 8 per 1,5.'

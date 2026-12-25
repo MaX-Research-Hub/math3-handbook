@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/S6/s6-tenth-strip.py in Italian.
+decimals: comma
+alt:
+  s6-tenth-strip: 'Due strisce, ognuna divisa in 10 parti uguali. La prima ha 1 parte colorata, etichettata un decimo, 0,1. La seconda ha 3 parti colorate, etichettate tre decimi, 0,3.'

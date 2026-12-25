@@ -1,0 +1,7 @@
+# The labels and the alt text of figs/S6/s6-pcof-opening.py in Italian.
+decimals: comma
+'$\text{pay } 30$': '$\text{paghi } 30$'
+'$\text{save } 10$': '$\text{risparmi } 10$'
+'off': 'sconto'
+alt:
+  s6-pcof-opening: 'Un cartello dice 25 per cento di sconto. Una barra di 40 è divisa in 4 parti di 10. Tre parti sono colorate: si paga 30. Una parte è tratteggiata: si risparmia 10.'

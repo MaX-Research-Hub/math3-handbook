@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/S6/s6-metric-zoom.py in Italian.
+decimals: comma
+'$\text{10 dm}$': '$\text{10 dm}$'
+'$\text{1 dm}$': '$\text{1 dm}$'
+alt:
+  s6-metric-zoom: 'Un metro diviso in 10 decimetri, un decimetro diviso in 10 centimetri e un centimetro diviso in 10 millimetri.'

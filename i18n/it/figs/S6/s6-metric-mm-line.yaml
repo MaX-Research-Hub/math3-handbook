@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/S6/s6-metric-mm-line.py in Italian.
+decimals: comma
+'cm': 'cm'
+'mm': 'mm'
+alt:
+  s6-metric-mm-line: 'Una linea dei numeri da 4 a 5 centimetri in decimi, con i millimetri da 40 a 50 sopra le tacche e un punto a 4,6 centimetri.'

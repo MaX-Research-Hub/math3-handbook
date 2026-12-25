@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/S6/s6-rnd-same-line.py in Italian.
+decimals: comma
+alt:
+  s6-rnd-same-line: 'Due linee dei numeri da 0 a 1. Quella in alto è divisa in decimi con un punto a 0,3. Quella in basso è divisa in centesimi con un punto a 0,30. Una linea tratteggiata mostra che i punti si trovano nella stessa posizione.'

@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/S6/s6-rep-calculator.py in Italian.
+decimals: comma
+alt:
+  s6-rep-calculator: 'Due schermi di calcolatrice. Il primo, per 1 diviso 3, mostra 0,3333333. Il secondo, per 2 diviso 3, mostra 0,6666667.'

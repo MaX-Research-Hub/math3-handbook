@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/S6/s6-tenth-opening.py in Italian.
+decimals: comma
+'$\text{Ben}$': '$\text{Ben}$'
+'$\text{Lan}$': '$\text{Lan}$'
+alt:
+  s6-tenth-opening: 'Un metro da 0 a 2 metri con le tacche dei decimi. Il salto di Ben termina sulla tacca 1,3. Il salto di Lan termina tra le tacche 1,2 e 1,3.'

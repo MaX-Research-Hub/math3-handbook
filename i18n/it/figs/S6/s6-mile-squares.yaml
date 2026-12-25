@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/S6/s6-mile-squares.py in Italian.
+decimals: comma
+alt:
+  s6-mile-squares: 'Due quadrati da cento. Il primo ha 4 colonne intere e altre 7 caselle colorate. Il secondo ha 6 caselle colorate.'

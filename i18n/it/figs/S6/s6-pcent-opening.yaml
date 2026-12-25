@@ -1,0 +1,7 @@
+# The labels and the alt text of figs/S6/s6-pcent-opening.py in Italian.
+decimals: comma
+'tomatoes: 35 plots': 'pomodori: 35 aiuole'
+'beans: 20 plots': 'fagioli: 20 aiuole'
+'flowers: 45 plots': 'fiori: 45 aiuole'
+alt:
+  s6-pcent-opening: 'Un orto diviso in 100 aiuole uguali: 35 aiuole di pomodori sono colorate, 20 aiuole di fagioli sono tratteggiate e 45 aiuole di fiori restano bianche.'

@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/S6/s6-rep-power-of-ten.py in Italian.
+decimals: comma
+alt:
+  s6-rep-power-of-ten: 'Due frazioni trasformate in numeri decimali. 7 ventesimi per 5 su 5 dà 35 centesimi, 0,35. 3 ottavi per 125 su 125 dà 375 millesimi, 0,375. Sotto, 20 è 2 per 2 per 5 e 8 è 2 per 2 per 2.'

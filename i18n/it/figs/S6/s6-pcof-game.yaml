@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/S6/s6-pcof-game.py in Italian.
+decimals: comma
+'Ben': 'Ben'
+'Lan': 'Lan'
+alt:
+  s6-pcof-game: 'Due giocatori. Ben ha le carte 80 e 25 per cento. Lan ha le carte 200 e 10 per cento.'

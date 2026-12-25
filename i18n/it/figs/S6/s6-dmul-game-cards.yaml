@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/S6/s6-dmul-game-cards.py in Italian.
+decimals: comma
+alt:
+  s6-dmul-game-cards: 'Otto carte disposte su due righe. Le carte mostrano 0,5; 1,2; 0,9; 2,5; 0,1; 1,05; 0,75 e 3.'

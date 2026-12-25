@@ -1,0 +1,8 @@
+# The labels and the alt text of figs/S6/s6-dadd-carry-steps.py in Italian.
+decimals: comma
+points: comma
+'(a)~hundredths': '(a)~centesimi'
+'(b)~tenths': '(b)~decimi'
+'(c)~ones': '(c)~unità'
+alt:
+  s6-dadd-carry-steps: '3,67 più 2,85 in colonna in tre passi. I centesimi danno 12, quindi si scrive 2 e si riporta 1 decimo. I decimi danno 15, quindi si scrive 5 e si riporta 1 unità. Le unità danno 6. La somma è 6,52.'

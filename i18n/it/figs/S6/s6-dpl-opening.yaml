@@ -1,0 +1,8 @@
+# The labels and the alt text of figs/S6/s6-dpl-opening.py in Italian.
+decimals: comma
+'1 sheet': '1 foglio'
+'10 sheets': '10 fogli'
+'100 sheets': '100 fogli'
+'1000 sheets': '1000 fogli'
+alt:
+  s6-dpl-opening: 'Quattro mucchi di fogli visti di lato, disegnati in scala. Un foglio è spesso 0,1 mm, 10 fogli sono 1 mm, 100 fogli sono 10 mm e 1000 fogli sono alti 100 mm.'

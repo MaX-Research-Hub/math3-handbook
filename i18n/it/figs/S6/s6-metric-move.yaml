@@ -1,0 +1,10 @@
+# The labels and the alt text of figs/S6/s6-metric-move.py in Italian.
+decimals: comma
+points: comma
+'hundreds': 'centinaia'
+'tens': 'decine'
+'ones': 'unità'
+'tenths': 'decimi'
+'hundredths': 'centesimi'
+alt:
+  s6-metric-move: 'Una tabella del valore posizionale. La riga 2,45 metri diventa 245 centimetri: ogni cifra si sposta di due posizioni verso sinistra.'

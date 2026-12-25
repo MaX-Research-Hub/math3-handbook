@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/S6/s6-ddiv-opening.py in Italian.
+decimals: comma
+'3 friends': '3 amici'
+'cups': 'tazzine'
+alt:
+  s6-ddiv-opening: 'Due caraffe da 1,5 litri. La prima è divisa in 3 parti uguali da 0,5 litri. La seconda è divisa in 6 tazzine da 0,25 litri.'

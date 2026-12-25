@@ -1,0 +1,15 @@
+# The labels and the alt text of figs/S6/s6-lgraph-practice-two.py in Italian.
+decimals: comma
+'Mon': 'lun'
+'Tue': 'mar'
+'Wed': 'mer'
+'Thu': 'gio'
+'Fri': 'ven'
+'Sat': 'sab'
+'Sun': 'dom'
+'day': 'giorno'
+'temperature in °C': 'temperatura in °C'
+'Hilltown': 'Colle'
+'Seaside': 'Marina'
+alt:
+  s6-lgraph-practice-two: 'Due grafici a linee su una stessa griglia: la temperatura di mezzogiorno per una settimana a Colle, una linea continua, e a Marina, una linea tratteggiata. Le linee si incrociano tra mercoledì e giovedì.'

@@ -1,0 +1,9 @@
+# The labels and the alt text of figs/S6/s6-dpl-expanded.py in Italian.
+decimals: comma
+points: comma
+'ones': 'unità'
+'tenths': 'decimi'
+'hundredths': 'centesimi'
+'thousandths': 'millesimi'
+alt:
+  s6-dpl-expanded: 'Una tabella del valore posizionale con unità, decimi, centesimi e millesimi. Le righe contengono 2; 0,3; 0,04 e 0,005, con segni più, e l''ultima riga contiene la loro somma 2,345.'

@@ -1,0 +1,8 @@
+# The labels and the alt text of figs/S6/s6-pcof-tags.py in Italian.
+decimals: comma
+'$50\,\% \text{ off}$': '$-50\,\%$'
+'$25\,\% \text{ off}$': '$-25\,\%$'
+'$10\,\% \text{ off}$': '$-10\,\%$'
+'$20\,\% \text{ off}$': '$-20\,\%$'
+alt:
+  s6-pcof-tags: 'Quattro cartellini con il prezzo. A: 60, sconto del 50 per cento. B: 80, sconto del 25 per cento. C: 120, sconto del 10 per cento. D: 250, sconto del 20 per cento.'

@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/S6/s6-rep-long-seven.py in Italian.
+decimals: comma
+points: comma
+alt:
+  s6-rep-long-seven: 'La divisione in colonna di 1,000000 per 7. Il quoziente è 0,142857. I resti sono 3, 2, 6, 4, 5 e poi di nuovo 1.'

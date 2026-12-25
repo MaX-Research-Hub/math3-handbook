@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/S6/s6-mile-graph.py in Italian.
+decimals: comma
+'time (o''clock)': 'ora'
+'temperature (°C)': 'temperatura (°C)'
+alt:
+  s6-mile-graph: 'Un grafico a linee della temperatura dalle 6 alle 18. Sale da 12 gradi a 25 gradi alle 14 e poi scende a 20 gradi.'

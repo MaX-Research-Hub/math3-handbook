@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/S6/s6-dadd-sub-columns.py in Italian.
+decimals: comma
+points: comma
+alt:
+  s6-dadd-sub-columns: '5,20 meno 1,75 in colonna. Il 5 è cancellato e diventa 4, il 2 diventa 11 e lo 0 diventa 10. La differenza è 3,45.'

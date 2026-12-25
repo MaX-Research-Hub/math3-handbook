@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/S6/s6-pcent-fifths.py in Italian.
+decimals: comma
+'20 cells': '20 caselle'
+alt:
+  s6-pcent-fifths: 'Un quadrato da cento diviso in 5 fasce uguali di 20 caselle. Tre fasce sono colorate, 60 caselle.'

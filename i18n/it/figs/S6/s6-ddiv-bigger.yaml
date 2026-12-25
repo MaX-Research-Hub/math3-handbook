@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/S6/s6-ddiv-bigger.py in Italian.
+decimals: comma
+alt:
+  s6-ddiv-bigger: 'Tre linee dei numeri da 0 a 6. La prima ha 3 salti di 2, la seconda ha 6 salti di 1 e la terza ha 12 salti di 0,5.'

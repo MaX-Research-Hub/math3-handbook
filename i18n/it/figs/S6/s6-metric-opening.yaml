@@ -1,0 +1,9 @@
+# The labels and the alt text of figs/S6/s6-metric-opening.py in Italian.
+decimals: comma
+'cm': 'cm'
+'top of Ben''s head': 'testa di Ben'
+'Ben:': 'Ben:'
+'Kim:': 'Kim:'
+'Lan:': 'Lan:'
+alt:
+  s6-metric-opening: 'Una scala per misurare l''altezza da 100 a 150 centimetri con un''asticella a 132 centimetri. Ben scrive 1,32 m, Kim scrive 132 cm e Lan scrive 1320 mm.'

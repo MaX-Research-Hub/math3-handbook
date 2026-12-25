@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/S6/s6-lgraph-decimal-scale.py in Italian.
+decimals: comma
+'time (o''clock)': 'ora'
+'temperature in °C': 'temperatura in °C'
+alt:
+  s6-lgraph-decimal-scale: 'Un grafico a linee della temperatura di Kim dalle 8 alle 18. La scala parte da 36 dopo un''interruzione a zigzag, con una linea per ogni 0,2 gradi e i numeri 36, 37, 38 e 39.'

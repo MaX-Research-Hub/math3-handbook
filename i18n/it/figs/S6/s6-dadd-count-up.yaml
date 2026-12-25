@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/S6/s6-dadd-count-up.py in Italian.
+decimals: comma
+alt:
+  s6-dadd-count-up: 'Una linea dei numeri da 1 a 6. I salti vanno da 1,75 a 2, da 2 a 5 e da 5 a 5,2. Sono etichettati 0,25; 3 e 0,2.'

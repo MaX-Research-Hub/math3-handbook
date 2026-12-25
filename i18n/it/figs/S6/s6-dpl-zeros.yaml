@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/S6/s6-dpl-zeros.py in Italian.
+decimals: comma
+alt:
+  s6-dpl-zeros: 'Due quadrati da cento. Nel primo, 50 caselle sono colorate per rappresentare 0,5. Nel secondo, 5 caselle sono colorate per rappresentare 0,05.'

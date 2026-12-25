@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/S6/s6-ddiv-practice.py in Italian.
+decimals: comma
+alt:
+  s6-ddiv-practice: 'Due linee dei numeri. (a) Da 0 a 3 in decimi, con 5 salti di 0,6. (b) Da 0 a 1 in passi di 0,05, con 4 salti di 0,25.'

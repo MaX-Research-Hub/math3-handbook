@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/S6/s6-ddiv-units.py in Italian.
+decimals: comma
+'cm': 'cm'
+alt:
+  s6-ddiv-units: 'Un nastro di 1,2 metri tagliato in 4 pezzi da 0,3 metri. Una scala sopra indica 0; 0,3; 0,6; 0,9 e 1,2 metri. Una scala sotto indica 0, 30, 60, 90 e 120 centimetri.'

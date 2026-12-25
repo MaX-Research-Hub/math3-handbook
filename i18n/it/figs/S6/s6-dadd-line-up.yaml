@@ -1,0 +1,7 @@
+# The labels and the alt text of figs/S6/s6-dadd-line-up.py in Italian.
+decimals: comma
+points: comma
+'(a)~last digits lined up': '(a)~ultime cifre allineate'
+'(b)~points lined up': '(b)~virgole allineate'
+alt:
+  s6-dadd-line-up: 'Due modi di scrivere in colonna 2,35 più 1,4. Nel primo le ultime cifre sono una sotto l''altra e la somma è 2,49, che è sbagliato. Nel secondo le virgole sono una sotto l''altra, 1,4 è scritto come 1,40, e la somma è 3,75.'

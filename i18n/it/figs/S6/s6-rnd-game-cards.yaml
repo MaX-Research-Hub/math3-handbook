@@ -1,0 +1,7 @@
+# The labels and the alt text of figs/S6/s6-rnd-game-cards.py in Italian.
+decimals: comma
+points: comma
+'Lan': 'Lan'
+'Ben': 'Ben'
+alt:
+  s6-rnd-game-cards: 'Tre carte con cifre, 6, 2 e 9. Sotto di esse, due lavagne. La lavagna di Lan mostra 6,92 e quella di Ben mostra 2,69.'

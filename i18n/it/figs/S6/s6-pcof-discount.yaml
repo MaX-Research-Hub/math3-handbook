@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/S6/s6-pcof-discount.py in Italian.
+decimals: comma
+'$\text{pay } 64 = 80\,\%$': '$\text{paghi } 64 = 80\,\%$'
+'$\text{off } 16$': '$\text{sconto } 16$'
+alt:
+  s6-pcof-discount: 'Una barra per un prezzo di 80 divisa in 5 parti di 16. Quattro parti sono colorate: 64 da pagare, l''80 per cento. Una parte è tratteggiata: 16 di sconto, il 20 per cento.'

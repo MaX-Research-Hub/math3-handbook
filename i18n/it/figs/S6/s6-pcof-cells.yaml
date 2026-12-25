@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/S6/s6-pcof-cells.py in Italian.
+decimals: comma
+'$1 \text{ cell} = 1\,\% = 3 \text{ g}$': '$1 \text{ casella} = 1\,\% = 3 \text{ g}$'
+'$35 \text{ cells} = 35\,\%$': '$35 \text{ caselle} = 35\,\%$'
+alt:
+  s6-pcof-cells: 'Un quadrato da cento per 300 grammi di riso. Ogni casella vale 3 grammi. 35 caselle sono colorate, cioè 105 grammi.'

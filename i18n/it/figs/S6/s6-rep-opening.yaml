@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/S6/s6-rep-opening.py in Italian.
+decimals: comma
+points: comma
+alt:
+  s6-rep-opening: 'La divisione in colonna di 1,0000 per 3. Il quoziente è 0,3333. Dopo ogni passo il resto è di nuovo 1.'

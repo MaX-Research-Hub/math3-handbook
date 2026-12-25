@@ -1,0 +1,11 @@
+# The labels and the alt text of figs/S6/s6-front-pictures.py in Italian.
+decimals: comma
+points: comma
+'(a)~hundred square': '(a)~quadrato da cento'
+'ones': 'unità'
+'tenths': 'decimi'
+'hundredths': 'centesimi'
+'(b)~place value chart': '(b)~tabella posizionale'
+'(c)~number line': '(c)~linea dei numeri'
+alt:
+  s6-front-pictures: 'Il numero decimale 0,35 come quadrato da cento con 35 caselle colorate, come cifre 0, 3 e 5 in una tabella del valore posizionale e come punto su una linea dei numeri a metà tra 0,3 e 0,4.'

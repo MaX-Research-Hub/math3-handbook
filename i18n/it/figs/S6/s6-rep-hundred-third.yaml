@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/S6/s6-rep-hundred-third.py in Italian.
+decimals: comma
+alt:
+  s6-rep-hundred-third: 'Un quadrato da cento diviso in 3 parti uguali. 33 caselle sono colorate, 33 sono tratteggiate e 33 sono bianche. La casella nell''angolo è grigia: è quella che avanza.'

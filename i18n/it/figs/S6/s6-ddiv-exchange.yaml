@@ -1,0 +1,7 @@
+# The labels and the alt text of figs/S6/s6-ddiv-exchange.py in Italian.
+decimals: comma
+'4 ones, 12 tenths': '4 unità, 12 decimi'
+'4 shares': '4 parti'
+'each 1.3': '1.3 ciascuna'
+alt:
+  s6-ddiv-exchange: 'Blocchi in base dieci per 5,2: cinque piastre e due barre. Una piastra è cambiata con dieci barre: ora ci sono quattro piastre e dodici barre. Formano quattro parti uguali di una piastra e tre barre.'

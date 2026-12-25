@@ -1,0 +1,11 @@
+# The labels and the alt text of figs/S6/s6-dpl-chart.py in Italian.
+decimals: comma
+points: comma
+'hundreds': 'centinaia'
+'tens': 'decine'
+'ones': 'unità'
+'tenths': 'decimi'
+'hundredths': 'centesimi'
+'thousandths': 'millesimi'
+alt:
+  s6-dpl-chart: 'Una tabella del valore posizionale con le colonne centinaia, decine, unità, decimi, centesimi e millesimi, e una virgola dopo le unità. Le righe contengono 2,345 e 306,07. Delle frecce sopra le intestazioni dicono che ogni posizione è 10 volte quella alla sua destra.'

@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/S6/s6-dmul-part-of.py in Italian.
+decimals: comma
+'0.5 of 8': '0.5 di 8'
+'0.3 of 20': '0.3 di 20'
+alt:
+  s6-dmul-part-of: 'Due barre. La prima barra è lunga 8 ed è divisa in 2 metà; una metà è colorata e vale 4. La seconda barra è lunga 20 ed è divisa in 10 parti uguali di 2; tre parti sono colorate e formano 6.'

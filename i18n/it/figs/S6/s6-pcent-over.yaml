@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/S6/s6-pcent-over.py in Italian.
+decimals: comma
+'$100\,\% \text{ (the goal)}$': '$100\,\% \text{ (l''obiettivo)}$'
+'$130\,\% \text{ (all the bottles)}$': '$130\,\% \text{ (tutte le bottiglie)}$'
+alt:
+  s6-pcent-over: 'Due quadrati da cento: il primo è tutto colorato, il secondo ha 3 colonne colorate. Insieme mostrano 130 bottiglie rispetto a un obiettivo di 100.'

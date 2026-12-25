@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/S6/s6-pcof-build.py in Italian.
+decimals: comma
+alt:
+  s6-pcof-build: 'Una barra di 400 divisa in 10 parti di 40. Tre parti sono colorate, il 30 per cento, che è 120. Metà della parte successiva è tratteggiata, il 5 per cento, che è 20.'

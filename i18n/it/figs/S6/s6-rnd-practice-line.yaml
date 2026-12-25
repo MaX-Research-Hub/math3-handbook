@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/S6/s6-rnd-practice-line.py in Italian.
+decimals: comma
+alt:
+  s6-rnd-practice-line: 'Una linea dei numeri da 5 a 6, con una tacca ogni 0,05 e un numero a ogni decimo. I punti A, B, C e D sono sulle tacche.'

@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/S6/s6-dmul-area-big.py in Italian.
+decimals: comma
+alt:
+  s6-dmul-area-big: 'Due quadrati da cento affiancati. Le prime 12 colonne sono colorate in chiaro e le ultime 4 righe sono tratteggiate. Le 48 caselle che si trovano sia nelle colonne colorate sia nelle righe tratteggiate sono più scure.'

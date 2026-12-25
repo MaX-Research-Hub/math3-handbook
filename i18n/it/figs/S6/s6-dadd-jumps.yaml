@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/S6/s6-dadd-jumps.py in Italian.
+decimals: comma
+'Kim': 'Kim'
+'Ben': 'Ben'
+alt:
+  s6-dadd-jumps: 'Due barre. La barra di Kim è lunga 2,85 metri. La barra di Ben è più corta di un pezzo tratteggiato di 0,4 metri, e la sua lunghezza è indicata con un punto interrogativo.'

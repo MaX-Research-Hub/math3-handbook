@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/S6/s6-tenth-game.py in Italian.
+decimals: comma
+'a roll of 5': 'esce 5'
+alt:
+  s6-tenth-game: 'Un quadrato da cento con 5 colonne e 7 caselle colorate, 0,57, e un dado che mostra 5.'

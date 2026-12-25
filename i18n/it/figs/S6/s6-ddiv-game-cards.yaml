@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/S6/s6-ddiv-game-cards.py in Italian.
+decimals: comma
+alt:
+  s6-ddiv-game-cards: 'Sei carte con divisioni: 8 diviso 0,5; 8 diviso 4; 0,9 diviso 3; 0,9 diviso 0,3; 2,4 diviso 1,2 e 2,4 diviso 0,8. Le carte con un quoziente maggiore del primo numero sono evidenziate.'

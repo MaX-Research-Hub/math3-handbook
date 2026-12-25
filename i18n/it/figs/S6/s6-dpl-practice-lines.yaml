@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/S6/s6-dpl-practice-lines.py in Italian.
+decimals: comma
+alt:
+  s6-dpl-practice-lines: 'Due linee dei numeri. La prima va da 0,6 a 0,7 in centesimi, con i punti A e B. La seconda va da 2,4 a 2,41 in millesimi, con i punti C e D.'

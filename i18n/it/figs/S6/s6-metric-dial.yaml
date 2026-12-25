@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/S6/s6-metric-dial.py in Italian.
+decimals: comma
+'kg': 'kg'
+alt:
+  s6-metric-dial: 'Il quadrante di una bilancia da cucina da 0 a 1 chilogrammo, con una tacca ogni 50 grammi. La freccia è a 0,65 chilogrammi.'

@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/S6/s6-ddiv-scale-chain.py in Italian.
+decimals: comma
+'both': 'tutti e due'
+alt:
+  s6-ddiv-scale-chain: 'Tre riquadri in fila: 4,2 diviso 0,06, poi 42 diviso 0,6, poi 420 diviso 6 fa 70. Le frecce tra loro dicono: tutti e due per 10.'

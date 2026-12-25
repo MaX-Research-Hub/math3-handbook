@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/S6/s6-metric-jug.py in Italian.
+decimals: comma
+alt:
+  s6-metric-jug: 'Una caraffa graduata con tacche ogni 100 millilitri, numerato in millilitri a destra e in litri a sinistra. L''acqua è a 700 millilitri, cioè 0,7 litri.'

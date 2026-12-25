@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/S6/s6-tenth-squares.py in Italian.
+decimals: comma
+alt:
+  s6-tenth-squares: 'Tre quadrati da cento: uno con 1 casella colorata, 0,01; uno con una colonna di 10 caselle colorate, 0,1; uno con 3 colonne e 5 caselle colorate, 0,35.'

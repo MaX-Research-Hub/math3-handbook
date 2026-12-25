@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/S6/s6-rnd-between.py in Italian.
+decimals: comma
+alt:
+  s6-rnd-between: 'Due linee dei numeri. Quella in alto va da 0,3 a 0,4 in centesimi, con un punto a 0,35. Quella in basso va da 0,35 a 0,36 in millesimi, con un punto a 0,355.'

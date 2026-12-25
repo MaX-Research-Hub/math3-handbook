@@ -1,0 +1,12 @@
+# The labels and the alt text of figs/S6/s6-lgraph-parts.py in Italian.
+decimals: comma
+'time (o''clock)': 'ora'
+'temperature in °C': 'temperatura in °C'
+'The temperature in the schoolyard': 'La temperatura nel cortile della scuola'
+'title': 'titolo'
+'a point': 'punto'
+'a line piece': 'un tratto'
+'time axis': 'asse del tempo'
+'scale': 'scala'
+alt:
+  s6-lgraph-parts: 'Il grafico a linee della temperatura nel cortile della scuola, con etichette per il titolo, l''asse del tempo, l''asse della temperatura e la sua scala, un punto e un tratto.'

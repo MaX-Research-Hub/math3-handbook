@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/S6/s6-tenth-zoom.py in Italian.
+decimals: comma
+alt:
+  s6-tenth-zoom: 'Una linea dei numeri da 0 a 1 divisa in decimi. Il pezzo da 0,3 a 0,4 è disegnato più grande sotto ed è diviso in 10 centesimi. Un punto indica 0,35 su tutte e due le linee.'

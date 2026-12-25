@@ -1,0 +1,7 @@
+# The labels and the alt text of figs/S6/s6-rnd-opening.py in Italian.
+decimals: comma
+'Lan': 'Lan'
+'Ben': 'Ben'
+'Kim': 'Kim'
+alt:
+  s6-rnd-opening: 'Tre zucche con etichette. La zucca di Lan pesa 2,3 kg, quella di Ben pesa 2,25 kg e quella di Kim pesa 2,08 kg.'

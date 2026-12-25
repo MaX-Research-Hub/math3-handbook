@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/S6/s6-metric-practice-scales.py in Italian.
+decimals: comma
+'kg': 'kg'
+'mL': 'mL'
+alt:
+  s6-metric-practice-scales: 'La scala di una bilancia da 0 a 2 chilogrammi con una freccia, e una caraffa con tacche ogni 100 millilitri e un po'' d''acqua dentro.'

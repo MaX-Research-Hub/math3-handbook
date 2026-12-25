@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/S6/s6-rnd-same-squares.py in Italian.
+decimals: comma
+alt:
+  s6-rnd-same-squares: 'Due quadrati uguali. Il primo è diviso in 10 colonne con 3 colonne colorate, etichettato 0,3. Il secondo è diviso in 100 caselle con 30 caselle colorate, etichettato 0,30. Le parti colorate sono uguali.'

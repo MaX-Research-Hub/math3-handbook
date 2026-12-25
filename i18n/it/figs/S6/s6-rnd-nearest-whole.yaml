@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/S6/s6-rnd-nearest-whole.py in Italian.
+decimals: comma
+alt:
+  s6-rnd-nearest-whole: 'Una linea dei numeri da 3 a 4 divisa in decimi, con una linea tratteggiata a 3,5. Una freccia va da 3,4 indietro fino a 3, e una freccia va da 3,7 in avanti fino a 4.'

@@ -1,0 +1,8 @@
+# The labels and the alt text of figs/S6/s6-lgraph-bad-scale.py in Italian.
+decimals: comma
+'week': 'settimana'
+'height in cm': 'altezza in cm'
+'(a)~uneven scale: wrong': '(a)~passi diversi: sbagliata'
+'(b)~even scale: right': '(b)~passi uguali: giusta'
+alt:
+  s6-lgraph-bad-scale: 'Due grafici della stessa pianta di fagiolo. Quello di sinistra ha la scala a passi diversi 0, 1, 2, 4, 8, 16 e una forma sbagliata. Quello di destra ha la scala a passi uguali 0, 2, 4 fino a 16, con una linea per ogni centimetro.'

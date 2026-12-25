@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/S6/s6-metric-ladder.py in Italian.
+decimals: comma
+alt:
+  s6-metric-ladder: 'Una scala a gradini delle unità km, m, cm e mm. Scendendo di un gradino si moltiplica per 1000, 100 e 10. Salendo di un gradino si divide per gli stessi numeri.'

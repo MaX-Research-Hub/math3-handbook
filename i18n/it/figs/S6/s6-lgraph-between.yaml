@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/S6/s6-lgraph-between.py in Italian.
+decimals: comma
+'time (o''clock)': 'ora'
+'temperature in °C': 'temperatura in °C'
+alt:
+  s6-lgraph-between: 'Il grafico della temperatura con una linea tratteggiata che sale dalle 11 fino alla linea e poi va in orizzontale fino alla scala a 22 gradi.'

@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/S6/s6-rep-cycle.py in Italian.
+decimals: comma
+alt:
+  s6-rep-cycle: 'Sei cerchi disposti in cerchio con i resti 1, 3, 2, 6, 4 e 5. Le frecce vanno da ogni resto al successivo e da 5 di nuovo a 1. Le frecce riportano le cifre 1, 4, 2, 8, 5 e 7.'

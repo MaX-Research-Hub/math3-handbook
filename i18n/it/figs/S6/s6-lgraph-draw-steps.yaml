@@ -1,0 +1,9 @@
+# The labels and the alt text of figs/S6/s6-lgraph-draw-steps.py in Italian.
+decimals: comma
+'week': 'settimana'
+'height in cm': 'altezza in cm'
+'(a)~axes and scale': '(a)~gli assi e la scala'
+'(b)~the points': '(b)~i punti'
+'(c)~join the points': '(c)~unire i punti'
+alt:
+  s6-lgraph-draw-steps: 'Tre passi di un grafico a linee di una pianta di fagiolo: prima gli assi con una scala, poi i punti della tabella, infine i punti uniti da tratti dritti.'

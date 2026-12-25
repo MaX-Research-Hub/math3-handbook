@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/S6/s6-rnd-to-places.py in Italian.
+decimals: comma
+alt:
+  s6-rnd-to-places: 'Due linee dei numeri. La prima va da 2,9 a 3,0 in centesimi, e una freccia porta 2,97 a 3,0. La seconda va da 0,34 a 0,35 in millesimi, e una freccia porta 0,348 a 0,35.'

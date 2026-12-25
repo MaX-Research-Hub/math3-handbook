@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/S6/s6-dmul-hops.py in Italian.
+decimals: comma
+alt:
+  s6-dmul-hops: 'Una linea dei numeri da 0 a 1,5 in decimi. Quattro salti di 0,3 portano da 0 a 0,3; 0,6; 0,9 e 1,2.'

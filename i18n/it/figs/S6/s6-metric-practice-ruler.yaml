@@ -1,0 +1,8 @@
+# The labels and the alt text of figs/S6/s6-metric-practice-ruler.py in Italian.
+decimals: comma
+'cm': 'cm'
+'pencil': 'matita'
+'leaf': 'foglia'
+'nail': 'chiodo'
+alt:
+  s6-metric-practice-ruler: 'Un righello da 0 a 10 centimetri con sopra una matita, una foglia e un chiodo. Ognuno comincia da una tacca diversa.'

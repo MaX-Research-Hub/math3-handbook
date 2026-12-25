@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/S6/s6-tenth-quarter.py in Italian.
+decimals: comma
+alt:
+  s6-tenth-quarter: 'Due quadrati da cento divisi in quarti: un quarto colorato corrisponde a 25 caselle, 0,25; tre quarti colorati corrispondono a 75 caselle, 0,75.'

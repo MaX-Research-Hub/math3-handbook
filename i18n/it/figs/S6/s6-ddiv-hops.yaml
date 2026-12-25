@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/S6/s6-ddiv-hops.py in Italian.
+decimals: comma
+alt:
+  s6-ddiv-hops: 'Una linea dei numeri da 0 a 2 in decimi. Cinque salti di 0,4 portano da 0 a 2, numerati da 1 a 5.'

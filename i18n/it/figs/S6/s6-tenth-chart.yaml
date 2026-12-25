@@ -1,0 +1,8 @@
+# The labels and the alt text of figs/S6/s6-tenth-chart.py in Italian.
+decimals: comma
+points: comma
+'ones': 'unità'
+'tenths': 'decimi'
+'hundredths': 'centesimi'
+alt:
+  s6-tenth-chart: 'Una tabella del valore posizionale con colonne unità, decimi e centesimi. Le righe mostrano 0,3; 0,35; 2,05 e 1,4.'

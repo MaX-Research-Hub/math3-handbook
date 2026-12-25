@@ -103,7 +103,7 @@ Il simbolo `@` davanti a un nome chiede a `#check` di mostrare l'enunciato compl
 I file Lean usano molti simboli che non sono sulla tastiera: `ℕ`, `→`, `∀`, `≤`. In VS Code e nell'editor web scrivi un backslash e una breve parola, e l'editor mette il simbolo al loro posto quando scrivi uno spazio. Quindi `\N` produce `ℕ`, e `\to` produce `→`. La @fig:ide-unicode elenca i ventiquattro simboli che questo libro usa più spesso.
 
 ::: figure fig:ide-unicode {fig=f4-ide-unicode width=1.0}
-Ventiquattro simboli di Lean e le abbreviazioni per scriverli, in quattro gruppi. Scrivi il backslash, le lettere e poi uno spazio. Alcuni simboli hanno più di un'abbreviazione; la tabella ne dà una facile da ricordare.
+Venti simboli di Lean e le abbreviazioni per scriverli, in quattro gruppi. Scrivi il backslash, le lettere e poi uno spazio. Alcuni simboli hanno più di un'abbreviazione; la tabella ne dà una facile da ricordare.
 :::
 
 Non è necessario imparare la tabella. Passa il mouse su un simbolo in un file, e l'editor mostra come scriverlo. Alcuni simboli hanno anche una forma in caratteri ASCII: `->` per `→`, `<=` per `≤`, e `=>` per `↦` dopo `fun`. Mathlib stesso usa i simboli, e così fa questo libro.

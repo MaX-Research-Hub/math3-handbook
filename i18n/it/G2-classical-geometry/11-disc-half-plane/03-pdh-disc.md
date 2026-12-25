@@ -22,7 +22,7 @@ $$\sigma^{-1}(z) = \frac{1}{1 - |z|^2} \big( 2 \operatorname{Re} z, \ 2 \operato
 Per verificarlo, osserva che per il vettore a destra $\langle x, x \rangle = (4|z|^2 - (1 + |z|^2)^2)/(1 - |z|^2)^2 = -1$ e $x_3 > 0$, e che $1 + x_3 = 2/(1 - |z|^2)$.
 
 ::: figure fig:pdh-projection {fig=g2-pdh-projection width=0.62}
-La sezione $x_2 = 0$ dell'iperboloide. Il segmento da $(0, 0, -1)$ a un punto $x$ di $\mathbf{H}^2$ incontra il piano $x_3 = 0$ in $\sigma(x)$, dentro il disco unità. I punti lontani sull'iperboloide si avvicinano alla circonferenza unitaria, e gli asintoti vanno nei suoi due punti $\pm 1$.
+La sezione $x_2 = 0$ dell'iperboloide. Il segmento da $(0, 0, -1)$ a un punto $x$ di $\mathbf{H}^2$ incontra il piano $x_3 = 0$ in $\sigma(x)$, dentro il disco unitario. I punti lontani sull'iperboloide si avvicinano alla circonferenza unitaria, e gli asintoti vanno nei suoi due punti $\pm 1$.
 :::
 
 L'origine $e_3$ va in $0$, e il punto $p(t) = (\sinh t, 0, \cosh t)$ va in $\sinh t / (1 + \cosh t) = \tanh(t/2)$. Quindi

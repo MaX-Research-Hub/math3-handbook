@@ -25,7 +25,7 @@ $$\cosh d(e^{i\varphi}, iy) = 1 + \frac{\cos^2 \varphi + (y - \sin \varphi)^2}{2
 con uguaglianza per $y = 1$. Quindi la distanza da $s e^{i\varphi}$ a $\ell$ è $h$ con $\cosh h = 1/\sin \varphi$, e le curve equidistanti di $\ell$ sono le semirette $\arg z = \varphi$ da $0$. Hanno gli stessi estremi di $\ell$, ma non sono rette, poiché non incontrano l'asse reale ad angolo retto. In $\mathbb{D}$ le curve equidistanti di un diametro sono archi di circonferenze per i suoi due estremi.
 
 ::: figure fig:pdh-horocycles {fig=g2-pdh-horocycles width=0.5}
-orocicli con centro $1$ (circonferenze che toccano la circonferenza unitaria in $1$) e curve equidistanti del diametro da $-i$ a $i$ (in evidenza), che sono archi per $\pm i$.
+Orocicli con centro $1$ (circonferenze che toccano la circonferenza unitaria in $1$) e curve equidistanti del diametro da $-i$ a $i$ (in evidenza), che sono archi per $\pm i$.
 :::
 
 ## Triangoli ideali

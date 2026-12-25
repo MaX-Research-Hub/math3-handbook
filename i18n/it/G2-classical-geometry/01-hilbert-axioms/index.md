@@ -30,4 +30,4 @@ Dopo questo capitolo sei in grado di:
 
 ## Prerequisiti
 
-Dalla geometria della scuola ti servono i triangoli, gli angoli in gradi e i criteri di congruenza, come nel test @sec:g2-are-you-ready. Da A1 ti servono il prodotto scalare e il teorema del coseno per i vettori, per la @sec:hax-cartesian. Da A3 o A1 ti servono i campi finiti: gli interi modulo un primo $p$ formano un campo $\mathbb{F}_p$, come nella domanda 9 del test. Useremo un [[field|campo]] con quattro elementi nella @sec:hax-finite-models, e lo costruiamo lì.
+Dalla geometria della scuola ti servono i triangoli, gli angoli in gradi e i criteri di congruenza, come nel test della @sec:g2-are-you-ready. Da A1 ti servono il prodotto scalare e il teorema del coseno per i vettori, per la @sec:hax-cartesian. Da A3 o A1 ti servono i campi finiti: gli interi modulo un primo $p$ formano un campo $\mathbb{F}_p$, come nella domanda 9 del test. Useremo un [[field|campo]] con quattro elementi nella @sec:hax-finite-models, e lo costruiamo lì.

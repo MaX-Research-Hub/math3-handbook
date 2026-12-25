@@ -54,7 +54,7 @@ $$ f_r \rho' + f_y = 0 , \qquad f_{rr} \rho'^2 + 2 f_{ry} \rho' + f_r \rho'' + f
 In $y = c$ la prima dà $\rho'(c) = 0$, poiché $f_y(r_0, c) = 0$, e poi la seconda dà $f_r \rho''(c) + f_{yy} = 0$. Quindi $\rho$ ha un estremo locale stretto in $c$. Se è un minimo, allora per $r$ un po' più grande di $r_0$ l'equazione $\rho(y) = r$ ha due soluzioni vicino a $c$, e per $r < r_0$ non ne ha nessuna. Se è un massimo, vale il contrario.
 :::
 
-Per @eq:foe-saddle-node, $f_{yy} = 2$ e $f_r = 1$, quindi $\rho''(0) = -2$, e $\rho(y) = -y^2$.
+Per l'@eq:foe-saddle-node, $f_{yy} = 2$ e $f_r = 1$, quindi $\rho''(0) = -2$, e $\rho(y) = -y^2$.
 
 ## Biforcazioni a forcone
 

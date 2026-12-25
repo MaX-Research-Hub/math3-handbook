@@ -1,0 +1,17 @@
+---
+title: Riepilogo
+source: content/N4-ordinary-differential-equations/07-boundary-value/summary.md
+source_hash: "058b2edd"
+translator: agent
+reviewed_by: ""
+---
+
+- Un problema al contorno a due punti chiede una soluzione di un'equazione del secondo ordine con una condizione a ciascun estremo di $[a, b]$ (@def:bvp-problem), spesso condizioni separate di tipo Dirichlet, Neumann o Robin (@def:bvp-separated). Può avere una soluzione, nessuna o molte, a seconda dell'intervallo e dei dati (@ex:bvp-three-cases).
+- Per un problema lineare vale esattamente uno di due casi (@thm:bvp-alternative). O il problema omogeneo ha solo la soluzione nulla e ogni problema ha esattamente una soluzione, oppure ha una soluzione non nulla $z$ e il problema non ha soluzione o ne ha infinite. Per $y'' + q y = g$ con condizioni di Dirichlet una soluzione esiste nel secondo caso esattamente quando $\int g z = 0$ (@prop:bvp-solvability).
+- Nel primo caso $y(t) = \int G(t, s) g(s) \, ds$ con la funzione di Green @eq:bvp-green-formula, costruita a partire dalle soluzioni $u$ e $v$ che soddisfano rispettivamente le condizioni in $a$ e in $b$ (@thm:bvp-green). $G(\cdot, s)$ risolve l'equazione omogenea su entrambi i lati di $s$, e la sua pendenza salta di $1$ in $s$. Per $-y''$ su $[0, 1]$ è la tenda $t(1 - s)$, $s(1 - t)$ (@ex:bvp-green-tent).
+- In forma autoaggiunta $(P y')' + Q y$, l'identità di Lagrange @eq:bvp-lagrange rende l'operatore simmetrico, e la funzione di Green è simmetrica (@prop:bvp-green-symmetric). L'applicazione $g \mapsto y$ è un operatore integrale simmetrico compatto.
+- Una funzione con $y'' + p y' \ge 0$ non ha massimo interno a meno che non sia costante (@thm:bvp-maximum). Per $-y'' + q y = g$ con $q \ge 0$ e condizioni di Dirichlet questo dà il confronto tra sottosoluzione e soprasoluzione, una funzione di Green $G \ge 0$ e soluzioni $y \ge 0$ per $g \ge 0$ (@prop:bvp-green-sign), e la maggiorazione @eq:bvp-max-bound.
+- Gli autovalori di $-y'' = \lambda y$ su $[0, L]$ sono $(n\pi/L)^2$ con $\sin(n\pi t/L)$ per condizioni di Dirichlet, gli stessi numeri con $n = 0$ con coseni per condizioni di Neumann, e $(2n\pi/L)^2$ con due autofunzioni ciascuna per condizioni periodiche (@prop:bvp-dirichlet-eigen). Le autofunzioni sono ortogonali, e lo sviluppo in esse è la serie di Fourier (@ex:bvp-sine-series).
+- Un problema non lineare $y'' = f(t, y)$ è il problema di punto fisso @eq:bvp-fixed-point con il nucleo $G_0$. Quando $f$ è lipschitziana con $L (b - a)^2 < 8$, l'applicazione è una contrazione e la soluzione è unica (@thm:bvp-nonlinear). Su intervalli più lunghi il pendolo con estremi fissi ha più soluzioni (@ex:bvp-pendulum), e il problema di Bratu ne ha due, una o nessuna (@eq:bvp-bratu-solution).
+- Il metodo di tiro trova la pendenza $m$ tale che $y(b; m) = \beta$ mediante il metodo della secante (@alg:bvp-shooting). Per equazioni lineari l'errore è affine in $m$, e la sua derivata viene dall'equazione variazionale (@prop:bvp-shooting). Il metodo di tiro fallisce quando il problema di Cauchy amplifica gli errori (@pit:bvp-shooting-unstable).
+- Le differenze finite danno un sistema tridiagonale, risolto in $O(n)$ operazioni dall'algoritmo di Thomas con pivot almeno $1$ (@alg:bvp-tridiagonal). Un principio di massimo discreto dà la maggiorazione dell'errore $h^2 (b - a)^2 M_4 / 96$ (@thm:bvp-finite-difference), e l'errore si riduce di un fattore $4$ quando $h$ viene dimezzato (@fig:bvp-fd-error).

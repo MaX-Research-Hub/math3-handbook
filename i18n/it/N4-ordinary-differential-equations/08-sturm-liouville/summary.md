@@ -1,0 +1,15 @@
+---
+title: Riepilogo
+source: content/N4-ordinary-differential-equations/08-sturm-liouville/summary.md
+source_hash: "e8ddec07"
+translator: agent
+reviewed_by: ""
+---
+
+- Un problema di Sturm-Liouville è l'equazione $-(p y')' + q y = \lambda w y$ con una condizione separata a ciascun estremo, data dagli angoli $\alpha$ e $\beta$ (@def:strm-problem). È regolare quando l'intervallo è limitato, $p$ è di classe $C^1$, $q$ e $w$ sono continue, e $p, w > 0$ sull'intervallo chiuso (@def:strm-regular). Ogni equazione lineare del secondo ordine può essere ridotta a questa forma, e la corda dell'@ex:strm-euler ha i modi espliciti @eq:strm-euler.
+- L'identità di Lagrange @eq:strm-lagrange e la sua forma integrata @eq:strm-green rendono $L$ simmetrico rispetto alle condizioni separate (@prop:strm-lagrange). Gli autovalori sono quindi reali, le autofunzioni relative ad autovalori diversi sono ortogonali nel prodotto interno pesato @eq:strm-weighted (@thm:strm-real-orthogonal), e ogni autovalore è semplice (@prop:strm-simple).
+- Il teorema di confronto di Sturm afferma che una soluzione dell'equazione con il coefficiente maggiore ha uno zero tra due zeri consecutivi di una soluzione dell'altra (@thm:strm-comparison). Gli zeri di due soluzioni indipendenti della stessa equazione si alternano (@thm:strm-separation). Per $u'' + Q u = 0$, le stime $m \le Q \le M$ danno stime sugli intervalli tra gli zeri (@ex:strm-spacing), e l'equazione di Eulero stabilisce quando un'equazione è oscillante (@def:strm-oscillatory, @ex:strm-kneser).
+- L'angolo di Prüfer $\theta$ dell'@eq:strm-polar risolve l'equazione del primo ordine @eq:strm-pruefer (@def:strm-pruefer). L'angolo attraversa verso l'alto ogni multiplo di $\pi$, negli zeri di $y$, e cresce strettamente con $\lambda$ (@lem:strm-angle-comparison, @prop:strm-pruefer-monotone). Gli autovalori sono le soluzioni dell'@eq:strm-eigen-angle, e il metodo di tiro con bisezione sull'angolo li trova (@alg:strm-pruefer-shoot).
+- Un problema regolare ha autovalori $\lambda_1 < \lambda_2 < \cdots \to \infty$, e la $k$-esima autofunzione ha esattamente $k - 1$ zeri in $(a, b)$ (@thm:strm-oscillation). Gli autovalori crescono come $(k\pi/\ell)^2$ con $\ell = \int_a^b \sqrt{w / p} \, dt$ (@eq:strm-weyl, @fig:strm-weyl).
+- Dopo una traslazione di $q$, l'inversa di $L$ è l'operatore integrale simmetrico e compatto @eq:strm-green-operator con autovalori $1 / \lambda_k$ (@prop:strm-green-compact). Le autofunzioni normalizzate sono complete: ogni $f$ di classe $C^2$ che soddisfa le condizioni ha uno sviluppo uniformemente convergente, e ogni $f$ continua ne ha uno convergente in media, con l'identità di Parseval (@thm:strm-expansion).
+- Con condizioni di Dirichlet il primo autovalore è il minimo del quoziente di Rayleigh @eq:strm-rayleigh sulle funzioni ammissibili, e per funzioni ortogonali alle prime $k - 1$ autofunzioni vale $\int y \, L y \ge \lambda_k \| y \|_w^2$ (@thm:strm-rayleigh). Ogni funzione di prova dà una maggiorazione, e il confronto tra i coefficienti dà minorazioni. Il principio min-max @eq:strm-minmax caratterizza $\lambda_k$ senza ricorrere alle autofunzioni.

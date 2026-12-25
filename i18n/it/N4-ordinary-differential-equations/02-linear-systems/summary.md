@@ -1,0 +1,15 @@
+---
+title: Riepilogo
+source: content/N4-ordinary-differential-equations/02-linear-systems/summary.md
+source_hash: "ff5879f0"
+translator: agent
+reviewed_by: ""
+---
+
+- Un sistema lineare a coefficienti costanti è $\mathbf{x}' = A\mathbf{x} + \mathbf{b}(t)$ (@def:lsys-linear-system). Un'equazione di ordine $n$ diventa un sistema con la matrice compagna (@eq:lsys-companion), e la molla, il circuito RLC e due masse accoppiate sono esempi (@ex:lsys-spring, @ex:lsys-rlc, @ex:lsys-coupled).
+- La serie di $e^{tA}$ converge nella norma operatore, $e^{(t + s)A} = e^{tA}e^{sA}$, e $\frac{d}{dt}e^{tA} = Ae^{tA}$ (@lem:lsys-exp-commute, @prop:lsys-exp-derivative). L'unica soluzione di $\mathbf{x}' = A\mathbf{x}$ con $\mathbf{x}(0) = \mathbf{x}_0$ è $e^{tA}\mathbf{x}_0$, e le soluzioni formano uno spazio di dimensione $n$ (@thm:lsys-exp-solution, @cor:lsys-solution-space). Per una matrice che dipende da $t$, l'esponenziale dell'integrale in generale non è una soluzione (@pit:lsys-variable-coefficients).
+- Un autovettore dà la soluzione $e^{\lambda t}\mathbf{v}$, e una coppia $a \pm ib$ dà una rotazione con fattore $e^{at}$ in una base reale (@prop:lsys-real-pair). Un blocco di Jordan aggiunge fattori polinomiali in $t$ (@eq:lsys-jordan-exp). Il metodo di Putzer scrive $e^{tA}$ a partire dagli autovalori, senza la forma di Jordan (@prop:lsys-putzer), e per matrici $2 \times 2$ una forma chiusa usa la traccia e il determinante (@alg:lsys-expm2).
+- Un sistema piano con $\det A \ne 0$ ha un punto di sella, un nodo, un fuoco o un centro in $\mathbf{0}$ (@def:lsys-saddle, @def:lsys-node, @def:lsys-focus, @def:lsys-center). Il tipo dipende solo da $T = \operatorname{tr} A$ e $D = \det A$: $D < 0$ dà un punto di sella, e per $D > 0$ la parabola $D = T^2/4$ separa i nodi dai fuochi, con i centri su $T = 0$ (@thm:lsys-classification, @alg:lsys-classify).
+- La variazione delle costanti risolve il sistema forzato: $\mathbf{x}(t) = e^{tA}\mathbf{x}_0 + \int_0^t e^{(t - s)A}\mathbf{b}(s) \, ds$ (@thm:lsys-variation-constants). Per un $A$ stabile la risposta a un gradino tende a un equilibrio, e una forza periodica ha un'unica risposta periodica, il regime permanente (@prop:lsys-periodic).
+- Le radici dell'equazione caratteristica $p(\lambda) = 0$ danno la base $t^k e^{\lambda t}$ delle soluzioni di $p(D)y = 0$ (@thm:lsys-order-n-basis). Per una forza $q(t)e^{\mu t}$, il metodo dei coefficienti indeterminati dà una soluzione particolare, con il fattore aggiuntivo $t^m$ quando $\mu$ è una radice di molteplicità $m$ (@prop:lsys-undetermined). La molla forzata ha un picco di risonanza esattamente quando $c^2 < 2\omega_0^2$ (@prop:lsys-resonance), e senza smorzamento frequenze vicine producono battimenti (@fig:lsys-beats).
+- La trasformata di Laplace trasforma le derivate in prodotti, $\mathcal{L}\{y'\} = sY - y(0)$, così un problema di Cauchy diventa un'equazione algebrica (@def:lsys-laplace, @thm:lsys-laplace-derivative). La convoluzione diventa un prodotto, e la risposta a una forza è la convoluzione con la risposta impulsiva, la cui trasformata è la funzione di trasferimento $1/p(s)$ (@prop:lsys-convolution, @eq:lsys-transfer).

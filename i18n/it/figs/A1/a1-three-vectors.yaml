@@ -1,0 +1,5 @@
+# The labels of figs/A1/a1-three-vectors.py in Italian.
+'(a)~$\mathbf{w}_3$ in the plane': '(a)~$\mathbf{w}_3$ nel piano'
+'(b)~$\mathbf{e}_3$ off the plane': '(b)~$\mathbf{e}_3$ fuori dal piano'
+alt:
+  a1-three-vectors: 'Tutti e due i riquadri mostrano gli assi x, y, z e un piano inclinato colorato con le frecce w1 e w2. (a) Una freccia marcata w3 arriva al vertice opposto del parallelogramma tratteggiato su w1 e w2. (b) Una freccia marcata e3 sale lungo l''asse z, con un segmento tratteggiato dalla sua punta a un punto del piano.'

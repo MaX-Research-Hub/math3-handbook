@@ -1,0 +1,4 @@
+# The labels of figs/A1/a1-cross-area.py in Italian.
+'$\text{area } 3$': '$\text{area } 3$'
+alt:
+  a1-cross-area: 'Gli assi x, y, z. Le frecce u, lungo l''asse x, e v, sul piano di base, sono i lati di un parallelogramma colorato con la scritta area 3. La freccia u per v = (0, 0, 3) sale lungo l''asse z, con il segno di angolo retto alla base.'

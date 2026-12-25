@@ -1,0 +1,3 @@
+# The alt texts of the figures of figs/A1/a1-point-plane-distance.py in Italian.
+alt:
+  a1-point-plane-distance: 'Gli assi x, y, z e un triangolo colorato con i vertici p = P, Q e R sugli assi. Sopra c''è q = (1, 1, 1). Una freccia q meno p va da P a q, e un segmento marcato, segnato 5/7, scende da q a un punto del piano, con il segno di angolo retto.'

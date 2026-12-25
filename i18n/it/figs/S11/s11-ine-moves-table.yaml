@@ -1,0 +1,12 @@
+move: mossa
+left: primo
+sign: segno
+right: secondo
+start: inizio
+add $3$: aggiungi $3$
+take away $7$: togli $7$
+multiply by $3$: moltiplica per $3$
+divide by $2$: dividi per $2$
+multiply by $-1$: moltiplica per $-1$
+multiply by $-3$: moltiplica per $-3$
+divide by $-2$: dividi per $-2$

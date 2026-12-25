@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/S5/s5-parts-two-pizzas.py in Italian.
+'(a)~Kim''s pizza': '(a)~la pizza di Kim'
+'(b)~Ben''s pizza': '(b)~la pizza di Ben'
+alt:
+  s5-parts-two-pizzas: 'Una piccola pizza rotonda e una grande pizza rotonda, ciascuna tagliata in due metà uguali con una metà colorata. La metà colorata della pizza grande è molto più grande.'

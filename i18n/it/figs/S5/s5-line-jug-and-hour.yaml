@@ -1,0 +1,10 @@
+# The labels and the alt text of figs/S5/s5-line-jug-and-hour.py in Italian.
+'(a)~a jug': '(a)~una caraffa'
+'0 min': '0 min'
+'15 min': '15 min'
+'30 min': '30 min'
+'45 min': '45 min'
+'60 min': '60 min'
+'(b)~one hour': '(b)~un''ora'
+alt:
+  s5-line-jug-and-hour: 'A sinistra: una caraffa graduata da un litro con tacche a un quarto, metà e tre quarti, riempita d''acqua fino a tre quarti. A destra: una linea di un''ora da 0 a 60 minuti, divisa in quarti di 15 minuti, con un punto a un quarto d''ora.'

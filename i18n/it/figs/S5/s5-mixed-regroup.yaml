@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/S5/s5-mixed-regroup.py in Italian.
+'$1\frac{2}{4}\text{ left}$': '$\text{resta }1\frac{2}{4}$'
+alt:
+  s5-mixed-regroup: 'Tre righe. In alto: tre strisce intere e una striscia con 1 quarto colorato, cioè tre e un quarto. Al centro: il terzo intero ora è tagliato in 4 quarti colorati, quindi la riga mostra due interi e cinque quarti. In basso: la stessa riga con il primo intero e tre dei cinque quarti tratteggiati perché tolti; restano un intero e due quarti.'

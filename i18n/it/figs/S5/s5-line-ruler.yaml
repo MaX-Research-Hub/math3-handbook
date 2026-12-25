@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/S5/s5-line-ruler.py in Italian.
+'cm': 'cm'
+'2 cm 5 mm': '2 cm 5 mm'
+alt:
+  s5-line-ruler: 'Un righello da 0 a 3 centimetri con le tacche dei millimetri. Una freccia indica 7 millimetri, etichettata sette decimi di centimetro. Una seconda freccia indica 2 centimetri e 5 millimetri.'

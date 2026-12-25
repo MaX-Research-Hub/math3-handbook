@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/S5/s5-parts-fold.py in Italian.
+'not folded': 'non piegata'
+'folded once': 'piegata una volta'
+'folded twice': 'piegata due volte'
+alt:
+  s5-parts-fold: 'Tre strisce di carta della stessa lunghezza. La seconda ha una piega in mezzo e una metà colorata. La terza ha tre pieghe e un quarto colorato.'

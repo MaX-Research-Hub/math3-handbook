@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/S5/s5-story-transfer.py in Italian.
+'$\text{Ben}$': '$\text{Ben}$'
+'$\text{Kim}$': '$\text{Kim}$'
+alt:
+  s5-story-transfer: 'Due immagini. Prima: Ben ha una barra di tre unità uguali e Kim ha una barra di una sola unità. Dopo: Ben ha due unità e Kim ha due unità, la seconda delle quali tratteggiata perché proviene da Ben.'

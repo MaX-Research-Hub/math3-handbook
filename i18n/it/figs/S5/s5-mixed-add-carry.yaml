@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/S5/s5-mixed-add-carry.py in Italian.
+'$\text{a new whole}$': '$\text{un nuovo intero}$'
+alt:
+  s5-mixed-add-carry: 'Riga in alto: una striscia intera e una striscia divisa in quarti con 3 quarti colorati. Riga in mezzo: una striscia intera e una striscia con 2 quarti tratteggiati. Riga in basso: due strisce intere, poi una striscia con 3 quarti colorati e 1 quarto tratteggiato, che formano un nuovo intero, poi una striscia con 1 quarto tratteggiato. La somma è tre e un quarto.'

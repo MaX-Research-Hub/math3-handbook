@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/S5/s5-cmp-war-cards.py in Italian.
+'(a)~round 1': '(a)~turno 1'
+'(b)~round 2': '(b)~turno 2'
+alt:
+  s5-cmp-war-cards: 'Due turni di un gioco di carte. Nel primo turno le carte mostrano due terzi e tre quinti. Nel secondo turno le carte mostrano tre ottavi e tre quarti.'

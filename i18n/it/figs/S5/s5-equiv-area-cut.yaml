@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/S5/s5-equiv-area-cut.py in Italian.
+'(a)~3 equal parts': '(a)~3 parti uguali'
+'(b)~each part cut into 4': '(b)~ogni parte tagliata in 4'
+alt:
+  s5-equiv-area-cut: 'Due quadrati uguali. In (a) il quadrato è diviso in 3 colonne uguali e 2 colonne sono colorate: due terzi. In (b) lo stesso quadrato è anche tagliato da 3 linee orizzontali in 4 righe, quindi ha 12 pezzi uguali, e la stessa parte colorata ha 8 pezzi: otto dodicesimi.'

@@ -1,0 +1,7 @@
+# The labels and the alt text of figs/S5/s5-common-difference-bar.py in Italian.
+'$\frac{1}{2}\text{ litre}$': '$\frac{1}{2}\text{ litro}$'
+'$\frac{1}{5}\text{ litre}$': '$\frac{1}{5}\text{ litro}$'
+'Lan': 'Lan'
+'Kim': 'Kim'
+alt:
+  s5-common-difference-bar: 'Due barre divise in decimi. La barra di Lan ha 5 decimi, tutti colorati. La barra di Kim sotto di essa ha 2 decimi. Una graffa sotto gli ultimi 3 decimi della barra di Lan, oltre la fine della barra di Kim, porta un punto interrogativo.'

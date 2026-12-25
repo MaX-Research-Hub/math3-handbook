@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/S5/s5-div-share-strip.py in Italian.
+'$\text{Kim}$': '$\text{Kim}$'
+'$\text{Ben}$': '$\text{Ben}$'
+'$\text{Lan}$': '$\text{Lan}$'
+alt:
+  s5-div-share-strip: 'Una striscia divisa in quattro parti uguali, con tre colorate. Sotto le tre parti colorate ci sono tre graffe con le etichette Kim, Ben e Lan.'

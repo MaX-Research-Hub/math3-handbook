@@ -1,0 +1,3 @@
+# The labels and the alt text of figs/S5/s5-same-past-one-line.py in Italian.
+alt:
+  s5-same-past-one-line: 'Una linea dei numeri da 0 a 2 con una tacca per ogni ottavo. Un salto di cinque ottavi va da 0 a cinque ottavi. Un secondo salto di sei ottavi va da cinque ottavi a undici ottavi, oltre 1. Un punto si trova a undici ottavi.'

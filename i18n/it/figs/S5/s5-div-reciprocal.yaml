@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/S5/s5-div-reciprocal.py in Italian.
+'$1\ \text{hop}$': '$1\ \text{salto}$'
+'$\frac{1}{3}\ \text{hop}$': '$\frac{1}{3}\ \text{salto}$'
+alt:
+  s5-div-reciprocal: 'Una linea dei numeri da 0 a un intero e un quarto, con tacche ogni quarto. Un salto lungo va da 0 a tre quarti ed è etichettato «un salto». Un salto corto va da tre quarti a 1 ed è etichettato «un terzo di salto».'

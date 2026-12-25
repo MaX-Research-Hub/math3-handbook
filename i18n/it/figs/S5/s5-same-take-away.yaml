@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/S5/s5-same-take-away.py in Italian.
+'left': 'restano'
+'eaten': 'mangiati'
+alt:
+  s5-same-take-away: 'Una barra divisa in otto parti uguali. Le prime quattro parti sono colorate e portano la scritta «restano». Le tre parti successive sono tratteggiate e portano la scritta «mangiati». L''ultima parte è bianca.'

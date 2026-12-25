@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/S5/s5-common-multiples.py in Italian.
+'hops of 4': 'salti di 4'
+'hops of 6': 'salti di 6'
+alt:
+  s5-common-multiples: 'Una linea dei numeri da 0 a 24. I salti di 4 sopra la linea arrivano a 4, 8, 12, 16, 20 e 24. I salti di 6 sotto la linea arrivano a 6, 12, 18 e 24. Entrambi i tipi di salto arrivano a 12 e a 24.'

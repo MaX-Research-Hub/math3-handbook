@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/S5/s5-story-compare.py in Italian.
+'$\text{Ben}$': '$\text{Ben}$'
+'$\text{Kim}$': '$\text{Kim}$'
+alt:
+  s5-story-compare: 'Due barre. La barra in alto, di Ben, ha tre unità uguali. La barra in basso, di Kim, ha cinque unità della stessa lunghezza e inizia nello stesso punto. Una graffa sotto le ultime due unità della barra di Kim indica 12.'

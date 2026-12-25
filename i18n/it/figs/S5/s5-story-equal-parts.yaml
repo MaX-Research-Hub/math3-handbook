@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/S5/s5-story-equal-parts.py in Italian.
+'$\text{Kim}$': '$\text{Kim}$'
+'$\text{Ben}$': '$\text{Ben}$'
+alt:
+  s5-story-equal-parts: 'Due barre di unità uguali. La barra in alto, di Kim, ha nove unità con le prime sei colorate. La barra in basso, di Ben, ha otto unità con le prime sei colorate. Una graffa a destra di entrambe le barre indica 85.'

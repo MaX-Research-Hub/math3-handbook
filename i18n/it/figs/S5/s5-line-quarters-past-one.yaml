@@ -1,0 +1,3 @@
+# The labels and the alt text of figs/S5/s5-line-quarters-past-one.py in Italian.
+alt:
+  s5-line-quarters-past-one: 'Una linea dei numeri da 0 a 2 con una tacca per ogni quarto, con zero quarti fino a otto quarti sotto le tacche. Sei salti da un quarto portano da 0 a un punto a sei quarti, oltre 1.'

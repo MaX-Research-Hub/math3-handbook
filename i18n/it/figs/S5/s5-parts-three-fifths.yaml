@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/S5/s5-parts-three-fifths.py in Italian.
+'3 parts': '3 parti'
+'5 equal parts': '5 parti uguali'
+alt:
+  s5-parts-three-fifths: 'Una striscia divisa in cinque parti uguali. Le prime tre parti sono colorate e numerate 1, 2 e 3. Una graffa sopra di esse indica 3 parti; una graffa sotto la striscia intera indica 5 parti uguali.'

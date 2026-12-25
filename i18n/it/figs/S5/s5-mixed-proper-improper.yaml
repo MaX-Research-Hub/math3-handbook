@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/S5/s5-mixed-proper-improper.py in Italian.
+'$\frac{3}{4}\text{ less than 1}$': '$\frac{3}{4}\text{ meno di 1}$'
+'$\frac{4}{4}\text{ one whole}$': '$\frac{4}{4}\text{ un intero}$'
+'$\frac{7}{4}\text{ more than 1}$': '$\frac{7}{4}\text{ più di 1}$'
+alt:
+  s5-mixed-proper-improper: 'Tre file di strisce tagliate in quarti, ciascuna striscia lunga un intero. Prima fila: una striscia con 3 quarti colorati. Seconda fila: una striscia con tutti e 4 i quarti colorati. Terza fila: due strisce in fila con 7 quarti colorati, 4 nella prima striscia e 3 nella seconda.'

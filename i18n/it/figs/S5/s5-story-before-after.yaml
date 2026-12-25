@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/S5/s5-story-before-after.py in Italian.
+'$\text{Lan}$': '$\text{Lan}$'
+'$\text{Ben}$': '$\text{Ben}$'
+alt:
+  s5-story-before-after: 'Due barre della stessa lunghezza. La barra in alto ha tre unità uguali, con la prima colorata e la scritta Ben dentro, e una graffa sopra che indica 48. La barra in basso ha sei unità uguali: due colorate, una tratteggiata con una graffa sotto che indica Lan, e tre bianche con una graffa sotto che porta un punto interrogativo.'

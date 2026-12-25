@@ -38,7 +38,7 @@ Kim taglia una striscia di 24 cm in 3 parti uguali. Quanto è lungo un terzo del
 
 ## La stessa parte in disegni diversi
 
-Una unità frazionaria non dipende dalla forma dell'intero. La @fig:parts-quarter-three-ways mostra un quarto tre volte: un quarto di una pizza, un quarto di una striscia e un quarto di un quadrato.
+Un'unità frazionaria non dipende dalla forma dell'intero. La @fig:parts-quarter-three-ways mostra un quarto tre volte: un quarto di una pizza, un quarto di una striscia e un quarto di un quadrato.
 
 ::: figure fig:parts-quarter-three-ways {fig=s5-parts-quarter-three-ways width=0.9}
 Un quarto, tre volte. (a) Una di 4 fette uguali di una pizza. (b) Una di 4 parti uguali di una striscia. (c) Una di 4 quadratini uguali in un quadrato.

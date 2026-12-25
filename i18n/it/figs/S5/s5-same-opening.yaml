@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/S5/s5-same-opening.py in Italian.
+'Saturday': 'sabato'
+'Sunday': 'domenica'
+alt:
+  s5-same-opening: 'Una staccionata di sette assi uguali. Le prime due assi sono colorate e portano la scritta «sabato». Le tre assi successive sono tratteggiate e portano la scritta «domenica». Le ultime due assi sono bianche.'

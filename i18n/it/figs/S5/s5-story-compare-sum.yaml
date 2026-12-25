@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/S5/s5-story-compare-sum.py in Italian.
+'$\text{Lan}$': '$\text{Lan}$'
+'$\text{Kim}$': '$\text{Kim}$'
+alt:
+  s5-story-compare-sum: 'Due barre. La barra in alto, Lan, ha tre unità uguali. La barra in basso, Kim, ha quattro unità della stessa lunghezza. Una graffa a destra di entrambe le barre indica 140 centimetri.'

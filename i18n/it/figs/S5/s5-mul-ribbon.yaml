@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/S5/s5-mul-ribbon.py in Italian.
+'$\frac{2}{3}\ \text{of}\ \frac{3}{4}\,\mathrm{m} = \frac{1}{2}\,\mathrm{m}$': '$\frac{2}{3}\ \text{di}\ \frac{3}{4}\,\mathrm{m} = \frac{1}{2}\,\mathrm{m}$'
+alt:
+  s5-mul-ribbon: 'Una striscia lunga un metro divisa in quattro parti uguali. Le prime tre parti sono colorate, con una graffa sopra che indica tre quarti di metro. Le prime due parti sono anche tratteggiate, con una graffa sotto che indica mezzo metro.'

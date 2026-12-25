@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/S5/s5-cmp-cut-again.py in Italian.
+'(a)~21 of 28': '(a)~21 su 28'
+'(b)~20 of 28': '(b)~20 su 28'
+alt:
+  s5-cmp-cut-again: 'Due quadrati uguali, ciascuno diviso in 7 righe e 4 colonne. Nel primo, 3 delle 4 colonne sono colorate: 21 rettangolini. Nel secondo, 5 delle 7 righe sono colorate: 20 rettangolini.'

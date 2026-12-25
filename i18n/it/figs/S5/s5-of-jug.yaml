@@ -1,0 +1,7 @@
+# The labels and the alt text of figs/S5/s5-of-jug.py in Italian.
+'250 ml': '250 ml'
+'500 ml': '500 ml'
+'750 ml': '750 ml'
+'1000 ml': '1000 ml'
+alt:
+  s5-of-jug: 'Una caraffa graduata con tacche a 250, 500, 750 e 1000 millilitri. L''acqua arriva alla tacca dei 750 millilitri.'

@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/S5/s5-mul-mixed-error.py in Italian.
+'$\text{area} = 6\frac{1}{4}$': '$\text{area} = 6\frac{1}{4}$'
+alt:
+  s5-mul-mixed-error: 'Un quadrato di due e mezzo per due e mezzo, tagliato in quattro pezzi: un pezzo grande di 4, due pezzi tratteggiati da 1 e un pezzetto d''angolo di un quarto.'

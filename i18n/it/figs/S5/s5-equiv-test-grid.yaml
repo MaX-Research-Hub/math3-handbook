@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/S5/s5-equiv-test-grid.py in Italian.
+'(a)~2 of 3 columns': '(a)~2 colonne su 3'
+'(b)~3 of 5 rows': '(b)~3 righe su 5'
+alt:
+  s5-equiv-test-grid: 'Due rettangoli uguali, ciascuno diviso in 3 colonne e 5 righe, che formano 15 caselle uguali. In (a) 2 delle 3 colonne sono colorate, 10 caselle: due terzi sono dieci quindicesimi. In (b) 3 delle 5 righe sono colorate, 9 caselle: tre quinti sono nove quindicesimi.'

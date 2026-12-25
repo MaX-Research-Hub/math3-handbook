@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/S5/s5-story-game-cards.py in Italian.
+'$\text{Find the whole}$': '$\text{Trova l''intero}$'
+'$\text{Find the rest}$': '$\text{Trova il resto}$'
+alt:
+  s5-story-game-cards: 'Sei carte da gioco in fila: due carte colorate con due terzi e tre quinti, due carte bianche con 30 e 60, e due carte larghe con scritto «Trova l''intero» e «Trova il resto».'

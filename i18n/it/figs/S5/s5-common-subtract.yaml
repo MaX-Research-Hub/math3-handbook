@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/S5/s5-common-subtract.py in Italian.
+'taken away': 'tolti'
+'$\frac{5}{12}\text{ left}$': '$\text{ne restano }\frac{5}{12}$'
+alt:
+  s5-common-subtract: 'Tre strisce della stessa lunghezza. La prima è divisa in quarti, con tre quarti colorati. La seconda è divisa in terzi, con un terzo tratteggiato. La terza è divisa in dodicesimi: 5 dodicesimi sono colorati e i 4 successivi sono tratteggiati per mostrare che vengono tolti dai 9 dodicesimi dei tre quarti.'

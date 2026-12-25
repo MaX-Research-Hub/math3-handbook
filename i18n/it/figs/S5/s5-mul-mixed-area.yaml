@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/S5/s5-mul-mixed-area.py in Italian.
+'$\text{area} = 3\frac{1}{2}$': '$\text{area} = 3\frac{1}{2}$'
+alt:
+  s5-mul-mixed-area: 'Un rettangolo largo due e un terzo e alto uno e mezzo, tagliato in quattro pezzi. Il pezzo grande è 2, il pezzo sottile alla sua destra è un terzo, il pezzo sopra il pezzo grande è 1 e il pezzetto d''angolo è un sesto.'

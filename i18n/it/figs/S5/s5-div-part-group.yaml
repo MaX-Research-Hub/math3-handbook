@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/S5/s5-div-part-group.py in Italian.
+'$1\ \text{group}$': '$1\ \text{gruppo}$'
+'$\frac{1}{2}\ \text{group}$': '$\frac{1}{2}\ \text{gruppo}$'
+alt:
+  s5-div-part-group: 'Una striscia divisa in quattro parti uguali, con le prime tre colorate. Una graffa sotto le prime due parti indica un gruppo; una graffa sotto la terza parte indica un mezzo gruppo.'

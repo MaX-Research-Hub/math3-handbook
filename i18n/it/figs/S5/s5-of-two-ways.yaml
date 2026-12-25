@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/S5/s5-of-two-ways.py in Italian.
+'(a)~divide, then multiply': '(a)~dividi, poi moltiplica'
+'(b)~multiply, then divide': '(b)~moltiplica, poi dividi'
+alt:
+  s5-of-two-ways: 'A sinistra: una barra di 12 divisa in tre parti di 4, due parti colorate, con una graffa che indica 8. A destra: due barre di 12 messe in fila, per un totale di 24, sopra una barra di 24 divisa in tre parti uguali di 8, una parte colorata.'

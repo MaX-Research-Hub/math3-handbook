@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/S5/s5-front-three-pictures.py in Italian.
+'(a)~area model': '(a)~modello dell''area'
+'(b)~number line': '(b)~linea dei numeri'
+'(c)~bar model': '(c)~schema a barre'
+alt:
+  s5-front-three-pictures: 'Tre quarti: come quadrato con 3 colonne su 4 colorate, come punto su una linea dei numeri e come barra con 3 parti su 4 colorate.'

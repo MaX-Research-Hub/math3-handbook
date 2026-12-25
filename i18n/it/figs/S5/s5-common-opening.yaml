@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/S5/s5-common-opening.py in Italian.
+'one metre': 'un metro'
+'Lan and Kim': 'Lan e Kim'
+'Ben''s answer': 'risposta di Ben'
+alt:
+  s5-common-opening: 'Una striscia di un metro. Sotto di essa, un nastro colorato di mezzo metro e un nastro tratteggiato di un terzo di metro, messi in fila: insieme arrivano a cinque sesti del metro. In basso, la risposta di Ben, due quinti di metro, più corta del mezzo metro da solo.'

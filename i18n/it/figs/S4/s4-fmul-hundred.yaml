@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/S4/s4-fmul-hundred.py in Italian.
+'(a)~multiples of 2': '(a)~multipli di 2'
+'(b)~multiples of 5': '(b)~multipli di 5'
+alt:
+  s4-fmul-hundred: 'Due tabelle del cento con i numeri da 1 a 100. Nella prima, i multipli di 2 sono colorati: una colonna sì e una no, le colonne del 2, 4, 6, 8 e 10. Nella seconda, i multipli di 5 sono colorati: le colonne del 5 e del 10.'

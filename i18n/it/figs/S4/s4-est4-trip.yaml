@@ -1,0 +1,7 @@
+# The labels and the alt text of figs/S4/s4-est4-trip.py in Italian.
+'rounded up': 'per eccesso'
+'exact': 'esatto'
+'bus': 'pullman'
+'tickets': 'biglietti'
+alt:
+  s4-est4-trip: 'Due barre una sopra l''altra e una linea tratteggiata a 3500. La barra in alto è 1900 per il pullman e 1500 per i biglietti, e finisce prima della linea. La barra in basso è 1850 e 1260, ed è ancora più corta.'

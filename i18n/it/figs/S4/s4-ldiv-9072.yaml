@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/S4/s4-ldiv-9072.py in Italian.
+'(a)~the table of 36': '(a)~la tabellina del 36'
+alt:
+  s4-ldiv-9072: 'A sinistra: i multipli di 36, da 1 volta 36 è 36 a 9 per 36 è 324; 72 e 180 sono evidenziati. A destra: la divisione in colonna di 9072 per 36 con quoziente 252.'

@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/S4/s4-est4-enough.py in Italian.
+'(a)~enough money': '(a)~i soldi bastano'
+'400 seats': '400 sedili'
+'(b)~not enough seats': '(b)~i sedili non bastano'
+alt:
+  s4-est4-enough: 'Due grafici a barre con una linea tratteggiata che indica il limite. Nel primo, la barra di 19 per 48 è più corta della barra di 20 per 50, che arriva fino alla linea di 1000. Nel secondo, la barra di 7 per 60 supera già la linea dei 400 sedili, e la barra di 7 per 62 è ancora più lunga.'

@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/S4/s4-ready-pictures.py in Italian.
+'(a)~blocks': '(a)~blocchi'
+'(b)~array': '(b)~schieramento'
+alt:
+  s4-ready-pictures: 'Due figure per la verifica: blocchi in base dieci con due piastre e sei cubetti, e uno schieramento di punti in 4 righe da 6.'

@@ -1,0 +1,7 @@
+# The labels and the alt text of figs/S4/s4-ldiv-168.py in Italian.
+'$1 \text{ hundred}$': '$1 \text{ centinaio}$'
+'$16 \text{ tens}$': '$16 \text{ decine}$'
+'(a)~change 1 hundred for 10 tens': '(a)~cambia 1 centinaio in 10 decine'
+'(b)~24 in each tray': '(b)~24 in ogni vassoio'
+alt:
+  s4-ldiv-168: 'A sinistra: una piastra da cento è stata cambiata in dieci decine, e con sei decine in più si hanno 16 decine. A destra: sette vassoi, ognuno con 2 decine e 4 unità.'

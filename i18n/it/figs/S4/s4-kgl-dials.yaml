@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/S4/s4-kgl-dials.py in Italian.
+'(a)~grams': '(a)~grammi'
+'(b)~kilograms and grams': '(b)~chilogrammi e grammi'
+alt:
+  s4-kgl-dials: 'Due bilance da cucina. La prima arriva a 1000 grammi con una tacca ogni 50 grammi e indica 650 grammi. La seconda arriva a 3 chilogrammi con una tacca ogni 100 grammi e indica 1 chilogrammo 400 grammi.'

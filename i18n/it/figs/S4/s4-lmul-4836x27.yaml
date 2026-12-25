@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/S4/s4-lmul-4836x27.py in Italian.
+'(a)~four digits times two': '(a)~quattro cifre per due'
+'(b)~a 0 inside the top number': '(b)~uno 0 nel numero in alto'
+alt:
+  s4-lmul-4836x27: 'A sinistra: 4836 per 27 in colonna, con le righe 33852 e 96720 e il prodotto 130572. A destra: 305 per 42 in colonna, con le righe 610 e 12200 e il prodotto 12810.'

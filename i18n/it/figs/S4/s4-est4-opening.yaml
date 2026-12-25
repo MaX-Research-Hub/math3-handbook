@@ -1,0 +1,7 @@
+# The labels and the alt text of figs/S4/s4-est4-opening.py in Italian.
+'Ben': 'Ben'
+'24 seats in a row': '24 sedili in una riga'
+'38 rows': '38 righe'
+'Lan': 'Lan'
+alt:
+  s4-est4-opening: 'I sedili di un teatro disegnati come un blocco di 24 quadratini in orizzontale e 38 in verticale. Ben sta a sinistra con un cartello che dice 912. Lan sta a destra con una calcolatrice che mostra 9120.'

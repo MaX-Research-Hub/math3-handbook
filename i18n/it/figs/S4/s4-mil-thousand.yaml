@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/S4/s4-mil-thousand.py in Italian.
+'10 hundreds': '10 centinaia'
+'(a)~ten flats': '(a)~dieci piastre'
+'(b)~a big cube': '(b)~un cubo grande'
+alt:
+  s4-mil-thousand: 'Dieci piastre di cento cubetti in riga, e le stesse dieci piastre messe insieme in un cubo grande di mille cubetti.'

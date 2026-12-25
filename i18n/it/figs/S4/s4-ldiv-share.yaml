@@ -1,0 +1,8 @@
+# The labels and the alt text of figs/S4/s4-ldiv-share.py in Italian.
+'9 hundreds': '9 centinaia'
+'3 left': 'ne restano 3'
+'33 tens': '33 decine'
+'36 ones': '36 unità'
+'0 left': 'ne restano 0'
+alt:
+  s4-ldiv-share: 'Tre righe di sei vassoi. Nella prima riga ogni vassoio riceve 1 centinaio e restano 3 centinaia. Nella seconda riga le 33 decine danno 5 decine a ogni vassoio e restano 3 decine. Nella terza riga le 36 unità danno 6 unità a ogni vassoio e non ne resta nessuna.'

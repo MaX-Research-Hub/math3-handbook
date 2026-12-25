@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/S4/s4-tens4-opening.py in Italian.
+'Ben': 'Ben'
+'Kim': 'Kim'
+'How many pencils?': 'Quante matite?'
+alt:
+  s4-tens4-opening: 'Ben e Kim accanto a mucchi di scatole di matite. Ogni scatola contiene 10 matite. Ci sono tre mucchi di 10 scatole e un mucchio di 6 scatole, 36 scatole in tutto.'

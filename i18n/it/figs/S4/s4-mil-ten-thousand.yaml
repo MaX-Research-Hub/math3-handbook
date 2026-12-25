@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/S4/s4-mil-ten-thousand.py in Italian.
+'(a)~10 thousands': '(a)~10 migliaia'
+'(b)~100 thousands': '(b)~100 migliaia'
+alt:
+  s4-mil-ten-thousand: 'Dieci cubi grandi in una colonna formano diecimila. Dieci colonne di questo tipo affiancate formano centomila.'

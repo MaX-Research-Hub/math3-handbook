@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/S4/s4-lmul-practice.py in Italian.
+'(a)~a grid to fill': '(a)~una griglia da riempire'
+'(b)~Kim''s work': '(b)~il calcolo di Kim'
+alt:
+  s4-lmul-practice: 'A sinistra: una griglia per 37 per 24, con 37 diviso in 30 e 7 e 24 diviso in 20 e 4, e quattro parti vuote. A destra: la moltiplicazione in colonna di Kim, 53 per 34, con le righe 202 e 1590 e la somma 1792.'

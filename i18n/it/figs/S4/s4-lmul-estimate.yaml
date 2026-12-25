@@ -1,0 +1,3 @@
+# The labels and the alt text of figs/S4/s4-lmul-estimate.py in Italian.
+alt:
+  s4-lmul-estimate: 'Una linea dei numeri da 0 a 1600. Una fascia va da 800, che è 40 per 20, a 1500, che è 50 per 30. La risposta 1150 è dentro la fascia. La risposta di Ben, 322, è ben più a sinistra.'

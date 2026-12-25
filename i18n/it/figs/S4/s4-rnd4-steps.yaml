@@ -1,0 +1,12 @@
+# The labels and the alt text of figs/S4/s4-rnd4-steps.py in Italian.
+'TTh': 'DM'
+'Th': 'UM'
+'(a)~Find the place': '(a)~Trova il posto'
+'5 or more': '5 o più'
+'(b)~Look to the right': '(b)~Guarda a destra'
+'(c)~Round up': '(c)~Per eccesso'
+'H': 'C'
+'T': 'D'
+'O': 'U'
+alt:
+  s4-rnd4-steps: 'Tre tabelle del valore posizionale. Nella prima è evidenziata la cifra delle migliaia 4 di 24 873. Nella seconda è colorata la cifra delle centinaia 8 accanto. Nella terza il numero è 25 000.'

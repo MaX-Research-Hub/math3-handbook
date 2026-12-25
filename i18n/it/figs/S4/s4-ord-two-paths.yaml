@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/S4/s4-ord-two-paths.py in Italian.
+'(a)~add first': '(a)~prima addiziona'
+'(b)~multiply first': '(b)~prima moltiplica'
+alt:
+  s4-ord-two-paths: 'Due righe di macchine dei numeri. Nella prima riga il 5 entra in una macchina che aggiunge 3 e dà 8, poi in una macchina che moltiplica per 4 e dà 32. Nella seconda riga il 3 entra in una macchina che moltiplica per 4 e dà 12, poi in una macchina che aggiunge 5 e dà 17.'

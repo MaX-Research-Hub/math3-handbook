@@ -1,0 +1,10 @@
+# The labels and the alt text of figs/S4/s4-grp-compare.py in Italian.
+'thousands': 'migliaia'
+'ones': 'unità'
+'Lan': 'Lan'
+'Ben': 'Ben'
+'H': 'C'
+'T': 'D'
+'O': 'U'
+alt:
+  s4-grp-compare: 'Una tabella del valore posizionale con 346 012 sopra 345 678. Le prime due cifre da sinistra sono uguali. Al posto delle migliaia, evidenziato, ci sono 6 e 5: qui i due numeri cominciano a essere diversi.'

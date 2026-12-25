@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/S4/s4-rnd4-twice.py in Italian.
+'round twice: wrong': 'due volte: sbagliato'
+alt:
+  s4-rnd4-twice: 'Una linea dei numeri da 4300 a 4400. Il punto 4349 si trova a sinistra del 4350, il punto medio tratteggiato. È a 49 da 4300 e a 51 da 4400. Sopra la linea un percorso tratteggiato va da 4349 a 4350 e poi a 4400, indicato come la strada sbagliata.'

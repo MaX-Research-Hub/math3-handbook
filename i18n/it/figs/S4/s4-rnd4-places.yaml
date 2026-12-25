@@ -1,0 +1,7 @@
+# The labels and the alt text of figs/S4/s4-rnd4-places.py in Italian.
+'to the nearest ten': 'alla decina più vicina'
+'to the nearest hundred': 'al centinaio più vicino'
+'to the nearest thousand': 'al migliaio più vicino'
+'to the nearest ten thousand': 'alla decina di migliaia più vicina'
+alt:
+  s4-rnd4-places: '24 873 arrotondato in quattro modi. Alla decina più vicina: 24 870. Al centinaio più vicino: 24 900. Al migliaio più vicino: 25 000. Alla decina di migliaia più vicina: 20 000. In ogni riga la cifra da guardare è colorata.'

@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/S4/s4-mil-game.py in Italian.
+'Ben': 'Ben'
+'Kim': 'Kim'
+alt:
+  s4-mil-game: 'Un percorso da 0 a 10 000 con una tacca lunga per ogni migliaio e una tacca corta ogni 100. Il gettone di Ben è a 3500 e quello di Kim è a 6200. Un dado mostra 4.'

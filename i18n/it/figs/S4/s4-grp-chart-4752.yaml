@@ -1,0 +1,9 @@
+# The labels and the alt text of figs/S4/s4-grp-chart-4752.py in Italian.
+'thousands': 'migliaia'
+'hundreds': 'centinaia'
+'tens': 'decine'
+'ones': 'unità'
+'(a)~the 7 is in the hundreds place': '(a)~il 7 è al posto delle centinaia'
+'(b)~7 hundreds': '(b)~7 centinaia'
+alt:
+  s4-grp-chart-4752: 'Una tabella del valore posizionale con migliaia, centinaia, decine e unità che contiene 4, 7, 5 e 2, con i valori 4000, 700, 50 e 2 sotto le cifre, e 7 piastre di blocchi in base dieci per le 7 centinaia.'

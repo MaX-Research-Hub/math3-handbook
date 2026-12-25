@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/S4/s4-mil-dots.py in Italian.
+'(a)~1000 dots': '(a)~1000 puntini'
+'(b)~1000 pictures like (a)': '(b)~1000 figure come (a)'
+alt:
+  s4-mil-dots: 'Mille punti in 25 righe da 40. Accanto, mille quadratini in 25 righe da 40; ogni quadratino rappresenta una figura di mille punti, così la griglia rappresenta un milione di punti.'

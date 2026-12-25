@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/S4/s4-est4-round-up.py in Italian.
+'(a)~both up: too much': '(a)~per eccesso: troppo'
+'(b)~both down: too little': '(b)~per difetto: troppo poco'
+alt:
+  s4-est4-round-up: 'A sinistra, un rettangolo 46 per 25 è contenuto in un rettangolo tratteggiato 50 per 30, che vale 1500. A destra, un rettangolo 40 per 20, che vale 800, è contenuto nel rettangolo 46 per 25.'

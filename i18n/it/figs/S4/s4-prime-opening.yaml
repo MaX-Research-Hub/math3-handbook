@@ -1,0 +1,10 @@
+# The labels and the alt text of figs/S4/s4-prime-opening.py in Italian.
+'3 rows of 4': '3 righe di 4'
+'2 rows of 6': '2 righe di 6'
+'(a)~Lan: 12 tiles': '(a)~Lan: 12 tessere'
+'1 row of 7': '1 riga di 7'
+'left over': 'avanza'
+'2 rows of 3': '2 righe di 3'
+'(b)~Ben: 7 tiles': '(b)~Ben: 7 tessere'
+alt:
+  s4-prime-opening: 'Lan ha 12 tessere: forma un rettangolo di 3 righe da 4 e un rettangolo di 2 righe da 6. Ben ha 7 tessere: una riga da 7 forma un rettangolo, ma 2 righe da 3 ne lasciano fuori una.'

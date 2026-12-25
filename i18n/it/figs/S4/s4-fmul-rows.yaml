@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/S4/s4-fmul-rows.py in Italian.
+'$3 \text{ rows}$': '$3 \text{ righe}$'
+'$6 \text{ in a row}$': '$6 \text{ in una riga}$'
+alt:
+  s4-fmul-rows: 'Uno schieramento di 3 righe con 6 gettoni in ogni riga, 18 gettoni in tutto. Una graffa a sinistra indica 3 righe, e una graffa in alto indica 6 in una riga.'

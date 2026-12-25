@@ -1,0 +1,9 @@
+# The labels and the alt text of figs/S4/s4-ldiv-cycle.py in Italian.
+'divide': 'dividi'
+'multiply': 'moltiplica'
+'subtract': 'sottrai'
+'bring down': 'abbassa'
+'next digit': 'altra cifra'
+'no digit left: stop': 'cifre finite: fermati'
+alt:
+  s4-ldiv-cycle: 'Quattro caselle disposte ad anello: dividi, moltiplica, sottrai, abbassa. Una freccia va da «abbassa» di nuovo a «dividi». Un''altra freccia esce dall''anello con la scritta «cifre finite: fermati».'

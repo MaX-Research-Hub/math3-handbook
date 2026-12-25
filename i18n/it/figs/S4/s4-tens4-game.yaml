@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/S4/s4-tens4-game.py in Italian.
+'(a)~Ben': '(a)~Ben'
+'(b)~Kim': '(b)~Kim'
+alt:
+  s4-tens4-game: 'Due righe di carte. Ben mette giù le carte 3, 0, 4 e 00 e forma 30 per 400, che è 12 000. Kim mette giù le carte 2, 0, 5 e 00 e forma 20 per 500, che è 10 000.'

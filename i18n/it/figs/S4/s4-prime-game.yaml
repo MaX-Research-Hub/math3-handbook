@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/S4/s4-prime-game.py in Italian.
+'13 or 31?': '13 o 31?'
+alt:
+  s4-prime-game: 'Un tabellone di 6 righe di 6 numeri: da 11 a 16, da 21 a 26, da 31 a 36, da 41 a 46, da 51 a 56 e da 61 a 66. Accanto due dadi mostrano 3 e 1.'

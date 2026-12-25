@@ -1,0 +1,3 @@
+# The labels and the alt text of figs/S4/s4-tens4-machine.py in Italian.
+alt:
+  s4-tens4-machine: 'Due righe di macchine. Nella prima riga, 36 entra in una macchina per 10 e esce 360, poi entra in una seconda macchina per 10 e esce 3600. Nella seconda riga, 36 entra in una macchina per 100 e esce 3600.'

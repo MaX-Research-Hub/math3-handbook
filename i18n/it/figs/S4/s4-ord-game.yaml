@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/S4/s4-ord-game.py in Italian.
+'(a)~the dice': '(a)~i dadi'
+'(b)~the board': '(b)~il tabellone'
+alt:
+  s4-ord-game: 'Tre dadi che mostrano 2, 3 e 5, e un tabellone con i numeri da 1 a 30 disposti in 5 righe di 6. Alcuni numeri hanno sopra un gettone colorato e altri hanno sopra un anello. Le caselle 7, 11, 13, 16, 17 e 25 sono colorate.'

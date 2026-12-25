@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/S4/s4-lmul-opening.py in Italian.
+'Ben': 'Ben'
+'Kim': 'Kim'
+alt:
+  s4-lmul-opening: 'Un pavimento di piastrelle quadrate, lungo 46 piastrelle e largo 25 piastrelle, con una linea più spessa dopo ogni dieci piastrelle. Ben dice 322 piastrelle e Kim dice 1150 piastrelle.'

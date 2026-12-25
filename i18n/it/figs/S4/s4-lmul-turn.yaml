@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/S4/s4-lmul-turn.py in Italian.
+'(a)~46 times 25': '(a)~46 per 25'
+'(b)~25 times 46': '(b)~25 per 46'
+alt:
+  s4-lmul-turn: 'A sinistra: 46 per 25 in colonna, con le righe 230 e 920 e il prodotto 1150. A destra: 25 per 46 in colonna, con le righe 150 e 1000 e lo stesso prodotto 1150.'

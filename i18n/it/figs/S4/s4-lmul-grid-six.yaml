@@ -1,0 +1,3 @@
+# The labels and the alt text of figs/S4/s4-lmul-grid-six.py in Italian.
+alt:
+  s4-lmul-grid-six: 'Una griglia per 128 per 34 con sei parti. La riga del 30 contiene 3000, 600 e 240, che fanno 3840. La riga del 4 contiene 400, 80 e 32, che fanno 512. Il prodotto è 3840 + 512 = 4352.'

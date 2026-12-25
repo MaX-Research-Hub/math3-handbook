@@ -1,0 +1,7 @@
+# The labels and the alt text of figs/S4/s4-kgl-practice.py in Italian.
+'cm': 'cm'
+'(a)~a pencil': '(a)~una matita'
+'(b)~a scale': '(b)~una bilancia'
+'(c)~a jug': '(c)~una caraffa'
+alt:
+  s4-kgl-practice: 'Tre strumenti da leggere: una matita sopra un righello da 0 a 7 centimetri; una bilancia da cucina da 0 a 1000 grammi con una tacca ogni 50 grammi; una caraffa graduata da 500 millilitri con una tacca ogni 50 millilitri.'

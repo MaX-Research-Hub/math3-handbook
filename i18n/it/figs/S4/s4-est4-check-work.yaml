@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/S4/s4-est4-check-work.py in Italian.
+'(a)~Ben': '(a)~Ben'
+'(b)~with the 0': '(b)~con lo 0'
+alt:
+  s4-est4-check-work: 'Due moltiplicazioni scritte in colonna di 46 per 25 su carta a quadretti. Nella prima le righe parziali sono 230 e 92, e il risultato è 322. Nella seconda le righe parziali sono 230 e 920, e il risultato è 1150.'

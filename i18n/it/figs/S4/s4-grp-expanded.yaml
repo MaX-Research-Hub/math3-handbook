@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/S4/s4-grp-expanded.py in Italian.
+'(a)~three cards': '(a)~tre carte'
+'(b)~the cards on each other': '(b)~le carte una sull''altra'
+alt:
+  s4-grp-expanded: 'Tre carte-freccia, 3 000 000, 40 000 e 500, prima separate e poi una sopra l''altra, così che insieme mostrino 3 040 500.'

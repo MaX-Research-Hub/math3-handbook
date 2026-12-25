@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/S4/s4-fmul-venn.py in Italian.
+'$\text{factors of } 24$': '$\text{divisori di } 24$'
+'$\text{factors of } 36$': '$\text{divisori di } 36$'
+alt:
+  s4-fmul-venn: 'Due anelli sovrapposti. Sopra l''anello sinistro: i divisori di 24. Sopra l''anello destro: i divisori di 36. Nella zona comune: 1, 2, 3, 4, 6 e 12. Solo nell''anello sinistro: 8 e 24. Solo nell''anello destro: 9, 18 e 36.'

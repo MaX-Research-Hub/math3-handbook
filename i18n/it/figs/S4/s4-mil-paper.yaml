@@ -1,0 +1,9 @@
+# The labels and the alt text of figs/S4/s4-mil-paper.py in Italian.
+'500 sheets': '500 fogli'
+'5 cm': '5 cm'
+'(a)~one pack': '(a)~una risma'
+'$10\,000$ sheets': '$10\,000$ fogli'
+'Kim': 'Kim'
+'(b)~20 packs': '(b)~20 risme'
+alt:
+  s4-mil-paper: 'Una risma di 500 fogli di carta, spessa circa 5 cm. Una pila di 20 risme, 10 000 fogli, alta circa 1 m, con Kim in piedi accanto.'

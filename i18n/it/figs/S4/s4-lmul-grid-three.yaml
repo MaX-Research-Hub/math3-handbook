@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/S4/s4-lmul-grid-three.py in Italian.
+'(a)~the grid': '(a)~la griglia'
+'(b)~in columns': '(b)~in colonna'
+alt:
+  s4-lmul-grid-three: 'A sinistra: una griglia per 3 per 246 con tre parti, 3 per 200 fa 600, 3 per 40 fa 120, 3 per 6 fa 18, e 600 + 120 + 18 = 738. A destra: 3 per 246 in colonna con i riporti, 738.'

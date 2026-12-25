@@ -1,0 +1,8 @@
+# The labels and the alt text of figs/S4/s4-tens4-chart-more.py in Italian.
+'ten': 'decine'
+'thousands': 'migliaia'
+'hundreds': 'centinaia'
+'tens': 'decine'
+'ones': 'unità'
+alt:
+  s4-tens4-chart-more: 'Due tabelle del valore posizionale con le colonne decine di migliaia, migliaia, centinaia, decine e unità. Nella prima, le cifre di 36 si spostano di due posti verso sinistra e danno 3600. Nella seconda, si spostano di tre posti verso sinistra e danno 36 000. Degli zero riempiono i posti vuoti a destra.'

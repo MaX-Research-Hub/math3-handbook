@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/S4/s4-ldiv-layout.py in Italian.
+'quotient': 'quoziente'
+'dividend': 'dividendo'
+'divisor': 'divisore'
+alt:
+  s4-ldiv-layout: 'La divisione in colonna di 936 per 6. Il divisore 6 è a sinistra della parentesi, il dividendo 936 è sotto la barra e il quoziente 156 è sopra la barra. Sotto 936 ci sono le righe 6, 33, 30, 36, 36 e 0.'

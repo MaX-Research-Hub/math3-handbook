@@ -1,0 +1,3 @@
+# The labels and the alt text of figs/S4/s4-est4-sum-line.py in Italian.
+alt:
+  s4-est4-sum-line: 'Una linea dei numeri da 7800 a 8200 con tacche ogni 100. Punti vuoti indicano la stima 8000, al migliaio più vicino, e la stima 8100, al centinaio più vicino. Un punto pieno indica la somma 8067.'

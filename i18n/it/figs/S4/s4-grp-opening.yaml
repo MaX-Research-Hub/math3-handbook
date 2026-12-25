@@ -1,0 +1,9 @@
+# The labels and the alt text of figs/S4/s4-grp-opening.py in Italian.
+'millions': 'milioni'
+'thousands': 'migliaia'
+'ones': 'unità'
+'Lan': 'Lan'
+'Ben': 'Ben'
+'Kim': 'Kim'
+alt:
+  s4-grp-opening: 'Lan, Ben e Kim guardano un cartello con il numero 3040500 scritto senza spazi. Sotto, lo stesso numero è scritto 3 040 500, con i gruppi denominati milioni, migliaia e unità.'

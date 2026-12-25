@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/S4/s4-rnd4-range.py in Italian.
+'these round to 4400': 'questi si arrotondano a 4400'
+alt:
+  s4-rnd4-range: 'Una linea dei numeri da 4300 a 4500. Una fascia colorata va da 4350 a 4449, con punti pieni ai due estremi: questi numeri si arrotondano a 4400. Il numero successivo, 4450, si arrotonda a 4500.'

@@ -1,0 +1,7 @@
+# The labels and the alt text of figs/S4/s4-tens4-divide.py in Italian.
+'thousands': 'migliaia'
+'hundreds': 'centinaia'
+'tens': 'decine'
+'ones': 'unità'
+alt:
+  s4-tens4-divide: 'Due tabelle del valore posizionale con le colonne migliaia, centinaia, decine e unità. Nella prima, le cifre 3 e 6 di 360 si spostano di una posizione verso destra e danno 36; lo 0 sparisce. Nella seconda, le cifre 4 e 5 di 4500 si spostano di due posizioni verso destra e danno 45; i due zeri spariscono.'

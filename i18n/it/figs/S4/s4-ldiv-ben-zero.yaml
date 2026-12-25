@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/S4/s4-ldiv-ben-zero.py in Italian.
+'(a)~Ben''s work': '(a)~il calcolo di Ben'
+'(b)~1 hundred, 0 tens, 2 ones each': '(b)~1 centinaio, 0 decine, 2 unità ciascuno'
+alt:
+  s4-ldiv-ben-zero: 'A sinistra: la divisione in colonna di 816 per 8 fatta da Ben con il quoziente sbagliato 12. A destra: otto vassoi, ognuno con 1 centinaio e 2 unità e nessuna decina, cioè 102 in ogni vassoio.'

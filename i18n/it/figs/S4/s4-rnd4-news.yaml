@@ -1,0 +1,11 @@
+# The labels and the alt text of figs/S4/s4-rnd4-news.py in Italian.
+'About': 'Circa'
+'people at the match': 'persone alla partita'
+'$\text{exact: }24\,873$': '$\text{esatto: }24\,873$'
+'3 million': '3 milioni'
+'people in the city': 'persone in città'
+'$\text{exact: }3\,040\,500$': '$\text{esatto: }3\,040\,500$'
+'metres: the new bridge': 'metri: il nuovo ponte'
+'$\text{exact: }1187$': '$\text{esatto: }1187$'
+alt:
+  s4-rnd4-news: 'Tre carte di notizie. Circa 25 000 persone allo stadio, esattamente 24 873. Circa 3 milioni di persone in città, esattamente 3 040 500. Circa 1200 metri, il nuovo ponte, esattamente 1187.'

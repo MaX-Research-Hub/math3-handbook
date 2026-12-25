@@ -1,0 +1,8 @@
+# The labels and the alt text of figs/S4/s4-mil-pattern.py in Italian.
+'ones': 'unità'
+'thousands': 'migliaia'
+'(each cube 1000)': '(ogni cubo 1000)'
+'(a)~the same three shapes': '(a)~le stesse tre forme'
+'(b)~a million': '(b)~un milione'
+alt:
+  s4-mil-pattern: 'Due righe di blocchi. La riga in alto mostra un cubetto per 1, una barra per 10 e una piastra per 100. La riga dopo ha le stesse tre forme, ma fatte di cubi grandi, per 1000, 10 000 e 100 000. Un cubo di cubi grandi vale 1 000 000.'

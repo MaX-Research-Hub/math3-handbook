@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/S4/s4-grp-split.py in Italian.
+'(a)~three from the right': '(a)~tre cifre da destra'
+'(b)~three more': '(b)~altre tre'
+'(c)~one digit is left': '(c)~resta una cifra'
+alt:
+  s4-grp-split: 'Le cifre 3040500 in tre passaggi. Prima un segno dopo tre cifre da destra, poi un secondo segno dopo altre tre cifre, così il numero si legge 3 040 500.'

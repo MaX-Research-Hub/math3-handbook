@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/S4/s4-lmul-col-four.py in Italian.
+'(a)~a carry in three places': '(a)~tre riporti'
+'(b)~a 0 in the top number': '(b)~uno 0 nel numero in alto'
+alt:
+  s4-lmul-col-four: 'A sinistra: 6 per 1475 in colonna, con i riporti 3, 4 e 2 sopra il numero in alto, e il risultato 8850. A destra: 4 per 307 in colonna, con il riporto 2 sopra le decine, e il risultato 1228.'

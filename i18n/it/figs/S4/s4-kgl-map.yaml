@@ -1,0 +1,7 @@
+# The labels and the alt text of figs/S4/s4-kgl-map.py in Italian.
+'home': 'casa'
+'park': 'parco'
+'library': 'biblioteca'
+'shop': 'negozio'
+alt:
+  s4-kgl-map: 'Una piccola mappa. Da casa di Kim una strada porta al parco, 1 km 200 m, e poi alla biblioteca, 850 m. Una seconda strada passa dal negozio, 900 m, e poi arriva alla biblioteca, 750 m.'

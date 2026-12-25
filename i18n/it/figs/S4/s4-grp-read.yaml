@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/S4/s4-grp-read.py in Italian.
+'$\text{245 million}$': '$\text{245 milioni}$'
+'$\text{368 thousand}$': '$\text{368 mila}$'
+alt:
+  s4-grp-read: 'Il numero 245 368 107 con una graffa sotto ogni gruppo di tre cifre. Sulle graffe è scritto 245 milioni, 368 mila e 107.'

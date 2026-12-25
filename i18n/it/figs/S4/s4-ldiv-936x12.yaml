@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/S4/s4-ldiv-936x12.py in Italian.
+'(a)~the table of 12': '(a)~la tabellina del 12'
+alt:
+  s4-ldiv-936x12: 'A sinistra: i multipli di 12, da 1 volta 12 è 12 a 9 per 12 è 108; 84 e 96 sono segnati. A destra: la divisione in colonna di 936 per 12 con quoziente 78.'

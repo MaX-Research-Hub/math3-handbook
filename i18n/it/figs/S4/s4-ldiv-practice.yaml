@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/S4/s4-ldiv-practice.py in Italian.
+'(a)~share among 4': '(a)~distribuisci in 4'
+'(b)~Ben''s work': '(b)~il calcolo di Ben'
+alt:
+  s4-ldiv-practice: 'A sinistra: 2 centinaia, 5 decine e 2 unità, e quattro vassoi vuoti. A destra: la divisione in colonna di 742 per 7 fatta da Ben, con quoziente 16.'

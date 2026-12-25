@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/S4/s4-ldiv-tries.py in Italian.
+'more than 93': 'più di 93'
+alt:
+  s4-ldiv-tries: 'Tre carte. Prova 9: 9 per 12 fa 108, troppo grande. Prova 8: 8 per 12 fa 96, troppo grande. Prova 7: 7 per 12 fa 84, e 93 meno 84 fa 9, che va bene.'

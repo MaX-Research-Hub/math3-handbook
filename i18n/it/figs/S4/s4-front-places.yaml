@@ -1,0 +1,8 @@
+# The labels and the alt text of figs/S4/s4-front-places.py in Italian.
+'(a)~base ten blocks': '(a)~blocchi in base dieci'
+'millions': 'milioni'
+'thousands': 'migliaia'
+'ones': 'unità'
+'(b)~place value chart': '(b)~tabella del valore posizionale'
+alt:
+  s4-front-places: 'Blocchi in base dieci per 1, 10, 100 e 1000, ognuno dieci volte il precedente, e una tabella del valore posizionale per 3 040 500 con le posizioni raggruppate a tre: milioni, migliaia e unità.'

@@ -1,0 +1,9 @@
+# The labels and the alt text of figs/S4/s4-grp-periods.py in Italian.
+'millions': 'milioni'
+'thousands': 'migliaia'
+'ones': 'unità'
+'H': 'C'
+'T': 'D'
+'O': 'U'
+alt:
+  s4-grp-periods: 'Una tabella del valore posizionale per 245 368 107. Le nove posizioni sono in tre gruppi chiamati milioni, migliaia e unità, e ogni gruppo ha le posizioni C, D e U.'

@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/S4/s4-fmul-tens.py in Italian.
+'(a)~5 pairs': '(a)~5 coppie'
+'(b)~2 fives': '(b)~2 gruppi di 5'
+'$1 \text{ left}$': '$\text{ne avanza } 1$'
+alt:
+  s4-fmul-tens: 'Prima, una barra di 10 quadratini colorati in 5 coppie. Seconda, una barra di 10 quadratini colorati in 2 gruppi di 5. Terza, 4 barre di dieci a coppie e 7 quadratini singoli: 3 coppie e 1 quadratino avanzato.'

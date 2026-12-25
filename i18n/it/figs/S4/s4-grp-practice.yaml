@@ -1,0 +1,9 @@
+# The labels and the alt text of figs/S4/s4-grp-practice.py in Italian.
+'millions': 'milioni'
+'thousands': 'migliaia'
+'ones': 'unità'
+'H': 'C'
+'T': 'D'
+'O': 'U'
+alt:
+  s4-grp-practice: 'Tre tabelle del valore posizionale con nove posti, raggruppati in milioni, migliaia e unità. Contengono 60 708, poi 4 500 090, poi 12 003 400.'

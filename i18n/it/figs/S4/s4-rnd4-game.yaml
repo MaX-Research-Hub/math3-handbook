@@ -1,0 +1,8 @@
+# The labels and the alt text of figs/S4/s4-rnd4-game.py in Italian.
+'target: 5000': 'obiettivo: 5000'
+'to the nearest thousand': 'al migliaio più vicino'
+'(a)~The cards': '(a)~Le carte'
+'rounds to 5000': 'si arrotonda a 5000'
+'(b)~The best number': '(b)~Il numero migliore'
+alt:
+  s4-rnd4-game: 'Quattro carte con cifre, 4, 9, 5 e 1, e una carta obiettivo: 5000 al migliaio più vicino. Una linea dei numeri da 4000 a 6000 con una fascia da 4500 a 5499 e il punto 4951 al suo interno.'

@@ -9,7 +9,7 @@ reviewed_by: ""
 Sabato Kim e la sua famiglia vanno in macchina a una fattoria per comprare della frutta. Vicino alla fattoria, Kim vede un cartello lungo la strada: «Fattoria 3 km». Alla fattoria suo padre mette alcune mele su una bilancia, e l'ago si ferma a 2 kg. Poi comprano una bottiglia di latte con «1 L» sull'etichetta. Guarda la @fig:kgl-opening.
 
 ::: figure fig:kgl-opening {fig=s4-kgl-opening width=1}
-Tre immagini del viaggio. (a) Un cartello lungo la strada dice che la fattoria è a 3 km. (b) Una bilancia con delle mele indica 2 kg. (c) Una bottiglia di latte contiene 1 L, e il bicchiere accanto è vuoto.
+Tre momenti della gita. (a) Un cartello lungo la strada dice che la fattoria è a 3 km. (b) Una bilancia con delle mele indica 2 kg. (c) Una bottiglia di latte contiene 1 L, e il bicchiere accanto è vuoto.
 :::
 
 Kim ha tre domande. Quanto sono lontani 3 km? Sono più o meno di 600 m, la distanza dalla sua casa alla scuola? Quanti bicchieri di latte può versare dalla bottiglia? Le sigle km, kg e L sono unità di misura, come cm e m. In questo capitolo incontri queste nuove unità. Ognuna è legata a un'unità più piccola dal numero 1000, quindi i numeri grandi di questo libro ti aiutano a misurare.

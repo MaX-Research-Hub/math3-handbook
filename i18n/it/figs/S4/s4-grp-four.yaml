@@ -1,0 +1,9 @@
+# The labels and the alt text of figs/S4/s4-grp-four.py in Italian.
+'groups of 3': 'gruppi di 3'
+'million': 'milioni'
+'thousand': 'migliaia'
+'ones': 'unità'
+'groups of 4': 'gruppi di 4'
+'{\fontspec{FandolSong-Regular.otf}万} (wan)': 'wan'
+alt:
+  s4-grp-four: 'Il numero 3 040 500 due volte. Nella riga in alto le sue cifre sono raggruppate a tre: 3, 040 e 500, con i nomi milioni, migliaia e unità. Nella riga in basso sono raggruppate a quattro: 304 e 0500, con il segno wan per diecimila sotto 304.'

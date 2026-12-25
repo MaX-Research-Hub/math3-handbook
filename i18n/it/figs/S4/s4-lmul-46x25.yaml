@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/S4/s4-lmul-46x25.py in Italian.
+'(a)~two rows': '(a)~due righe'
+'(b)~in columns': '(b)~in colonna'
+alt:
+  s4-lmul-46x25: 'A sinistra: una griglia che rappresenta 46 per 25 divisa in due righe, 20 righe di 46 danno 920 e 5 righe di 46 danno 230. A destra: la moltiplicazione in colonna di 46 per 25, con le righe 230 e 920, lo 0 di 920 barrato, e la somma 1150.'

@@ -1,0 +1,9 @@
+# The labels and the alt text of figs/S4/s4-rnd4-nine.py in Italian.
+'TTh': 'DM'
+'Th': 'UM'
+'round up': 'per eccesso'
+'H': 'C'
+'T': 'D'
+'O': 'U'
+alt:
+  s4-rnd4-nine: 'Una linea dei numeri da 9900 a 10 000 con sopra 9960, 60 in più rispetto a 9900 e 40 in meno rispetto a 10 000. Sotto due tabelle del valore posizionale: 9960 e 10 000.'

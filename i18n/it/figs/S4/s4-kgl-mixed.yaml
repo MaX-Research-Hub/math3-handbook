@@ -1,0 +1,9 @@
+# The labels and the alt text of figs/S4/s4-kgl-mixed.py in Italian.
+'(a)~a bar': '(a)~una barra'
+'Th': 'UM'
+'(b)~a place value chart': '(b)~una tabella del valore posizionale'
+'H': 'C'
+'T': 'D'
+'O': 'U'
+alt:
+  s4-kgl-mixed: '2 km 350 m in due modi. Una barra di 2350 metri è divisa in 1000 metri, 1000 metri e 350 metri. Una tabella del valore posizionale mostra le cifre 2, 3, 5 e 0; sotto il posto delle migliaia è scritto km e sotto gli altri tre posti è scritto m.'

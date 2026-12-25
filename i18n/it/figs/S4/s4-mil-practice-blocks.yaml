@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/S4/s4-mil-practice-blocks.py in Italian.
+'(a)~first': '(a)~primo'
+'(b)~second': '(b)~secondo'
+'(c)~third': '(c)~terzo'
+alt:
+  s4-mil-practice-blocks: 'Tre gruppi di blocchi in base dieci. Primo: 1 cubo grande, 4 piastre, 2 barre e 6 cubetti. Secondo: 3 cubi grandi, 2 barre e 5 cubetti. Terzo: 2 cubi grandi e 7 piastre.'

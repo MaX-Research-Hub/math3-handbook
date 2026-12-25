@@ -1,0 +1,3 @@
+# The labels and the alt text of figs/S4/s4-fmul-hops.py in Italian.
+alt:
+  s4-fmul-hops: 'Una linea dei numeri da 0 a 36. Sei salti di 6 partono da 0 e atterrano su 6, 12, 18, 24, 30 e 36. Ogni salto ha l''etichetta più 6, e i punti di atterraggio sono segnati.'

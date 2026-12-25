@@ -1,0 +1,3 @@
+# The labels and the alt text of figs/S4/s4-kgl-ladder.py in Italian.
+alt:
+  s4-kgl-ladder: 'Quattro coppie di unità: chilometri e metri, chilogrammi e grammi, litri e millilitri, ognuna con un fattore 1000 dalldi uno in uno grande a quella piccola e diviso 1000 al ritorno; e centimetri e millimetri con fattore 10 e diviso 10.'

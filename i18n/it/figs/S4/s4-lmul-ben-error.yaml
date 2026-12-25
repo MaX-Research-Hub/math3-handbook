@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/S4/s4-lmul-ben-error.py in Italian.
+'(a)~Ben''s work': '(a)~il calcolo di Ben'
+'(b)~the floor': '(b)~il pavimento'
+alt:
+  s4-lmul-ben-error: 'A sinistra: i calcoli di Ben per 46 per 25, con 230 e poi 92 scritto sotto, e la somma sbagliata 322. A destra: il pavimento di 46 per 25 piastrelle; 92 conta solo le 2 righe scure, ma la seconda riga dei calcoli deve contare 20 righe, che sono 920.'

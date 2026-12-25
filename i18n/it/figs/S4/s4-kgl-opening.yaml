@@ -1,0 +1,7 @@
+# The labels and the alt text of figs/S4/s4-kgl-opening.py in Italian.
+'$\text{Farm } 3\ \text{km}$': '$\text{Fattoria } 3\ \text{km}$'
+'(a)~how far?': '(a)~quanto lontano?'
+'(b)~how heavy?': '(b)~quanto pesa?'
+'(c)~how much?': '(c)~quanto ce n''è?'
+alt:
+  s4-kgl-opening: 'Tre scene di una gita in fattoria: un''automobile su una strada passa accanto a un cartello che dice «Fattoria 3 km»; una bilancia da cucina con delle mele segna 2 kg; una bottiglia di latte ha l''etichetta 1 L.'

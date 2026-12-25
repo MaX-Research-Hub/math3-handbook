@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/S4/s4-prime-break-arrays.py in Italian.
+'17: one row only': '17: una riga sola'
+alt:
+  s4-prime-break-arrays: 'Tre gruppi di tessere. Nove tessere in 3 righe di 3: 9 è 3 per 3. Ventuno tessere in 3 righe di 7: 21 è 3 per 7. Diciassette tessere in una riga: 17 è un numero primo.'

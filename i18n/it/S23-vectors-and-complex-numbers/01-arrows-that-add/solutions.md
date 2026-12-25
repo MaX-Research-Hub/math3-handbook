@@ -128,7 +128,7 @@ Chiama le forze $\mathbf{f}_1$, $\mathbf{f}_2$, $\mathbf{f}_3$, di modulo 3 N, 4
 :::
 
 ::: hint exr:polygon-sum
-Ruota l'intera figura attorno a $O$ di $360^\circ / n$. Che che cosa succede a ciascuna freccia $\overrightarrow{OA_k}$, e quindi alla somma?
+Ruota l'intera figura attorno a $O$ di $360^\circ / n$. Che cosa succede a ciascuna freccia $\overrightarrow{OA_k}$, e quindi alla somma?
 :::
 
 ::: solution exr:polygon-sum

@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Una barca punta dritta verso la sponda opposta di un fiume a 4 km/h, e l'acqua la trascina a valle a 3 km/h. Dove approda, e con quale velocità? Moltiplica ogni punto di un triangolo per il numero $1 + i$. Che che cosa succede al triangolo? La prima domanda riguarda le frecce che si sommano, la seconda i numeri il cui quadrato può essere negativo. Questo libro mostra che le due domande hanno una sola risposta: i punti del piano si possono sommare come frecce e moltiplicare come numeri.
+Una barca punta dritta verso la sponda opposta di un fiume a 4 km/h, e l'acqua la trascina a valle a 3 km/h. Dove approda, e con quale velocità? Moltiplica ogni punto di un triangolo per il numero $1 + i$. Che cosa succede al triangolo? La prima domanda riguarda le frecce che si sommano, la seconda i numeri il cui quadrato può essere negativo. Questo libro mostra che le due domande hanno una sola risposta: i punti del piano si possono sommare come frecce e moltiplicare come numeri.
 
 ## Perché leggerlo
 

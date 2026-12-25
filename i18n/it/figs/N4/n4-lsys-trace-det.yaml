@@ -1,0 +1,8 @@
+'saddle': 'sella'
+'stable node': 'nodo stabile'
+'unstable node': 'nodo instabile'
+'stable focus': 'fuoco stabile'
+'unstable focus': 'fuoco instabile'
+'center': 'centro'
+alt:
+  n4-lsys-trace-det: 'Un piano con la traccia T in orizzontale e il determinante D in verticale. Una parabola verso l''alto D = T^2/4 tocca l''origine. Sei piccoli ritratti di fase: un punto di sella sotto l''asse T; un nodo stabile e un nodo instabile sotto la parabola, a sinistra e a destra; un fuoco stabile e un fuoco instabile dentro la parabola, a sinistra e a destra; e ellissi chiuse, un centro, sull''asse D positivo.'

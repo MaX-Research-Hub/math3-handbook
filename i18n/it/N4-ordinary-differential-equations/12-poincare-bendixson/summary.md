@@ -1,0 +1,16 @@
+---
+title: Riepilogo
+source: content/N4-ordinary-differential-equations/12-poincare-bendixson/summary.md
+source_hash: "f5462069"
+translator: agent
+reviewed_by: ""
+---
+
+- Un'orbita periodica è l'orbita di una soluzione periodica non costante (@def:pbt-periodic-orbit). Un ciclo limite è un'orbita periodica senza altre orbite periodiche vicine, e può attrarre o respingere (@def:pbt-limit-cycle). I sistemi lineari non ne hanno. Il sistema @eq:pbt-polar ha la circonferenza goniometrica come ciclo limite attrattivo (@ex:pbt-polar), e l'equazione di van der Pol @eq:pbt-van-der-pol ne ha uno vicino alla circonferenza di raggio $2$ (@fig:pbt-opening).
+- L'insieme $\omega$-limite di una soluzione è l'insieme dei punti vicino ai quali ritorna in istanti arbitrariamente lontani (@def:pbt-omega-limit, @eq:pbt-omega-intersection). Per una soluzione in un insieme compatto è non vuoto, compatto, connesso e invariante, e la soluzione vi tende (@thm:pbt-limit-set). Nel piano può essere un punto, un ciclo oppure un ciclo di punti di sella (@fig:pbt-omega).
+- Una trasversale è un segmento che il campo attraversa, sempre nella stessa direzione (@def:pbt-transversal). Nelle sue vicinanze il flusso è una scatola di flusso (@lem:pbt-flow-box). Per il teorema di Jordan le intersezioni successive di una soluzione con essa sono monotone (@thm:pbt-monotone), quindi un insieme limite o un'orbita periodica la incontra al massimo una volta (@prop:pbt-one-crossing).
+- Teorema di Poincaré-Bendixson: se una soluzione resta in un insieme compatto e il suo insieme $\omega$-limite non contiene equilibri, questo insieme limite è un'orbita periodica (@thm:pbt-poincare-bendixson). Con un numero finito di equilibri, un insieme limite è un equilibrio, un'orbita periodica oppure equilibri collegati da orbite (@cor:pbt-general).
+- Una regione intrappolante è un insieme compatto che il flusso non lascia (@def:pbt-trapping); basta verificare il suo bordo (@lem:pbt-boundary). Una regione intrappolante i cui equilibri respingono tutti contiene un'orbita periodica (@thm:pbt-trapping). Si ottengono così cicli per un anello (@ex:pbt-annulus), per il modello di Sel'kov della glicolisi (@ex:pbt-glycolysis) e, con stime energetiche nel piano di Liénard, per l'equazione di van der Pol per ogni $\mu > 0$ (@prop:pbt-van-der-pol).
+- L'applicazione di Poincaré di un'orbita periodica manda un punto di una trasversale alla sua intersezione successiva (@def:pbt-poincare-map). La sua derivata sull'orbita è l'esponenziale dell'integrale della divergenza lungo l'orbita (@thm:pbt-cycle-stability, @eq:pbt-multiplier), e il ciclo attrae quando questo valore è minore di $1$. Il teorema di Liénard dà un unico ciclo attrattivo per una classe di equazioni che contiene quella di van der Pol (@prop:pbt-lienard). L'@alg:pbt-poincare-map calcola l'applicazione e il suo punto fisso.
+- Per $\mu$ grande il ciclo di van der Pol è un'oscillazione di rilassamento, con fasi lente lungo la cubica e salti rapidi, e con un periodo vicino a $(3 - 2\ln 2)\mu$ (@fig:pbt-relaxation).
+- Il teorema non vale sul toro, dove un'orbita può essere densa, né in tre dimensioni, dove soluzioni limitate possono essere caotiche, come nel sistema di Lorenz (@sec:pbt-next).

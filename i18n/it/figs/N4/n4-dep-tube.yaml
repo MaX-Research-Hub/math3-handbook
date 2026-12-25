@@ -1,0 +1,2 @@
+alt:
+  n4-dep-tube: 'Un tubo ombreggiato che parte con ampiezza 0,2 attorno al punto (0, 0,5) e si allarga in modo esponenziale fino al tempo 2. Al suo interno cinque curve soluzione salgono da vicino a 0,5 fino a circa 2,8. Inizialmente si allontanano un po'' tra loro e poi si riavvicinano, mentre il tubo continua ad allargarsi. La soluzione centrale è in colore.'

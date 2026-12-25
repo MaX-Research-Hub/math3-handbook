@@ -1,0 +1,5 @@
+'(a)~mode $(0, 1)$': '(a)~modo $(0, 1)$'
+'(b)~mode $(1, 1)$': '(b)~modo $(1, 1)$'
+'(c)~mode $(0, 2)$': '(c)~modo $(0, 2)$'
+alt:
+  n4-frob-opening: 'Tre dischi affiancati. Il disco di sinistra ha un''unica tinta e solo il bordo come linea nodale. Il disco centrale è diviso da un diametro verticale in una metà destra di una tinta e una metà sinistra dell''altra tinta. Il disco di destra ha un disco interno di una tinta, di raggio un po'' minore della metà, e un anello esterno dell''altra tinta, con il circonferenza interna come seconda linea nodale.'

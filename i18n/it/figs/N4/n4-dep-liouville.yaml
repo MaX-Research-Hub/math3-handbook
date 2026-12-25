@@ -1,0 +1,4 @@
+'(a)~$v'' = -\sin x$, area constant': '(a)~$v'' = -\sin x$, area costante'
+'(b)~$v'' = -\sin x - 0.4v$, area $\times e^{-0.4t}$': '(b)~$v'' = -\sin x - 0.4v$, area $\times e^{-0.4t}$'
+alt:
+  n4-dep-liouville: 'Due pannelli nel piano degli x e dei v. A sinistra: un disco in alto e tre immagini successive, che si spostano verso destra e verso il basso attorno all''origine e si allungano assottigliandosi, come se fossero spalmate lungo le curve di livello grigie dell''energia. A destra: lo stesso disco con attrito; le sue immagini vanno a spirale verso l''origine e si rimpiccioliscono.'

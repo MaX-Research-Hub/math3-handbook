@@ -1,0 +1,7 @@
+'$\text{work}$': '$\text{costo}$'
+'$\text{error}$': '$\text{errore}$'
+'$\text{Euler}$': '$\text{Eulero}$'
+'$\text{Heun}$': '$\text{Heun}$'
+'$\text{RK4}$': '$\text{RK4}$'
+alt:
+  n4-dep-order: 'Tre file di sette punti su assi logaritmici, l''errore in funzione del numero di valutazioni del campo. I punti di Eulero decrescono lentamente, lungo una retta di pendenza meno 1, da 0,5 a 0,007. I punti di Heun decrescono lungo una retta di pendenza meno 2, da 0,01 a 0,000002. I punti di Runge-Kutta decrescono lungo una retta di pendenza meno 4, da 0,000004 a circa 10 alla meno 13.'

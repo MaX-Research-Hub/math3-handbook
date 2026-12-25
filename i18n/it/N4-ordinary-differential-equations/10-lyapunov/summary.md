@@ -1,0 +1,16 @@
+---
+title: Riepilogo
+source: content/N4-ordinary-differential-equations/10-lyapunov/summary.md
+source_hash: "b2dbc825"
+translator: agent
+reviewed_by: ""
+---
+
+- Un equilibrio $\mathbf{p}$ è stabile se le soluzioni che partono da vicino restano vicine per ogni $t \ge 0$ (@def:lyap-stable), ed è asintoticamente stabile se è stabile e le soluzioni vicine vi tendono (@def:lyap-asymptotic). Altrimenti è instabile. Per un sistema lineare nel piano gli autovalori decidono (@ex:lyap-linear-cases). L'attrazione senza stabilità è possibile (@ex:lyap-attract).
+- La derivata di $V$ lungo le soluzioni è $\dot V = \nabla V \cdot \mathbf{f}$ (@eq:lyap-vdot), e si calcola senza risolvere l'equazione. Una funzione di Ljapunov è positiva ovunque tranne in $\mathbf{p}$ e ha $\dot V \le 0$ (@def:lyap-function), e rende $\mathbf{p}$ stabile (@thm:lyap-stability). L'energia del pendolo è il primo esempio (@ex:lyap-pendulum).
+- Una funzione di Ljapunov stretta, con $\dot V < 0$ lontano da $\mathbf{p}$, rende $\mathbf{p}$ asintoticamente stabile (@thm:lyap-asymptotic). Un insieme di sottolivello compatto $V \le c$ su cui $V$ è stretta è contenuto nel bacino di attrazione (@def:lyap-basin, @prop:lyap-sublevel). L'@alg:lyap-basin stima un bacino su una griglia.
+- Per una matrice $A$, ogni autovalore ha parte reale negativa esattamente quando l'equazione di Ljapunov $A^{\mathsf T} P + PA = -Q$ ha una soluzione definita positiva per una $Q$ definita positiva (@thm:lyap-equation). La soluzione relativa alla linearizzazione dà una funzione di Ljapunov quadratica stretta vicino a un equilibrio (@cor:lyap-linearization). L'@alg:lyap-solve risolve l'equazione come sistema lineare.
+- I punti limite di una soluzione limitata formano un insieme non vuoto, compatto e invariante (@lem:lyap-limit-set). Principio di invarianza di LaSalle: in un insieme compatto positivamente invariante dove $\dot V \le 0$, le soluzioni tendono al più grande insieme invariante contenuto in $\{ \dot V = 0 \}$ (@thm:lyap-lasalle). Quando nessuna orbita diversa da $\{ \mathbf{p} \}$ è contenuta in $\{ \dot V = 0 \}$, l'equilibrio è asintoticamente stabile (@cor:lyap-lasalle-asymptotic), come per il pendolo smorzato (@ex:lyap-damped-pendulum).
+- In un sistema gradiente $\mathbf{x}' = -\nabla V$ la funzione $V$ decresce strettamente lungo ogni soluzione non costante, non ci sono orbite periodiche e un minimo stretto isolato è asintoticamente stabile (@def:lyap-gradient-system, @prop:lyap-gradient). In un sistema hamiltoniano $\mathbf{x}' = J \nabla H$ la funzione $H$ è costante lungo le soluzioni, e un estremo stretto di $H$ è stabile ma non asintoticamente stabile (@def:lyap-hamiltonian, @prop:lyap-hamiltonian).
+- Il teorema di Chetaev dimostra l'instabilità mediante una funzione positiva e crescente su una regione $G$ che raggiunge $\mathbf{p}$ e tale che $V = 0$ sul bordo (@thm:lyap-chetaev). Il pendolo rovesciato è instabile con $V = uv$ (@ex:lyap-inverted-pendulum).
+- Nessun metodo generale consente di trovare una funzione di Ljapunov. Le energie, le forme quadratiche derivate dall'equazione di Ljapunov e i bacini calcolati danno regioni di grandezza diversa, e un bacino calcolato è una stima, non una dimostrazione.

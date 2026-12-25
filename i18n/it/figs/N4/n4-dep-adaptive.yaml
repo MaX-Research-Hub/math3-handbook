@@ -1,0 +1,4 @@
+'(a)~the orbit and the accepted points': '(a)~l''orbita e i punti accettati'
+'(b)~the step sizes': '(b)~l''ampiezza dei passi'
+alt:
+  n4-dep-adaptive: 'Due pannelli. A sinistra: un''ellisse con l''origine vicino al suo estremo destro e sulla curva i punti in cui il metodo si ferma; sono molto distanziati nella parte sinistra dell''ellisse e si addensano dove la curva piega bruscamente attorno all''origine. A destra: l''ampiezza del passo in funzione del tempo su scala logaritmica; è circa 0,4 all''inizio e alla fine e scende a circa 0,015 in mezzo, nell''istante pi.'

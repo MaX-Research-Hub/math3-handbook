@@ -1,0 +1,16 @@
+---
+title: Riepilogo
+source: content/N4-ordinary-differential-equations/06-series-solutions/summary.md
+source_hash: "f8f782c5"
+translator: agent
+reviewed_by: ""
+---
+
+- In un punto ordinario di $y'' + p y' + q y = 0$ i coefficienti sono analitici (@def:frob-ordinary-point). Le soluzioni in serie di potenze hanno coefficienti dati dalla ricorrenza @eq:frob-recurrence, e una maggiorante mostra che convergono almeno dove convergono le serie di $p$ e $q$ (@thm:frob-analytic). Il raggio può essere minore dell'intervallo di esistenza (@ex:frob-radius).
+- L'equazione di Legendre $(1 - t^2) y'' - 2t y' + \lambda y = 0$ ha una soluzione polinomiale esattamente quando $\lambda = n(n + 1)$. I polinomi di Legendre $P_n$ con $P_n(1) = 1$ (@def:frob-legendre-poly) soddisfano la formula di Rodrigues (@prop:frob-rodrigues) e sono ortogonali su $[-1, 1]$ (@thm:frob-legendre-orthogonal), con $\int P_n^2 = \frac{2}{2n + 1}$.
+- L'equazione di Hermite $y'' - 2t y' + 2\mu y = 0$ ha le soluzioni polinomiali $H_n$ per $\mu = n$, che danno gli stati dell'oscillatore armonico con le energie $2n + 1$ (@eq:frob-oscillator). L'equazione di Airy $y'' = t y$ ha soluzioni che oscillano per $t < 0$ e crescono o decrescono per $t > 0$, e $\mathrm{Ai}$ è quella decrescente (@eq:frob-ai-bi, @fig:frob-airy).
+- In un punto singolare regolare $t p$ e $t^2 q$ sono analitiche (@def:frob-regular-singular), e l'equazione è vicina a un'equazione di Eulero-Cauchy. Gli esponenti sono le radici dell'equazione indiciale $r(r - 1) + p_0 r + q_0 = 0$ (@def:frob-indicial). In un punto singolare irregolare una serie formale può divergere ovunque tranne che in $0$ (@ex:frob-singular-kinds).
+- Il teorema di Frobenius dà una soluzione $t^{r_1} h_1(t)$ per l'esponente maggiore. Dà una seconda soluzione $t^{r_2} h_2(t)$ quando $r_1 - r_2$ non è un intero, con serie che convergono almeno quanto quelle di $p$ e $q$ (@thm:frob-frobenius). Quando gli esponenti differiscono di un intero $N$, la seconda soluzione può contenere $y_1 \ln t$, e per $N = 0$ è sempre così (@prop:frob-log-case, @ex:frob-log-needed).
+- L'equazione di Bessel $x^2 y'' + x y' + (x^2 - \nu^2) y = 0$ ha le soluzioni $J_\nu$ dell'@eq:frob-bessel-series (@thm:frob-bessel-series), con $J_{-n} = (-1)^n J_n$ per $n$ intero. $J_{1/2}$ e $J_{-1/2}$ sono $\sqrt{2/(\pi x)}$ volte $\sin x$ e $\cos x$ (@prop:frob-bessel-half), e le ricorrenze @eq:frob-bessel-derivative e @eq:frob-bessel-three-term legano ordini contigui (@prop:frob-bessel-recurrence). Per ordine intero la seconda soluzione $Y_n$ contiene un logaritmo (@eq:frob-y0).
+- La ricorrenza per $J_n$ è instabile in senso ascendente per $n > x$ (@pit:frob-forward-recurrence). Eseguita in senso discendente da un ordine grande e normalizzata con $J_0 + 2J_2 + 2J_4 + \cdots = 1$, dà $J_n(x)$ a piena precisione (@alg:frob-bessel).
+- $J_\nu$ ha infiniti zeri positivi, la cui distanza tende a $\pi$, e gli zeri di $J_\nu$ e $J_{\nu + 1}$ si alternano (@ex:frob-interlace). Per $x$ grande, $J_\nu(x)$ è vicino a $\sqrt{2/(\pi x)} \cos(x - \frac{\nu\pi}{2} - \frac{\pi}{4})$ (@eq:frob-bessel-asymptotic). Le frequenze di un tamburo circolare sono proporzionali agli zeri $j_{n,k}$, e i loro rapporti non sono interi.

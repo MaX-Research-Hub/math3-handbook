@@ -1,0 +1,5 @@
+'saddle': 'sella'
+'stable node': 'nodo stabile'
+'unstable node': 'nodo instabile'
+alt:
+  n4-lzn-competition: 'Il quadrante formato dagli assi x e y, fino a x = 3,6 e y = 2,5. Quattro punti: un cerchio vuoto nell''origine, punti pieni in (3, 0) e in (0, 2), e un cerchio vuoto in (1, 1). Una curva in colore parte dall''origine, passa per (1, 1) e sale fino all''angolo in alto a destra. Curve tratteggiate in colore uniscono (1, 1) a (3, 0) e a (0, 2). Le altre curve provengono dall''origine o dai bordi e terminano in (3, 0) sotto la curva in colore e in (0, 2) sopra la curva.'

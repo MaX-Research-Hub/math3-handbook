@@ -1,0 +1,4 @@
+'(a)~circles $|\mathbf{y}| = r$': '(a)~circonferenze $|\mathbf{y}| = r$'
+'(b)~ellipses $y_1^2 + 16y_2^2 = c^2$': '(b)~ellissi $y_1^2 + 16y_2^2 = c^2$'
+alt:
+  n4-lzn-adapted-norm: 'Due pannelli della stessa finestra. A sinistra: tre circonferenze centrate nell''origine, ciascuna con due brevi archi in colore vicino alla diagonale; due curve partono da (0, 0,4) e (0, −0,4), si aprono oltre le circonferenze e tornano all''origine. A destra: le stesse due curve fra ellissi piatte centrate nell''origine; ogni ellisse è attraversata solo verso l''interno.'

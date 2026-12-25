@@ -1,0 +1,2 @@
+alt:
+  n4-lsys-laplace-step: 'In funzione di t da 0 a 20: un gradino tratteggiato che salta da 0 a 1 in t = 0, e una curva continua che parte da 0, cresce oltre 1 fino a un massimo di circa 1,44 vicino a t = 3,2, e tende a 1 con oscillazioni smorzate.'

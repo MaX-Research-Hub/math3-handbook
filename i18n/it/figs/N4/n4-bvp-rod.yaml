@@ -1,0 +1,4 @@
+'(a)~the heat sources': '(a)~le sorgenti di calore'
+'(b)~the temperatures': '(b)~le temperature'
+alt:
+  n4-bvp-rod: 'Due pannelli sopra una barra da 0 a 1. A sinistra: due sorgenti di calore, un livello costante 1 lungo tutta la barra (linea continua) e un blocco di altezza 3 sul terzo centrale (tratteggiato). A destra: le due temperature, entrambe nulle agli estremi. Quella con la linea continua è una parabola con valore massimo 1/8, mentre quella tratteggiata cresce per tratti rettilinei fino al terzo centrale e ha il valore massimo più alto, 5/24.'

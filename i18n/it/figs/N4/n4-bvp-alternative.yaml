@@ -1,0 +1,2 @@
+alt:
+  n4-bvp-alternative: 'Due pannelli con t da 0 a pi. A sinistra, per g = cos t: cinque curve partono da 0 e tutte tornano a 0 in t = pi, quindi il problema ha molte soluzioni. A destra, per g = 1: cinque curve partono da 0 e tutte terminano all''altezza 2 in t = pi, lontano dal valore richiesto 0, segnato da un cerchio vuoto, quindi il problema non ha soluzione.'

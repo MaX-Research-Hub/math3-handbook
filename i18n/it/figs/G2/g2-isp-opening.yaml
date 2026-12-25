@@ -1,0 +1,7 @@
+'tetrahedron': 'tetraedro'
+'cube': 'cubo'
+'octahedron': 'ottaedro'
+'dodecahedron': 'dodecaedro'
+'icosahedron': 'icosaedro'
+alt:
+  g2-isp-opening: 'I cinque solidi platonici in fila, ciascuno disegnato con gli spigoli nascosti tratteggiati ed etichettato con il suo simbolo di Schläfli: il tetraedro {3,3}, il cubo {4,3}, l''ottaedro {3,4}, il dodecaedro {5,3} e l''icosaedro {3,5}.'

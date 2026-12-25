@@ -37,7 +37,7 @@ La formula $\hat X^{\mathsf T} \hat A \hat x = 0$ ha senso per ogni punto $X$. S
 
 ## Rette contenute in una conica
 
-Una retta incontra una conica al massimo in due punti, poiché @eq:cnq-restrict ha al massimo due radici, a meno che l'intera retta non stia nella conica. Il lemma seguente dice quando ciò accade. Scriviamo $\ell$ per un polinomio di grado $1$ e per la sua retta $Z(\ell)$.
+Una retta incontra una conica al massimo in due punti, poiché l'@eq:cnq-restrict ha al massimo due radici, a meno che l'intera retta non stia nella conica. Il lemma seguente dice quando ciò accade. Scriviamo $\ell$ per un polinomio di grado $1$ e per la sua retta $Z(\ell)$.
 
 ::: lemma lem:cnq-line-in-conic (Una retta contenuta in una conica) {lean="none: this library has not stated it yet"}
 Se una conica $q$ si annulla in tre punti di una retta $\ell$, allora $q = \ell m$ per un polinomio $m$ di grado al massimo $1$. In particolare $q$ si annulla su tutta $\ell$, e $q$ è degenere.

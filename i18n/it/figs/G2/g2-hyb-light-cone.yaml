@@ -1,0 +1,5 @@
+'timelike': 'tipo tempo'
+'lightlike': 'tipo luce'
+'spacelike': 'tipo spazio'
+alt:
+  g2-hyb-light-cone: 'Assi x1 in orizzontale e x3 in verticale. Due rette tratteggiate per l''origine a 45 gradi formano il cono di luce. Una curva sopra l''origine, il ramo superiore, passa per (0, 1) e sale verso le rette tratteggiate; la sua immagine speculare si trova sotto. Tre frecce partono dall''origine: una di tipo tempo dentro il cono superiore, una di tipo luce lungo una retta tratteggiata e una di tipo spazio fuori dal cono.'

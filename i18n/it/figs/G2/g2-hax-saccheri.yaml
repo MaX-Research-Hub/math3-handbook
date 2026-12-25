@@ -1,0 +1,5 @@
+'plane': 'piano'
+'disc': 'disco'
+'sphere': 'sfera'
+alt:
+  g2-hax-saccheri: 'Tre pannelli, ciascuno con un quadrilatero ABCD con angoli retti in A e B, alla base, e lati AD e BC uguali. A sinistra: nel piano è un rettangolo. Al centro: in un disco, i lati sono archi che si curvano verso l''esterno e gli angoli in C e D sono minori di un angolo retto. A destra: su una sfera, la base sta sull''equatore, i lati su due meridiani e il lato superiore è un arco di circonferenza massima; gli angoli in C e D sono maggiori di un angolo retto.'

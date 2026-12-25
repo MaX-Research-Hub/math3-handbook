@@ -1,0 +1,7 @@
+'(a)~oblique': '(a)~obliquo'
+'(b)~rectangular': '(b)~rettangolare'
+'(c)~centred': '(c)~centrato'
+'(d)~square': '(d)~quadrato'
+'(e)~hexagonal': '(e)~esagonale'
+alt:
+  g2-wpg-lattices: 'Cinque pannelli di punti nel piano, ciascuno un reticolo, con due frecce colorate che partono da un punto e indicano una base ridotta, e con ombreggiata la cella che generano: obliquo, rettangolare, rettangolare centrato con due frecce di uguale lunghezza, quadrato ed esagonale con frecce a 60 gradi.'

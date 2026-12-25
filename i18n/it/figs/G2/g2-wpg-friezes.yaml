@@ -1,0 +1,9 @@
+'hop': 'saltello'
+'step': 'passo'
+'sidle': 'passo di lato'
+'spinning hop': 'saltello con giravolta'
+'spinning sidle': 'passo di lato con giravolta'
+'jump': 'salto'
+'spinning jump': 'salto con giravolta'
+alt:
+  g2-wpg-friezes: 'Sette strisce orizzontali di bandierine, una sotto l''altra, ciascuna etichettata a sinistra con un nome e a destra con due simboli. Dall''alto in basso: saltello, passo, passo di lato, saltello con giravolta, passo di lato con giravolta, salto e salto con giravolta. Le bandierine grigie sono immagini speculari di quelle colorate.'

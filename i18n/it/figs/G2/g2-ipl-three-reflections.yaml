@@ -1,0 +1,5 @@
+'(a)~the mirror $m_1$': '(a)~lo specchio $m_1$'
+'(b)~the mirror $m_2$': '(b)~lo specchio $m_2$'
+'(c)~the mirror $m_3$': '(c)~lo specchio $m_3$'
+alt:
+  g2-ipl-three-reflections: 'Tre pannelli. Ciascuno mostra un triangolo grigio, il contorno del triangolo bersaglio A''B''C'' a destra, uno specchio, cioè una retta tratteggiata, e l''immagine colorata del triangolo grigio nello specchio. Nel primo pannello il triangolo grigio è ABC e la sua immagine ha un vertice in A''. Nel secondo lo specchio passa per A'' e l''immagine ha due vertici in A'' e B''. Nel terzo lo specchio è la retta A''B'' e l''immagine è A''B''C''.'

@@ -1,0 +1,12 @@
+'rotation order n': 'ordine n'
+'mirror?': 'specchi?'
+'glide reflection?': 'glissoriflessioni?'
+'glide axis off mirrors?': 'glisso fuori specchi?'
+'mirrors in two directions?': 'specchi in due direzioni?'
+'each 2-centre on a mirror?': '2-centri sugli specchi?'
+'each 3-centre on a mirror?': '3-centri sugli specchi?'
+'each 4-centre on a mirror?': '4-centri sugli specchi?'
+'yes': 'sì'
+'no': 'no'
+alt:
+  g2-wpg-flowchart: 'Uno schema di flusso che dà il nome a un gruppo cristallografico piano. La prima casella chiede l''ordine di rotazione n, cioè l''ordine massimo di una rotazione, con cinque rami 1, 2, 3, 4 e 6. Ogni ramo chiede se esiste uno specchio. Per n = 1: nessuno specchio, quindi una glissoriflessione dà pg e nessuno dà p1; uno specchio, quindi un asse di glissoriflessione fuori dagli specchi dà cm e nessuno dà pm. Per n = 2: nessuno specchio, quindi una glissoriflessione dà pgg e nessuno dà p2; uno specchio, quindi specchi in una sola direzione danno pmg, e specchi in due direzioni danno pmm se ogni centro di ordine 2 sta su uno specchio e cmm altrimenti. Per n = 3, 4 e 6: nessuno specchio dà p3, p4 e p6. Con uno specchio, n = 3 dà p3m1 se ogni centro di ordine 3 sta su uno specchio e p31m altrimenti, n = 4 dà p4m se ogni centro di ordine 4 sta su uno specchio e p4g altrimenti, e n = 6 dà p6m. Ogni foglia mostra la firma dell''orbifold dopo il nome.'

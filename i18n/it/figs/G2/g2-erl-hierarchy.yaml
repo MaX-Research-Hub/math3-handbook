@@ -1,0 +1,6 @@
+'lines, incidence, the cross ratio': 'rette, incidenza, birapporto'
+'and parallel lines, midpoints, ratios of areas': 'e rette parallele, punti medi, rapporti di aree'
+'and angles, ratios of lengths': 'e angoli, rapporti di lunghezze'
+'and lengths, areas': 'e lunghezze, aree'
+alt:
+  g2-erl-hierarchy: 'Quattro riquadri in colonna, uniti da frecce rivolte verso l''alto. Dal basso: E(2), Sim(2), AGL2 e PGL3. Accanto a ogni riquadro c''è un elenco di invarianti. PGL3: rette, incidenza, il birapporto. AGL2: anche rette parallele, punti medi e rapporti di aree. Sim(2): anche angoli e rapporti di lunghezze. E(2): anche lunghezze e aree.'

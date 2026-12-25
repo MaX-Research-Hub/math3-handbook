@@ -1,0 +1,5 @@
+'elliptic': 'ellittica'
+'parabolic': 'parabolica'
+'hyperbolic': 'traslazione'
+alt:
+  g2-hyb-types: 'Tre dischi affiancati. Nel disco di sinistra, circonferenze attorno al centro: le traiettorie dei punti con le rotazioni. Nel disco centrale, ellissi di varie dimensioni che toccano tutte il bordo nel punto più a sinistra: le traiettorie con le applicazioni paraboliche. Nel disco di destra, un diametro orizzontale e curve sopra e sotto che terminano tutte nei punti estremi sinistro e destro del bordo: le traiettorie con le traslazioni.'

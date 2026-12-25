@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Questo libro parla di numeri grandi. In S2 hai contato fino a mille e in S3 hai imparato le tabelline. Ora vai molto più avanti. Leggi numeri con sette cifre e più, li arrotondi, e moltiplichi e dividi qualsiasi numero naturale in colonna. Trovi anche i fattori di un numero e conosci i numeri primi, i numeri che non si possono scomporre.
+Questo libro parla di numeri grandi. In S2 hai contato fino a mille e in S3 hai imparato le tabelline. Ora vai molto più avanti. Leggi numeri con sette cifre e più, li arrotondi, e moltiplichi e dividi qualsiasi numero naturale in colonna. Trovi anche i divisori di un numero e conosci i numeri primi, i numeri che non si possono scomporre.
 
 Questo è il primo libro che puoi leggere da solo. Le frasi sono brevi, ogni pagina ha domande e le risposte sono nel libro, così puoi controllare il tuo lavoro. Leggilo anche con un amico: spiegatevi una figura a vicenda e fate insieme i giochi.
 

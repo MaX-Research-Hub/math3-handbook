@@ -10,7 +10,7 @@ Non tutte le calcolatrici rispettano l'ordine delle operazioni. In questa sezion
 
 ## Due calcolatrici
 
-Lan e Kim hanno ciascuno una calcolatrice. Tutte e due premono gli stessi tasti: 5, $+$, 3, $\times$, 4 e $=$. La calcolatrice di Lan mostra 32. La calcolatrice di Kim mostra 17.
+Lan e Kim hanno ciascuna una calcolatrice. Tutte e due premono gli stessi tasti: 5, $+$, 3, $\times$, 4 e $=$. La calcolatrice di Lan mostra 32. La calcolatrice di Kim mostra 17.
 
 La calcolatrice di Lan è una calcolatrice semplice. Fa ogni operazione appena premi il segno successivo. Quando Lan preme $\times$, calcola $5 + 3 = 8$. Quando preme $=$, calcola $8 \times 4 = 32$. Quindi va sempre da sinistra a destra, come ha fatto Lan all'inizio del capitolo.
 

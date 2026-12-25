@@ -16,7 +16,10 @@ from mhb.figlib import WIDE, figure, style
 
 
 def off(A):
-    return math.sqrt(float((A ** 2).sum() - (np.diag(A) ** 2).sum()))
+    total = float((A ** 2).sum())
+    rest = total - float((np.diag(A) ** 2).sum())
+    # a difference at the level of rounding is 0; its last bits, and its sign, depend on the processor
+    return math.sqrt(rest) if rest > 1e-15 * total else 0.0
 
 
 def rotate(A, p, q):

@@ -121,7 +121,7 @@ Dimostra il criterio di Lebesgue (@rem:ri-lebesgue): una funzione limitata $f$ s
 
 ## Parliamone
 
-- A scuola l'integrale di $f$ è «la variazione di una primitiva». Discuti con un compagno o una compagna o una compagna che cosa aggiunge la definizione di questo capitolo, e dai un esempio di una funzione che ha un integrale ma che non si può integrare con la regola scolastica.
+- A scuola l'integrale di $f$ è «la variazione di una primitiva». Discuti con un compagno o una compagna che cosa aggiunge la definizione di questo capitolo, e dai un esempio di una funzione che ha un integrale ma che non si può integrare con la regola scolastica.
 - Spiega a un amico, con la @fig:ri-refinement, perché un nuovo punto di una partizione può solo diminuire la somma superiore, e perché da questo segue che ogni somma inferiore è minore o uguale a ogni somma superiore.
 - La definizione di Darboux usa estremo inferiore ed estremo superiore, mentre la definizione di Riemann usa i valori nei punti scelti. Discuti quale sia più facile per una dimostrazione e quale per un calcolatore, e che cosa dice il @thm:riemann-sums-converge a proposito della scelta.
 - Una funzione con un numero infinito di salti può essere integrabile, ma la funzione di Dirichlet non lo è. Discuti con il @rem:ri-lebesgue che cosa fa la differenza, e se la grandezza di un insieme si può misurare con gli intervalli.

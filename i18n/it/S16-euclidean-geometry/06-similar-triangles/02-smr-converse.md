@@ -35,7 +35,7 @@ Questo schema di dimostrazione torna nella Sezione 4. Non dimostriamo direttamen
 L'inverso vale anche nella forma $AD / DB = AE / EC$, perché le due forme si ricavano una dall'altra con l'algebra alla fine della dimostrazione del @thm:smr-intercept.
 
 ::: example ex:smr-converse-test
-In un triangolo $ABC$, $AB = 12$, $AC = 9$, $AD = 8$ su $AB$ e $AE = 6$ su $AC$. Allora $AD / AB = 8/12 = 2/3$ e $AE / AC = 6/9 = 2/3$, quindi $DE$ è parallela a $BC$ per il @thm:smr-intercept-converse. Se invece $AE = 5$, allora $5/9 \ne 2/3$ e $DE$ non è parallela a $BC$: se se se se se se se lo fosse, il @thm:smr-intercept darebbe $AE / AC = 2/3$.
+In un triangolo $ABC$, $AB = 12$, $AC = 9$, $AD = 8$ su $AB$ e $AE = 6$ su $AC$. Allora $AD / AB = 8/12 = 2/3$ e $AE / AC = 6/9 = 2/3$, quindi $DE$ è parallela a $BC$ per il @thm:smr-intercept-converse. Se invece $AE = 5$, allora $5/9 \ne 2/3$ e $DE$ non è parallela a $BC$: se lo fosse, il @thm:smr-intercept darebbe $AE / AC = 2/3$.
 :::
 
 ::: pitfall pit:smr-converse-sides (Un rapporto con il terzo lato non basta)

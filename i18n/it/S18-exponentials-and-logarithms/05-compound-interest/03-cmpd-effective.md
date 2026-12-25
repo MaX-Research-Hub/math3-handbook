@@ -24,7 +24,7 @@ Sia $i$ il tasso annuo effettivo del tasso annuo $r$ accreditato $n$ volte l'ann
 :::
 
 ::: proof
-Per la @prop:cmpd-periods e la proprietà della potenza di potenza di potenza, l'importo dopo $t$ anni è
+Per la @prop:cmpd-periods e la proprietà della potenza di potenza, l'importo dopo $t$ anni è
 $$ P\left(1 + \frac{r}{n}\right)^{nt} = P\left(\left(1 + \frac{r}{n}\right)^{n}\right)^{t} = P(1 + i)^t. $$
 :::
 

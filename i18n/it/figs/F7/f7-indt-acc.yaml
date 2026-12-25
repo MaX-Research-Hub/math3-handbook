@@ -1,0 +1,5 @@
+'a node $n$ is $\mathrm{Acc.intro}\,n\,h$': 'un nodo $n$ è $\mathrm{Acc.intro}\,n\,h$'
+'with one branch $h\,m\,p$ for each $m < n$': 'con un ramo $h\,m\,p$ per ogni $m < n$'
+'a leaf $0$ has no branch': 'una foglia $0$ non ha rami'
+alt:
+  f7-indt-acc: 'Un albero con radice 3. La radice ha tre figli, 0, 1 e 2. Il nodo 2 ha due figli, 0 e 1, e ogni nodo 1 ha un solo figlio 0. Ogni 0 è una foglia, disegnata in blu; in tutto i nodi sono otto. A destra, le note: un nodo n è Acc.intro n h, con un ramo h m p per ogni m < n, e una foglia 0 non ha rami.'

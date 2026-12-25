@@ -1,0 +1,2 @@
+alt:
+  f7-ulc-diamond: 'A sinistra, quattro punti M in alto, N1 e N2 ai lati e P in basso; frecce piene vanno da M a N1 e a N2, frecce tratteggiate da N1 e N2 a P. A destra, (λx.xx)((λy.y)z) in alto con frecce verso (λy.y)z((λy.y)z) a sinistra e (λx.xx)z a destra. Da (λx.xx)z una freccia va a zz in basso. Da (λy.y)z((λy.y)z) una freccia va a z((λy.y)z) e da lì a zz, quindi il lato sinistro richiede due passi.'

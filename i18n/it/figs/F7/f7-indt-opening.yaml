@@ -1,0 +1,11 @@
+'$\mathrm{inductive} \,\mathrm{Tree} \,( \alpha : \mathrm{Type} )$': '$\mathrm{inductive} \,\mathrm{Tree} \,( \alpha : \mathrm{Type} )$'
+'$\mid \mathrm{leaf} : \mathrm{Tree} \,\alpha$': '$\mid \mathrm{leaf} : \mathrm{Tree} \,\alpha$'
+'$\mid \mathrm{node} : \mathrm{Tree} \,\alpha \to \alpha \to \mathrm{Tree} \,\alpha \to \mathrm{Tree} \,\alpha$': '$\mid \mathrm{node} : \mathrm{Tree} \,\alpha \to \alpha \to \mathrm{Tree} \,\alpha \to \mathrm{Tree} \,\alpha$'
+'declaration': 'dichiarazione'
+'$\mathrm{Tree.rec} : \{ \alpha : \mathrm{Type} \} \to \{ \mathrm{motive} : \mathrm{Tree} \,\alpha \to \mathrm{Sort} \,u \}$': '$\mathrm{Tree.rec} : \{ \alpha : \mathrm{Type} \} \to \{ \mathrm{motive} : \mathrm{Tree} \,\alpha \to \mathrm{Sort} \,u \}$'
+'$\to \mathrm{motive} \,\mathrm{Tree.leaf}$': '$\to \mathrm{motive} \,\mathrm{Tree.leaf}$'
+'$\quad \mathrm{motive} \,l \to \mathrm{motive} \,r \to \mathrm{motive} \,( \mathrm{Tree.node} \,l \,a \,r ))$': '$\quad \mathrm{motive} \,l \to \mathrm{motive} \,r \to \mathrm{motive} \,( \mathrm{Tree.node} \,l \,a \,r ))$'
+'$\to ( t : \mathrm{Tree} \,\alpha ) \to \mathrm{motive} \,t$': '$\to ( t : \mathrm{Tree} \,\alpha ) \to \mathrm{motive} \,t$'
+'recursor': 'ricursore'
+alt:
+  f7-indt-opening: 'In alto, la dichiarazione degli alberi binari: il tipo induttivo Tree di alpha, con i costruttori leaf di tipo Tree alpha e node di tipo Tree alpha → alpha → Tree alpha → Tree alpha. In basso, il tipo di Tree.rec, una parte per riga: alpha implicito e il motivo, il caso della foglia motive Tree.leaf, il caso del nodo con gli argomenti l, a e r, le ipotesi motive l e motive r e il risultato motive di Tree.node l a r, e infine l''albero t e motive t. Una freccia a sinistra unisce leaf al suo caso e una freccia a destra unisce node al suo caso.'

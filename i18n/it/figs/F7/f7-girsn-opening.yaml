@@ -1,0 +1,9 @@
+'candidates': 'candidati'
+'interpretation': 'interpretazione'
+'adequacy': 'adeguatezza'
+'consistency': 'coerenza'
+'$\text{no } M : \forall X.X$': '$\text{nessun } M : \forall X.X$'
+'the price': 'il prezzo'
+'$\text{not in } \mathsf{PA}_2$': '$\text{non in } \mathsf{PA}_2$'
+alt:
+  f7-girsn-opening: 'Cinque caselle in fila, unite da frecce. La prima, i candidati, con le condizioni CR1, CR2 e CR3. La seconda, l''interpretazione: l''interpretazione di un tipo A rispetto a rho è un candidato. La terza, l''adeguatezza: un termine tipato M sta nell''interpretazione del suo tipo B, che è dentro SN. La quarta, la coerenza: nessun termine ha il tipo «per ogni X, X». La quinta, il prezzo: la dimostrazione non sta nell''aritmetica del secondo ordine. Sotto le caselle, le sezioni 6.2, 6.3, 6.4, 6.5 e 6.5.'

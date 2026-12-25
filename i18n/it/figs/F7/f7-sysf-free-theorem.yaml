@@ -1,0 +1,5 @@
+'$\mathrm{rev}\,[B]$': '$\mathrm{rev}\,[B]$'
+'$\mathrm{rev}\,[C]$': '$\mathrm{rev}\,[C]$'
+'$\mathrm{map}\,f$': '$\mathrm{map}\,f$'
+alt:
+  f7-sysf-free-theorem: 'Un quadrato. In alto a sinistra la lista u, v, w; una freccia rev [B] porta a destra alla lista w, v, u. In basso a sinistra la lista f u, f v, f w; una freccia rev [C] porta a destra alla lista f w, f v, f u. Su entrambi i lati una freccia map f va verso il basso. Entrambi i cammini che partono dall''angolo in alto a sinistra arrivano alla lista f w, f v, f u.'

@@ -1,0 +1,2 @@
+alt:
+  f7-stlc-numerals: 'Tre tabelle. A sinistra, m più n con m e n da 0 a 3: righe 0 1 2 3, 1 2 3 4, 2 3 4 5, 3 4 5 6. Al centro, m per n: righe 0 0 0 0, 0 1 2 3, 0 2 4 6, 0 3 6 9. A destra, zero applicato a n: 1 0 0 0. Sotto ogni tabella il termine che la calcola, con i tipi omessi: λm.λn.λf.λx. m f (n f x); λm.λn.λf. m (n f); λn.λf.λx. n (λy.x) (f x).'

@@ -1,0 +1,7 @@
+'$\mathrm{trans}(p, q)$': '$\mathrm{trans}(p, q)$'
+'$\mathrm{sym}(p)$': '$\mathrm{sym}(p)$'
+'$\mathrm{trans}(p, \mathrm{sym}(p)) = \mathrm{ref\mkern1mu l}_w$': '$\mathrm{trans}(p, \mathrm{sym}(p)) = \mathrm{ref\mkern1mu l}_w$'
+'$\mathrm{trans}(\mathrm{trans}(p, q), r)$': '$\mathrm{trans}(\mathrm{trans}(p, q), r)$'
+'$= \mathrm{trans}(p, \mathrm{trans}(q, r))$': '$= \mathrm{trans}(p, \mathrm{trans}(q, r))$'
+alt:
+  f7-idty-groupoid: 'Tre pannelli. A sinistra: un cammino p da w a x e un cammino q da x a y, e sotto il loro composto trans di p e q, da w a y. Al centro: il cammino p da w a x in alto e il cammino sym di p da x di nuovo a w in basso; l''interno del cappio che formano in w è in grigio, e sotto è scritta l''uguaglianza tra trans di p e sym di p e refl w. A destra: tre cammini p, q, r in fila da w a z, e sotto l''uguaglianza di associatività.'

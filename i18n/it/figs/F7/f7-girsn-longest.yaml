@@ -1,0 +1,3 @@
+'$\text{terms}$': '$\text{termini}$'
+alt:
+  f7-girsn-longest: 'Due grafici con n da 0 a 3 in orizzontale. A sinistra, nu di m applicato a n, da 0 a 26: per m = 1 una linea piatta a 2; per m = 2 i valori 3, 4, 6, 8; per m = 3 i valori 4, 6, 14, 26. A destra, il numero di termini del grafo di riduzione, su scala logaritmica da 1 a 10 alla sesta: per m = 3 vale 5, 13, 412, 175646, e cresce molto più in fretta di nu.'

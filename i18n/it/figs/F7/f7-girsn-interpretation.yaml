@@ -1,0 +1,2 @@
+alt:
+  f7-girsn-interpretation: 'Un albero per il tipo Nat. La radice, per ogni X, porta l''intersezione su tutti i candidati R di (R → R) → R → R. Il figlio, una freccia, porta (R → R) → R → R. Le due frecce sottostanti portano R → R, e le quattro foglie X portano R.'

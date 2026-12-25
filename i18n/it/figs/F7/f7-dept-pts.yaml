@@ -1,0 +1,3 @@
+'$\text{Lean}$': '$\text{Lean}$'
+alt:
+  f7-dept-pts: 'Tre caselle affiancate. λ→: sort * e □, assioma * : □, regola (*, *). λC: gli stessi sort e lo stesso assioma, regole (*, *), (□, *), (*, □), (□, □). Lean: sort Prop, Type 0, Type 1 e così via, assiomi Prop : Type 0 e Type i : Type (i + 1), regole (s, Prop, Prop), (Prop, Type j, Type j) e (Type i, Type j, Type (max i j)).'

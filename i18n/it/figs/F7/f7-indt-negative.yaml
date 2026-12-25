@@ -1,0 +1,6 @@
+'$D.\mathrm{rec}\,F\,\delta\,\delta$': '$D.\mathrm{rec}\,F\,\delta\,\delta$'
+'$\omega = \lambda x.\,D.\mathrm{rec}\,F\,x\,x$': '$\omega = \lambda x.\,D.\mathrm{rec}\,F\,x\,x$'
+'$\delta = \mathrm{lam}\,\omega$': '$\delta = \mathrm{lam}\,\omega$'
+'$H = \lambda y.\,D.\mathrm{rec}\,F\,(\omega\,y)$': '$H = \lambda y.\,D.\mathrm{rec}\,F\,(\omega\,y)$'
+alt:
+  f7-indt-negative: 'Quattro termini su un ciclo, uniti da frecce: D.rec F delta delta passa per un passo iota in F omega H delta, poi per un passo beta in (lambda h. omega) H delta, poi per un passo beta in omega delta, poi per un passo beta di nuovo in D.rec F delta delta. Sotto, le definizioni: F è lambda f. lambda h. f, omega è lambda x. D.rec F x x, delta è lam omega e H è lambda y. D.rec F (omega y).'

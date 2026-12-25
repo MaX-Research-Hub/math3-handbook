@@ -1,0 +1,6 @@
+'rules': 'regole'
+'with cuts': 'con tagli'
+'cut-free': 'senza tagli'
+'G4ip': 'G4ip'
+alt:
+  f7-cutel-growth: 'Un grafico con n da 0 a 10 in orizzontale e il numero di regole in verticale, su scala logaritmica da 1 a 10 alla quinta. Tre serie: la derivazione con tagli cresce lungo una curva piatta da 1 a 121 regole; la derivazione senza tagli raddoppia a ogni passo, da 1 a 10231 regole; la derivazione di G4ip cresce ancora di più, da 1 a 30723 regole, e supera quella senza tagli da n = 3 in poi.'

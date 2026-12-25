@@ -1,0 +1,4 @@
+'$p$ is false': '$p$ è falsa'
+'$p$ is true': '$p$ è vera'
+alt:
+  f7-lkern-diaconescu: 'Due pannelli, ciascuno una casella di enunciati con i punti Vero e Falso. A sinistra p è falsa: la regione U è un piccolo disco attorno a Vero e la regione V un piccolo disco attorno a Falso, quindi la scelta dà u = Vero e v = Falso, che sono distinti. A destra p è vera: U e V coprono entrambe l''intera casella, quindi sono lo stesso predicato e le due scelte danno un solo elemento, u = v.'

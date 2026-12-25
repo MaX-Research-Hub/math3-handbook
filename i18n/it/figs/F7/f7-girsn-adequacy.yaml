@@ -1,0 +1,3 @@
+'$\mathrm{var}$': '$\mathrm{var}$'
+alt:
+  f7-girsn-adequacy: 'Quattro righe, una per ciascun giudizio di una derivazione, unite da frecce verso il basso. Riga 1: x : X dimostra x : X, con la regola var; per ogni N in R, x con N al posto di x appartiene a R. Riga 2: λx.x : X → X, per introduzione della freccia; λx.x appartiene a R → R. Riga 3: λx.x : per ogni X, X → X, per introduzione del «per ogni»; appartiene all''intersezione, su tutti gli R, di R → R. Riga 4, segnata: λx.x : Nat → Nat, per eliminazione del «per ogni»; con R uguale all''interpretazione di Nat, appartiene all''interpretazione di Nat → Nat.'

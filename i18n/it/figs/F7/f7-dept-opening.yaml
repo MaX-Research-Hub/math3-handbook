@@ -1,0 +1,4 @@
+'$\mathrm{append}$': '$\mathrm{append}$'
+'$\mathrm{append} : \Pi n\,m{:}\mathrm{Nat}.\ \mathrm{Vec}\,n \to \mathrm{Vec}\,m \to \mathrm{Vec}\,(n + m)$': '$\mathrm{append} : \Pi n\,m{:}\mathrm{Nat}.\ \mathrm{Vec}\,n \to \mathrm{Vec}\,m \to \mathrm{Vec}\,(n + m)$'
+alt:
+  f7-dept-opening: 'A sinistra: una fila di due celle a, b con la scritta Vec 2 e una fila di tre celle c, d, e con la scritta Vec 3. Da entrambe partono frecce verso una fila di cinque celle a, b, c, d, e con la scritta Vec (2 + 3), che è Vec 5. In basso: il tipo di append, Pi n m : Nat . Vec n → Vec m → Vec (n + m).'

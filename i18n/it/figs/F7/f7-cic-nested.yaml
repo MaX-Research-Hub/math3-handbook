@@ -1,0 +1,12 @@
+'nested': 'annidata'
+'$\mathrm{inductive} \;\mathrm{Rose}$': '$\mathrm{inductive} \;\mathrm{Rose}$'
+'$\mid \mathrm{node} : \mathrm{List} \;\mathrm{Rose} \to \mathrm{Rose}$': '$\mid \mathrm{node} : \mathrm{List} \;\mathrm{Rose} \to \mathrm{Rose}$'
+'mutual': 'mutua'
+'$\mathrm{mutual}$': '$\mathrm{mutual}$'
+'$\mid \mathrm{node} : \mathrm{RoseList} \to \mathrm{Rose}$': '$\mid \mathrm{node} : \mathrm{RoseList} \to \mathrm{Rose}$'
+'$\mathrm{inductive} \;\mathrm{RoseList}$': '$\mathrm{inductive} \;\mathrm{RoseList}$'
+'$\mid \mathrm{nil} : \mathrm{RoseList}$': '$\mid \mathrm{nil} : \mathrm{RoseList}$'
+'$\mid \mathrm{cons} : \mathrm{Rose} \to \mathrm{RoseList} \to \mathrm{RoseList}$': '$\mid \mathrm{cons} : \mathrm{Rose} \to \mathrm{RoseList} \to \mathrm{RoseList}$'
+'nil to nil, cons to cons': 'nil in nil, cons in cons'
+alt:
+  f7-cic-nested: 'A sinistra, la dichiarazione annidata: inductive Rose, con un unico costruttore node da List Rose a Rose. Una freccia porta a destra, alla dichiarazione mutua che Lean verifica al suo posto: Rose con node da RoseList a Rose, e RoseList con nil, di tipo RoseList, e cons, da Rose e RoseList a RoseList. Sotto la dichiarazione annidata, le applicazioni phi da RoseList a List Rose e la sua inversa psi, che mandano nil in nil e cons in cons.'

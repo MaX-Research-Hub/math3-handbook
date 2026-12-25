@@ -1,0 +1,5 @@
+'$\mathrm{imax}\,u\,v$': '$\mathrm{imax}\,u\,v$'
+'holds for all values': 'vale per tutti i valori'
+'fails, with a case': 'non vale, con un caso'
+alt:
+  f7-univ-constraints: 'Una legenda in alto: blu, vale per tutti i valori; arancione, non vale, con un caso. Sette espressioni di livello collegate da frecce; una freccia da l a m chiede che l sia al più m. Le frecce blu valgono: da u a u + 1, da imax u v a max u v, e da 1 a max 1 (u + 1). Le frecce arancioni non valgono: da max u v a imax u v, segnata u = 1, v = 0, e da 2 a max 1 (u + 1), segnata u = 0.'

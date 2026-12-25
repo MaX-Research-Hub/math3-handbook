@@ -1,0 +1,7 @@
+'$\mathrm{var}$': '$\mathrm{var}$'
+'$x : A \text{ in } \Gamma$': '$x : A \text{ in } \Gamma$'
+'a variable': 'una variabile'
+'an abstraction': 'un''astrazione'
+'an application': 'un''applicazione'
+alt:
+  f7-stlc-rules: 'Tre regole. La prima, var: senza premesse, Γ dimostra x : A, quando x : A sta in Γ; è la regola per una variabile. La seconda, l''introduzione della freccia: da Γ, x : A dimostra M : B si conclude Γ dimostra λx:A.M : A → B, quando x non è nel dominio di Γ; è la regola per un''astrazione. La terza, l''eliminazione della freccia: da Γ dimostra M : A → B e Γ dimostra N : A si conclude Γ dimostra M N : B; è la regola per un''applicazione.'

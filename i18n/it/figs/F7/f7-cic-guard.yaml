@@ -1,0 +1,7 @@
+'$\mathrm{fix} \;\mathrm{add} \,( n \,m : \mathrm{nat} ) \{ \mathrm{struct} \,m \,\} : \mathrm{nat} := \mathrm{match} \,m \,\mathrm{with} \,O \Rightarrow n \mid S \,k \Rightarrow S \,( \mathrm{add} \,n \,k ) \,\mathrm{end}$': '$\mathrm{fix} \;\mathrm{add} \,( n \,m : \mathrm{nat} ) \{ \mathrm{struct} \,m \,\} : \mathrm{nat} := \mathrm{match} \,m \,\mathrm{with} \,O \Rightarrow n \mid S \,k \Rightarrow S \,( \mathrm{add} \,n \,k ) \,\mathrm{end}$'
+'passes: k is a part of m': 'accettato: k è una parte di m'
+'$\mathrm{fix} \,f \,( m : \mathrm{nat} ) : \mathrm{nat} := \mathrm{match} \,m \,\mathrm{with} \,O \Rightarrow O \mid S \,k \Rightarrow f \,( S \,k ) \,\mathrm{end}$': '$\mathrm{fix} \,f \,( m : \mathrm{nat} ) : \mathrm{nat} := \mathrm{match} \,m \,\mathrm{with} \,O \Rightarrow O \mid S \,k \Rightarrow f \,( S \,k ) \,\mathrm{end}$'
+'refused: S k is not a part of m': 'rifiutato: S k non è una parte di m'
+'without the guard:': 'senza la guardia:'
+alt:
+  f7-cic-guard: 'Due punti fissi di Coq su nat, uno sopra l''altro. In alto add, che esamina i casi di m e nel ramo S k chiama add n k, segnato come accettato, perché k è una parte di m. In basso f, che nel ramo S k chiama f su S k, segnato come rifiutato, perché S k non è una parte di m. In fondo, l''esecuzione di f su 1 senza la guardia: f 1 passa a f di S 0, che è di nuovo f 1, senza fine.'

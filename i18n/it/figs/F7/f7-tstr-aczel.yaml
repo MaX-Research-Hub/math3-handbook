@@ -1,0 +1,7 @@
+'index type $\bot$': 'tipo di indici $\bot$'
+'index type Unit': 'tipo di indici Unit'
+'false': 'false'
+'true': 'true'
+'index type Bool': 'tipo di indici Bool'
+alt:
+  f7-tstr-aczel: 'Tre alberi con la radice in alto. L''insieme vuoto è una radice senza rami, con il tipo di indici vuoto. L''insieme che contiene solo l''insieme vuoto è una radice con un ramo, con il tipo di indici Unit, verso una foglia. L''insieme che contiene l''insieme vuoto e l''insieme precedente è una radice con due rami, con il tipo di indici Bool: false porta a una foglia, true porta a un nodo con un ramo verso una foglia.'

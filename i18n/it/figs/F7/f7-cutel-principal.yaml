@@ -1,0 +1,2 @@
+alt:
+  f7-cutel-principal: 'In alto: un taglio su A → B dà Γ dimostra C. La sua premessa sinistra d1, Γ dimostra A → B, si ottiene con la regola freccia a destra da una derivazione f1 di Γ, A dimostra B. La sua premessa destra d2, Γ, A → B dimostra C, si ottiene con la regola freccia a sinistra dalle derivazioni e1 di Γ, A → B dimostra A ed e2 di Γ, B dimostra C. In basso: un taglio su A → B tra d1 ed e1 dà Γ dimostra A; un taglio su A con f1 dà Γ dimostra B; un taglio su B con e2 dà Γ dimostra C. I tagli sono segnati.'

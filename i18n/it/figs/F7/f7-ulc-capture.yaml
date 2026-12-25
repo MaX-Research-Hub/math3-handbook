@@ -1,0 +1,4 @@
+'plain copy: $y$ captured': 'copia semplice: $y$ catturata'
+'renamed first: $y$ free': 'prima rinominata: $y$ libera'
+alt:
+  f7-ulc-capture: 'Tre piccoli alberi. A sinistra λy sopra un nodo di applicazione di x e y, con la scritta λy.xy, con x da sostituire con y; x è libera. Al centro, con la scritta «copia semplice», l''albero λy sopra un nodo di applicazione di y e y, dove archi tratteggiati uniscono entrambe le occorrenze di y a λy: la nuova y è stata catturata. A destra, con la scritta «prima rinominata», l''albero λy'' sopra un nodo di applicazione di y e y'', dove solo y'' è unita a λy'' e y è libera.'

@@ -1,0 +1,4 @@
+'inaccessible cardinals': 'cardinali inaccessibili'
+'each stage a member of the next': 'ogni stadio appartiene al successivo'
+alt:
+  f7-univ-sizes: 'La gerarchia cumulativa degli insiemi disegnata come una V, con V 0 nella punta in basso. Brevi tacche vicino alla punta segnano gli stadi da V 0 a V 4 con le loro grandezze 0, 1, 2, 4 e 16. Lo stadio V 2 porta la scritta Prop = {insieme vuoto, {insieme vuoto}}, i due valori di verità. Tre tagli più in alto portano le scritte V kappa 0 = Type, V kappa 1 = Type 1 e V kappa 2 = Type 2, con la nota: cardinali inaccessibili, ogni stadio appartiene al successivo.'

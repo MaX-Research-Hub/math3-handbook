@@ -1,0 +1,5 @@
+'digits': 'cifre'
+'nodes': 'nodi'
+'steps': 'passi'
+alt:
+  f7-stlc-tower: 'Un grafico con cinque barre, per k da 1 a 5: il numero di cifre decimali della torre di 2 di altezza k, su una scala logaritmica da 1 a 10 alla quarta: 1, 1, 2, 5 e 19729 cifre. Sotto le barre, la grandezza di T k: 7, 15, 23, 31 e 39 nodi, e i passi della strategia della dimostrazione e dell''ordine normale: 0 e 0, 5 e 6, 24 e 42, e nessun numero di passi per k = 4 e 5.'

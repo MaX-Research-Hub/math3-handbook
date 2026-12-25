@@ -1,0 +1,7 @@
+'formation': 'formazione'
+'introduction': 'introduzione'
+'elimination': 'eliminazione'
+'computation': 'calcolo'
+'$\text{when } x \text{ is not free in } B:$': '$\text{se } x \text{ non è libera in } B:$'
+alt:
+  f7-dept-pi: 'Quattro riquadri disposti su due righe e una striscia sotto. Formazione: da Γ dimostra A : Type e Γ, x : A dimostra B : Type si conclude Γ dimostra Π x : A . B : Type. Introduzione: da Γ, x : A dimostra b : B si conclude Γ dimostra λ x : A . b : Π x : A . B. Eliminazione: da Γ dimostra f : Π x : A . B e Γ dimostra a : A si conclude Γ dimostra f a : B con a al posto di x. Calcolo: λ x : A . b applicato ad a si riduce a b con a al posto di x. La striscia: quando x non è libera in B, Π x : A . B è la freccia da A a B, B con a al posto di x è B, e le regole sono l''introduzione e l''eliminazione della freccia.'

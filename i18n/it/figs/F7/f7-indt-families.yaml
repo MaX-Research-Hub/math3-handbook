@@ -1,0 +1,9 @@
+'1 value': '1 valore'
+'2 values': '2 valori'
+'$\mathrm{cons}\,a$': '$\mathrm{cons}\,a$'
+'4 values': '4 valori'
+'8 values': '8 valori'
+'$\mathrm{nil}$': '$\mathrm{nil}$'
+'values counted for $\alpha = \mathrm{Bool}$': 'valori contati per $\alpha = \mathrm{Bool}$'
+alt:
+  f7-indt-families: 'Una retta dei numeri con 0, 1, 2 e 3. Sopra ogni numero n c''è una casella con il tipo Vec alpha n e, sotto la casella, il numero dei suoi valori quando alpha è Bool: 1, 2, 4 e 8. Una freccia con la scritta nil arriva a Vec alpha 0 da sinistra, e frecce con la scritta cons a vanno da ogni casella alla successiva.'

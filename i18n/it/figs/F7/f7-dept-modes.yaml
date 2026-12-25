@@ -1,0 +1,11 @@
+'$\text{infer: the type comes out}$': '$\text{inferenza: il tipo esce}$'
+'var': 'var'
+'ann': 'ann'
+'app': 'app'
+'snd': 'snd'
+'$\text{check: the type goes in}$': '$\text{verifica: il tipo entra}$'
+'lam': 'lam'
+'pair': 'pair'
+'switch': 'switch'
+alt:
+  f7-dept-modes: 'Due file di regole. In alto l''inferenza, dove il tipo esce: var, x inferisce A quando x : A sta in Γ; ann, se A inferisce un sort s e t viene verificato rispetto ad A, allora (t : A) inferisce A; app, se f inferisce Π x : A . B e a viene verificato rispetto ad A, allora f a inferisce B con a al posto di x; snd, se p inferisce Σ x : A . B, allora snd p inferisce B con fst p al posto di x. In basso la verifica, dove il tipo entra: lam, se nel contesto Γ, x : A il termine b viene verificato rispetto a B, allora λ x . b viene verificato rispetto a Π x : A . B; pair, se a viene verificato rispetto ad A e b rispetto a B con a al posto di x, allora la coppia (a, b) viene verificata rispetto a Σ x : A . B; switch, se t inferisce A'' e A'' è convertibile con A, allora t viene verificato rispetto ad A.'

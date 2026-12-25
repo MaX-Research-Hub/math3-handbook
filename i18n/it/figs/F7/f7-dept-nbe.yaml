@@ -1,0 +1,12 @@
+'$\text{term}$': '$\text{termine}$'
+'$(\lambda f\,x.\,f\,(f\,x))\,(\lambda y.\,\mathrm{succ}\,y)$': '$(\lambda f\,x.\,f\,(f\,x))\,(\lambda y.\,\mathrm{succ}\,y)$'
+'$\text{value}$': '$\text{valore}$'
+'$\text{neutral}$': '$\text{neutro}$'
+'$\mathrm{succ}\,(\mathrm{succ}\,x)$': '$\mathrm{succ}\,(\mathrm{succ}\,x)$'
+'$\text{normal form}$': '$\text{forma normale}$'
+'$\lambda x.\,\mathrm{succ}\,(\mathrm{succ}\,x)$': '$\lambda x.\,\mathrm{succ}\,(\mathrm{succ}\,x)$'
+'$\text{eval}$': '$\text{valuta}$'
+'$\text{apply to fresh } x$': '$\text{applica a } x \text{ nuova}$'
+'$\text{quote}$': '$\text{rileggi}$'
+alt:
+  f7-dept-nbe: 'Quattro caselle in fila, unite da frecce. Il termine (lambda f x . f (f x)) (lambda y . succ y); una freccia «valuta» porta al valore, una chiusura che ha per argomento x; una freccia «applica a x nuova» porta al valore neutro succ (succ x); una freccia «rileggi» porta alla forma normale lambda x . succ (succ x).'

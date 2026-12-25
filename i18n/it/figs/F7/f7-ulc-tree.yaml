@@ -1,0 +1,2 @@
+alt:
+  f7-ulc-tree: 'Un albero disegnato dall''alto verso il basso. La radice è λx. Sotto di essa c''è un nodo di applicazione @ il cui figlio sinistro è un altro @ e il cui figlio destro è la variabile z, disegnata in un secondo colore perché è libera. L''@ interno ha la variabile x a sinistra e λy a destra. Sotto λy c''è un @ con y a sinistra e x a destra. Archi tratteggiati collegano entrambe le occorrenze di x a λx e y a λy.'

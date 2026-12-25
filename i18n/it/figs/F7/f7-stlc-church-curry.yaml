@@ -1,0 +1,5 @@
+'Church': 'Church'
+'erase': 'cancella'
+'Curry': 'Curry'
+alt:
+  f7-stlc-church-curry: 'A sinistra, una casella con il termine in stile Church λx:o.λy:o→o.x e, sotto, il suo unico tipo, o → (o → o) → o. Una freccia con la scritta «cancella» porta alla casella di destra, con il termine in stile Curry λx.λy.x e il suo tipo principale alpha → beta → alpha. Sotto, tre istanze: alpha = o e beta = o → o danno o → (o → o) → o, il tipo a sinistra; alpha = o e beta = o danno o → o → o; alpha = o → o e beta = o danno (o → o) → o → o → o.'

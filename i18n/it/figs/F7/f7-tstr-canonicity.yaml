@@ -1,0 +1,9 @@
+'double 2': 'double 2'
+'Nat.succ': 'Nat.succ'
+'Nat.zero': 'Nat.zero'
+'numeral 4': 'numerale 4'
+'Nat.add (choice Nat p) 1': 'Nat.add (choice Nat p) 1'
+'choice Nat p': 'choice Nat p'
+'stuck: no rule for choice': 'bloccato: nessuna regola per choice'
+alt:
+  f7-tstr-canonicity: 'Due file di riquadri. In alto, il termine double 2: con cinque riduzioni a forma normale debole di testa si ottiene quattro volte Nat.succ e poi Nat.zero, quindi il termine è il numerale 4. In basso, il termine Nat.add (choice Nat p) 1: la prima riduzione dà Nat.succ e la seconda si ferma su choice Nat p, che nessuna regola riduce; l''esecuzione si blocca dopo un solo Nat.succ.'

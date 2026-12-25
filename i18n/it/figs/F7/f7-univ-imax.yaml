@@ -1,0 +1,6 @@
+'three types and their levels': 'tre tipi e i loro livelli'
+'$\mathrm{imax}\,1\,1 = 1$': '$\mathrm{imax}\,1\,1 = 1$'
+'$\mathrm{imax}\,1\,0 = 0$': '$\mathrm{imax}\,1\,0 = 0$'
+'$\mathrm{imax}\,2\,1 = 2$': '$\mathrm{imax}\,2\,1 = 2$'
+alt:
+  f7-univ-imax: 'Una tabella con le righe a da 0 a 3 e le colonne b da 0 a 3, che contiene imax a b. La colonna b = 0 è tutta zero, in blu. Gli altri numeri sono il massimo tra a e b: la riga 0 è 0 1 2 3, la riga 1 è 0 1 2 3, la riga 2 è 0 2 2 3, la riga 3 è 0 3 3 3. A destra, sotto le parole «tre tipi e i loro livelli»: N → Prop ha livello imax 1 1 = 1; «per ogni n in N, n = n» ha livello imax 1 0 = 0; «per ogni alpha in Type, alpha → alpha» ha livello imax 2 1 = 2.'

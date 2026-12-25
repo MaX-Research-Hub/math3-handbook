@@ -1,0 +1,10 @@
+'Nat': 'Nat'
+'Bool': 'Bool'
+'$\mathrm{true}$': '$\mathrm{true}$'
+'$\mathrm{false}$': '$\mathrm{false}$'
+'a relation $R$': 'una relazione $R$'
+'$\mathrm{succ}$': '$\mathrm{succ}$'
+'$\mathrm{not}$': '$\mathrm{not}$'
+'$(\mathrm{succ}, \mathrm{not})$ keeps $R$': '$(\mathrm{succ}, \mathrm{not})$ conserva $R$'
+alt:
+  f7-sysf-relation: 'Due pannelli. A sinistra: una colonna di Nat con i numeri da 0 a 4 e una colonna di Bool con true e false, unite dalle linee della relazione R: 0, 2 e 4 sono uniti a true, 1 e 3 a false. A destra: le stesse colonne e linee in grigio. Le frecce succ vanno da 1 a 2 e da 2 a 3, e le frecce not da false a true e da true a false. Le linee tratteggiate uniscono 2 a true e 3 a false: le immagini delle coppie in relazione (1, false) e (2, true) sono di nuovo in relazione.'

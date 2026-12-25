@@ -1,0 +1,6 @@
+'stronger': 'più forte'
+'System T': 'Sistema T'
+'System F': 'Sistema F'
+'Lean, $n + 2$ universes': 'Lean, $n + 2$ universi'
+alt:
+  f7-tstr-opening: 'Una scala a cinque pioli, dal basso: aritmetica di Heyting e aritmetica di Peano, aritmetica del secondo ordine, ZFC, ZFC con un cardinale inaccessibile e, dopo un intervallo, ZFC con n inaccessibili. A destra le teorie dei tipi: il sistema T all''altezza dell''aritmetica di Peano, il sistema F all''altezza dell''aritmetica del secondo ordine e Lean con n + 2 universi appena sopra ZFC con n inaccessibili.'

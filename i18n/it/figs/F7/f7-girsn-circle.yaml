@@ -1,0 +1,4 @@
+'smaller types': 'tipi più piccoli'
+'back': 'indietro'
+alt:
+  f7-girsn-circle: 'Due pannelli. A sinistra, Red di A → B in alto, con frecce verso Red di A e Red di B. A destra, Red di «per ogni X, X → X» in alto, con frecce verso Red di tre istanze: Y → Y, (Y → Y) → (Y → Y), e (per ogni X, X → X) → (per ogni X, X → X). Dalla terza istanza una freccia in colore risale in alto, perché l''istanza contiene il tipo che si sta definendo.'

@@ -1,0 +1,4 @@
+'not neutral': 'non neutro'
+'nothing forced': 'nulla di imposto'
+alt:
+  f7-girsn-conditions: 'Due grafi di riduzione. A sinistra, un rombo: in alto il termine λx. x y applicato a (λz. z) w, due ridotti in mezzo e w y in fondo, con nu uguale a 2, 1, 1 e 0. I numeri da 1 a 4 danno l''ordine in cui CR3 mette i quattro termini neutri in ogni candidato, dal basso verso l''alto. A destra, λx. x applicato a λy. y, con un passo verso l''astrazione λy. y, segnata come non neutra; nessuno dei due termini è imposto.'

@@ -1,0 +1,11 @@
+'System T': 'Sistema T'
+'$\mathsf{PA} \vdash \text{each term is SN}$': '$\mathsf{PA} \vdash \text{ogni termine è SN}$'
+'$\mathsf{PA} \vdash \text{all terms SN} \Rightarrow \mathrm{Con}(\mathsf{PA})$': '$\mathsf{PA} \vdash \text{tutti SN} \Rightarrow \mathrm{Con}(\mathsf{PA})$'
+'$\mathsf{PA} \nvdash \text{all terms SN}$': '$\mathsf{PA} \nvdash \text{tutti SN}$'
+'Gödel II': 'Gödel II'
+'System F': 'Sistema F'
+'$\mathsf{PA}_2 \vdash \text{each term is SN}$': '$\mathsf{PA}_2 \vdash \text{ogni termine è SN}$'
+'$\mathsf{PA}_2 \vdash \text{all terms SN} \Rightarrow \mathrm{Con}(\mathsf{PA}_2)$': '$\mathsf{PA}_2 \vdash \text{tutti SN} \Rightarrow \mathrm{Con}(\mathsf{PA}_2)$'
+'$\mathsf{PA}_2 \nvdash \text{all terms SN}$': '$\mathsf{PA}_2 \nvdash \text{tutti SN}$'
+alt:
+  f7-girsn-strength: 'Due colonne. A sinistra il sistema T: l''aritmetica di Peano dimostra che ogni termine è fortemente normalizzante; dimostra che, se tutti i termini sono fortemente normalizzanti, l''aritmetica di Peano è coerente; una freccia con la scritta «Gödel II» porta all''ultima riga: l''aritmetica di Peano non dimostra che tutti i termini sono fortemente normalizzanti. A destra, le stesse tre righe per il sistema F e per l''aritmetica del secondo ordine.'

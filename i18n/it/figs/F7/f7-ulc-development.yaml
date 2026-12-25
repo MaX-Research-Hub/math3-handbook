@@ -1,0 +1,3 @@
+'root': 'radice'
+alt:
+  f7-ulc-development: 'Quattro termini in fila uniti da tre frecce: (λx.x((λy.y)x))((λz.z)w), poi (λx.xx)((λz.z)w), poi (λx.xx)w, poi ww. Sopra le frecce ci sono i redex contratti: (λy.y)x, poi (λz.z)w, poi la radice. L''ultima casella, ww, porta la scritta M*.'

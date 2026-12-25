@@ -1,0 +1,11 @@
+'$\mathrm{Nat.succ} \equiv \lambda ( x : \mathrm{Nat} ) . \,\mathrm{Nat.succ} \,x$': '$\mathrm{Nat.succ} \equiv \lambda ( x : \mathrm{Nat} ) . \,\mathrm{Nat.succ} \,x$'
+'$\delta \,\mathrm{Nat.add}$': '$\delta \,\mathrm{Nat.add}$'
+'$\mathrm{Nat.add} \,x \,1 \to ( \lambda ( n \,m : \mathrm{Nat} ) . \,\mathrm{Nat.rec} \,M \,n \,S \,m ) \,x \,1$': '$\mathrm{Nat.add} \,x \,1 \to ( \lambda ( n \,m : \mathrm{Nat} ) . \,\mathrm{Nat.rec} \,M \,n \,S \,m ) \,x \,1$'
+'$\to \mathrm{Nat.rec} \,M \,x \,S \,1$': '$\to \mathrm{Nat.rec} \,M \,x \,S \,1$'
+'$\iota \,\mathrm{Nat.rec}$': '$\iota \,\mathrm{Nat.rec}$'
+'$\to S \,0 \,( \mathrm{Nat.rec} \,M \,x \,S \,0 )$': '$\to S \,0 \,( \mathrm{Nat.rec} \,M \,x \,S \,0 )$'
+'$\to \mathrm{Nat.succ} \,( \mathrm{Nat.rec} \,M \,x \,S \,0 )$': '$\to \mathrm{Nat.succ} \,( \mathrm{Nat.rec} \,M \,x \,S \,0 )$'
+'$\to \mathrm{Nat.succ} \,x$': '$\to \mathrm{Nat.succ} \,x$'
+'$M = \lambda ( \_ : \mathrm{Nat} ) . \,\mathrm{Nat},\quad S = \lambda ( k \,\mathit{ih} : \mathrm{Nat} ) . \,\mathrm{Nat.succ} \,\mathit{ih}$': '$M = \lambda ( \_ : \mathrm{Nat} ) . \,\mathrm{Nat},\quad S = \lambda ( k \,\mathit{ih} : \mathrm{Nat} ) . \,\mathrm{Nat.succ} \,\mathit{ih}$'
+alt:
+  f7-cic-conversion: 'Sei righe, ciascuna con il nome dei passi a sinistra e un termine a destra. L''equazione eta rende Nat.succ uguale a lambda x, Nat.succ x. Sotto la lambda, Nat.add x 1 si espande con un passo delta, due passi beta danno Nat.rec M x S 1, un passo iota dà S 0 applicato a Nat.rec M x S 0, due passi beta danno Nat.succ di Nat.rec M x S 0, e un ultimo passo iota dà Nat.succ x. Sotto le righe: M è lambda di un numero, Nat, e S è lambda k e ih, Nat.succ ih.'

@@ -1,0 +1,2 @@
+alt:
+  f7-ulc-opening: 'Grafo di sei termini in caselle uniti da frecce. In alto c''è (λx.xx)((λy.y)z). Una freccia va in basso a sinistra verso (λy.y)z((λy.y)z) e una in basso a destra verso (λx.xx)z. Da (λy.y)z((λy.y)z) due frecce vanno in basso verso z((λy.y)z) e verso (λy.y)zz. I tre termini z((λy.y)z), (λy.y)zz e (λx.xx)z hanno ciascuno una freccia verso zz in basso.'

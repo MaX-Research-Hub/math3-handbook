@@ -1,0 +1,6 @@
+'$\texttt{b}:\ \text{degree } 3$': '$\texttt{b}:\ \text{grado } 3$'
+'$\texttt{ba}:\ \text{degree } 3,\ \text{contracted next}$': '$\texttt{ba}:\ \text{grado } 3,\ \text{il prossimo}$'
+'$N = (o \to o) \to o \to o,\ \text{degree } 3$': '$N = (o \to o) \to o \to o,\ \text{grado } 3$'
+'after the step at ba:': 'dopo il passo in ba:'
+alt:
+  f7-stlc-degrees: 'Un albero: λx in alto, sopra un''applicazione nella posizione b, che ha per funzione 2 con indice o e per argomento un''applicazione, nella posizione ba, di 2 con indice o a x. Entrambe le applicazioni sono redex di grado 3; quella in ba è segnata come la prossima che la strategia contrae. A destra: 2 con indice o è λf:o→o.λy:o.f(f y), di tipo N, cioè (o → o) → o → o, di grado 3. Dopo il passo in ba il termine è λx. 2 con indice o applicato a λy.x(x y).'

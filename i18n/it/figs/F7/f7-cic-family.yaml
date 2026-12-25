@@ -1,0 +1,11 @@
+'calculus of constructions': 'calcolo delle costruzioni'
+'Coquand and Huet 1988': 'Coquand e Huet 1988'
+'calculus of inductive constructions': 'calcolo delle costruzioni induttive'
+'Coquand and Paulin 1990': 'Coquand e Paulin 1990'
+'Coq': 'Coq'
+'cumulative universes, fix with a guard': 'universi cumulativi, fix con guardia'
+'Lean': 'Lean'
+'no cumulativity, recursors, proof irrelevance': 'niente cumulatività, ricursori, irrilevanza'
+'inductive types, universes, global environment': 'tipi induttivi, universi, ambiente globale'
+alt:
+  f7-cic-family: 'Un albero genealogico di quattro caselle. In alto, il calcolo delle costruzioni di Coquand e Huet, 1988, un vertice del λ-cubo. Una freccia con la scritta «tipi induttivi, universi, ambiente globale» scende verso il calcolo delle costruzioni induttive di Coquand e Paulin, 1990. Da questo scendono due frecce: a sinistra verso Coq, con universi cumulativi e punti fissi con guardia; a destra verso Lean, senza cumulatività, con ricursori e irrilevanza delle dimostrazioni.'

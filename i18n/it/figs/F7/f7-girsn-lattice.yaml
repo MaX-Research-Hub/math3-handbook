@@ -1,0 +1,3 @@
+'all terms': 'tutti i termini'
+alt:
+  f7-girsn-lattice: 'Quattro caselle una dentro l''altra. La più esterna contiene tutti i termini, con Omega fuori da SN. Dentro, la casella SN contiene λx.λy.y. Dentro SN, la casella N0 → N0 contiene λy.y e λx.x x. La più interna, N0, contiene x, x applicato a λy.y, e λy.y applicato a x.'

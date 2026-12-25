@@ -1,0 +1,9 @@
+'$\mathrm{Quot.lift}\,f\,h$': '$\mathrm{Quot.lift}\,f\,h$'
+'$\mathrm{Quot.lift}\,f\,h\,(\mathrm{Quot.mk}\,r\,a)\;\to_{\iota}\;f\,a$': '$\mathrm{Quot.lift}\,f\,h\,(\mathrm{Quot.mk}\,r\,a)\;\to_{\iota}\;f\,a$'
+'four quotient primitives': 'quattro primitive dei quozienti'
+'$\mathrm{Quot},\ \mathrm{Quot.mk},\ \mathrm{Quot.lift},\ \mathrm{Quot.ind}$': '$\mathrm{Quot},\ \mathrm{Quot.mk},\ \mathrm{Quot.lift},\ \mathrm{Quot.ind}$'
+'$\mathrm{Quot.ind} : (\forall a,\ P\,(\mathrm{Quot.mk}\,r\,a))$': '$\mathrm{Quot.ind} : (\forall a,\ P\,(\mathrm{Quot.mk}\,r\,a))$'
+'the axiom, with no computation rule': 'l''assioma, senza regola di calcolo'
+'$\mathrm{Quot.sound} : r\,a\,b \to \mathrm{Quot.mk}\,r\,a = \mathrm{Quot.mk}\,r\,b$': '$\mathrm{Quot.sound} : r\,a\,b \to \mathrm{Quot.mk}\,r\,a = \mathrm{Quot.mk}\,r\,b$'
+alt:
+  f7-lkern-quot: 'A sinistra, un triangolo: una freccia Quot.mk r da A a Quot r, una freccia Quot.lift f h da Quot r a B e una freccia f da A a B. Sotto, la regola di calcolo: Quot.lift f h applicato a Quot.mk r a si riduce a f a con un passo iota. A destra, il tipo di Quot.ind, che permette di dimostrare una proprietà di ogni elemento di Quot r a partire dalla proprietà di ciascun Quot.mk r a, e una casella in colore con l''assioma Quot.sound: da r a b segue Quot.mk r a = Quot.mk r b. Le quattro costanti portano la scritta «quattro primitive dei quozienti» e Quot.sound la scritta «l''assioma».'

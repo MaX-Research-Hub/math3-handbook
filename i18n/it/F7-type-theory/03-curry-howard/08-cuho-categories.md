@@ -1,0 +1,19 @@
+---
+title: "Collegamento: categorie"
+source: content/F7-type-theory/03-curry-howard/08-cuho-categories.md
+source_hash: "5b5a85b1"
+translator: agent
+reviewed_by: ""
+---
+
+Questa sezione si collega a F6. Guarda il λ-calcolo con tipi semplici e prodotti come una categoria, in cui le formule sono gli oggetti e i termini di prova sono i morfismi. Enuncia poi il terzo lato della corrispondenza, scoperto da Lambek. I capitoli successivi non dipendono da essa.
+
+## Categorie {#sec:cuho-link-f6 link=F6}
+
+Una [[category|categoria]] (@def:cat-category) ha oggetti, morfismi tra di essi, un'identità su ogni oggetto e una composizione associativa. I termini di prova ne forniscono una. Prendi le formule senza $\vee$ e $\bot$ come oggetti, con in più una formula $\top$, il tipo con l'unico termine chiuso $\langle\rangle$ e la regola che ogni termine di $\top$ è uguale a $\langle\rangle$. Un morfismo da $A$ a $B$ è un termine $M$ con $x : A \vdash M : B$, considerato a meno di uguaglianza βη e a meno del nome di $x$, come nella [[beta-eta-conversion|conversione βη]], con in più le regole η per le coppie: $\langle \operatorname{fst} M, \operatorname{snd} M \rangle = M$. L'identità su $A$ è la variabile $x$, e la composizione di un morfismo $M$ da $A$ a $B$ e di un morfismo $N$ da $B$ a $C$, con $y : B \vdash N : C$, è la sostituzione $N[y := M]$. La composizione è associativa perché lo è la sostituzione: $P[z := N][y := M] = P[z := N[y := M]]$ per un morfismo $P$ con $z : C \vdash P : D$, poiché $P$ non ha variabili libere se non $z$.
+
+In questa categoria la formula $A \wedge B$ è un prodotto di $A$ e $B$. Le proiezioni sono $\operatorname{fst} x$ e $\operatorname{snd} x$, e due morfismi $M : C \to A$ e $N : C \to B$ danno il morfismo $\langle M, N \rangle : C \to A \wedge B$. È l'unico morfismo le cui composizioni con le proiezioni sono $M$ e $N$: l'esistenza viene dalle regole β $\operatorname{fst} \langle M, N \rangle = M$ e $\operatorname{snd} \langle M, N \rangle = N$, l'unicità dalla regola η per le coppie. La formula $\top$ è un oggetto terminale: da ogni oggetto esiste esattamente un morfismo verso di esso. E $A \to B$ è un esponenziale: un morfismo $M : C \wedge A \to B$ corrisponde a un morfismo $\lambda a{:}A.M[x := \langle z, a \rangle] : C \to (A \to B)$, la forma currificata di $M$, e la corrispondenza è una biiezione per β ed η. Una categoria con un oggetto terminale, prodotti di due oggetti qualsiasi ed esponenziali è una *categoria cartesiana chiusa*. F6 la definisce nel Capitolo 10, con gli insiemi e le funzioni come primo esempio, in cui $A \to B$ è l'insieme di tutte le funzioni da $A$ a $B$.
+
+Quindi i termini di prova formano una categoria cartesiana chiusa. Vale di più: è la categoria cartesiana chiusa libera sulle variabili $p, q, r, \dots$. Prendi una categoria cartesiana chiusa qualsiasi e una scelta di un oggetto per ogni variabile. Esiste allora esattamente un funtore dalla categoria dei termini che manda ogni variabile nel suo oggetto e conserva l'oggetto terminale, i prodotti e gli esponenziali. Nella direzione opposta, ogni categoria cartesiana chiusa ha un linguaggio interno: i suoi oggetti sono tipi, i suoi morfismi sono termini e le sue uguaglianze sono quelle del calcolo tipato con alcuni assiomi aggiunti. Lambek e Scott danno entrambe le direzioni e gli enunciati precisi [@lambek1986].
+
+La corrispondenza ha quindi tre lati. Una formula è un tipo e un oggetto, e una dimostrazione è un termine e un morfismo. La normalizzazione delle dimostrazioni è il calcolo di una forma normale di un termine, che decide se due termini sono morfismi uguali. La disgiunzione e $\bot$ aggiungono coprodotti e un oggetto iniziale, e la categoria diventa bicartesiana chiusa; le conversioni di commutazione della @sec:cuho-normalization sono allora uguaglianze che le proprietà universali dei coprodotti impongono.

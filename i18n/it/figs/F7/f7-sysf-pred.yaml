@@ -1,0 +1,5 @@
+'steps': 'passi'
+'all steps': 'tutti i passi'
+'β-steps = erased steps': 'passi β = passi cancellati'
+alt:
+  f7-sysf-pred: 'Un grafico con n da 0 a 10 in orizzontale e il numero di passi in verticale, da 0 a 180. Due serie di punti, entrambe lineari. I passi del termine tipato partono da 15 per n = 0 e da 27 per n = 1 e arrivano a 171 per n = 10, con 16 passi in più ogni volta che n aumenta di 1. I passi beta, cioè i passi del termine cancellato, partono da 9 e 16 e arrivano a 106, con 10 passi in più ogni volta che n aumenta di 1.'

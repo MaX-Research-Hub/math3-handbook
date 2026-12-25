@@ -1,0 +1,4 @@
+'a term of': 'un termine del'
+'the next': 'successivo'
+alt:
+  f7-univ-opening: 'Tre bande orizzontali una sopra l''altra, dal basso Prop, Type e Type 1, con dei puntini verticali sopra. La banda Prop contiene «per ogni p in Prop, p → p». La banda Type contiene N, N → Prop e Bool. La banda Type 1 contiene Type e «per ogni alpha in Type, alpha → alpha». A destra, frecce con i due punti vanno da ogni banda a quella sopra, con la nota: un termine del livello successivo.'

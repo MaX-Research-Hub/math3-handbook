@@ -1,0 +1,4 @@
+'set model': 'modello insiemistico'
+'encoding': 'codifica'
+alt:
+  f7-tstr-werner: 'Due colonne di riquadri. A sinistra ZFC con 0, 1 e 2 inaccessibili; a destra da CIC 1 a CIC 4, con 1, 2, 3 e 4 universi. I riquadri si alternano in altezza: CIC 1, ZFC 0, CIC 2, ZFC 1, CIC 3, ZFC 2, CIC 4. Le frecce piene, con la scritta «modello insiemistico», vanno da ogni ZFC n a CIC n + 1. Le frecce tratteggiate, con la scritta «codifica», vanno da ogni CIC n + 2 a ZFC n.'

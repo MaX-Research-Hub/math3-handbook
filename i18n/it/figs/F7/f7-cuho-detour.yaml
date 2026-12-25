@@ -1,0 +1,3 @@
+'one step': 'un passo'
+alt:
+  f7-cuho-detour: 'A sinistra: una derivazione. Due ipotesi «p e q» con etichetta 1 danno q e p per eliminazione della congiunzione; l''introduzione della congiunzione dà «q e p»; l''eliminazione della congiunzione dà q; l''introduzione della freccia con etichetta 1 dà «p e q implica q». L''introduzione della congiunzione e l''eliminazione subito sotto sono segnate come la deviazione. Sotto, il termine di prova lambda x1. fst della coppia (snd x1, fst x1). Una freccia con la scritta «un passo» porta a destra: l''ipotesi «p e q» con etichetta 1 dà q per eliminazione della congiunzione, e l''introduzione della freccia dà «p e q implica q», con il termine di prova lambda x1. snd x1.'

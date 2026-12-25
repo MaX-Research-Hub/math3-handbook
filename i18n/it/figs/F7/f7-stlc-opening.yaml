@@ -1,0 +1,3 @@
+'$\mathrm{var}$': '$\mathrm{var}$'
+alt:
+  f7-stlc-opening: 'A sinistra: un albero di derivazione. In cima, tre giudizi con la regola var: Γ dimostra f : o → o, ancora Γ dimostra f : o → o, e Γ dimostra x : o. L''eliminazione della freccia dà Γ dimostra f x : o, e poi Γ dimostra f(f x) : o. L''introduzione della freccia dà f : o → o dimostra λx:o.f(f x) : o → o, e poi il contesto vuoto dimostra λf:o→o.λx:o.f(f x) : (o → o) → o → o. Γ è il contesto f : o → o, x : o. A destra: l''albero del termine, λf sopra λx sopra un''applicazione di f a un''applicazione di f a x, con il tipo di ogni nodo accanto.'

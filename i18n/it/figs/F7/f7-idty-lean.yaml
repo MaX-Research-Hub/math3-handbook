@@ -1,0 +1,7 @@
+'UIP and axiom K by definition': 'UIP e assioma K per definizione'
+'many terms': 'molti termini'
+'$\mathrm{rf\mkern1mu l}$': '$\mathrm{rf\mkern1mu l}$'
+'$\mathrm{not}$': '$\mathrm{not}$'
+'univalence': 'univalenza'
+alt:
+  f7-idty-lean: 'Due caselle, una sopra l''altra. Quella in basso è l''universo Prop; contiene a = b, e in essa il tipo Bool = Bool ha una sola dimostrazione, quindi UIP e l''assioma K valgono per definizione. Quella in alto è un universo Type u; contiene alpha ≃ beta, e in essa il tipo Bool ≃ Bool ha due termini, id e not. Una freccia tratteggiata con la scritta «univalenza» va dai due termini in alto all''unica dimostrazione in basso, ed è barrata, perché 2 non è 1.'

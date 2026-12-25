@@ -1,0 +1,2 @@
+alt:
+  f7-ulc-omega: 'Tre grafi. A sinistra, il termine Ω in una casella, con una freccia a cappio che torna su se stessa. Al centro, (λx.y)Ω con un cappio e una freccia verso il basso fino a y. A destra, (λx.λy.x)(λx.x)Ω con un cappio e una freccia verso il basso fino a (λy.λx.x)Ω, che ha un cappio e una freccia verso il basso fino a λx.x.'

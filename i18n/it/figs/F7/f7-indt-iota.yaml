@@ -1,0 +1,5 @@
+'$\mathrm{List.rec}\,a\,f$': '$\mathrm{List.rec}\,a\,f$'
+'$\mathrm{cons}$': '$\mathrm{cons}$'
+'$\mathrm{nil}$': '$\mathrm{nil}$'
+alt:
+  f7-indt-iota: 'Due alberi uniti da una freccia con la scritta iota. A sinistra, List.rec a f sopra la lista [1, 2], disegnata come un albero: cons ha per figli 1 e un altro cons, che ha per figli 2 e nil; il cons in cima è in colore, come f a destra. A destra, un albero con f in cima e tre figli: 1, la lista [2] e List.rec a f sopra un''altra copia della lista [2]. Le due copie della coda sono segnate allo stesso modo.'

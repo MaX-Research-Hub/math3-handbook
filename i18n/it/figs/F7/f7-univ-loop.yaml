@@ -1,0 +1,6 @@
+'steps': 'passi'
+'nodes': 'nodi'
+'types': 'tipabile'
+'fails': 'fallisce'
+alt:
+  f7-univ-loop: 'Un grafico della grandezza del termine, da 0 a 80000 nodi, in funzione dei passi beta, da 0 a 20000. I punti salgono da 2553 al passo 0 a 79239 al passo 20000, in fretta all''inizio e poi più lentamente, con piccoli cali ai passi 11000 e 19000. In basso a destra, sotto i punti, una casella dice: λ*, tipabile; λU⁻, tipabile; λC, fallisce.'

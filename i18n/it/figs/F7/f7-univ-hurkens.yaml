@@ -1,0 +1,8 @@
+'universe and maps': 'universo e funzioni'
+'the equation': 'l''equazione'
+'point and class': 'punto e classe'
+'$\Omega$ lies in every inductive class': '$\Omega$ sta in ogni classe induttiva'
+'this is false': 'questo è falso'
+'a closed term': 'un termine chiuso'
+alt:
+  f7-univ-hurkens: 'Sei caselle disposte su due righe. In alto, unite da frecce da sinistra a destra: U, tau, sigma, l''universo e le funzioni; l''equazione sigma (tau t) p = t (lambda y. p (tau (sigma y))); Omega e Delta, il punto e la classe. In basso, unite da frecce: l1, Omega sta in ogni classe induttiva; l2, questo è falso; l2 l1 di tipo ⊥, un termine chiuso. Delle frecce tratteggiate scendono dall''equazione verso l1 e l2.'

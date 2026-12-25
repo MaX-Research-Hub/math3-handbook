@@ -1,0 +1,9 @@
+'equations': 'equazioni'
+'unification': 'unificazione'
+'put': 'poni'
+'$t_{3} \to t_{4}\text{ for }t_{1}$': '$t_{3} \to t_{4}\text{ per }t_{1}$'
+'$t_{3} \to t_{5}\text{ for }t_{2}$': '$t_{3} \to t_{5}\text{ per }t_{2}$'
+'$t_{5} \to t_{6}\text{ for }t_{4}$': '$t_{5} \to t_{6}\text{ per }t_{4}$'
+'renamed:': 'rinominato:'
+alt:
+  f7-stlc-unification: 'A sinistra, l''albero di S: λx, λy e λz, con i tipi t1, t2 e t3, sopra un''applicazione t6 di un''applicazione x z, t4, a un''applicazione y z, t5. Al centro, tre equazioni: t1 = t3 → t4 da x z, t2 = t3 → t5 da y z, t4 = t5 → t6 da tutto il corpo. A destra, tre passi di unificazione: poni t3 → t4 per t1, t3 → t5 per t2, t5 → t6 per t4. Sotto, il tipo che si ottiene, (t3 → t5 → t6) → (t3 → t5) → t3 → t6, e, rinominato, (alpha → beta → gamma) → (alpha → beta) → alpha → gamma.'

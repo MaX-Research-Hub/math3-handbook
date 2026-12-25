@@ -1,0 +1,10 @@
+'proposition': 'proposizione'
+'constructors': 'costruttori'
+'data, not an index': 'dato, non un indice'
+'eliminates into': 'elimina in'
+'none': 'nessuno'
+'every sort': 'ogni sort'
+'$\mathrm{Prop}$ only': 'solo $\mathrm{Prop}$'
+'$\mathrm{val} : \alpha$': '$\mathrm{val} : \alpha$'
+alt:
+  f7-univ-elimination: 'Una tabella con nove righe e quattro colonne: proposizione, costruttori, dato, non un indice, elimina in. In blu: False, 0, nessuno, ogni sort; True, 1, nessuno, ogni sort; And, 1, nessuno, ogni sort; Eq, 1, nessuno, ogni sort; Acc, 1, nessuno, ogni sort. In arancione: Or, 2, nessuno, solo Prop; Exists, 1, w : alpha, solo Prop; Nonempty, 1, val : alpha, solo Prop; Ev, 2, n : N, solo Prop.'

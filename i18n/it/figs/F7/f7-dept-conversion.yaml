@@ -1,0 +1,10 @@
+'expected type': 'tipo atteso'
+'$\mathrm{Vec}\,((\lambda m.\,\mathrm{succ}\,m : \mathrm{Nat} \to \mathrm{Nat})\,\mathrm{zero})$': '$\mathrm{Vec}\,((\lambda m.\,\mathrm{succ}\,m : \mathrm{Nat} \to \mathrm{Nat})\,\mathrm{zero})$'
+'term': 'termine'
+'$\mathrm{cons}\,\mathrm{zero}\,\mathrm{zero}\,\mathrm{nil}$': '$\mathrm{cons}\,\mathrm{zero}\,\mathrm{zero}\,\mathrm{nil}$'
+'$\text{normalize } (\beta)$': '$\text{normalizza } (\beta)$'
+'$\mathrm{Vec}\,(\mathrm{succ}\, \mathrm{zero})$': '$\mathrm{Vec}\,(\mathrm{succ}\, \mathrm{zero})$'
+'$\text{infer}$': '$\text{inferisci}$'
+'equal up to bound names': 'uguali a meno dei nomi legati'
+alt:
+  f7-dept-conversion: 'A sinistra: il tipo atteso Vec ((lambda m . succ m : Nat → Nat) zero), con una freccia verso il basso con la scritta «normalizza, beta», fino a Vec (succ zero). A destra: il termine cons zero zero nil, con una freccia verso il basso con la scritta «inferisci», fino a Vec (succ zero). Tra i due risultati c''è il segno di conversione, con la scritta «uguali a meno dei nomi legati».'

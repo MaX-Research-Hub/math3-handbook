@@ -1,0 +1,4 @@
+'normal order': 'ordine normale'
+'applicative order': 'ordine applicativo'
+alt:
+  f7-ulc-strategies: 'Due grafi di riduzione. A sinistra, i sei termini di (λx.xx)((λy.y)z) con le loro sette frecce. Le tre frecce dell''ordine normale, che passano per (λy.y)z((λy.y)z) e z((λy.y)z) fino a zz, sono di un colore; le due frecce dell''ordine applicativo, che passano per (λx.xx)z fino a zz, sono tratteggiate e di un secondo colore. A destra, (λx.y)Ω con un cappio, tratteggiato nel secondo colore, e una freccia verso il basso fino a y nel primo colore.'

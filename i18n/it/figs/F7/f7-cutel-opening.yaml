@@ -1,0 +1,5 @@
+'8 rules': '8 regole'
+'eliminate': 'elimina'
+'2 rules': '2 regole'
+alt:
+  f7-cutel-opening: 'A sinistra: una derivazione del sequente «p e q dimostra q» con un taglio su «q e p». La premessa sinistra del taglio, «p e q dimostra q e p», si ottiene con la regola destra della congiunzione da «p e q dimostra q» e «p e q dimostra p», ciascuna ottenuta con la regola sinistra della congiunzione da un assioma. La premessa destra, «p e q, q e p dimostra q», si ottiene con la regola sinistra della congiunzione dall''assioma «p e q, q, p dimostra q». Il taglio e le due regole per «q e p» sono segnati. Sotto: 8 regole. Una freccia con la scritta «elimina» porta a destra: il sequente «p e q dimostra q» ottenuto con la regola sinistra dall''assioma «p, q dimostra q». Sotto: 2 regole.'

@@ -1,0 +1,6 @@
+'constant 0, 00': 'costante 0, 00'
+'swap, 10': 'scambio, 10'
+'identity, 01': 'identità, 01'
+'constant 1, 11': 'costante 1, 11'
+alt:
+  f7-tstr-finite: 'A sinistra, quattro piccoli diagrammi delle funzioni da {0, 1} a {0, 1}: la costante 0, lo scambio, l''identità e la costante 1, ciascuna indicata con la coppia f(0) f(1) e disegnata con frecce da una colonna 0, 1 a un''altra colonna 0, 1. A destra, una tabella con una riga per ciascun numerale da 0 a 5 e una colonna per ciascuna funzione, che dà la coppia fⁿ(0) fⁿ(1). Le righe di 1, 3 e 5 hanno lo stesso sfondo, e così le righe di 2 e 4.'

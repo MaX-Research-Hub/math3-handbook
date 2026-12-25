@@ -1,0 +1,11 @@
+'$\mathrm{succ}$': '$\mathrm{succ}$'
+'$\mathrm{zero}$': '$\mathrm{zero}$'
+'$\mathrm{some}\,5$': '$\mathrm{some}\,5$'
+'$\mathrm{false}$': '$\mathrm{false}$'
+'$\mathrm{none}$': '$\mathrm{none}$'
+'$\mathrm{true}$': '$\mathrm{true}$'
+'$\mathrm{some}\,6$': '$\mathrm{some}\,6$'
+'the number 2': 'il numero 2'
+'node leaf 5 (node leaf 6 leaf)': 'node leaf 5 (node leaf 6 leaf)'
+alt:
+  f7-indt-w-tree: 'Due alberi. A sinistra, il numero 2: un nodo succ, un arco con la scritta () verso un altro nodo succ, un arco con la scritta () verso una foglia zero. A destra, un albero binario: la radice some 5, con un arco false verso la foglia none e un arco true verso il nodo some 6, che ha un arco false e un arco true verso due foglie none.'

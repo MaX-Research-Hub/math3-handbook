@@ -1,0 +1,5 @@
+'LJ': 'LJ'
+'G4ip': 'G4ip'
+'no rule applies': 'nessuna regola si applica'
+alt:
+  f7-cutel-loop: 'A sinistra, con il titolo LJ, dal basso: il sequente con l''ipotesi (p → q) → p e la conclusione p; la regola freccia a sinistra porta in alto al sequente (p → q) → p dimostra p → q e all''assioma p dimostra p. Dal sequente (p → q) → p dimostra p → q, la regola freccia a sinistra riporta allo stesso sequente, disegnata come un cappio, e la regola freccia a destra porta a (p → q) → p, p dimostra q; la freccia a sinistra porta a (p → q) → p, p dimostra p → q; la freccia a destra a (p → q) → p, p, p dimostra q, e si continua con i puntini. A destra, con il titolo G4ip, dal basso: (p → q) → p dimostra p; la regola a sinistra per la doppia freccia porta a q → p dimostra p → q; la freccia a destra porta a q → p, p dimostra q, dove nessuna regola si applica e la ricerca si ferma.'

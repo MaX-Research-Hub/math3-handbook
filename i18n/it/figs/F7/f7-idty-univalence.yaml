@@ -1,0 +1,8 @@
+'$\mathrm{ref\mkern1mu l}$': '$\mathrm{ref\mkern1mu l}$'
+'$\mathrm{ua}(\mathrm{not})$': '$\mathrm{ua}(\mathrm{not})$'
+'$\mathrm{not}$': '$\mathrm{not}$'
+'$\mathrm{idtoeqv}$': '$\mathrm{idtoeqv}$'
+'$\mathrm{ua}$': '$\mathrm{ua}$'
+'$\mathrm{idtoeqv}(\mathrm{ref\mkern1mu l}_A) = \mathrm{id}_A$': '$\mathrm{idtoeqv}(\mathrm{ref\mkern1mu l}_A) = \mathrm{id}_A$'
+alt:
+  f7-idty-univalence: 'Due ovali. Quello di sinistra è il tipo A = B dei cammini da A a B nell''universo, quello di destra è il tipo A ≃ B delle equivalenze. Una freccia idtoeqv va da sinistra a destra in alto, e una freccia ua va da destra a sinistra in basso. Sotto gli ovali: idtoeqv di refl A è l''identità di A. Per A e B entrambi uguali a Bool, l''ovale di sinistra contiene i due cappi refl e ua di not, e quello di destra le due equivalenze id e not.'

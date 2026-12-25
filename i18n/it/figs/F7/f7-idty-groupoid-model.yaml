@@ -1,0 +1,5 @@
+'$\mathrm{swap}$': '$\mathrm{swap}$'
+'$\mathrm{false}$': '$\mathrm{false}$'
+'$\mathrm{true}$': '$\mathrm{true}$'
+alt:
+  f7-idty-groupoid-model: 'A sinistra l''oggetto Bool, un punto con due cappi: l''identità e lo scambio. Al centro i due elementi false e true di Bool, con lo scambio disegnato come due frecce che si incrociano. A destra la tabella di composizione: id dopo id dà id, id dopo scambio dà scambio, scambio dopo id dà scambio e scambio dopo scambio dà id.'

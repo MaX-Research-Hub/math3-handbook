@@ -1,0 +1,5 @@
+'source': 'sorgente'
+'elaborator': 'elaboratore'
+'kernel': 'kernel'
+alt:
+  f7-dept-elaboration: 'Tre riquadri uniti da frecce. Sorgente: Vector.append v w, con v : Vector Nat 2 e w : Vector Nat 3. Elaboratore: le metavariabili ?alpha, ?n, ?m, i problemi Vector ?alpha ?n =?= Vector Nat 2 e Vector ?alpha ?m =?= Vector Nat 3, la soluzione ?alpha := Nat, ?n := 2, ?m := 3. Kernel: il termine @Vector.append Nat 2 3 v w ha tipo Vector Nat (2 + 3).'

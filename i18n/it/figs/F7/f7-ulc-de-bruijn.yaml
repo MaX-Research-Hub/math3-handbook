@@ -1,0 +1,2 @@
+alt:
+  f7-ulc-de-bruijn: 'Tre alberi affiancati, tutti della stessa forma: λ, poi @, poi a sinistra @ con una variabile e una λ sopra un @ di due variabili, e a destra z. L''albero di sinistra usa i nomi x e y, quello di destra i nomi u e v. L''albero centrale ha nodi λ senza nome e i numeri 0, 0 e 1 al posto delle occorrenze legate, mentre z resta. Archi tratteggiati uniscono ogni occorrenza legata alla sua λ. Dagli alberi di sinistra e di destra partono frecce verso quello centrale. Sotto l''albero centrale c''è la riga λ.0 (λ.0 1) z.'

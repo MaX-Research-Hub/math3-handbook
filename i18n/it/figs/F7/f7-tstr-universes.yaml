@@ -1,0 +1,9 @@
+'$\texttt{Prop} = \{\emptyset, \{\emptyset\}\}$': '$\texttt{Prop} = \{\emptyset, \{\emptyset\}\}$'
+'two truth values': 'due valori di verità'
+'the finite sets, no $\mathbb{N}$': 'gli insiemi finiti, senza $\mathbb{N}$'
+'$\texttt{Type 0} = V_{\kappa_0}$': '$\texttt{Type 0} = V_{\kappa_0}$'
+'closed under $\Pi$ and W-types': 'chiuso rispetto a $\Pi$ e tipi W'
+'$\texttt{Type 1} = V_{\kappa_1}$': '$\texttt{Type 1} = V_{\kappa_1}$'
+'$\kappa_0 < \kappa_1$ inaccessible': '$\kappa_0 < \kappa_1$ inaccessibili'
+alt:
+  f7-tstr-universes: 'La gerarchia cumulativa disegnata come una V, con quattro tagli orizzontali. Dal basso: Prop, l''insieme dei due valori di verità; V con indice omega, gli insiemi finiti, che non contiene N; Type 0, cioè V fino a un inaccessibile kappa 0, chiuso rispetto ai tipi Pi e W; e Type 1, cioè V fino a un inaccessibile più grande kappa 1. I due universi sono in colore.'

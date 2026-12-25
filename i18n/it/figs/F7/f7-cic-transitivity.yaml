@@ -1,0 +1,5 @@
+'$b = f\,F\,x\,(\mathrm{Acc.intro}\,x\,h'')$': '$b = f\,F\,x\,(\mathrm{Acc.intro}\,x\,h'')$'
+'proof irrelevance': 'irrilevanza delle dimostrazioni'
+'refused': 'rifiutato'
+alt:
+  f7-cic-transitivity: 'Un triangolo di tre termini. In alto b, cioè f F x applicato ad Acc.intro x h''. In basso a sinistra a, cioè f F x h. In basso a destra c, cioè F x h'' applicato alla funzione di y e q che restituisce f F y di h'' y q. Il lato da a a b è pieno e porta la scritta «irrilevanza delle dimostrazioni». Il lato da b a c è pieno e porta la scritta «delta, iota». Il lato da a a c è tratteggiato e porta la scritta «rifiutato».'

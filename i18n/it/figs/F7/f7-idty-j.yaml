@@ -1,0 +1,4 @@
+'$\mathrm{ref\mkern1mu l}_x$': '$\mathrm{ref\mkern1mu l}_x$'
+'$c\,x : C\,x\,x\,\mathrm{ref\mkern1mu l}_x$': '$c\,x : C\,x\,x\,\mathrm{ref\mkern1mu l}_x$'
+alt:
+  f7-idty-j: 'Tre pannelli. A sinistra un punto x e un cammino curvo p fino a un estremo libero y, con la proprietà C x y p scritta sotto. Al centro l''estremo libero è scivolato indietro fino a metà di p, e il resto di p è tratteggiato. A destra l''estremo ha raggiunto x, il cammino è il cammino costante refl x, e sotto è scritto il caso c x dell''induzione sui cammini. Delle frecce portano da ogni pannello al successivo.'

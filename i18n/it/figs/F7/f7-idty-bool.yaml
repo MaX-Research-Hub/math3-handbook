@@ -1,0 +1,7 @@
+'$\mathrm{false}$': '$\mathrm{false}$'
+'$\mathrm{true}$': '$\mathrm{true}$'
+'$\mathrm{not}$': '$\mathrm{not}$'
+'$\mathrm{ua}(\mathrm{id}) = \mathrm{ref\mkern1mu l}$': '$\mathrm{ua}(\mathrm{id}) = \mathrm{ref\mkern1mu l}$'
+'$\mathrm{ua}(\mathrm{not})$': '$\mathrm{ua}(\mathrm{not})$'
+alt:
+  f7-idty-bool: 'A sinistra, due coppie di copie di false e true. Nella prima coppia l''identità manda false in false e true in true con frecce diritte; nella seconda la negazione manda false in true e true in false con frecce incrociate. A destra, un punto Bool con due cappi: ua dell''identità, che è refl, e ua di not.'

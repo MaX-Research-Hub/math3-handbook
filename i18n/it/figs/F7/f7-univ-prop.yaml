@@ -1,0 +1,4 @@
+'variable in Type: up': 'variabile in Type: su'
+'body in Prop: down to Prop': 'corpo in Prop: giù a Prop'
+alt:
+  f7-univ-prop: 'Due copie delle fasce Prop, Type e Type 1, una sopra l''altra. A sinistra: una freccia sale dalla fascia Type, dove varia alpha, alla fascia Type 1, dove sta «per ogni alpha in Type, alpha → alpha». A destra: una freccia scende dalla fascia Type alla fascia Prop, dove sta «per ogni alpha in Type, Nonempty alpha → Nonempty alpha», e un cappio sulla fascia Prop indica «per ogni p in Prop, p → p», che resta in Prop. Ogni freccia porta una scritta: la variabile, poi il tipo.'

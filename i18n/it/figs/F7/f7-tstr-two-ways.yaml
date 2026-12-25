@@ -1,0 +1,12 @@
+'by normalization': 'per normalizzazione'
+'$t \to^{*} t'' \text{ normal}, \ \vdash t'' : \bot$': '$t \to^{*} t'' \text{ normale}, \ \vdash t'' : \bot$'
+'$t'' = c\,\vec{a}, \ c \text{ a constructor of } \bot$': '$t'' = c\,\vec{a}, \ c \text{ un costruttore di } \bot$'
+'conditions 1 and 2': 'condizioni 1 e 2'
+'condition 3': 'condizione 3'
+'System T: proof in second-order arithmetic': 'Sistema T: nell''aritmetica del secondo ordine'
+'by a model': 'con un modello'
+'soundness': 'correttezza'
+'the model of $\bot$': 'il modello di $\bot$'
+'Lean: proof in ZFC with inaccessibles': 'Lean: in ZFC con inaccessibili'
+alt:
+  f7-tstr-two-ways: 'Due colonne. A sinistra, per normalizzazione: un termine chiuso t di tipo ⊥ si riduce a un termine normale chiuso di tipo ⊥, che dovrebbe avere in testa un costruttore di ⊥; non ce n''è nessuno. A destra, con un modello: il termine ha un valore nell''interpretazione di ⊥, che è l''insieme vuoto. Sotto la colonna di sinistra: il sistema T, con la dimostrazione nell''aritmetica del secondo ordine. Sotto la colonna di destra: Lean, con la dimostrazione in ZFC con cardinali inaccessibili.'

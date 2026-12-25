@@ -1,0 +1,6 @@
+'cumulative': 'cumulativo'
+'Lean': 'Lean'
+'$\mathrm{up}$': '$\mathrm{up}$'
+'$\mathrm{down}$': '$\mathrm{down}$'
+alt:
+  f7-univ-cumulative: 'A sinistra, con il titolo «cumulativo»: tre riquadri arrotondati uno dentro l''altro, Type dentro Type 1 dentro Type 2, con N disegnato una sola volta nel più piccolo. A destra, con il titolo «Lean»: tre fasce separate, Type, Type 1 e Type 2, dal basso verso l''alto. N sta nella fascia Type e ULift.{1} N nella fascia Type 1. Una freccia da N a ULift.{1} N porta la scritta up e una freccia verso il basso porta la scritta down.'

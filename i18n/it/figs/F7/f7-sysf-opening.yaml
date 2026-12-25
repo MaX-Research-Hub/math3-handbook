@@ -1,0 +1,3 @@
+'applied to $\mathrm{id}$: $\forall X.X \to X$': 'applicato a $\mathrm{id}$: $\forall X.X \to X$'
+alt:
+  f7-sysf-opening: 'A sinistra, una casella con il termine id, cioè ΛX.λx.x, di tipo «per ogni X, X → X». Tre frecce puntano a destra, ciascuna segnata con un tipo. La prima dà id [Nat], di tipo Nat → Nat; la seconda id [Bool], di tipo Bool → Bool; la terza id applicato al tipo «per ogni X, X → X», di tipo «(per ogni X, X → X) → (per ogni X, X → X)», che, applicato a id stesso, restituisce il tipo di id.'

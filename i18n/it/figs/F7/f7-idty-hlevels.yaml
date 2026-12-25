@@ -1,0 +1,7 @@
+'or': 'o'
+'level 0: contractible': 'livello 0: contraibile'
+'level 1: proposition': 'livello 1: proposizione'
+'level 2: set': 'livello 2: insieme'
+'not a set': 'non un insieme'
+alt:
+  f7-idty-hlevels: 'Quattro pannelli. Primo, un tipo contraibile: un centro c con un cammino verso ciascuno di cinque punti attorno. Secondo, una proposizione: un tipo vuoto, disegnato come una circonferenza tratteggiata, oppure un singolo punto. Terzo, un insieme: tre punti e, fra due di essi, due cammini uniti da una banda in grigio, perché a meno di omotopia c''è al più un cammino. Quarto, un tipo che non è un insieme: un punto con due cappi che nessuna omotopia unisce.'

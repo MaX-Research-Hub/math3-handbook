@@ -1,0 +1,3 @@
+'all terms': 'tutti i termini'
+alt:
+  f7-stlc-reducibility: 'Tre pannelli, per i tipi o, o → o e (o → o) → o. In ciascuno, una casella esterna contiene tutti i termini puri, con Omega fuori da una casella intermedia SN. Per o la casella interna è proprio SN e contiene y e λx.x x. Per o → o la casella interna Red contiene λx.x; λx.x x sta in SN ma fuori da essa. Per (o → o) → o la casella interna contiene λf.f y e λx.x x; λf.f ω ω sta in SN ma fuori da essa.'

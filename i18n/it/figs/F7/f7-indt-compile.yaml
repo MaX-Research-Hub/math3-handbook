@@ -1,0 +1,11 @@
+'$\mathrm{def} \,\mathrm{double} : \mathrm{Nat} \to \mathrm{Nat}$': '$\mathrm{def} \,\mathrm{double} : \mathrm{Nat} \to \mathrm{Nat}$'
+'$\mid n + 1 \Rightarrow \mathrm{double} \,n + 2$': '$\mid n + 1 \Rightarrow \mathrm{double} \,n + 2$'
+'$\mathrm{double} : = \mathrm{fun} \,x \Rightarrow \mathrm{Nat.brecOn} \,x \,\mathrm{double.\_f}$': '$\mathrm{double} : = \mathrm{fun} \,x \Rightarrow \mathrm{Nat.brecOn} \,x \,\mathrm{double.\_f}$'
+'$\mathrm{double.\_f} : = \mathrm{fun} \,x \,f \Rightarrow \mathrm{match} \,x \,\mathrm{with}$': '$\mathrm{double.\_f} : = \mathrm{fun} \,x \,f \Rightarrow \mathrm{match} \,x \,\mathrm{with}$'
+'$\mid 0 \Rightarrow \mathrm{fun} \,x \Rightarrow 0$': '$\mid 0 \Rightarrow \mathrm{fun} \,x \Rightarrow 0$'
+'$\mid n + 1 \Rightarrow \mathrm{fun} \,x \Rightarrow x.1 + 2$': '$\mid n + 1 \Rightarrow \mathrm{fun} \,x \Rightarrow x.1 + 2$'
+'Lean': 'Lean'
+'$x : \mathrm{Nat.below}\,3 = (\mathrm{double}\,2, (\mathrm{double}\,1, (\mathrm{double}\,0, ()))) = (4, (2, (0, ())))$': '$x : \mathrm{Nat.below}\,3 = (\mathrm{double}\,2, (\mathrm{double}\,1, (\mathrm{double}\,0, ()))) = (4, (2, (0, ())))$'
+'$\mathrm{double}\,3 = x.1 + 2 = 4 + 2 = 6$': '$\mathrm{double}\,3 = x.1 + 2 = 4 + 2 = 6$'
+alt:
+  f7-indt-compile: 'A sinistra, una casella con la definizione di double per pattern matching: double 0 è 0, e double (n + 1) è double n più 2. A destra, una casella con ciò che Lean produce: double è fun x, Nat.brecOn x double._f, e double._f, per pattern matching su x, dà il valore 0 in 0 e x.1 + 2 in n + 1. Una freccia unisce la chiamata double n a sinistra a x.1 a destra. Sotto, la tabella x : Nat.below 3 è (double 2, (double 1, (double 0, ()))), cioè (4, (2, (0, ()))), quindi double 3 = x.1 + 2 = 6.'

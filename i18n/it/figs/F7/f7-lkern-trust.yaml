@@ -1,0 +1,10 @@
+'hardware: processor and memory': 'hardware: processore e memoria'
+'operating system': 'sistema operativo'
+'C++ compiler, GMP': 'compilatore C++, GMP'
+'Rust and Lean compilers': 'compilatori di Rust e Lean'
+'kernel of Lean and the three axioms': 'kernel di Lean e i tre assiomi'
+'con-leche, con-ron, nanoda, lean4lean': 'con-leche, con-ron, nanoda, lean4lean'
+'the type theory of Lean': 'la teoria dei tipi di Lean'
+'the statement and its proof': 'l''enunciato e la sua dimostrazione'
+alt:
+  f7-lkern-trust: 'Livelli impilati dal basso verso l''alto: l''hardware, il sistema operativo, poi due colonne: a sinistra il compilatore C++ e GMP, poi il kernel di Lean e i tre assiomi, in colore; a destra i compilatori di Rust e Lean, poi i verificatori indipendenti con-leche, con-ron, nanoda e lean4lean. Sopra entrambe le colonne c''è la teoria dei tipi di Lean, e in cima l''enunciato e la sua dimostrazione.'

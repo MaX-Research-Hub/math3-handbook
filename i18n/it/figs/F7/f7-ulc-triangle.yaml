@@ -1,0 +1,2 @@
+alt:
+  f7-ulc-triangle: 'A sinistra, un triangolo di tre punti: M in alto a sinistra, N in alto a destra e M* in basso. Una freccia doppia va da M a N, una freccia doppia tratteggiata da N a M* e una freccia doppia da M a M*. A destra, (λx.xx)((λy.y)z) in alto, con frecce doppie verso (λy.y)z((λy.y)z) e (λx.xx)z, e da questi frecce doppie tratteggiate verso zz in basso, che è M*.'

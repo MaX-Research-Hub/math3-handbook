@@ -1,0 +1,4 @@
+'(a)~$f(g(x))\, g''(x)$ on $[0, 2]$': '(a)~$f(g(x))\, g''(x)$ su $[0, 2]$'
+'(b)~$f(u)$ on $[g(0), g(2)]$': '(b)~$f(u)$ su $[g(0), g(2)]$'
+alt:
+  n1-substitution-stretch: 'A sinistra, la regione sotto una curva crescente su [0, 2], con nove tacche equidistanti sull''asse x. A destra, la regione sotto una gobba bassa su [0, 2], con le immagini delle tacche, fitte vicino a 0 e rade vicino a 2. Le due regioni hanno la stessa area.'

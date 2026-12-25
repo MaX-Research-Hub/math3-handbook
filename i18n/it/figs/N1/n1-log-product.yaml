@@ -1,0 +1,4 @@
+'(a)~from $1$ to $b$': '(a)~da $1$ a $b$'
+'(b)~from $a$ to $ab$': '(b)~da $a$ ad $ab$'
+alt:
+  n1-log-product: 'Due copie dell''iperbole y = 1/t. A sinistra, la regione da 1 a b = 2 con otto rettangoli inferiori. A destra, la regione da a = 1,5 ad ab = 3 con otto rettangoli inferiori più larghi e più bassi; le due regioni hanno la stessa area.'

@@ -1,0 +1,5 @@
+'(a)~$f$, with a jump at 2': '(a)~$f$, con un salto in 2'
+'(b)~$F(x) = \int_0^x f$, with a corner at 2': '(b)~$F(x) = \int_0^x f$, angolosa in 2'
+'(c)~$F'' = f$ except at 2': '(c)~$F'' = f$ tranne che in 2'
+alt:
+  n1-ftc-chain: 'Tre grafici affiancati. A sinistra, una funzione che sale lungo una retta e poi in 2 salta in basso a un valore costante. Al centro, la sua funzione integrale, una curva liscia che in 2 diventa una retta con un punto angoloso. A destra, le pendenze del grafico centrale, che ripetono il grafico di sinistra tranne che nel punto 2.'

@@ -1,0 +1,6 @@
+'(a)~left ends: 3.8520': '(a)~estremi sinistri: 3,8520'
+'(b)~right ends: 4.1220': '(b)~estremi destri: 4,1220'
+'(c)~midpoints: 4.0815': '(c)~punti medi: 4,0815'
+'(d)~other tags: 3.9950': '(d)~altri punti: 3,9950'
+alt:
+  n1-riemann-sum-tags: 'Quattro copie di una curva a gobba su cinque strisce uguali. In ogni copia ogni striscia porta un rettangolo il cui lato superiore passa per un punto della curva: nell''estremo sinistro, nell''estremo destro, al centro e in punti sparsi.'

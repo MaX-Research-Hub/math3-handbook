@@ -1,0 +1,4 @@
+'(a)~the lower sum $L(f, P)$': '(a)~la somma inferiore $L(f, P)$'
+'(b)~the upper sum $U(f, P)$': '(b)~la somma superiore $U(f, P)$'
+alt:
+  n1-lower-upper-sums: 'Due copie di una curva ondulata con sei punti di partizione. A sinistra, rettangoli sotto la curva, ognuno alto quanto il punto più basso della curva sul suo pezzo. A destra, rettangoli che coprono la curva, ognuno alto quanto il punto più alto sul suo pezzo.'

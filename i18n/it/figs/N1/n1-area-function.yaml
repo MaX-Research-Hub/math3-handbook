@@ -1,0 +1,4 @@
+'(a)~the area from $a$ to $x$': '(a)~l''area da $a$ a $x$'
+'(b)~the integral function $F$': '(b)~la funzione integrale $F$'
+alt:
+  n1-area-function: 'A sinistra, la regione sotto una curva da a a x è colorata, con una striscia chiara in più da x a x più h. A destra, il grafico della funzione area F, che parte da 0 in a e cresce, con due punti segnati in x e in x più h.'

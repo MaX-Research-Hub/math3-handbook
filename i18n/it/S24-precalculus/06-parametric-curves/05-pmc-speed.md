@@ -18,7 +18,7 @@ $$ \frac{P(t + h) - P(t)}{h} = \left(\frac{x(t + h) - x(t)}{h},\ \frac{y(t + h) 
 Supponiamo che, quando $h$ si avvicina a 0, le due coordinate della velocità media si avvicinino ai numeri $u$ e $v$. Allora il vettore $(u, v)$ è la velocità del punto nell'istante $t$, e la sua lunghezza $\sqrt{u^2 + v^2}$ è il modulo della velocità.
 :::
 
-Le parole «si avvicina a» sono usate qui come nella @sec:new-from-old, dove $\frac{\sin x}{x}$ si avvicinava a 1. N1 le rende esatte. Per ora calcoliamo: facciamo diminuire $h$, semplifichiamo e vediamo quali numeri restano.
+Le parole «si avvicina a» sono usate qui come nel @sec:new-from-old, dove $\frac{\sin x}{x}$ si avvicinava a 1. N1 le rende esatte. Per ora calcoliamo: facciamo diminuire $h$, semplifichiamo e vediamo quali numeri restano.
 
 ## Moto su una circonferenza
 

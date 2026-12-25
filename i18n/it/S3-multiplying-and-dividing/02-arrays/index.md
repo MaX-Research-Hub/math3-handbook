@@ -24,7 +24,7 @@ In questo capitolo impari a:
 - creare schieramenti con i gettoni che hai;
 - disegnare schieramenti di quadratini sulla carta a quadretti.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Conosci i gruppi uguali (@sec:same-size-groups) e sai scriverli con il segno di moltiplicazione (@sec:times-sign). Sai contare a passi per trovare un prodotto (@sec:count-the-groups).
 

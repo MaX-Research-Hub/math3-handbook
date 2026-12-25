@@ -30,6 +30,6 @@ Dopo questo capitolo saprai:
 - sommare e sottrarre numeri razionali con le regole dei segni;
 - moltiplicare e dividere numeri razionali e trovare il reciproco di un numero negativo.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Ti servono i numeri [[integer-on-number-line|interi]], i loro [[opposite-number|opposti]] e i loro [[absolute-value-as-distance|valori assoluti]] dei Capitoli 1 e 2. Ti servono le regole dei segni per le quattro operazioni dai Capitoli da 3 a 6. Ti servono il [[gcd-of-numbers|massimo comune divisore]] e il [[lcm-of-numbers|minimo comune multiplo]] del Capitolo 8, per semplificare le frazioni e trovare denominatori comuni. Dai libri precedenti ti servono le frazioni, le frazioni equivalenti, i numeri misti, i numeri decimali e le quattro operazioni con essi.

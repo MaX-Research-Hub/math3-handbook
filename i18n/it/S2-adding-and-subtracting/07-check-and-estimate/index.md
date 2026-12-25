@@ -24,7 +24,7 @@ In questo capitolo impari a:
 - usare la stima per scoprire una risposta sbagliata;
 - chiederti se una risposta ha senso, in base alla grandezza e all'ultima cifra.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Sai sommare e sottrarre in colonna (@sec:add-in-columns, @sec:subtract-in-columns). Sai che un intero è formato da due parti (@sec:parts-and-whole). Sai che cos'è una stima (@sec:estimate-a-lot). Sai trovare un numero su una linea dei numeri fino a 1000 (@sec:line-to-a-thousand).
 

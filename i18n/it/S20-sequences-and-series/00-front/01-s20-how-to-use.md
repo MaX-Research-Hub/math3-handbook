@@ -39,6 +39,6 @@ Ogni enunciato in questo libro è accompagnato da una dimostrazione. Una tabella
 
 Ti serve una calcolatrice con i tasti $x^y$ e $\log$ per i Capitoli 4, 5 e 11. Usala per controllare le tue risposte e per lavorare con dati reali, come le rate di un prestito. La maggior parte delle risposte in questo libro è esatta, come $\frac{3^{11} - 1}{2}$, e una formula dice più del suo valore decimale.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Fai il test «Sei pronto?» nelle pagine seguenti. Ti indica quali parti dei libri precedenti rileggere. Alla fine del libro c'è la @sec:s20-milestone-check, con le risposte in @sec:s20-answers. Se la superi, sei pronto per S21, *Calcolo combinatorio e probabilità*, e per S23, *Vettori e numeri complessi*.

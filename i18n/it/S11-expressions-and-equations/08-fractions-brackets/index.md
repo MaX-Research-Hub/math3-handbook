@@ -28,6 +28,6 @@ Dopo questo capitolo saprai:
 - risolvere una proporzione con la moltiplicazione in croce, e dire quando la moltiplicazione in croce è permessa;
 - seguire un piano, passo per passo, per qualsiasi equazione di primo grado, e verificare la risposta.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Devi sapere che cosa sono un'[[equation|equazione]] e la sua [[solution|soluzione]], e che due [[equivalent-equations|equazioni equivalenti]] hanno le stesse soluzioni. Devi saper [[expand|sviluppare]] una parentesi con la [[distributive-law|proprietà distributiva]] e ridurre i [[like-terms|termini simili]]. Devi saper risolvere un'[[linear-equation|equazione di primo grado]] con la lettera in entrambi i membri, usando un'[[inverse-operation|operazione inversa]] a ogni passo. Devi anche saper sommare frazioni con lo stesso denominatore e trovare il minimo comune multiplo di due numeri interi.

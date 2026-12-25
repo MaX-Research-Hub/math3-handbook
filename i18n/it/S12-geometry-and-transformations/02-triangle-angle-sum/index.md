@@ -28,6 +28,6 @@ Dopo questo capitolo saprai:
 - trovare la somma degli angoli di un poligono e ogni angolo di un poligono regolare;
 - usare gli angoli esterni di un poligono e decidere quali poligoni regolari ricoprono un pavimento.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Da S7 ti servono gli [[angle-turn|angoli]] in gradi, l'[[straight-angle|angolo piatto]], l'[[right-angle|angolo retto]], gli [[acute-angle|angoli acuti]] e [[obtuse-angle|ottusi]], e i tipi di triangoli. Ti servono anche i [[polygon|poligoni]], i [[regular-polygon|poligoni regolari]] e le [[diagonal|diagonali]]. Dal Capitolo 1 di questo libro ti servono gli [[alternate-angles|angoli alterni]] e gli [[corresponding-angles|angoli corrispondenti]], i teoremi sulle rette parallele, e la parallela per un punto (@thm:apl-one-parallel). Da S11 ti serve saper risolvere un'[[equation|equazione]] come $4x + 20 = 180$.

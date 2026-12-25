@@ -24,7 +24,7 @@ In questo capitolo impari a:
 - trovare dieci in più e dieci in meno nella tabella del cento;
 - stimare quanti sono gli oggetti in un grande gruppo, poi contare per controllare.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Sai contare per decine e leggere un numero come decine e unità (Capitolo 8). Sai fare addizioni e sottrazioni con numeri piccoli (Capitoli 5 e 6).
 

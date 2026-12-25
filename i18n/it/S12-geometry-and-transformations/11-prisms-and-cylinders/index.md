@@ -30,6 +30,6 @@ Dopo questo capitolo saprai:
 - trovare il volume di un cilindro con $V = \pi r^2 h$, in unità cubiche e in litri, e trovare un raggio o un'altezza che manca;
 - trovare l'area della superficie di un prisma e di un cilindro a partire dallo sviluppo piano.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Da S7, Capitolo 10, ti serve il [[volume|volume]] di un [[cuboid|parallelepipedo rettangolo]]: lunghezza per larghezza per altezza, cioè l'area della base per l'altezza. Ti serve la [[capacity|capacità]] in [[litre|litri]], con $1\ \text{L} = 1000\ \text{cm}^3$. Da S7, Capitolo 11, ti servono il [[prism|prisma]], il suo [[net|sviluppo]] e la sua [[surface-area-of-solid|area della superficie]]. Da S7, Capitoli 8 e 9, ti servono il [[radius|raggio]] di una circonferenza e la sua lunghezza ([[circumference|circonferenza]]) $2\pi r$, il numero [[pi-ratio|$\pi$]] e l'area $\pi r^2$ di un cerchio. Da S11 ti serve risolvere un'[[equation|equazione]] come $12h = 300$.

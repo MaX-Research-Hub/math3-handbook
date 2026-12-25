@@ -26,7 +26,7 @@ In questo capitolo impari a:
 - capire che le parti di una frazione devono venire dallo stesso intero;
 - usare le frazioni per una parte di un gruppo di oggetti.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Sai dividere le cose in gruppi uguali (S3, Capitolo 6). Sai misurare una lunghezza in centimetri con un righello (S2, Capitolo 9). Tieni a portata di mano alcune strisce di carta, tutte lunghe 24 cm, una matita e delle forbici.
 

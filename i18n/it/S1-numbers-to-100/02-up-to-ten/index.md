@@ -24,7 +24,7 @@ In questo capitolo impari a:
 - rappresentare un numero in una tabella del dieci e vederlo come cinque e ancora qualcosa;
 - trovare un numero sulla linea dei numeri e fare dei passi lungo la linea.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Sai contare un gruppo di oggetti, fino a dieci, con una parola per ogni oggetto (Capitolo 1).
 

@@ -30,6 +30,6 @@ Dopo questo capitolo saprai:
 - dire quante soluzioni ha l'equazione $x^2 = c$, e trovarle;
 - trovare lo spigolo di un cubo dal suo volume con la radice cubica.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Ti servono le [[power-of-number|potenze]], e in particolare il quadrato $x^2 = x \cdot x$ di un numero. Ti servono i [[square-number|quadrati perfetti]] $1, 4, 9, 16, 25$ e così via, e l'[[area|area]] di un quadrato. Ti serve il [[absolute-value-as-distance|valore assoluto]] $|a|$ di un numero, cioè la sua distanza da 0 sulla retta dei numeri. Per l'ultima sezione ti serve il [[volume|volume]] di un [[cube|cubo]], cioè il numero di [[unit-cube|cubetti unitari]] che lo riempiono.

@@ -28,6 +28,6 @@ Dopo questo capitolo saprai:
 - stimare una probabilità da molte prove, riunire i risultati di una classe e prevedere una frequenza;
 - pianificare ed eseguire una simulazione con un dado o con cifre casuali.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Dal Capitolo 1 ti serve la [[frequency|frequenza]] di un valore, da un conteggio a trattini o da una tabella. Dal Capitolo 7 ti serve la [[probability-of-event|probabilità di un evento]] per [[equally-likely-outcomes|esiti equiprobabili]], e l'[[complementary-event|evento contrario]] «non A». Da S5 e S9 ti serve saper scrivere una frazione come decimale e come percentuale, e approssimare un decimale.

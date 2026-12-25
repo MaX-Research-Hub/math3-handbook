@@ -29,6 +29,6 @@ Dopo questo capitolo saprai:
 - ingrandire o ridurre una figura con un fattore di scala;
 - dire come cambiano aree e volumi quando le lunghezze si moltiplicano per un fattore di scala.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Ti servono i [[equivalent-ratios|rapporti equivalenti]], la [[double-number-line|doppia retta dei numeri]] (@sec:two-scales) e l'equazione $y = k \times x$ (@prop:prp-equation). Ti servono anche le unità di lunghezza: 10 mm in 1 cm, 100 cm in 1 m e 1000 m in 1 km. La Sezione 4 usa l'area di un rettangolo e il volume di una scatola (S6).

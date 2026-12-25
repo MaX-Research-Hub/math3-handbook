@@ -28,6 +28,6 @@ Dopo questo capitolo saprai:
 - dire come un valore anomalo cambia la media e la mediana;
 - scegliere un indice di posizione centrale adatto ai dati, e spiegare la tua scelta.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Ti serve la media di S8: somma i valori e dividi la somma per il loro numero. Dal Capitolo 1 ti servono i [[numerical-data|dati quantitativi]], i [[categorical-data|dati qualitativi]] e la [[frequency-table|tabella delle frequenze]], e dal Capitolo 2 il [[dot-plot|diagramma a punti]], la [[grouped-frequency-table|tabella delle frequenze per classi]] e le forme dei [[symmetric-data|dati simmetrici]] e dei [[skewed-data|dati asimmetrici]].

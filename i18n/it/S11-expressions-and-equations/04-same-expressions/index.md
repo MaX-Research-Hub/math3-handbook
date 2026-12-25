@@ -28,6 +28,6 @@ Dopo questo capitolo saprai:
 - dimostrare che due espressioni sono equivalenti con una catena di passi, ognuno giustificato da una proprietà;
 - spiegare con un modello dell'area perché $(a + b)^2$ e $a^2 + b^2$ sono diversi.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Ti servono le [[expression|espressioni]], il [[value-of-expression|valore di un'espressione]] e le [[table-of-values|tabelle dei valori]] del Capitolo 1. Dal Capitolo 3 ti servono la [[distributive-law|proprietà distributiva]], i [[like-terms|termini simili]] e l'idea di un'[[linear-expression|espressione di primo grado]]: un'espressione che si può scrivere come $ax + b$.

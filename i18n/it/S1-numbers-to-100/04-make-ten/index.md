@@ -24,7 +24,7 @@ In questo capitolo impari a:
 - conoscere le coppie di numeri che fanno dieci;
 - trovare una parte che manca quando conosci il tutto e una parte.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Sai contare fino a dieci oggetti (Capitolo 1). Conosci la tabella del dieci (Capitolo 2). Sai confrontare due numeri (Capitolo 3).
 

@@ -23,7 +23,7 @@ In questo capitolo impari a:
 - dire quale cosa in una giornata viene prima e quale viene dopo;
 - leggere l'orologio alle ore in punto e alle ore e mezza.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Sai contare fino a 20 (Capitolo 7), e sai confrontare due numeri (Capitolo 3).
 

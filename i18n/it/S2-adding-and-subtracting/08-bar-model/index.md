@@ -24,7 +24,7 @@ In questo capitolo impari a:
 - risolvere una storia a due passaggi;
 - inventare una storia per uno schema a barre.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Sai che due parti fanno un tutto (@sec:parts-and-whole) e che una differenza dice quanti in più (@sec:how-many-more). Conosci le quattro operazioni di una famiglia (@sec:think-addition). Sai sommare e sottrarre in colonna (@sec:add-in-columns, @sec:subtract-in-columns) e sai controllare una risposta (@sec:undo-to-check).
 

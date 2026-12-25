@@ -24,7 +24,7 @@ In questo capitolo impari a:
 - moltiplicare in colonna, con il riporto;
 - controllare un prodotto con una stima veloce.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Conosci le tabelline fino a $10 \times 10$ (@sec:table-of-four, @sec:table-of-nine). Conosci le decine e le unità, e sai che 10 decine fanno un centinaio (@sec:table-of-ten). Sai sommare in colonna con il riporto (@sec:ten-ones-make-a-ten).
 

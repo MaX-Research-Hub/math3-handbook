@@ -25,7 +25,7 @@ In questo capitolo impari a:
 - trovare un resto usando le tabelline;
 - decidere che cosa significa un resto in un problema.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Sai come si distribuisce uno alla volta e come si scrive una divisione con il segno $\div$ (@sec:share-one-by-one, @sec:division-sign). Sai dividere usando le tabelline (@sec:divide-with-the-tables).
 

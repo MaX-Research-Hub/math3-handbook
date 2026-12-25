@@ -28,6 +28,6 @@ Dopo questo capitolo saprai:
 - trovare la distanza tra due numeri sulla retta dei numeri;
 - risolvere problemi su temperature, altezze, denaro e piani con differenze tra numeri interi.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Ti servono i [[integer-on-number-line|numeri interi]] e l'ordine sulla retta dei numeri del Capitolo 1. Ti serve l'[[opposite-number|opposto]] di un numero, con $-(-a) = a$, e il [[absolute-value-as-distance|valore assoluto]] del Capitolo 2. Ti servono gli spostamenti, le [[zero-pair|coppie che si annullano]] e le regole per l'addizione del Capitolo 3. Ti serve anche la sottrazione di numeri naturali, frazioni e numeri decimali dei libri precedenti.

@@ -24,7 +24,7 @@ In questo capitolo impari a:
 - usare le tabelline per dividere;
 - dividere per 1 e dividere un numero per sé stesso.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Conosci i gruppi uguali e il segno $\times$ (@sec:same-size-groups, @sec:count-the-groups). Conosci le tabelline (@sec:table-of-four, @sec:table-of-nine). Sai che una famiglia di operazioni collega un'addizione a due sottrazioni (@sec:think-addition).
 

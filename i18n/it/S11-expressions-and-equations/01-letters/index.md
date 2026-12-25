@@ -28,6 +28,6 @@ Dopo questo capitolo saprai:
 - costruire una tabella dei valori e trovare l'espressione di una regolarità;
 - spiegare con un'immagine perché il trucco «pensa a un numero» funziona sempre.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Ti servono le quattro operazioni con numeri interi, frazioni e numeri negativi, e l'ordine delle operazioni: prima le parentesi, poi le potenze, poi moltiplicazione e divisione, poi addizione e sottrazione da sinistra a destra.

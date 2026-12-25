@@ -28,6 +28,6 @@ Dopo questo capitolo saprai:
 - calcolare la probabilità che un evento non accada;
 - calcolare le probabilità delle somme di due dadi a partire dalle 36 coppie.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Da S8 ti servono la probabilità come numero di casi favorevoli su tutti i casi, e i 36 modi in cui possono cadere due dadi. Da S9 ti servono un [[ratio|rapporto]], un [[part-to-whole-ratio|rapporto tra parte e intero]] e una [[percent|percentuale]]. Da S5 e S6 ti serve saper semplificare, confrontare e sommare frazioni, e scrivere una frazione come decimale.

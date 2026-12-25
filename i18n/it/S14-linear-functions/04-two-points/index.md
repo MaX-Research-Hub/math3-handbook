@@ -32,6 +32,6 @@ Dopo questo capitolo saprai:
 - stimare un valore fra due valori noti per interpolazione lineare;
 - spiegare perché una stima ben fuori dai dati può essere sbagliata.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Dal Capitolo 2 ti serve la [[slope-of-line|pendenza]] fra due punti. Ti serve anche il criterio del Capitolo 2 per un punto su una retta. Un punto sta sulla retta per $A$ con pendenza $m$ esattamente quando la pendenza da $A$ al punto è $m$. Dal Capitolo 3 ti serve la [[slope-intercept-form|forma esplicita]] $y = mx + b$, l'[[y-intercept|intercetta verticale]] e le equazioni $x = k$ delle rette verticali. Devi risolvere [[linear-equation|equazioni lineari]] in un'incognita, come in S11, Capitoli 6 e 7, e calcolare con numeri negativi e frazioni, come in S10.

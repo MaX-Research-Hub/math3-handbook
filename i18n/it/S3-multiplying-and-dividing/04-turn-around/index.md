@@ -24,7 +24,7 @@ In questo capitolo impari a:
 - scegliere l'ordine più facile da contare;
 - leggere una moltiplicazione nell'ordine usato in altri paesi.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Conosci le tabelline del 2, del 5 e del 10 (@sec:table-of-two, @sec:table-of-ten, @sec:table-of-five). Sai contare uno schieramento dalle righe e dalle colonne (@sec:count-by-columns). Sai che puoi sommare due numeri in qualsiasi ordine (@sec:any-order).
 

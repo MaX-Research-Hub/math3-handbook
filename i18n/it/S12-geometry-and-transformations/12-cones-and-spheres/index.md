@@ -31,6 +31,6 @@ Dopo questo capitolo saprai:
 - spiegare come Archimede trovò il volume $V = \frac{4}{3}\pi r^3$ di una sfera, e calcolare i volumi di sfere e semisfere;
 - trovare l'area della superficie $4\pi r^2$ di una sfera, e trovare il raggio di una sfera dal suo volume con una radice cubica.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Dal Capitolo 11 ti servono le [[cross-section|sezioni]] di un solido, il [[volume-of-prism|volume di un prisma]], il [[cavalieri-principle|principio di Cavalieri]] e il [[volume-of-cylinder|volume di un cilindro]] $\pi r^2 h$. Da S1 e da S7 ti servono i solidi [[pyramid|piramide]], [[cone|cono]] e [[sphere|sfera]], lo [[net|sviluppo]] di un solido e la sua [[surface-area-of-solid|area della superficie]]. Da S7, Capitoli 8 e 9, ti servono la [[circumference|circonferenza]] $2\pi r$, l'area $\pi r^2$ di un cerchio e l'area di un [[sector|settore]]. Da S9 ti serve il [[scale-factor|fattore di scala]]: una copia con fattore di scala $k$ ha area $k \times k$ volte quella dell'originale. Dal Capitolo 7 ti servono la [[square-root|radice quadrata]] e la [[cube-root|radice cubica]]. Ti serve anche il teorema di Pitagora, $a^2 + b^2 = c^2$ per un triangolo rettangolo con cateti $a$ e $b$ e ipotenusa $c$. Il Capitolo 9 lo dimostra (@thm:pyth-theorem).

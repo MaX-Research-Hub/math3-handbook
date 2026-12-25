@@ -35,6 +35,6 @@ Dopo questo capitolo saprai:
 - usare una retta di tendenza per fare una stima e dire quando una stima non è affidabile;
 - spiegare perché una tendenza tra due grandezze non dimostra che una ne sia la causa.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Dai Capitoli 3 e 4 ti servono l'equazione $y = mx + b$ e la retta passante per due punti, e l'[[linear-interpolation|interpolazione lineare]]. Dal Capitolo 2 ti serve la [[slope-of-line|pendenza]] come tasso. Da S13 ti serve la media di una lista di numeri: la loro somma divisa per quanti sono. Da S9 ti serve un [[rate|tasso]], come i centimetri al giorno.

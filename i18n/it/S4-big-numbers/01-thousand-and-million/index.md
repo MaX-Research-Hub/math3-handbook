@@ -26,7 +26,7 @@ In questo capitolo impari a:
 - mettere numeri grandi su una linea dei numeri, e contare avanti e indietro a migliaia e a decine di migliaia;
 - confrontare un milione con cose che conosci, come secondi, fogli di carta e punti su una pagina.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Sai che 10 unità fanno una decina, 10 decine fanno un centinaio, e 10 centinaia fanno mille (S2, Capitoli 1 e 2). Sai rappresentare un numero a tre cifre come 358 con piastre, barre e cubetti, e sai che uno zero tiene il posto, come in 506 (S2, Capitolo 1). Sai mettere numeri fino a 1000 su una linea dei numeri (S2, Capitolo 2), e sai moltiplicare per 10 (S3, Capitolo 3).
 

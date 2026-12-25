@@ -28,6 +28,6 @@ Dopo questo capitolo saprai:
 - raccogliere un fattore comune in un'espressione;
 - semplificare un'espressione di primo grado e controllare il risultato con dei numeri.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Ti servono le [[variable|variabili]] e le [[expression|espressioni]] del Capitolo 1, come trovare il [[value-of-expression|valore di un'espressione]] e come fare una [[table-of-values|tabella dei valori]]. Ti servono anche le regole dei segni per i numeri negativi: $-(-4) = 4$ e $(-2) \cdot 3 = -6$.

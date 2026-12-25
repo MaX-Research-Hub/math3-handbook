@@ -25,7 +25,7 @@ In questo capitolo impari a:
 - scomporre un centinaio in dieci decine quando le decine non bastano;
 - sottrarre contando in avanti su una linea dei numeri vuota.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Sai sottrarre da un numero «dieci e qualcosa» scomponendo la decina (@sec:break-ten). Sai contare avanti dal numero più piccolo per trovare la differenza (@sec:how-many-more). Conosci le decine e le unità di un numero (@sec:tens-place-ones-place). Sai che una decina vale dieci unità e che un centinaio vale dieci decine, e che questo cambio non cambia il numero (@prop:break-a-hundred).
 

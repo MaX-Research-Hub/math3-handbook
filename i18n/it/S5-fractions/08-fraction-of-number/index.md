@@ -26,7 +26,7 @@ In questo capitolo impari a:
 - trovare una frazione di una lunghezza, di una massa, di un volume o di un tempo;
 - trovare l'intero quando ne conosci una frazione.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Sai dare un nome alle frazioni come parti uguali di un intero e di un gruppo (Capitolo 1). Conosci le tabelline e sai usarle per dividere (S3, Capitoli 5 e 6). Sai che 1 m è 100 cm, 1 kg è 1000 g, 1 l è 1000 ml e 1 ora è 60 minuti (S2 e S4).
 

@@ -28,6 +28,6 @@ Dopo questo capitolo saprai:
 - trovare le probabilità del numero di teste con tre monete;
 - verificare una probabilità da un albero con le frequenze relative di un esperimento.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Dal Capitolo 7 ti servono la [[probability-of-event|probabilità di un evento]] per gli [[equally-likely-outcomes|esiti equiprobabili]], l'[[complementary-event|evento contrario]] e le 36 coppie di due dadi. Dal Capitolo 8 ti serve la [[relative-frequency|frequenza relativa]], un'[[experimental-probability|probabilità sperimentale]] e una [[simulation|simulazione]] con cifre casuali. Da S5 ti serve saper moltiplicare le frazioni.

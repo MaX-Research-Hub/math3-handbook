@@ -28,6 +28,6 @@ Dopo questo capitolo saprai:
 - trovare il segno di un prodotto di molti fattori dal numero di fattori negativi;
 - risolvere problemi su variazioni costanti, denaro e temperature con prodotti di numeri interi.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Ti servono i [[integer-on-number-line|numeri interi]] e l'[[opposite-number|opposto]] di un numero dei Capitoli 1 e 2. Ti servono le regole per addizione e sottrazione dei Capitoli 3 e 4, e il fatto che c'è un solo numero che sommato a un numero dato dà 0. Ti servono anche la moltiplicazione tra numeri naturali, frazioni e numeri decimali, e le proprietà commutativa, associativa e distributiva, dei libri precedenti.

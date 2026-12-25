@@ -28,6 +28,6 @@ Dopo questo capitolo saprai:
 - passare da un'unità all'altra con un fattore di conversione;
 - scegliere, per un problema, tra le barre, una tabella dei rapporti e una doppia retta dei numeri.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Ti serve il Capitolo 1 di questo libro: che cos'è un rapporto e come si legge $a : b$. I Capitoli 2 e 3 aiutano, perché trattano i rapporti equivalenti e il [[rate|rapporto tra grandezze]] per un'unità. Ti serve la retta dei numeri con decimali e frazioni, e devi saper moltiplicare e dividere per 10, 100 e 1000 (S6). Ti servono anche le unità di misura di lunghezza, massa e tempo: 1000 m in 1 km, 1000 g in 1 kg e 60 minuti in 1 ora.

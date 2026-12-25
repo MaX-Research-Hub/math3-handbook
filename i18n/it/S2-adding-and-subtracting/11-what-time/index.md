@@ -24,7 +24,7 @@ In questo capitolo impari a:
 - calcolare quanto dura una cosa e a che ora sarà più tardi;
 - contare giorni e settimane su un calendario.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Sai leggere le ore intere e le mezze ore (@sec:read-the-clock). Conosci i giorni della settimana in ordine (@sec:earlier-later). Sai contare di cinque in cinque (@sec:skip-count). Sai sommare riempiendo la decina (@sec:fill-the-ten).
 

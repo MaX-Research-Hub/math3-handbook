@@ -28,6 +28,6 @@ Dopo questo capitolo saprai:
 - rappresentare l'interesse semplice su un grafico, e spiegare perché il montante non è proporzionale al tempo;
 - calcolare l'interesse composto anno per anno con un fattore, e confrontarlo con l'interesse semplice.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Ti serve una percentuale di una quantità (la @prop:pct-of), l'intero da una parte (la @prop:pct-whole) e il fattore di un aumento (la @prop:pch-increase). Ti serve anche saper moltiplicare e dividere numeri interi e decimali (S6).

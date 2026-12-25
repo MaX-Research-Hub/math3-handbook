@@ -24,7 +24,7 @@ In questo capitolo impari a:
 - stimare una lunghezza e scegliere l'unità;
 - sommare e sottrarre lunghezze, con lo schema a barre.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Sai confrontare due lunghezze (@sec:compare-length), e sai misurare con unità come graffette (@sec:measure-with-units). Sai che dieci unità fanno una decina e dieci decine fanno un centinaio (@sec:three-places). Sai disegnare uno schema a barre (@sec:draw-a-bar).
 

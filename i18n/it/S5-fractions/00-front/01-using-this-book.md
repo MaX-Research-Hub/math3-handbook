@@ -70,6 +70,6 @@ Ogni capitolo ha queste parti.
 
 Non avere fretta. Una sezione al giorno basta. Se una parte è difficile, torna su il giorno dopo e ridisegna la figura.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Prova prima il test «Sei pronto?» nelle pagine seguenti (@sec:are-you-ready). Ci vogliono circa 20 minuti. Se rispondi bene alla maggior parte, inizia dal Capitolo 1. Se non è così, le risposte ti dicono quale capitolo di un libro precedente rileggere.

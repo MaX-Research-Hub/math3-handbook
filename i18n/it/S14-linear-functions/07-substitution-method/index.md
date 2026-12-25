@@ -31,6 +31,6 @@ Dopo questo capitolo saprai:
 - scrivere le soluzioni di un sistema con infinite soluzioni;
 - risolvere problemi per sostituzione, compresa la divisione di una quantità in un dato rapporto.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Dal Capitolo 6 servono i [[system-of-equations|sistemi di equazioni]], la [[solution-of-system|soluzione di un sistema]] e i tre casi: una soluzione, nessuna soluzione, infinite soluzioni. Da S11 serve [[substitution|sostituire]] un'espressione in un'altra, sviluppare le parentesi e risolvere [[linear-equation|equazioni lineari]] in un'incognita con le [[equivalent-equations|equazioni equivalenti]]. Servono inoltre le equazioni $ax = b$ con $a = 0$ di S11, Capitolo 12, dove $0 = 0$ è un'[[identity|identità]]. Da S9 serve un [[ratio|rapporto]] come $3 : 5$.

@@ -31,6 +31,6 @@ Dopo questo capitolo saprai:
 - trovare la distanza tra due punti su una retta orizzontale o verticale, e i lati, l'area e il perimetro di un rettangolo sul piano;
 - leggere e disegnare un grafico semplice con valori negativi, per esempio di temperature sotto 0.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Ti servono la retta dei numeri con i numeri negativi del Capitolo 1, e [[opposite-number|i numeri opposti]] del Capitolo 2. Ti serve la distanza tra due numeri del Capitolo 4, e i [[rational-number-on-line|numeri razionali]] del Capitolo 9. Dai libri precedenti ti servono l'area e il perimetro di un rettangolo. I punti su una griglia sono spiegati da zero, quindi non serve conoscere già le coordinate.

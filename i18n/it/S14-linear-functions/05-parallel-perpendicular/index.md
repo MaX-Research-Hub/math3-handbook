@@ -29,6 +29,6 @@ Dopo questo capitolo saprai:
 - trovare l'asse di un segmento;
 - verificare con le pendenze se una figura su una griglia è un parallelogramma, un rettangolo o un triangolo rettangolo.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Dai Capitoli da 2 a 4 ti servono la [[slope-of-line|pendenza]] di una retta, la [[slope-intercept-form|forma esplicita]] $y = mx + b$ e la [[point-slope-form|forma punto-pendenza]] $y - y_1 = m(x - x_1)$. Da S5 ti serve il reciproco di una frazione. Da S12 ti servono tre fatti di geometria, che richiamiamo a parole. Due rette di un piano sono parallele quando non si incontrano mai, e sono perpendicolari quando si incontrano ad angolo retto (S12, Capitolo 1). Una rotazione attorno a un punto conserva lunghezze e angoli, e trasforma una figura in una figura congruente (S12, Capitoli 4 e 5). Per un punto passa esattamente una retta perpendicolare a una retta data (S12, Capitoli 1 e 2).

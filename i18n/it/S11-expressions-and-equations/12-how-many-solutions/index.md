@@ -28,6 +28,6 @@ Dopo questo capitolo saprai:
 - riconoscere i passi che perdono o aggiungono una soluzione, e controllare le risposte;
 - trovare, per un'equazione con un parametro, i valori del parametro che danno ciascun caso.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Ti servono le parole [[equation|equazione]], [[solution|soluzione]] e [[solution-set|insieme delle soluzioni]], con l'insieme vuoto $\{\ \}$ del Capitolo 5. Ti servono le [[equivalent-expressions|espressioni equivalenti]] del Capitolo 4 e le [[equivalent-equations|equazioni equivalenti]] del Capitolo 5, con le due mosse che conservano l'insieme delle soluzioni. Devi saper [[expand|sviluppare]] le parentesi e ridurre i [[like-terms|termini simili]], e risolvere un'[[linear-equation|equazione di primo grado]] con l'incognita in entrambi i membri.

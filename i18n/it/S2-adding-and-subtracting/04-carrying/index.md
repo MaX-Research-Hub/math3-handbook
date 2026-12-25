@@ -25,7 +25,7 @@ In questo capitolo impari a:
 - riportare un centinaio quando le decine sono dieci o più;
 - sommare numeri la cui somma supera cento, o arriva fino a mille.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Sai fare dieci per sommare, come in $8 + 5 = 8 + 2 + 3$ (@sec:make-ten-to-add). Sai riempire a mente la decina successiva (@sec:fill-the-ten). Sai che un mazzo è dieci bastoncini (@sec:bundles-of-ten). Conosci le centinaia, le decine e le unità di un numero (@sec:three-places). Sai che dieci unità fanno una decina e dieci decine fanno un centinaio, e che il cambio non cambia il numero (@prop:break-a-hundred).
 

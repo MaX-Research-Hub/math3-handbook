@@ -24,7 +24,7 @@ In questo capitolo impari a:
 - trovare la tabellina del 9 dalla tabellina del 10;
 - vedere che la tabellina del 7 ha un solo prodotto nuovo.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Conosci le tabelline del 2, del 5 e del 10 (@sec:table-of-two, @sec:table-of-ten, @sec:table-of-five). Sai che puoi cambiare l'ordine dei fattori, come $3 \times 7 = 7 \times 3$ (@sec:turn-the-array). Sai sommare i doppi come $14 + 14$ (@sec:zero-and-doubles).
 

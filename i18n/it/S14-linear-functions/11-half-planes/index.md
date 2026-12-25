@@ -28,6 +28,6 @@ Dopo questo capitolo saprai:
 - disegnare la regione di due o più disequazioni e determinarne i vertici;
 - scrivere disequazioni a partire da una situazione concreta e trovare la scelta migliore in un vertice della regione.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Da S11 sai che cos'è una [[inequality|disequazione]] con il suo [[solution-set|insieme delle soluzioni]], e sai risolvere una [[linear-inequality|disequazione di primo grado]], con la regola che moltiplicare o dividere per un numero negativo inverte la disequazione. Da S10 conosci il [[coordinate-plane|piano cartesiano]]. Dal Capitolo 3 ti servono la [[slope-intercept-form|forma esplicita]] e il grafico di un'[[linear-equation-in-two-variables|equazione lineare in due incognite]]. Dai Capitoli da 6 a 8 sai risolvere un [[system-of-equations|sistema di due equazioni]].

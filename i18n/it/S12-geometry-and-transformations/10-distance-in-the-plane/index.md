@@ -29,6 +29,6 @@ Dopo questo capitolo saprai:
 - usare le lunghezze per dimostrare che un triangolo ha un angolo retto, che è isoscele, o che quattro punti formano un parallelogramma;
 - trovare la diagonale di un parallelepipedo rettangolo, e la distanza dall'origine di un punto con tre coordinate.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Da S10 ti serve il [[coordinate-plane|piano cartesiano]] con i suoi quattro [[quadrant|quadranti]], e la distanza tra due punti su una stessa riga della griglia (@prop:quad-distance). Dal Capitolo 7 ti serve la [[square-root|radice quadrata]], e il @thm:sqr-one-root: due numeri positivi con lo stesso quadrato sono uguali. Dal Capitolo 9 ti servono il teorema di Pitagora (@thm:pyth-theorem) e il suo inverso (@thm:pyth-converse). Dal Capitolo 3 ti servono il [[midpoint|punto medio]] di un segmento e la disuguaglianza triangolare (@thm:ruc-triangle-inequality). Da S8 ti serve la [[mean|media]] di due numeri.

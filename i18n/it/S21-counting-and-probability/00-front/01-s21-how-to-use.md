@@ -49,7 +49,7 @@ In probabilità, un piccolo esempio può trarre in inganno. Un modo di contare p
 - Una calcolatrice. I numeri nel calcolo combinatorio crescono in fretta: $20!$ ha 19 cifre. Molte calcolatrici calcolano direttamente $n!$ e $\binom{n}{k}$. Il libro mostra anche come fare lo stesso calcolo a mano.
 - Due dadi, alcune monete e un mazzo di 52 carte da gioco, per gli esperimenti. Un mazzo ha 4 semi (cuori, quadri, fiori, picche) di 13 carte ciascuno (un asso, i numeri da 2 a 10, un fante, una donna e un re).
 
-## Prima di iniziare
+## Prima di cominciare
 
 Fai il test «Sei pronto?» nelle pagine seguenti. Ti dice quali parti dei libri precedenti rileggere.
 

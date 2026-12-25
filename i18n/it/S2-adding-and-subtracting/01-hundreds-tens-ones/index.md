@@ -24,7 +24,7 @@ In questo capitolo impari a:
 - usare lo zero quando un posto è vuoto;
 - scrivere un numero come centinaia più decine più unità, e mostrare lo stesso numero in altri modi.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Conosci le decine e le unità di un numero fino a 99 (@sec:tens-place-ones-place). Sai che dieci decine fanno un centinaio (@sec:ten-tens).
 

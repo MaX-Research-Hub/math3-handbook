@@ -29,6 +29,6 @@ Dopo questo capitolo saprai:
 - risolvere problemi con il metodo di riduzione all'unità, a passi oppure con una [[ratio-table|tabella dei rapporti]];
 - capire quando in una situazione il rapporto non è costante, e quindi il metodo di riduzione all'unità non funziona.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Ti servono i rapporti e il metodo delle caselle uguali del Capitolo 1. Ti serve dividere numeri interi e decimali, anche quando il risultato è un decimale (S6, Capitolo 6), e arrotondare un decimale (S6, Capitolo 3). Ti servono le unità di massa, lunghezza, capacità e tempo: 1000 g in 1 kg, 1000 mL in 1 L, 60 minuti in 1 ora (S4, Capitolo 10, e S6, Capitolo 8). Il Capitolo 2 presenta la tabella dei rapporti; questo capitolo la usa in alcuni punti, e puoi leggere le tabelle anche senza il Capitolo 2.

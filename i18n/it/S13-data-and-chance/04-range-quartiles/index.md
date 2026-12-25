@@ -28,6 +28,6 @@ Dopo questo capitolo saprai:
 - calcolare lo scarto medio assoluto di dati piccoli;
 - confrontare la dispersione di due gruppi con un indice adatto.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Ti serve la media da S8, e dal Capitolo 3 la [[data-median|mediana]], l'[[measure-of-centre|indice di posizione centrale]] e l'[[outlier|valore anomalo]]. Dal Capitolo 2 ti serve il [[dot-plot|diagramma a punti]].

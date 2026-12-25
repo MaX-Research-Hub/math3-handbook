@@ -28,6 +28,6 @@ Dopo questo capitolo saprai:
 - disegnare e leggere un istogramma;
 - scegliere una buona ampiezza per le classi e disegnare correttamente classi di ampiezza diversa.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Dal Capitolo 1 ti servono i [[numerical-data|dati quantitativi]], la [[frequency|frequenza]] di un valore e la [[frequency-table|tabella delle frequenze]]. Da S3 ti servono i diagrammi a barre, e da S6 l'approssimazione di una misura. Da S9 ti serve il [[rate|tasso]], per la parte finale del capitolo.

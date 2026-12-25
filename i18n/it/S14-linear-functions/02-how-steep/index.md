@@ -32,6 +32,6 @@ Dopo questo capitolo saprai:
 - confrontare la ripidità delle rette dalle loro pendenze;
 - disegnare una retta a partire da un suo punto e dalla sua pendenza, e leggere la pendenza come un tasso con unità di misura.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Ti servono i [[ratio|rapporti]] e i [[equivalent-ratios|rapporti equivalenti]] di S9, Capitoli 1 e 2, e i [[unit-rate|tassi unitari]] di S9, Capitolo 3. Ti servono le [[proportional-relationship|relazioni di proporzionalità]] $y = kx$ di S9, Capitolo 9. Ti serve il [[coordinate-plane|piano cartesiano]] di S10, Capitolo 11, e le operazioni con i numeri negativi di S10. Da S12, Capitolo 1, ti servono gli angoli uguali tra rette parallele, e da S12, Capitolo 6, ti servono i triangoli simili. Dal Capitolo 1 di questo libro ti servono le [[linear-function|funzioni lineari]] $y = mx + b$ e i loro passi uguali.

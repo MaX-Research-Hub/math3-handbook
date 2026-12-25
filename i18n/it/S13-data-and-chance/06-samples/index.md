@@ -28,6 +28,6 @@ Dopo questo capitolo saprai:
 - scegliere un campione casuale con i nomi in una scatola o con una tabella di cifre casuali;
 - spiegare perché campioni diversi danno risposte diverse e perché i campioni più grandi variano meno.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Dal Capitolo 1 ti serve l' [[survey|indagine]], del Capitolo 3 l'[[measure-of-centre|indice di posizione centrale]] e la [[data-median|mediana]], e dal Capitolo 2 il [[dot-plot|diagramma a punti]]. Ti servono anche le frazioni e le percentuali di un gruppo, come in S8.

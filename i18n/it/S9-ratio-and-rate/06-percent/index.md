@@ -29,6 +29,6 @@ Dopo questo capitolo saprai:
 - trovare l'intero quando conosci una parte e la sua percentuale;
 - scrivere una quantità come percentuale di un'altra.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Ti servono il Capitolo 1 ([[part-to-whole-ratio|rapporti tra parte e intero]]) e il Capitolo 5 (la [[double-number-line|doppia retta dei numeri]]). Devi saper scrivere una frazione con denominatore 100 e trasformare una frazione con denominatore 10, 100 o 1000 in un decimale (S5 e S6). Ti serve anche moltiplicare e dividere per 10 e per 100.

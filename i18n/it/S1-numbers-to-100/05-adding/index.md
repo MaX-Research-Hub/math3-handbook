@@ -24,7 +24,7 @@ In questo capitolo impari a:
 - aggiungere zero, e conoscere i doppi fino a $5 + 5$;
 - inventare una storia per una frase numerica, e scrivere la frase numerica di una storia.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Conosci gli schemi parti-tutto e le coppie del dieci (Capitolo 4). Conosci il segno di uguale (Capitolo 3).
 

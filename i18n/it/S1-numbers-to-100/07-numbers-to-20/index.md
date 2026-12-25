@@ -24,7 +24,7 @@ In questo capitolo impari a:
 - sommare due numeri con somma fino a 20 facendo dieci;
 - sottrarre da un numero fino a 20 scomponendo il dieci.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Conosci le coppie del dieci (Capitolo 4). Sai sommare e sottrarre fino a 10 (Capitoli 5 e 6).
 

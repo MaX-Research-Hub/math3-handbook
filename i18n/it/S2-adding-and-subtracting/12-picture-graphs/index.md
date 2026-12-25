@@ -24,7 +24,7 @@ In questo capitolo impari a:
 - trovare quanti sono in tutto e quanti in più, da un grafico;
 - fare un grafico a immagini tutto tuo.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Sai fare i tratti di conteggio a gruppi di cinque (@sec:see-at-once). Sai abbinare due file uno a uno per vedere quale ne ha di più (@sec:match-one-to-one). Sai contare di due in due (@sec:skip-count). Sai trovare una differenza contando in avanti (@sec:count-up-to-subtract).
 

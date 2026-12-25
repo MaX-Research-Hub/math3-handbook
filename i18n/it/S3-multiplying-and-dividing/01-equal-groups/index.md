@@ -24,7 +24,7 @@ In questo capitolo impari a:
 - sapere che cosa succede con 1 gruppo e con gruppi di 0;
 - trovare gruppi uguali nel mondo che ti circonda.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Sai contare di due in due, di cinque in cinque e di dieci in dieci (@sec:skip-count). Sai sommare più volte lo stesso numero, per esempio $5 + 5 + 5$ (@sec:zero-and-doubles). Sai sommare due numeri a mente (@sec:fill-the-ten).
 

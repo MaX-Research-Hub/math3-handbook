@@ -26,7 +26,7 @@ In questo capitolo impari a:
 - moltiplicare numeri misti;
 - dire prima di moltiplicare se il risultato è più grande o più piccolo del numero di partenza.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Sai trovare una frazione di un numero, e sai che $3 \times \frac{2}{5}$ è uguale a $\frac{2}{5}$ di 3 (Capitolo 8). Sai trovare frazioni equivalenti e scrivere una frazione nella sua forma più semplice (Capitolo 3). Sai trasformare un numero misto in una frazione e viceversa (Capitolo 7). Sai che l'area di un rettangolo è la sua lunghezza per la sua larghezza (S4).
 

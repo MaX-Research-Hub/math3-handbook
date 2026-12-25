@@ -30,7 +30,7 @@ In questo capitolo impari a:
 - disegnare una barra per una storia in cui una quantità cambia, come «spende $\frac{1}{3}$ dei soldi, e poi $\frac{1}{4}$ del resto»;
 - usare parti uguali per storie più difficili, in cui due frazioni descrivono la stessa quantità.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Sai trovare una frazione di un numero e sai trovare l'intero quando conosci una parte (Capitolo 8). Sai sommare e sottrarre frazioni (Capitoli 5 e 6), moltiplicarle (Capitolo 9) e dividerle (Capitolo 10). Hai visto uno schema a barre nel Capitolo 5 e nel Capitolo 8.
 

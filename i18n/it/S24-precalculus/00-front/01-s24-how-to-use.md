@@ -50,7 +50,7 @@ I Capitoli 8-10 sono diversi. Chiedono che cosa succede quando un passo diventa 
 - Una calcolatrice con le funzioni $e^x$, $\ln$, $\sin$, $\cos$ e $\tan$. Impostala in radianti.
 - Se puoi, un programma per grafici o un foglio di calcolo. Molte tabelle dei Capitoli 8-11 a mano richiedono molto tempo, con un foglio di calcolo pochi secondi. Disegna ogni grafico prima a mano, poi controllalo sullo schermo.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Fai il test «Sei pronto?» nelle pagine seguenti. Ti dice quali parti dei libri precedenti rileggere.
 

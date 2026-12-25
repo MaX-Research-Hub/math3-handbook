@@ -28,6 +28,6 @@ Dopo questo capitolo saprai:
 - distinguere una proporzionalità diretta da una relazione che non lo è, a parole e in tabelle, grafici ed equazioni;
 - passare dalle parole alle tabelle, ai grafici e alle equazioni per risolvere un problema.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Ti servono i [[equivalent-ratios|rapporti equivalenti]] e il [[value-of-ratio|valore di un rapporto]] (@def:eqr-value), le [[ratio-table|tabelle dei rapporti]], i [[unit-rate|valori unitari]] (@def:urt-unit-rate) e le [[double-number-line|doppie rette dei numeri]] (@sec:two-scales). Ti serve anche saper rappresentare un punto $(x, y)$ su una griglia, come per i grafici della velocità nel Capitolo 4.

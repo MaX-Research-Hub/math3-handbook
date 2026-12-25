@@ -32,6 +32,6 @@ Dopo questo capitolo saprai:
 - costruire il punto medio e l'asse di un segmento, e la bisettrice di un angolo;
 - costruire una perpendicolare a una retta, una parallela per un punto, e angoli di $90^\circ$, $60^\circ$, $45^\circ$ e $30^\circ$.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Ti servono la [[circle|circonferenza]] con il suo [[centre-of-circle|centro]] e il suo [[radius|raggio]] da S7, Capitolo 8: ogni punto di una circonferenza dista un raggio dal centro. Ti servono i [[line-segment|segmenti]], le [[ray|semirette]] e il [[vertex-of-angle|vertice di un angolo]] da S7, Capitolo 1, e devi saper misurare gli angoli con un [[protractor|goniometro]] da S7, Capitolo 2. Ti servono anche le parole [[perpendicular|perpendicolare]], [[parallel|parallela]], [[equilateral-triangle|triangolo equilatero]] e [[isosceles-triangle|triangolo isoscele]]. Dal Capitolo 1 di questo libro ti servono i nomi degli angoli formati da una retta che interseca due rette, e dal Capitolo 2 il fatto che gli angoli di un triangolo hanno per somma $180^\circ$.

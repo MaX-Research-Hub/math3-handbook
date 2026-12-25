@@ -24,7 +24,7 @@ In questo capitolo impari a:
 - confrontare due numeri guardando prima le decine;
 - aggiungere decine a un numero.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Sai che i numeri da 11 a 19 sono una decina e qualche unità (Capitolo 7). Sai confrontare numeri con $<$ e $>$ (Capitolo 3).
 

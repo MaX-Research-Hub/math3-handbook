@@ -26,7 +26,7 @@ In questo capitolo impari a:
 - dividere per una frazione moltiplicando per il suo reciproco, e spiegare perché funziona;
 - dividere una frazione in parti uguali, per esempio $\frac{3}{4} \div 3 = \frac{1}{4}$.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Conosci due significati della divisione per i numeri naturali: dividere in parti ($12 \div 3$ è la grandezza di ognuna delle 3 parti uguali) e fare gruppi ($12 \div 3$ è il numero di gruppi da 3 in 12) (S3, Capitolo 6). Sai mettere le frazioni sulla linea dei numeri (Capitolo 2), scrivere una frazione con un altro denominatore (Capitolo 3) e moltiplicare le frazioni (Capitolo 9).
 

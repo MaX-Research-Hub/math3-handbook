@@ -53,7 +53,7 @@ I calcoli della statistica sono lunghi ma facili. Svolgi a mano gli esempi picco
 
 Sulle calcolatrici ci sono spesso due tasti per la deviazione standard, uno accanto all'altro, uno con il divisore $n$ e uno con $n - 1$. Il Capitolo 3 spiega la differenza. Prima di quel capitolo, prova la tua calcolatrice sulla lista 1, 2, 3: un tasto dà circa 0.816 e l'altro dà 1.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Fai il test «Sei pronto?» nelle pagine seguenti. Ti dice quali parti dei libri precedenti rileggere.
 

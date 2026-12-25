@@ -28,6 +28,6 @@ Dopo questo capitolo saprai:
 - scrivere ogni frequenza come frazione e come percentuale del totale;
 - pianificare un'indagine con opzioni di risposta chiare e confrontare gruppi di dimensioni diverse con le percentuali.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Da S2 e da S3 ti servono il conteggio a trattini e i diagrammi a barre, e da S8 i grafici a torta. Da S9 ti servono il [[part-to-whole-ratio|rapporto tra parte e intero]] e la [[percent|percentuale]]. Da S5 ti serve ridurre una frazione ai minimi termini.

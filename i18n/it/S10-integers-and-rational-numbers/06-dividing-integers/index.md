@@ -30,6 +30,6 @@ Dopo questo capitolo saprai:
 - spiegare perché $a \div 0$ non ha valore, per ogni numero $a$;
 - trovare la media di un elenco di temperature o variazioni con numeri negativi, e trovare un valore mancante a partire da una media.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Ti servono le regole per moltiplicare con i segni del Capitolo 5, l'[[opposite-number|opposto]] di un numero del Capitolo 2 e le regole per sommare del Capitolo 3. Ti servono anche la divisione tra numeri naturali e tra numeri decimali, e la media di un elenco di numeri, dei libri precedenti.

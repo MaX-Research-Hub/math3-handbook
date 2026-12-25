@@ -24,7 +24,7 @@ In questo capitolo impari a:
 - disegnare un grafico a barre a partire da una tabella a tratti;
 - leggere con le tabelline una scala di cinque in cinque o di dieci in dieci.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Sai fare una tabella a tratti e leggere un grafico a immagini (@sec:picture-graph, @sec:read-a-graph). Sai leggere un grafico a immagini in cui un'immagine vale 2 (@sec:one-picture-for-two). Conosci le tabelline del 5 e del 10 (@sec:table-of-five, @sec:table-of-ten).
 

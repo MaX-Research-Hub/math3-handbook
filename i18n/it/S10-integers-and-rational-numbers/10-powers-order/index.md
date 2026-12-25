@@ -30,6 +30,6 @@ Dopo questo capitolo saprai:
 - usare l'ordine delle operazioni, con parentesi, potenze e le quattro operazioni;
 - distinguere $-3^{2}$ da $(-3)^{2}$, e inserire correttamente calcoli lunghi in una calcolatrice.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Ti servono le regole dei segni per la moltiplicazione del Capitolo 5, e in particolare il fatto che un prodotto con un numero dispari di fattori negativi è negativo. Ti servono le [[factorization-into-primes|scomposizioni in fattori primi]] del Capitolo 7, e i [[rational-number-on-line|numeri razionali]] del Capitolo 9. Dai libri precedenti ti servono le quattro operazioni su numeri naturali, frazioni e numeri decimali, e l'uso delle parentesi.

@@ -28,6 +28,6 @@ Dopo questo capitolo saprai:
 - verificare una soluzione sostituendola nell'equazione iniziale;
 - trovare la soluzione di un'equazione da una tabella dei valori o da due rette.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Ti servono le [[equation|equazioni]], le loro [[solution|soluzioni]] e le [[equivalent-equations|equazioni equivalenti]] del Capitolo 5. Ti servono le [[inverse-operation|operazioni inverse]] del Capitolo 6. Dal Capitolo 3 ti servono i [[like-terms|termini simili]] e le [[linear-expression|espressioni di primo grado]] come $3x + 4$.

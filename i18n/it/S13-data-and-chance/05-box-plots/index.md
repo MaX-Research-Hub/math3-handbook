@@ -27,6 +27,6 @@ Dopo questo capitolo saprai:
 - usare la regola 1.5 × scarto interquartile per trovare i valori anomali e disegnarli in un diagramma a scatola;
 - confrontare due gruppi con diagrammi a scatola sulla stessa scala, con frasi complete sul centro, la dispersione e la sovrapposizione.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Dal Capitolo 4 ti servono i [[quartile|quartili]], il [[data-range|campo di variazione]] e lo [[interquartile-range|scarto interquartile]], e dal Capitolo 3 la [[data-median|mediana]] e il [[outlier|valore anomalo]]. Dal Capitolo 2 ti serve il [[dot-plot|diagramma a punti]].

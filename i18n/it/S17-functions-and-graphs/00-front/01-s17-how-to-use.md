@@ -49,7 +49,7 @@ Quando risolvi un esercizio, scrivi anche le tue motivi. Una risposta con le sue
 - Carta, una matita e carta quadrettata. Traccia a mano ogni grafico prima di guardare i grafici nel libro.
 - Una calcolatrice, oppure un programma che disegna grafici. Usala per controllare un tracciato dopo averlo fatto. Uno schermo mostra solo una finestra di un grafico e può nascondere un buco o una parte lontana: per questo il libro ti insegna anche a trovare queste parti con l'algebra.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Fai il test «Sei pronto?» nelle pagine seguenti. Ti dice quali parti dei libri precedenti rileggere.
 

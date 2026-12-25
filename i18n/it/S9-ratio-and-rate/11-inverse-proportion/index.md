@@ -29,6 +29,6 @@ Dopo questo capitolo saprai:
 - decidere con una tabella se due quantità sono direttamente proporzionali, inversamente proporzionali o né l'uno né l'altro;
 - risolvere problemi su operai, velocità e tempo, cibo e piastrelle, e dire su quale ipotesi si basano.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Ti servono le [[ratio-table|tabelle dei rapporti]] del Capitolo 2, la [[speed|velocità]] come distanza divisa per tempo del Capitolo 4, e la [[proportional-relationship|proporzionalità diretta]] e i loro grafici del Capitolo 9. Dai libri precedenti ti servono l'area di un rettangolo come lunghezza per larghezza (S7, Capitolo 6), e i punti su una griglia (S8, Capitolo 5).

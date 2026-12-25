@@ -28,6 +28,6 @@ Dopo questo capitolo saprai:
 - trovare il valore prima di una variazione, quando conosci il valore dopo;
 - combinare due variazioni percentuali di seguito, e spiegare perché +10% e −10% non si annullano.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Ti serve il Capitolo 6: una percentuale di una quantità (@prop:pct-of), l'intero da una parte (@prop:pct-whole) e la [[percent-bar|barra delle percentuali]]. Ti serve anche saper moltiplicare e dividere per un decimale come 1.25 oppure 0.8 (S6).

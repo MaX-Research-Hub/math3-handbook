@@ -28,6 +28,6 @@ Dopo questo capitolo saprai:
 - confrontare una risposta con la storia e decidere se la storia ha una risposta;
 - spiegare a un amico i quattro passi di un problema.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Devi saper risolvere le [[linear-equation|equazioni di primo grado]], anche con l'[[unknown|incognita]] su entrambi i membri (Capitolo 7) e con frazioni e decimali (Capitolo 8). Ti servono anche gli [[bar-model|schemi a barre]] (Capitolo 2), i [[consecutive-integers|numeri interi consecutivi]] (Capitolo 2) e il significato di una [[solution|soluzione]] di un'[[equation|equazione]] (Capitolo 5). Dai volumi precedenti ti servono le percentuali e la somma degli angoli di un triangolo.

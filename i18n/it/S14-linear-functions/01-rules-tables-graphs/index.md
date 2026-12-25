@@ -32,6 +32,6 @@ Dopo questo capitolo saprai:
 - leggere il valore in uscita per un dato valore in ingresso da un grafico, e il valore in ingresso per un dato valore in uscita;
 - dire dalla formula $y = mx + b$ se il grafico sale o scende da sinistra a destra.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Ti servono [[variable|lettere per i numeri]] e [[table-of-values|tabella dei valori]] da S11, Capitolo 1, e [[linear-expression|espressioni lineari]] come $3x + 1$ da S11, Capitolo 3. Devi saper risolvere equazioni di primo grado come in S11, Capitoli 6 e 7. Ti serve il [[coordinate-plane|piano cartesiano]] con i suoi quattro quadranti da S10, Capitolo 11. Da S9 ti servono [[rate|tassi]] e [[proportional-relationship|relazioni proporzionali]] $y = kx$, con i loro grafici per l'origine.

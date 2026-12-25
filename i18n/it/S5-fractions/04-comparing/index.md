@@ -27,7 +27,7 @@ In questo capitolo impari a:
 - mettere in ordine diverse frazioni e metterle sulla linea dei numeri;
 - usare i segni $<$ e $>$ tra le frazioni.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Sai che cos'è una frazione e che cosa significano il suo numeratore e il suo denominatore (Capitolo 1). Sai che più parti uguali ci sono, più le parti sono piccole. Sai mettere le frazioni sulla linea dei numeri (Capitolo 2). Conosci i segni $<$ e $>$ (S1, Capitolo 3) e sai trovare un multiplo comune di due numeri (S4, Capitolo 8).
 

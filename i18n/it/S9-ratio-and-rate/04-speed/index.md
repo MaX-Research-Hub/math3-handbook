@@ -29,6 +29,6 @@ Dopo questo capitolo saprai:
 - trovare la velocità media di un tragitto con tratti a velocità diverse e dire perché in generale non è la media delle velocità;
 - disegnare e leggere un grafico spazio-tempo, ricavarne una velocità e trovare dove due viaggiatori si incontrano.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Ti servono i [[ratio|rapporti]] e l'idea di un gruppo che si ripete (Capitolo 1), e i valori unitari, come un prezzo al chilogrammo (Capitolo 3). Ti serve saper moltiplicare e dividere i decimali (S6, Capitoli 5 e 6). Ti serve scrivere i minuti come parti di un'ora, per esempio 45 minuti come $\tfrac{3}{4}$ di ora (S2, Capitolo 11, e S6, Capitolo 1). Ti serve anche segnare punti su due assi e disegnare la retta che li unisce (S8, Capitoli 5 e 6).

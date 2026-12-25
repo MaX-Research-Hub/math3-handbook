@@ -24,7 +24,7 @@ In questo capitolo impari a:
 - scrivere i segni $>$, $<$ e $=$ tra due numeri;
 - usare le parole primo, secondo, terzo per un posto in una fila.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Sai contare fino a dieci oggetti (Capitolo 1). Conosci la linea dei numeri da 0 a 10 (Capitolo 2).
 

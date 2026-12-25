@@ -27,6 +27,6 @@ Dopo questo capitolo saprai:
 - trovare il prezzo equo di un gioco, e assegnare punti che rendano equo un gioco non equo;
 - spiegare perché una moneta non ha memoria, e perché le serie di risultati uguali sono frequenti nei lanci veri.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Dal Capitolo 3 ti serve la media di una lista di numeri. Dal Capitolo 7 ti servono la [[probability-of-event|probabilità di un evento]] e l'[[complementary-event|evento contrario]]. Dal Capitolo 8 ti servono la [[relative-frequency|frequenza relativa]] e il modo in cui si stabilizza con molte prove. Dal Capitolo 9 ti servono la [[table-of-outcomes|tabella degli esiti]], il [[tree-diagram|diagramma ad albero]] e la regola del prodotto.

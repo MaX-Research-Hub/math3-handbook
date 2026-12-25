@@ -68,6 +68,6 @@ Non avere fretta. Una sezione al giorno basta. Se una parte è difficile, tornac
 
 In questo libro, un numero con cinque o più cifre ha un piccolo spazio tra i gruppi di tre cifre, contati da destra: $25\,000$ e $3\,040\,500$. Lo spazio ti aiuta a vedere i gruppi. Un numero con quattro cifre non ha spazio: 4752. In alcuni paesi, tra i gruppi si mette invece una virgola o un punto. Il Capitolo 2 ti dice di più.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Prova il test «Sei pronto?» nelle pagine seguenti (@sec:s4-are-you-ready). Ci vogliono circa 20 minuti. Se rispondi bene a quasi tutte, inizia dal Capitolo 1. Se no, le risposte ti dicono quale capitolo di un libro precedente rileggere.

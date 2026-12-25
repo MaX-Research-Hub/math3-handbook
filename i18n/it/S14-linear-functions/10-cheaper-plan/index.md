@@ -29,6 +29,6 @@ Dopo questo capitolo saprai:
 - costruire un modello con due tassi e usarlo per risolvere problemi;
 - spiegare quando un modello non è adatto a una situazione.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Dal Capitolo 1 ti servono la [[linear-function|funzione lineare]] e il suo valore iniziale. Dal Capitolo 3 ti serve la [[slope-intercept-form|forma esplicita]] $y = mx + b$, con la pendenza come [[rate|tasso]] e l'[[y-intercept|intercetta verticale]]. Dai Capitoli da 6 a 8 ti serve saper risolvere un [[system-of-equations|sistema di due equazioni]] con un grafico, con il [[substitution-method|metodo di sostituzione]] o con il [[elimination-method|metodo di riduzione]]. Da S11 ti servono il [[model|modello]] di un problema a parole e saper risolvere una [[linear-inequality|disequazione di primo grado]].

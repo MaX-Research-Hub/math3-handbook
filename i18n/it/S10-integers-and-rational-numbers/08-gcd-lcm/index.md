@@ -30,6 +30,6 @@ Dopo questo capitolo saprai:
 - trovare il massimo comune divisore e il minimo comune multiplo dalle scomposizioni in fattori primi, e usare $\gcd(a, b) \times \operatorname{lcm}(a, b) = a \times b$;
 - trovare il massimo comune divisore di due numeri con l'algoritmo di Euclide.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Ti servono le [[factorization-into-primes|scomposizioni in fattori primi]] del Capitolo 7. Ti servono anche i divisori, i multipli, la divisione con resto e le frazioni equivalenti dei libri precedenti. In questo capitolo, «numero» significa un numero naturale maggiore di 0, a meno che il testo non dica altro.

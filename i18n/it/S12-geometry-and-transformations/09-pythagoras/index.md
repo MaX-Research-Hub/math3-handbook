@@ -29,6 +29,6 @@ Dopo questo capitolo saprai:
 - stabilire dai tre lati se un triangolo ha un angolo retto, un angolo ottuso o solo angoli acuti;
 - costruire terne pitagoriche, e disegnare $\sqrt{n}$ come lunghezza per ogni numero intero $n$.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Ti servono i [[right-triangle|triangoli rettangoli]] e l'[[area|area]] di un rettangolo e di un triangolo da S7. Un triangolo rettangolo con cateti $a$ e $b$ è la metà di un rettangolo di $a$ per $b$, quindi la sua area è $\frac{1}{2}ab$. Ti servono i [[square-number|quadrati perfetti]] e la [[square-root|radice quadrata]] dal Capitolo 7 (@sec:sqr-roots). Per il @thm:sqr-one-root, due lunghezze con lo stesso quadrato sono uguali. Il Capitolo 8 ha mostrato che alcune radici, come $\sqrt{2}$, non sono frazioni (@thm:irr-root-two). Dal Capitolo 2 ti serve la [[angle-sum-of-triangle|somma degli angoli di un triangolo]], $180^\circ$ (@thm:asum-triangle-sum). Dal Capitolo 5 ti serve il criterio LLL (@thm:cng-sss): due triangoli con gli stessi tre lati sono congruenti.

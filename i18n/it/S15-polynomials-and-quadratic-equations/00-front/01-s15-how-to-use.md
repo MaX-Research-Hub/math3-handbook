@@ -47,7 +47,7 @@ Quando risolvi un esercizio, scrivi anche le tue ragioni. Una risposta con le ra
 - Fogli, una matita e carta quadrettata. Disegna le parabole a mano, punto per punto, prima di guardare le figure nel libro.
 - Una calcolatrice con il tasto della radice quadrata. Usala per controllare le tue risposte, non per trovarle. La maggior parte delle risposte in questo libro è esatta, come $3 + \sqrt{5}$, e una calcolatrice dà solo un'approssimazione decimale, come $5.236$.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Fai il test «Sei pronto?» nelle pagine seguenti. Ti indica quali parti dei libri precedenti rileggere.
 

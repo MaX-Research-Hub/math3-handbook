@@ -24,7 +24,7 @@ In questo capitolo impari a:
 - sottrarre da un numero con uno zero, come 403 o 500;
 - scegliere tra la colonna, la linea dei numeri vuota e il calcolo a mente.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Sai riportare una decina e un centinaio (@sec:ten-ones-make-a-ten, @sec:carry-a-hundred). Sai scomporre una decina e un centinaio (@sec:not-enough-ones, @sec:take-from-hundreds). Sai usare una linea dei numeri vuota e una decina vicina (@sec:open-number-line, @sec:nearby-ten). Sai che lo zero tiene il posto (@sec:zero-keeps-a-place).
 

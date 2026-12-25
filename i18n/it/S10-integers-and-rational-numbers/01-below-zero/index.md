@@ -28,6 +28,6 @@ Dopo questo capitolo saprai:
 - confrontare due numeri con $<$ e $>$, e mettere in ordine un elenco di numeri;
 - descrivere un cambiamento verso l'alto o verso il basso con un numero e un segno, e contare un cambiamento che passa per 0.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Ti servono la retta dei numeri per numeri naturali, frazioni e numeri decimali (S5, Capitolo 2), e i segni $<$ e $>$ per numeri maggiori o uguali a 0 (S6, Capitolo 3). Devi anche saper leggere una scala, come su un righello o un misurino. Se non sei sicuro, fai la verifica «Sei pronto?» all'inizio di questo libro.

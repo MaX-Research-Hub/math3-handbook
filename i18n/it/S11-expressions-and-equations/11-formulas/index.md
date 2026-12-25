@@ -28,6 +28,6 @@ Dopo questo capitolo saprai:
 - provare una nuova formula con numeri che conosci;
 - costruire una tabella dei valori e un grafico da una formula, e leggerli al contrario.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Devi saper trovare il valore di un'espressione con la [[substitution|sostituzione]], come nel Capitolo 1. Devi sapere che cos'è un'[[equation|equazione]] e le sue soluzioni, e quali mosse danno [[equivalent-equations|equazioni equivalenti]], dal Capitolo 5. Devi saper annullare un passo con la sua [[inverse-operation|operazione inversa]], come nel Capitolo 6, e leggere una [[table-of-values|tabella dei valori]].

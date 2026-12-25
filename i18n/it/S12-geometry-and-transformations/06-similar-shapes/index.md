@@ -32,6 +32,6 @@ Dopo questo capitolo saprai:
 - dimostrare il criterio AA per i triangoli simili, e usarlo per trovare altezze dalle ombre e larghezze dei fiumi;
 - spiegare perché le aree cambiano con $k^2$ e i volumi con $k^3$, e dimostrare che ogni circonferenza ha lo stesso $\pi$.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Dal Capitolo 4 ti servono le [[rigid-motion|isometrie]] e il fatto che conservano lunghezze e angoli (@prop:mov-basic). Dal Capitolo 5 ti servono le [[congruent-figures|figure congruenti]], il [[asa-test|criterio ALA]] (@thm:cng-asa) e i fatti sui lati di un [[parallelogram|parallelogramma]] (@thm:cng-parallelogram). Dal Capitolo 1 ti servono gli [[corresponding-angles|angoli corrispondenti]] e gli [[vertically-opposite-angles|angoli opposti al vertice]], e dal Capitolo 2 la [[angle-sum-of-triangle|somma degli angoli di un triangolo]]. Da S9, Capitolo 10, ti servono il [[scale-factor|fattore di scala]] (@def:scl-factor) e i [[ratio|rapporti]]. Da S7 ti serve l'[[area|area]] di un triangolo, metà del prodotto della base per l'[[height-of-shape|altezza]] (@prop:cutm-triangle), e la lunghezza della [[circumference|circonferenza]].

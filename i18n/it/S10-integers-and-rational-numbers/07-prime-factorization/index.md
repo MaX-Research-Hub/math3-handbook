@@ -28,6 +28,6 @@ Dopo questo capitolo saprai:
 - spiegare perché la scomposizione in fattori primi di un numero è la stessa per ogni albero dei fattori, e dare un esempio di mondo di numeri in cui questo non vale;
 - trovare tutti i divisori di un numero, contarli e decidere se un numero è un quadrato, partendo dalla sua scomposizione in fattori primi.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Ti servono la moltiplicazione e la divisione tra numeri naturali, e le parole fattore, divisore, multiplo, numero primo e numero composto, dei libri precedenti. In questo capitolo, «numero» significa un numero naturale, salvo indicazioni diverse nel testo.

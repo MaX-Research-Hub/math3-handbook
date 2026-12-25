@@ -26,7 +26,7 @@ In questo capitolo imparerai a:
 - leggere le frazioni su un righello, una caraffa graduata e un orologio;
 - collocare una frazione sulla linea dei numeri, e dire all'incirca dove si trova un punto.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Conosci la linea dei numeri da S1, Capitolo 2: i numeri sono in ordine, con passi uguali tra loro. Sai che cos'è una frazione e che cosa ti dicono il numeratore e il denominatore (Capitolo 1). Sai leggere un righello in centimetri (S2, Capitolo 9).
 

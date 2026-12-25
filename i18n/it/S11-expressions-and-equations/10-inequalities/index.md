@@ -28,6 +28,6 @@ Dopo questo capitolo saprai:
 - risolvere una doppia disequazione e disegnare il suo insieme delle soluzioni come un segmento;
 - scrivere una disequazione per un problema con un limite, e dare la risposta in numeri interi quando il problema lo richiede.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Ti servono la retta dei numeri con i numeri negativi e le frazioni, e il metodo delle [[equivalent-equations|equazioni equivalenti]]: trasformi un'[[equation|equazione]] in una più semplice con lo stesso [[solution-set|insieme delle soluzioni]]. Usi anche [[linear-expression|espressioni di primo grado]] e i quattro passi di un [[model|modello]].

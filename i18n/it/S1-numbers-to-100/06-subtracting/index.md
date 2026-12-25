@@ -23,7 +23,7 @@ In questo capitolo impari a:
 - scoprire quanti in più ha un gruppo rispetto a un altro;
 - usare una famiglia di operazioni per ricavare una sottrazione da un'addizione.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Conosci gli schemi parti-tutto (Capitolo 4). Sai fare addizioni e contare in avanti (Capitolo 5).
 

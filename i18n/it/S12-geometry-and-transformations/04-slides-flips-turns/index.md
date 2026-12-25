@@ -28,6 +28,6 @@ Dopo questo capitolo saprai:
 - spiegare perché un'isometria porta una retta in una retta e rette parallele in rette parallele;
 - distinguere una simmetria da una rotazione in base al verso di rotazione, e sostituire due simmetrie con una traslazione o una rotazione.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Ti servono gli [[line-of-symmetry|assi di simmetria]] e la [[turn-symmetry|simmetria di rotazione]] di S7, Capitolo 4, dove una piega porta un punto $A$ nella sua immagine $A'$. Ti servono i [[degree|gradi]] di un [[full-turn|giro completo]], il senso [[anticlockwise|antiorario]] e le rette [[perpendicular|perpendicolari]] di S7, Capitolo 1. Da S10, Capitolo 11 ti servono il [[coordinate-plane|piano cartesiano]], le [[coordinates|coordinate]] di un punto e le immagini simmetriche di un punto rispetto agli assi. Dal Capitolo 3 ti serve l'[[perpendicular-bisector|asse]] di un segmento: la retta passante per il suo [[midpoint|punto medio]] e perpendicolare a esso.

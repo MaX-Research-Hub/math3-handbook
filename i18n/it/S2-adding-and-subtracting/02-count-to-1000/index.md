@@ -25,7 +25,7 @@ In questo capitolo impari a:
 - trovare un numero su una linea dei numeri da 0 a 1000;
 - confrontare numeri di tre cifre e metterli in ordine.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Sai contare fino a 100 con la tabella del cento (@sec:hundred-chart). Sai trovare dieci in più e dieci in meno sulla tabella (@sec:add-ten-chart). Sai quanto vale ogni cifra di un numero di tre cifre (@sec:three-places).
 

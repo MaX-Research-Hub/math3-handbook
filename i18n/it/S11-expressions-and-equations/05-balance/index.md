@@ -28,6 +28,6 @@ Dopo questo capitolo saprai:
 - spiegare perché aggiungere lo stesso numero a entrambi i membri, o moltiplicare entrambi i membri per lo stesso numero diverso da 0, conserva le soluzioni;
 - trovare l'errore in una risoluzione che cambia solo un membro o divide per 0.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Ti servono le [[expression|espressioni]] e i loro valori: [[substitution|sostituire]] un numero a una lettera e calcolare il [[value-of-expression|valore dell'espressione]]. Dal Capitolo 3 ti servono i [[like-terms|termini simili]], per scrivere $x + x$ come $2x$. Dal Capitolo 4 ti serve l'idea di [[equivalent-expressions|espressioni equivalenti]]: due espressioni con lo stesso valore per ogni numero.

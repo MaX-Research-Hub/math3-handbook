@@ -26,7 +26,7 @@ In questo capitolo impari a:
 - sommare numeri misti, anche quando le frazioni formano un nuovo intero;
 - sottrarre numeri misti, anche quando devi scomporre un intero in parti.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Sai mettere le frazioni sulla linea dei numeri (Capitolo 2). Sai sommare e sottrarre frazioni con lo stesso denominatore (Capitolo 5) e con denominatori diversi (Capitolo 6). Sai fare una divisione con il resto, per esempio $14 \div 4 = 3$ resto 2 (S3, Capitolo 7).
 

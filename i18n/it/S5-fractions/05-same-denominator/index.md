@@ -26,7 +26,7 @@ In questo capitolo impari a:
 - sommare frazioni la cui somma è più di 1 e sottrarre una frazione da 1;
 - risolvere problemi con le frazioni e disegnare uno schema a barre per risolverli.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Sai che cos'è una frazione e che cosa significano il suo numeratore e il suo denominatore (Capitolo 1). Sai che $\frac{8}{8}$ è un intero. Sai collocare le frazioni sulla linea dei numeri, anche frazioni maggiori di 1 come $\frac{4}{3}$ (Capitolo 2). Sai confrontare le frazioni (Capitolo 4). Sai sommare e sottrarre numeri naturali (S2).
 

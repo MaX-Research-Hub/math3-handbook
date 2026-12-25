@@ -24,7 +24,7 @@ In questo capitolo impari a:
 - misurare l'area in centimetri quadrati e metri quadrati;
 - trovare l'area di una figura fatta di rettangoli.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Conosci i quadrati e i rettangoli (@sec:four-sides). Sai trovare il numero di quadratini in un rettangolo di quadratini (@sec:squared-paper). Sai misurare una lunghezza in centimetri con un righello (@sec:use-a-ruler). Sai scomporre un numero in decine e unità per moltiplicare (@sec:split-tens-and-ones).
 

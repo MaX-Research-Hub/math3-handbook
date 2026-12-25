@@ -24,7 +24,7 @@ In questo capitolo impari a:
 - trovare il resto quando paghi più del prezzo;
 - sommare i prezzi, e vedere se i soldi bastano.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Sai contare di due, di cinque e di dieci (@sec:skip-count). Sai sommare a mente con la decina vicina (@sec:nearby-ten), e sottrarre contando in avanti (@sec:count-up-to-subtract). Sai disegnare uno schema a barre (@sec:draw-a-bar).
 

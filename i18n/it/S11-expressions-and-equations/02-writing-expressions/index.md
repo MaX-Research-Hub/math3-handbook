@@ -28,6 +28,6 @@ Dopo questo capitolo saprai:
 - scrivere numeri pari, dispari e consecutivi con una lettera;
 - dimostrare con le lettere che la somma di due numeri dispari è pari.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Ti servono le [[variable|variabili]] e le [[expression|espressioni]] del Capitolo 1, le forme brevi come $3n$ e $n^2$, e come [[substitution|sostituire]] un numero per trovare il [[value-of-expression|valore]] di un'espressione.

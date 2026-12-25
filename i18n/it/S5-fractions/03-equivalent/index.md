@@ -26,7 +26,7 @@ In questo capitolo impari a:
 - leggere il muro delle frazioni;
 - verificare se due frazioni indicano la stessa quantità.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Sai che cos'è una frazione e che cosa ti dicono numeratore e denominatore (Capitolo 1). Sai mettere una frazione sulla linea dei numeri, come passi da 0 (Capitolo 2). Conosci le tabelline (S3, Capitoli 3 e 5) e sai trovare i divisori di un numero (S4, Capitolo 8).
 

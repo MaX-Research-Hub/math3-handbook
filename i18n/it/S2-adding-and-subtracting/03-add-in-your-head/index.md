@@ -24,7 +24,7 @@ In questo capitolo impari a:
 - sommare e sottrarre centinaia e decine a mente;
 - aggiungere 9 o 19 con l'aiuto della decina vicina, e sommare i numeri in un buon ordine.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Sai fare dieci per sommare, come in $8 + 5 = 8 + 2 + 3$ (@sec:make-ten-to-add). Sai aggiungere decine (@sec:add-tens). Sai contare avanti e indietro per decine e per centinaia (@sec:steps-of-ten-hundred). Sai pensare a un'addizione per sottrarre (@sec:think-addition).
 

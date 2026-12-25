@@ -26,7 +26,7 @@ In questo capitolo impari a:
 - trovare il minimo comune denominatore dai multipli dei due denominatori;
 - sottrarre due frazioni con denominatori diversi.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Sai sommare e sottrarre frazioni con lo stesso denominatore (Capitolo 5). Sai scrivere una frazione con un nuovo denominatore, per esempio $\frac{1}{2} = \frac{3}{6}$, e sai dare a due frazioni un denominatore comune (Capitoli 3 e 4). Sai elencare i multipli di un numero, come 4, 8, 12, 16 per il 4 (S4, Capitolo 8). Tieni a portata di mano delle strisce di carta di 24 cm.
 

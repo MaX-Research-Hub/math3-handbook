@@ -28,6 +28,6 @@ Dopo questo capitolo saprai:
 - trovare tutti e otto gli angoli su due rette parallele a partire da un angolo, e indicare il fatto che dà ogni angolo;
 - dimostrare che due rette sono parallele a partire da angoli uguali, e spiegare perché esiste una sola retta parallela a una retta data per un punto.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Ti servono gli [[angle-turn|angoli]] e la loro misura in gradi, l'[[straight-angle|angolo piatto]] di $180^\circ$ e l'[[right-angle|angolo retto]] di $90^\circ$ di S7. Sempre da S7 ti servono le rette [[perpendicular|perpendicolari]] e le rette [[parallel|parallele]], e il modo di tracciare una retta parallela con la squadretta e una riga. Da S11 ti serve saper risolvere un'[[equation|equazione]] come $3x + 30 = 180$.

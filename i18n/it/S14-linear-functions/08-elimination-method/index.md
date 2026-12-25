@@ -31,6 +31,6 @@ Dopo questo capitolo saprai:
 - usare la formula per la soluzione di un sistema quando $ae - bd \neq 0$;
 - scegliere tra sostituzione e riduzione e risolvere problemi con il metodo di riduzione.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Dal Capitolo 6 ti servono i [[system-of-equations|sistemi di equazioni]] e la [[solution-of-system|soluzione di un sistema]], oltre al fatto che moltiplicare un'equazione per un numero diverso da 0 non cambia le soluzioni. Dal Capitolo 7 ti serve il [[substitution-method|metodo di sostituzione]], per confrontarlo con il nuovo metodo. Da S11 ti servono le [[equivalent-equations|equazioni equivalenti]] e saper [[expand|sviluppare]] parentesi con numeri negativi.

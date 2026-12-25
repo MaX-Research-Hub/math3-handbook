@@ -30,6 +30,6 @@ Dopo questo capitolo saprai:
 - dimostrare che un punto appartiene all'asse del segmento $AB$ esattamente quando è equidistante da $A$ e da $B$, e usare questo per spiegare le costruzioni del Capitolo 3;
 - dimostrare proprietà relative a lati, angoli e diagonali di parallelogrammi, rettangoli, rombi e aquiloni.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Dal Capitolo 4 ti servono le [[rigid-motion|isometrie]]: la [[translation|traslazione]], la [[reflection-in-a-line|simmetria assiale]] e la [[rotation-about-a-point|rotazione]]. Ti serve anche il fatto che conservano lunghezze e angoli (@prop:mov-basic). Dal Capitolo 1 ti servono gli [[alternate-angles|angoli alterni interni]] su rette parallele e il fatto del goniometro. Dal Capitolo 3 ti servono l'[[perpendicular-bisector|asse del segmento]], il [[midpoint|punto medio]] e la [[angle-bisector|bisettrice]]. Da S7, Capitolo 3 ti servono il [[isosceles-triangle|triangolo isoscele]], il [[parallelogram|parallelogramma]], il [[rectangle|rettangolo]], il [[rhombus|rombo]] e il [[kite|aquilone]].

@@ -28,6 +28,6 @@ Dopo questo capitolo saprai:
 - scrivere in colonna i passi di una risoluzione, con l'operazione fatta su entrambi i membri;
 - verificare una risposta sostituendola nell'equazione iniziale.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Ti servono le [[equation|equazioni]], le [[unknown|incognite]] e le [[solution|soluzioni]] del Capitolo 5. Ti serve anche il teorema dimostrato in quel capitolo: se aggiungi lo stesso numero a entrambi i membri di un'equazione, o moltiplichi entrambi i membri per lo stesso numero diverso da 0, ottieni [[equivalent-equations|equazioni equivalenti]], con lo stesso [[solution-set|insieme delle soluzioni]]. Devi anche saper [[substitution|sostituire]] un numero in un'[[expression|espressione]] e calcolarne il valore.

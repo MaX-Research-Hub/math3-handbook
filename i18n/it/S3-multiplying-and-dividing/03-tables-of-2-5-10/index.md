@@ -24,7 +24,7 @@ In questo capitolo impari a:
 - trovare le regolarità di queste tabelline nella tabella del cento;
 - usare le tabelline con monete da 2, 5 e 10.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Sai contare di due in due, di cinque in cinque e di dieci in dieci nella tabella del cento (@sec:skip-count). Conosci i doppi, come $6 + 6 = 12$ (@sec:zero-and-doubles). Sai scrivere una moltiplicazione per gruppi uguali e trovare il prodotto (@sec:count-the-groups), e sai vedere uno schieramento come righe (@sec:rows-and-columns).
 

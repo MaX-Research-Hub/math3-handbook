@@ -24,7 +24,7 @@ In questo capitolo impari a:
 - vedere piccoli gruppi subito, senza contare;
 - tenere il conto con i tratti di conteggio.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Ti servono le parole-numero da uno a dieci, in ordine. Dille ad alta voce con l'adulto che legge con te: uno, due, tre, quattro, cinque, sei, sette, otto, nove, dieci.
 

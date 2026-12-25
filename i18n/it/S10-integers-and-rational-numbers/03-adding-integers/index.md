@@ -28,6 +28,6 @@ Dopo questo capitolo saprai:
 - usare le proprietà commutativa e associativa per sommare molti numeri positivi e negativi;
 - risolvere problemi su temperature, altezze, denaro e punteggi con somme di numeri interi.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Ti servono i [[negative-number|numeri negativi]], gli [[integer-on-number-line|interi]] e l'ordine sulla retta dei numeri del Capitolo 1. Ti servono l'[[opposite-number|opposto]] e il [[absolute-value-as-distance|valore assoluto]] del Capitolo 2. Ti servono anche l'addizione e la sottrazione di numeri naturali, frazioni e numeri decimali, e le proprietà commutativa e associativa dell'addizione dei libri precedenti.

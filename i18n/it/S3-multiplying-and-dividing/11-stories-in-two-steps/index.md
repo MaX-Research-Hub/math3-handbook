@@ -24,7 +24,7 @@ In questo capitolo impari a:
 - scegliere l'operazione per ogni passaggio;
 - controllare una risposta ragionando a ritroso e con una stima.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Sai disegnare una barra per una storia, con le parti e il tutto (@sec:draw-a-bar). Sai confrontare due barre (@sec:compare-two-bars) e risolvere una storia in due passaggi con addizioni e sottrazioni (@sec:two-step-stories). Conosci i due significati della divisione (@sec:groups-of-one-size) e sai che cosa fare con il resto in una storia (@sec:what-to-do-with-the-rest).
 

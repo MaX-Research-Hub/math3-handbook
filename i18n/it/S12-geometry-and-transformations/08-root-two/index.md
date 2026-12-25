@@ -28,6 +28,6 @@ Dopo questo capitolo saprai:
 - stabilire se la radice di un numero intero è un numero intero o un numero irrazionale, usando i suoi fattori primi;
 - portare $\sqrt{2}$ sulla retta dei numeri con il compasso e classificare i numeri come razionali e irrazionali.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Ti serve la [[square-root|radice quadrata]] del Capitolo 7 (@sec:sqr-roots): $\sqrt{a}$ è il numero che è 0 o positivo e il cui quadrato è $a$. Ti servono i [[rational-number-on-line|numeri razionali]], cioè i quozienti di due interi, e la [[simplest-form|forma irriducibile]] di una frazione. Ti serve la [[factorization-into-primes|scomposizione in primi]] di un numero intero, e il fatto che è la stessa in ogni albero dei fattori. Ti servono anche i [[repeating-decimal|numeri decimali periodici]]: la scrittura decimale di una frazione finisce o si ripete.

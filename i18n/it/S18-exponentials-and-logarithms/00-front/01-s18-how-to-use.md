@@ -39,6 +39,6 @@ Ogni enunciato di questo libro ha la sua dimostrazione. Alcune regole di questo 
 
 Ti serve una calcolatrice con i tasti $x^y$, $\log$ e $\ln$. Usala per controllare le tue risposte e per calcolare con dati reali. Non usarla al posto del ragionamento. La maggior parte delle risposte in questo libro è esatta, come $\log_2 10 = 1 + \log_2 5$, e una calcolatrice dà solo un valore decimale approssimato, come $3.3219$.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Fai il test «Sei pronto?» nelle pagine seguenti. Ti indica quali parti dei libri precedenti rileggere. Alla fine del libro c'è la @sec:s18-milestone-check, con le risposte in @sec:s18-answers. Se lo superi, sei pronto per S20, *Successioni e serie*.

@@ -28,6 +28,6 @@ Dopo questo capitolo saprai:
 - confrontare due numeri, anche due numeri negativi, usando i loro valori assoluti;
 - trovare tutti i numeri con un dato valore assoluto e descrivere i numeri che si trovano a una data distanza da 0.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Ti servono i [[negative-number|numeri negativi]], gli [[integer-on-number-line|interi]] e l'ordine dei numeri sulla retta dei numeri del Capitolo 1. In particolare, ti serve l'immagine simmetrica della @fig:front-two-sides e la regola che, tra due numeri negativi, quello più lontano da 0 è il più piccolo.

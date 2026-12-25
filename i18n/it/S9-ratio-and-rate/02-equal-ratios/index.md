@@ -28,6 +28,6 @@ Dopo questo capitolo saprai:
 - trovare il valore di un rapporto, e confrontare due rapporti con i loro valori o con un termine comune;
 - verificare se due rapporti formano una proporzione, e trovare il termine mancante di una proporzione.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Ti servono i [[ratio|rapporti]] tra parti, i [[part-to-whole-ratio|rapporti tra parte e intero]] e il metodo delle caselle uguali del Capitolo 1. Ti servono il massimo comune divisore (S4, Capitolo 8), le frazioni equivalenti e il confronto tra frazioni (S5, Capitoli 3 e 4), e la moltiplicazione e la divisione tra decimali (S6, Capitoli 5 e 6).

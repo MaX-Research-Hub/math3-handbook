@@ -28,6 +28,6 @@ Dopo questo capitolo saprai:
 - scrivere un rapporto nell'ordine giusto e con un'unità sola per entrambe le quantità;
 - dividere una quantità in un dato rapporto con uno schema a barre, anche quando conosci una differenza o una parte e non il totale.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Devi saper moltiplicare e dividere numeri interi, e trovare una parte di un intero come frazione (S5, Capitoli 1 e 8). Ti serve lo schema a barre con caselle uguali (S2, Capitolo 8, e S5, Capitolo 11). Ti servono anche le unità di lunghezza e di massa: 100 cm in 1 m e 1000 g in 1 kg (S4, Capitolo 10, e S6, Capitolo 8).

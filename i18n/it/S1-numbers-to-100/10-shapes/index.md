@@ -23,7 +23,7 @@ In questo capitolo impari a:
 - riconoscere cubi, sfere, cilindri e coni;
 - vedere quali figure piane sono le facce di un solido.
 
-## Prima di iniziare
+## Prima di cominciare
 
 Sai contare fino a 20 (Capitolo 7) e sai contare ogni cosa una volta sola (Capitolo 1).
 

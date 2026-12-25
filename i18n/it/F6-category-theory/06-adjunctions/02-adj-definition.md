@@ -25,7 +25,7 @@ Allora $F$ è un **aggiunto sinistro** di $G$, e $G$ è un **aggiunto destro** d
 
 Il morfismo $\varphi(h) \colon X \to G(Y)$ è la trasposta di $h \colon F(X) \to Y$, e $\varphi^{-1}(f)$ è la trasposta di $f$. Spesso omettiamo gli indici di $\varphi$. L'aggiunto sinistro $F$ è quello che appare a sinistra di un insieme Hom, al primo posto, e l'aggiunto destro $G$ appare al secondo posto.
 
-L'equazione @eq:adj-natural vale in particolare con $u = 1_X$ e con $k = 1_Y$, e questi due casi implicano il caso generale. Quindi $\varphi$ è naturale in $X$ e in $Y$ separatamente nel senso del Capitolo 2: i due funtori $\mathcal{D}(F(-), -)$ e $\mathcal{C}(-, G(-))$ da $\mathcal{C}^{\mathrm{op}} \times \mathcal{D}$ a $\mathsf{Set}$ sono naturalmente isomorfi. Anche la biiezione inversa è naturale: applicando $\varphi^{-1}$ a entrambi i membri di @eq:adj-natural si ottiene
+L'equazione @eq:adj-natural vale in particolare con $u = 1_X$ e con $k = 1_Y$, e questi due casi implicano il caso generale. Quindi $\varphi$ è naturale in $X$ e in $Y$ separatamente nel senso del Capitolo 2: i due funtori $\mathcal{D}(F(-), -)$ e $\mathcal{C}(-, G(-))$ da $\mathcal{C}^{\mathrm{op}} \times \mathcal{D}$ a $\mathsf{Set}$ sono naturalmente isomorfi. Anche la biiezione inversa è naturale: applicando $\varphi^{-1}$ a entrambi i membri dell'@eq:adj-natural si ottiene
 $$ \varphi^{-1}(G(k) \circ f \circ u) = k \circ \varphi^{-1}(f) \circ F(u) $$ {#eq:adj-natural-inverse}
 per ogni $f \colon X \to G(Y)$.
 

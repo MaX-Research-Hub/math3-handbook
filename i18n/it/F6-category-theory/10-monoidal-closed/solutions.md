@@ -71,7 +71,7 @@ Sui morfismi $1_m \otimes 1_n = 1_{m n}$, quindi $\otimes$ è un funtore. Poich�
 ::: solution exr:mcc-set-pentagon
 Per applicazioni $f$, $g$ e $h$, sia $(f \times (g \times h)) \circ \alpha$ sia $\alpha \circ ((f \times g) \times h)$ mandano $((a, b), c)$ in $(f(a), (g(b), h(c)))$. Sia $\beta$ naturale. Su tre insiemi con un elemento c'è una sola applicazione, quindi $\beta_{1, 1, 1} = \alpha_{1, 1, 1}$. Per $a \in A$, $b \in B$ e $c \in C$, indica ancora con $a, b, c$ le applicazioni da $1$. La naturalità dà
 $$ \beta_{A, B, C}((a, b), c) = (a \times (b \times c))(\beta_{1, 1, 1}((\ast, \ast), \ast)) = (a, (b, c)) . $$
-Entrambi i membri di @eq:mcc-pentagon sono trasformazioni naturali da $((- \times -) \times -) \times -$ a $- \times (- \times (- \times -))$, e lo stesso ragionamento mostra che ce n'è una sola.
+Entrambi i membri dell'@eq:mcc-pentagon sono trasformazioni naturali da $((- \times -) \times -) \times -$ a $- \times (- \times (- \times -))$, e lo stesso ragionamento mostra che ce n'è una sola.
 :::
 
 ::: solution exr:mcc-matrix-algebra

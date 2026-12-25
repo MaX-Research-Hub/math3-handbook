@@ -54,7 +54,7 @@ La formula @eq:lsys-periodic richiede solo che $i\omega$ non sia un autovalore. 
 Quando il sistema è stabile, la soluzione si divide così in una parte [transitoria]{.idx}, il termine $e^{tA}\mathbf{y}_0$, che si spegne, e lo [regime permanente]{.idx} $\mathbf{x}_p$ che la forza mantiene. Il regime permanente non dipende dal dato iniziale. Dopo molto tempo il sistema dimentica da dove è partito e segue la forza, alla frequenza della forza, non alla propria. La @fig:lsys-forced lo mostra per una molla smorzata.
 
 ::: figure fig:lsys-forced {fig=n4-lsys-forced width=0.9}
-La molla smorzata $y'' + 0.4y' + y = \cos 1.5t$ con $y(0) = 2$ e $y'(0) = 0$ (tratto pieno), e il suo regime permanente (tratteggiato, in colore). La differenza, la parte transitoria, decade come $e^{-0.2t}$, e dopo $t \approx 25$ la soluzione segue il regime permanente, con il periodo $2\pi/1.5$ della forza.
+La molla smorzata $y'' + 0.4y' + y = \cos 1.5t$ con $y(0) = 2$ e $y'(0) = 0$ (linea continua), e il suo regime permanente (tratteggiato, in colore). La differenza, la parte transitoria, decade come $e^{-0.2t}$, e dopo $t \approx 25$ la soluzione segue il regime permanente, con il periodo $2\pi/1.5$ della forza.
 :::
 
 ::: example ex:lsys-forced-spring (Il regime permanente di una molla)

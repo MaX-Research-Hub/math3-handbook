@@ -47,7 +47,7 @@ $$ \mathrm{Ai}(-t) \sim \frac{\cos(\zeta - \frac{\pi}{4})}{\sqrt{\pi} \, t^{1/4}
 dove $f \sim g$ significa $f/g \to 1$, e per le funzioni oscillanti significa che la differenza è piccola rispetto a $t^{-1/4}$ [@olver2026, 9.7]. La @fig:frob-airy confronta le funzioni con queste forme.
 
 ::: figure fig:frob-airy {fig=n4-frob-airy width=0.9}
-$\mathrm{Ai}$ (tratto pieno) e $\mathrm{Bi}$ (linea tratteggiata) per $-12 \le t \le 2.5$, con l'inviluppo $\pm 1/(\sqrt{\pi} \, |t|^{1/4})$ dell'@eq:frob-airy-minus per $t < 0$ (tratto sottile). Entrambe le funzioni oscillano dentro l'inviluppo e lo toccano a turno. Per $t > 0$ le curve punteggiate sono le forme dell'@eq:frob-airy-plus, il cui rapporto con le funzioni tende a $1$ quando $t$ cresce; in $t = 2.5$ lo scarto è entro il 4 per cento.
+$\mathrm{Ai}$ (linea continua) e $\mathrm{Bi}$ (linea tratteggiata) per $-12 \le t \le 2.5$, con l'inviluppo $\pm 1/(\sqrt{\pi} \, |t|^{1/4})$ dell'@eq:frob-airy-minus per $t < 0$ (tratto sottile). Entrambe le funzioni oscillano dentro l'inviluppo e lo toccano a turno. Per $t > 0$ le curve punteggiate sono le forme dell'@eq:frob-airy-plus, il cui rapporto con le funzioni tende a $1$ quando $t$ cresce; in $t = 2.5$ lo scarto è entro il 4 per cento.
 :::
 
 ::: example ex:frob-airy-ratio (Quanto è grande la crescita)

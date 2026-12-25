@@ -42,7 +42,7 @@ $$ J_\nu(x) = \sqrt{\frac{2}{\pi x}} \Big( \cos\Big( x - \frac{\nu\pi}{2} - \fra
 e $Y_\nu$ ha la stessa forma con $\sin$ al posto di $\cos$. Per $\nu = \frac12$ questa forma è esatta, per la @prop:frob-bessel-half. La @fig:frob-bessel-asymptotic confronta $J_0$ con la sua forma asintotica.
 
 ::: figure fig:frob-bessel-asymptotic {fig=n4-frob-bessel-asymptotic width=1.0}
-A sinistra: $J_0$ (tratto pieno) e $\sqrt{2/(\pi x)} \cos(x - \pi/4)$ (linea tratteggiata) per $0 < x \le 12$. Le due curve si distinguono a occhio solo per $x < 3$. A destra: la differenza delle due per $3 \le x \le 30$. È al massimo $0.0025$ per $x \ge 10$ e al massimo $0.0007$ per $x \ge 25$, e decresce come $x^{-3/2}$, cioè come la grandezza del termine $O(1/x)$ nell'@eq:frob-bessel-asymptotic moltiplicata per $\sqrt{2/(\pi x)}$.
+A sinistra: $J_0$ (linea continua) e $\sqrt{2/(\pi x)} \cos(x - \pi/4)$ (linea tratteggiata) per $0 < x \le 12$. Le due curve si distinguono a occhio solo per $x < 3$. A destra: la differenza delle due per $3 \le x \le 30$. È al massimo $0.0025$ per $x \ge 10$ e al massimo $0.0007$ per $x \ge 25$, e decresce come $x^{-3/2}$, cioè come la grandezza del termine $O(1/x)$ nell'@eq:frob-bessel-asymptotic moltiplicata per $\sqrt{2/(\pi x)}$.
 :::
 
 Gli zeri del coseno nell'@eq:frob-bessel-asymptotic danno l'approssimazione

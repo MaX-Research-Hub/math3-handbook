@@ -69,7 +69,7 @@ Per $t^2 y'' - t y' + y = 0$, l'@eq:lvar-indicial è $r^2 - 2r + 1 = 0$, con la 
 Per $t^2 y'' + t y' + y = 0$ le radici sono $\pm i$, e le soluzioni $\cos(\ln t)$ e $\sin(\ln t)$ oscillano in $\ln t$ con periodo $2\pi$. La @fig:lvar-euler-cauchy le mostra in funzione di $t$ e in funzione di $\ln t$.
 
 ::: figure fig:lvar-euler-cauchy {fig=n4-lvar-euler-cauchy width=0.95}
-Le soluzioni $\cos(\ln t)$ (tratto pieno) e $\sin(\ln t)$ (linea tratteggiata) di $t^2 y'' + t y' + y = 0$. A sinistra: in funzione di $t \in (0, 1.5]$; gli zeri si accumulano in $t = 0$, nei punti $e^{-k\pi}$ e $e^{-k\pi - \pi/2}$. A destra: le stesse funzioni in funzione di $\ln t \in [-12, 0.5]$, dove diventano $\cos s$ e $\sin s$. In entrambi i pannelli gli zeri delle due funzioni si alternano.
+Le soluzioni $\cos(\ln t)$ (linea continua) e $\sin(\ln t)$ (linea tratteggiata) di $t^2 y'' + t y' + y = 0$. A sinistra: in funzione di $t \in (0, 1.5]$; gli zeri si accumulano in $t = 0$, nei punti $e^{-k\pi}$ e $e^{-k\pi - \pi/2}$. A destra: le stesse funzioni in funzione di $\ln t \in [-12, 0.5]$, dove diventano $\cos s$ e $\sin s$. In entrambi i pannelli gli zeri delle due funzioni si alternano.
 :::
 
 ## Gli zeri di due soluzioni si alternano

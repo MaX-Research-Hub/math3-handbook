@@ -83,7 +83,7 @@ il termine $m - 1$ di $-x^{-\nu} J_{\nu + 1}$. Sostituendo le derivate nell'@eq:
 La prima relazione dell'@eq:frob-bessel-three-term calcola $J_{n+1}$ a partire da $J_n$ e $J_{n-1}$. Con la @prop:frob-bessel-half dà tutte le $J_{n + 1/2}$ in termini di $\sin$, $\cos$ e potenze di $x$. La @fig:frob-bessel-j mostra $J_0$, $J_1$ e $J_2$.
 
 ::: figure fig:frob-bessel-j {fig=n4-frob-bessel-j width=0.9}
-Le funzioni di Bessel $J_0$ (tratto pieno), $J_1$ (tratteggiato) e $J_2$ (punteggiato) per $0 \le x \le 20$. $J_0(0) = 1$, mentre $J_n$ inizia come $(x/2)^n / n!$ per $n \ge 1$. Le ampiezze decrescono come $x^{-1/2}$, e la distanza tra zeri consecutivi tende a $\pi$.
+Le funzioni di Bessel $J_0$ (linea continua), $J_1$ (tratteggiato) e $J_2$ (punteggiato) per $0 \le x \le 20$. $J_0(0) = 1$, mentre $J_n$ inizia come $(x/2)^n / n!$ per $n \ge 1$. Le ampiezze decrescono come $x^{-1/2}$, e la distanza tra zeri consecutivi tende a $\pi$.
 :::
 
 ## La funzione generatrice
@@ -152,7 +152,7 @@ $$ x u'' + u' + \Big( x - \frac{1}{x} \Big) u = 0 , $$
 che è l'@eq:frob-bessel con $\nu = 1$ divisa per $x$. Per $y = J_0$ questo restituisce $-J_1$. La funzione $Y_1 = -Y_0'$ è una seconda soluzione di ordine $1$. Si comporta come $-2/(\pi x)$ vicino a $0$, quindi è indipendente da $J_1$. In generale $Y_n$ è definita mediante una formula come l'@eq:frob-y0, e le $Y_n$ soddisfano le stesse ricorrenze delle $J_n$ [@olver2026, 10.8]. Queste sono le funzioni di Bessel di seconda specie. La @fig:frob-bessel-y mostra $Y_0$ e $Y_1$.
 
 ::: figure fig:frob-bessel-y {fig=n4-frob-bessel-y width=0.9}
-Le funzioni di Bessel di seconda specie $Y_0$ (tratto pieno) e $Y_1$ (tratteggiato) per $0 < x \le 20$. Vicino a $0$, $Y_0$ tende a $-\infty$ come $\frac{2}{\pi} \ln x$ e $Y_1$ come $-\frac{2}{\pi x}$. Per $x$ più grande oscillano come $J_0$ e $J_1$, traslate di un quarto di periodo.
+Le funzioni di Bessel di seconda specie $Y_0$ (linea continua) e $Y_1$ (tratteggiato) per $0 < x \le 20$. Vicino a $0$, $Y_0$ tende a $-\infty$ come $\frac{2}{\pi} \ln x$ e $Y_1$ come $-\frac{2}{\pi x}$. Per $x$ più grande oscillano come $J_0$ e $J_1$, traslate di un quarto di periodo.
 :::
 
 ::: check chk:frob-bessel

@@ -51,7 +51,7 @@ Ingressi: una stringa come `\x y. x (y z)`, con `\` per $\lambda$, e una tabella
 
 ## Sostituzione
 
-Applicare $\lambda x.\, M$ a $N$ dà $M$ con $N$ al posto di $x$. Questa è la [[term-substitution|sostituzione]] di F2 (@def:fol-term-substitution), con il medesimo pericolo. Metti $y$ al posto di $x$ nella funzione costante $\lambda y.\, x$: la risposta ingenua $\lambda y.\, y$ è l'identità. La $y$ libera è stata catturata, come nella @fig:fol-capture di F2, e la cura è rinominare prima la variabile legata.
+Applicare $\lambda x.\, M$ a $N$ dà $M$ con $N$ al posto di $x$. Questa è la [[term-substitution|sostituzione]] di F2 (@def:fol-term-substitution), con il medesimo pericolo. Metti $y$ al posto di $x$ nella funzione costante $\lambda y.\, x$: la risposta ingenua $\lambda y.\, y$ è l'identità. La $y$ libera è stata catturata, come nella @fig:fol-capture, e la cura è rinominare prima la variabile legata.
 
 La sostituzione $M[N/x]$ di $N$ per le occorrenze libere di $x$ in $M$ è definita per ricorsione su $M$:
 $$ x[N/x] = N, \quad y[N/x] = y, \quad (P Q)[N/x] = P[N/x]\, Q[N/x], \quad (\lambda y.\, P)[N/x] = \lambda y.\, P[N/x], $$ {#eq:lcalc-subst}

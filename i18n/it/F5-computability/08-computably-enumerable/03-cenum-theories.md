@@ -34,7 +34,7 @@ Una teoria completa in un linguaggio finito con un insieme di assiomi r.e. è de
 Sia $C$ l'insieme delle conseguenze, che è r.e. per il @thm:cenum-theories. Una teoria completa ha un modello (@def:dfn-complete-theory), quindi non dimostra sia $\sigma$ sia $\neg \sigma$. Perciò un numero sta fuori da $C$ esattamente quando non è un enunciato oppure il codice di $\neg \sigma$ sta in $C$. Le due condizioni definiscono insiemi r.e., quindi $\overline{C}$ è r.e. per la @prop:cenum-union, e il @thm:cenum-complement si applica.
 :::
 
-Questo dimostra l'@rem:dfn-complete-decidable di F2 per un linguaggio finito. Letto al contrario, dice che una teoria completa indecidibile non ha un insieme di assiomi r.e. La teoria dei numeri naturali è completa. Perciò dire che nessun programma la elenca (@exr:inc-th-not-listable) equivale a dire che essa non è decidibile. Il Capitolo 9 dimostra ciò a partire dal problema dell'arresto.
+Questo dimostra l'@rem:dfn-complete-decidable per un linguaggio finito. Letto al contrario, dice che una teoria completa indecidibile non ha un insieme di assiomi r.e. La teoria dei numeri naturali è completa. Perciò dire che nessun programma la elenca (@exr:inc-th-not-listable) equivale a dire che essa non è decidibile. Il Capitolo 9 dimostra ciò a partire dal problema dell'arresto.
 
 ::: check chk:cenum-theories
 1. L'insieme degli enunciati che non sono validi è r.e.?

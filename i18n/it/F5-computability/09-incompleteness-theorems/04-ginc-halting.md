@@ -82,7 +82,7 @@ La teoria $\operatorname{Th}(\mathfrak{N})$ non è r.e. Ogni teoria coerente $T 
 $\operatorname{Th}(\mathfrak{N})$ è completa, coerente e contiene $\mathsf{Q}$. Se fosse r.e., sarebbe decidibile per la @prop:cenum-complete-decidable, in contraddizione con la parte 1 del @thm:ginc-undecidable. Per la seconda affermazione, $T$ dimostra $\kappa(\bar{e})$ per $e \in K$ per il @thm:ginc-sigma-one-complete, quindi non dimostra $\neg \kappa(\bar{e})$ in tal caso. Perciò $\{ e : T \vdash \neg \kappa(\bar{e}) \}$ è un sottoinsieme r.e. di $\overline{K}$, e $\overline{K}$ non è r.e. (@prop:cenum-k-ce).
 :::
 
-Quindi la verità non è r.e. Il teorema di Tarski (@thm:inc-tarski) dice di più, che la verità non è nemmeno definibile. La proposizione risponde anche all'@exr:inc-th-not-listable di F2.
+Quindi la verità non è r.e. Il teorema di Tarski (@thm:inc-tarski) dice di più, che la verità non è nemmeno definibile. La proposizione risponde anche all'@exr:inc-th-not-listable.
 
 ::: check chk:ginc-halting
 1. Quale ipotesi del @thm:inc-first non serve più nella parte 2 del @thm:ginc-undecidable?

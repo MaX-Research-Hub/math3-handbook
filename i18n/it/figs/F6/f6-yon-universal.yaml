@@ -1,0 +1,6 @@
+'(a)~free group (A3)': '(a)~gruppo libero (A3)'
+'(b)~quotient ring (A4)': '(b)~anello quoziente (A4)'
+'(c)~tensor product (A2)': '(c)~prodotto tensoriale (A2)'
+'(d)~quotient space (G1)': '(d)~spazio quoziente (G1)'
+alt:
+  f6-yon-universal: 'Quattro triangoli affiancati. Ognuno ha una freccia in alto verso destra, una freccia obliqua dall''angolo in alto a sinistra a quello in basso a destra e una freccia tratteggiata lungo il lato destro. Primo: iota da S a F(S), f da S a G, tratteggiata da F(S) a G. Secondo: pi da R a R/I, phi da R a S, tratteggiata da R/I a S. Terzo: da V per W a V ⊗ W, beta da V per W a U, tratteggiata da V ⊗ W a U. Quarto: q da X a Y, g da X a Z, tratteggiata da Y a Z.'

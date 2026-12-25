@@ -1,0 +1,5 @@
+'(a)~\texttt{h : IsLimit t} is data': '(a)~\texttt{h : IsLimit t} è un dato'
+'chosen by \texttt{Classical.choice}': 'scelto da \texttt{Classical.choice}'
+'(b)~\texttt{HasLimit F} is a proposition': '(b)~\texttt{HasLimit F} è una proposizione'
+alt:
+  f6-ctml-limits: 'A sinistra: un cono con in alto il vertice, l''insieme dei numeri da 0 a 3, le gambe mod 2 e mod 3 che scendono verso X e Y, il prodotto X per Y in mezzo a loro e una freccia tratteggiata in colore, il sollevamento, dal vertice al prodotto. A destra: l''oggetto limit F con le gambe verso X e Y, e la scritta «scelto da Classical.choice».'

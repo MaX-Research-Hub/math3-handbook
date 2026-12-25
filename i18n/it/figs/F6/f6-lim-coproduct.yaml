@@ -1,0 +1,4 @@
+'(a)~the coproduct in $\mathsf{Set}$': '(a)~il coprodotto in $\mathsf{Set}$'
+'(b)~the direct sum in $\mathsf{Ab}$': '(b)~la somma diretta in $\mathsf{Ab}$'
+alt:
+  f6-lim-coproduct: 'A sinistra: X e Y agli estremi di una riga con X unione disgiunta di Y al centro, le inclusioni i₁ e i₂ verso di esso, e le frecce f e g verso T in basso, con una freccia tratteggiata dal centro verso T. A destra: A, somma diretta di A e B, e B in una riga, con le inclusioni i₁, i₂ rivolte verso il centro e le proiezioni p₁, p₂ rivolte verso l''esterno.'

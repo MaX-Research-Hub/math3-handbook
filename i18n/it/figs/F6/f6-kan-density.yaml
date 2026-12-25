@@ -1,0 +1,3 @@
+'(b)~$P$ as a colimit of representables': '(b)~$P$ come colimite di rappresentabili'
+alt:
+  f6-kan-density: 'A sinistra: tre nodi, (0, b) e (0, c) a sinistra e (1, a) a destra, con una freccia u da (0, b) a (1, a). A destra: tre riquadri y(0), y(0) e y(1). Ogni riquadro ha un punto per il suo elemento in 0, e il riquadro y(1) ha un secondo punto per il suo elemento in 1. Una linea tratteggiata in colore unisce il punto del primo riquadro al punto u del terzo.'

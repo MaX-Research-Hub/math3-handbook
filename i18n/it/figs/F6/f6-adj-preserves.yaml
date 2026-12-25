@@ -1,0 +1,4 @@
+'adjunction': 'aggiunzione'
+'limit': 'limite'
+alt:
+  f6-adj-preserves: 'Quattro caselle in fila, unite da tre frecce segnate con il simbolo di isomorfismo. Le caselle contengono i morfismi da X a G(lim D), i morfismi da F(X) a lim D, i coni da F(X) sopra D e i coni da X sopra G D. Le frecce portano le scritte «aggiunzione», «limite» e «aggiunzione».'

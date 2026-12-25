@@ -1,0 +1,4 @@
+'(a)~$(X, Y) \to \Delta(Z)$ is $X \sqcup Y \to Z$': '(a)~$(X, Y) \to \Delta(Z)$ è $X \sqcup Y \to Z$'
+'(b)~$\Delta(Z) \to (X, Y)$ is $Z \to X \times Y$': '(b)~$\Delta(Z) \to (X, Y)$ è $Z \to X \times Y$'
+alt:
+  f6-adj-diagonal: 'Due pannelli. A sinistra: X e Y in alto con le inclusioni nella somma disgiunta di X e Y al centro, e le applicazioni f e g verso Z in basso; una freccia tratteggiata dalla somma disgiunta a Z. A destra: Z in alto con le applicazioni f e g verso X e Y in basso, e una freccia tratteggiata da Z al prodotto X per Y al centro, con le proiezioni.'

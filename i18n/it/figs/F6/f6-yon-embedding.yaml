@@ -1,0 +1,4 @@
+'(a)~the category $\mathsf{2}$': '(a)~la categoria $\mathsf{2}$'
+'(b)~its image, $F(1)$ above $F(0)$': '(b)~la sua immagine, $F(1)$ sopra $F(0)$'
+alt:
+  f6-yon-embedding: 'A sinistra: due oggetti 0 e 1 con una freccia a da 0 a 1. A destra: due colonne. La prima ha l''insieme vuoto sopra l''insieme {1_0}; la seconda ha {1_1} sopra {a}. Le frecce in colore vanno dalla prima colonna alla seconda, e quella inferiore manda 1_0 in a.'

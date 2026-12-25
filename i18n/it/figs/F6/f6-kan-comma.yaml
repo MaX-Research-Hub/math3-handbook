@@ -1,0 +1,3 @@
+'(b)~$(K \downarrow d)$ for $d = 0, 1, 2$': '(b)~$(K \downarrow d)$ per $d = 0, 1, 2$'
+alt:
+  f6-kan-comma: 'A sinistra: l''insieme parzialmente ordinato con x e y in basso e z sopra entrambi, e la catena 0, 1, 2 alla sua destra. Le frecce tratteggiate in colore mandano x in 0, y in 1 e z in 2. A destra: tre copie dell''insieme x, y, z, con le scritte (K ↓ 0), (K ↓ 1) e (K ↓ 2). Nella prima solo x è in nero, nella seconda x e y, e nella terza tutti e tre i punti e i due segmenti.'

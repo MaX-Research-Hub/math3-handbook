@@ -1,0 +1,5 @@
+'(a)~a morphism of $\mathcal{C}/X$': '(a)~un morfismo di $\mathcal{C}/X$'
+'(b)~$\mathbb{R}$ over $S^1$': '(b)~$\mathbb{R}$ sopra $S^1$'
+'(c)~$S^1$ over $S^1$': '(c)~$S^1$ sopra $S^1$'
+alt:
+  f6-cat-slice: 'Tre pannelli. (a) Un triangolo: A va a B tramite f, A scende in X tramite p, B scende in X tramite q. (b) Un''elica che si avvolge tre volte sopra una circonferenza, con una freccia verso il basso sulla circonferenza. (c) Una curva chiusa che compie due giri sopra una circonferenza, con una freccia verso il basso e la scritta z ↦ z².'

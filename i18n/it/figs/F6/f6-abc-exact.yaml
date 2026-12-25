@@ -1,0 +1,4 @@
+'(a)~orders multiply': '(a)~gli ordini si moltiplicano'
+'(b)~same orders, different middle groups': '(b)~stessi ordini, gruppi centrali diversi'
+alt:
+  f6-abc-exact: 'A sinistra: la riga 0, Z/4, Z/12, Z/3, 0 con le frecce 3 e riduzione, e gli ordini 4, 12 e 3 sotto i gruppi. A destra: due righe, una 0, Z/2, Z/4, Z/2, 0 e l''altra 0, Z/2, Z/2 più Z/2, Z/2, 0, con gli ordini 2, 4 e 2 sotto.'

@@ -1,0 +1,4 @@
+'(a)~$x \le y$ when $|x| \le |y|$': '(a)~$x \le y$ quando $|x| \le |y|$'
+'(b)~the classes': '(b)~le classi'
+alt:
+  f6-eqv-preorder: 'A sinistra i numeri 0, poi -1 e 1, poi -2 e 2, su tre righe, con frecce in entrambi i versi all''interno di una riga e frecce verso l''alto da una riga all''altra. A destra la catena 0, 1, 2 con frecce verso l''alto.'

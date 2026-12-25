@@ -1,0 +1,4 @@
+'(a)~flattening': '(a)~appiattire'
+'(b)~the preimages of $[a,b,b]$': '(b)~le controimmagini di $[a,b,b]$'
+alt:
+  f6-mnd-list: 'A sinistra: quattro caselle in fila contenenti ab, vuoto, b e aab, con una freccia mu verso il basso che porta a una casella contenente a b b a a b. A destra: quattro liste di liste in colonna, ognuna con una freccia verso [a, b, b].'

@@ -1,0 +1,4 @@
+'(a)~$f$ and $T(g)$': '(a)~$f$ e $T(g)$'
+'(b)~the composite': '(b)~il composto'
+alt:
+  f6-mnd-kleisli: 'A sinistra: tre colonne di punti 0, 1, 2, 3, con la seconda e la terza che hanno un punto in più, una stella. Le frecce f vanno dalla prima colonna alla seconda e le frecce g dalla seconda alla terza, con la stella che viene mandata nella stella. A destra: due colonne, con frecce da 1 a 1, da 3 a 2, e da 0 e 2 alla stella.'

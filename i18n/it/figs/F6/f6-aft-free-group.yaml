@@ -1,0 +1,4 @@
+'(a)~the image generates a subgroup': '(a)~l''immagine genera un sottogruppo'
+'(b)~the subgroups of $S_3$': '(b)~i sottogruppi di $S_3$'
+alt:
+  f6-aft-free-group: 'A sinistra: S con una freccia f verso U(G), che passa per U del sottogruppo generato da f(S). A destra: il reticolo dei sottogruppi di S_3, con il gruppo banale in basso, tre sottogruppi di ordine 2 e A_3 sopra, e S_3 in cima, ognuno con un conteggio: 1, 3, 3, 3, 8 e 18.'

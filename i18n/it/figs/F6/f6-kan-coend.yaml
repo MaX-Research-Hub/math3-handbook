@@ -1,0 +1,4 @@
+'(a)~a cowedge': '(a)~un cocuneo'
+'(b)~$\int^{\ast} S_3$: the conjugacy classes': '(b)~$\int^{\ast} S_3$: le classi di coniugio'
+alt:
+  f6-kan-coend: 'A sinistra: un quadrato commutativo. H(c'', c) in alto a sinistra va in H(c, c) in alto a destra e in H(c'', c'') in basso a sinistra, lungo f. Entrambi vanno nel coend in basso a destra, lungo w_c e w_c''. A destra: le sei permutazioni di 1, 2, 3 in tre riquadri: l''identità, i due cicli di ordine 3 e le tre trasposizioni.'

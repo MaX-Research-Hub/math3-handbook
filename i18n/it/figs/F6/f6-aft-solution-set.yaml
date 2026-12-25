@@ -1,0 +1,4 @@
+'(a)~the condition at $X$': '(a)~la condizione in $X$'
+'(b)~$x \mapsto \sigma$ and $\langle \sigma \rangle$': '(b)~$x \mapsto \sigma$ e $\langle \sigma \rangle$'
+alt:
+  f6-aft-solution-set: 'A sinistra: X con una freccia f_i verso G(A_i) e una freccia f verso G(Y), e una freccia tratteggiata G(h) da G(A_i) a G(Y). A destra: i sei elementi di S_3 in una colonna a sinistra, i cinque sottogruppi in una colonna a destra, e una freccia da ogni elemento al sottogruppo che genera.'

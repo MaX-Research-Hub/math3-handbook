@@ -1,0 +1,4 @@
+'(a)~subsets of $\{1, 2, 3\}$': '(a)~sottoinsiemi di $\{1, 2, 3\}$'
+'(b)~subsets of $\{a, b, c\}$': '(b)~sottoinsiemi di $\{a, b, c\}$'
+alt:
+  f6-adj-galois: 'Due cubi disegnati come diagrammi di Hasse. A sinistra: i sottoinsiemi di {1, 2, 3}, con l''insieme vuoto, 12, 3 e 123 segnati. A destra: i sottoinsiemi di {a, b, c}, con l''insieme vuoto, a, b e ab segnati.'

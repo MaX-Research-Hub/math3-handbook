@@ -1,0 +1,5 @@
+'(a)~the sets that contain $a$': '(a)~gli insiemi che contengono $a$'
+'(b)~the sets that contain $b$': '(b)~gli insiemi che contengono $b$'
+'(c)~the sets that contain $c$': '(c)~gli insiemi che contengono $c$'
+alt:
+  f6-mnd-ultrafilter: 'Tre copie del cubo dei sottoinsiemi di {a, b, c}. Nella prima sono colorati i quattro insiemi che contengono a, nella seconda i quattro che contengono b, e nella terza i quattro che contengono c.'

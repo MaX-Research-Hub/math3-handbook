@@ -1,0 +1,3 @@
+'(a)~one subobject, two monomorphisms': '(a)~un sottooggetto, due monomorfismi'
+alt:
+  f6-aft-subobjects: 'A sinistra: un insieme con due elementi mandato in {1, 2, 3} da due applicazioni che si incrociano, entrambe suriettive su {1, 3}. A destra: il cubo dei sottoinsiemi di {1, 2, 3}, con un conteggio: 1 per l''insieme vuoto e per i singoletti, 2 per le coppie e 6 per l''insieme intero.'

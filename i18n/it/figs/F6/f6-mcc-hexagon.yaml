@@ -1,0 +1,6 @@
+'(a)~the first hexagon': '(a)~il primo esagono'
+'$\text{top}$': '$\text{sopra}$'
+'$\text{bottom}$': '$\text{sotto}$'
+'(b)~the signs of the sign rule': '(b)~i segni della regola dei segni'
+alt:
+  f6-mcc-hexagon: 'A sinistra: un esagono con (AB)C a sinistra e B(CA) a destra. Il cammino superiore passa per A(BC) e (BC)A, con le frecce alpha, sigma di A e BC, e alpha. Il cammino inferiore passa per (BA)C e B(AC), con le frecce sigma ⊗ 1, alpha e 1 ⊗ sigma. A destra: una tabella con le colonne |a|, |b|, |c|, sopra e sotto, e otto righe. I segni nelle ultime due colonne coincidono in ogni riga, e sono meno esattamente quando |a| vale 1 e |b| + |c| è dispari.'

@@ -1,0 +1,4 @@
+'(a)~a split coequalizer': '(a)~un coequalizzatore scisso'
+'(b)~the split coequalizer of an algebra': '(b)~il coequalizzatore scisso di un''algebra'
+alt:
+  f6-mnd-split: 'A sinistra: A, B e C in fila, con due frecce f e g da A a B, una freccia e da B a C, e frecce curve s da C di nuovo a B e t da B di nuovo ad A. A destra: la stessa figura con T(T(X)), T(X) e X, le frecce mu_X e T(a), la freccia a, e le sezioni eta_X ed eta_T(X).'

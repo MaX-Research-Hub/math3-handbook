@@ -1,0 +1,4 @@
+'(a)~the constant presheaf $P$': '(a)~il prefascio costante $P$'
+'(b)~its sheafification $P^{\#}$': '(b)~la sua fascificazione $P^{\#}$'
+alt:
+  f6-shv-sheafification: 'Due copie dello schema dei cinque insiemi aperti, con le frecce che scendono da X all''insieme vuoto. A sinistra, per il prefascio P: i numeri 1, 2, 2, 2, 2 accanto all''insieme vuoto, a, b, ab e X. A destra, per la fascificazione: i numeri 1, 2, 2, 4, 2, con il 4 accanto ad ab in risalto.'

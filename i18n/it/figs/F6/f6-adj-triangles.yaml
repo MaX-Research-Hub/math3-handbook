@@ -1,0 +1,4 @@
+'(a)~the left triangle': '(a)~il triangolo sinistro'
+'(b)~the right triangle': '(b)~il triangolo destro'
+alt:
+  f6-adj-triangles: 'Due triangoli. A sinistra: da F(X) a F G F(X) tramite F(eta_X), poi da F G F(X) a F(X) tramite epsilon_{F(X)}, e sotto una freccia curva identità da F(X) a F(X). A destra: da G(Y) a G F G(Y) tramite eta_{G(Y)}, poi da G F G(Y) a G(Y) tramite G(epsilon_Y), e sotto una freccia curva identità.'

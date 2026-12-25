@@ -1,0 +1,4 @@
+'(a)~the naturality square': '(a)~il quadrato di naturalità'
+'(b)~on elements': '(b)~sugli elementi'
+alt:
+  f6-yon-lemma: 'Due quadrati. A sinistra: in alto alpha_X da Hom(X, X) a F(X), in basso alpha_Y da Hom(Y, X) a F(Y), e ai lati la precomposizione con f e F(f). A destra: in alto 1_X va in x, in basso f va in F(f)(x), e lungo i lati 1_X scende in f e x scende in F(f)(x).'

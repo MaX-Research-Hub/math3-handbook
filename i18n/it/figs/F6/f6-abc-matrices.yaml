@@ -1,0 +1,4 @@
+'(a)~an entry of a matrix of morphisms': '(a)~un elemento di una matrice di morfismi'
+'(b)~composition is the product of matrices': '(b)~comporre è moltiplicare le matrici'
+alt:
+  f6-abc-matrices: 'A sinistra: una riga Z, Z al quadrato, Z al cubo, Z con le frecce i_j, f e p_i, e una freccia curva f_ij che va dal primo Z all''ultimo, sotto la riga. A destra: Z al quadrato, Z al cubo e Z con le frecce f e g, e una freccia curva g f, con il prodotto della riga (1, -1, 2) per la matrice 3 per 2 di f, pari alla riga (9, -3), sotto.'

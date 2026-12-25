@@ -1,0 +1,5 @@
+'(a)~the pentagon': '(a)~il pentagono'
+'$\text{each is } 12i + 6k + 3l + m$': '$\text{tutte } 12i + 6k + 3l + m$'
+'(b)~dimensions $1, 2, 2, 3$': '(b)~dimensioni $1, 2, 2, 3$'
+alt:
+  f6-mcc-pentagon: 'A sinistra: un pentagono di cinque oggetti, le cinque parentesizzazioni di A, B, C, D, con le frecce dell''associatore: due lungo il lato superiore dall''angolo sinistro all''angolo destro, e tre lungo quello inferiore. A destra: le cinque parentesizzazioni di U, V, W, X, ognuna con la formula per la posizione del vettore di base con indici i, k, l, m, tutti uguali a 12 i + 6 k + 3 l + m.'

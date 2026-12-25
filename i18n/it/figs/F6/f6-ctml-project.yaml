@@ -1,0 +1,5 @@
+'\texttt{Fin 4}': '\texttt{Fin 4}'
+'\texttt{Fin 8}': '\texttt{Fin 8}'
+'(b)~the counit $2 \lfloor j/2 \rfloor \le j$': '(b)~la counità $2 \lfloor j/2 \rfloor \le j$'
+alt:
+  f6-ctml-project: 'A sinistra: tre colonne di punti, Fin 4, Fin 8 e di nuovo Fin 4, con le frecce dbl da i nella prima colonna a 2i in quella centrale e le frecce half da j nella colonna centrale alla parte intera di j/2 nell''ultima. A destra: gli 8 punti di Fin 8 su una retta, con una freccia da j − 1 a j sopra ogni j dispari e un anello attorno a ogni j pari.'

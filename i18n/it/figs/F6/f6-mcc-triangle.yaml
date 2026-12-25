@@ -1,0 +1,4 @@
+'(a)~the triangle': '(a)~il triangolo'
+'(b)~in $(\mathsf{Set}, \times, 1)$': '(b)~in $(\mathsf{Set}, \times, 1)$'
+alt:
+  f6-mcc-triangle: 'A sinistra: un triangolo con (A ⊗ I) ⊗ B in alto a sinistra, A ⊗ (I ⊗ B) in alto a destra e A ⊗ B in basso, con le frecce alpha, 1 ⊗ lambda e rho ⊗ 1. A destra: lo stesso triangolo per gli insiemi, con gli elementi ((a, stella), b), (a, (stella, b)) e (a, b).'

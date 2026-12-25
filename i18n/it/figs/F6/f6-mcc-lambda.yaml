@@ -1,0 +1,3 @@
+'(a)~a term as a morphism': '(a)~un termine come morfismo'
+alt:
+  f6-mcc-lambda: 'A sinistra: B per A in basso a sinistra con una freccia verso C in basso a destra, con il significato di f(x, y). Sopra B per A c''è C alla A per A, con una freccia tratteggiata verso l''alto da B per A con la scritta lambda x f(x, y) per 1, e una freccia ev da C alla A per A che scende verso C. A destra: una tabella con le colonne y e lambda x f(x, y), e le righe 0 con (0, 1), 1 con (1, 0) e 2 con (0, 1), e sotto la regola beta.'

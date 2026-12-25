@@ -1,0 +1,7 @@
+'carrier and \texttt{Group} instance': 'sostegno e istanza di \texttt{Group}'
+'\texttt{GrpCat.of (Multiplicative (ZMod 4))}': '\texttt{GrpCat.of (Multiplicative (ZMod 4))}'
+'(a)~an object: a type and an instance': '(a)~un oggetto: un tipo e un''istanza'
+'\texttt{f.hom}': '\texttt{f.hom}'
+'(b)~a morphism: a homomorphism $x \mapsto x \bmod 2$': '(b)~un morfismo: un omomorfismo $x \mapsto x \bmod 2$'
+alt:
+  f6-ctml-bundled: 'A sinistra: un riquadro arrotondato con la scritta GrpCat.of, che contiene una fila di quattro punti 0, 1, 2, 3 e le parole «sostegno e istanza di Group». A destra: quattro punti sopra due punti, con frecce da 0, 1, 2, 3 a 0, 1, 0, 1, dentro un riquadro tratteggiato con la scritta f.hom.'

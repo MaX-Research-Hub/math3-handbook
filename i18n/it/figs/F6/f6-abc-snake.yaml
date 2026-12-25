@@ -1,0 +1,4 @@
+'(a)~the snake lemma': '(a)~il lemma del serpente'
+'(b)~the rows $0 \to \mathbb{Z}/2 \to \mathbb{Z}/4 \to \mathbb{Z}/2 \to 0$': '(b)~le righe $0 \to \mathbb{Z}/2 \to \mathbb{Z}/4 \to \mathbb{Z}/2 \to 0$'
+alt:
+  f6-abc-snake: 'A sinistra: una griglia con i nuclei di a, b, c in alto, le righe A, B, C, 0 e 0, A'', B'', C'' in mezzo e i conuclei di a, b, c in basso, con una lunga freccia curva delta che parte da ker c, gira attorno al lato destro e al fondo e arriva a coker a. A destra: la stessa griglia per le righe 0, Z/2, Z/4, Z/2, 0 e le applicazioni verticali 0, 2, 0, dove ogni nucleo e ogni conucleo è un gruppo di ordine 2 e delta è un isomorfismo.'

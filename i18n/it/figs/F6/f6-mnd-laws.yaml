@@ -1,0 +1,4 @@
+'(a)~the unit laws on $[a,b]$': '(a)~le leggi unitarie su $[a,b]$'
+'(b)~the associative law': '(b)~la legge associativa'
+alt:
+  f6-mnd-laws: 'A sinistra: [a, b] a sinistra e a destra, con [[a, b]] sopra e [[a], [b]] sotto; eta_T e T(eta) escono dalla copia di sinistra e mu entra nella copia di destra. A destra: un quadrato da [[[a], [b]], [[a, b]]] a [a, b, a, b], passando per [[a, b], [a, b]] lungo T(mu) e per [[a], [b], [a, b]] lungo mu_T.'

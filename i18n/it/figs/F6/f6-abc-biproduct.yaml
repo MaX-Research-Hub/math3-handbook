@@ -1,0 +1,4 @@
+'(a)~a biproduct': '(a)~un biprodotto'
+'(b)~the biproduct $\mathbb{Z} \oplus \mathbb{Z}$ in $\mathsf{Ab}$': '(b)~il biprodotto $\mathbb{Z} \oplus \mathbb{Z}$ in $\mathsf{Ab}$'
+alt:
+  f6-abc-biproduct: 'A sinistra: A, A più B e B in fila. Le frecce curve i_1 da A e i_2 da B entrano al centro, e le frecce curve p_1 e p_2 ne escono, con le cinque equazioni nella didascalia. A destra: la stessa figura per Z, Z al quadrato e Z, con le matrici delle quattro applicazioni sotto: i vettori colonna (1, 0) e (0, 1) e i vettori riga (1 0) e (0 1), e la somma di due matrici uguale alla matrice identità.'

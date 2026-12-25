@@ -1,0 +1,4 @@
+'(a)~the right Kan extension': '(a)~l''estensione di Kan destra'
+'(b)~$\operatorname{Ran}_K F$ for $K \colon \mathsf{1} \to \mathsf{2}$': '(b)~$\operatorname{Ran}_K F$ per $K \colon \mathsf{1} \to \mathsf{2}$'
+alt:
+  f6-kan-right: 'A sinistra: un triangolo di categorie. C in alto a sinistra, D sotto di esso con la freccia K, ed E a destra con la freccia F da C. Una freccia tratteggiata Ran K F va da D a E, e una freccia doppia epsilon è interna al triangolo. A destra: una colonna di tre punti sull''oggetto 0 e un punto sull''oggetto 1, con frecce da ciascuno dei tre punti al singolo punto.'

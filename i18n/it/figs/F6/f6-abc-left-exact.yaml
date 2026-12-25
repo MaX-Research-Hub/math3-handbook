@@ -1,0 +1,5 @@
+'(a)~a short exact sequence': '(a)~una successione esatta corta'
+'$\text{not onto}$': '$\text{non epi}$'
+'(b)~after $\operatorname{Hom}(\mathbb{Z}/2, -)$': '(b)~dopo $\operatorname{Hom}(\mathbb{Z}/2, -)$'
+alt:
+  f6-abc-left-exact: 'A sinistra: la riga 0, Z, Z, Z/2, 0 con le frecce 2 e mod 2. A destra: la riga 0, 0, 0, Z/2, 0 ottenuta applicando Hom(Z/2, −), con la freccia da 0 a Z/2 segnata come non suriettiva e i due gruppi Hom scritti sotto.'

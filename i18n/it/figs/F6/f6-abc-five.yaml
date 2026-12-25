@@ -1,0 +1,8 @@
+'epi': 'epi'
+'iso': 'iso'
+'iso?': 'iso?'
+'mono': 'mono'
+'(a)~the five lemma': '(a)~il lemma dei cinque'
+'(b)~the chase for $a_3$ mono': '(b)~l''inseguimento per $a_3$ mono'
+alt:
+  f6-abc-five: 'A sinistra: due file, da A_1 ad A_5 e da B_1 a B_5, con le frecce verticali da a_1 ad a_5, con le scritte epi, iso, iso?, iso e mono; quella centrale ha un punto di domanda. A destra: gli elementi z, y, x, f_3(x) nella fila superiore e z primo, a_2(y), a_3(x), 0 in quella inferiore, uniti da frecce numerate da 1 a 6, nell''ordine dei passi dell''inseguimento.'

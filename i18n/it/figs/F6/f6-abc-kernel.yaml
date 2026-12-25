@@ -1,0 +1,4 @@
+'(a)~the Smith normal form of $A$': '(a)~la forma normale di Smith di $A$'
+'(b)~the kernel and the cokernel': '(b)~il nucleo e il conucleo'
+alt:
+  f6-abc-kernel: 'A sinistra: l''equazione matriciale P A Q = D con la matrice P, 2 per 2, la matrice A 2 per 3, la matrice Q 3 per 3 e la matrice D 2 per 3 con diagonale 2 e 6. A destra: la riga 0, Z, Z al cubo, Z al quadrato, Z/2 più Z/6, 0 con le frecce k, A e q, e la formula di k sotto.'

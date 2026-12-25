@@ -1,0 +1,4 @@
+'(a)~$e$ is an equalizer of $p$ and $q$': '(a)~$e$ è un equalizzatore di $p$ e $q$'
+'(b)~the cover of $\{a, b\}$ by $\{a\}$ and $\{b\}$': '(b)~il ricoprimento di $\{a, b\}$ con $\{a\}$ e $\{b\}$'
+alt:
+  f6-shv-equalizer: 'A sinistra: F di U, una freccia verso il prodotto delle F di U_i, e due frecce parallele p e q da esso al prodotto delle F delle intersezioni. A destra: due diagrammi di punti. Nel primo, quattro punti a sinistra vanno con frecce a quattro punti a destra, uno per uno. Nel secondo, due punti 0 e 1 a sinistra vanno alle coppie 0 0 e 1 1 tra le quattro coppie a destra; le coppie 0 1 e 1 0 non sono raggiunte da nessuna freccia.'

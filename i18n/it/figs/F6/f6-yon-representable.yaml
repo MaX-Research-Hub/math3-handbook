@@ -1,0 +1,4 @@
+'(a)~subsets $S \subseteq X$': '(a)~sottoinsiemi $S \subseteq X$'
+'(b)~maps $\chi \colon X \to \{0, 1\}$': '(b)~applicazioni $\chi \colon X \to \{0, 1\}$'
+alt:
+  f6-yon-representable: 'Due cubi affiancati. A sinistra: i sottoinsiemi di {1, 2, 3}, dall''insieme vuoto in basso a 123 in alto. A destra: le parole 000, 100, 010, 001, 110, 101, 011, 111 nelle stesse posizioni.'

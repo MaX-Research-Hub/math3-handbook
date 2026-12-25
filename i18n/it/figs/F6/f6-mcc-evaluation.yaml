@@ -1,0 +1,2 @@
+alt:
+  f6-mcc-evaluation: 'A sinistra: una tabella con quattro righe, le applicazioni (0, 0), (0, 1), (1, 0) e (1, 1) da Y a Z, e due colonne y = 0 e y = 1. Ogni elemento è il valore dell''applicazione in y. A destra: la matrice 2 per 8 di ev con righe (1 0 0 1 0 0 0 0) e (0 0 0 0 1 0 0 1), e sotto di essa la formula ev(A ⊗ v) = A v.'

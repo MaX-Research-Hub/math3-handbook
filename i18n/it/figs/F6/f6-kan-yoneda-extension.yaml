@@ -1,0 +1,4 @@
+'(a)~the graph $P$': '(a)~il grafo $P$'
+'(b)~$(\operatorname{Lan}_{\mathsf{y}} F)(P)$, a circle': '(b)~$(\operatorname{Lan}_{\mathsf{y}} F)(P)$, una circonferenza'
+alt:
+  f6-kan-yoneda-extension: 'A sinistra: un triangolo orientato con vertici p, q e r e archi e 1 da p a q, e 2 da q a r ed e 3 da r a p. A destra: una circonferenza con tre punti p, q e r su di essa, e i tre archi tra loro con le scritte e 1, e 2 ed e 3.'

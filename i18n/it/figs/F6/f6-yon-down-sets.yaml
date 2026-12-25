@@ -1,0 +1,4 @@
+'(a)~divisors of 12': '(a)~divisori di 12'
+'(b)~its 10 down-sets': '(b)~i 10 insiemi discendenti'
+alt:
+  f6-yon-down-sets: 'A sinistra: i divisori di 12 come diagramma, 1 in basso, 2 e 3 sopra di esso, 4 e 6 sopra di loro, 12 in cima. A destra: dieci insiemi di divisori, dall''insieme vuoto in fondo a tutti e sei i divisori in cima, con archi che rappresentano le inclusioni; i sei insiemi della forma insieme discendente di x sono in colore.'

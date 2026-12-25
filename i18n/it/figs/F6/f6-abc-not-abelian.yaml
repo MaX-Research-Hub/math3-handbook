@@ -1,0 +1,5 @@
+'$\text{free}$': '$\text{liberi}$'
+'(a)~two cokernels of $2$': '(a)~due conuclei di $2$'
+'(b)~$2$ is an epimorphism among free groups': '(b)~$2$ è un epimorfismo tra gruppi liberi'
+alt:
+  f6-abc-not-abelian: 'A sinistra: una freccia 2 da Z a Z, e dal secondo Z una freccia verso l''alto a Z/2 segnata Ab e una freccia verso il basso a 0 segnata «liberi», per il conucleo in ciascuna categoria. A destra: una freccia 2 da Z a Z seguita da due frecce parallele g e h da Z a Z^n, con l''implicazione da g di 2 uguale a h di 2 a g uguale a h sotto.'

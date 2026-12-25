@@ -1,0 +1,4 @@
+'(a)~associativity': '(a)~associatività'
+'(b)~the ring $\mathbb{Z}/6$': '(b)~l''anello $\mathbb{Z}/6$'
+alt:
+  f6-mcc-monoid-object: 'A sinistra: un pentagono di frecce da (MM)M a M. Il cammino superiore va da alpha a M(MM), poi 1 ⊗ mu a MM, poi mu verso il basso a M. Il cammino inferiore va da mu ⊗ 1 a MM, poi mu a M. A destra: la tavola di moltiplicazione sei per sei di Z/6, con righe e colonne numerate da 0 a 5. L''elemento nella riga a e nella colonna b è a b mod 6, e la riga e la colonna dell''1 ripetono le intestazioni.'

@@ -1,0 +1,4 @@
+'(a)~the coimage and the image': '(a)~la coimmagine e l''immagine'
+'(b)~$f(x) = 2x$ from $\mathbb{Z}/12$ to $\mathbb{Z}/8$': '(b)~$f(x) = 2x$ da $\mathbb{Z}/12$ a $\mathbb{Z}/8$'
+alt:
+  f6-abc-coimage-image: 'A sinistra: una fila ker f, A, B, coker f con le frecce, e sotto A e B gli oggetti coim f e im f, con una freccia verso il basso da A a coim f, una freccia tratteggiata f barra da coim f a im f e una freccia verso l''alto da im f a B. A destra: la stessa figura per f uguale a 2 da Z/12 a Z/8, con il nucleo generato da 4, la coimmagine Z/12 modulo questo sottogruppo, l''immagine generata da 2 e il conucleo Z/8 modulo l''immagine.'

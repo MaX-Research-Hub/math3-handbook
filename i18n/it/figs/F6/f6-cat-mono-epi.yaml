@@ -1,0 +1,4 @@
+'(a)~a monomorphism $m$': '(a)~un monomorfismo $m$'
+'(b)~an epimorphism $e$': '(b)~un epimorfismo $e$'
+alt:
+  f6-cat-mono-epi: 'Due diagrammi. A sinistra: Z con due frecce parallele g e h verso X, e una freccia m da X a Y. A destra: X con una freccia e verso Y, e due frecce parallele g e h da Y a Z.'

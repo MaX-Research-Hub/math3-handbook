@@ -1,0 +1,4 @@
+'(a)~natural in $X$': '(a)~naturale in $X$'
+'(b)~natural in $F$': '(b)~naturale in $F$'
+alt:
+  f6-yon-naturality: 'Due quadrati. A sinistra: in alto theta da Nat(Hom(−, X), F) a F(X); in basso theta da Nat(Hom(−, X''), F) a F(X''); le frecce verso il basso sono la composizione con Hom(−, h) e F(h). A destra: lo stesso schema con F e G, e le frecce verso il basso sono la composizione con beta e beta_X.'

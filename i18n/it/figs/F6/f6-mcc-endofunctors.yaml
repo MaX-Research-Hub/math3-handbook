@@ -1,0 +1,3 @@
+'(a)~associativity of $\mu$': '(a)~associatività di $\mu$'
+alt:
+  f6-mcc-endofunctors: 'A sinistra: un quadrato con (T ⊗ T) ⊗ T in alto a sinistra, T ⊗ T in alto a destra e in basso a sinistra, e T in basso a destra. Le frecce sono 1 ⊗ mu, cioè T(mu), lungo il lato superiore, mu ⊗ 1, cioè mu in T, lungo il lato sinistro, e mu sugli altri due lati. A destra: lo stesso quadrato con gli elementi: (1, (2, (0, a))) in alto a sinistra, (1, (2, a)) in alto a destra, (0, (0, a)) in basso a sinistra e (0, a) in basso a destra.'

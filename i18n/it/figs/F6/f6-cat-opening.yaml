@@ -1,0 +1,6 @@
+'(a)~free group': '(a)~gruppo libero'
+'(b)~polynomials': '(b)~polinomi'
+'(c)~product': '(c)~prodotto'
+'(d)~least upper bound': '(d)~estremo superiore'
+alt:
+  f6-cat-opening: 'Quattro piccoli diagrammi affiancati. (a) S entra in F(S), S va in G lungo f, e una freccia tratteggiata va da F(S) a G. (b) R entra in R[x], R va in S lungo phi, e una freccia tratteggiata va da R[x] a S e manda x in s. (c) Z in alto con le frecce f e g verso X e Y, e una freccia tratteggiata da Z a X per Y, che ha le proiezioni su X e su Y. (d) a e b in basso, con frecce verso il loro estremo superiore e verso c, e una freccia tratteggiata dall''estremo superiore a c.'

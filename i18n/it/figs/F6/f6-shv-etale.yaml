@@ -1,0 +1,4 @@
+'(a)~a section over two intervals': '(a)~una sezione su due intervalli'
+'(b)~no jump over a connected set': '(b)~nessun salto su un connesso'
+alt:
+  f6-shv-etale: 'A sinistra: due rette orizzontali, i fogli alle altezze 0 e 1, sopra un asse che è la retta reale. Sull''intervallo da 0 a 1 la sezione segue il foglio inferiore, e sull''intervallo da 2 a 3 il foglio superiore. A destra: gli stessi due fogli sull''intervallo da 0 a 3, con una sezione disegnata sul foglio inferiore e un percorso tratteggiato che salta dal foglio inferiore a quello superiore e non è una sezione.'

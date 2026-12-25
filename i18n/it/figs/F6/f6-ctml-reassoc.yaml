@@ -1,0 +1,4 @@
+'(a)~\texttt{square}: $f \gg g = h \gg k$': '(a)~\texttt{square}: $f \gg g = h \gg k$'
+'(b)~\texttt{square\_assoc}: $f \gg g \gg l = h \gg k \gg l$': '(b)~\texttt{square\_assoc}: $f \gg g \gg l = h \gg k \gg l$'
+alt:
+  f6-ctml-reassoc: 'A sinistra: un quadrato con W in alto a sinistra, X in alto a destra, Y in basso a sinistra e Z in basso a destra, con le frecce f, g, h, k. A destra: lo stesso quadrato con una freccia in più l da Z a un insieme con due elementi.'

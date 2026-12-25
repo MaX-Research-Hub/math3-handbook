@@ -1,0 +1,7 @@
+'objects and morphisms in \texttt{Type 0}': 'oggetti e morfismi in \texttt{Type 0}'
+'$\text{9 maps}$': '$\text{9 applicazioni}$'
+'$\text{8 maps}$': '$\text{8 applicazioni}$'
+'objects in \texttt{Type 0 : Type 1}': 'oggetti in \texttt{Type 0 : Type 1}'
+'morphisms in \texttt{M : Type 1}': 'morfismi in \texttt{M : Type 1}'
+alt:
+  f6-ctml-universes: 'Tre pannelli. A sinistra: i numeri da 0 a 3 su una retta, con frecce tra i vicini e la scritta u = v = 0. Al centro: i tipi Bool e Fin 3, con frecce nei due versi per le 9 e le 8 applicazioni tra i due, e la scritta u = 1 e v = 0. A destra: un solo oggetto stella con dei cappi, uno per ogni elemento di un monoide M in Type 1, e la scritta u = 0 e v = 1.'

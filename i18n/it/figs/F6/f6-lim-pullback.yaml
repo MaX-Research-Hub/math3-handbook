@@ -1,0 +1,4 @@
+'(a)~the pullback square': '(a)~il quadrato di pullback'
+'(b)~$X \times_Z Y$ inside $X \times Y$': '(b)~$X \times_Z Y$ dentro $X \times Y$'
+alt:
+  f6-lim-pullback: 'A sinistra: un quadrato con P in alto a sinistra, Y in alto a destra, X in basso a sinistra e Z in basso a destra, con un segno d''angolo in P; sopra di esso T con frecce verso X e Y e una freccia tratteggiata verso P. A destra: una griglia di quattro colonne da 0 a 3 e tre righe da 0 a 2; i sei punti in cui la colonna e la riga hanno la stessa parità sono in colore.'

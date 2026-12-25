@@ -1,0 +1,4 @@
+'(a)~associativity': '(a)~associatività'
+'(b)~the identities': '(b)~le identità'
+alt:
+  f6-cat-axioms: 'Due diagrammi. A sinistra: gli oggetti W, X, Y e Z in fila con le frecce f, g e h tra i vicini. Una freccia curva sopra va da W a Y con la scritta g dopo f, un''altra va da X a Z con la scritta h dopo g, e una freccia lunga sotto va da W a Z con la scritta h dopo g dopo f. A destra: un triangolo con X, X e Y, dove l''identità di X seguita da f dà f, e un triangolo con X, Y e Y, dove f seguita dall''identità di Y dà f.'

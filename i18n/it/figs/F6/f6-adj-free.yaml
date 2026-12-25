@@ -1,0 +1,4 @@
+'(a)~the universal property': '(a)~la proprietà universale'
+'(b)~$\bar\varphi$ on six words': '(b)~$\bar\varphi$ su sei parole'
+alt:
+  f6-adj-free: 'A sinistra: un triangolo con S a sinistra, U F(S) in alto a destra e U(S₃) in basso a destra; eta va da S a U F(S), phi da S a U(S₃), e una freccia tratteggiata U(phi-bar) da U F(S) a U(S₃). A destra: sei parole del gruppo libero in colonna, ciascuna con una freccia verso la sua immagine in S₃.'

@@ -1,0 +1,4 @@
+'(a)~the left Kan extension': '(a)~l''estensione di Kan sinistra'
+'(b)~$\operatorname{Lan}_K F$ for $K \colon \mathsf{1} \to \mathsf{2}$': '(b)~$\operatorname{Lan}_K F$ per $K \colon \mathsf{1} \to \mathsf{2}$'
+alt:
+  f6-kan-left: 'A sinistra: un triangolo di categorie. C in alto a sinistra, D sotto di esso con la freccia K, ed E a destra con la freccia F da C. Una freccia tratteggiata Lan K F va da D a E, e una freccia doppia eta è interna al triangolo. A destra: due colonne di tre punti, sugli oggetti 0 e 1 della categoria 2. Le frecce collegano ogni punto della prima colonna al punto alla stessa altezza nella seconda.'

@@ -1,0 +1,6 @@
+'\texttt{Or.inl\ (ha\ :\ a)}': '\texttt{Or.inl\ (ha\ :\ a)}'
+'\texttt{Or.inr\ (hb\ :\ b)}': '\texttt{Or.inr\ (hb\ :\ b)}'
+'or': 'o'
+'\texttt{Or.elim\ h\ f\ g}': '\texttt{Or.elim\ h\ f\ g}'
+alt:
+  f4-typ-or-cases: 'A sinistra, una casella h : a ∨ b si divide in due caselle: Or.inl ha, con ha : a, e Or.inr hb, con hb : b. Da ogni casella una freccia va verso destra, con la scritta f : a → c e g : b → c. Le due frecce si incontrano nella casella c. Sotto: Or.elim h f g : c.'

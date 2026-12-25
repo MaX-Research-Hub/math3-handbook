@@ -1,0 +1,6 @@
+'formal statements': 'enunciati formali'
+'tied': 'legati'
+'a reason': 'con un motivo'
+'neither yet': 'ancora né l''uno né l''altro'
+alt:
+  f4-m3l-coverage: 'Grafico a barre impilate orizzontale con una barra per ogni volume che ha una libreria: F1, A1, A2, N1, N2, D1, P1, S1, S11 e S23. Ogni barra suddivide gli enunciati formali del volume in legati, con un motivo, e ancora né l''uno né l''altro. F1: 216 legati, 1 con un motivo. A1: 284 legati. A2: 4 con un motivo, 292 né l''uno né l''altro. N1: 325 legati. N2: 258 né l''uno né l''altro. D1: 305 né l''uno né l''altro. P1: 153 legati, 90 né l''uno né l''altro. S1: 14 legati. S11: 29 legati, 21 con un motivo. S23: 103 legati.'

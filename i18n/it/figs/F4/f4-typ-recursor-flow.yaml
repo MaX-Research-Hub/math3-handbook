@@ -1,0 +1,9 @@
+'\texttt{fact\ 4}': '\texttt{fact\ 4}'
+'\texttt{fact\ 3}': '\texttt{fact\ 3}'
+'\texttt{fact\ 2}': '\texttt{fact\ 2}'
+'\texttt{fact\ 1}': '\texttt{fact\ 1}'
+'\texttt{fact\ 0}': '\texttt{fact\ 0}'
+'\textit{down: ask}': '\textit{giù: chiedere}'
+'\textit{up: multiply}': '\textit{su: moltiplicare}'
+alt:
+  f4-typ-recursor-flow: 'Due file di cinque caselle. La fila superiore, da sinistra a destra: fact 4, fact 3, fact 2, fact 1, fact 0, collegate da frecce verso destra, ciascuna con il caso usato: n + 1 per le prime quattro, e una freccia verso il basso da fact 0 al valore 1. La fila inferiore, da destra a sinistra: 1, 1 = 1 · 1, 2 = 2 · 1, 6 = 3 · 2, 24 = 4 · 6, collegate da frecce verso sinistra.'

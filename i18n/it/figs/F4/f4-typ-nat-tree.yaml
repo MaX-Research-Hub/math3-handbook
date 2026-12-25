@@ -1,0 +1,6 @@
+'\texttt{succ}': '\texttt{succ}'
+'\texttt{zero}': '\texttt{zero}'
+'\texttt{3\ =\ Nat.succ\ (Nat.succ\ (Nat.succ\ Nat.zero))}': '\texttt{3\ =\ Nat.succ\ (Nat.succ\ (Nat.succ\ Nat.zero))}'
+'the number of each subtree on its right': 'a destra di ogni sottoalbero, il suo numero'
+alt:
+  f4-typ-nat-tree: 'Una catena verticale di quattro nodi. Dall''alto: succ, succ, succ e zero, ciascuno unito a quello sotto. Accanto alla catena, il termine Nat.succ (Nat.succ (Nat.succ Nat.zero)) e il numero 3 che lo rappresenta. Accanto a ciascun nodo, il numero rappresentato dal sottoalbero che parte da quel nodo: 3, 2, 1 e 0.'

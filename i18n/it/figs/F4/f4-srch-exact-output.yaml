@@ -1,0 +1,13 @@
+'Search.lean': 'Search.lean'
+'\texttt{import\ Mathlib}': '\texttt{import\ Mathlib}'
+'\texttt{example\ (a\ b\ c\ :\ $\mathbb{R}$)\ (h\ :\ a\ $\le$\ b)\ :}': '\texttt{example\ (a\ b\ c\ :\ $\mathbb{R}$)\ (h\ :\ a\ $\le$\ b)\ :}'
+'\texttt{\ \ \ \ a\ +\ c\ $\le$\ b\ +\ c\ :=\ by\ exact?}': '\texttt{\ \ \ \ a\ +\ c\ $\le$\ b\ +\ c\ :=\ by\ exact?}'
+'the cursor is on \texttt{exact?}': 'il cursore è su \texttt{exact?}'
+'Infoview': 'Infoview'
+'1 goal': '1 goal'
+'Messages': 'Messages'
+'\texttt{Try\ this:}': '\texttt{Try\ this:}'
+'\texttt{[apply]}': '\texttt{[apply]}'
+'\texttt{exact\ add\_le\_add\_left\ h\ c}': '\texttt{exact\ add\_le\_add\_left\ h\ c}'
+alt:
+  f4-srch-exact-output: 'Due pannelli. Il pannello sinistro è l''editor con tre righe: import Mathlib, e un esempio con l''ipotesi h : a ≤ b e la meta a + c ≤ b + c, dimostrato tramite exact?, che è sottolineato. Il pannello destro è l''infoview: l''obiettivo con le ipotesi a b c : ℝ e h : a ≤ b, e sotto il messaggio Try this: [apply] exact add_le_add_left h c, con [apply] come pulsante.'

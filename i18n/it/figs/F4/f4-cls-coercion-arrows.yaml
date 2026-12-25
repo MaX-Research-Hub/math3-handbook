@@ -1,0 +1,8 @@
+'\texttt{Nat.cast}': '\texttt{Nat.cast}'
+'\texttt{Int.cast}': '\texttt{Int.cast}'
+'\texttt{Rat.cast}': '\texttt{Rat.cast}'
+'\texttt{Complex.ofReal}': '\texttt{Complex.ofReal}'
+'equal to the path: \texttt{Int.cast\_natCast}': 'uguale al percorso: \texttt{Int.cast\_natCast}'
+'equal to the path: \texttt{Rat.cast\_intCast}': 'uguale al percorso: \texttt{Rat.cast\_intCast}'
+alt:
+  f4-cls-coercion-arrows: 'Cinque tipi in fila, ℕ, ℤ, ℚ, ℝ e ℂ, con frecce segnate Nat.cast, Int.cast, Rat.cast e Complex.ofReal. Una freccia curva sopra va da ℕ a ℚ, con la scritta Nat.cast e il lemma Int.cast_natCast. Una freccia curva sotto va da ℤ a ℝ, con la scritta Int.cast e il lemma Rat.cast_intCast.'

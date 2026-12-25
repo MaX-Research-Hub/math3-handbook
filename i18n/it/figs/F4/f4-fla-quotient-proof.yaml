@@ -1,0 +1,5 @@
+'\texttt{range\ T}': '\texttt{range\ T}'
+'\texttt{Submodule.mkQ}': '\texttt{Submodule.mkQ}'
+'\texttt{quotKerEquivRange\ T}': '\texttt{quotKerEquivRange\ T}'
+alt:
+  f4-fla-quotient-proof: 'A sinistra: un quadrato V attraversato da quattro linee oblique parallele, le classi laterali; quella per l''origine è ker T, in colore. Al centro: una linea verticale V / ker T con quattro punti, uno per ogni classe laterale, e frecce dalle classi ai punti. A destra: una linea verticale, l''immagine di T, con quattro punti e frecce dai punti del quoziente a questi, con la scritta quotKerEquivRange. Il punto di ker T va a 0.'

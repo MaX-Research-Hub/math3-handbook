@@ -1,0 +1,11 @@
+'\texttt{case\ h}': '\texttt{case\ h}'
+'the case name': 'il nome del caso'
+'variables and their types': 'variabili e i loro tipi'
+'\texttt{ha\ :\ m\ =\ a\ +\ a}': '\texttt{ha\ :\ m\ =\ a\ +\ a}'
+'hypotheses: a name and a statement': 'ipotesi: un nome e un enunciato'
+'\texttt{hb\ :\ n\ =\ b\ +\ b}': '\texttt{hb\ :\ n\ =\ b\ +\ b}'
+'the target: what is left to prove': 'la meta: ciò che resta da dimostrare'
+'you may use': 'puoi usare'
+'you must prove': 'devi dimostrare'
+alt:
+  f4-ide-goal-anatomy: 'Uno stato con l''obiettivo con sei righe in una casella grigia: caso h; m n a : ℕ; ha : m = a + a; b : ℕ; hb : n = b + b; ⊢ m + n = a + b + (a + b). Etichette a destra indicano le parti: il nome del caso, le variabili con il loro tipo, le ipotesi con i loro nomi ed enunciati, e la meta dopo il tornello. Una nota a sinistra dice che le righe sopra il tornello sono ciò che puoi usare e la riga sotto è ciò che devi dimostrare.'

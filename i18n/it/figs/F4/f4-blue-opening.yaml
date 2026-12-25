@@ -1,0 +1,6 @@
+'proved': 'dimostrato'
+'stated': 'enunciato'
+'ready': 'pronto'
+'waits': 'in attesa'
+alt:
+  f4-blue-opening: 'Grafo a strati di 94 punti in 17 colonne, con linee grigie sottili che collegano ogni punto ai punti delle colonne successive che lo usano. Le prime colonne contengono 13 e 14 punti, le ultime uno o due. La maggior parte dei punti nelle prime otto colonne è di colore verde acqua pieno, dimostrati; i punti con il solo contorno verde acqua, enunciati, sono sparsi nella parte centrale; 13 punti blu, pronti, sono al bordo della parte dimostrata; alcuni punti grigi, in attesa, sono all''estrema destra.'

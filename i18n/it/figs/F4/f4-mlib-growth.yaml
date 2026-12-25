@@ -1,0 +1,8 @@
+'$\text{year}$': '$\text{anno}$'
+'million lines': 'milioni di righe'
+'port': 'trasferimento'
+'mathlib3': 'mathlib3'
+'Mathlib 4': 'Mathlib 4'
+'8712 files': '8712 file'
+alt:
+  f4-mlib-growth: 'Un grafico del numero di righe di codice in funzione dell''anno, dal 2017 al 2027. La curva di mathlib3 parte vicino a zero nel 2017 e sale fino a circa 1,08 milioni di righe nel luglio 2023, dove si interrompe. La curva di Mathlib 4 parte da 0,16 milioni nel gennaio 2023, balza a 1,23 milioni nel luglio 2023 durante il trasferimento, zona ombreggiata, e sale a 2,37 milioni di righe nel novembre 2026.'

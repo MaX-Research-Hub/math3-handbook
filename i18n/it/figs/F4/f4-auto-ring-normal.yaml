@@ -1,0 +1,6 @@
+'write the power': 'scrivi la potenza'
+'distribute': 'distribuisci'
+'sort the variables': 'ordina le variabili'
+'add equal monomials': 'somma i monomi uguali'
+alt:
+  f4-auto-ring-normal: 'Due colonne di espressioni con frecce verso il basso. A sinistra: (a + b) al quadrato, poi (a + b)(a + b), poi aa + ab + ba + bb, poi a al quadrato + ab + ab + b al quadrato. A destra: (a - b) al quadrato + 4ab, poi (a - b)(a - b) + 4ab, poi aa - ab - ba + bb + 4ab, poi a al quadrato - ab - ab + b al quadrato + 4ab. I passaggi sono con le scritte «scrivi la potenza», «distribuisci» e «ordina le variabili». Entrambe le colonne terminano con una freccia con la scritta «somma i monomi uguali», in un unico riquadro: a al quadrato + 2ab + b al quadrato.'

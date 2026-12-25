@@ -1,0 +1,5 @@
+'none': 'nessuna'
+'lines of Lean': 'righe di Lean'
+'words of A1, in hundreds': 'parole di A1, in centinaia'
+alt:
+  f4-fla-file-size: 'Grafico a barre con sei coppie di barre, per le Sezioni 9.2-9.7. Le barre scure danno le righe di Lean: 49, 67, 36, 14, 41 e 37. Le barre chiare danno le parole della sezione corrispondente di A1, in centinaia: circa 19, 13, 23, nessuna per 9.5, 15 e 15. La barra scura di 9.3 è la più alta ed è circa cinque volte la sua barra chiara.'

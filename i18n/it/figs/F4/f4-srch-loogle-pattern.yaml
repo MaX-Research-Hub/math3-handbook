@@ -1,0 +1,13 @@
+'710 use \texttt{Real.log}': '710 usano \texttt{Real.log}'
+'34 use all the constants': '34 usano tutte le costanti'
+'step 1: constants': 'passo 1: costanti'
+'1 contains the pattern': '1 contiene il pattern'
+'step 2: unification': 'passo 2: unificazione'
+'pattern': 'pattern'
+'\texttt{Real.log\ }\textcolor{accent}{\texttt{?x}}\texttt{\ $\le$\ }\textcolor{accent}{\texttt{?x}}\texttt{\ -\ 1}': '\texttt{Real.log\ }\textcolor{accent}{\texttt{?x}}\texttt{\ $\le$\ }\textcolor{accent}{\texttt{?x}}\texttt{\ -\ 1}'
+'\texttt{Real.log\ x\ $\le$\ x\ -\ 1}': '\texttt{Real.log\ x\ $\le$\ x\ -\ 1}'
+'yes, \textcolor{accent}{\texttt{?x}} := \texttt{x}': 'sì, \textcolor{accent}{\texttt{?x}} := \texttt{x}'
+'\texttt{1\ -\ x$^{-1}$\ $\le$\ Real.log\ x}': '\texttt{1\ -\ x$^{-1}$\ $\le$\ Real.log\ x}'
+'no: another form': 'no: un''altra forma'
+alt:
+  f4-srch-loogle-pattern: 'A sinistra tre barre di larghezza decrescente: 710 dichiarazioni usano Real.log, 34 usano tutte le costanti del pattern e 1 contiene il pattern. A destra il pattern Real.log ?x ≤ ?x - 1 con il buco ?x in colore, e sotto due conclusioni. Real.log x ≤ x - 1 corrisponde con ?x uguale a x, ed è segnata sì. 1 - x⁻¹ ≤ Real.log x usa le stesse costanti ma ha un''altra forma, ed è segnata no.'

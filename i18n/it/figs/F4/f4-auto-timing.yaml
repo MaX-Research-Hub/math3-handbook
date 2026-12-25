@@ -1,0 +1,7 @@
+'milliseconds': 'millisecondi'
+'\texttt{ring}': '\texttt{ring}'
+'\texttt{linarith}': '\texttt{linarith}'
+'\texttt{omega}': '\texttt{omega}'
+'\texttt{grind}': '\texttt{grind}'
+alt:
+  f4-auto-timing: 'Un grafico con n da 2 a 16 in orizzontale e il tempo in millisecondi su scala logaritmica da 10 a 10 000 in verticale. La curva di ring cresce sempre da circa 140 ms a n = 2 a circa 10 000 ms a n = 16. Le curve di grind e linarith restano comprese tra 60 e 230 ms, mentre la curva di omega resta tra 10 e 90 ms.'

@@ -1,0 +1,9 @@
+'\texttt{Fin\ 1}': '\texttt{Fin\ 1}'
+'\texttt{Fin\ 2}': '\texttt{Fin\ 2}'
+'\texttt{Fin\ 3}': '\texttt{Fin\ 3}'
+'\texttt{Fin\ 4}': '\texttt{Fin\ 4}'
+'\texttt{Fin\ 5}': '\texttt{Fin\ 5}'
+'\texttt{Fin\ 6}': '\texttt{Fin\ 6}'
+'\texttt{fun\ n\ =>\ (n\ :\ Fin\ (n\ +\ 1))}': '\texttt{fun\ n\ =>\ (n\ :\ Fin\ (n\ +\ 1))}'
+alt:
+  f4-typ-dependent: 'Sei colonne di punti sopra i numeri da 0 a 5 su un asse orizzontale con la scritta ℕ. Sopra n c''è una colonna di n + 1 punti, di tipo Fin (n + 1), con il suo tipo scritto in cima. Il punto più alto di ogni colonna, il termine n, è in colore, e una linea unisce questi punti da colonna a colonna: la funzione dipendente fun n => (n : Fin (n + 1)).'

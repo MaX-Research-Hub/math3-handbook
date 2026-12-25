@@ -63,4 +63,4 @@ Leggi i capitoli in ordine. Ciascuno usa i capitoli precedenti.
 
 ## Alla fine del libro
 
-Alla fine del libro c'è la @sec:s12-milestone-check, lunga come il test «Sei pronto?». Le risposte a entrambi i test sono nella @sec:s12-answers. Se superi la verifica di tappa, sei pronto per S14, *Funzioni lineari*, che usa le rette parallele, i triangoli simili e le distanze di questo libro. S14 richiede anche S13, *Dati e probabilità*.
+Alla fine del libro c'è la @sec:s12-milestone-check, lunga come il test «Sei pronto?». Le risposte a entrambi i test sono in @sec:s12-answers. Se superi la verifica di tappa, sei pronto per S14, *Funzioni lineari*, che usa le rette parallele, i triangoli simili e le distanze di questo libro. S14 richiede anche S13, *Dati e probabilità*.

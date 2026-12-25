@@ -75,7 +75,7 @@ Una famiglia può spendere al massimo 120 per i biglietti. Un biglietto per adul
 :::
 
 ::: exercise exr:hpl-workshop2 {level=2}
-Nel laboratorio di @sec:hpl-stories il guadagno ora è 40 per un tavolo e 10 per una sedia. Trova il piano migliore e il guadagno corrispondente.
+Nel laboratorio della @sec:hpl-stories il guadagno ora è 40 per un tavolo e 10 per una sedia. Trova il piano migliore e il guadagno corrispondente.
 :::
 
 ::: exercise exr:hpl-segment {level=2}
@@ -95,7 +95,7 @@ Sia $c < d$. Dimostra che il sistema $y - mx > c$, $y - mx < d$ ha soluzioni, e 
 :::
 
 ::: exercise exr:hpl-whole-corner {level=3}
-Le rette $ax + by = c$ e $dx + ey = f$ hanno coefficienti interi $a$, $b$, $c$, $d$, $e$, $f$, con $ae - bd = 1$ oppure $ae - bd = -1$. Dimostra che si intersecano in un punto a coordinate intere. Spiega perché il primo laboratorio di @sec:hpl-stories ha un vertice a coordinate intere, mentre il secondo no.
+Le rette $ax + by = c$ e $dx + ey = f$ hanno coefficienti interi $a$, $b$, $c$, $d$, $e$, $f$, con $ae - bd = 1$ oppure $ae - bd = -1$. Dimostra che si intersecano in un punto a coordinate intere. Spiega perché il primo laboratorio della @sec:hpl-stories ha un vertice a coordinate intere, mentre il secondo no.
 :::
 
 ## Parliamone

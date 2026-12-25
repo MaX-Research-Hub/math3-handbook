@@ -51,4 +51,4 @@ Il Capitolo 6 non usa i vettori dei Capitoli da 1 a 5. Puoi quindi leggere le du
 
 ## In fondo al libro
 
-In fondo al libro c'è la @sec:s23-milestone-check, lunga quanto il test «Sei pronto?». Le risposte a entrambi i test sono nella @sec:s23-answers. Se superi la verifica di tappa, sei pronto per S24, *Precalcolo*, l'ultimo libro dello scaffale della scuola.
+In fondo al libro c'è la @sec:s23-milestone-check, lunga quanto il test «Sei pronto?». Le risposte a entrambi i test sono in @sec:s23-answers. Se superi la verifica di tappa, sei pronto per S24, *Precalcolo*, l'ultimo libro dello scaffale della scuola.

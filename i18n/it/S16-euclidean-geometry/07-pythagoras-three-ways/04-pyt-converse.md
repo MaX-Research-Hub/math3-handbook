@@ -33,7 +33,7 @@ Disegna un angolo retto con vertice $F$ (Assioma 4) e sui suoi lati scegli i pun
 La dimostrazione usa il teorema stesso, nel triangolo $DEF$. Non è un circolo vizioso: usiamo il teorema, già dimostrato, per dimostrare un enunciato diverso, il suo inverso.
 
 ::: example ex:pyt-rope (La corda e i muratori)
-La corda di @fig:pyt-opening ha lati 3, 4 e 5, e $9 + 16 = 25$, quindi per il @thm:pyt-converse l'angolo opposto al lato 5 è retto. Un muratore che controlla l'angolo di una stanza segna 3 m su una parete e 4 m sull'altra. Se i punti distano 5 m, l'angolo è retto. Se distano 5.1 m, l'angolo è maggiore di un angolo retto, come mostra il teorema successivo. Per un edificio grande, il muratore usa un multiplo: 6 m, 8 m e 10 m, oppure 9 m, 12 m e 15 m.
+La corda della @fig:pyt-opening ha lati 3, 4 e 5, e $9 + 16 = 25$, quindi per il @thm:pyt-converse l'angolo opposto al lato 5 è retto. Un muratore che controlla l'angolo di una stanza segna 3 m su una parete e 4 m sull'altra. Se i punti distano 5 m, l'angolo è retto. Se distano 5.1 m, l'angolo è maggiore di un angolo retto, come mostra il teorema successivo. Per un edificio grande, il muratore usa un multiplo: 6 m, 8 m e 10 m, oppure 9 m, 12 m e 15 m.
 :::
 
 ## Acutangolo o ottusangolo

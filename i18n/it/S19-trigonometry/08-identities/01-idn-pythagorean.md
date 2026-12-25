@@ -41,7 +41,7 @@ $$ 1 + \tan^2 t = \frac{1}{\cos^2 t} . $$ {#eq:idn-tangent}
 :::
 
 ::: proof
-Dividiamo entrambi i membri di @eq:idn-pythagorean per $\cos^2 t$:
+Dividiamo entrambi i membri dell'@eq:idn-pythagorean per $\cos^2 t$:
 $$ \frac{\sin^2 t}{\cos^2 t} + 1 = \frac{1}{\cos^2 t} . $$
 Il primo termine è $\left(\frac{\sin t}{\cos t}\right)^2 = \tan^2 t$.
 :::
@@ -66,7 +66,7 @@ Per esempio, $\left(\frac35\right)^2 + \left(\frac45\right)^2 = 1$. Quindi esist
 ::: example ex:idn-sum-abs (Una disuguaglianza)
 Dimostra che $|\sin t| + |\cos t| \ge 1$ per ogni $t$.
 
-Entrambi i membri sono positivi o nulli, quindi basta confrontare i loro quadrati. Per @eq:idn-pythagorean,
+Entrambi i membri sono positivi o nulli, quindi basta confrontare i loro quadrati. Per l'@eq:idn-pythagorean,
 $$ \big(|\sin t| + |\cos t|\big)^2 = \sin^2 t + 2|\sin t \cos t| + \cos^2 t = 1 + 2|\sin t\cos t| \ge 1 . $$
 L'uguaglianza vale esattamente quando $\sin t = 0$ oppure $\cos t = 0$, cioè nei multipli di $\frac{\pi}{2}$.
 :::

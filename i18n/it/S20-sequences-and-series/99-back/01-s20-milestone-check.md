@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Questa verifica è l'ultima prova del libro. Ha 15 domande, con una o più domande per ogni capitolo. Rispondi alle domande da 1 a 12 con carta e matita, senza calcolatrice. Per le domande da 13 a 15 puoi usare la calcolatrice. Di solito servono circa 60 minuti. Le risposte sono nella @sec:s20-answers, e ogni risposta indica il capitolo da rileggere.
+Questa verifica è l'ultima prova del libro. Ha 15 domande, con una o più domande per ogni capitolo. Rispondi alle domande da 1 a 12 con carta e matita, senza calcolatrice. Per le domande da 13 a 15 puoi usare la calcolatrice. Di solito servono circa 60 minuti. Le risposte sono in @sec:s20-answers, e ogni risposta indica il capitolo da rileggere.
 
 ## Le domande
 

@@ -55,4 +55,4 @@ Fai il test «Sei pronto?» nelle pagine seguenti. Ti dice quali parti dei libri
 
 ## Alla fine del libro
 
-In fondo al libro c'è la @sec:s17-milestone-check, lunga quanto il test «Sei pronto?». Le risposte sono nella @sec:s17-answers. Se superi la verifica di tappa, sei pronto per S18 Esponenziali e logaritmi, e più avanti per S24 Verso l'analisi.
+In fondo al libro c'è la @sec:s17-milestone-check, lunga quanto il test «Sei pronto?». Le risposte sono in @sec:s17-answers. Se superi la verifica di tappa, sei pronto per S18 Esponenziali e logaritmi, e più avanti per S24 Verso l'analisi.

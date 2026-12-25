@@ -16,7 +16,7 @@ Dimostra che ogni equazione ha una soluzione nell'intervallo dato.
 
 ::: exercise exr:int-bisection-steps {level=1}
 1. Quanti passi di bisezione su $[0, 1]$ richiede l'@eq:int-bisection-steps con $\tau = 10^{-6}$? Con $\tau = 10^{-12}$?
-2. Esegui a mano quattro passi del @alg:bisection per $x^2 - 3$ su $[1, 2]$. A quale numero tendono gli intervalli?
+2. Esegui a mano quattro passi dell'@alg:bisection per $x^2 - 3$ su $[1, 2]$. A quale numero tendono gli intervalli?
 :::
 
 ::: exercise exr:int-fixed-check {level=1}

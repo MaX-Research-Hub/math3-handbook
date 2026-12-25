@@ -25,9 +25,9 @@ per un numero intero $k$. Se $a > 1$ oppure $a < -1$, l'equazione non ha soluzio
 :::
 
 ::: proof
-I numeri in @eq:teq-sine sono soluzioni, poiché $\sin(\pi - \alpha) = \sin\alpha = a$ e il seno ha periodo $2\pi$.
+I numeri nell'@eq:teq-sine sono soluzioni, poiché $\sin(\pi - \alpha) = \sin\alpha = a$ e il seno ha periodo $2\pi$.
 
-Sia ora $x$ una soluzione qualsiasi. Esiste un intero $k$ tale che $y = x - 2k\pi$ appartiene all'intervallo $\left[-\frac{\pi}{2}, \frac{3\pi}{2}\right)$ e $\sin y = a$. Se $y \le \frac{\pi}{2}$, allora $y = \alpha$ per la definizione di arcoseno. Se $y > \frac{\pi}{2}$, allora $\pi - y$ appartiene a $\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)$ e $\sin(\pi - y) = \sin y = a$. Quindi $\pi - y = \alpha$, cioè $y = \pi - \alpha$. In entrambi i casi $x = y + 2k\pi$ ha la forma in @eq:teq-sine.
+Sia ora $x$ una soluzione qualsiasi. Esiste un intero $k$ tale che $y = x - 2k\pi$ appartiene all'intervallo $\left[-\frac{\pi}{2}, \frac{3\pi}{2}\right)$ e $\sin y = a$. Se $y \le \frac{\pi}{2}$, allora $y = \alpha$ per la definizione di arcoseno. Se $y > \frac{\pi}{2}$, allora $\pi - y$ appartiene a $\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)$ e $\sin(\pi - y) = \sin y = a$. Quindi $\pi - y = \alpha$, cioè $y = \pi - \alpha$. In entrambi i casi $x = y + 2k\pi$ ha la forma nell'@eq:teq-sine.
 :::
 
 Le due liste di soluzioni costituiscono la **soluzione generale** dell'equazione: una formula, con un intero $k$, che dà ogni soluzione e nient'altro.
@@ -60,7 +60,7 @@ che scriviamo come $x = \pm\beta + 2k\pi$. Se $a > 1$ oppure $a < -1$, l'equazio
 :::
 
 ::: proof
-Il coseno è pari, quindi $\cos(-\beta) = \cos\beta = a$, e il suo periodo è $2\pi$. Quindi i numeri in @eq:teq-cosine sono soluzioni. Sia $x$ una soluzione qualsiasi e scegli $k$ tale che $y = x - 2k\pi$ appartenga a $(-\pi, \pi]$. Se $y \ge 0$, allora $y = \beta$ per la definizione di arcocoseno. Se $y < 0$, allora $-y$ appartiene a $(0, \pi)$ e $\cos(-y) = a$, quindi $-y = \beta$.
+Il coseno è pari, quindi $\cos(-\beta) = \cos\beta = a$, e il suo periodo è $2\pi$. Quindi i numeri nell'@eq:teq-cosine sono soluzioni. Sia $x$ una soluzione qualsiasi e scegli $k$ tale che $y = x - 2k\pi$ appartenga a $(-\pi, \pi]$. Se $y \ge 0$, allora $y = \beta$ per la definizione di arcocoseno. Se $y < 0$, allora $-y$ appartiene a $(0, \pi)$ e $\cos(-y) = a$, quindi $-y = \beta$.
 :::
 
 ::: example ex:teq-cos (L'equazione $\cos x = -\frac12$)

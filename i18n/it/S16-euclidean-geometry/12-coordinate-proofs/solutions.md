@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ::: answer chk:cop-axes
 1. $\left( \frac{-3 + 7}{2}, \frac{5 - 1}{2} \right) = (2, 2)$.
-2. Per @eq:cop-section con $m = 2$ e $n = 1$: $\left( \frac{0 + 2 \cdot 9}{3}, \frac{0 + 2 \cdot 6}{3} \right) = (6, 4)$.
+2. Per l'@eq:cop-section con $m = 2$ e $n = 1$: $\left( \frac{0 + 2 \cdot 9}{3}, \frac{0 + 2 \cdot 6}{3} \right) = (6, 4)$.
 3. I piedi esistono per il @thm:pll-perpendicular-exists. La dimostrazione del @thm:cop-coordinates usa l'assioma delle parallele attraverso il @cor:pll-perp-to-parallel: una retta perpendicolare all'asse $y$ incontra ogni retta verticale e le è perpendicolare.
 :::
 
@@ -35,7 +35,7 @@ reviewed_by: ""
 
 ::: answer chk:cop-circles
 1. $(x + 4)^2 + (y - 1)^2 = 16 + 1 - 8 = 9$, quindi il centro è $(-4, 1)$ e il raggio è 3.
-2. Per @eq:cop-tangent, $x - 3y = 10$.
+2. Per l'@eq:cop-tangent, $x - 3y = 10$.
 3. Sostituisci $y = 4 - x$: $x^2 + (4 - x)^2 = 4$ dà $x^2 - 4x + 6 = 0$, con discriminante $16 - 24 < 0$. Quindi la retta non incontra la circonferenza.
 :::
 
@@ -78,7 +78,7 @@ Sia $P = (1, 1)$, $Q = (5, 3)$ e $R = (3, 7)$. Allora $PQ^2 = 16 + 4 = 20$, $QR^
 :::
 
 ::: solution exr:cop-tangent-line
-Per @eq:cop-tangent, $3x - 4y = 25$ in $(3, -4)$, e $-5x = 25$, cioè $x = -5$, in $(-5, 0)$.
+Per l'@eq:cop-tangent, $3x - 4y = 25$ in $(3, -4)$, e $-5x = 25$, cioè $x = -5$, in $(-5, 0)$.
 :::
 
 ::: solution exr:cop-centroid-numbers
@@ -124,7 +124,7 @@ Qui $a = 4$, $b = -2$ e $c = 6$. Quindi $H = \left( 0, \frac{12}{4} \right) = (0
 ::: solution exr:cop-line-circle
 (a) $x^2 + (2x - 5)^2 = 10$ dà $5x^2 - 20x + 15 = 0$, cioè $x^2 - 4x + 3 = 0$. Quindi $x = 1$ oppure $x = 3$, e i punti sono $(1, -3)$ e $(3, 1)$.
 
-(b) $x^2 + (2x + k)^2 = 5$ dà $5x^2 + 4kx + k^2 - 5 = 0$. Il discriminante è $16k^2 - 20(k^2 - 5) = 100 - 4k^2$. È nullo quando $k = 5$ oppure $k = -5$. Verifica: per @exr:cop-distance-line la distanza dall'origine alla retta $2x - y = -k$ è $\frac{|k|}{\sqrt5} = \sqrt5$, che è il raggio.
+(b) $x^2 + (2x + k)^2 = 5$ dà $5x^2 + 4kx + k^2 - 5 = 0$. Il discriminante è $16k^2 - 20(k^2 - 5) = 100 - 4k^2$. È nullo quando $k = 5$ oppure $k = -5$. Verifica: per l'@exr:cop-distance-line la distanza dall'origine alla retta $2x - y = -k$ è $\frac{|k|}{\sqrt5} = \sqrt5$, che è il raggio.
 :::
 
 ::: solution exr:cop-trapezoid-midsegment
@@ -152,7 +152,7 @@ Il passo da $P$ a $Q$ è $\frac12$ del passo da $A$ a $C$, e il passo da $Q$ a $
 :::
 
 ::: hint exr:cop-distance-line
-(a) Verifica che $F$ soddisfa l'equazione di $\ell$, e che $OF \perp \ell$: se $p$ e $q$ non sono 0, i coefficienti angolari sono $\frac{q}{p}$ e $-\frac{p}{q}$. Allora $OF^2 = \frac{(p^2 + q^2) r^2}{(p^2 + q^2)^2}$. Per il @thm:iso-shortest, $OF$ è la distanza. (b) Nelle coordinate con origine in $(x_0, y_0)$ e le stesse direzioni, le nuove coordinate sono $X = x - x_0$ e $Y = y - y_0$, e $\ell$ diventa $pX + qY = r - p x_0 - q y_0$. Per @ex:cop-foot, la retta $2x - y = 1$ e il punto $(6, 1)$ danno $\frac{|12 - 1 - 1|}{\sqrt5} = 2\sqrt5$.
+(a) Verifica che $F$ soddisfa l'equazione di $\ell$, e che $OF \perp \ell$: se $p$ e $q$ non sono 0, i coefficienti angolari sono $\frac{q}{p}$ e $-\frac{p}{q}$. Allora $OF^2 = \frac{(p^2 + q^2) r^2}{(p^2 + q^2)^2}$. Per il @thm:iso-shortest, $OF$ è la distanza. (b) Nelle coordinate con origine in $(x_0, y_0)$ e le stesse direzioni, le nuove coordinate sono $X = x - x_0$ e $Y = y - y_0$, e $\ell$ diventa $pX + qY = r - p x_0 - q y_0$. Per l'@ex:cop-foot, la retta $2x - y = 1$ e il punto $(6, 1)$ danno $\frac{|12 - 1 - 1|}{\sqrt5} = 2\sqrt5$.
 :::
 
 ::: hint exr:cop-line-points

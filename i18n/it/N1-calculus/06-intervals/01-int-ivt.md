@@ -56,7 +56,7 @@ Il ciclo mantiene la regola $f(a) < 0 \le f(b)$, quindi per la dimostrazione del
 $$ \frac{b - a}{2^n} \le \tau , \qquad\text{cioè}\qquad n \ge \log_2 \frac{b - a}{\tau} . $$ {#eq:int-bisection-steps}
 Per $[1, 2]$ e $\tau = 10^{-6}$ ciò dà $n = 20$, poiché $2^{20} = 1048576$. Ogni passo costa il calcolo di un valore di $f$ e fa guadagnare una cifra binaria della radice, quindi servono circa 3.3 passi per una cifra decimale. Se $f(a) > 0 > f(b)$, esegui l'algoritmo su $-f$.
 
-Il programma Go qui sotto è il ciclo del @alg:bisection in `float64`. Ha una regola di arresto in più: quando il punto medio non è più strettamente compreso tra $a$ e $b$, i due estremi sono numeri `float64` contigui e nessun'altra bisezione è possibile.
+Il programma Go qui sotto è il ciclo dell'@alg:bisection in `float64`. Ha una regola di arresto in più: quando il punto medio non è più strettamente compreso tra $a$ e $b$, i due estremi sono numeri `float64` contigui e nessun'altra bisezione è possibile.
 
 ```go file=examples/N1/bisection/bisect_float.go region=findroot
 lo, hi = a, b

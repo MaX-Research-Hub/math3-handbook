@@ -20,19 +20,19 @@ Le coordinate forniscono un metodo, e il metodo non richiede un'idea nuova per o
 
 Una dimostrazione sintetica funziona bene quando l'enunciato riguarda gli angoli. Il teorema dell'angolo alla circonferenza (@thm:cir-inscribed) dice che tutti gli angoli alla circonferenza sullo stesso arco sono uguali. Con le coordinate, un angolo è difficile da esprimere: in questo libro possiamo solo dire se è un angolo retto. La dimostrazione sintetica del Capitolo 8 usa i triangoli isosceli e la somma degli angoli, ed è breve.
 
-Le radici quadrate rendono i calcoli lunghi. L'incentro di un triangolo si trova sulle bisettrici degli angoli. Le sue coordinate contengono le lunghezze dei lati, che sono radici quadrate (@exr:cop-incentre). La dimostrazione di @thm:ctr-incentre nel Capitolo 9 usa solo triangoli congruenti.
+Le radici quadrate rendono i calcoli lunghi. L'incentro di un triangolo si trova sulle bisettrici degli angoli. Le sue coordinate contengono le lunghezze dei lati, che sono radici quadrate (@exr:cop-incentre). La dimostrazione del @thm:ctr-incentre nel Capitolo 9 usa solo triangoli congruenti.
 
 Una dimostrazione sintetica spesso mostra perché un teorema è vero. La dimostrazione della retta di Eulero nel Capitolo 9 mostra i triangoli $GAH$ e $GDO$ con rapporto 2, e questo spiega il numero 2 in $GH = 2\,OG$. La dimostrazione con le coordinate mostra che il numero 2 è corretto, ma l'algebra non mostra da dove viene.
 
 La scelta sbagliata degli assi nel @pit:cop-special-position è un rischio del metodo. Una dimostrazione sintetica ha il suo rischio: una figura che mostra solo un caso, per esempio un triangolo acutangolo quando il teorema vale anche per quelli ottusangoli.
 
 ::: remark rem:cop-both (Usare entrambi)
-Molte buone dimostrazioni usano entrambi gli strumenti. Si scelgono gli assi con un'idea sintetica, per esempio l'altezza da $A$ come asse $y$ in @sec:cop-centres. Oppure si trova un fatto con un calcolo e poi si cerca un motivo sintetico breve. Un risultato trovato con le coordinate spesso suggerisce la dimostrazione sintetica, e una figura spesso suggerisce gli assi giusti.
+Molte buone dimostrazioni usano entrambi gli strumenti. Si scelgono gli assi con un'idea sintetica, per esempio l'altezza da $A$ come asse $y$ nella @sec:cop-centres. Oppure si trova un fatto con un calcolo e poi si cerca un motivo sintetico breve. Un risultato trovato con le coordinate spesso suggerisce la dimostrazione sintetica, e una figura spesso suggerisce gli assi giusti.
 :::
 
 ## Le coordinate e gli assiomi
 
-In @sec:cop-axes abbiamo costruito gli assi a partire dagli assiomi dei Capitoli 1-3. Ogni punto ha ricevuto una coppia di numeri (@thm:cop-coordinates), e la distanza tra due punti è data dalla formula della distanza (@eq:cop-distance). Quindi un piano che soddisfa i nostri assiomi è una copia dell'insieme di tutte le coppie di numeri reali, con la formula della distanza come distanza.
+Nella @sec:cop-axes abbiamo costruito gli assi a partire dagli assiomi dei Capitoli 1-3. Ogni punto ha ricevuto una coppia di numeri (@thm:cop-coordinates), e la distanza tra due punti è data dalla formula della distanza (@eq:cop-distance). Quindi un piano che soddisfa i nostri assiomi è una copia dell'insieme di tutte le coppie di numeri reali, con la formula della distanza come distanza.
 
 Vale anche l'inverso. Prendi le coppie di numeri reali come punti, gli insiemi delle soluzioni delle equazioni $px + qy = r$ come rette, e la formula della distanza come distanza. Con un po' di lavoro, che non facciamo qui, si può verificare che questo modello soddisfa tutti e otto gli assiomi di questo libro. Hilbert usò un modello simile per mostrare che i suoi assiomi di geometria non si contraddicono a vicenda, purché i numeri reali non si contraddicano [@hilbert1902]. Quindi gli assiomi descrivono esattamente un piano, a meno della scelta degli assi, e il piano delle coordinate di S10 è quel piano.
 
@@ -46,7 +46,7 @@ Ogni teorema di questo libro è un anello di una catena che risale agli assiomi.
 
 ## Dove portano queste idee
 
-Le coordinate sono la base dei prossimi volumi. In S17 i grafici delle funzioni vivono nel piano delle coordinate. In S23 un punto diventa una freccia dall'origine, e il prodotto scalare di due frecce dà un criterio breve per le rette perpendicolari che misura anche gli angoli. Questo risponde alla debolezza delle coordinate rispetto agli angoli. Nell'analisi la tangente a una curva si trova dalla sua equazione, come abbiamo trovato la tangente a una circonferenza in @sec:cop-circles. Nell'algebra lineare gli assi possono avere un numero qualsiasi di dimensioni.
+Le coordinate sono la base dei prossimi volumi. In S17 i grafici delle funzioni vivono nel piano delle coordinate. In S23 un punto diventa una freccia dall'origine, e il prodotto scalare di due frecce dà un criterio breve per le rette perpendicolari che misura anche gli angoli. Questo risponde alla debolezza delle coordinate rispetto agli angoli. Nell'analisi la tangente a una curva si trova dalla sua equazione, come abbiamo trovato la tangente a una circonferenza nella @sec:cop-circles. Nell'algebra lineare gli assi possono avere un numero qualsiasi di dimensioni.
 
 ::: check chk:cop-compare
 1. Indica un teorema di questo libro per cui secondo te è migliore una dimostrazione con le coordinate, e uno per cui è migliore una dimostrazione sintetica. Dai un motivo per ciascuno.

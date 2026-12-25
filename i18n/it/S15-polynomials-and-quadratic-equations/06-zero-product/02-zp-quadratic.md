@@ -18,7 +18,7 @@ $$ ax^2 + bx + c = 0, $$ {#eq:zp-standard}
 dove $a$, $b$ e $c$ sono numeri e $a \ne 0$. I numeri $a$, $b$ e $c$ sono i coefficienti dell'equazione, e @eq:zp-standard è la sua forma normale.
 :::
 
-Il membro di sinistra di @eq:zp-standard è un polinomio di secondo grado, come nel Capitolo 3. La condizione $a \ne 0$ è importante. Se $a = 0$, l'equazione è $bx + c = 0$, che è lineare, e in S11 l'abbiamo risolta.
+Il membro di sinistra dell'@eq:zp-standard è un polinomio di secondo grado, come nel Capitolo 3. La condizione $a \ne 0$ è importante. Se $a = 0$, l'equazione è $bx + c = 0$, che è lineare, e in S11 l'abbiamo risolta.
 
 ::: definition def:zp-root (Radice)
 Un numero $r$ è una **radice** di un polinomio $p$ quando $p(r) = 0$. Le radici di $p$ sono le soluzioni dell'equazione $p(x) = 0$, e le chiamiamo anche **radici** di questa equazione.

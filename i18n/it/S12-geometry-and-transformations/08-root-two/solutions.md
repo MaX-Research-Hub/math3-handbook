@@ -64,7 +64,7 @@ $1.7^2 = 2.89$ e $1.8^2 = 3.24$, quindi $1.7 < \sqrt{3} < 1.8$. Poi $1.73^2 = 2.
 :::
 
 ::: solution exr:irr-on-line
-Segna $\sqrt{2}$ e $-\sqrt{2}$ come nel @alg:irr-compass e nel @chk:irr-real-line. Per $1 + \sqrt{2}$, metti il compasso su 1 e aprilo fino al vertice opposto di un quadrato di lato 1 sul segmento da 1 a 2. Ruotalo verso destra.
+Segna $\sqrt{2}$ e $-\sqrt{2}$ come nell'@alg:irr-compass e nel @chk:irr-real-line. Per $1 + \sqrt{2}$, metti il compasso su 1 e aprilo fino al vertice opposto di un quadrato di lato 1 sul segmento da 1 a 2. Ruotalo verso destra.
 :::
 
 ::: solution exr:irr-root-three

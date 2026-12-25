@@ -95,7 +95,7 @@ Una palla viene lanciata verticalmente verso l'alto dalla mano e, dopo $t$ secon
 :::
 
 ::: exercise exr:zp-other-root {level=3}
-L'equazione $2x^2 + bx - 6 = 0$ ha la radice 2. Trova $b$ e l'altra radice. Fallo in due modi: una volta scomponendo e una volta con @eq:zp-sum-of-roots.
+L'equazione $2x^2 + bx - 6 = 0$ ha la radice 2. Trova $b$ e l'altra radice. Fallo in due modi: una volta scomponendo e una volta con l'@eq:zp-sum-of-roots.
 :::
 
 ::: exercise exr:zp-square-of-quadratic {level=3}

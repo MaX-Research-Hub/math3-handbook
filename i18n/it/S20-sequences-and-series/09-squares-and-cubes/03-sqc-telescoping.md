@@ -56,7 +56,7 @@ $$ \frac{n^3}{3} < P_n < \frac{(n + 1)^3}{3}. $$
 :::
 
 ::: proof
-Per @thm:sqc-squares, $P_n - \frac{n^3}{3} = \frac{n^2}{2} + \frac{n}{6} > 0$. Inoltre $\frac{(n + 1)^3}{3} = \frac{n^3}{3} + n^2 + n + \frac13$, quindi
+Per il @thm:sqc-squares, $P_n - \frac{n^3}{3} = \frac{n^2}{2} + \frac{n}{6} > 0$. Inoltre $\frac{(n + 1)^3}{3} = \frac{n^3}{3} + n^2 + n + \frac13$, quindi
 $$ \frac{(n + 1)^3}{3} - P_n = \frac{n^2}{2} + \frac{5n}{6} + \frac13 > 0. $$
 :::
 

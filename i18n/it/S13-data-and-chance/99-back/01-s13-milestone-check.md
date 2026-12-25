@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Questa verifica controlla il traguardo del libro: calcolare la probabilità di un evento in due o tre fasi con esiti equiprobabili, con un diagramma ad albero o una tabella degli esiti, e metterla alla prova con un esperimento. Ha 15 domande, una o due per ogni capitolo. Risolvile con matita e carta quadrettata, senza calcolatrice. La maggior parte delle persone impiega circa 45 minuti. Le risposte sono nella @sec:s13-answers e ogni risposta indica la sezione da rileggere.
+Questa verifica controlla il traguardo del libro: calcolare la probabilità di un evento in due o tre fasi con esiti equiprobabili, con un diagramma ad albero o una tabella degli esiti, e metterla alla prova con un esperimento. Ha 15 domande, una o due per ogni capitolo. Risolvile con matita e carta quadrettata, senza calcolatrice. La maggior parte delle persone impiega circa 45 minuti. Le risposte sono in @sec:s13-answers e ogni risposta indica la sezione da rileggere.
 
 ## I dati e i loro grafici
 

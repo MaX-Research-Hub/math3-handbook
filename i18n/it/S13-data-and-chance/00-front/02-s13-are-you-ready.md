@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Questo test verifica le competenze che questo libro riprende dai libri precedenti. Ha 15 domande. Rispondi con la matita e senza calcolatrice. La maggior parte delle persone impiega circa 30 minuti. Le risposte sono in fondo al libro, nella @sec:s13-answers, e ogni risposta indica il libro e il capitolo che insegnano quella competenza.
+Questo test verifica le competenze che questo libro riprende dai libri precedenti. Ha 15 domande. Rispondi con la matita e senza calcolatrice. La maggior parte delle persone impiega circa 30 minuti. Le risposte sono in fondo al libro, in @sec:s13-answers, e ogni risposta indica il libro e il capitolo che insegnano quella competenza.
 
 Se ne fai giuste 13 o più, inizia dal Capitolo 1. Se sbagli due o più domande su un argomento, leggi prima i capitoli indicati nelle risposte per quell'argomento. Le domande sulle frazioni e sui rapporti sono le più importanti, perché ogni probabilità in questo libro è una frazione.
 

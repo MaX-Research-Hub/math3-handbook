@@ -43,7 +43,7 @@ Trova la retta di tendenza dei punti $(1, 4)$, $(2, 5)$, $(3, 9)$, $(4, 10)$, $(
 :::
 
 ::: exercise exr:trd-sum-errors {level=2}
-Trova i sei errori dei punti di @exr:trd-groups rispetto alla retta di quell'esercizio, e sommali.
+Trova i sei errori dei punti dell'@exr:trd-groups rispetto alla retta di quell'esercizio, e sommali.
 :::
 
 ::: exercise exr:trd-shift {level=2}

@@ -38,7 +38,7 @@ Questo è l'@ex:spa-two-angles del Capitolo 2, dove abbiamo trovato lo stesso ri
 ::: example ex:hgt-river (La larghezza di un fiume)
 Un albero sorge sulla sponda opposta di un fiume. Da un punto $B$ sulla sponda vicina, di fronte all'albero, l'elevazione della sua cima è $40^\circ$. Da un punto $A$ a 15 m più lontano dal fiume, sulla stessa retta, è $28^\circ$. Trova l'altezza dell'albero e la larghezza del fiume.
 
-Per @eq:hgt-two-angles con $d = 15$, $\alpha = 28^\circ$ e $\beta = 40^\circ$,
+Per l'@eq:hgt-two-angles con $d = 15$, $\alpha = 28^\circ$ e $\beta = 40^\circ$,
 $$ h = \frac{15 \tan 28^\circ \tan 40^\circ}{\tan 40^\circ - \tan 28^\circ} \approx \frac{15 \cdot 0.5317 \cdot 0.8391}{0.3074} \approx 21.77 \text{ m}. $$
 La larghezza del fiume è $FB = \frac{h}{\tan 40^\circ} \approx 25.95$ m. In questo passaggio abbiamo usato il valore esatto di $h$, non quello arrotondato.
 :::
@@ -63,7 +63,7 @@ Un clinometro misura un angolo con una precisione di circa un grado. Quanto è g
 |---|---|---|---|
 | $h$ (m) | 19.46 | 21.77 | 24.50 |
 
-Un errore di un grado cambia l'altezza di più del 10%. Il motivo sta nel denominatore di @eq:hgt-two-angles. La differenza $\tan \beta - \tan \alpha$ è piccola quando i due angoli sono vicini, e un piccolo errore su un numero piccolo è un grande errore nel quoziente.
+Un errore di un grado cambia l'altezza di più del 10%. Il motivo sta nel denominatore dell'@eq:hgt-two-angles. La differenza $\tan \beta - \tan \alpha$ è piccola quando i due angoli sono vicini, e un piccolo errore su un numero piccolo è un grande errore nel quoziente.
 
 ::: pitfall pit:hgt-close-angles (Punti troppo vicini)
 Se $A$ e $B$ sono molto vicini, i due angoli sono quasi uguali e il risultato è inaffidabile. Scegli i punti in modo che gli angoli differiscano di $10^\circ$ o più. Misura ogni angolo più volte e usa la media.

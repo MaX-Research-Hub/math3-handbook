@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Questa verifica è l'ultima prova del libro. Ha 15 domande, una o due per ogni capitolo. Falle con la matita e senza calcolatrice, e controlla ogni risposta nell'equazione iniziale. Quasi tutti impiegano circa 20 minuti. Le risposte sono nella @sec:s11-answers, e ogni risposta indica la sezione da rileggere.
+Questa verifica è l'ultima prova del libro. Ha 15 domande, una o due per ogni capitolo. Falle con la matita e senza calcolatrice, e controlla ogni risposta nell'equazione iniziale. Quasi tutti impiegano circa 20 minuti. Le risposte sono in @sec:s11-answers, e ogni risposta indica la sezione da rileggere.
 
 ## Le domande
 

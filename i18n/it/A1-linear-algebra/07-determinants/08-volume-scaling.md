@@ -43,7 +43,7 @@ Il valore assoluto dimentica il segno di $\det A$. Il segno dice se l'applicazio
 Un elenco ordinato di $n$ vettori $\mathbf{v}_1, \dots, \mathbf{v}_n$ in $\mathbb{R}^n$ è [orientato positivamente]{.idx} se la matrice che ha questi vettori come righe ha determinante positivo, e [orientato negativamente]{.idx} se ha determinante negativo. In $\mathbb{R}^3$ un elenco orientato positivamente si dice anche destrorso. Se i vettori si muovono in modo continuo e non diventano mai linearmente dipendenti, il determinante varia in modo continuo e non è mai 0, quindi conserva il proprio segno.
 :::
 
-Questa è la forma esatta della regola della mano destra del @rem:right-hand. Sia $\mathbf{u} \times \mathbf{v} \neq \mathbf{0}$. Per @eq:det-triple e la @prop:triple-product,
+Questa è la forma esatta della regola della mano destra dell'@rem:right-hand. Sia $\mathbf{u} \times \mathbf{v} \neq \mathbf{0}$. Per l'@eq:det-triple e la @prop:triple-product,
 $$ \det \begin{bmatrix} \mathbf{u} \\ \mathbf{v} \\ \mathbf{u} \times \mathbf{v} \end{bmatrix} = \mathbf{u} \cdot (\mathbf{v} \times (\mathbf{u} \times \mathbf{v})) = (\mathbf{u} \times \mathbf{v}) \cdot (\mathbf{u} \times \mathbf{v}) = \lVert \mathbf{u} \times \mathbf{v} \rVert^2 > 0 . $$
 Quindi $\mathbf{u}$, $\mathbf{v}$, $\mathbf{u} \times \mathbf{v}$ è sempre destrorso, come $\mathbf{e}_1$, $\mathbf{e}_2$, $\mathbf{e}_3$. La regola con le dita della mano destra serve solo a riconoscere l'orientamento di $\mathbf{e}_1$, $\mathbf{e}_2$, $\mathbf{e}_3$ nei nostri disegni.
 

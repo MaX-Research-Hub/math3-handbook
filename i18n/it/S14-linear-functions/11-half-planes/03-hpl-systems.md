@@ -44,7 +44,7 @@ $$p \times \frac{x_1 + x_2}{2} + q \times \frac{y_1 + y_2}{2} = \frac{(px_1 + qy
 Sia $px_1 + qy_1$ sia $px_2 + qy_2$ sono al più $r$, quindi la loro somma è al più $2r$ e la sua metà è al più $r$. Le dimostrazioni per $<$, $\geq$ e $>$ sono analoghe. Se i due punti soddisfano ogni disequazione di un sistema, allora con questo ragionamento anche il punto medio soddisfa ogni disequazione.
 :::
 
-I due quadranti del controesempio in @sec:hpl-above contengono $(1, 1)$ e $(-1, -1)$, ma non il loro punto medio. Quindi, per la @prop:hpl-midpoint, non sono la regione di alcun sistema di disequazioni lineari.
+I due quadranti del controesempio nella @sec:hpl-above contengono $(1, 1)$ e $(-1, -1)$, ma non il loro punto medio. Quindi, per la @prop:hpl-midpoint, non sono la regione di alcun sistema di disequazioni lineari.
 
 ::: example ex:hpl-empty (Un controesempio: nessuna regione)
 Il sistema $y > x + 2$ e $y < x - 1$ non ha soluzioni. Le rette di confine sono parallele. Il primo semipiano è sopra la retta più alta e il secondo è sotto la retta più bassa. Una soluzione dovrebbe soddisfare $x + 2 < y < x - 1$, quindi $x + 2 < x - 1$, cioè $2 < -1$, il che è falso. Un sistema di disequazioni, come un sistema di equazioni, può non avere soluzioni.

@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Questo test controlla le competenze dei libri precedenti che servono in questo libro. Ha 15 domande. Svolgile con la matita e senza calcolatrice. La maggior parte delle persone impiega circa 20 minuti. Le risposte sono in fondo al libro, nella @sec:s23-answers, e ogni risposta indica il capitolo di un libro precedente che insegna quella competenza.
+Questo test controlla le competenze dei libri precedenti che servono in questo libro. Ha 15 domande. Svolgile con la matita e senza calcolatrice. La maggior parte delle persone impiega circa 20 minuti. Le risposte sono in fondo al libro, in @sec:s23-answers, e ogni risposta indica il capitolo di un libro precedente che insegna quella competenza.
 
 Se rispondi correttamente 13 domande o più, inizia dal Capitolo 1. Se sbagli una domanda, leggi il capitolo indicato dalla sua risposta prima di arrivare al capitolo di questo libro che ne ha bisogno. Le domande da 1 a 4 servono per i Capitoli da 1 a 5. Le domande da 5 a 9 servono per i Capitoli 6 e 11. Le domande da 10 a 15 servono per i Capitoli 3 e da 8 a 10.
 

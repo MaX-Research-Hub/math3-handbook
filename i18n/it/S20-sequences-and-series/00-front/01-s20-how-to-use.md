@@ -41,4 +41,4 @@ Ti serve una calcolatrice con i tasti $x^y$ e $\log$ per i Capitoli 4, 5 e 11. U
 
 ## Prima di iniziare
 
-Fai il test «Sei pronto?» nelle pagine seguenti. Ti indica quali parti dei libri precedenti rileggere. Alla fine del libro c'è la @sec:s20-milestone-check, con le risposte nella @sec:s20-answers. Se la superi, sei pronto per S21, *Calcolo combinatorio e probabilità*, e per S23, *Vettori e numeri complessi*.
+Fai il test «Sei pronto?» nelle pagine seguenti. Ti indica quali parti dei libri precedenti rileggere. Alla fine del libro c'è la @sec:s20-milestone-check, con le risposte in @sec:s20-answers. Se la superi, sei pronto per S21, *Calcolo combinatorio e probabilità*, e per S23, *Vettori e numeri complessi*.

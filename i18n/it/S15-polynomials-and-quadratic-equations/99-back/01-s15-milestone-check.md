@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Questa verifica è la prova finale del libro. Ha 15 domande, almeno una per ogni capitolo. Falla a matita e senza calcolatrice. Fai un disegno quando ti può essere utile. Di solito bastano circa 30 minuti. Le risposte sono nella @sec:s15-answers, e ogni risposta indica le sezioni da rileggere.
+Questa verifica è la prova finale del libro. Ha 15 domande, almeno una per ogni capitolo. Falla a matita e senza calcolatrice. Fai un disegno quando ti può essere utile. Di solito bastano circa 30 minuti. Le risposte sono in @sec:s15-answers, e ogni risposta indica le sezioni da rileggere.
 
 ## Le domande
 

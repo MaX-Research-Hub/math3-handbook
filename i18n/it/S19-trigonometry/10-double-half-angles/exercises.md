@@ -123,7 +123,7 @@ Sia $c = \cos 36^\circ$ e $d = \cos 72^\circ$. Questo esercizio trova $c$ e $d$ 
 
 (a) Dimostra che $d = 2c^2 - 1$ e $c = 1 - 2d^2$. Suggerimento per la seconda: $\cos 144^\circ = -\cos 36^\circ$.
 
-(b) Somma le due equazioni, e dimostra che $c - d = \frac12$, come in @eq:spa-difference.
+(b) Somma le due equazioni, e dimostra che $c - d = \frac12$, come nell'@eq:spa-difference.
 
 (c) Trova $c$ e $d$.
 :::

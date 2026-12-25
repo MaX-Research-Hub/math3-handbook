@@ -57,4 +57,4 @@ I Capitoli 1-4 riguardano le espressioni: come scrivere una regola con le letter
 
 ## Alla fine del libro
 
-Alla fine del libro c'è la @sec:s11-milestone-check, lunga come il test «Sei pronto?». Le risposte a entrambi sono nella @sec:s11-answers. Se superi la verifica di tappa, sei pronto per il libro successivo, S12, *Geometria e trasformazioni*.
+Alla fine del libro c'è la @sec:s11-milestone-check, lunga come il test «Sei pronto?». Le risposte a entrambi sono in @sec:s11-answers. Se superi la verifica di tappa, sei pronto per il libro successivo, S12, *Geometria e trasformazioni*.

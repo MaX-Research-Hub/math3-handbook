@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Questa verifica controlla il traguardo del libro: saper calcolare e spiegare un intervallo di confidenza per una proporzione o per una media, verificare un'ipotesi semplice, trovare e giudicare una retta dei minimi quadrati. La verifica ha 15 domande, una o due per ogni capitolo. Usa matita, carta e calcolatrice. La tabella di $\Phi$ del Capitolo 4 basta per ogni area sotto la curva normale. Tutti i dati delle domande sono inventati apposta per questa verifica. La maggior parte delle persone ha bisogno di circa 75 minuti. Le risposte sono nella @sec:s22-answers, e ogni risposta indica la sezione da rileggere.
+Questa verifica controlla il traguardo del libro: saper calcolare e spiegare un intervallo di confidenza per una proporzione o per una media, verificare un'ipotesi semplice, trovare e giudicare una retta dei minimi quadrati. La verifica ha 15 domande, una o due per ogni capitolo. Usa matita, carta e calcolatrice. La tabella di $\Phi$ del Capitolo 4 basta per ogni area sotto la curva normale. Tutti i dati delle domande sono inventati apposta per questa verifica. La maggior parte delle persone ha bisogno di circa 75 minuti. Le risposte sono in @sec:s22-answers, e ogni risposta indica la sezione da rileggere.
 
 ## I dati e come sono stati raccolti
 

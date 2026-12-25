@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Questo test verifica le competenze che questo libro riprende dai libri precedenti. Ha 15 domande. Falle con la matita e senza calcolatrice. Di solito servono circa 20 minuti. Le risposte sono alla fine del libro, nella @sec:ratio-test-answers, e ogni risposta indica il capitolo che insegna quella competenza.
+Questo test verifica le competenze che questo libro riprende dai libri precedenti. Ha 15 domande. Falle con la matita e senza calcolatrice. Di solito servono circa 20 minuti. Le risposte sono alla fine del libro, in @sec:ratio-test-answers, e ogni risposta indica il capitolo che insegna quella competenza.
 
 Se rispondi bene a 13 o più domande, inizia dal Capitolo 1. Se sbagli due o più domande su un argomento, leggi prima il capitolo indicato nelle risposte per quell'argomento. Prenditi il tempo che ti serve. Una settimana dedicata adesso alle frazioni rende più facile ogni capitolo di questo libro.
 

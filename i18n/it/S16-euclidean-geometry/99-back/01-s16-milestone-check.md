@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Questa verifica è l'ultimo test del libro. Ha 15 domande, almeno una per ogni capitolo. Rispondi con matita, righello e compasso, senza calcolatrice. Disegna una figura per ogni domanda e dai un motivo per ogni passo di una dimostrazione. La maggior parte delle persone impiega circa 40 minuti. Le risposte sono nella @sec:s16-answers e ogni risposta indica il capitolo da rileggere.
+Questa verifica è l'ultimo test del libro. Ha 15 domande, almeno una per ogni capitolo. Rispondi con matita, righello e compasso, senza calcolatrice. Disegna una figura per ogni domanda e dai un motivo per ogni passo di una dimostrazione. La maggior parte delle persone impiega circa 40 minuti. Le risposte sono in @sec:s16-answers e ogni risposta indica il capitolo da rileggere.
 
 ## Le domande
 

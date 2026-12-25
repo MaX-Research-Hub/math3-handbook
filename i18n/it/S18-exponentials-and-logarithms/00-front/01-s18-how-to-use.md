@@ -41,4 +41,4 @@ Ti serve una calcolatrice con i tasti $x^y$, $\log$ e $\ln$. Usala per controlla
 
 ## Prima di iniziare
 
-Fai il test «Sei pronto?» nelle pagine seguenti. Ti indica quali parti dei libri precedenti rileggere. Alla fine del libro c'è la @sec:s18-milestone-check, con le risposte nella @sec:s18-answers. Se lo superi, sei pronto per S20, *Successioni e serie*.
+Fai il test «Sei pronto?» nelle pagine seguenti. Ti indica quali parti dei libri precedenti rileggere. Alla fine del libro c'è la @sec:s18-milestone-check, con le risposte in @sec:s18-answers. Se lo superi, sei pronto per S20, *Successioni e serie*.

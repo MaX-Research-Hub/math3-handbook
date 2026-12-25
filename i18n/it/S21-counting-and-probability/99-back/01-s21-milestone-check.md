@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Questa verifica controlla gli obiettivi del libro: contare ordinamenti e scelte con permutazioni e combinazioni, sviluppare $(a + b)^n$ con il teorema binomiale e calcolare probabilità con la probabilità condizionata, il teorema di Bayes e la distribuzione binomiale. La verifica ha 15 domande, una o due per ogni capitolo. Usa carta e penna, e una calcolatrice per i numeri grandi. Dai ogni probabilità come frazione, e anche come numero decimale quando la frazione non è semplice. Di solito servono circa 75 minuti. Le risposte sono nella @sec:s21-answers e ogni risposta indica la parte del libro da rileggere.
+Questa verifica controlla gli obiettivi del libro: contare ordinamenti e scelte con permutazioni e combinazioni, sviluppare $(a + b)^n$ con il teorema binomiale e calcolare probabilità con la probabilità condizionata, il teorema di Bayes e la distribuzione binomiale. La verifica ha 15 domande, una o due per ogni capitolo. Usa carta e penna, e una calcolatrice per i numeri grandi. Dai ogni probabilità come frazione, e anche come numero decimale quando la frazione non è semplice. Di solito servono circa 75 minuti. Le risposte sono in @sec:s21-answers e ogni risposta indica la parte del libro da rileggere.
 
 ## Contare
 

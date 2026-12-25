@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Questa verifica riguarda il traguardo del libro. Sai prendere una funzione costruita con polinomi, radici, esponenziali, logaritmi e funzioni goniometriche, trovarne il dominio, disegnarne il grafico e risolvere le sue equazioni e disequazioni. Sai stimare la pendenza del grafico in un punto e l'area sotto il grafico. Sai anche riconoscere le coniche dalle loro equazioni e disegnare curve in forma parametrica e in forma polare. La verifica ha 15 domande, una o due per ogni capitolo. Usa una matita, carta quadrettata e una calcolatrice impostata in radianti. Di solito servono circa 90 minuti. Le risposte sono nella @sec:s24-answers, e ognuna indica la parte del libro da rileggere.
+Questa verifica riguarda il traguardo del libro. Sai prendere una funzione costruita con polinomi, radici, esponenziali, logaritmi e funzioni goniometriche, trovarne il dominio, disegnarne il grafico e risolvere le sue equazioni e disequazioni. Sai stimare la pendenza del grafico in un punto e l'area sotto il grafico. Sai anche riconoscere le coniche dalle loro equazioni e disegnare curve in forma parametrica e in forma polare. La verifica ha 15 domande, una o due per ogni capitolo. Usa una matita, carta quadrettata e una calcolatrice impostata in radianti. Di solito servono circa 90 minuti. Le risposte sono in @sec:s24-answers, e ognuna indica la parte del libro da rileggere.
 
 ## Funzioni
 

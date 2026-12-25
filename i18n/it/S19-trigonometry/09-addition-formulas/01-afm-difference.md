@@ -56,7 +56,7 @@ Per ogni angolo $x$,
 :::
 
 ::: proof
-(a) Poniamo $a = 0$ e $b = x$ in @eq:afm-cos-difference: $\cos(0 - x) = \cos 0 \cos x + \sin 0 \sin x = \cos x$.
+(a) Poniamo $a = 0$ e $b = x$ nell'@eq:afm-cos-difference: $\cos(0 - x) = \cos 0 \cos x + \sin 0 \sin x = \cos x$.
 
 (b) Poniamo $a = \frac{\pi}{2}$ e $b = x$: $\cos\left(\frac{\pi}{2} - x\right) = 0 \cdot \cos x + 1 \cdot \sin x = \sin x$. Questo vale per ogni $x$, quindi vale anche per $\frac{\pi}{2} - x$ al posto di $x$: $\cos\left(\frac{\pi}{2} - \left(\frac{\pi}{2} - x\right)\right) = \sin\left(\frac{\pi}{2} - x\right)$. Il membro di sinistra è $\cos x$.
 :::

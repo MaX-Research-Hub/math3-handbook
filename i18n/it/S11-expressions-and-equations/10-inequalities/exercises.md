@@ -90,5 +90,5 @@ Sara dice: «Se $a < b$, allora $a^2 < b^2$». È vero per tutti i numeri? Dai u
 
 - Il tuo amico dice: «Una disequazione è un'equazione con un segno diverso, quindi si risolve nello stesso modo». In che cosa ha ragione e in che cosa ha torto?
 - Perché una sola verifica con un numero non dimostra che una risposta è corretta? Che cosa ti dice una verifica con un numero dentro e uno fuori dall'insieme delle soluzioni?
-- Spiega a un compagno perché moltiplicare per un numero negativo inverte il verso. Usa lo specchio di @fig:ine-mirror e i numeri $2$ e $5$.
+- Spiega a un compagno perché moltiplicare per un numero negativo inverte il verso. Usa lo specchio della @fig:ine-mirror e i numeri $2$ e $5$.
 - Piccolo progetto: trova tre limiti nella tua vita, come un limite di velocità, un ascensore, un piano telefonico o un bagaglio in aereo. Scrivi ognuno come disequazione, risolvi una domanda che lo riguarda e fai un cartellone con una retta dei numeri per ciascuno.

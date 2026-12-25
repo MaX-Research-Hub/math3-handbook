@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Questa verifica è l'ultimo test del libro. Ha 15 domande, una o due per ogni capitolo. Falla con matita, righello e compasso. Puoi usare una calcolatrice per le domande da 13 a 15. Di solito bastano circa 30 minuti. Le risposte sono nella @sec:s12-answers, e ogni risposta indica il capitolo da rileggere.
+Questa verifica è l'ultimo test del libro. Ha 15 domande, una o due per ogni capitolo. Falla con matita, righello e compasso. Puoi usare una calcolatrice per le domande da 13 a 15. Di solito bastano circa 30 minuti. Le risposte sono in @sec:s12-answers, e ogni risposta indica il capitolo da rileggere.
 
 La tappa del libro è nelle domande da 9 a 12. Se sai dimostrare il teorema di Pitagora con i quadrati della @fig:s12-mile-proof e lo usi per trovare una distanza nel piano e in un parallelepipedo rettangolo, padroneggi la cosa più importante di questo libro.
 

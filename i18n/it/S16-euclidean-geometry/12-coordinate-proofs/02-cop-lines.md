@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-In S14 una retta ha ottenuto un'equazione $y = mx + b$, e il suo coefficiente angolare $m$ era la variazione verticale divisa per la variazione orizzontale. Quel volume ha mostrato con triangoli simili che il coefficiente angolare non dipende dai due punti che scegliamo, e ha trovato i coefficienti angolari di rette perpendicolari con un quarto di giro. Questa sezione dimostra gli stessi fatti a partire da @sec:cop-axes. Scriviamo l'equazione come $y = mx + k$, perché nelle sezioni successive usiamo la lettera $b$ per una coordinata.
+In S14 una retta ha ottenuto un'equazione $y = mx + b$, e il suo coefficiente angolare $m$ era la variazione verticale divisa per la variazione orizzontale. Quel volume ha mostrato con triangoli simili che il coefficiente angolare non dipende dai due punti che scegliamo, e ha trovato i coefficienti angolari di rette perpendicolari con un quarto di giro. Questa sezione dimostra gli stessi fatti a partire dalla @sec:cop-axes. Scriviamo l'equazione come $y = mx + k$, perché nelle sezioni successive usiamo la lettera $b$ per una coordinata.
 
 ## L'equazione di una retta
 

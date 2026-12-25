@@ -54,7 +54,7 @@ dove i coefficienti $a_{ij}$ e i termini noti $b_i$ sono numeri reali dati. Una 
 
 La parola «lineare» dice che cosa può comparire: ogni incognita è moltiplicata per un numero, e i prodotti vengono sommati. Un'equazione come $x^2 + y = 1$ non è lineare, e nemmeno lo sono $xy = 2$ o $\sin x = y$. Il primo indice di $a_{ij}$ indica l'equazione e il secondo indica l'incognita, quindi $a_{23}$ è il coefficiente di $x_3$ nella seconda equazione.
 
-I coefficienti riempiono una tabella con $m$ righe e $n$ colonne, la **matrice dei coefficienti** $A$ del sistema. Il suo elemento nella riga $i$ e nella colonna $j$ è $a_{ij}$. La riga $i$ contiene i coefficienti dell'equazione $i$, e la colonna $j$ contiene i coefficienti dell'incognita $x_j$ in tutte le equazioni. Per @eq:two-by-two,
+I coefficienti riempiono una tabella con $m$ righe e $n$ colonne, la **matrice dei coefficienti** $A$ del sistema. Il suo elemento nella riga $i$ e nella colonna $j$ è $a_{ij}$. La riga $i$ contiene i coefficienti dell'equazione $i$, e la colonna $j$ contiene i coefficienti dell'incognita $x_j$ in tutte le equazioni. Per l'@eq:two-by-two,
 
 $$ A = \begin{bmatrix} 1 & -2 \\ 3 & 2 \end{bmatrix}, \qquad \mathbf{b} = \begin{bmatrix} 1 \\ 11 \end{bmatrix}. $$
 
@@ -83,7 +83,7 @@ Per una matrice $A$, vettori $\mathbf{x}$, $\mathbf{y}$ e un numero $c$: $A(\mat
 :::
 
 ::: proof
-Sia $A$ la matrice con colonne $\mathbf{a}_1, \dots, \mathbf{a}_n$. Per @eq:matrix-vector, $A(\mathbf{x} + \mathbf{y}) = (x_1 + y_1)\mathbf{a}_1 + \dots + (x_n + y_n)\mathbf{a}_n$. Sviluppiamo ogni termine e raccogliamo i termini con $x$ e quelli con $y$; il risultato è $(x_1\mathbf{a}_1 + \dots + x_n\mathbf{a}_n) + (y_1\mathbf{a}_1 + \dots + y_n\mathbf{a}_n) = A\mathbf{x} + A\mathbf{y}$. Allo stesso modo, $A(c\mathbf{x}) = (cx_1)\mathbf{a}_1 + \dots + (cx_n)\mathbf{a}_n = c(x_1\mathbf{a}_1 + \dots + x_n\mathbf{a}_n) = c(A\mathbf{x})$. Entrambi i passi usano solo le regole per somme e multipli di vettori del Capitolo 1.
+Sia $A$ la matrice con colonne $\mathbf{a}_1, \dots, \mathbf{a}_n$. Per l'@eq:matrix-vector, $A(\mathbf{x} + \mathbf{y}) = (x_1 + y_1)\mathbf{a}_1 + \dots + (x_n + y_n)\mathbf{a}_n$. Sviluppiamo ogni termine e raccogliamo i termini con $x$ e quelli con $y$; il risultato è $(x_1\mathbf{a}_1 + \dots + x_n\mathbf{a}_n) + (y_1\mathbf{a}_1 + \dots + y_n\mathbf{a}_n) = A\mathbf{x} + A\mathbf{y}$. Allo stesso modo, $A(c\mathbf{x}) = (cx_1)\mathbf{a}_1 + \dots + (cx_n)\mathbf{a}_n = c(x_1\mathbf{a}_1 + \dots + x_n\mathbf{a}_n) = c(A\mathbf{x})$. Entrambi i passi usano solo le regole per somme e multipli di vettori del Capitolo 1.
 :::
 
 Lean enuncia le due regole in un unico enunciato, unito dal simbolo $\land$ per «e»:
@@ -130,7 +130,7 @@ Tre piani nello spazio. (a) I piani dell'@eq:three-by-three si incontrano in un 
 In tutte le figure viste finora l'insieme delle soluzioni è vuoto, è un singolo punto, oppure è infinito. Non è mai formato da due punti o da cinque. La @sec:general-solution dimostra che ciò vale per ogni sistema lineare, con qualsiasi numero di equazioni e di incognite.
 
 ::: pitfall pit:rows-and-columns
-Una riga di $A$ contiene i coefficienti di un'equazione; una colonna contiene i coefficienti di un'incognita in tutte le equazioni. Per @eq:two-by-two la prima colonna è $(1, 3)$, non $(1, -2)$. Se usi le righe come vettori dell'immagine per colonne, risolvi un sistema diverso.
+Una riga di $A$ contiene i coefficienti di un'equazione; una colonna contiene i coefficienti di un'incognita in tutte le equazioni. Per l'@eq:two-by-two la prima colonna è $(1, 3)$, non $(1, -2)$. Se usi le righe come vettori dell'immagine per colonne, risolvi un sistema diverso.
 :::
 
 ::: pitfall pit:counting-equations

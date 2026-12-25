@@ -18,7 +18,7 @@ $$ \sin(90^\circ - A) = \cos A, \qquad \cos(90^\circ - A) = \sin A, \qquad \tan(
 :::
 
 ::: proof
-Prendi un triangolo $ABC$ con l'angolo retto in $C$ e l'angolo $A$ nel vertice $A$. Il suo angolo in $B$ è $90^\circ - A$. Per @eq:rtt-abc,
+Prendi un triangolo $ABC$ con l'angolo retto in $C$ e l'angolo $A$ nel vertice $A$. Il suo angolo in $B$ è $90^\circ - A$. Per l'@eq:rtt-abc,
 $$ \sin B = \frac{b}{c} = \cos A, \qquad \cos B = \frac{a}{c} = \sin A, \qquad \tan B = \frac{b}{a} = \frac{1}{a/b} = \frac{1}{\tan A} . $$
 Il cateto opposto a $B$ è il cateto adiacente ad $A$, e questa è l'intera dimostrazione.
 :::

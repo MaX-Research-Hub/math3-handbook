@@ -39,7 +39,7 @@ Per $(1, 1)$: $2 \times 1 - 1 = 1$, e $1 \geq 1$ è vero. Il punto sta sulla ret
 :::
 
 ::: example ex:hpl-quarters (Un controesempio: due quadranti)
-Le soluzioni di $x \times y > 0$ sono i punti le cui coordinate hanno lo stesso segno. Riempiono il primo e il terzo [[quadrant|quadrante]] di S10, senza gli assi. Questo insieme non è un semipiano. I punti $(1, 1)$ e $(-1, -1)$ sono soluzioni, ma $(0, 0)$, che si trova a metà strada tra loro, non lo è. In @sec:hpl-systems dimostriamo che un semipiano contiene sempre il punto a metà strada tra due suoi punti. La disequazione $x \times y > 0$ non è di primo grado, perché moltiplica le due incognite.
+Le soluzioni di $x \times y > 0$ sono i punti le cui coordinate hanno lo stesso segno. Riempiono il primo e il terzo [[quadrant|quadrante]] di S10, senza gli assi. Questo insieme non è un semipiano. I punti $(1, 1)$ e $(-1, -1)$ sono soluzioni, ma $(0, 0)$, che si trova a metà strada tra loro, non lo è. Nella @sec:hpl-systems dimostriamo che un semipiano contiene sempre il punto a metà strada tra due suoi punti. La disequazione $x \times y > 0$ non è di primo grado, perché moltiplica le due incognite.
 :::
 
 ## Disegnare un semipiano

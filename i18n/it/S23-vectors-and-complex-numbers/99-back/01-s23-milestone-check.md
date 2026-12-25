@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Questa verifica è l'ultima prova del libro. Ha 15 domande, almeno una per ogni capitolo. Svolgile con la matita e senza calcolatrice, e fai un disegno per ciascuna. Di solito servono circa 20 minuti. Le risposte sono nella @sec:s23-answers, e ogni risposta indica le sezioni da rileggere.
+Questa verifica è l'ultima prova del libro. Ha 15 domande, almeno una per ogni capitolo. Svolgile con la matita e senza calcolatrice, e fai un disegno per ciascuna. Di solito servono circa 20 minuti. Le risposte sono in @sec:s23-answers, e ogni risposta indica le sezioni da rileggere.
 
 ## Le domande
 

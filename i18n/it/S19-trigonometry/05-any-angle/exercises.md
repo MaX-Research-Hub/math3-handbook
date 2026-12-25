@@ -107,7 +107,7 @@ Dimostra, per ogni angolo $\theta$:
 :::
 
 ::: exercise exr:uci-flip-minus {level=3}
-La simmetria rispetto alla retta $y = -x$ trasforma $(x, y)$ in $(-y, -x)$. Trova l'angolo il cui lato finale è l'immagine del lato finale di $\theta$ e ricava una regola per il seno e il coseno di questo angolo. Confronta la tua regola con @exr:uci-more-rules.
+La simmetria rispetto alla retta $y = -x$ trasforma $(x, y)$ in $(-y, -x)$. Trova l'angolo il cui lato finale è l'immagine del lato finale di $\theta$ e ricava una regola per il seno e il coseno di questo angolo. Confronta la tua regola con l'@exr:uci-more-rules.
 :::
 
 ::: exercise exr:uci-hexagon {level=3}

@@ -27,7 +27,7 @@ Sia data una tabella con passi uguali $h$. I suoi punti $(x_i, y_i)$ stanno su u
 ::: proof
 Se $y_i = mx_i + c$ per ogni $i$, allora $y_{i+1} - y_i = m(x_i + h) + c - (mx_i + c) = mh$ per ogni $i$. Quindi tutte le prime differenze valgono $d = mh$.
 
-Viceversa, siano tutte le prime differenze uguali a $d$. Per la @prop:npt-linear di S20, $y_i = y_1 + (i - 1)d$. Poiché $i - 1 = \frac{x_i - x_1}{h}$, si ottiene
+Viceversa, siano tutte le prime differenze uguali a $d$. Per la @prop:npt-linear, $y_i = y_1 + (i - 1)d$. Poiché $i - 1 = \frac{x_i - x_1}{h}$, si ottiene
 $$ y_i = y_1 + \frac{d}{h}\,(x_i - x_1), $$
 quindi ogni punto sta sulla retta per $(x_1, y_1)$ con pendenza $\frac{d}{h}$.
 :::
@@ -43,7 +43,7 @@ Sia $y_i = ax_i^2 + bx_i + c$. Allora
 $$ y_{i+1} - y_i = a(x_i + h)^2 + b(x_i + h) - ax_i^2 - bx_i = 2ah\,x_i + ah^2 + bh. $$
 Le prime differenze sono i valori della funzione lineare $2ah\,x + ah^2 + bh$ nei punti $x_i$, che hanno passi uguali $h$. Per la @prop:fit-linear hanno differenze costanti $2ah \cdot h = 2ah^2$. Quindi tutte le seconde differenze valgono $s = 2ah^2$, e $s \ne 0$.
 
-Viceversa, siano tutte le seconde differenze uguali a $s$. Per il @thm:npt-second di S20 esistono numeri $q$ e $r$ tali che $y_i = \frac{s}{2}i^2 + qi + r$ per ogni $i$. Con $i = \frac{x_i - x_1}{h} + 1$, $y_i$ diventa un'espressione di secondo grado in $x_i$, in cui il coefficiente di $x_i^2$ è $\frac{s}{2} \cdot \frac{1}{h^2} = \frac{s}{2h^2}$.
+Viceversa, siano tutte le seconde differenze uguali a $s$. Per il @thm:npt-second esistono numeri $q$ e $r$ tali che $y_i = \frac{s}{2}i^2 + qi + r$ per ogni $i$. Con $i = \frac{x_i - x_1}{h} + 1$, $y_i$ diventa un'espressione di secondo grado in $x_i$, in cui il coefficiente di $x_i^2$ è $\frac{s}{2} \cdot \frac{1}{h^2} = \frac{s}{2h^2}$.
 :::
 
 La dimostrazione di S20 è anche un metodo. Trova $a = \frac{s}{2h^2}$, sottrai $ax_i^2$ da ogni $y_i$ e trova la retta per ciò che resta.

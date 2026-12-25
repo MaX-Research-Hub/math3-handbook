@@ -34,7 +34,7 @@ $$ |a + b|^2 = a^2 + 2ab + b^2, \qquad \left(|a| + |b|\right)^2 = a^2 + 2|ab| + 
 Questi sono uguali esattamente quando $ab = |ab|$, cioè quando $ab \ge 0$.
 :::
 
-Questa è la **disuguaglianza triangolare per i valori assoluti**. Il nome deriva dalla geometria piana. S12 ha mostrato che ogni lato di un triangolo è più corto della somma degli altri due, la [[triangle-inequality|disuguaglianza triangolare]] per i lati, e la @sec:modulus di S23 ha mostrato lo stesso per i numeri complessi, $|z + w| \le |z| + |w|$. Sulla retta dei numeri il triangolo è appiattito: i suoi tre vertici sono 0, $a$ e $a + b$.
+Questa è la **disuguaglianza triangolare per i valori assoluti**. Il nome deriva dalla geometria piana. S12 ha mostrato che ogni lato di un triangolo è più corto della somma degli altri due, la [[triangle-inequality|disuguaglianza triangolare]] per i lati, e la @sec:modulus ha mostrato lo stesso per i numeri complessi, $|z + w| \le |z| + |w|$. Sulla retta dei numeri il triangolo è appiattito: i suoi tre vertici sono 0, $a$ e $a + b$.
 
 La disuguaglianza si estende a un numero maggiore di termini. Per tre numeri, $|a + b + c| \le |a + b| + |c| \le |a| + |b| + |c|$, applicando il teorema due volte, e nello stesso modo per un numero qualsiasi di termini.
 

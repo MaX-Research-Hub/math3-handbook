@@ -64,13 +64,13 @@ Tre numeri tra 2 e 162. Sopra la retta: le medie aritmetiche 42, 82, 122, con in
 
 ## Le due medie a confronto
 
-La media di due numeri positivi è maggiore o uguale alla loro media geometrica, per la @prop:mm-mean di S15: $\frac{a + c}{2} \ge \sqrt{ac}$, con uguaglianza esattamente quando $a = c$. La @fig:gsq-semicircle mostra un'antica rappresentazione di questo fatto.
+La media di due numeri positivi è maggiore o uguale alla loro media geometrica, per la @prop:mm-mean: $\frac{a + c}{2} \ge \sqrt{ac}$, con uguaglianza esattamente quando $a = c$. La @fig:gsq-semicircle mostra un'antica rappresentazione di questo fatto.
 
 ::: figure fig:gsq-semicircle {fig=s20-gsq-semicircle width=0.55}
 Una semicirconferenza con il diametro di lunghezza $a + c$, qui con $a = 4$ e $c = 9$. Il raggio è la media $\frac{a + c}{2} = 6.5$. La semicorda nel punto che divide il diametro in $a$ e $c$ ha lunghezza $\sqrt{ac} = 6$. Non è mai più lunga di un raggio.
 :::
 
-Perché la semicorda è $\sqrt{ac}$? Il triangolo che ha il diametro come lato e un vertice sulla semicirconferenza ha un angolo retto in quel vertice (il @cor:cir-semicircle di S16). La semicorda è l'altezza di questo triangolo rettangolo relativa all'ipotenusa, quindi il suo quadrato è $ac$ per il @thm:pyt-altitude di S16.
+Perché la semicorda è $\sqrt{ac}$? Il triangolo che ha il diametro come lato e un vertice sulla semicirconferenza ha un angolo retto in quel vertice (il @cor:cir-semicircle). La semicorda è l'altezza di questo triangolo rettangolo relativa all'ipotenusa, quindi il suo quadrato è $ac$ per il @thm:pyt-altitude.
 
 Per una progressione geometrica, la disuguaglianza afferma che un termine centrale è al massimo la media dei suoi vicini.
 

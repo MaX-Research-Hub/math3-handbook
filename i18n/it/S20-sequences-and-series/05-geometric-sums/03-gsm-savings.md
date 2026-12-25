@@ -35,7 +35,7 @@ Minh vuole 8000 in 3 anni per un'automobile. La sua banca dà lo 0.3% al mese. Q
 Fa $n = 36$ versamenti con $i = 0.003$. Per il @thm:gsm-annuity, $P \cdot \frac{1.003^{36} - 1}{0.003} = 8000$. La frazione vale circa 37.9559, quindi $P \approx \frac{8000}{37.9559} \approx 210.77$. In tutto versa $36 \cdot 210.77 = 7587.72$, e l'interesse dà il resto.
 :::
 
-Alcuni piani prevedono ogni versamento all'inizio del periodo. Allora ogni versamento cresce per un periodo in più, quindi il valore alla fine dell'ultimo periodo è $(1 + i)$ volte il valore del @thm:gsm-annuity. Hai trovato questo risultato nell'@exr:cmpd-start-of-year di S18. Se Sara versa all'inizio di ogni mese, alla fine del mese 120 ha $1.004 \cdot 15\,363.20 \approx 15\,424.65$.
+Alcuni piani prevedono ogni versamento all'inizio del periodo. Allora ogni versamento cresce per un periodo in più, quindi il valore alla fine dell'ultimo periodo è $(1 + i)$ volte il valore del @thm:gsm-annuity. Hai trovato questo risultato nell'@exr:cmpd-start-of-year. Se Sara versa all'inizio di ogni mese, alla fine del mese 120 ha $1.004 \cdot 15\,363.20 \approx 15\,424.65$.
 
 ## Versamenti crescenti
 

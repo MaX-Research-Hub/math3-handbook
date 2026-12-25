@@ -46,7 +46,7 @@ $$ g(n) = 2n - 1 + \frac{91}{24}(n - 1)(n - 2)(n - 3)(n - 4) $$
 dà $1, 3, 5, 7$ e poi $9 + \frac{91}{24} \cdot 24 = 100$.
 :::
 
-S17 fornisce una seconda dimostrazione. Prendiamo i $k + 1$ punti $(1, a_1), \dots, (k, a_k)$ e $(k + 1, c)$. Per il @thm:rft-interpolation esiste un unico [[interpolating-polynomial|polinomio interpolante]] che passa per questi punti, e i suoi valori in $1, 2, \dots, k + 1$ sono i termini desiderati. Il @pit:rft-next-term di S17 dice la stessa cosa con le potenze di 2.
+S17 fornisce una seconda dimostrazione. Prendiamo i $k + 1$ punti $(1, a_1), \dots, (k, a_k)$ e $(k + 1, c)$. Per il @thm:rft-interpolation esiste un unico [[interpolating-polynomial|polinomio interpolante]] che passa per questi punti, e i suoi valori in $1, 2, \dots, k + 1$ sono i termini desiderati. Il @pit:rft-next-term dice la stessa cosa con le potenze di 2.
 
 Quindi un enigma «trova il termine successivo» non ha mai una sola risposta corretta. Chiede la regola più semplice, ma «più semplice» è una questione di gusto, non di dimostrazione. Una buona risposta dà la regola, e non solo il numero successivo.
 

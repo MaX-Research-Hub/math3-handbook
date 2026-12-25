@@ -71,7 +71,7 @@ Una popolazione di $N$ membri è divisa in strati di $N_1, \ldots, N_k$ membri. 
 $$ \frac{1}{n} \sum_{h=1}^{k} n_h \bar{x}_h = \frac{1}{n} \sum_{h=1}^{k} \frac{n N_h}{N}\, \bar{x}_h = \sum_{h=1}^{k} \frac{N_h}{N}\, \bar{x}_h . $$
 :::
 
-Il punto 2 dice che la media del campione pesa ogni strato secondo la sua quota nella popolazione. La media della popolazione è $\sum_h \frac{N_h}{N} \mu_h$, dove $\mu_h$ è la media dello strato $h$, per la @prop:smp-parts di S13. Quindi ogni parte del campione stima la sua parte della popolazione, con il peso giusto.
+Il punto 2 dice che la media del campione pesa ogni strato secondo la sua quota nella popolazione. La media della popolazione è $\sum_h \frac{N_h}{N} \mu_h$, dove $\mu_h$ è la media dello strato $h$, per la @prop:smp-parts. Quindi ogni parte del campione stima la sua parte della popolazione, con il peso giusto.
 
 ::: example ex:sty-strata (Tempo di lettura in una scuola)
 Una scuola ha 200 studenti nelle prime classi, 300 in quelle intermedie e 500 in quelle superiori. Vuole un campione di 50. L'allocazione proporzionale prende $\frac{50}{1000} = \frac{1}{20}$ di ogni strato: 10, 15 e 25 studenti. Supponiamo che nelle tre parti il tempo medio di lettura sia di 90, 70 e 40 minuti a settimana. Questi numeri sono inventati. La stima della media della scuola è

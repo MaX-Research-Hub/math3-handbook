@@ -34,7 +34,7 @@ Nelle stesse condizioni, e con $b \ne 0$, $\sqrt[n]{\dfrac{a}{b}} = \dfrac{\sqrt
 Sia $x = \frac{\sqrt[n]{a}}{\sqrt[n]{b}}$. Allora $x^n = \frac{a}{b}$ per la proprietà $\left(\frac{u}{v}\right)^n = \frac{u^n}{v^n}$, e $x \ge 0$ per $n$ pari.
 :::
 
-Queste sono la @prop:surd-product e la @prop:surd-quotient di S15 per ogni indice. Le usiamo come lì, per estrarre dalla radice una potenza perfetta.
+Queste sono la @prop:surd-product e la @prop:surd-quotient per ogni indice. Le usiamo come lì, per estrarre dalla radice una potenza perfetta.
 
 ::: example ex:rtx-simplify
 Semplifica (a) $\sqrt[3]{54}$, (b) $\sqrt[4]{48}$, (c) $\sqrt[3]{-250}$ e (d) $\sqrt[3]{16} + \sqrt[3]{54}$.

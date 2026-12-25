@@ -30,7 +30,7 @@ $$ p(x) = (x - a_1)(x - a_2) \cdots (x - a_k)\,s(x). $$
 Poiché $p$ non è nullo, il polinomio $s$ non è nullo. Il prodotto $(x - a_1) \cdots (x - a_k)$ ha grado $k$, per la @prop:poly-degree-product. Sia $m \ge 0$ il grado di $s$. Ancora per la @prop:poly-degree-product, il grado di $p$ è $k + m$. Quindi $n = k + m \ge k$.
 :::
 
-Per $n = 2$ ritroviamo la @prop:zp-at-most-two di S15. Quella dimostrazione usava la legge di annullamento del prodotto per due fattori. La dimostrazione qui sopra usa la stessa proprietà, attraverso il @cor:rft-distinct-roots, per un numero qualsiasi di fattori.
+Per $n = 2$ ritroviamo la @prop:zp-at-most-two. Quella dimostrazione usava la legge di annullamento del prodotto per due fattori. La dimostrazione qui sopra usa la stessa proprietà, attraverso il @cor:rft-distinct-roots, per un numero qualsiasi di fattori.
 
 Il teorema fornisce un limite. Non dice quante sono le radici. La @fig:rft-root-counts mostra tre cubiche: una ha tre radici, una ne ha due e una ha una sola radice. Il polinomio $x^2 + 1$ di grado 2 non ha alcuna radice.
 

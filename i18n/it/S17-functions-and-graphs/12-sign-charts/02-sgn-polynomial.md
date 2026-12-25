@@ -95,7 +95,7 @@ Sia $q(x) = ax^2 + bx + d$ con $a > 0$ e $b^2 - 4ad < 0$. Allora $q(x) > 0$ per 
 :::
 
 ::: proof
-Per la @prop:par-sign di S15, $q(x)$ ha il segno di $a$ per ogni $x$, quindi $q(x) > 0$. Fissiamo ora un numero $x$. Se $g(x) = 0$, allora $g(x)q(x) = 0$. Se $g(x) \ne 0$, allora $g(x)q(x)$ ha il segno di $g(x)$ per la @prop:sgn-product. Quindi $g(x)q(x)$ e $g(x)$ hanno sempre lo stesso segno, e ciascuna delle quattro disuguaglianze vale per $g(x)q(x)$ esattamente quando vale per $g(x)$.
+Per la @prop:par-sign, $q(x)$ ha il segno di $a$ per ogni $x$, quindi $q(x) > 0$. Fissiamo ora un numero $x$. Se $g(x) = 0$, allora $g(x)q(x) = 0$. Se $g(x) \ne 0$, allora $g(x)q(x)$ ha il segno di $g(x)$ per la @prop:sgn-product. Quindi $g(x)q(x)$ e $g(x)$ hanno sempre lo stesso segno, e ciascuna delle quattro disuguaglianze vale per $g(x)q(x)$ esattamente quando vale per $g(x)$.
 :::
 
 Se $a < 0$ e $b^2 - 4ad < 0$, allora $q(x) < 0$ per ogni $x$. In questo caso scriviamo $q = -(-q)$ e portiamo il segno meno nella costante $c$, come nel @pit:sgn-reversed-factor.

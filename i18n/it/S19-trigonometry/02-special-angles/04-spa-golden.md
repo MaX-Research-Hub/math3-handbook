@@ -33,7 +33,7 @@ $$ \frac{x}{1} = \frac{1 - x}{x}, \qquad x^2 = 1 - x, \qquad x^2 + x - 1 = 0 . $
 Con la formula risolutiva dell'equazione di secondo grado (per il @thm:qf-formula), $x = \frac{-1 \pm \sqrt5}{2}$. Una lunghezza è positiva, quindi $x = \frac{\sqrt5 - 1}{2}$.
 :::
 
-Hai incontrato questo triangolo nell'@exr:smr-golden di S16. Il numero $\frac{1}{x} = \frac{2}{\sqrt5 - 1} = \frac{\sqrt5 + 1}{2} \approx 1.618$ è il rapporto aureo di S15, Capitolo 7, che dà al triangolo il suo nome.
+Hai incontrato questo triangolo nell'@exr:smr-golden. Il numero $\frac{1}{x} = \frac{2}{\sqrt5 - 1} = \frac{\sqrt5 + 1}{2} \approx 1.618$ è il rapporto aureo di S15, Capitolo 7, che dà al triangolo il suo nome.
 
 ## I rapporti di 36° e 72°
 

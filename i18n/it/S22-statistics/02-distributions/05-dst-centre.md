@@ -36,7 +36,7 @@ La somma $S(c)$ delle distanze dalla lista 1, 2, 4, 7, 11 al numero $c$. È mini
 
 ## Quanto tira una coda lunga
 
-Le due proprietà spiegano come i due numeri reagiscono ai valori lontani. Sposta il valore massimo di una lista molto a destra. Per la @prop:mid-outlier di S13, la mediana non si muove, e la media si sposta di $\frac{d}{n}$ quando il valore si sposta di $d$. Lo stesso vale per la media quando si sposta un qualsiasi valore.
+Le due proprietà spiegano come i due numeri reagiscono ai valori lontani. Sposta il valore massimo di una lista molto a destra. Per la @prop:mid-outlier, la mediana non si muove, e la media si sposta di $\frac{d}{n}$ quando il valore si sposta di $d$. Lo stesso vale per la media quando si sposta un qualsiasi valore.
 
 ::: proposition prop:dst-move-one (Spostare un valore)
 Se un valore di una lista di $n$ valori aumenta di $d$ e gli altri valori restano invariati, la media aumenta di $\frac{d}{n}$.

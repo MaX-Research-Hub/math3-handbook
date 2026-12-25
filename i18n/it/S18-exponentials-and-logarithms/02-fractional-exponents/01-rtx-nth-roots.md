@@ -61,7 +61,7 @@ Sia $n \ge 2$ un numero intero e $c$ un numero reale.
 3. Se $x \ne 0$, allora $x^n = |x|^n > 0$ per $n$ pari. Quindi $x^n = 0$ solo per $x = 0$, mentre $x^n = c < 0$ non è mai possibile.
 :::
 
-Questa è la @prop:surd-square-equation di S15 per ogni $n$ pari. La @fig:rtx-count mostra i tre casi per $n$ pari.
+Questa è la @prop:surd-square-equation per ogni $n$ pari. La @fig:rtx-count mostra i tre casi per $n$ pari.
 
 ::: figure fig:rtx-count {fig=s18-rtx-count width=0.75}
 Il grafico di $y = x^4$ con le rette $y = 2$, $y = 0$ e $y = -1$. Incontrano il grafico rispettivamente in due punti, un punto e nessun punto. Quindi $x^4 = 2$ ha le due soluzioni $\pm\sqrt[4]{2}$, $x^4 = 0$ ne ha una, e $x^4 = -1$ non ne ha nessuna.

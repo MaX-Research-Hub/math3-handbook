@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Nell'@ex:sym-ellipse di A1, una rotazione trasforma $5x^2 + 4xy + 2y^2 = 6$ in un'ellisse senza termine $xy$. Lì il centro della conica era $0$. Ora ammettiamo termini lineari. Un'isometria del piano è $x \mapsto R x + t$ con una matrice ortogonale $R$ (@thm:ipl-affine). Essa cambia le matrici di una conica secondo l'@eq:cnq-change, con $M = R$.
+Nell'@ex:sym-ellipse, una rotazione trasforma $5x^2 + 4xy + 2y^2 = 6$ in un'ellisse senza termine $xy$. Lì il centro della conica era $0$. Ora ammettiamo termini lineari. Un'isometria del piano è $x \mapsto R x + t$ con una matrice ortogonale $R$ (@thm:ipl-affine). Essa cambia le matrici di una conica secondo l'@eq:cnq-change, con $M = R$.
 
 ::: theorem thm:cnq-euclidean-normal-form (Forma normale euclidea) {lean="none: the proof needs the spectral theorem for symmetric matrices, and it is long"}
 Per ogni conica $q$ esiste un'isometria che, a meno di un fattore non nullo, porta $q$ a una delle seguenti coniche, con $a \ge b > 0$ e $p > 0$.

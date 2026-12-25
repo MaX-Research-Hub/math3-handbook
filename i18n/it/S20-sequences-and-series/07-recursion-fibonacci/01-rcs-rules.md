@@ -26,7 +26,7 @@ Quando la regola è $a_{n+1} = f(a_n)$ per una funzione $f$, ogni passo fa lavor
 
 ## Le torri di Hanoi
 
-Nell'@exr:dbl-hanoi di S18 abbiamo incontrato un rompicapo con tre perni e $n$ dischi. Una mossa prende il disco in cima a un perno e lo porta su un altro perno, e un disco non può mai stare sopra un disco più piccolo. Sia $M_n$ il numero minimo di mosse che porta tutti gli $n$ dischi dal primo perno al terzo perno.
+Nell'@exr:dbl-hanoi abbiamo incontrato un rompicapo con tre perni e $n$ dischi. Una mossa prende il disco in cima a un perno e lo porta su un altro perno, e un disco non può mai stare sopra un disco più piccolo. Sia $M_n$ il numero minimo di mosse che porta tutti gli $n$ dischi dal primo perno al terzo perno.
 
 La @fig:rcs-hanoi mostra il piano. Il disco più grande si può spostare solo quando tutti gli altri dischi si trovano su un solo altro perno. Quindi spostiamo i primi $n$ dischi sul perno centrale, spostiamo il disco più grande e riportiamo gli $n$ dischi sopra di lui. Si ottiene così la regola
 $$ M_1 = 1, \qquad M_{n+1} = 2M_n + 1. $$
@@ -60,7 +60,7 @@ La regola $a_{n+1} = 2a_n + 1$ senza un termine iniziale non determina una succe
 
 ## Regole della forma $a_{n+1} = r a_n + c$
 
-La regola delle torri è un caso della regola $a_{n+1} = r a_n + c$, con numeri fissi $r$ e $c$. Ogni passo applica la funzione lineare $f(x) = rx + c$. Per $r \ne 1$, il @thm:fcomp-linear-iterate di S17 dà le iterate di $f$ attorno al suo [[fixed-point-of-function|punto fisso]] $p = \frac{c}{1 - r}$. Nel linguaggio delle successioni diventa così.
+La regola delle torri è un caso della regola $a_{n+1} = r a_n + c$, con numeri fissi $r$ e $c$. Ogni passo applica la funzione lineare $f(x) = rx + c$. Per $r \ne 1$, il @thm:fcomp-linear-iterate dà le iterate di $f$ attorno al suo [[fixed-point-of-function|punto fisso]] $p = \frac{c}{1 - r}$. Nel linguaggio delle successioni diventa così.
 
 ::: proposition prop:rcs-linear (La regola $a_{n+1} = r a_n + c$)
 Sia $r \ne 1$, sia $p = \frac{c}{1 - r}$ e sia $a_{n+1} = r a_n + c$ per ogni $n \ge 1$. Allora
@@ -73,7 +73,7 @@ $$ r b_n + c = rp + c + r^n(a_1 - p) = p + r^n (a_1 - p) = b_{n+1}. $$
 Quindi $(b_n)$ ha lo stesso inizio e la stessa regola di $(a_n)$, e $a_n = b_n$ per la @prop:rcs-same-start.
 :::
 
-Per le torri, $r = 2$ e $c = 1$, quindi $p = -1$ e $M_n = -1 + 2^{n-1}(1 + 1) = 2^n - 1$ di nuovo. Il debito residuo di un prestito nella @prop:cmpd-loan di S18 segue una regola della stessa forma.
+Per le torri, $r = 2$ e $c = 1$, quindi $p = -1$ e $M_n = -1 + 2^{n-1}(1 + 1) = 2^n - 1$ di nuovo. Il debito residuo di un prestito nella @prop:cmpd-loan segue una regola della stessa forma.
 
 ::: example ex:rcs-pond (Pesci in uno stagno)
 Uno stagno contiene 500 kg di pesci. Ogni anno i pescatori prendono il 20% dei pesci, e poi i pesci giovani aggiungono 300 kg. Sia $a_n$ la massa in kg all'inizio dell'anno $n$. Allora $a_1 = 500$ e $a_{n+1} = 0.8 a_n + 300$. Qui $p = \frac{300}{0.2} = 1500$, quindi

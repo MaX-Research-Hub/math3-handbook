@@ -43,7 +43,7 @@ Dimostra dalla definizione che $n^2 - 3n \to \infty$. Poi mostra che $\frac{n^2 
 :::
 
 ::: exercise exr:sql-geometric {level=2}
-Sia $|r| < 1$ e $S_n = a + ar + \dots + ar^{n-1} = \frac{a(1 - r^n)}{1 - r}$. Usa $r^n \to 0$ e il @thm:sql-rules per dimostrare che $S_n \to \frac{a}{1 - r}$. Questo è il @thm:igs-sum di S20, dimostrato di nuovo con le regole.
+Sia $|r| < 1$ e $S_n = a + ar + \dots + ar^{n-1} = \frac{a(1 - r^n)}{1 - r}$. Usa $r^n \to 0$ e il @thm:sql-rules per dimostrare che $S_n \to \frac{a}{1 - r}$. Questo è il @thm:igs-sum, dimostrato di nuovo con le regole.
 :::
 
 ::: exercise exr:sql-compare {level=2}

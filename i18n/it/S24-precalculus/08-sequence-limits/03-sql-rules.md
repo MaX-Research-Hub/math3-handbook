@@ -69,7 +69,7 @@ Per ogni $n$, $-1 \le \sin n \le 1$, quindi $-\frac1n \le \frac{\sin n}{n} \le \
 I termini $\frac{\sin n}{n}$, con $n$ in radianti, stanno tra $-\frac1n$ e $\frac1n$. Entrambe le successioni tendono a 0, e i termini in mezzo sono costretti a fare lo stesso.
 :::
 
-Il confronto dimostra anche che una successione tende a 0 quando lo fa il suo valore assoluto: $-|a_n| \le a_n \le |a_n|$. In questo modo il @thm:gsq-size di S20 dice che $r^n \to 0$ ogni volta che $|r| < 1$.
+Il confronto dimostra anche che una successione tende a 0 quando lo fa il suo valore assoluto: $-|a_n| \le a_n \le |a_n|$. In questo modo il @thm:gsq-size dice che $r^n \to 0$ ogni volta che $|r| < 1$.
 
 ::: proposition prop:sql-root (Radici di un numero fisso)
 Per ogni numero $b > 0$, $b^{1/n} \to 1$.

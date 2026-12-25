@@ -19,7 +19,7 @@ Scriviamo $a_n \to \infty$ oppure $\lim_{n \to \infty} a_n = \infty$. Allo stess
 Una successione che tende all'infinito è comunque divergente: $\infty$ non è un numero, e la definizione della @sec:sql-tends non le si applica. Il gioco è lo stesso di prima, con una soglia al posto di una fascia. Un giocatore indica una soglia $M$, alta quanto vuole, e l'altro deve rispondere con un $N$ a partire dal quale tutti i termini le stanno sopra.
 
 ::: example ex:sql-sqrt-infinity (Radici, potenze e logaritmi crescono senza fine)
-Per $a_n = \sqrt n$ e una soglia $M > 0$, $\sqrt n > M$ esattamente quando $n > M^2$. Quindi $N = M^2 + 1$ va bene quando $M$ è intero, come nella @fig:sql-infinity. Per $a_n = \log_2 n$, $\log_2 n > M$ esattamente quando $n > 2^M$, quindi anche il logaritmo tende all'infinito, benché raggiunga $M = 30$ solo dopo un miliardo di termini. Per $b > 1$, il @thm:gsq-size di S20 dice che $b^n \to \infty$.
+Per $a_n = \sqrt n$ e una soglia $M > 0$, $\sqrt n > M$ esattamente quando $n > M^2$. Quindi $N = M^2 + 1$ va bene quando $M$ è intero, come nella @fig:sql-infinity. Per $a_n = \log_2 n$, $\log_2 n > M$ esattamente quando $n > 2^M$, quindi anche il logaritmo tende all'infinito, benché raggiunga $M = 30$ solo dopo un miliardo di termini. Per $b > 1$, il @thm:gsq-size dice che $b^n \to \infty$.
 :::
 
 ::: figure fig:sql-infinity {fig=s24-sql-infinity width=0.9}

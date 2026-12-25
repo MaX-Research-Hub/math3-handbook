@@ -30,7 +30,7 @@ La parabola $x^2 = 4y$ e il suo punto $P = (3, 2.25)$. La tangente in $P$ è l'a
 
 Il lemma dà anche la pendenza della tangente. La retta $m$ passa per $M = \left(\frac{x_0}{2}, 0\right)$ e per $P = (x_0, y_0)$, quindi per $x_0 \neq 0$ la sua pendenza è
 $$ \frac{y_0 - 0}{x_0 - \frac{x_0}{2}} = \frac{2y_0}{x_0} = \frac{x_0}{2f}, $$
-usando $y_0 = \frac{x_0^2}{4f}$. Per $y = x^2$, con $f = \frac{1}{4}$, la pendenza è $2x_0$, come nella @prop:sys-tangent-slope di S15. Nel vertice, con $x_0 = 0$, i punti $P$ e $M$ coincidono e la tangente è l'asse $x$.
+usando $y_0 = \frac{x_0^2}{4f}$. Per $y = x^2$, con $f = \frac{1}{4}$, la pendenza è $2x_0$, come nella @prop:sys-tangent-slope. Nel vertice, con $x_0 = 0$, i punti $P$ e $M$ coincidono e la tangente è l'asse $x$.
 
 ## Angoli uguali
 

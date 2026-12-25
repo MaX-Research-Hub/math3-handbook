@@ -9,7 +9,7 @@ reviewed_by: ""
 Il taxi di Lan del Capitolo 4 costa 3 alla partenza e 2 per ogni chilometro. La sua regola è $2k + 3$. Lan segna i prezzi da 0 a 8 km e disegna la linea che passa per i punti. La @fig:drw-read mostra il suo grafico. Un disegno così è il grafico della regola.
 
 ::: figure fig:drw-read {fig=s8-drw-read width=0.9}
-Il grafico deli prezzi del taxi, $2k + 3$. In avanti (linea guida continua): 6 km costano 15. All'indietro (linea guida tratteggiata): un prezzo di 11 corrisponde a una corsa di 4 km.
+Il grafico dei prezzi del taxi, $2k + 3$. In avanti (linea guida continua): 6 km costano 15. All'indietro (linea guida tratteggiata): un prezzo di 11 corrisponde a una corsa di 4 km.
 :::
 
 Per leggere il grafico in avanti, parti dall'entrata sulla linea orizzontale. Sali dritto fino alla linea della regola, poi va' dritto di lato fino alla linea verticale. Lì leggi l'uscita. Per 6 km, il prezzo è 15. Controlla con la regola: $2 \times 6 + 3 = 15$.
@@ -31,5 +31,5 @@ La linea verticale ha un passo di 2. Ben conta i quadretti e dice che 6 km costa
 ::: check chk:drw-read
 1. Usa la @fig:drw-read per trovare il prezzo per 3 km e per 7 km. Controlla con la regola.
 2. Quale corsa costa 13?
-3. Perché la linea deli prezzi del taxi non parte dall'origine?
+3. Perché la linea dei prezzi del taxi non parte dall'origine?
 :::

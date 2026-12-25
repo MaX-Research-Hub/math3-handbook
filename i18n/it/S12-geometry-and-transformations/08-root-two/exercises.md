@@ -92,7 +92,7 @@ Siano $a < b$ due numeri razionali. Dimostra che il numero $a + (b - a) \cdot \f
 
 ## Parliamone
 
-- Un amico dice: «La mia calcolatrice mostra $\sqrt{2} = 1.414213562$, quindi $\sqrt{2}$ è la frazione $\frac{1414213562}{1000000000}». Che cosa c'è di giusto e che cosa c'è di sbagliato in questa frase?
+- Un amico dice: «La mia calcolatrice mostra $\sqrt{2} = 1.414213562$, quindi $\sqrt{2}$ è la frazione $\frac{1414213562}{1000000000}$». Che cosa c'è di giusto e che cosa c'è di sbagliato in questa frase?
 - Perché una dimostrazione per assurdo è una dimostrazione corretta? Una supposizione vera può portare a una frase falsa?
 - Le frazioni sono vicine ovunque sulla retta, ma lasciano dei vuoti. Come possono essere vere entrambe le cose?
 - Piccolo progetto: ritaglia quadrati di carta con lati di 5 cm, 10 cm e 15 cm. Misura ogni diagonale al millimetro e dividi per il lato. Confronta i tuoi risultati con $\sqrt{2}$. Poi misura un foglio A4 e dividi il suo lato lungo per il lato corto.

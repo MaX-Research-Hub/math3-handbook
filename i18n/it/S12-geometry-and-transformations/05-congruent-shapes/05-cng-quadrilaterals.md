@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-In S7 hai incontrato la famiglia dei quadrilateri: il [[parallelogram|parallelogramma]], il [[rectangle|rettangolo]], il [[rhombus|rombo]], il [[kite|deltoide]] e il [[square|quadrato]]. Hai scoperto proprietà dei loro lati, angoli e [[diagonal|diagonali]] piegando e misurando. Ora una diagonale divide ogni figura in due triangoli, e i criteri dimostrano le proprietà.
+In S7 hai incontrato la famiglia dei quadrilateri: il [[parallelogram|parallelogramma]], il [[rectangle|rettangolo]], il [[rhombus|rombo]], il [[kite|aquilone]] e il [[square|quadrato]]. Hai scoperto proprietà dei loro lati, angoli e [[diagonal|diagonali]] piegando e misurando. Ora una diagonale divide ogni figura in due triangoli, e i criteri dimostrano le proprietà.
 
 ## Il parallelogramma
 
@@ -46,7 +46,7 @@ La diagonale $AC$ interseca le rette parallele $AB$ e $DC$, quindi $\angle BAC =
 
 Una traslazione produce un tale quadrilatero. Trasla un segmento $AB$ in $DC$. I segmenti sono uguali, e sono paralleli oppure sulla stessa retta. Se non sono sulla stessa retta, la @prop:cng-para-test mostra che $ABCD$ è un parallelogramma.
 
-## Rettangoli, rombi, deltoidi e quadrati
+## Rettangoli, rombi, aquiloni e quadrati
 
 Un rettangolo ha quattro angoli retti. Due lati opposti sono entrambi perpendicolari a un terzo lato, quindi sono paralleli per il @cor:apl-test-forms. Quindi un rettangolo è un parallelogramma, e il @thm:cng-parallelogram vale per esso.
 
@@ -58,24 +58,24 @@ Le diagonali di un rettangolo sono uguali.
 Sia $ABCD$ un rettangolo. Confrontiamo i triangoli $ABC$ e $BAD$. Hanno il lato comune $AB$. Gli angoli in $B$ e in $A$ sono entrambi angoli retti. Inoltre $BC = AD$, perché un rettangolo è un parallelogramma. Per il @thm:cng-sas, $ABC \cong BAD$. Quindi $AC = BD$.
 :::
 
-::: proposition prop:cng-kite (Le diagonali di un deltoide)
-Sia $ABCD$ un deltoide con $AB = AD$ e $CB = CD$. Allora la retta $AC$ è l'asse del segmento $BD$. Quindi le diagonali si incontrano ad angolo retto, e $AC$ divide $BD$ a metà.
+::: proposition prop:cng-kite (Le diagonali di un aquilone)
+Sia $ABCD$ un aquilone con $AB = AD$ e $CB = CD$. Allora la retta $AC$ è l'asse del segmento $BD$. Quindi le diagonali si incontrano ad angolo retto, e $AC$ divide $BD$ a metà.
 :::
 
 ::: proof
 Il punto $A$ è equidistante da $B$ e da $D$. Per il @thm:cng-equidistant, $A$ sta sull'asse del segmento $BD$. Lo stesso vale per $C$. Due punti distinti determinano una retta, quindi la retta $AC$ è quell'asse.
 :::
 
-Un rombo ha quattro lati uguali. Quindi è un deltoide in due modi, con $AB = AD$ e $CB = CD$, e anche con $BA = BC$ e $DA = DC$. Per la @prop:cng-kite, ogni diagonale è l'asse dell'altra. Inoltre, i suoi lati opposti sono uguali, quindi un rombo è un parallelogramma.
+Un rombo ha quattro lati uguali. Quindi è un aquilone in due modi, con $AB = AD$ e $CB = CD$, e anche con $BA = BC$ e $DA = DC$. Per la @prop:cng-kite, ogni diagonale è l'asse dell'altra. Inoltre, i suoi lati opposti sono uguali, quindi un rombo è un parallelogramma.
 
 Un quadrato ha quattro angoli retti e quattro lati uguali. Quindi è sia un rettangolo sia un rombo, e ha tutte le proprietà sopra. La @fig:cng-special mostra i tre casi.
 
 ::: figure fig:cng-special {fig=s12-cng-special width=0.9}
-Un rettangolo con quattro metà uguali delle sue diagonali, un rombo le cui diagonali si incontrano ad angolo retto, e un deltoide $ABCD$ con $AB = AD$ e $CB = CD$.
+Un rettangolo con quattro metà uguali delle sue diagonali, un rombo le cui diagonali si incontrano ad angolo retto, e un aquilone $ABCD$ con $AB = AD$ e $CB = CD$.
 :::
 
 ::: pitfall pit:cng-converse (Una proprietà e il suo inverso)
-Le diagonali di un rettangolo sono uguali. Uno studente legge la frase al contrario: «un quadrilatero con diagonali uguali è un rettangolo». Questo è falso. Disegna due segmenti di 6 cm che si incontrano ad angolo retto nel punto medio di uno di essi, a 1 cm da un estremo dell'altro. I quattro estremi formano un deltoide con diagonali uguali, e non ha alcun angolo retto. L'inverso vale solo per un parallelogramma, come mostra l'@exr:cng-rectangle-test.
+Le diagonali di un rettangolo sono uguali. Uno studente legge la frase al contrario: «un quadrilatero con diagonali uguali è un rettangolo». Questo è falso. Disegna due segmenti di 6 cm che si incontrano ad angolo retto nel punto medio di uno di essi, a 1 cm da un estremo dell'altro. I quattro estremi formano un aquilone con diagonali uguali, e non ha alcun angolo retto. L'inverso vale solo per un parallelogramma, come mostra l'@exr:cng-rectangle-test.
 :::
 
 ::: example ex:cng-rhombus (Una diagonale di un rombo)
@@ -91,5 +91,5 @@ Passo 3. Quindi $BD = 2\,BM = 6$ cm.
 ::: check chk:cng-quadrilaterals
 1. In un parallelogramma $ABCD$, $AB = 7$ e $\angle A = 65^\circ$. Trova $CD$ e $\angle C$.
 2. Le diagonali di un parallelogramma misurano 10 e 6. Quanto misurano le quattro metà?
-3. Ogni rombo è un deltoide? Ogni deltoide è un rombo?
+3. Ogni rombo è un aquilone? Ogni aquilone è un rombo?
 :::

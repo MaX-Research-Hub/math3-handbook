@@ -45,7 +45,7 @@ Un parallelogramma $ABCD$ ha $AB = 6$ cm, $BC = 4$ cm e $\angle A = 110^\circ$. 
 
 ::: exercise exr:cng-diagonal-numbers {level=1}
 1. Le diagonali di un rettangolo $ABCD$ si incontrano in $M$, e $AC = 10$ cm. Trova $BD$, $AM$ e $BM$.
-2. Nel deltoide $ABCD$, $AB = AD$ e $CB = CD$. Le diagonali si incontrano in $M$, e $BD = 8$ cm. Trova $BM$ e l'angolo $AMB$.
+2. Nel aquilone $ABCD$, $AB = AD$ e $CB = CD$. Le diagonali si incontrano in $M$, e $BD = 8$ cm. Trova $BM$ e l'angolo $AMB$.
 :::
 
 ::: exercise exr:cng-true-false {level=1}
@@ -62,7 +62,7 @@ I segmenti $AB$ e $CD$ si incontrano in $M$, e $M$ è il punto medio di entrambi
 :::
 
 ::: exercise exr:cng-kite-angles {level=2}
-Nel deltoide $ABCD$, $AB = AD$ e $CB = CD$. Dimostra che $\angle B = \angle D$, e che la diagonale $AC$ dimezza gli angoli in $A$ e in $C$.
+Nel aquilone $ABCD$, $AB = AD$ e $CB = CD$. Dimostra che $\angle B = \angle D$, e che la diagonale $AC$ dimezza gli angoli in $A$ e in $C$.
 :::
 
 ::: exercise exr:cng-equilateral {level=2}

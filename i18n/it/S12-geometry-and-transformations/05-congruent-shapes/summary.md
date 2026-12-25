@@ -14,7 +14,7 @@ reviewed_by: ""
 - In un triangolo isoscele gli angoli alla base sono uguali. Angoli alla base uguali danno lati uguali.
 - Un punto sta sull'asse del segmento $AB$ esattamente quando è equidistante da $A$ e da $B$. Questo spiega le costruzioni del Capitolo 3 e il centro di una rotazione nel Capitolo 4.
 - In un parallelogramma i lati opposti sono uguali, gli angoli opposti sono uguali, e le diagonali si dimezzano a vicenda.
-- Le diagonali di un rettangolo sono uguali. Le diagonali di un deltoide si incontrano ad angolo retto, e una divide l'altra a metà. In un rombo ogni diagonale è l'asse dell'altra. Un quadrato ha tutte queste proprietà.
+- Le diagonali di un rettangolo sono uguali. Le diagonali di un aquilone si incontrano ad angolo retto, e una divide l'altra a metà. In un rombo ogni diagonale è l'asse dell'altra. Un quadrato ha tutte queste proprietà.
 
 ## Simboli
 

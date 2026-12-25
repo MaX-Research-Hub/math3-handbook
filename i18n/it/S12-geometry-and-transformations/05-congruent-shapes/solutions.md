@@ -33,7 +33,7 @@ reviewed_by: ""
 ::: answer chk:cng-quadrilaterals
 1. $CD = 7$ e $\angle C = 65^\circ$, per il @thm:cng-parallelogram.
 2. Le diagonali si dimezzano a vicenda, quindi le metà sono 5, 5, 3 e 3.
-3. Ogni rombo è un deltoide, perché i suoi quattro lati sono uguali. Non ogni deltoide è un rombo: un deltoide con $AB = AD = 2$ e $CB = CD = 3$ ha lati non tutti uguali.
+3. Ogni rombo è un aquilone, perché i suoi quattro lati sono uguali. Non ogni aquilone è un rombo: un aquilone con $AB = AD = 2$ e $CB = CD = 3$ ha lati non tutti uguali.
 :::
 
 ::: solution exr:cng-name-parts

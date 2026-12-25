@@ -1,0 +1,12 @@
+# The labels and the alt text of figs/S8/s8-nxt-grids.py in Italian.
+decimals: comma
+'Mon': 'lun'
+'Tue': 'mar'
+'Wed': 'mer'
+'Thu': 'gio'
+'Fri': 'ven'
+'Sat': 'sab'
+'Sun': 'dom'
+alt:
+  s8-nxt-square: 'Una tabella del cento, 10 righe di 10 numeri, da 1 a 100. È colorato un numero ogni tre a partire dal 2: 2, 5, 8, 11, 14, 17, 20 e così via, fino al 98. In ogni riga le caselle colorate distano 3 posti l''una dall''altra, e da una riga alla successiva si spostano di un posto verso sinistra.'
+  s8-nxt-calendar: 'Un calendario con le colonne da lunedì a domenica. Il giorno 1 è un mercoledì. Le righe seguenti vanno da 6 a 12, da 13 a 19, da 20 a 26 e da 27 a 31, che è un venerdì. Un riquadro circonda le 4 date 9, 10, 16 e 17, sotto giovedì e venerdì.'

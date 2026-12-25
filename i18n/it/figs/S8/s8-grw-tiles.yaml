@@ -1,0 +1,11 @@
+# The labels and the alt text of figs/S8/s8-grw-tiles.py in Italian.
+decimals: comma
+'step 1': 'passo 1'
+'step 2': 'passo 2'
+'step 3': 'passo 3'
+'step 10': 'passo 10'
+'dark: stays': 'scuro: resta'
+'light: grows': 'chiaro: cresce'
+alt:
+  s8-grw-opening: 'Tre croci di tessere quadrate, con le scritte passo 1, passo 2 e passo 3. Ognuna ha una tessera al centro e quattro bracci, lunghi 1, 2 e 3 tessere. A destra, un riquadro vuoto tratteggiato con un punto interrogativo ha la scritta passo 10.'
+  s8-grw-stays: 'Le tre croci dei passi 1, 2 e 3, ognuna con una tessera scura al centro e i bracci chiari. Sotto: 1 + 4 per 1 = 5, 1 + 4 per 2 = 9 e 1 + 4 per 3 = 13. Una legenda a destra dice: scuro: resta, chiaro: cresce.'

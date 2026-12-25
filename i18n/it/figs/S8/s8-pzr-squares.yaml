@@ -1,0 +1,10 @@
+# The labels and the alt text of figs/S8/s8-pzr-squares.py in Italian.
+decimals: comma
+'(a)~use 1 to 9': '(a)~usa i numeri da 1 a 9'
+'(b)~use 2 to 10': '(b)~usa i numeri da 2 a 10'
+'(a)~each line adds up to 15': '(a)~ogni linea dà 15'
+'(b)~the two ends of each line through the middle': '(b)~i due estremi di ogni linea per il centro'
+alt:
+  s8-pzr-opening: 'A sinistra, un quadrato vuoto di 3 per 3 caselle. A destra, 9 cartoncini con i numeri da 1 a 9, in tre righe di tre.'
+  s8-pzr-square: '(a) Un quadrato di 3 per 3 caselle con le righe 4 9 2, 3 5 7 e 8 1 6, e frecce segnate 15 per ogni riga, colonna e diagonale, 8 in tutto. (b) Lo stesso quadrato con il 5 grigio al centro e le coppie dello stesso colore 4 e 6, 9 e 1, 2 e 8, 3 e 7. Una legenda mostra che ogni coppia dà 10.'
+  s8-pzr-practice: 'Due quadrati di 3 per 3 caselle, alcune vuote. (a) Usa i numeri da 1 a 9: 8 in alto a sinistra, 6 in alto a destra, 5 al centro, 2 in basso a destra; le altre 5 caselle sono vuote. (b) Usa i numeri da 2 a 10: 9 in alto a sinistra, 7 in alto a destra, 6 al centro, 3 in basso a destra; le altre 5 caselle sono vuote.'

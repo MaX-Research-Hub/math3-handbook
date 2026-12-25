@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/S8/s8-grw-table.py in Italian.
+decimals: comma
+'step': 'passo'
+'sticks': 'stecchini'
+alt:
+  s8-grw-table: 'Una tabella con due righe, passo e stecchini. I passi da 1 a 5 hanno 4, 7, 10, 13 e 16 stecchini, con archi segnati +3 da un passo al successivo. Poi una colonna con tre puntini, e un''ultima colonna colorata: passo 10, 31 stecchini, con sotto 1 + 3 per 10.'

@@ -1,0 +1,16 @@
+# The labels and the alt text of figs/S8/s8-drw-graphs.py in Italian.
+decimals: comma
+'input': 'entrata'
+'output': 'uscita'
+'1 square: 4 sticks': '1 quadrato: 4 stecchini'
+'2 squares: 7 sticks': '2 quadrati: 7 stecchini'
+'3 squares: 10 sticks': '3 quadrati: 10 stecchini'
+'(a)~rows of squares': '(a)~file di quadrati'
+'squares': 'quadrati'
+'sticks': 'stecchini'
+'(b)~the points of the table': '(b)~i punti della tabella'
+alt:
+  s8-drw-opening: '(a) File di quadrati fatti con gli stecchini, con le scritte: 1 quadrato: 4 stecchini, 2 quadrati: 7 stecchini, 3 quadrati: 10 stecchini. (b) Una griglia con i quadrati da 0 a 5 in orizzontale e gli stecchini da 0 a 18 in verticale, a passi di 2. Cinque punti stanno a 4, 7, 10, 13 e 16 sopra i numeri da 1 a 5, e un righello è appoggiato lungo i punti.'
+  s8-drw-plot: 'A sinistra: una tabella con i quadrati da 1 a 5 e gli stecchini 4, 7, 10, 13 e 16; la colonna con 3 e 10 è colorata. Una freccia porta a una griglia a destra, con i quadrati in orizzontale e gli stecchini in verticale. Lì il punto (3, 10) è grande, con linee tratteggiate fino al 3 in basso e fino al 10 a sinistra. Quattro punti piccoli segnano le altre colonne.'
+  s8-drw-stairs: 'Una griglia con le entrate da 0 a 5 in orizzontale e le uscite da 0 a 16 in verticale. Sei punti, (0, 1), (1, 4), (2, 7), (3, 10), (4, 13) e (5, 16), stanno su una retta tratteggiata. Una scala unisce i punti: ogni gradino va avanti di 1 e poi sale di 3, e accanto a ogni salita c''è scritto 3.'
+  s8-drw-curve: 'Una griglia con le entrate da 0 a 5 in orizzontale e le uscite da 0 a 25 in verticale. I punti pieni di 3n + 1, da (0, 1) a (5, 16), stanno su una retta continua. I cerchietti di n per n, in (1, 1), (2, 4), (3, 9), (4, 16) e (5, 25), stanno su una curva tratteggiata che si piega verso l''alto e taglia la retta tra 3 e 4.'

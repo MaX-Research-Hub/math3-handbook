@@ -1,0 +1,23 @@
+# The labels and the alt text of figs/S8/s8-fsh-use.py in Italian.
+decimals: comma
+'target': 'obiettivo'
+'the hand: choose 3 cards': 'la mano: scegli 3 carte'
+'$\text{mean } 110$': '$\text{media } 110$'
+'$\text{mean } 105$': '$\text{media } 105$'
+'$\text{mean } 7$': '$\text{media } 7$'
+'$\text{mean } 10$': '$\text{media } 10$'
+'Kim, 3 jumps': 'Kim, 3 salti'
+'Ben, 4 jumps': 'Ben, 4 salti'
+'cm': 'cm'
+'test 1': 'n. 1'
+'test 2': 'n. 2'
+'test 3': 'n. 3'
+'test 4': 'n. 4'
+'(a)~four towers': '(a)~quattro torri'
+'(b)~five towers': '(b)~cinque torri'
+alt:
+  s8-fsh-missing: 'Torri di cubetti per le verifiche n. 1, 2, 3 e 4. La verifica 1 ha 6 cubetti, la 2 ne ha 8 e la 3 ne ha 5, con il numero scritto sopra. La verifica 4 è una torre alta di posti vuoti tratteggiati con un punto interrogativo in cima. Una linea tratteggiata con la scritta media 7 attraversa il disegno.'
+  s8-fsh-jumps: 'Due linee dei numeri da 90 a 120 cm, una sopra l''altra. Kim, 3 salti: punti a 105, 110 e 115, e un triangolino con la scritta media 110 al 110. Ben, 4 salti: punti a 95, 100, 110 e 115, e un triangolino con la scritta media 105 al 105.'
+  s8-fsh-pocket: 'Cinque barre per i bambini da A a E, con le quantità 2, 2, 3, 3 e 40 scritte sopra. Le prime quattro barre sono molto corte e la barra E è molto alta. Una linea tratteggiata con la scritta media 10 attraversa il grafico, molto più in alto delle quattro barre corte.'
+  s8-fsh-game: 'A sinistra: un dado che segna 6, con la scritta obiettivo. In mezzo: cinque carte in fila, 2, 9, 5, 10 e 4, con la scritta «la mano: scegli 3 carte»; le carte 9, 5 e 4 sono cerchiate. A destra: (9 + 5 + 4) diviso 3 = 6.'
+  s8-fsh-practice: 'Torri di cubetti su una linea, con il numero di cubetti sopra ognuna. (a) Quattro torri: A 5, B 9, C 2 e D 8. (b) Cinque torri: P 3, Q 7, R 5, S 6 e T 4.'

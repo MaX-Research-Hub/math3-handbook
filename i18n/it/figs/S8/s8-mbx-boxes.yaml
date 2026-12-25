@@ -1,0 +1,12 @@
+# The labels and the alt text of figs/S8/s8-mbx-boxes.py in Italian.
+decimals: comma
+'3 bags and 2 cubes balance 14 cubes': '3 borse e 2 cubetti pesano come 14 cubetti'
+'take 2 cubes off each side': 'togli 2 cubetti da ogni lato'
+'share each side into 3 equal parts': 'dividi ogni lato in 3 parti uguali'
+'level: both sides weigh the same': 'in equilibrio: i due lati pesano uguale'
+alt:
+  s8-mbx-opening: 'Una bilancia a due piatti. Sul piatto sinistro ci sono una borsa con un punto interrogativo e 7 cubetti. Sul piatto destro ci sono 15 cubetti in 3 righe di 5. Accanto, un cartoncino con casella + 7 = 15 e la scritta «in equilibrio: i due lati pesano uguale».'
+  s8-mbx-box: 'Quattro schemi a barre. (a) Casella + 7 = 15: una parte tratteggiata e una parte 7, con una graffa 15 sotto tutte e due. (b) Casella - 4 = 9: parti 9 e 4, con una graffa con la casella sotto tutte e due. (c) 4 per casella = 28: quattro parti tratteggiate uguali sopra una graffa 28. (d) Casella diviso 3 = 6: tre parti da 6 sopra una graffa con la casella.'
+  s8-mbx-equal: 'Due barre lunghe uguali, una sopra l''altra, con una graffa 12 a destra. In alto, 8 + 4: parti 8 e 4. In basso, casella + 5: una parte tratteggiata con la casella e una parte 5. La parte tratteggiata è più corta della parte 8 che sta sopra.'
+  s8-mbx-balance: 'Tre bilance a due piatti, una sotto l''altra. (a) 3 per casella + 2 = 14: 3 borse con un punto interrogativo e 2 cubetti a sinistra, 14 cubetti a destra. (b) 3 per casella = 12: i 2 cubetti a sinistra e 2 di quelli a destra ora sono posti vuoti tratteggiati. (c) Casella = 4: 1 borsa a sinistra, 4 cubetti a destra.'
+  s8-mbx-tip: 'Una bilancia inclinata: il piatto destro sta più in basso. Sul piatto sinistro ci sono 3 borse con un punto interrogativo e 2 posti vuoti tratteggiati dove stavano i cubetti. Sul piatto destro ci sono ancora 14 cubetti.'

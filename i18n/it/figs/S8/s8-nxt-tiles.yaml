@@ -1,0 +1,8 @@
+# The labels and the alt text of figs/S8/s8-nxt-tiles.py in Italian.
+decimals: comma
+'book': 'libro'
+'(a)~shapes': '(a)~figure'
+'(b)~tiles under a card': '(b)~tessere sotto un cartoncino'
+alt:
+  s8-nxt-game: 'Una fila di 6 tessere numerate da 1 a 6: scura, chiara, bianca, scura, chiara, bianca. Dopo di loro un libro chiuso copre il resto della fila. In fondo a destra c''è 50 con un punto interrogativo.'
+  s8-nxt-practice: '(a) Figure: triangolo, cerchio, cerchio, quadrato, triangolo, cerchio, cerchio, quadrato, poi tre puntini. (b) Tessere sotto un cartoncino: scura, chiara, bianca, scura, chiara, poi un cartoncino grigio che copre 3 tessere, poi bianca, scura, chiara, bianca.'

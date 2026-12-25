@@ -1,0 +1,17 @@
+# The labels and the alt text of figs/S8/s8-pog-grid.py in Italian.
+decimals: comma
+'gate': 'cancello'
+'fence': 'staccionata'
+'pond': 'stagno'
+'bench': 'panchina'
+'treasure': 'tesoro'
+'origin': 'origine'
+'$3\text{ across}$': '$3\text{ in orizzontale}$'
+'$2\text{ up}$': '$2\text{ in verticale}$'
+'$4\text{ across}$': '$4\text{ in orizzontale}$'
+'$3\text{ up}$': '$3\text{ in verticale}$'
+alt:
+  s8-pog-opening: 'Una griglia da 0 a 7 in orizzontale e da 0 a 6 in verticale. Il cancello sta allo 0 e la staccionata corre lungo il fondo. Un percorso va avanti di 4 lungo la staccionata, poi sale di 3, fino al tesoro sotto un melo. Lo stagno sta a 1 in orizzontale e a 5 in verticale, la panchina a 6 in orizzontale e a 2 in verticale.'
+  s8-pog-across: 'Una griglia da 0 a 5 in orizzontale e da 0 a 4 in verticale, con lo 0 nell''angolo e la scritta origine. Una freccia con la scritta «3 in orizzontale» corre lungo il fondo da 0 a 3, e una freccia con la scritta «2 in verticale» sale da lì fino al punto segnato (3, 2).'
+  s8-pog-swap: 'Una griglia da 0 a 5 in orizzontale e in verticale. Un percorso viola va di 1 in orizzontale, poi di 4 in verticale, fino al punto (1, 4). Un percorso grigio va di 4 in orizzontale, poi di 1 in verticale, fino al punto (4, 1).'
+  s8-pog-edges: 'Una griglia da 0 a 5 in orizzontale e da 0 a 4 in verticale, con tre punti. (0, 0) è nell''angolo, (4, 0) è sulla linea in basso al 4 e (0, 3) è sulla linea a sinistra al 3.'

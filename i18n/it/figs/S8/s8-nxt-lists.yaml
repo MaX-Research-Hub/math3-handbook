@@ -1,0 +1,16 @@
+# The labels and the alt text of figs/S8/s8-nxt-lists.py in Italian.
+decimals: comma
+'(a)~equal gaps': '(a)~differenze uguali'
+'(b)~gaps that grow': '(b)~differenze che crescono'
+'today': 'oggi'
+'Mon': 'lun'
+'Tue': 'mar'
+'Wed': 'mer'
+'Thu': 'gio'
+'Fri': 'ven'
+'Sat': 'sab'
+'Sun': 'dom'
+alt:
+  s8-nxt-week: 'Una striscia di 15 giorni, lun, mar, mer e così via, con i numeri sotto: oggi, poi da 1 a 14. I tre lunedì, oggi, 7 e 14, sono colorati.'
+  s8-nxt-hops: 'Una linea dei numeri da 0 a 20. Quattro salti, ognuno segnato +3, vanno da 5 a 8, da 8 a 11, da 11 a 14 e da 14 a 17, con punti a 5, 8, 11, 14 e 17.'
+  s8-nxt-gaps: 'Numeri su cartoncini in due righe, con archi sotto ogni coppia di vicini. (a) Differenze uguali: 12, 19, 26, 33, con +7, +7, +7 sotto gli archi. (b) Differenze che crescono: 1, 3, 6, 10, 15, con +2, +3, +4, +5 sotto gli archi.'

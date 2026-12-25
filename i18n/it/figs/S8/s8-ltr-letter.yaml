@@ -1,0 +1,12 @@
+# The labels and the alt text of figs/S8/s8-ltr-letter.py in Italian.
+decimals: comma
+'step 0': 'passo 0'
+'1 table: 4 legs': '1 tavolo: 4 gambe'
+'2 tables: 8 legs': '2 tavoli: 8 gambe'
+'3 tables: 12 legs': '3 tavoli: 12 gambe'
+alt:
+  s8-ltr-swap: 'La regola «3 per un cartoncino con n, + 1». Una freccia porta il cartoncino n in un posto tratteggiato in alto a sinistra, e un''altra freccia porta al suo posto un cartoncino 100. A destra: = 3 per 100 + 1 = 301.'
+  s8-ltr-order: 'Due macchine in fila: moltiplica per 3, poi aggiungi 1. Sopra le frecce c''è n che entra, 3n tra le macchine e 3n + 1 che esce. Sotto ci sono i numeri 100, 300 e 301.'
+  s8-ltr-cups: 'Tre riquadri, ognuno con 3 bicchieri e 1 gettone accanto. (a) 3n + 1: su ogni bicchiere c''è scritto n. (b) n = 2: 7, con 2 gettoni in ogni bicchiere. (c) n = 5: 16, con 5 gettoni in ogni bicchiere.'
+  s8-ltr-legs: 'Tavoli in tre gruppi, con le scritte 1 tavolo: 4 gambe, 2 tavoli: 8 gambe e 3 tavoli: 12 gambe. Ogni tavolo è un piano su 4 gambe.'
+  s8-ltr-back: 'Una linea dei numeri con 0, 4, 7, 10, 13 e 16 segnati. I punti a 7, 10, 13 e 16 sono uniti da salti di +3 sopra la linea. Un salto grigio di -3 sotto la linea torna da 7 a un cerchietto a 4, con la scritta passo 0.'

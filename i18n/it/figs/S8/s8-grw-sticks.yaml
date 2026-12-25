@@ -1,0 +1,13 @@
+# The labels and the alt text of figs/S8/s8-grw-sticks.py in Italian.
+decimals: comma
+'step 1': 'passo 1'
+'step 2': 'passo 2'
+'step 3': 'passo 3'
+'step 4': 'passo 4'
+'one stick for both rows': 'uno stecchino per due file'
+'(a)~Lan''s way': '(a)~il modo di Lan'
+'(b)~Ben''s way': '(b)~il modo di Ben'
+alt:
+  s8-grw-sticks: 'Quattro file di quadrati di stecchini, con le scritte passo 1, passo 2, passo 3 e passo 4. Il passo 1 ha 1 quadrato, il passo 2 ne ha 2 in fila, il passo 3 ne ha 3 e il passo 4 ne ha 4. I quadrati vicini hanno in comune lo stecchino che sta in mezzo.'
+  s8-grw-two-ways: 'Due copie di una fila di 4 quadrati di stecchini. (a) Il modo di Lan: i 4 stecchini del primo quadrato sono scuri e gli altri vanno a gruppi di 3, un gruppo per ogni altro quadrato. Sotto: 4 + 3 per 3 = 13. (b) Il modo di Ben: solo lo stecchino di sinistra è scuro e gli altri formano 4 gruppi di 3. Sotto: 1 + 3 per 4 = 13.'
+  s8-grw-double: 'In alto: due file di 5 quadrati di stecchini con un segno più in mezzo e il numero 32 a destra. In basso: una fila di 10 quadrati, con il numero 31 a destra. Lo stecchino in mezzo è scuro e una freccia lo indica con la scritta «uno stecchino per due file».'

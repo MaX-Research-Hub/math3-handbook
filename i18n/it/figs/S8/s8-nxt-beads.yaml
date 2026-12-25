@@ -1,0 +1,7 @@
+# The labels and the alt text of figs/S8/s8-nxt-beads.py in Italian.
+decimals: comma
+'core': 'nucleo'
+alt:
+  s8-nxt-opening: 'Una collana con 11 perline in fila, nell''ordine viola, viola, bianca e così via, che finisce con due perline viola. Dopo c''è un cerchio tratteggiato con un punto interrogativo, e la collana continua come linea tratteggiata.'
+  s8-nxt-core: '12 perline su un filo, nell''ordine viola, viola, bianca, per quattro volte. Sotto ogni gruppo di 3 perline c''è una graffa con la scritta nucleo.'
+  s8-nxt-groups: '20 perline su un filo, numerate da 1 a 20. Sono a gruppi di 3, ognuno viola, viola, bianca; l''ultimo gruppo ha solo le perline 19 e 20, tutte e due viola. La perlina 20 è cerchiata.'

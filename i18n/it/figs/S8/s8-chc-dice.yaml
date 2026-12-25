@@ -1,0 +1,15 @@
+# The labels and the alt text of figs/S8/s8-chc-dice.py in Italian.
+decimals: comma
+'(a)~a spinner of 8 equal parts': '(a)~uno spinner con 8 parti uguali'
+'(b)~4 red, 6 blue and 2 green': '(b)~4 rossi, 6 blu e 2 verdi'
+'finish': 'arrivo'
+'sum': 'somma'
+'second die': 'secondo dado'
+'first die': 'primo dado'
+'the number on the die': 'il numero del dado'
+'times': 'volte'
+alt:
+  s8-chc-tally: 'Un grafico a barre. In orizzontale: il numero del dado, da 1 a 6. In verticale: quante volte è uscito, da 0 a 14. Le barre sono alte 9, 11, 10, 8, 12 e 10, con il numero scritto dentro. Una linea rossa tratteggiata attraversa il grafico all''altezza 10.'
+  s8-chc-table: 'Una tabella dell''addizione: il primo dado, da 1 a 6, in verticale a sinistra, e il secondo dado, da 1 a 6, in orizzontale in alto. Ogni casella contiene la somma, da 2 in alto a sinistra fino a 12 in basso a destra. Le sei caselle con il 7 sono colorate di blu e stanno su una diagonale, dall''alto a destra al basso a sinistra.'
+  s8-chc-race: 'Un tabellone con 11 corsie per le somme da 2 a 12, 5 colonne e una linea d''arrivo rossa a destra. Un gettone segna ogni cavallo: 3, 4, 10 e 11 nella colonna 1, 5 e 9 nella colonna 2, 6 e 8 nella colonna 3 e 7 nella colonna 4. Le corsie 2 e 12 non hanno gettoni.'
+  s8-chc-practice: '(a) Uno spinner rotondo diviso in 8 parti uguali, con una freccia che indica la parte verde. In senso orario dall''alto: blu, rosso, blu, arancione, blu, rosso, blu, verde. (b) Un sacchetto con due righe di gettoni: in alto 4 rossi e 2 blu, in basso 4 blu e 2 verdi.'

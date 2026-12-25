@@ -1,0 +1,11 @@
+# The labels and the alt text of figs/S8/s8-ltr-sticks.py in Italian.
+decimals: comma
+'100 squares': '100 quadrati'
+'sticks?': 'stecchini?'
+'1 bed': '1 aiuola'
+'2 beds': '2 aiuole'
+'3 beds': '3 aiuole'
+alt:
+  s8-ltr-opening: 'Una fila di quadrati fatti con gli stecchini: 4 quadrati, poi tre puntini, poi altri 2 quadrati. Una graffa sotto tutta la fila dice 100 quadrati, e a destra c''è scritto stecchini con un punto interrogativo.'
+  s8-ltr-words: 'Tre file di quadrati di stecchini, una sopra l''altra, con 1, 2 e 3 quadrati. Accanto: 1 per 3 + 1 = 4, 2 per 3 + 1 = 7 e 3 per 3 + 1 = 10.'
+  s8-ltr-practice: '(a) File di 1, 2 e 3 triangoli di stecchini, con la punta una volta in alto e una volta in basso; i triangoli vicini hanno uno stecchino in comune. (b) Giardini con le scritte 1 aiuola, 2 aiuole e 3 aiuole: una fila di aiuole scure in mezzo, con un bordo di piastrelle chiare tutto intorno. I giardini sono lunghi 3, 4 e 5 quadrati e alti 3 quadrati.'

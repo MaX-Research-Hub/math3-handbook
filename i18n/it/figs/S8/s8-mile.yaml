@@ -1,0 +1,13 @@
+# The labels and the alt text of figs/S8/s8-mile.py in Italian.
+decimals: comma
+'football': 'calcio'
+'swimming': 'nuoto'
+'tennis': 'tennis'
+'running': 'corsa'
+'(a)~step 1': '(a)~passo 1'
+'(b)~step 2': '(b)~passo 2'
+'(c)~step 3': '(c)~passo 3'
+alt:
+  s8-mile-sticks: 'Tre figure fatte di stecchini, una accanto all''altra. (a) Passo 1: 2 quadrati, uno sopra l''altro. (b) Passo 2: 2 righe di 2 quadrati. (c) Passo 3: 2 righe di 3 quadrati. I quadrati che si toccano hanno uno stecchino in comune.'
+  s8-mile-grid: 'Una griglia numerata da 0 a 6 in orizzontale e da 0 a 5 in verticale, con tre punti. A sta a 1 in orizzontale e a 1 in verticale. B sta a 5 in orizzontale e a 1 in verticale. C sta a 5 in orizzontale e a 4 in verticale.'
+  s8-mile-pie: 'Un grafico a torta con quattro fette e nessun numero. Il calcio occupa la metà destra. Il nuoto occupa il quarto in basso a sinistra. Tennis e corsa si dividono il quarto in alto a sinistra, un ottavo ciascuno.'

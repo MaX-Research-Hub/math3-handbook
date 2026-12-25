@@ -71,7 +71,7 @@ Tre numeri naturali di seguito, come 4, 5 e 6, fanno in tutto 72. Quali sono?
 :::
 
 ::: exercise exr:mbx-story {level=3}
-Scrivi una storia per $4 \times \square + 3 = 31$ e risolvela. Controlla la tua risposta nella tua storia.
+Scrivi una storia per $4 \times \square + 3 = 31$ e risolvila. Controlla la tua risposta nella tua storia.
 :::
 
 ## Parliamone

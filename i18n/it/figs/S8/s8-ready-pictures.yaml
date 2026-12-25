@@ -1,0 +1,13 @@
+# The labels and the alt text of figs/S8/s8-ready-pictures.py in Italian.
+decimals: comma
+'dog': 'cane'
+'cat': 'gatto'
+'fish': 'pesce'
+'bird': 'oca'
+'(a)~pets of class 5A': '(a)~animali della classe 5A'
+'day': 'giorno'
+'cm': 'cm'
+'(b)~height of a plant': '(b)~altezza di una pianta'
+'(c)~a rectangle': '(c)~un rettangolo'
+alt:
+  s8-ready-pictures: 'Tre riquadri. (a) Un grafico a barre, scala da 0 a 10: cane 8, gatto 6, pesce 3, oca 5. (b) Un grafico a linee dell''altezza in cm, da 0 a 12, per i giorni da 0 a 8: giorno 0, 1 cm; giorno 2, 3 cm; giorno 4, 5 cm; giorno 6, 9 cm; giorno 8, 11 cm. (c) Un rettangolo colorato su carta quadrettata, lungo 6 quadretti e alto 4.'

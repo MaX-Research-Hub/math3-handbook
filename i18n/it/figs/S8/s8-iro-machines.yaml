@@ -1,0 +1,13 @@
+# The labels and the alt text of figs/S8/s8-iro-machines.py in Italian.
+decimals: comma
+'(a)~multiply by 4': '(a)~moltiplica per 4'
+'(b)~add 7': '(b)~aggiungi 7'
+'in': 'entra'
+'out': 'esce'
+'input': 'entrata'
+'output': 'uscita'
+alt:
+  s8-iro-opening: 'Una scatola di cartone chiusa con un punto interrogativo davanti. A sinistra, sotto la scritta «entra», i cartoncini 3 e 10 con frecce che vanno nella scatola. A destra, sotto la scritta «esce», frecce che vanno dalla scatola ai cartoncini 7 e 21.'
+  s8-iro-one: 'Due macchine dei numeri, una accanto all''altra, ognuna con una freccia che entra a sinistra e una che esce a destra. (a) Sulla macchina c''è «per 4»: entra 5 ed esce 20. (b) Sulla macchina c''è «+ 7»: entra 5 ed esce 12.'
+  s8-iro-two: 'Due righe, ognuna con due macchine unite da frecce. (a) 3 entra in una macchina «per 2», esce 6, che entra in una macchina «più 1», ed esce 7. (b) 3 entra in una macchina «più 1», esce 4, che entra in una macchina «per 2», ed esce 8.'
+  s8-iro-table: 'In alto: due macchine in fila, «per 3» e poi «+ 1»; entra 1, in mezzo passa 3 ed esce 4. Sotto: una tabella con le entrate 1, 2, 3, 4, 5 e le uscite 4, 7, 10, 13, 16. La colonna con 1 e 4 è colorata.'

@@ -1,0 +1,21 @@
+# The labels and the alt text of figs/S8/s8-drw-reading.py in Italian.
+decimals: comma
+'squares': 'quadrati'
+'sticks': 'stecchini'
+'(a)~leave the points apart': '(a)~lascia i punti separati'
+'hours': 'ore'
+'cm': 'cm'
+'0 h and 5 h': '0 h e 5 h'
+'(b)~join the points': '(b)~unisci i punti'
+'input': 'entrata'
+'output': 'uscita'
+'(a)~a rule': '(a)~una regola'
+'(b)~three tables': '(b)~tre tabelle'
+'km': 'km'
+'fare': 'prezzo'
+alt:
+  s8-drw-read: 'Un grafico con i km da 0 a 8 in orizzontale e il prezzo da 0 a 20 in verticale. I punti sulla linea vanno da (0, 3) a (8, 19) e salgono di 2 per ogni km. Una linea guida continua sale da 6 km fino alla linea e poi va in orizzontale fino a 15. Una linea guida tratteggiata va da 11 fino alla linea e poi scende fino a 4 km.'
+  s8-drw-two: 'Due linee sulla stessa griglia, i km da 0 a 5 in orizzontale e il prezzo da 0 a 16 in verticale. La linea A, k + 5, ha cerchietti da 5 a 10 e sale piano. La linea B, 3k + 1, ha punti pieni da 1 a 16 e sale in fretta. Si incontrano nel punto segnato (2, 7).'
+  s8-drw-join: '(a) Una griglia con i quadrati da 1 a 5 in orizzontale e gli stecchini in verticale: cinque punti separati a 4, 7, 10, 13 e 16, senza linea. (b) Una griglia con le ore da 0 a 10 in orizzontale e i cm da 0 a 20 in verticale: punti che scendono da 20 a 0, di 2 a ogni ora, uniti da una linea. Accanto, due candele, una di 20 cm e una di 10 cm, con le scritte 0 h e 5 h.'
+  s8-drw-game: 'Una griglia da 0 a 6 in orizzontale e da 0 a 20 in verticale. Una retta parte da un punto sulla linea verticale, segnato 3, e sale verso destra. Un secondo punto sulla retta è segnato (4, 15), con linee tratteggiate che scendono fino a 4 e vanno fino a 15.'
+  s8-drw-practice: '(a) Una griglia con le entrate da 0 a 6 e le uscite da 0 a 20: una retta passa per i punti alti 2, 5, 8, 11, 14, 17 e 20. (b) Una griglia con le entrate da 1 a 5: P ha punti viola pieni a 2, 4, 6, 8, 10; Q ha cerchietti a 1, 2, 4, 7, 11; R ha piccoli punti neri a 4, 7, 10, 13, 16.'

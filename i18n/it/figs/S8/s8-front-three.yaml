@@ -1,0 +1,12 @@
+# The labels and the alt text of figs/S8/s8-front-three.py in Italian.
+decimals: comma
+'step 1': 'passo 1'
+'step 2': 'passo 2'
+'step 3': 'passo 3'
+'(a)~the pattern': '(a)~la regolarità'
+'step': 'passo'
+'sticks': 'numero'
+'(b)~the table': '(b)~la tabella'
+'(c)~the points': '(c)~i punti'
+alt:
+  s8-front-three: '(a) La regolarità: passo 1, passo 2 e passo 3, file di 1, 2 e 3 quadrati di stecchini. (b) La tabella: i passi 1, 2, 3, 4 sopra gli stecchini 4, 7, 10, 13. (c) I punti: una griglia da 0 a 5 in orizzontale e da 0 a 16 in verticale, con punti a 4, 7, 10 e 13 sopra 1, 2, 3 e 4.'

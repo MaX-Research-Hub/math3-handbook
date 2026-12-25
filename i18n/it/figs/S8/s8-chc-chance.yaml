@@ -1,0 +1,23 @@
+# The labels and the alt text of figs/S8/s8-chc-chance.py in Italian.
+decimals: comma
+'(a)~bag A: 2 red, 3 blue': '(a)~sacchetto A: 2 rossi, 3 blu'
+'(b)~bag B: 3 red, 7 blue': '(b)~sacchetto B: 3 rossi, 7 blu'
+'impossible': 'impossibile'
+'unlikely': 'improbabile'
+'even chance': 'alla pari'
+'likely': 'probabile'
+'certain': 'certo'
+'Ben wins': 'vince Ben'
+'Kim wins': 'vince Kim'
+'(a)~1 blue in 2': '(a)~1 blu su 2'
+'(b)~1 blue in 4': '(b)~1 blu su 4'
+'(c)~2 blue in 6': '(c)~2 blu su 6'
+'blue': 'blu'
+'red': 'rosso'
+'orange': 'arancione'
+alt:
+  s8-chc-opening: 'Sei facce di dado in fila, con 1, 2, 3, 4, 5 e 6 punti. Una graffa sulle prime cinque facce dice che vince Ben, e una graffa corta sull''ultima faccia, il 6, dice che vince Kim.'
+  s8-chc-line: 'Una linea che va da impossibile, a sinistra, a certo, a destra, con le tacche improbabile, alla pari e probabile in mezzo. Cinque punti sono segnati sopra la linea: A su impossibile, B prima di improbabile, C su alla pari, D subito dopo probabile ed E su certo.'
+  s8-chc-spinners: 'Tre spinner rotondi, uno accanto all''altro, ognuno con una freccia dal centro. (a) Diviso a metà: una metà blu, l''altra rossa. (b) Diviso in 4 quarti: 1 blu e 3 rossi. (c) Diviso in 6 parti uguali: 2 blu, 3 rosse e 1 arancione.'
+  s8-chc-unequal: 'Uno spinner con una freccia che dal centro indica la parte blu. La metà destra ha la scritta blu, il quarto in alto a sinistra arancione e il quarto in basso a sinistra rosso.'
+  s8-chc-bags: 'Due sacchetti di gettoni rotondi, uno accanto all''altro. (a) Sacchetto A: una riga con 2 gettoni rossi e 3 gettoni blu. (b) Sacchetto B: due righe di 5 gettoni, quella in alto con 3 rossi e 2 blu, quella in basso con 5 blu.'

@@ -1,0 +1,7 @@
+'$\text{error}$': '$\text{errore}$'
+'$\text{Euler}$': '$\text{Eulero}$'
+'$\text{Heun}$': '$\text{Heun}$'
+'$\text{slope } 1$': '$\text{pendenza } 1$'
+'$\text{slope } 2$': '$\text{pendenza } 2$'
+alt:
+  n1-euler-error: 'Due file di otto punti su assi logaritmici, l''errore in funzione del passo. I punti pieni del metodo di Eulero stanno su una retta di pendenza 1, da circa 0,12 per h = 0,1 a circa 0,001 per h = 0,00078. I punti vuoti del metodo di Heun stanno su una retta più ripida, di pendenza 2, da 0,004 a 0,0000003.'

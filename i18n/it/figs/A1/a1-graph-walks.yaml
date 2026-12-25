@@ -1,0 +1,4 @@
+'(a)~two walks from 2 to 4': '(a)~due passeggiate da 2 a 4'
+'(c)~closed walks at 1': '(c)~passeggiate chiuse in 1'
+alt:
+  a1-graph-walks: '(a) Due copie di un grafo quadrato, 1 e 2 in alto, 4 e 3 in basso, con la diagonale da 1 a 3; le frecce percorrono 2, 1, 3, 4 e 2, 3, 1, 4. (b) Il cubo di A, righe 4 5 5 5, 5 2 5 2, 5 5 4 5, 5 2 5 2, con l''elemento (2, 4) evidenziato. (c) I due triangoli colorati, ciascuno con una freccia circolare.'

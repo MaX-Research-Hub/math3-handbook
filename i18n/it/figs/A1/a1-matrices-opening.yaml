@@ -1,0 +1,4 @@
+'(a)~before': '(a)~prima'
+'(b)~after $(x, y) \mapsto (2x - y,\, x + y)$': '(b)~dopo $(x, y) \mapsto (2x - y,\, x + y)$'
+alt:
+  a1-matrices-opening: '(a) Una griglia quadrata e il quadrato unitario colorato sulle frecce e1 ed e2. (b) Una griglia obliqua e un parallelogramma colorato sulle frecce A e1, verso l''alto a destra, e A e2, verso l''alto a sinistra.'

@@ -1,0 +1,4 @@
+'(a)~$\det A = 5$, counterclockwise': '(a)~$\det A = 5$, antiorario'
+'(b)~$\det B = -3$, clockwise': '(b)~$\det B = -3$, orario'
+alt:
+  a1-determinants-opening: 'Due griglie oblique. (a) Un parallelogramma colorato sulle frecce A e1, la meno ripida, e A e2, con il numero 5; una freccia curva gira in senso antiorario da A e1 ad A e2. (b) Un parallelogramma su B e1, la più ripida, e B e2, con il numero −3; una freccia curva gira in senso orario da B e1 a B e2.'

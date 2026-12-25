@@ -1,0 +1,5 @@
+'(a)~one point': '(a)~un punto'
+'(b)~one line': '(b)~una retta'
+'(c)~no point': '(c)~nessun punto'
+alt:
+  a1-planes-meet: 'Tre scatole con tre piani ciascuna, uno colorato. (a) I piani si tagliano lungo rette che si incontrano in un punto. (b) Un piano orizzontale colorato, un piano verticale e un piano inclinato hanno in comune una retta marcata. (c) Il piano inclinato è spostato: i piani si incontrano a coppie lungo tre rette parallele.'

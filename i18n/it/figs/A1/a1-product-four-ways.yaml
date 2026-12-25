@@ -1,0 +1,6 @@
+'(a)~by entries': '(a)~per elementi'
+'(b)~by columns': '(b)~per colonne'
+'(c)~by rows': '(c)~per righe'
+'(d)~by outer products': '(d)~per prodotti esterni'
+alt:
+  a1-product-four-ways: 'Ogni riquadro mostra A, righe 1 2 e 3 4, per B, righe 2 0 e 1 3, con alcune caselle colorate. (a) La riga 1 di A, la colonna 1 di B e il 4 in AB, righe 4 6 e 10 12. (b) La colonna 2 di B e di AB. (c) La riga 2 di A e di AB. (d) La colonna 1 di A e la riga 1 di B danno la matrice colorata 2 0, 6 0, a cui si somma 2 6, 4 12.'

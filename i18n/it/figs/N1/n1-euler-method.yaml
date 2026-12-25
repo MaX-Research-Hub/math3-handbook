@@ -1,0 +1,2 @@
+alt:
+  n1-euler-method: 'La curva e^x sale da 1 a 7,39 su [0, 2]. Tre poligonali partono da (0, 1) e stanno sotto di essa. Quella con passi di 0,5 ha 4 tratti rettilinei e termina a 5,06; quella con passi di 0,25 termina a 5,96; quella con passi di 0,1 termina a 6,73, la più vicina alla curva.'

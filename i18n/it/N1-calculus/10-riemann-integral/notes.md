@@ -14,7 +14,7 @@ Augustin-Louis Cauchy, nelle sue lezioni del 1823 all'École polytechnique, defi
 
 Bernhard Riemann scrisse la sua tesi di abilitazione del 1854 sulle serie trigonometriche, e fu pubblicata solo nel 1868, dopo la sua morte [@oconnor1998r]. Per studiare quali funzioni sono somma di tali serie, gli servivano integrali di funzioni discontinue. Ammise punti scelti arbitrari, definì l'integrale come il limite delle somme quando la maglia tende a 0, ed enunciò un criterio con le oscillazioni sui pezzi, vicino al @thm:riemann-criterion. Diede anche l'esempio di una funzione integrabile che è discontinua in ogni punto razionale con denominatore pari. Gaston Darboux, nel 1875, introdusse le somme inferiori e superiori e gli integrali inferiore e superiore, e dimostrò il teorema dell'@exr:ri-darboux-mesh [@darboux1875]. La nostra definizione è quella di Darboux, e il @thm:riemann-sums-converge dimostra che coincide con quella di Riemann.
 
-Henri Lebesgue, nella sua tesi del 1902, misurò gli insiemi invece degli intervalli e costruì un integrale più grande [@lebesgue1902]. Nella stessa tesi dimostrò il criterio del @rem:ri-lebesgue. [@bressoud2008] racconta questa storia con i problemi che resero necessario ogni passo.
+Henri Lebesgue, nella sua tesi del 1902, misurò gli insiemi invece degli intervalli e costruì un integrale più grande [@lebesgue1902]. Nella stessa tesi dimostrò il criterio dell'@rem:ri-lebesgue. [@bressoud2008] racconta questa storia con i problemi che resero necessario ogni passo.
 
 ## Dove porta questo capitolo
 

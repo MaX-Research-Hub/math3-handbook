@@ -63,7 +63,7 @@ La figura è stata calcolata con l'algoritmo seguente, che i capitoli successivi
 2. Poni $h = t/n$
 3. per ogni punto della griglia $\mathbf{p}_{ij}$
 4. | poni $\mathbf{q} = \mathbf{p}_{ij}$
-5. | ripeti $n$ volte: sostituisci $\mathbf{q}$ con un passo di @alg:foe-rk4 di ampiezza $h$ per $\mathbf{x}' = \mathbf{f}(\mathbf{x})$, e fermati con «uscito» se $\lVert \mathbf{q} \rVert > R$
+5. | ripeti $n$ volte: sostituisci $\mathbf{q}$ con un passo dell'@alg:foe-rk4 di ampiezza $h$ per $\mathbf{x}' = \mathbf{f}(\mathbf{x})$, e fermati con «uscito» se $\lVert \mathbf{q} \rVert > R$
 6. | registra $\mathbf{q}$ come approssimazione di $\varphi_t(\mathbf{p}_{ij})$
 7. restituisci i punti registrati
 :::

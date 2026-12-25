@@ -1,0 +1,2 @@
+alt:
+  f3-cho-chain: 'Un diagramma di Hasse degli otto sottoinsiemi di {1, 2, 3}, per grandezza, dall''insieme vuoto in basso a {1, 2, 3} in alto. La catena insieme vuoto, {1}, {1, 2} e i suoi archi sono in colore. L''elemento massimo {1, 2, 3} ha un anello: è un maggiorante della catena, e lo è anche {1, 2}.'

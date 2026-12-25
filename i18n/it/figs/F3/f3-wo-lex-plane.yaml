@@ -1,0 +1,2 @@
+alt:
+  f3-wo-lex-plane: 'Una griglia di punti con quattro righe e sei colonne, seguite in ogni riga da tre puntini. La riga m è indicata a sinistra, a partire dalla riga 0 in alto. Alcune frecce percorrono ogni riga verso destra. Una freccia tratteggiata va dalla fine di ogni riga, dopo i tre puntini, all''inizio della riga successiva. Le coppie (0, 0), (0, 1), (1, 0) sono in colore.'

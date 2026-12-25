@@ -1,0 +1,3 @@
+'$\text{start of } f_n$': '$\text{inizio di } f_n$'
+alt:
+  f3-crd-union-bound: 'Una griglia di punti con cinque righe con le etichette A_0 fino ad A_4 e sei colonne. Il punto nella riga n e nella colonna k è f_n(k), cioè il k-esimo elemento di A_n nell''enumerazione scelta f_n. All''estremità sinistra di ogni riga un anello in colore indica la scelta dell''enumerazione f_n. Puntini a destra e verso l''alto mostrano che la griglia continua.'

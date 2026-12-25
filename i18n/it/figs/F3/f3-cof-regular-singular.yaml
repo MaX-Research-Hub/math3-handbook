@@ -1,0 +1,4 @@
+'regular': 'regolare'
+'singular': 'singolare'
+alt:
+  f3-cof-regular-singular: 'Punti in fila per aleph 0, aleph 1, aleph 2, aleph 3, puntini, aleph omega e aleph omega più 1. Sotto ogni punto è indicata la sua cofinalità. Aleph omega è un punto vuoto segnato come singolare, con cofinalità aleph 0. Gli altri sono punti pieni segnati come regolari, e ciascuno è uguale alla propria cofinalità.'

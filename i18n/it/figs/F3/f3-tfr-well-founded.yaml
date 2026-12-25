@@ -1,0 +1,2 @@
+alt:
+  f3-tfr-well-founded: 'Sei punti su quattro livelli, con i livelli segnati a sinistra come rango 0, rango 1, rango 2 e rango 3. A rango 0 ci sono a e b. A rango 1 ci sono d, con una freccetta da a, e c, con due freccette da a e da b. A rango 2 c''è e, con freccette da c e da d. A rango 3 c''è f, con freccette da b e da e. Tutte le freccette puntano verso l''alto. La catena più lunga f, e, c, a è in colore.'

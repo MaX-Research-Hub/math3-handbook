@@ -1,0 +1,4 @@
+'(a)~the relation $R$': '(a)~la relazione $R$'
+'(b)~the collapse, with $\in$': '(b)~il collasso, con $\in$'
+alt:
+  f3-tfr-mostowski: 'Due pannelli con la stessa forma. A sinistra: i punti da a a e, con frecce da a a b, da b a c, da a e da b a d, e da c e da d a e. A destra, in colore: la stessa forma con i punti chiamati 0, 1, l''insieme {1}, 2 e l''insieme {{1}, 2}, dove 0 è l''insieme vuoto, 1 = {0} e 2 = {0, 1}. Ogni freccia a destra significa appartenenza.'

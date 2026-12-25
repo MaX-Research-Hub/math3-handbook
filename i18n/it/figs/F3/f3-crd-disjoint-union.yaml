@@ -1,0 +1,2 @@
+alt:
+  f3-crd-disjoint-union: 'A sinistra, due ovali sovrapposti: A con i punti a, b, c e B con i punti c, d, e, f, dove c appartiene a entrambi. A destra, due righe separate: A x {0} con le coppie (a, 0), (b, 0), (c, 0), e B x {1} con le coppie (c, 1), (d, 1), (e, 1), (f, 1). L''unione delle righe ha 3 + 4 = 7 punti, mentre l''unione di A e B ne ha 6.'

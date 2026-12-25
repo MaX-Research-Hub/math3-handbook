@@ -1,0 +1,2 @@
+alt:
+  f3-crd-opening: 'Una griglia di 25 punti che rappresenta le coppie (x, y) con x e y da 0 a 4, con x verso destra e y verso l''alto. Un percorso in colore unisce i punti nell''ordine canonico, e ogni punto porta la propria posizione, da 0 all''angolo fino a 24. I quadrati chiari segnano gli strati: il percorso riempie il quadrato 1 per 1, poi 2 per 2, poi 3 per 3, e così via, prima di lasciare ciascun quadrato.'

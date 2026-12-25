@@ -1,0 +1,6 @@
+'zero': 'zero'
+'successor': 'successore'
+'all ordinals below the limit': 'tutti gli ordinali sotto il limite'
+'limit': 'limite'
+alt:
+  f3-tfr-opening: 'Una fila orizzontale di punti che si addensano verso due anelli. La prima copia dei naturali, 0, 1, 2 e così via, si addensa verso l''anello omega; la seconda copia, omega + 1, omega + 2 e così via, si addensa verso l''anello omega per 2. Tre segni in colore indicano i tre casi: il punto 0 è segnato zero; una freccia curva da omega + 1 a omega + 2 è segnata successore; un''graffa sotto tutti i punti minori di omega termina nell''anello omega, segnato limite.'

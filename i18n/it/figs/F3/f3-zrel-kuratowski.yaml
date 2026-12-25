@@ -1,0 +1,4 @@
+'(a)~$a \ne b$: two elements': '(a)~$a \ne b$: due elementi'
+'(b)~$a = b$: one element': '(b)~$a = b$: un elemento'
+alt:
+  f3-zrel-kuratowski: 'Due pannelli di alberi con la radice in alto. A sinistra: la radice (a, b) ha due figli, gli insiemi {a} e {a, b}. Il figlio {a} ha un figlio a; il figlio {a, b} ha due figli, a e b. La lettera a compare sotto entrambi i figli ed è in colore; b compare sotto un solo figlio. A destra: la radice (a, a) ha un solo figlio {a}, poiché {a, a} è lo stesso insieme di {a}, e quel figlio ha un figlio a.'

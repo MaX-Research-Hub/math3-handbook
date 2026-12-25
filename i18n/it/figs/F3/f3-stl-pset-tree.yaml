@@ -1,0 +1,3 @@
+'$\text{the same }\mathtt{ZFSet}\text{: } \{\emptyset\}$': '$\text{lo stesso }\mathtt{ZFSet}\text{: } \{\emptyset\}$'
+alt:
+  f3-stl-pset-tree: 'Due alberi. La radice a sinistra ha l''etichetta mk Bool e ha due figli, entrambi il pre-insieme vuoto, su archi con le etichette true e false. La radice a destra ha l''etichetta mk Unit e ha un solo figlio, il pre-insieme vuoto, su un arco con l''etichetta con il valore unità. Tra i due alberi c''è il simbolo dell''uguaglianza per estensione e sotto il testo: lo stesso ZFSet, l''insieme che contiene l''insieme vuoto.'

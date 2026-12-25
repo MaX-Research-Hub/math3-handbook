@@ -1,0 +1,2 @@
+alt:
+  f3-club-ramsey: 'Una tabella triangolare di quadrati, con colonne n da 0 a 10 e righe m da 1 a 11, un quadrato per ogni coppia n minore di m. Un quadrato è pieno quando n + m è primo ed è vuoto quando non lo è. I dieci quadrati delle coppie di {2, 4, 6, 8, 10} sono cerchiati in colore; tutti sono vuoti.'

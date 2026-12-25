@@ -1,0 +1,3 @@
+'$\text{built from all of }\mathtt{Type}\ 0$': '$\text{costruiti da tutto }\mathtt{Type}\ 0$'
+alt:
+  f3-stl-universes: 'Tre fasce orizzontali impilate dal basso, con le etichette Type 0, Type 1 e Type 2. Il Type 0 contiene N, R e l''insieme delle parti di N. Il Type 1 contiene il Type 0 e, in colore, Ordinal.{0}, Cardinal.{0} e ZFSet.{0}. Il Type 2 contiene il Type 1 e Ordinal.{1}. Una freccia dalla fascia inferiore ai nomi in colore reca la scritta: costruito a partire da tutto il Type 0.'

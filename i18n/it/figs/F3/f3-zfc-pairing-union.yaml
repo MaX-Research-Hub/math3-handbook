@@ -1,0 +1,4 @@
+'(a)~pairing': '(a)~coppia'
+'(b)~union': '(b)~unione'
+alt:
+  f3-zfc-pairing-union: 'Due pannelli di alberi, disegnati con la radice in alto. A sinistra: una nuova radice, la coppia di a e b, con archi verso i nodi a e b, ciascuno con un piccolo triangolo per il proprio albero. A destra: una radice A con figli B e C; B ha figli x e y, C ha figli y e z, e il nodo y è condiviso. Sotto, una nuova radice, l''unione di A, con archi verso x, y e z.'

@@ -1,0 +1,4 @@
+'(a)~transitive': '(a)~transitivo'
+'(b)~not transitive': '(b)~non transitivo'
+alt:
+  f3-zrel-transitive: 'Due pannelli. A sinistra: una casella con l''etichetta 3 contiene in fila tre punti, 0, 1 e 2, con frecce da 0 a 1, da 0 a 2 e da 1 a 2, una freccia per ogni appartenenza; tutte le frecce restano dentro la casella. A destra: una casella con l''etichetta y contiene due punti, 1 e l''insieme {1}, con una freccia da 1 a {1}. Un punto 0 sta fuori dalla casella, in colore, con una freccia in colore che va al punto 1: l''elemento 0 di 1 manca in y.'

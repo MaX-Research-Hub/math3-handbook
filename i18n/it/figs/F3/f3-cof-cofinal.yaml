@@ -1,0 +1,4 @@
+'$\omega\text{: not cofinal}$': '$\omega\text{: non cofinale}$'
+'$\{\omega + 2n\}\text{: cofinal}$': '$\{\omega + 2n\}\text{: cofinale}$'
+alt:
+  f3-cof-cofinal: 'Una fila di punti: 0, 1, 2, 3, 4, 5, puntini, poi omega, omega più 1, fino a omega più 5, puntini. I punti omega, omega più 2 e omega più 4 sono in colore e formano l''insieme cofinale. Una graffa sotto il primo blocco indica «non cofinale».'

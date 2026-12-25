@@ -1,0 +1,2 @@
+alt:
+  f3-crd-pairing: 'Punti che rappresentano le coppie (x, y) con x + y al più 4, con x verso destra e y verso l''alto. Un percorso in colore segue ciascuna diagonale dall''asse x fino all''asse y, poi salta all''inizio della diagonale successiva. Ogni punto porta la propria posizione, da 0 all''angolo fino a 14 in (0, 4).'

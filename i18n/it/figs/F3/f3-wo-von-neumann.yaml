@@ -1,0 +1,2 @@
+alt:
+  f3-wo-von-neumann: 'Cinque punti su una retta, segnati 0, 1, 2, 3 e 4, poi uno spazio vuoto con tre punti, poi un punto segnato omega. Archi sopra la retta collegano ogni punto a tutti i punti alla sua sinistra. Archi sotto la retta collegano omega a ciascuno dei cinque punti finiti. Una riga sotto la figura dice: 0 è l''insieme vuoto, 1 è l''insieme di 0, 2 è l''insieme di 0 e 1, 3 è l''insieme di 0, 1 e 2, e omega è l''insieme di tutti i numeri naturali.'

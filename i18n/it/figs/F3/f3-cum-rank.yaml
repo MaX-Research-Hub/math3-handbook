@@ -1,0 +1,2 @@
+alt:
+  f3-cum-rank: 'Sei insiemi disegnati all''altezza del loro rango, da 0 in basso a 4 in alto, con linee tratteggiate di livello con le etichette rango 0 fino a rango 4. L''insieme vuoto si trova a rango 0, l''insieme che lo contiene a rango 1, il numero 2 e l''insieme {{∅}} a rango 2, il numero 3 a rango 3 e l''insieme {3, {{∅}}} a rango 4, in colore. Alcune linee collegano ogni insieme ai suoi elementi.'

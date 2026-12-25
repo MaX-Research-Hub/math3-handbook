@@ -1,0 +1,7 @@
+'$\text{finite subsets of } \mathbb{N}$': '$\text{sottoinsiemi finiti di } \mathbb{N}$'
+'$\text{polynomials over } \mathbb{Q}$': '$\text{polinomi su } \mathbb{Q}$'
+'$\text{open sets of } \mathbb{R}$': '$\text{aperti di } \mathbb{R}$'
+'power set': 'insieme delle parti'
+'$\text{all subsets of } C(\mathbb{R})$': '$\text{tutti i sottoinsiemi di } C(\mathbb{R})$'
+alt:
+  f3-crd-beth-ladder: 'Tre pioli di una scala, dal basso verso l''alto. Il piolo più basso, beth_0 = aleph_0, contiene N, Q, i sottoinsiemi finiti di N e i polinomi a coefficienti in Q. Il piolo centrale, beth_1 = c, contiene R, R^n, le funzioni continue C(R) e gli insiemi aperti di R. Il piolo superiore, beth_2 = 2^c, contiene l''insieme delle parti di R, l''insieme di tutte le funzioni da R a R e l''insieme di tutti i sottoinsiemi di C(R). Le frecce tra i pioli hanno le etichette «insieme delle parti».'

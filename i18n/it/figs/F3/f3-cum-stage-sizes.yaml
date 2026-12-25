@@ -1,0 +1,2 @@
+alt:
+  f3-cum-stage-sizes: 'Un grafico con n da 2 a 5 sull''asse orizzontale e log2 log2 della grandezza di V_n sull''asse verticale. I quattro punti hanno altezze 0, 1, 2 e 4 e hanno le etichette 2, 4, 16 e 65536. Una linea tratteggiata li unisce e la sua altezza raddoppia a ogni passo a partire da n = 3.'

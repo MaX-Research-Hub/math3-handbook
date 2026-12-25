@@ -1,0 +1,2 @@
+alt:
+  f3-oar-cnf-tree: 'Un albero con l''ordinale omega alla omega più 1 per 2, più omega alla terza, più 5 come radice. La radice ha tre figli: i termini omega alla omega più 1 per 2, omega alla terza e 5. Sotto il primo termine pendono omega e 1, i termini di omega più 1, e sotto omega pende 1. Sotto omega alla terza pende 3. I nodi 1, 1, 3 e 5 sono foglie.'

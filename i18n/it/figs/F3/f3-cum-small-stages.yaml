@@ -1,0 +1,2 @@
+alt:
+  f3-cum-small-stages: 'Tre caselle con le etichette V_1, V_2 e V_3. Ognuna contiene dei piccoli alberi, un albero per ogni elemento. V_1 contiene un solo nodo, l''insieme vuoto. V_2 contiene quel nodo e una radice con un figlio. V_3 contiene questi due e, in colore, una catena di tre nodi e una radice con due figli, uno dei quali ha a sua volta un figlio.'

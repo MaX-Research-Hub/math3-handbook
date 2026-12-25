@@ -1,0 +1,5 @@
+'$\text{piece } 0$': '$\text{pezzo } 0$'
+'$\text{piece } 1$': '$\text{pezzo } 1$'
+'$\text{piece } 2$': '$\text{pezzo } 2$'
+alt:
+  f3-cof-konig-diagonal: 'Una tabella con cinque righe e tre colonne. Le righe sono le immagini dei cinque elementi della somma: una del pezzo 0, due del pezzo 1 e due del pezzo 2. Le righe sono 0 2 1, 1 0 2, 0 1 0, 1 1 0 e 0 2 1. Il blocco del pezzo i nella colonna i è ombreggiato. Sotto la tabella, la nuova riga d è 1 2 2. In ogni blocco ombreggiato, d differisce da ogni valore.'

@@ -1,0 +1,3 @@
+'each step picks a strict upper bound of the points before it': 'ogni passo sceglie un maggiorante stretto dei punti precedenti'
+alt:
+  f3-cho-zorn-proof: 'Punti su un percorso crescente da sinistra a destra: x_0, x_1, x_2, x_3, x_4 ravvicinati, uno spazio, poi x_omega e x_omega+1. Ogni punto è sopra i precedenti. Una linea tratteggiata indica che x_omega è un maggiorante di tutti gli x_n, e la didascalia sotto il percorso dice che ogni passo sceglie un maggiorante stretto tramite la funzione di scelta.'

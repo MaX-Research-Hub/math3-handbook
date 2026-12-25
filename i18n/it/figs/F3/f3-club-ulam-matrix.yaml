@@ -1,0 +1,3 @@
+'disjoint': 'disgiunti'
+alt:
+  f3-club-ulam-matrix: 'Una griglia di celle con cinque righe, n da 0 a 4, dal basso, e sette colonne, α da 0 a 6, con puntini verso destra e verso l''alto per indicare altre righe e colonne. Ogni cella rappresenta l''insieme A con indici α, n. In ogni colonna una cella è in colore. Le celle colorate delle colonne 0 e 4 si trovano entrambe nella riga 2, e una freccia doppia con l''etichetta «disgiunti» le unisce.'

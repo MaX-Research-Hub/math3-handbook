@@ -1,0 +1,2 @@
+alt:
+  f3-cum-transitive-closure: 'A sinistra, un albero con la radice x in cima. I suoi due figli sono {{∅}} e 2. Sotto {{∅}} pende {∅} e sotto questo l''insieme vuoto; sotto 2 pendono l''insieme vuoto e {∅}, che ha sotto di sé l''insieme vuoto. Tutti i nodi sotto la radice sono in colore. A destra, il testo TC(x) = {{{∅}}, 2, {∅}, ∅}.'

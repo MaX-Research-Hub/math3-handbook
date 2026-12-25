@@ -1,0 +1,5 @@
+'(a)~the subsets of $A \cup B$': '(a)~i sottoinsiemi di $A \cup B$'
+'$\mathcal{P}(\mathcal{P}(A \cup B)),\ 256 \text{ elements}$': '$\mathcal{P}(\mathcal{P}(A \cup B)),\ 256 \text{ elementi}$'
+'(b)~$A \times B$, cut out by separation': '(b)~$A \times B$, ritagliato per separazione'
+alt:
+  f3-zrel-product-inside: 'Due pannelli. A sinistra: una casella con l''etichetta insieme delle parti di A unione B elenca gli otto sottoinsiemi di {a, b, c}, in due colonne. I quattro insiemi {a}, {b}, {a, c} e {b, c} sono in colore: sono gli insiemi che compaiono nelle coppie. A destra: una grande casella con l''etichetta insieme delle parti dell''insieme delle parti di A unione B, con 256 elementi, contiene una casella in colore con l''etichetta A per B con le due coppie {{a}, {a, c}} e {{b}, {b, c}}. Fuori dalla casella colorata ma dentro la grande casella ci sono altri due elementi in grigio, {{a}} e {l''insieme vuoto, {a, b, c}}, che non sono coppie.'

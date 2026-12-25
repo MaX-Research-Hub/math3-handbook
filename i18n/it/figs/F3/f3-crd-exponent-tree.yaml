@@ -1,0 +1,2 @@
+alt:
+  f3-crd-exponent-tree: 'Un albero binario di profondità 3. La radice si ramifica secondo il valore f(0), il livello successivo secondo f(1) e l''ultimo secondo f(2), con archi con le etichette 0 e 1. Le 8 foglie portano le stringhe 000, 001, 010, 011, 100, 101, 110 e 111, cioè le funzioni da 3 a 2 scritte come liste dei loro valori.'

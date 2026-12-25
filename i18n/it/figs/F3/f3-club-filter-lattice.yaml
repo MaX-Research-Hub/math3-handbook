@@ -1,0 +1,2 @@
+alt:
+  f3-club-filter-lattice: 'Un diagramma su tre righe. In basso, il filtro generato da {a, b, c}. Al centro, i filtri generati da {a, b}, {a, c} e {b, c}. In alto, in colore, gli ultrafiltri generati da {a}, {b} e {c}. Un segmento unisce due filtri quando l''insieme di quello superiore ha un punto in meno di quello del filtro inferiore.'

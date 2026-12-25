@@ -1,0 +1,4 @@
+'$\text{assume } 2^{\aleph_0} = \aleph_\omega$': '$\text{supponiamo } 2^{\aleph_0} = \aleph_\omega$'
+'$\text{false}$': '$\text{falso}$'
+alt:
+  f3-stl-milestone-proof: 'Sei caselle in una colonna, unite da frecce, ciascuna con il lemma di Mathlib che giustifica il passaggio. Dall''alto: aleph 0 < cf di 2 alla aleph 0, per lt_cof_ord_power; aleph 0 < cf di aleph omega, per l''ipotesi; aleph 0 < cf di omega omega, per ord_aleph; aleph 0 < cf di omega, per cof_omega e isSuccLimit_omega0; aleph 0 < aleph 0, per cof_omega0; e infine «falso», in colore, per lt_irrefl.'

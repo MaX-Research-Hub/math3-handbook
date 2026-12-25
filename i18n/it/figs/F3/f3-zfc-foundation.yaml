@@ -1,0 +1,4 @@
+'(a)~$\emptyset$ is $\in$-minimal in $x$': '(a)~$\emptyset$ è $\in$-minimale in $x$'
+'(b)~$a \in b \in a$: forbidden': '(b)~$a \in b \in a$: vietato'
+alt:
+  f3-zfc-foundation: 'Due pannelli. A sinistra: una casella arrotondata con l''etichetta x con tre punti, l''insieme vuoto, l''insieme dell''insieme vuoto e l''insieme di quest''ultimo, in fila. Alcune frecce vanno dall''insieme vuoto al secondo punto e dal secondo punto al terzo, una freccia per ogni appartenenza. L''insieme vuoto è in colore: nessuna freccia arriva all''insieme vuoto. A destra: due punti a e b, con una freccia da a a b e un''altra da b di nuovo a a, un ciclo che la fondazione vieta.'

@@ -1,0 +1,5 @@
+'$\text{cuts} \subseteq \mathcal{P}(\mathbb{Q})$': '$\text{tagli} \subseteq \mathcal{P}(\mathbb{Q})$'
+'$\text{separation}$': '$\text{separazione}$'
+'$\text{infinity}$': '$\text{infinito}$'
+alt:
+  f3-zrel-number-tower: 'Quattro caselle in fila, con le etichette N = omega, Z, Q e R. Alcune frecce le collegano da sinistra a destra. La freccia da N a Z dice: coppie in omega per omega, poi classi della relazione a + d = b + c. La freccia da Z a Q dice: coppie in Z per Z senza 0, poi classi di ad = bc. La freccia da Q a R dice: tagli, sottoinsiemi di Q, quindi R è un sottoinsieme dell''insieme delle parti di Q. Sotto la prima casella: dall''assioma dell''infinito.'

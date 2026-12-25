@@ -1,0 +1,2 @@
+alt:
+  f3-cho-zermelo: 'Un ovale, l''insieme A, con sette punti. Ciascun punto porta l''ordinale del passo che lo ha scelto, da a_0 a a_6, e alcune frecce uniscono a_0 a a_1, a_1 ad a_2, e così via. Sotto l''ovale, il passo α applica f a A privato dei punti scelti prima di α; la ricorsione si ferma quando non resta nessun punto.'

@@ -1,0 +1,3 @@
+'$|A_n| = \aleph_n < \aleph_\omega \text{ for each } n < \omega$': '$|A_n| = \aleph_n < \aleph_\omega \text{ per ogni } n < \omega$'
+alt:
+  f3-cof-konig-pieces: 'Una barra lunga suddivisa in pezzi A 0, A 1, A 2, A 3, A 4 e puntini, di larghezza decrescente. Una graffa che copre l''intera barra indica aleph omega. Sotto i pezzi: A n ha grandezza aleph n, sotto aleph omega, e ci sono omega pezzi.'

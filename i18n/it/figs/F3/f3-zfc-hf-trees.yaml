@@ -1,0 +1,2 @@
+alt:
+  f3-zfc-hf-trees: 'Sedici alberelli piccoli in due file di otto, per i codici da 0 a 15, disegnati con la radice in alto. Sotto ogni albero c''è il suo codice in decimale e in binario. L''albero 0 è un solo punto, l''insieme vuoto. L''albero 1 ha un figlio, l''albero 0. L''albero 2 ha un figlio, l''albero 1. L''albero 3 ha come figli l''albero 0 e l''albero 1, e così via: i figli dell''albero n sono gli alberi delle posizioni dei bit a 1 di n. L''albero 15 ha i quattro figli 0, 1, 2 e 3.'

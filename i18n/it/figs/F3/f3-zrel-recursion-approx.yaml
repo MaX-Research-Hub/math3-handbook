@@ -1,0 +1,2 @@
+alt:
+  f3-zrel-recursion-approx: 'Righe una sotto l''altra. La riga f_0 ha una casella con la coppia (0, 1). La riga f_1 ha le caselle (0, 1) e (1, 2). La riga f_2 aggiunge (2, 4), e la riga f_3 aggiunge (3, 8). L''ultima riga, f, ha le caselle (0, 1), (1, 2), (2, 4), (3, 8), (4, 16) e i puntini per il resto, in colore. Ogni riga contiene quella precedente, e l''ultima riga è l''unione di tutte le righe.'

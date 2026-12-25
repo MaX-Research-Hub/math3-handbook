@@ -1,0 +1,11 @@
+'Replacement + empty set': 'Rimpiazzamento + insieme vuoto'
+'Separation': 'Separazione'
+'Replacement + power set': 'Rimpiazzamento + parti'
+'Pairing': 'Coppia'
+'Separation + any set': 'Separazione + un insieme'
+'Empty set': 'Insieme vuoto'
+'Infinity': 'Infinito'
+'Union': 'Unione'
+'not proved': 'non dimostrati'
+alt:
+  f3-zfc-axiom-map: 'Tre righe, ciascuna con una casella a sinistra e una casella a destra unite da una freccia. Il rimpiazzamento e l''insieme vuoto portano alla separazione. Il rimpiazzamento e l''insieme delle parti portano alla coppia. La separazione e un insieme qualsiasi portano all''insieme vuoto. Sul lato destro due caselle grigie, Infinito e Unione, non hanno frecce entranti.'

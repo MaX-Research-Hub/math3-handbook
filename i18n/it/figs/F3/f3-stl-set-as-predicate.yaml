@@ -1,0 +1,2 @@
+alt:
+  f3-stl-set-as-predicate: 'A sinistra, i numeri da 0 a 5 in una colonna sotto l''etichetta N. A destra, le due enunciati True e False sotto l''etichetta Prop. Alcune frecce collegano 0, 2 e 4 a True, in colore, e 1, 3 e 5 a False. La didascalia sopra dice: pari : N → Prop è la funzione che manda n in n % 2 = 0.'

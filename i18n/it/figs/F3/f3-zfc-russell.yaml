@@ -1,0 +1,6 @@
+'fails the test': 'non supera la prova'
+'(a)~assume $R \in R$': '(a)~supponiamo $R \in R$'
+'passes the test': 'supera la prova'
+'(b)~assume $R \notin R$': '(b)~supponiamo $R \notin R$'
+alt:
+  f3-zfc-russell: 'Due pannelli. Ognuno ha un disco, l''insieme R degli insiemi che non sono elementi di sé stessi. Nel pannello sinistro un punto per R sta dentro il disco; non supera la prova «x non appartiene a x», e una freccia lo porta fuori dal disco. Nel pannello destro il punto sta fuori; supera la prova, e una freccia lo porta dentro il disco.'

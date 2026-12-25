@@ -1,0 +1,5 @@
+'$\text{types up to } \simeq$': '$\text{tipi a meno di } \simeq$'
+'$\text{well-orders up to } \simeq_r$': '$\text{buoni ord. a meno di } \simeq_r$'
+'$\text{pre-sets up to } \approx$': '$\text{pre-insiemi a meno di } \approx$'
+alt:
+  f3-stl-opening: 'Quattro caselle in fila. La prima ha l''etichetta «Set α», un predicato da α a Prop, con l''esempio dell''insieme dei numeri pari. La seconda ha l''etichetta «Cardinal», tipi a meno di equivalenza, con l''esempio #ℕ = aleph 0. La terza è «Ordinal», buoni ordinamenti a meno di isomorfismo d''ordine, con il tipo di < su ℕ uguale a omega. La quarta è «ZFSet», pre-insiemi a meno di uguaglianza per estensione, con l''insieme vuoto elemento di omega.'

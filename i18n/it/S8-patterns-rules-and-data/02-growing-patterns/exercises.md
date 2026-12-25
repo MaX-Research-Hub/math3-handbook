@@ -67,7 +67,7 @@ Kim fa una doppia fila di quadrati di stecchini. Per 1 quadrato sopra 1 quadrato
 :::
 
 ::: exercise exr:grw-frame-ways {level=3}
-Ben vede la cornice numero $n$ come un quadrato di $n + 2$ righe di $n + 2$ tessere. Ha un buco quadrato di $n$ righe di $n$ tessere. Usa il suo modo per trovare le tessere del passo 10. Ottieni lo stesso numero di @exr:grw-frame-ten?
+Ben vede la cornice numero $n$ come un quadrato di $n + 2$ righe di $n + 2$ tessere. Ha un buco quadrato di $n$ righe di $n$ tessere. Usa il suo modo per trovare le tessere del passo 10. Ottieni lo stesso numero dell'@exr:grw-frame-ten?
 :::
 
 ::: exercise exr:grw-make {level=3}

@@ -1,0 +1,7 @@
+alt:
+  s13-ask-opening: 'Un diagramma a barre con quattro barre: a piedi 12, autobus 8, bicicletta 6 e automobile 4. La scala del numero di alunni va da 0 a 14 con passi di 2.'
+bicycle: bicicletta
+bus: autobus
+car: auto
+pupils: alunni
+walk: a piedi

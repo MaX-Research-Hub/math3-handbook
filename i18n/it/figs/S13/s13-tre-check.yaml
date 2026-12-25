@@ -1,0 +1,4 @@
+alt:
+  s13-tre-check: 'Un diagramma a barre dei 400 lanci di tre monete fatti dalla classe. Le frequenze relative di 0, 1, 2 e 3 teste sono 0,13, 0,37, 0,38 e 0,12. Un segno tratteggiato su ogni barra indica la probabilità: 0,125, 0,375, 0,375 e 0,125. Ogni barra è vicina al proprio segno.'
+heads: teste
+relative frequency: frequenza relativa

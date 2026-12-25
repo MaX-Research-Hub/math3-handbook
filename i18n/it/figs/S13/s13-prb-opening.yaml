@@ -1,0 +1,7 @@
+$P(\text{G}) = \tfrac{1}{6}$: $P(\text{V}) = \tfrac{1}{6}$
+$\text{G}$: $\text{V}$
+alt:
+  s13-prb-opening: 'A sinistra: un sacchetto con sei gettoni, tre contrassegnati con R per rosso, due con B per blu e uno con V per verde. A destra: una retta da 0 a 1 con punti a un sesto per il verde, a un terzo per il blu e a metà per il rosso. Sotto la retta le parole impossibile a 0, «una su due» a metà e certo a 1.'
+certain: certo
+even chance: una su due
+impossible: impossibile

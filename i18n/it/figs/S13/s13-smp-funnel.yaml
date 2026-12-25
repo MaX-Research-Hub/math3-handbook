@@ -1,0 +1,4 @@
+alt:
+  s13-smp-funnel: Dieci barre orizzontali sopra una scala da 0 a 20, una per ogni numero n di elementi del campione, da 1 in alto a 10 in basso. La barra per n = 1 va da 2 a 19, quella per n = 2 da 2,5 a 17, e così via; le barre si accorciano e la barra per n = 10 è un singolo punto a 9. Una linea tratteggiata a 9, la media della popolazione, attraversa tutte le barre.
+mean of a sample: media di un campione
+mean of the population $9$: media della popolazione $9$

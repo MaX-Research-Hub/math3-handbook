@@ -1,0 +1,4 @@
+alt:
+  s13-fair-spin-sums: 'A sinistra: due ruote, ciascuna divisa in quattro parti uguali numerate 1, 2, 3 e 4. A destra: una tabella con la ruota 1 da 1 a 4 in verticale sulla sinistra e la ruota 2 da 1 a 4 in orizzontale in alto; ogni cella contiene la somma. Le sei celle con somma 6, 7 o 8 sono colorate per Mai. Le quattro celle con somma 5 sono disposte lungo una diagonale e sono cerchiate come pareggi. Le altre sei celle, con somma 2, 3 o 4, sono bianche per Leo.'
+spinner 1: ruota 1
+spinner 2: ruota 2

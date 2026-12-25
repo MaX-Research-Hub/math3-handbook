@@ -1,0 +1,4 @@
+alt:
+  s13-box-same: 'Due diagrammi a punti con scala da 0 a 10, ciascuno con accanto lo stesso diagramma a scatola. Dati A: un punto per ogni numero intero da 0 a 10. Dati B: un punto a 0, quattro a 2, uno a 5, quattro a 8 e uno a 10. In entrambi i diagrammi a scatola i baffi vanno da 0 a 2 e da 8 a 10, la scatola va da 2 a 8 e la mediana è 5.'
+data A: dati A
+data B: dati B

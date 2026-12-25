@@ -1,0 +1,6 @@
+alt:
+  s13-mid-outlier: 'Due diagrammi a punti su scale da 0 a 50 minuti. In alto: nove valori da 6 a 10, con la media e la mediana entrambi a 8. In basso: gli stessi valori, ma il 10 diventa 46, molto a destra. La mediana è ancora a 8, mentre la media si è spostata a 12.'
+mean $12$: media $12$
+mean $=$ median $= 8$: media $=$ mediana $= 8$
+median $8$: mediana $8$
+minutes: minuti

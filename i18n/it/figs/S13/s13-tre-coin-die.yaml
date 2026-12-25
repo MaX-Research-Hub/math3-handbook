@@ -1,0 +1,16 @@
+$\mathrm{H}$: $\mathrm{T}$
+$\mathrm{H}1$: $\mathrm{T}1$
+$\mathrm{H}2$: $\mathrm{T}2$
+$\mathrm{H}3$: $\mathrm{T}3$
+$\mathrm{H}4$: $\mathrm{T}4$
+$\mathrm{H}5$: $\mathrm{T}5$
+$\mathrm{H}6$: $\mathrm{T}6$
+$\mathrm{T}$: $\mathrm{C}$
+$\mathrm{T}1$: $\mathrm{C}1$
+$\mathrm{T}2$: $\mathrm{C}2$
+$\mathrm{T}3$: $\mathrm{C}3$
+$\mathrm{T}4$: $\mathrm{C}4$
+$\mathrm{T}5$: $\mathrm{C}5$
+$\mathrm{T}6$: $\mathrm{C}6$
+alt:
+  s13-tre-coin-die: Una tabella con la moneta, T e C, in verticale a sinistra e il dado, da 1 a 6, in orizzontale in alto. Le dodici celle vanno da T1 a T6 e da C1 a C6. Le celle T2, T4 e T6 sono colorate.

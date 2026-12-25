@@ -1,0 +1,6 @@
+(a) 36 pairs: (a) 36 coppie
+(b) ways for each sum: (b) modi per ogni somma
+alt:
+  s13-prb-two-dice: '(a) Una tabella con il primo dado da 1 a 6 in verticale sulla sinistra e il secondo dado da 1 a 6 in orizzontale in alto. Ogni cella contiene la somma dei due dadi. Le sei celle con somma 7 sono disposte lungo una diagonale e sono colorate. (b) Un diagramma a barre del numero di modi per ogni somma: 1 per 2, 2 per 3, 3 per 4, 4 per 5, 5 per 6, 6 per 7, poi scende di nuovo a 1 per 12.'
+sum: somma
+ways: modi

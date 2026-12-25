@@ -1,0 +1,4 @@
+'$\text{A: } 2 \text{ faces}$': '$\text{A: } 2 \text{ facce}$'
+'$\text{not A: } 4 \text{ faces}$': '$\text{non A: } 4 \text{ facce}$'
+alt:
+  s13-prb-not: 'Se facce di un dado in fila, da 1 a 6. Le facce 5 e 6 sono colorate e hanno un bordo con la scritta A: 2 facce. Le facce da 1 a 4 hanno un bordo tratteggiato con la scritta non A: 4 facce.'

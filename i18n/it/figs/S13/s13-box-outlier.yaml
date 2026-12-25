@@ -1,0 +1,6 @@
+alt:
+  s13-box-outlier: Un diagramma a scatola su una scala da 0 a 24 minuti. Il baffo sinistro va da 4 a 5,5, la scatola da 5,5 a 8,5 con la mediana 7, e il baffo destro da 8,5 a 10. Delle linee tratteggate indicano la soglia inferiore 1 e la soglia superiore 13. Un punto vuoto a 22 si trova oltre la soglia superiore.
+lower fence $1$: soglia inferiore $1$
+minutes for the puzzle: minuti per il rompicapo
+outlier: valore anomalo
+upper fence $13$: soglia superiore $13$

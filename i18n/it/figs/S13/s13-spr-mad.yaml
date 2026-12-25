@@ -1,0 +1,7 @@
+alt:
+  s13-spr-mad: 'Due grafici con scale da 0 a 12. Il gruppo A ha i valori 4, 5, 6, 7, 8 e il gruppo B i valori 2, 3, 6, 9, 10, ciascuno rappresentato come un punto sulla propria riga. Da ogni punto parte un segmento orizzontale che arriva alla media 6, con la sua lunghezza scritta sopra: 2, 1, 0, 1, 2 per il gruppo A e 4, 3, 0, 3, 4 per il gruppo B.'
+group A: gruppo A
+group B: gruppo B
+mean $6$: media $6$
+mean distance $1.2$: distanza media $1.2$
+mean distance $2.8$: distanza media $2.8$

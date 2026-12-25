@@ -1,0 +1,4 @@
+(a) with replacement: (a) con reinserimento
+(b) without replacement: (b) senza reinserimento
+alt:
+  s13-tre-bag: 'Due alberi per estrarre due gettoni da un sacchetto con R1, R2 e B. (a) Con reinserimento: tre rami iniziali e, da ciascuno, gli stessi tre rami successivi, nove percorsi; quattro di essi, R1R1, R1R2, R2R1 e R2R2, hanno due gettoni rossi. (b) Senza reinserimento: tre rami iniziali e, da ciascuno, solo gli altri due gettoni, sei percorsi; due di essi, R1R2 e R2R1, hanno due gettoni rossi.'

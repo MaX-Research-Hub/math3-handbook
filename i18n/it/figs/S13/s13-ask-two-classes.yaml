@@ -1,0 +1,8 @@
+(a) how many walk: (a) quanti vanno a piedi
+(b) what part walks: (b) quale frazione va a piedi
+alt:
+  s13-ask-two-classes: 'Due diagrammi a barre. (a) Il numero di alunni che vanno a piedi: classe A 12, classe B 10. (b) La percentuale di ogni classe che va a piedi: classe A 40 per cento, classe B 50 per cento.'
+class A: classe A
+class B: classe B
+percent: per cento
+pupils: alunni

@@ -1,0 +1,6 @@
+alt:
+  s13-box-build: 'Un diagramma a punti di 11 valori, da 2 a 21 libri. Sotto, sulla stessa scala, un diagramma a scatola: un baffo da 2 a 5, una scatola da 5 a 12 con una linea spessa sulla mediana 8, e un baffo da 12 a 21. Le parole indicano le cinque parti: valore minimo, quartile inferiore, mediana, quartile superiore e valore massimo.'
+books read in a year: libri letti in un anno
+greatest value: valore massimo
+least value: valore minimo
+median: mediana

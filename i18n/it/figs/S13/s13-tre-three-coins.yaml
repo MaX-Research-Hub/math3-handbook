@@ -1,0 +1,13 @@
+$\mathrm{HHH}\quad 3$: $\mathrm{TTT}\quad 3$
+$\mathrm{HHT}\quad 2$: $\mathrm{TTC}\quad 2$
+$\mathrm{HTH}\quad 2$: $\mathrm{TCT}\quad 2$
+$\mathrm{HTT}\quad 1$: $\mathrm{TCC}\quad 1$
+$\mathrm{H}$: $\mathrm{T}$
+$\mathrm{THH}\quad 2$: $\mathrm{CTT}\quad 2$
+$\mathrm{THT}\quad 1$: $\mathrm{CTC}\quad 1$
+$\mathrm{TTH}\quad 1$: $\mathrm{CCT}\quad 1$
+$\mathrm{TTT}\quad 0$: $\mathrm{CCC}\quad 0$
+$\mathrm{T}$: $\mathrm{C}$
+alt:
+  s13-tre-three-coins: 'Un albero per tre monete con tre fasi di rami T e C. Gli otto esiti sono: TTT con 3 teste; TTC, TCT e CTT con 2 teste; TCC, CTC e CCT con 1 testa; CCC con 0 teste.'
+heads: teste

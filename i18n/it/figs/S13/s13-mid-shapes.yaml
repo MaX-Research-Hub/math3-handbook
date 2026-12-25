@@ -1,0 +1,10 @@
+(a) symmetric: (a) simmetrici
+(b) skewed to the right: (b) asimmetrici a destra
+(c) skewed to the left: (c) asimmetrici a sinistra
+alt:
+  s13-mid-shapes: 'Tre diagrammi a punti su scala da 0 a 10, ciascuno con la media e la mediana indicate. (a) Dati simmetrici: la media e la mediana sono entrambe 5. (b) Dati asimmetrici a destra: la mediana è 3 e la media è 3,55, alla sua destra. (c) Dati asimmetrici a sinistra: la media è 6,45 e la mediana è 7, alla destra della media.'
+mean $3.55$: media $3.55$
+mean $6.45$: media $6.45$
+mean $=$ median $= 5$: media $=$ mediana $= 5$
+median $3$: mediana $3$
+median $7$: mediana $7$

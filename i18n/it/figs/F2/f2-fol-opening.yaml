@@ -1,0 +1,5 @@
+'true': 'vero'
+'false': 'falso'
+'no larger element': 'nessun elemento più grande'
+alt:
+  f2-fol-opening: 'In alto, la frase «per ogni x esiste y con x minore di y». Sotto, tre pannelli. I numeri naturali 0, 1, 2, 3, 4 su una retta, che continua verso destra, con una freccia da 2 all''elemento maggiore 3: vero. I numeri razionali come una retta piena con i punti 0, un mezzo e 1, e una freccia da un mezzo a un numero maggiore: vero. I quattro elementi 0, 1, 2, 3 su una retta, con 3 in colore, poiché nessun elemento è maggiore: falso.'

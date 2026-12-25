@@ -1,0 +1,5 @@
+'witnesses of': 'testimoni di'
+'$\text{one witness in } A\text{: the test passes}$': '$\text{un testimone in } A\text{: il criterio vale}$'
+'$\text{no witness in } \mathbb{N}\text{: the test fails}$': '$\text{nessun testimone in } \mathbb{N}\text{: il criterio non vale}$'
+alt:
+  f2-lsk-tarski-vaught: 'Due pannelli. A sinistra: una grande casella B con una casella più piccola A al suo interno, sulla sinistra. Due punti a 1 e a 2 appartengono ad A. Tre punti in colore sono testimoni di phi di a e di y: un punto pieno dentro A, due punti vuoti in B fuori da A. Una nota dice che il criterio vale. A destra: gli interi da −3 a 3 su una retta, con i naturali da 0 a 3 segnati come A. In x uguale a 0 la formula y più piccolo di x ha come testimoni −1, −2, −3, tutti vuoti e fuori da N. Una nota dice che nessun testimone appartiene a N, quindi il criterio non vale.'

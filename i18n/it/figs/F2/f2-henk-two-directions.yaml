@@ -1,0 +1,10 @@
+'$\text{a finite tree}$': '$\text{un albero finito}$'
+'$\text{true in all models}$': '$\text{vero in tutti i modelli}$'
+'$\text{soundness (Chapter 6)}$': '$\text{correttezza (Capitolo 6)}$'
+'$\text{completeness}$': '$\text{completezza}$'
+'$T \text{ is consistent}$': '$T \text{ è coerente}$'
+'$T \text{ has a model}$': '$T \text{ ha un modello}$'
+'$\text{completeness, form (B)}$': '$\text{completezza, forma (B)}$'
+'$\text{soundness}$': '$\text{correttezza}$'
+alt:
+  f2-henk-two-directions: 'Due file di due riquadri. Riga superiore: il riquadro di sinistra dice «T deriva sigma, un albero finito»; il riquadro di destra dice «T implica sigma, vero in tutti i modelli». Una freccia da sinistra a destra ha l''etichetta «correttezza, Capitolo 6» e una freccia da destra a sinistra, in colore, ha l''etichetta «completezza, questo capitolo». Riga inferiore: il riquadro di sinistra dice «T è coerente, T non deriva falso»; il riquadro di destra dice «T ha un modello». Qui la freccia da sinistra a destra, in colore, ha l''etichetta «completezza, forma B» e la freccia da destra a sinistra ha l''etichetta «correttezza».'

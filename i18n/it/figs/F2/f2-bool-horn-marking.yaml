@@ -1,0 +1,6 @@
+'$\text{step 1}$': '$\text{passo 1}$'
+'$\text{step 2}$': '$\text{passo 2}$'
+'$\text{fact}$': '$\text{fatto}$'
+'$\text{goal } \neg t\text{: satisfied}$': '$\text{obiettivo } \neg t\text{: soddisfatto}$'
+alt:
+  f2-bool-horn-marking: 'Cinque variabili disegnate come cerchi: p, q, r, s e t. Le frecce mostrano le regole: da p a q; da p e q insieme a r; da r e s insieme a t. Il fatto p è segnato nel passo 1, e q e r sono segnati nel passo 2, quindi questi tre cerchi sono riempiti. I cerchi s e t non sono riempiti, e le frecce della regola per t sono tratteggiate, poiché la regola non si attiva mai. Accanto a t, l''obiettivo non t è soddisfatto. Sotto, la risposta: p, q, r valgono 1 e s, t valgono 0.'

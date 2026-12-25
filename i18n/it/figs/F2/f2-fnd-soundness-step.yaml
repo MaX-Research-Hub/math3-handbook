@@ -1,0 +1,6 @@
+'$\mathfrak{A} \models \varphi [s(x \mid a)] \text{ for each } a$': '$\mathfrak{A} \models \varphi [s(x \mid a)] \text{ per ogni } a$'
+'$\text{coincidence}$': '$\text{coincidenza}$'
+'$\text{induction}$': '$\text{induzione}$'
+'$\text{clause for } \forall$': '$\text{clausola per } \forall$'
+alt:
+  f2-fnd-soundness-step: 'A sinistra: una regola. Le ipotesi aperte Gamma stanno sopra una colonna di puntini verticali e la formula phi; una barra con l''etichetta «introduzione dell''universale» porta a «per ogni x, phi». Sotto: x non è libera in Gamma. A destra: quattro enunciati agli angoli di un quadrato. In alto a sinistra: A soddisfa Gamma rispetto a s. Una freccia con l''etichetta «coincidenza» porta in alto a destra: A soddisfa Gamma rispetto a s con x cambiato in a. Una freccia verso il basso, con l''etichetta «ipotesi induttiva», porta in basso a destra: A soddisfa phi rispetto a s con x cambiato in a, per ogni a. Una freccia verso sinistra, con l''etichetta in colore «clausola per «per ogni»», porta in basso a sinistra: A soddisfa «per ogni x, phi» rispetto a s.'

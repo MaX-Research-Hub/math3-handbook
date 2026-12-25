@@ -1,0 +1,3 @@
+'value': 'valore'
+alt:
+  f2-psc-three-valued: 'A sinistra: una tabella tre per tre di «a implica b», con a nelle righe e b nelle colonne, che percorrono ciascuno i valori 0, un mezzo e 1. La riga 0 è 1, 1, 1. La riga un mezzo è 0, 1, 1. La riga 1 è 0, un mezzo, 1. I quattro angoli sono segnati come nella tabella classica. A destra: con w di p uguale a un mezzo e w di q uguale a 0, tre formule con i loro passaggi. p oppure non p: non p vale 0, quindi il valore è un mezzo. Non non p implica p: non p vale 0, non non p vale 1, quindi il valore è un mezzo. Legge di Peirce: p implica q vale 0, (p implica q) implica p vale 1, quindi il valore è un mezzo.'

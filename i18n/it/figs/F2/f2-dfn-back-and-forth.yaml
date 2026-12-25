@@ -1,0 +1,4 @@
+'forth': 'avanti'
+'back': 'indietro'
+alt:
+  f2-dfn-back-and-forth: 'Due pannelli, «avanti» a sinistra e «indietro» a destra. Ognuno ha una retta A in alto e una retta B in basso, con due coppie di punti uniti da segmenti grigi. A sinistra un nuovo punto a, in colore, sulla retta A sta tra i due punti già accoppiati, e un segmento tratteggiato lo unisce a un punto b della retta B, che sta tra i loro compagni. A destra un nuovo punto b primo, in colore, sulla retta B sta a destra di tutti i punti già accoppiati, e un segmento tratteggiato lo unisce a un punto a primo della retta A, a destra di tutti i punti già accoppiati di A.'

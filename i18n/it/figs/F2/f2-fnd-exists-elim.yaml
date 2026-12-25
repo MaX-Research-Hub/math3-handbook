@@ -1,0 +1,8 @@
+'$1.\ \text{We have } \exists x \, (P(x) \wedge Q(x)).$': '$1.\ \text{Abbiamo } \exists x \, (P(x) \wedge Q(x)).$'
+'$2.\ \text{Let } x \text{ be such that } P(x) \wedge Q(x).$': '$2.\ \text{Sia } x \text{ tale che } P(x) \wedge Q(x).$'
+'$3.\ \text{Then } P(x)\text{, so } \exists x \, P(x).$': '$3.\ \text{Allora } P(x)\text{, quindi } \exists x \, P(x).$'
+'$4.\ \text{Also } Q(x)\text{, so } \exists x \, Q(x).$': '$4.\ \text{Anche } Q(x)\text{, quindi } \exists x \, Q(x).$'
+'$5.\ \text{So } \exists x \, P(x) \wedge \exists x \, Q(x).$': '$5.\ \text{Quindi } \exists x \, P(x) \wedge \exists x \, Q(x).$'
+'$6.\ x \text{ is not free in it, so it holds.}$': '$6.\ x \text{ non vi è libera, quindi vale.}$'
+alt:
+  f2-fnd-exists-elim: 'In alto: un albero di derivazione. La prima premessa è «esiste x tale che P di x e Q di x». La seconda premessa è derivata dentro una casella tratteggiata: dall''ipotesi scaricata «P di x e Q di x», con l''etichetta 1, due rami danno P di x e Q di x, poi si ottiene «esiste x P di x» e «esiste x Q di x», e l''introduzione della congiunzione li unisce. L''eliminazione dell''esistenziale con etichetta 1 dà la conclusione. In basso: la stessa dimostrazione in sei righe; le righe da 2 a 5, da «sia x tale che» alla congiunzione, sono in una casella tratteggiata.'

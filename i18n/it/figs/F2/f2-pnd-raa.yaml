@@ -1,0 +1,4 @@
+'classical: RAA': 'classica: RAA'
+'intuitionistic: →I': 'intuizionistica: →I'
+alt:
+  f2-pnd-raa: 'Due alberi di derivazione con la parte superiore identica. Dall''ipotesi p, con l''etichetta 2, l''introduzione della disgiunzione dà p oppure non p; con l''ipotesi non (p oppure non p), con l''etichetta 1, l''eliminazione dell''implicazione dà il falso; l''introduzione dell''implicazione con etichetta 2 dà non p; l''introduzione della disgiunzione dà p oppure non p; con l''ipotesi 1, usata di nuovo, l''eliminazione dell''implicazione dà il falso. A sinistra: la regola RAA con etichetta 1 dà p oppure non p. A destra: l''introduzione dell''implicazione con etichetta 1 dà non non (p oppure non p). L''albero di sinistra è classico, quello di destra è intuizionistico.'

@@ -1,0 +1,4 @@
+'case 1': 'caso 1'
+'case 2': 'caso 2'
+alt:
+  f2-pnd-or-elim: 'Un albero di derivazione. In alto a sinistra si trova l''ipotesi aperta (p e q) oppure (p e r). Al centro, in blu, il primo caso: l''ipotesi p e q, con l''etichetta 1, dà p per eliminazione della congiunzione. A destra, in verde, il secondo caso: l''ipotesi p e r, con l''etichetta 2, dà p per eliminazione della congiunzione. La regola di eliminazione della disgiunzione con etichette 1 e 2 unisce le tre premesse e dà p.'

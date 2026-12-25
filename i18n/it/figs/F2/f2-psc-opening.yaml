@@ -1,0 +1,6 @@
+'a finite tree of formulas': 'un albero finito di formule'
+'a condition on all assignments': 'una condizione su tutte le assegnazioni'
+'soundness': 'correttezza'
+'completeness': 'completezza'
+alt:
+  f2-psc-opening: 'Due caselle. La casella di sinistra, intitolata «Gamma deriva phi», contiene una derivazione: da due copie dell''ipotesi «p e q», l''eliminazione dà q e p e l''introduzione dà q e p. La casella di destra, intitolata «phi è conseguenza di Gamma», contiene la tavola di verità di p e q e di q e p, con quattro righe; la prima riga, in cui l''ipotesi è vera, è in colore, e la conclusione è vera anche lì. Una freccia dalla casella di sinistra a quella di destra ha l''etichetta «correttezza», e una freccia di ritorno ha l''etichetta «completezza».'

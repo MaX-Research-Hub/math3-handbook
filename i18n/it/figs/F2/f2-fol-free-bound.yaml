@@ -1,0 +1,3 @@
+'free': 'libera'
+alt:
+  f2-fol-free-bound: 'La formula «per ogni x R(x, y) implica esiste y R(x, y)», scritta in corpo grande su un''unica riga. Un arco sopra la riga collega la x dentro il primo R(x, y) al quantificatore «per ogni x», e un altro arco collega la y dentro il secondo R(x, y) al quantificatore «esiste y». La y nella prima parte e la x nella seconda parte non hanno alcun arco; sono disegnate in colore e segnate come libere sotto la riga.'

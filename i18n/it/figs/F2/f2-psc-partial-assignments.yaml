@@ -1,0 +1,2 @@
+alt:
+  f2-psc-partial-assignments: 'Un albero con un livello per ciascuna delle variabili p, q e r. La radice ha come figli 0 e 1. Il nodo 1 è chiaro e barrato, con la formula non p accanto, e sotto non è disegnato nulla. Sotto 0 ci sono 00, barrato da p oppure q, e 01. Sotto 01 ci sono 010, barrato da q implica r, e 011, che è in colore insieme al cammino dalla radice: soddisfa tutte e tre le formule.'

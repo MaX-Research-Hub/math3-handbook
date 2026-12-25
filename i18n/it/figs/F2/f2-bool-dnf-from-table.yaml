@@ -1,0 +1,4 @@
+'$\text{DNF term}$': '$\text{termine della DNF}$'
+'$\text{CNF clause}$': '$\text{clausola della CNF}$'
+alt:
+  f2-bool-dnf-from-table: 'Una tavola di verità con colonne p, q, r e il valore della funzione di maggioranza, e otto righe da 000 a 111. Le quattro righe con valore 1, cioè 011, 101, 110 e 111, sono in colore e hanno accanto le congiunzioni: p e q e non r, p e non q e r, non p e q e r, e p e q e r. Le quattro righe con valore 0 hanno accanto le clausole: p o q o r, p o q o non r, p o non q o r, e non p o q o r.'

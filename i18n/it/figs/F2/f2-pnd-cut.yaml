@@ -1,0 +1,2 @@
+alt:
+  f2-pnd-cut: 'Tre alberi di derivazione in fila. Primo: dalle ipotesi p e r, la regola di introduzione della congiunzione dà p e r; la foglia p è colorata. Secondo, dopo un segno più: da p e q, la regola di eliminazione della congiunzione dà p, colorato. Terzo, dopo una freccia: il secondo albero è posto al posto della foglia p del primo, così da p e q si ottiene p e, con r, la regola di introduzione della congiunzione dà p e r. Il primo albero mostra che p e r derivano p e r; il secondo mostra che p e q derivano p; il terzo mostra che p e q e r derivano p e r.'

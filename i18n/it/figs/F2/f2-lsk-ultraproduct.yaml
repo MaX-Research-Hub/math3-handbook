@@ -1,0 +1,4 @@
+'agree from': 'coincidono dalla'
+'column 3 on': 'colonna 3 in poi'
+alt:
+  f2-lsk-ultraproduct: 'Sette colonne verticali con le etichette A 0 fino ad A 6, seguite dai puntini. Una spezzata continua sceglie un elemento a in ogni colonna, e una spezzata tratteggiata in colore sceglie un elemento b. Differiscono nelle colonne 0, 1 e 2 e coincidono dalla colonna 3 in poi, quindi [a] è uguale a [b]. Sotto ogni colonna un segno indica se sigma è vero lì: vuoto nelle colonne 0 e 3, pieno nelle altre. Una barra segna l''insieme delle colonne in cui sigma è vero; il suo complementare è finito, quindi appartiene a U, e l''ultraprodotto soddisfa sigma.'

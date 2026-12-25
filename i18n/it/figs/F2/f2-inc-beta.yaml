@@ -1,0 +1,4 @@
+'so': 'quindi'
+'$\text{modulus } 1 + (i + 1) d$': '$\text{modulo } 1 + (i + 1) d$'
+alt:
+  f2-inc-beta: 'A sinistra: una casella con c = 763101 e d = 6. Dalla casella partono cinque frecce verso cinque righe di testo a destra, una per ogni i da 0 a 4. La riga i mostra la divisione per il modulo 1 + (i + 1) d, cioè 7, 13, 19, 25, 31, e il resto beta(c, d, i), cioè 3, 1, 4, 1, 5.'

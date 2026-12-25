@@ -1,0 +1,2 @@
+alt:
+  f2-dfn-interpretation: 'Una griglia di punti (a, b) con a e b che variano da 0 a 4, con a verso destra e b verso l''alto. Linee grigie uniscono i punti lungo ogni diagonale su cui a meno b è costante. Ogni diagonale termina con un numero da −4 a 4, il numero intero a meno b. La diagonale del 1, per (1, 0), (2, 1), (3, 2), (4, 3), è disegnata in colore. Una nota dice che la formula x1 più y2 uguale x2 più y1 raggruppa le coppie.'

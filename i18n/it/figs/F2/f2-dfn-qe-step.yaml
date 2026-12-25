@@ -1,0 +1,4 @@
+'$\text{lower}$': '$\text{inferiori}$'
+'$\text{upper}$': '$\text{superiori}$'
+alt:
+  f2-dfn-qe-step: 'Una retta orizzontale con quattro punti x1, x2, x3, x4 da sinistra a destra. Una graffa sotto x1 e x2 porta la scritta «limiti inferiori», una graffa sotto x3 e x4 porta la scritta «limiti superiori». Il tratto fra x2 e x3 è disegnato spesso e in colore, con un punto y al suo interno, in colore. A destra: la formula «esiste y con le quattro condizioni se e solo se x i è minore di x j per i in 1, 2 e j in 3, 4».'

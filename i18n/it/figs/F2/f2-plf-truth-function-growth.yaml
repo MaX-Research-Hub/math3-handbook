@@ -1,0 +1,2 @@
+alt:
+  f2-plf-truth-function-growth: 'Un grafico con n da 1 a 5 sull''asse orizzontale e un asse verticale logaritmico da 1 a 10 alla decima. Una linea di punti, il numero di righe di una tavola di verità, 2 alla n, cresce lentamente da 2 a 32. L''altra linea, il numero di funzioni di verità di n variabili, 2 alla 2 alla n, cresce da 4 a 16, 256, 65536 e circa 4,3 volte 10 alla nona.'

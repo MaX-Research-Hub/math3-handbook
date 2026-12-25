@@ -1,0 +1,6 @@
+'object language: the formulas that the book studies': 'linguaggio oggetto: le formule che il libro studia'
+'metalanguage: statements about formulas, proved with the logic of F1': 'metalinguaggio: enunciati sulle formule, dimostrati con la logica di F1'
+'$(p \to q) \text{ is a formula}$': '$(p \to q) \text{ è una formula}$'
+'$\Gamma \models \varphi \;\Rightarrow\; \Gamma \cup \{\neg \varphi\} \text{ is unsatisfiable}$': '$\Gamma \models \varphi \;\Rightarrow\; \Gamma \cup \{\neg \varphi\} \text{ è insoddisfacibile}$'
+alt:
+  f2-plf-object-meta: 'Due fasce orizzontali, una sopra l''altra. La fascia inferiore, il linguaggio oggetto, contiene tre formule: (p implica q), non (p e non p) e (p o il falso). La fascia superiore, il metalinguaggio, contiene tre enunciati sulle formule: (p implica q) è una formula; non (p e non p) è una tautologia; e se phi è conseguenza di Gamma, allora Gamma con non phi aggiunto è insoddisfacibile, scritto con la doppia freccia. Due frecce scendono dai primi due enunciati alle formule a cui si riferiscono.'

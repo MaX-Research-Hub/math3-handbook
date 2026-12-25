@@ -1,0 +1,7 @@
+'given': 'data'
+'push the negation inward (part 1)': 'negazione verso l''interno (punto 1)'
+'pull the first quantifier out (part 3)': 'fuori il primo quantificatore (punto 3)'
+'rename the bound $x$ to $z$': 'la $x$ legata diventa $z$'
+'pull the second quantifier out (part 4)': 'fuori il secondo quantificatore (punto 4)'
+alt:
+  f2-fol-prenex-steps: 'Cinque formule, una per riga, ciascuna equivalente alla precedente, con la regola applicata a destra. Riga 1: per ogni x, R(x, y) implica che non esiste un x tale che R(y, x), data. Riga 2: per ogni x, R(x, y) implica per ogni x non R(y, x), spingendo la negazione all''interno. Riga 3: esiste un x tale che R(x, y) implica per ogni x non R(y, x), estraendo il primo quantificatore. Riga 4: esiste un x tale che R(x, y) implica per ogni z non R(y, z), rinominando la variabile legata x in z. Riga 5: esiste un x tale che per ogni z R(x, y) implica non R(y, z), estraendo il secondo quantificatore; questa riga è in forma prenessa.'

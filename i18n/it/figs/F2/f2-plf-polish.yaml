@@ -1,0 +1,4 @@
+'infix:': 'infissa:'
+'Polish:': 'polacca:'
+alt:
+  f2-plf-polish: 'L''albero di formazione di ((p implica q) implica (non p oppure r)), con l''implicazione alla radice. Ogni nodo porta un piccolo numero, l''ordine in cui lo raggiunge una visita che passa da ogni nodo prima dei suoi figli: 1 alla radice, 2 all''implicazione di sinistra, 3 e 4 a p e q, 5 alla disgiunzione, 6 alla negazione, 7 a p e 8 a r. Sotto l''albero, la stringa in notazione infissa con tutte le parentesi, e la stringa polacca implica implica p q oppure non p r, che elenca i simboli dei nodi secondo l''ordine dei numeri.'

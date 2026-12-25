@@ -1,0 +1,8 @@
+'$1.\ \text{Assume } \forall x \, (P(x) \wedge Q(x)).$': '$1.\ \text{Supponiamo } \forall x \, (P(x) \wedge Q(x)).$'
+'$2.\ \text{Let } x \text{ be arbitrary.}$': '$2.\ \text{Sia } x \text{ arbitrario.}$'
+'$3.\ \text{Then } P(x) \wedge Q(x) \text{ by the assumption.}$': '$3.\ \text{Allora } P(x) \wedge Q(x) \text{ per ipotesi.}$'
+'$4.\ \text{So } P(x).$': '$4.\ \text{Quindi } P(x).$'
+'$5.\ \text{Since } x \text{ was arbitrary, } \forall x \, P(x).$': '$5.\ \text{Poiché } x \text{ era arbitrario, } \forall x \, P(x).$'
+'$6.\ \text{Hence the implication holds.}$': '$6.\ \text{Dunque l''implicazione vale.}$'
+alt:
+  f2-fnd-opening: 'A sinistra: un albero di derivazione. In cima c''è l''ipotesi scaricata «per ogni x, P di x e Q di x», con l''etichetta 1. L''eliminazione universale dà «P di x e Q di x», l''eliminazione della congiunzione dà «P di x» e l''introduzione universale, disegnata in colore, dà «per ogni x, P di x». L''introduzione dell''implicazione con etichetta 1 dà la conclusione. A destra: la stessa dimostrazione scritta come sei passi, ognuno con il nome della regola corrispondente; la frase «poiché x era arbitrario» è segnata come introduzione universale, in colore.'

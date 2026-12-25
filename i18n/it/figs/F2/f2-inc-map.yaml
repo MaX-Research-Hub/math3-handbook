@@ -1,0 +1,8 @@
+'$\text{first incompleteness theorem}$': '$\text{primo teorema di incompletezza}$'
+'complete': 'completa'
+'decidable': 'decidibile'
+'not complete': 'non completa'
+'decidable axioms': 'assiomi decidibili'
+'not listable': 'non elencabile'
+alt:
+  f2-inc-map: 'Cinque caselle in fila. A sinistra, isolata dalle altre: Pr, ombreggiata, segnata come completa e decidibile. Poi una catena unita da simboli di sottoinsieme: Q, PA e PA con Con_PA, ciascuna segnata come non completa e con assiomi decidibili, sotto una graffa con l''etichetta primo teorema d''incompletezza; infine Th(N), ombreggiata, segnata come completa e non elencabile.'

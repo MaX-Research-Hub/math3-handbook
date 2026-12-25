@@ -1,0 +1,2 @@
+alt:
+  f2-fol-satisfaction-recursion: 'Un albero con tre livelli. La radice è «per ogni x esiste y (x minore di y)», segnata falso. La radice ha quattro figli, uno per ogni valore a = 0, 1, 2, 3 di x; ogni figlio è «esiste y (x minore di y)», segnato vero per a = 0, 1, 2 e falso per a = 3. Ogni figlio ha quattro foglie, una per ogni valore b = 0, 1, 2, 3 di y, segnate V quando a è minore di b e F altrimenti. Sotto a = 3 tutte e quattro le foglie sono F.'

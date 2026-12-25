@@ -1,0 +1,9 @@
+'$1.\ \text{Assume } p \to q.$': '$1.\ \text{Supponiamo } p \to q.$'
+'$2.\ \text{Assume } \neg q.$': '$2.\ \text{Supponiamo } \neg q.$'
+'$3.\ \text{Suppose } p. \text{ Then } q \text{ by modus ponens.}$': '$3.\ \text{Supponiamo } p. \text{ Allora } q \text{ per modus ponens.}$'
+'$4.\ \text{This contradicts } \neg q.$': '$4.\ \text{Questo contraddice } \neg q.$'
+'$5.\ \text{So } p \text{ is false: } \neg p.$': '$5.\ \text{Quindi } p \text{ è falso: } \neg p.$'
+'$6.\ \text{We showed } \neg q \to \neg p.$': '$6.\ \text{Abbiamo mostrato } \neg q \to \neg p.$'
+'$7.\ \text{Hence } (p \to q) \to (\neg q \to \neg p).$': '$7.\ \text{Dunque } (p \to q) \to (\neg q \to \neg p).$'
+alt:
+  f2-pnd-opening: 'A sinistra: un albero di derivazione. In alto ci sono le ipotesi p implica q, con l''etichetta 3, e p, con l''etichetta 1. Per eliminazione dell''implicazione queste danno q. Con l''ipotesi non q, con l''etichetta 2, l''eliminazione dell''implicazione dà il falso. L''introduzione dell''implicazione con etichetta 1 dà non p, con etichetta 2 dà non q implica non p, e con etichetta 3 dà la conclusione: p implica q implica (non q implica non p). Le tre ipotesi sono tra parentesi, poiché vengono scaricate. A destra: la stessa dimostrazione come paragrafo di sette passi, ciascuno con il nome della regola che utilizza.'

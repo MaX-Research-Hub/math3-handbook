@@ -1,0 +1,5 @@
+'string': 'stringa'
+'weight': 'peso'
+'sum': 'somma'
+alt:
+  f2-fol-term-tree: 'Un albero che ha come radice il simbolo di moltiplicazione, peso meno 1. I suoi figli sono il simbolo di addizione, peso meno 1, e y, peso 1. I figli dell''addizione sono x, peso 1, e S, peso 0, e il figlio di S è 0, peso 1. A destra, la stringa polacca per, più, x, S, 0, y con i pesi meno 1, meno 1, 1, 0, 1, 1 e le somme parziali meno 1, meno 2, meno 1, meno 1, 0, 1.'

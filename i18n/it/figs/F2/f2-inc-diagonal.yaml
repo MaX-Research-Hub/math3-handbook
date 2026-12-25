@@ -1,0 +1,4 @@
+'Cantor: sequences': 'Cantor: successioni'
+'formulas and numerals': 'formule e numerali'
+alt:
+  f2-inc-diagonal: 'Due tabelle quattro per quattro. Tabella di sinistra: righe da f(0) a f(3), colonne da 0 a 3, elementi f(k) con indice n; le quattro celle diagonali f(0) con indice 0, f(1) con indice 1, f(2) con indice 2, f(3) con indice 3 sono ombreggiate. Tabella di destra: righe da chi_0 a chi_3, colonne da 0 a 3, elementi chi_m applicato al numero n; le celle diagonali in cui chi_m è applicato al numero m sono ombreggiate. Sotto la tabella di destra: diag associa al numero di chi_m il numero ottenuto applicando chi_m al numero m.'

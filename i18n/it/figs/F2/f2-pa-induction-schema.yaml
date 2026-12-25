@@ -1,0 +1,3 @@
+'all subsets of M': 'tutti i sottoinsiemi di M'
+alt:
+  f2-pa-induction-schema: 'A sinistra: una colonna di assiomi di induzione I φ per le formule x = x, 0 + x = x, y + x = x + y e una quarta formula, seguita da puntini verticali. Ogni assiomo ha una freccia verso un punto in colore dentro una casella a destra, con la scritta «tutti i sottoinsiemi di M». La casella contiene anche molti punti grigi, che rappresentano i sottoinsiemi che nessuna formula definisce.'

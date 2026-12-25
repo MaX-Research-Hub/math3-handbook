@@ -1,0 +1,8 @@
+'naive': 'ingenua'
+'rename first': 'prima si rinomina'
+'$\text{replace } x \text{ by } y$': '$\text{al posto di } x \text{ si mette } y$'
+'captured: false in each strict order': 'catturata: falso in ogni ordine stretto'
+'$\text{rename } y \text{ to } z$': '$y \text{ diventa } z$'
+'$\text{the new } y \text{ stays free}$': '$\text{la nuova } y \text{ resta libera}$'
+alt:
+  f2-fol-capture: 'Due colonne. A sinistra, intitolata «ingenua»: la formula «esiste y tale che x minore di y», una freccia con l''etichetta «x diventa y», e il risultato «esiste y tale che y minore di y», in cui il nuovo y è in colore con un arco sul quantificatore «esiste y» che lo cattura; il risultato è falso in ogni ordine stretto. A destra, intitolata «prima si rinomina»: «esiste y tale che x minore di y», una freccia con l''etichetta «y diventa z», «esiste z tale che x minore di z», una freccia con l''etichetta «x diventa y», e «esiste z tale che y minore di z», in cui il nuovo y resta libero.'

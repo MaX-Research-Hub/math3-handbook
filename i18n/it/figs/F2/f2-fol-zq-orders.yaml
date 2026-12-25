@@ -1,0 +1,6 @@
+'least element': 'elemento minimo'
+'no element': 'nessun elemento'
+'$\text{true in } \mathbb{N} \text{, false in } \mathbb{Z}$': '$\text{vero in } \mathbb{N} \text{, falso in } \mathbb{Z}$'
+'$\text{false in } \mathbb{Z} \text{, true in } \mathbb{Q}$': '$\text{falso in } \mathbb{Z} \text{, vero in } \mathbb{Q}$'
+alt:
+  f2-fol-zq-orders: 'Tre rette numeriche, una sopra l''altra. La retta superiore sono i numeri naturali da 0 a 5, che partono da 0 e proseguono verso destra, con 0 indicato come elemento minimo. La retta centrale sono gli interi da −2 a 3, che proseguono in entrambe le direzioni, con il vuoto tra 0 e 1 indicato. La retta inferiore sono i numeri razionali, una retta piena con 0, un mezzo e 1 indicati. Tra la retta superiore e quella centrale: esiste x per ogni y non y minore di x, vero in ℕ e falso in ℤ. Tra la retta centrale e quella inferiore: l''enunciato delta sulla densità, falso in ℤ e vero in ℚ.'

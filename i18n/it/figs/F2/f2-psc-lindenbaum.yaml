@@ -1,0 +1,10 @@
+'list': 'elenco'
+'step': 'passo'
+'skipped': 'saltato'
+'$\text{with } \neg p\text{: } \bot$': '$\text{con } \neg p\text{: } \bot$'
+'added': 'aggiunto'
+'$\text{in } \Gamma_1 \text{ already}$': '$\text{in } \Gamma_1 \text{ già}$'
+'$\text{with } q\text{: } \bot$': '$\text{con } q\text{: } \bot$'
+'$\text{with } q, \neg p\text{: } \bot$': '$\text{con } q, \neg p\text{: } \bot$'
+alt:
+  f2-psc-lindenbaum: 'Sei colonne, una per ogni formula della lista: p, non p, q, non q, q implica p, r. Sotto ogni formula si trova il suo esito. p è barrata, poiché con non p dà il falso. Non p è aggiunta, dato che è già nell''insieme. q è aggiunta, con l''assegnazione p uguale a 0 e q uguale a 1. Non q è barrata, poiché con q dà il falso. q implica p è barrata, poiché con q e non p dà il falso. r è aggiunta, con p uguale a 0 e q e r uguali a 1. Una barra in fondo mostra Gamma 0 fino a Gamma 6, da «p oppure q», non p a p oppure q, non p, q, r.'

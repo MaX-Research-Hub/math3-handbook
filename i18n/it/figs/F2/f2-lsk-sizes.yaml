@@ -1,0 +1,7 @@
+'$\text{countable}$': '$\text{numerabile}$'
+'compactness': 'compattezza'
+'upward': 'ascendente'
+'downward': 'discendente'
+'all models satisfy the same sentences': 'tutti con gli stessi enunciati veri'
+alt:
+  f2-lsk-sizes: 'Una linea orizzontale di grandezze, da sinistra a destra: le grandezze finite 1, 2, 3 e così via; numerabile; la grandezza di R; la grandezza dell''insieme delle parti di R; puntini. Sopra la linea, una freccia chiara dalle grandezze finite alla grandezza numerabile ha l''etichetta compattezza, e frecce in colore dalla grandezza numerabile alla grandezza di R e alla grandezza dell''insieme delle parti di R hanno le etichette «ascendente». Sotto la linea, una freccia dalla grandezza dell''insieme delle parti di R alla grandezza numerabile ha l''etichetta «discendente». Una nota dice che tutti questi modelli soddisfano gli stessi enunciati.'

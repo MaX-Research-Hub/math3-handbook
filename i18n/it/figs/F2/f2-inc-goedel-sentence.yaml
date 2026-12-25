@@ -1,0 +1,7 @@
+'$\text{code } n$': '$\text{codice } n$'
+'$\text{fixed point}$': '$\text{punto fisso}$'
+'$T \text{ is inconsistent}$': '$T \text{ è incoerente}$'
+'$\text{for each } n$': '$\text{per ogni } n$'
+'$T \text{ is not } \omega\text{-consistent}$': '$T \text{ non è } \omega\text{-coerente}$'
+alt:
+  f2-inc-goedel-sentence: 'Due pannelli. Pannello sinistro: una casella «T dimostra G_T» ha due frecce verso il basso, con le etichette «codice n» e «punto fisso», verso le caselle «T dimostra Prov_T del numero di G_T» e «T dimostra la sua negazione»; entrambe portano a una casella ombreggiata: T è incoerente. Pannello destro: una casella «T dimostra non G_T» ha frecce con le etichette «punto fisso» e «T non dimostra G_T» verso le caselle «T dimostra che esiste x con Prf_T(x, numero di G_T)» e «T confuta Prf_T(n, numero di G_T) per ogni n»; entrambe portano a una casella ombreggiata: T non è omega-coerente.'

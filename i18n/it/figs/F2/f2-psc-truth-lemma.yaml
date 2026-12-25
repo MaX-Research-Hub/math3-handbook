@@ -1,0 +1,6 @@
+'part 6': 'punto 6'
+'part 4': 'punto 4'
+'part 5': 'punto 5'
+'part 3': 'punto 3'
+alt:
+  f2-psc-truth-lemma: 'Un albero di formazione. La radice è (p e non q) implica (q oppure r), con valore 0, non segnata; accanto c''è «punto 6». I suoi figli sono p e non q, valore 1, segnato, punto 4, e q oppure r, valore 0, punto 5. Sotto p e non q ci sono le foglie p, valore 1, segnata, e non q, valore 1, segnata, punto 3, con la foglia q, valore 0, sotto il nodo. Sotto q oppure r ci sono le foglie q e r, entrambe con valore 0. I nodi segnati sono quelli in Gamma stella.'

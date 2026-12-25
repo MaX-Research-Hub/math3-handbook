@@ -1,0 +1,2 @@
+alt:
+  f2-psc-binary-tree: 'Un albero binario disegnato fino alla profondità 4. La radice, la stringa vuota, sta in alto. Ogni nodo ha un figlio sinistro che aggiunge 0 e un figlio destro che aggiunge 1, e porta scritta la propria stringa. I nodi le cui stringhe contengono 1 1, come 11, 011, 110 e 1011, sono chiari: non sono nell''albero. Un cammino colorato va dalla radice a 0, 01, 010 e 0101, e una linea tratteggiata sotto 0101 mostra che continua.'

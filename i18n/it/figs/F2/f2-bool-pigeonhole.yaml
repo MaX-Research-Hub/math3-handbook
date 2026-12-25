@@ -1,0 +1,2 @@
+alt:
+  f2-bool-pigeonhole: 'Un grafico con n da 1 a 8 sull''asse orizzontale e un asse verticale logaritmico da 1 a 10 alla quinta. I punti relativi al numero di chiamate DPLL sulla formula dei cassetti P_n sono 1, 3, 11, 47, 239, 1439, 10079 e 80639. Si dispongono lungo una curva che si piega verso l''alto, più rapidamente di una retta, poiché i conteggi crescono come n fattoriale.'

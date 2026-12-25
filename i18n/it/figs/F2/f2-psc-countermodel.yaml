@@ -1,0 +1,5 @@
+'countermodel': 'contromodello'
+'assumptions': 'ipotesi'
+'conclusion': 'conclusione'
+alt:
+  f2-psc-countermodel: 'Una tavola di verità con le colonne p, q, poi le ipotesi p implica q e q, e infine la conclusione p. Le righe sono 1 1, 1 0, 0 1 e 0 0. La terza riga, con p uguale a 0 e q uguale a 1, è in colore: entrambe le ipotesi hanno valore 1 e la conclusione ha valore 0. Porta la scritta «contromodello».'

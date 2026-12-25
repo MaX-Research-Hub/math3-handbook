@@ -1,0 +1,4 @@
+'introduction': 'introduzione'
+'elimination': 'eliminazione'
+alt:
+  f2-pnd-rule-chart: 'Una tabella delle regole della deduzione naturale, con una riga per ciascuno dei simboli «e», «implica», «o» e «falso», e due colonne, introduzione ed eliminazione. «E»: da phi e da psi si deriva (phi e psi); da (phi e psi) si deriva phi, oppure psi. «Implica»: da una derivazione di psi dall''ipotesi phi, con l''etichetta 1, si deriva (phi implica psi) e si scarica l''etichetta; da (phi implica psi) e da phi si deriva psi. «O»: da phi, oppure da psi, si deriva (phi oppure psi); da (phi oppure psi), da una derivazione di chi da phi e da una derivazione di chi da psi si deriva chi e si scaricano le due etichette. «Falso»: nella colonna dell''introduzione c''è la regola RAA, che da una derivazione del falso da non phi deriva phi; nella colonna dell''eliminazione dal falso si deriva una phi qualsiasi.'

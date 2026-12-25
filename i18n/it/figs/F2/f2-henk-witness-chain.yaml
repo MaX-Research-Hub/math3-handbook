@@ -1,0 +1,2 @@
+alt:
+  f2-henk-witness-chain: 'Tre fasce verticali, intestate L₀ uguale a L, L₁ e L₂. Nella fascia di L₀ ci sono tre enunciati: esiste x tale che P di x, esiste x tale che non P di x, esiste x tale che x uguale x. Da ciascuno parte una freccia verso il suo testimone nella fascia di L₁: c₁, c₂ e c₃. Più in basso nella fascia di L₁ ci sono due enunciati che usano le nuove costanti: esiste x tale che x uguale c₁, ed esiste x tale che P di x e x non uguale c₂. Dai due partono frecce verso i loro testimoni c₄ e c₅ nella fascia di L₂. In fondo: L più è l''unione di tutte le Lₙ.'

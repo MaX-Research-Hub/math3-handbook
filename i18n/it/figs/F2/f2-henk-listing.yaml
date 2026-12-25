@@ -1,0 +1,13 @@
+'strings in order': 'le stringhe in ordine'
+'checker of Chapter 6': 'verificatore del Cap. 6'
+'derivation, no open assumptions?': 'derivazione, senza ipotesi aperte?'
+'print its conclusion': 'stampa la conclusione'
+'$\text{yes}$': '$\text{sì}$'
+'$\text{no}$': '$\text{no}$'
+'reject; next string': 'rifiuta; stringa successiva'
+'$\sigma \text{ valid}$': '$\sigma \text{ valido}$'
+'printed at some step': 'stampato prima o poi'
+'$\sigma \text{ not valid}$': '$\sigma \text{ non valido}$'
+'never printed': 'mai stampato'
+alt:
+  f2-henk-listing: 'Un diagramma di flusso. A sinistra, una colonna di stringhe s 0, s 1, s 2 e puntini, con l''etichetta «le stringhe in ordine». Una freccia porta a una casella con l''etichetta verificatore del Capitolo 6, con la domanda: una derivazione senza ipotesi aperte? Una freccia con l''etichetta sì, in colore, porta a una casella: stampa la sua conclusione. Una freccia con l''etichetta no porta in basso a: rifiuta, passa alla stringa successiva. A destra, due note: sigma valido, stampato in qualche passo; sigma non valido, mai stampato.'

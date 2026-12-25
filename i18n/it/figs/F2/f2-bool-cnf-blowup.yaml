@@ -1,0 +1,2 @@
+alt:
+  f2-bool-cnf-blowup: 'Un grafico con n da 1 a 10 sull''asse orizzontale e un asse verticale logaritmico da 1 a 1000 e oltre. Una linea di punti, i 2n letterali della formula, cresce lentamente da 2 a 20. L''altra linea, le 2 alla n clausole della CNF, cresce da 2 a 1024 come una retta sulla scala logaritmica.'

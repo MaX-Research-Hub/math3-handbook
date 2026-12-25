@@ -1,0 +1,5 @@
+'filled: witness': 'pieno: testimone'
+'hollow: any value': 'vuoto: un valore qualsiasi'
+'$\text{so } \varphi[[\vec{a}], [b]] \text{ holds}$': '$\text{quindi } \varphi[[\vec{a}], [b]] \text{ vale}$'
+alt:
+  f2-lsk-los-step: 'Sette colonne, poi i puntini. Una fila di punti chiari in basso segna i parametri a. In cinque colonne, quelle dell''insieme X, un punto pieno in colore segna un testimone scelto b(i); nelle colonne 1 e 4, fuori da X, un punto vuoto segna un b(i) qualsiasi. Una spezzata tratteggiata in colore unisce i punti: l''elemento b. Una barra sotto le colonne di X ha l''etichetta X in U. Una nota dice che phi vale in a e b in ogni colonna di X, quindi [b] è un testimone nell''ultraprodotto.'

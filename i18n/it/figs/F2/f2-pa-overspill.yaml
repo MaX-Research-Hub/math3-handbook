@@ -1,0 +1,4 @@
+'standard part': 'parte standard'
+'$\varphi(x) \text{ holds for all } x \le c$': '$\varphi(x) \text{ vale per ogni } x \le c$'
+alt:
+  f2-pa-overspill: 'Una retta orizzontale. Punti pieni da 0 a 5 a sinistra, seguiti da puntini e una linea verticale tratteggiata che indica la fine della parte standard. Una barra spessa in colore va da 0 oltre la linea tratteggiata fino a un punto non standard c. Sopra la barra: phi vale. Più a destra la retta continua con i puntini.'

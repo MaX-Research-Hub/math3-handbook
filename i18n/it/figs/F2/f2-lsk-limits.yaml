@@ -1,0 +1,12 @@
+'property': 'proprietà'
+'new sentences': 'nuovi enunciati'
+'model of a finite part': 'modello di una parte finita'
+'$\text{finite}$': '$\text{finito}$'
+'$\text{a set with } m \text{ elements}$': '$\text{un insieme con } m \text{ elementi}$'
+'$\text{well-order}$': '$\text{buon ordinamento}$'
+'$\text{connected graph}$': '$\text{grafo connesso}$'
+'$\delta_n\text{: no walk of length } n \text{ from } c \text{ to } d$': '$\delta_n\text{: nessun cammino di lunghezza } n \text{ da } c \text{ in } d$'
+'$\text{a path of } m + 2 \text{ vertices}$': '$\text{un cammino con } m + 2 \text{ vertici}$'
+'$\text{standard } \mathbb{N}$': '$\text{standard } \mathbb{N}$'
+alt:
+  f2-lsk-limits: 'Una tabella con tre colonne: proprietà, nuovi enunciati, modello di una parte finita con n fino a m. Riga 1: finito; lambda n per n almeno 1; un insieme con m elementi. Riga 2: buon ordinamento; c n più 1 minore di c n; N con c k uguale a m meno k. Riga 3: grafo connesso; delta n, nessun cammino di lunghezza n da c a d; un cammino di m più 2 vertici. Riga 4: N standard; numerale di n minore di c; la struttura N con c uguale a m più 1.'

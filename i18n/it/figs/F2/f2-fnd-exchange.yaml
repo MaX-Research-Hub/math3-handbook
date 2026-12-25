@@ -1,0 +1,4 @@
+'$\forall y \, \exists x \, R(x, y)\text{: true}$': '$\forall y \, \exists x \, R(x, y)\text{: vero}$'
+'$\exists x \, \forall y \, R(x, y)\text{: false}$': '$\exists x \, \forall y \, R(x, y)\text{: falso}$'
+alt:
+  f2-fnd-exchange: 'Due punti con le etichette a e b dentro una casella arrotondata segnata A. Ciascun punto ha un cappio, e non c''è alcuna freccia tra i due punti: R è l''uguaglianza. A destra, due righe: per ogni y esiste un x tale che R di x e y, vero; esiste un x tale che R di x e y per ogni y, falso.'

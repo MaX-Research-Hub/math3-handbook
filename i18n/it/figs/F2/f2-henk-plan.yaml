@@ -1,0 +1,11 @@
+'$\text{in } \mathcal{L}$': '$\text{in } \mathcal{L}$'
+'1. witnesses': '1. testimoni'
+'$\text{in } \mathcal{L}^{+}$': '$\text{in } \mathcal{L}^{+}$'
+'2. Lindenbaum': '2. Lindenbaum'
+'$\text{maximal, Henkin}$': '$\text{mass., Henkin}$'
+'3. terms': '3. termini'
+'$\text{term model}$': '$\text{dei termini}$'
+'4. truth lemma': '4. lemma di verità'
+'$\text{so } \mathfrak{A} \models T$': '$\text{quindi } \mathfrak{A} \models T$'
+alt:
+  f2-henk-plan: 'Cinque caselle in fila, unite da quattro frecce. Le caselle sono: T in L; T insieme a W in L più; T stella, massimale e di Henkin; A, il modello dei termini di T stella; A è un modello di T stella, quindi A è un modello di T. Sotto le frecce ci sono i passaggi: 1, testimoni; 2, Lindenbaum; 3, termini; 4, lemma di verità.'

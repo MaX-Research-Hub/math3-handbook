@@ -1,0 +1,11 @@
+'Introduction': 'Introduzione'
+'Elimination': 'Eliminazione'
+'$x \text{ not free in an open}$': '$x \text{ non libera in un''ipotesi}$'
+'$\text{assumption of the premise}$': '$\text{aperta della premessa}$'
+'$t \text{ substitutable for } x \text{ in } \varphi$': '$t \text{ sostituibile a } x \text{ in } \varphi$'
+'$x \text{ not free in } \psi \text{ nor in another}$': '$x \text{ non libera in } \psi \text{ né in un''altra}$'
+'$\text{open assumption of the second premise}$': '$\text{ipotesi aperta della seconda premessa}$'
+'$\text{no premises}$': '$\text{nessuna premessa}$'
+'$t, u \text{ substitutable for } x \text{ in } \varphi$': '$t, u \text{ sostituibili a } x \text{ in } \varphi$'
+alt:
+  f2-fnd-quantifier-rules: 'Uno schema con tre righe, per il quantificatore universale, il quantificatore esistenziale e l''uguaglianza, e due colonne, introduzione ed eliminazione. L''introduzione dell''universale deriva «per ogni x, phi» da phi; la sua condizione, indicata in colore, è che x non sia libera in un''ipotesi aperta della premessa. L''eliminazione dell''universale deriva phi con t al posto di x da «per ogni x, phi», con t sostituibile. L''introduzione dell''esistenziale deriva «esiste x tale che phi» da phi con t al posto di x. L''eliminazione dell''esistenziale deriva psi da «esiste x tale che phi» e da una derivazione di psi dall''ipotesi phi con etichetta n; la sua condizione, indicata in colore, è che x non sia libera né in psi né in un''altra ipotesi aperta della seconda premessa. L''introduzione dell''uguaglianza dà «t è uguale a t» senza premesse. L''eliminazione dell''uguaglianza deriva phi con u al posto di x da «t è uguale a u» e phi con t al posto di x.'

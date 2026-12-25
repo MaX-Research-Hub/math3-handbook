@@ -1,0 +1,2 @@
+alt:
+  f2-bool-lindenbaum: 'Sedici formule in p e q su cinque livelli. In basso c''è il falso. Sopra ci sono le quattro congiunzioni p e q, p e non q, non p e q, non p e non q. Il livello centrale contiene p, q, p se e solo se q, la sua negazione, non q e non p. Sopra ci sono p o q, q implica p, p implica p, e non p o non q. In cima c''è non falso. Trentadue linee collegano ogni formula alle formule del livello superiore che sono sue conseguenze.'

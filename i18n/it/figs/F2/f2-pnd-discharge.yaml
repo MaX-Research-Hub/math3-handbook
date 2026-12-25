@@ -1,0 +1,4 @@
+'$q \text{ is open: } q \vdash p \to (p \wedge q)$': '$q \text{ è aperta: } q \vdash p \to (p \wedge q)$'
+'$\text{label 2 discharges nothing}$': '$\text{l''etichetta 2 non scarica nulla}$'
+alt:
+  f2-pnd-discharge: 'Due alberi di derivazione. A sinistra: le ipotesi p, con l''etichetta 1, e q danno p e q per introduzione della congiunzione; poi l''introduzione dell''implicazione con etichetta 1 dà p implica (p e q). L''ipotesi p è tra parentesi quadre, poiché viene scaricata; q è in colore e non ha parentesi quadre, poiché resta aperta. L''albero deriva p implica (p e q) da q. A destra: dall''ipotesi p, con l''etichetta 1, l''introduzione dell''implicazione con etichetta 2 dà q implica p, anche se nessuna ipotesi porta l''etichetta 2; l''introduzione dell''implicazione con etichetta 1 dà poi p implica (q implica p), senza ipotesi aperte.'

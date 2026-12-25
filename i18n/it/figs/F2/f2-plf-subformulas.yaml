@@ -1,0 +1,2 @@
+alt:
+  f2-plf-subformulas: 'L''albero di formazione di (non (p e q) se e solo se (non p oppure non q)). Ogni nodo porta scritta tutta la sua sottoformula: la radice la formula intera, poi non (p e q) e (non p oppure non q), poi (p e q), non p e non q, e infine le foglie p, q, p e q. Il sottoalbero di non (p e q) è ombreggiato. L''albero ha dieci nodi, ma la formula ha otto sottoformule, perché p e q stanno ciascuna su due foglie.'

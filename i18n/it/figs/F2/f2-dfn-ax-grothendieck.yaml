@@ -1,0 +1,9 @@
+'$\text{finite field}$': '$\text{campo finito}$'
+'union': 'unione'
+'$\text{closure of } \mathbb{F}_p$': '$\text{chiusura di } \mathbb{F}_p$'
+'completeness': 'completezza'
+'$\text{each prime } p$': '$\text{ogni primo } p$'
+'compactness': 'compattezza'
+'$\text{characteristic } 0$': '$\text{caratteristica } 0$'
+alt:
+  f2-dfn-ax-grothendieck: 'Quattro riquadri arrotondati in fila, uniti da frecce. Riquadro 1: L soddisfa sigma n d, un campo finito, per il principio dei cassetti. Riquadro 2: K p soddisfa sigma n d, la chiusura di F p. Riquadro 3: ACF p dimostra sigma n d, per ogni primo p. Riquadro 4: C soddisfa sigma n d, caratteristica 0. Le frecce hanno le etichette unione, completezza e compattezza.'

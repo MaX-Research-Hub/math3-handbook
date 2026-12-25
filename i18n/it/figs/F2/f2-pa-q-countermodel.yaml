@@ -1,0 +1,2 @@
+alt:
+  f2-pa-q-countermodel: 'A sinistra: i punti 0, 1, 2, 3 uniti da frecce del successore, seguiti dai puntini, e due punti separati a e b, ciascuno con una freccia che parte da sé e vi ritorna. A destra: una tabella di x più y, con righe n, a, b per x e colonne m, a, b per y. La riga n contiene n più m, a, b. La riga a contiene a, a, b. La riga b contiene b, a, b. I risultati a più y uguale b e b più a uguale a sono in colore.'

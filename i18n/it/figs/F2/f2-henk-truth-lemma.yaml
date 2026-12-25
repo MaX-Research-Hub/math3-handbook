@@ -1,0 +1,6 @@
+'$\text{witness axiom}$': '$\text{assioma del testimone}$'
+'$\text{induction}$': '$\text{induzione}$'
+'$\text{substitution lemma}$': '$\text{lemma di sostituzione}$'
+'$\text{clause for } \exists$': '$\text{clausola per } \exists$'
+alt:
+  f2-henk-truth-lemma: 'Cinque enunciati uniti da frecce, disposti su due righe. Riga superiore, da sinistra a destra: «esiste x tale che phi» è in T stella; una freccia con l''etichetta «assioma del testimone» porta a phi con c per x in T stella; una freccia con l''etichetta «induzione» porta a «A è un modello di phi con c per x». Una freccia verso il basso, con l''etichetta «lemma di sostituzione», porta alla riga inferiore: phi vale in A rispetto a un''assegnazione s con x sostituito dalla classe di c. Una freccia verso sinistra, colorata, con l''etichetta «clausola per l''esistenziale», porta a «A è un modello di esiste x phi».'

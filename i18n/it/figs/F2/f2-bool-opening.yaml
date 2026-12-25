@@ -1,0 +1,5 @@
+'$\text{unit clauses } r \text{ and } \neg r\text{: closed}$': '$\text{clausole unitarie } r \text{ e } \neg r\text{: chiuso}$'
+'$\text{unit propagation: } q = 1, s = 1, r = 1$': '$\text{propagazione unitaria: } q = 1, s = 1, r = 1$'
+'$\text{all clauses satisfied}$': '$\text{tutte le clausole soddisfatte}$'
+alt:
+  f2-bool-opening: 'Un albero di ricerca dell''algoritmo DPLL. In alto, le sei clausole: p oppure q; non p oppure r; non p oppure non r; non q oppure s; non q oppure non s oppure r; q oppure non r oppure s. La radice fa una scelta su p. Sul ramo sinistro, p = 1, la propagazione unitaria forza r = 1 e r = 0, e il ramo viene chiuso con una croce. Sul ramo destro, p = 0, la propagazione unitaria forza q = 1, poi s = 1, poi r = 1, e il ramo termina con una spunta: tutte le clausole sono soddisfatte.'

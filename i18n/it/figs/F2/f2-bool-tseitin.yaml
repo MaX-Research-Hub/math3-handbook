@@ -1,0 +1,3 @@
+'$\text{unit clause } x_1$': '$\text{clausola unitaria } x_1$'
+alt:
+  f2-bool-tseitin: 'L''albero di formazione di p e q, oppure non r. La radice, un nodo «o», ha la nuova variabile x1; suo figlio sinistro, il nodo «e» di p e q, ha x2, e suo figlio destro, la negazione di r, ha x3. Accanto a x1 stanno le clausole non x1 oppure x2 oppure x3, x1 oppure non x2, x1 oppure non x3. Accanto a x2 stanno non x2 oppure p, non x2 oppure q, x2 oppure non p oppure non q. Accanto a x3 stanno non x3 oppure non r, e x3 oppure r. Sopra la radice c''è la clausola unitaria x1. Nove clausole in tutto.'

@@ -1,0 +1,5 @@
+'$v \text{ satisfies } \Gamma$': '$v \text{ soddisfa } \Gamma$'
+'$v \text{ satisfies } \varphi$': '$v \text{ soddisfa } \varphi$'
+'all eight': 'tutte e otto'
+alt:
+  f2-plf-consequence-sets: 'Otto piccole etichette in fila, le otto assegnazioni di p, q e r scritte come stringhe di tre cifre: 000, 001, 011, 111, 010, 101, 100 e 110. Una regione scura contiene le prime quattro, le assegnazioni che soddisfano sia p implica q sia q implica r. Una regione più chiara e più grande contiene le prime sei, le assegnazioni che soddisfano p implica r. Una cornice contiene tutte e otto. La prima regione è contenuta nella seconda, quindi l''insieme Gamma ha come conseguenza phi.'

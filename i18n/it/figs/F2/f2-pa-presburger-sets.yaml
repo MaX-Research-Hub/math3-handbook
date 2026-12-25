@@ -1,0 +1,6 @@
+'evens': 'pari'
+'1 or 2 mod 5': '1 o 2 mod 5'
+'finite, then all': 'finito, poi tutti'
+'squares': 'quadrati'
+alt:
+  f2-pa-presburger-sets: 'Una griglia di quattro righe di 30 quadratini, per i numeri da 0 a 29, con un quadratino pieno per ogni elemento. Riga 1: i numeri pari. Riga 2: i numeri con resto 1 o 2 dividendo per 5. Riga 3: i numeri 1, 4, 6, 11 e ogni numero da 20 in poi. Queste tre righe sono segnate come definibili. Riga 4: i quadrati 0, 1, 4, 9, 16, 25, con spazi sempre più grandi; è segnata come non definibile.'

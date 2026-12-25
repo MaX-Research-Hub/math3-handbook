@@ -1,0 +1,5 @@
+'Peano system': 'sistema di Peano'
+'nonstandard model M': 'modello non standard M'
+'$0 \in A,\ A \text{ closed under } S,\ A \neq M$': '$0 \in A,\ A \text{ chiuso rispetto a } S,\ A \neq M$'
+alt:
+  f2-pa-two-peanos: 'Due pannelli. A sinistra, intitolato «sistema di Peano»: i punti 0, 1, 2, 3 uniti da frecce del successore e seguiti da puntini, tutti dentro un''unica casella ombreggiata con l''etichetta A è uguale a P. A destra, intitolato «modello non standard M»: i punti 0, 1, 2, 3 con frecce dentro una casella tratteggiata in colore con l''etichetta A e, più a destra fuori dalla casella, i punti c meno 1, c, c più 1 di un blocco non standard. Una nota dice che A contiene 0 ed è chiuso rispetto a S, ma A non è M.'

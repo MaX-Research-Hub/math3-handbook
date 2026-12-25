@@ -1,0 +1,9 @@
+'list': 'elenco'
+'step': 'passo'
+'skipped': 'saltato'
+'$\text{with } P(a), \neg P(b)\text{: } \bot$': '$\text{con } P(a), \neg P(b)\text{: } \bot$'
+'added': 'aggiunto'
+'${\forall}\mathrm{E} \text{ with } b$': '${\forall}\mathrm{E} \text{ con } b$'
+'$\text{witness } d\text{: } d = a$': '$\text{testimone } d\text{: } d = a$'
+alt:
+  f2-henk-enumeration: 'Cinque colonne, una per ogni enunciato della lista: a uguale b, P di a, P di b, per ogni x P di x, esiste x con x uguale ad a. Sotto ogni enunciato c''è un segno, pieno quando l''enunciato viene aggiunto e vuoto quando viene saltato, insieme al motivo. «a uguale b» viene saltato: con P di a e non P di b si ottiene il falso. «P di a» viene aggiunto: T 1 lo deriva. «P di b» viene saltato: T 2 deriva non P di b. «Per ogni x P di x» viene saltato: eliminazione dell''universale con b. «Esiste x con x uguale ad a» viene aggiunto, e il suo testimone d dà d uguale a. Una barra in fondo mostra T 0, uguale a T insieme a W, fino a T 5.'

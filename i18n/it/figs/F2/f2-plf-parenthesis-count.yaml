@@ -1,0 +1,3 @@
+'end: 0': 'fine: 0'
+alt:
+  f2-plf-parenthesis-count: 'Un grafico a gradini sui quattordici simboli della formula ((p e q) implica non (o r p)), scritta lungo l''asse orizzontale. L''altezza dopo ogni simbolo è il numero di parentesi aperte meno il numero di parentesi chiuse lette finora. Sale a 1 e a 2, scende a 1 dopo la prima parentesi chiusa, risale a 2 e resta a 1 o più fino all''ultimo simbolo, dove scende a 0.'

@@ -1,0 +1,6 @@
+'symbol': 'simbolo'
+'number': 'numero'
+'prime power': 'potenza'
+'product: the Gödel number, 45 digits': 'prodotto: il numero di Gödel, 45 cifre'
+alt:
+  f2-inc-coding: 'Cinque colonne, una per ogni simbolo della stringa ufficiale: non, =, S, v0, 0. Ogni colonna mostra il simbolo, una freccia verso il suo numero, 2, 9, 13, 17, 12, e una freccia verso la potenza di un primo: 2 alla 3, 3 alla 10, 5 alla 14, 7 alla 18, 11 alla 13. Una graffa sotto le potenze porta al loro prodotto, il numero di Gödel, che ha 45 cifre.'

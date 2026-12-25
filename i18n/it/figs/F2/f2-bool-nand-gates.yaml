@@ -1,0 +1,2 @@
+alt:
+  f2-bool-nand-gates: 'Tre circuiti di porte NAND. A sinistra: l''ingresso p va a entrambi gli ingressi di una porta, la cui uscita è non p. Al centro: p e q entrano in una porta e la sua uscita va a entrambi gli ingressi di una seconda porta, la cui uscita è p e q. A destra: p va a entrambi gli ingressi di una porta e q a entrambi gli ingressi di un''altra; le loro uscite, non p e non q, entrano in una terza porta, la cui uscita è p o q.'

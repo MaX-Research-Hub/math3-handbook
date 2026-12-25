@@ -1,0 +1,4 @@
+'$\varphi(a)\text{: same in } \mathfrak{A}, \mathfrak{B}, \mathfrak{C}$': '$\varphi(a)\text{: uguale in } \mathfrak{A}, \mathfrak{B}, \mathfrak{C}$'
+'$\psi(b)\text{: same in } \mathfrak{B}, \mathfrak{C}$': '$\psi(b)\text{: uguale in } \mathfrak{B}, \mathfrak{C}$'
+alt:
+  f2-lsk-elementary-chain: 'Tre riquadri arrotondati uno dentro l''altro: C all''esterno, B dentro C, A dentro B. Un punto a si trova in A e un punto b si trova in B ma fuori da A. A destra due annotazioni: phi di a ha lo stesso valore di verità in A, B e C; psi di b ha lo stesso valore di verità in B e C. La catena A sotto B sotto C è scritta in alto.'

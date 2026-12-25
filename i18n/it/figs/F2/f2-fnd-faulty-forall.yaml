@@ -1,0 +1,4 @@
+'$x = 0\text{: } P(x) \text{ true, } \forall x \, P(x) \text{ false}$': '$x = 0\text{: } P(x) \text{ vera, } \forall x \, P(x) \text{ falsa}$'
+'$\text{so the conclusion is false in } \mathfrak{A}$': '$\text{quindi la conclusione è falsa in } \mathfrak{A}$'
+alt:
+  f2-fnd-faulty-forall: 'A sinistra: un albero. L''ipotesi P di x, con l''etichetta 1, dà «per ogni x, P di x» per introduzione dell''universale; questo passo è in colore, poiché P di x lì è ancora aperta. L''introduzione dell''implicazione con etichetta 1 dà P di x implica per ogni x P di x, e l''introduzione universale dà la formula «per ogni x, P di x implica per ogni x P di x». A destra: una struttura con due elementi, 0 disegnato pieno e 1 disegnato vuoto; l''elemento pieno appartiene a P. Per x uguale a 0, P di 0 è vera e per ogni x P di x è falsa.'

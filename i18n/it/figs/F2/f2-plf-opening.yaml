@@ -1,0 +1,5 @@
+'a string of symbols': 'una stringa di simboli'
+'a formation tree': 'un albero di formazione'
+'a truth table': 'una tavola di verità'
+alt:
+  f2-plf-opening: 'Tre immagini della formula ((p e q) implica non r). A sinistra, la formula come una fila di dieci caselle, un simbolo in ciascuna: due parentesi aperte, p, e, q, una parentesi chiusa, implica, non, r e una parentesi chiusa. Al centro, il suo albero di formazione: l''implicazione alla radice, con la congiunzione di p e q sotto a sinistra e la negazione di r sotto a destra. A destra, la sua tavola di verità con otto righe; l''ultima colonna è 0 nella prima riga, dove p, q e r valgono tutti 1, e 1 nelle altre sette righe.'

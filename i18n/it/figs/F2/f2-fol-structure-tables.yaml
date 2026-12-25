@@ -1,0 +1,2 @@
+alt:
+  f2-fol-structure-tables: 'A sinistra, tre tabelle per una struttura sull''universo 0, 1, 2, 3. La costante c vale 0. La funzione f manda 0 in 1, 1 in 2, 2 in 3 e 3 in 1. La relazione R è una tabella quattro per quattro di zeri e uni, con uni in (0, 1), (0, 3), (1, 2), (2, 2), (2, 3) e (3, 1). A destra, la stessa struttura come disegno: quattro nodi, frecce piene per le coppie in R, incluso un cappio in 2, frecce tratteggiate curve per f, e il nodo 0 segnato con c.'

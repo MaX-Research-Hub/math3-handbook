@@ -1,0 +1,4 @@
+'$\text{fixed point}$': '$\text{punto fisso}$'
+'$\text{definition of } \mathrm{Tr}$': '$\text{definizione di } \mathrm{Tr}$'
+alt:
+  f2-inc-tarski: 'Quattro caselle disposte a quadrato, collegate da frecce in un ciclo. In alto a sinistra: N soddisfa lambda. Freccia con l''etichetta «punto fisso» verso in alto a destra: il numero di lambda non appartiene a Tr. Freccia con l''etichetta «definizione di Tr» verso in basso a destra: N non soddisfa lambda. Freccia con l''etichetta «punto fisso» verso in basso a sinistra: il numero di lambda appartiene a Tr. Freccia con l''etichetta «definizione di Tr» verso in alto a sinistra. Sopra, il punto fisso: lambda è equivalente a «non Vero del numerale del numero di lambda».'

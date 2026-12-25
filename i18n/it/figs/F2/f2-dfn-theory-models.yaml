@@ -1,0 +1,7 @@
+'$\operatorname{Mod}(T), \ T \text{ complete}$': '$\operatorname{Mod}(T), \ T \text{ completa}$'
+'all elementarily equivalent': 'tutti elementarmente equivalenti'
+'$\text{linear orders}$': '$\text{ordini lineari}$'
+'$\sigma \text{ true}$': '$\sigma \text{ vero}$'
+'$\sigma \text{ false}$': '$\sigma \text{ falso}$'
+alt:
+  f2-dfn-theory-models: 'Due riquadri arrotondati. Il riquadro di sinistra, con l''etichetta Mod di T per una teoria completa T, contiene tre punti A, B e C e l''annotazione: tutti elementarmente equivalenti. Il riquadro di destra, con l''etichetta ordini lineari, è diviso da una linea tratteggiata in due parti. La parte di sinistra, sigma vero, contiene N con il suo ordine e l''ordine su 0 e 1. La parte di destra, sigma falso, contiene Z e Q con i loro ordini.'

@@ -1,0 +1,2 @@
+alt:
+  f2-plf-valuation-flow: 'L''albero di formazione di ((p e q) implica non r) nell''assegnazione che dà a p, q e r il valore 1. Accanto a ogni nodo c''è una piccola casella con il suo valore: 1 nelle foglie p, q e r, 1 nella congiunzione, 0 nella negazione di r e 0 alla radice. Le frecce puntano verso l''alto lungo gli archi, dai figli ai padri, per mostrare che ogni valore viene calcolato a partire dai valori sottostanti.'

@@ -16,7 +16,7 @@ La tavola di verità come metodo arrivò dopo. Emil Post usò tavole di valori d
 
 Nel 1938 Claude Shannon mostrò, in un articolo tratto dalla sua tesi di laurea, che circuiti di interruttori calcolano formule logiche: gli interruttori in serie danno «e», quelli in parallelo danno «o» [@shannon1938]. Questa è l'idea della @fig:stmt-switches, ed è il motivo per cui ogni chip di un computer è una grande formula logica in silicio.
 
-Il rompicapo delle carte della pagina iniziale viene da Peter Wason [@wason1968]. Nel 1982 Richard Griggs e James Cox scoprirono che la maggior parte delle persone risolve il rompicapo quando la regola riguarda l'età per bere, come nella quarta domanda della @chk:stmt-tautologies [@griggs1982]. La logica è la stessa.
+Il rompicapo delle carte della pagina iniziale viene da Peter Wason [@wason1968]. Nel 1982 Richard Griggs e James Cox scoprirono che la maggior parte delle persone risolve il rompicapo quando la regola riguarda l'età per bere, come nella quarta domanda del @chk:stmt-tautologies [@griggs1982]. La logica è la stessa.
 
 ## Dove porta questo capitolo
 

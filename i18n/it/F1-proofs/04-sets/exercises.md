@@ -114,7 +114,7 @@ Trova ogni unione o intersezione e dimostra la risposta con due inclusioni.
 :::
 
 ::: exercise exr:sets-kuratowski {level=3}
-Definisci $(a, b) = \{\{a\}, \{a, b\}\}$ come nella @rem:sets-kuratowski. Dimostra che $\{\{a\}, \{a, b\}\} = \{\{c\}, \{c, d\}\}$ vale esattamente quando $a = c$ e $b = d$. Tratta a parte i casi $a = b$ e $a \neq b$. Poi mostra che la scelta più semplice $\{a, \{b\}\}$ non funziona: trova $a$, $b$, $c$, $d$ tali che $\{a, \{b\}\} = \{c, \{d\}\}$ ma $(a, b) \neq (c, d)$.
+Definisci $(a, b) = \{\{a\}, \{a, b\}\}$ come nell'@rem:sets-kuratowski. Dimostra che $\{\{a\}, \{a, b\}\} = \{\{c\}, \{c, d\}\}$ vale esattamente quando $a = c$ e $b = d$. Tratta a parte i casi $a = b$ e $a \neq b$. Poi mostra che la scelta più semplice $\{a, \{b\}\}$ non funziona: trova $a$, $b$, $c$, $d$ tali che $\{a, \{b\}\} = \{c, \{d\}\}$ ma $(a, b) \neq (c, d)$.
 :::
 
 ::: exercise exr:sets-count-union {level=3}

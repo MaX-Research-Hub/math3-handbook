@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Una lampada è appesa a un filo con due interruttori, $A$ e $B$. Nel primo circuito di @fig:stmt-switches gli interruttori sono uno dopo l'altro sul filo. La corrente raggiunge la lampada solo quando $A$ è chiuso e $B$ è chiuso. Nel secondo circuito il filo si divide in due rami, uno per ciascun interruttore. La corrente raggiunge la lampada quando $A$ è chiuso oppure $B$ è chiuso, o entrambi. Sia $p$ l'enunciato «l'interruttore $A$ è chiuso» e $q$ l'enunciato «l'interruttore $B$ è chiuso». La prima lampada è accesa esattamente quando «$p$ e $q$» è vero, la seconda esattamente quando «$p$ o $q$» è vero. In ogni circuito, lo stato della lampada dipende solo dagli stati dei due interruttori, e le quattro righe sotto ogni circuito elencano tutti i casi.
+Una lampada è appesa a un filo con due interruttori, $A$ e $B$. Nel primo circuito della @fig:stmt-switches gli interruttori sono uno dopo l'altro sul filo. La corrente raggiunge la lampada solo quando $A$ è chiuso e $B$ è chiuso. Nel secondo circuito il filo si divide in due rami, uno per ciascun interruttore. La corrente raggiunge la lampada quando $A$ è chiuso oppure $B$ è chiuso, o entrambi. Sia $p$ l'enunciato «l'interruttore $A$ è chiuso» e $q$ l'enunciato «l'interruttore $B$ è chiuso». La prima lampada è accesa esattamente quando «$p$ e $q$» è vero, la seconda esattamente quando «$p$ o $q$» è vero. In ogni circuito, lo stato della lampada dipende solo dagli stati dei due interruttori, e le quattro righe sotto ogni circuito elencano tutti i casi.
 
 ::: figure fig:stmt-switches {fig=f1-switches width=1}
 Due interruttori e una lampada. (a) In serie, la lampada è accesa solo quando entrambi gli interruttori sono chiusi: questo è «e». (b) In parallelo, la lampada è accesa quando almeno un interruttore è chiuso: questo è «o». Le righe sotto ogni circuito elencano i quattro stati degli interruttori, con 1 per chiuso e acceso.
@@ -39,7 +39,7 @@ Una **tavola di verità** elenca il valore di verità di un enunciato per ogni s
 | F | V | F | V |
 | F | F | F | F |
 
-La colonna di $p \wedge q$ è il circuito in serie di @fig:stmt-switches, e la colonna di $p \vee q$ è il circuito in parallelo, con V per 1 e F per 0. Il simbolo $\wedge$ somiglia alla lettera A, iniziale dell'inglese *and*, «e», senza la sua barra; il simbolo $\vee$ deriva dalla parola latina *vel*, «o».
+La colonna di $p \wedge q$ è il circuito in serie della @fig:stmt-switches, e la colonna di $p \vee q$ è il circuito in parallelo, con V per 1 e F per 0. Il simbolo $\wedge$ somiglia alla lettera A, iniziale dell'inglese *and*, «e», senza la sua barra; il simbolo $\vee$ deriva dalla parola latina *vel*, «o».
 
 ::: example ex:stmt-connectives-numbers (Connettivi con numeri)
 Sia $p$ l'enunciato «6 è pari», $q$ l'enunciato «6 è divisibile per 4» e $r$ l'enunciato «6 è divisibile per 3». I loro valori di verità sono V, F, V.
@@ -55,7 +55,7 @@ Sia $p$ l'enunciato «6 è pari», $q$ l'enunciato «6 è divisibile per 4» e $
 
 Un'espressione come $\neg p \vee (q \wedge r)$, costruita con lettere, connettivi e parentesi, è una formula. Diventa un enunciato appena ogni lettera rappresenta un enunciato, e il suo valore di verità dipende allora solo dai valori di verità delle lettere. Per risparmiare parentesi, $\neg$ si applica alla parte più piccola che lo segue: $\neg p \wedge q$ significa $(\neg p) \wedge q$, e «non entrambi» si scrive $\neg(p \wedge q)$. Scriviamo sempre le parentesi in una formula che contiene sia $\wedge$ sia $\vee$, perché $p \wedge q \vee r$ potrebbe significare due cose diverse.
 
-Una formula con $n$ lettere ha una tavola di verità con $2^n$ righe. Ogni lettera può essere V o F, e ogni nuova lettera raddoppia il numero delle scelte, come mostra l'albero di @fig:stmt-truth-rows per tre lettere. Scriviamo le righe in un ordine fisso. La prima lettera è V nella prima metà delle righe e F nella seconda metà. La lettera successiva si alterna a blocchi lunghi la metà, e l'ultima cambia a ogni riga. Quindi ogni riga compare esattamente una volta, e due tavole con le stesse lettere hanno le loro righe nello stesso ordine.
+Una formula con $n$ lettere ha una tavola di verità con $2^n$ righe. Ogni lettera può essere V o F, e ogni nuova lettera raddoppia il numero delle scelte, come mostra l'albero della @fig:stmt-truth-rows per tre lettere. Scriviamo le righe in un ordine fisso. La prima lettera è V nella prima metà delle righe e F nella seconda metà. La lettera successiva si alterna a blocchi lunghi la metà, e l'ultima cambia a ogni riga. Quindi ogni riga compare esattamente una volta, e due tavole con le stesse lettere hanno le loro righe nello stesso ordine.
 
 ::: figure fig:stmt-truth-rows {fig=f1-truth-rows width=1}
 Perché una formula con tre lettere ha $2^3 = 8$ righe. Ogni livello dell'albero sceglie V o F per una lettera in più, e ogni percorso dalla cima alla base è una riga della tavola di verità. Il percorso in grassetto è la riga $p$ = V, $q$ = F, $r$ = V.

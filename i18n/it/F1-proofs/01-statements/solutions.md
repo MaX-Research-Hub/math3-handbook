@@ -107,7 +107,7 @@ I punti 2 e 3 dicono la stessa cosa: sono un'implicazione e il suo contronominal
 ::: solution exr:stmt-lean-read
 1. Per `t1` le ipotesi sono gli enunciati `p` e `q` e le dimostrazioni `hp : p` e `hq : q`. L'enunciato è $p \wedge q$: da $p$ e $q$ otteniamo $p \wedge q$. Per `t2` le ipotesi sono gli enunciati `p`, `q`, `r` e `h : p ∧ q ∧ r`. L'enunciato è $r$: in simboli, $(p \wedge (q \wedge r)) \Rightarrow r$.
 2. `h` dimostra `p ∧ (q ∧ r)`, quindi `h.2` dimostra la seconda parte `q ∧ r`, e `h.2.2` dimostra la sua seconda parte `r`.
-3. Lean rifiuta l'ultima riga. La macchina `hpq` trasforma una dimostrazione di `p` in una dimostrazione di `q`, ma qui riceve una dimostrazione di `q`, e la riga vuole dimostrare `p`. Il ragionamento «$p \Rightarrow q$ e $q$, quindi $p$» è l'errore dell'@pit:stmt-affirm-consequent, e non è valido, quindi nessuna dimostrazione può funzionare. La riga `10 - 3 = 7` è accettata, perché $10 - 3$, calcolato, dà 7.
+3. Lean rifiuta l'ultima riga. La macchina `hpq` trasforma una dimostrazione di `p` in una dimostrazione di `q`, ma qui riceve una dimostrazione di `q`, e la riga vuole dimostrare `p`. Il ragionamento «$p \Rightarrow q$ e $q$, quindi $p$» è l'errore del @pit:stmt-affirm-consequent, e non è valido, quindi nessuna dimostrazione può funzionare. La riga `10 - 3 = 7` è accettata, perché $10 - 3$, calcolato, dà 7.
 :::
 
 ::: solution exr:stmt-laws-proof

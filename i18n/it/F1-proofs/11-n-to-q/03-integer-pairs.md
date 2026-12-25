@@ -61,7 +61,7 @@ Ogni regola si trasforma in una regola di $\mathbb{N}$ quando scriviamo gli inte
 
 Commutatività del prodotto: $[(c, d)] \cdot [(a, b)] = [(ca + db, cb + da)]$, e questo è $[(ac + bd, ad + bc)]$ per la commutatività di $+$ e $\cdot$ in $\mathbb{N}$.
 
-Nessun divisore dello zero: per il punto 1 della @prop:int-from-pairs, ogni intero è $[(m, 0)]$ oppure $[(0, m)]$ con $m \in \mathbb{N}$. Per @eq:nq-int-mul, il prodotto di due tali classi è $[(mn, 0)]$ oppure $[(0, mn)]$. È 0 solo se $mn = 0$, e allora $m = 0$ oppure $n = 0$ per la @prop:nq-mul-rules.
+Nessun divisore dello zero: per il punto 1 della @prop:int-from-pairs, ogni intero è $[(m, 0)]$ oppure $[(0, m)]$ con $m \in \mathbb{N}$. Per l'@eq:nq-int-mul, il prodotto di due tali classi è $[(mn, 0)]$ oppure $[(0, mn)]$. È 0 solo se $mn = 0$, e allora $m = 0$ oppure $n = 0$ per la @prop:nq-mul-rules.
 
 L'immagine di un prodotto: $[(m, 0)] \cdot [(n, 0)] = [(mn + 0, m \cdot 0 + 0 \cdot n)] = [(mn, 0)]$.
 :::

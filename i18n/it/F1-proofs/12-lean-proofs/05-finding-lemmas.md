@@ -25,7 +25,7 @@ Mathlib dà a un lemma il nome dal suo enunciato. Il nome elenca i simboli princ
 | $/$ | `div` | $x^n$ | `pow` |
 | $\lvert x \rvert$ | `abs` | $\neq$ | `ne` |
 
-Quindi `Nat.le_of_dvd` dice: per i numeri naturali, $\leq$ segue da $\mid$. Il suo enunciato è `0 < n → m ∣ n → m ≤ n`, che è il punto 4 della @prop:divides-rules per $\mathbb{N}$. Il lemma `add_comm` dice $a + b = b + a`, `mul_pos` dice che un prodotto di numeri positivi è positivo, e `Nat.Prime.two_le` dice che un primo è almeno 2. La prima parte di un nome, come `Nat.` o `Int.`, è lo spazio dei nomi: il tipo a cui il lemma si riferisce. Un nome con un punto dopo un tipo, come `Nat.Prime.two_le`, può essere usato con la notazione col punto: se `hp : p.Prime`, allora `hp.two_le` è una dimostrazione di `2 ≤ p`.
+Quindi `Nat.le_of_dvd` dice: per i numeri naturali, $\leq$ segue da $\mid$. Il suo enunciato è `0 < n → m ∣ n → m ≤ n`, che è il punto 4 della @prop:divides-rules per $\mathbb{N}$. Il lemma `add_comm` dice $a + b = b + a$, `mul_pos` dice che un prodotto di numeri positivi è positivo, e `Nat.Prime.two_le` dice che un primo è almeno 2. La prima parte di un nome, come `Nat.` o `Int.`, è lo spazio dei nomi: il tipo a cui il lemma si riferisce. Un nome con un punto dopo un tipo, come `Nat.Prime.two_le`, può essere usato con la notazione col punto: se `hp : p.Prime`, allora `hp.two_le` è una dimostrazione di `2 ≤ p`.
 
 I nomi cambiano. Mathlib rinomina i lemmi quando trova un nome migliore, e mantiene il vecchio nome per alcuni mesi come alias deprecato, con un avviso. Se un nome in questo libro produce un avviso di questo tipo, l'avviso dà il nuovo nome.
 

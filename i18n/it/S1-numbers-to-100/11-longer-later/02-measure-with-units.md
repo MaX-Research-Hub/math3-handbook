@@ -9,7 +9,7 @@ reviewed_by: ""
 **Misurare** una lunghezza vuol dire scoprire quante unità ci stanno. Un'**unità** è una cosa piccola che usiamo tante volte, come una graffetta. Guarda la @fig:measure-clips (a). Lan mette le graffette lungo la matita, una dopo l'altra. La prima graffetta comincia dove comincia la matita e ogni graffetta tocca la graffetta successiva. Ne conta 6, quindi la sua matita è lunga 6 graffette.
 
 ::: figure fig:measure-clips {fig=s1-measure-clips width=0.51}
-(a) Graffette grandi una dopo l'altra, senza spazi. (b) Graffette grandi con spazi.
+(a) Graffette una dopo l'altra, senza spazi. (b) Graffette con spazi.
 :::
 
 ::: pitfall pit:no-gaps (Niente spazi e niente sovrapposizioni)

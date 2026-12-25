@@ -1,4 +1,4 @@
 # The labels and the alt text of figs/A1/a1-orthonormal-coordinates.py in Italian.
 decimals: comma
 alt:
-  a1-orthonormal-coordinates: 'Due versori q1 e q2 ad angolo retto, ruotate rispetto agli assi, e una freccia v verso il punto (2, 1). Tratteggiate dalla punta di v incontrano la retta di q1 in 2 q1 e la retta di q2 in meno q2, quindi v è la diagonale di un rettangolo di lati 2 q1 e meno q2.'
+  a1-orthonormal-coordinates: 'Due versori q1 e q2 ad angolo retto, ruotati rispetto agli assi, e una freccia v verso il punto (2, 1). Linee tratteggiate dalla punta di v incontrano la retta di q1 in 2 q1 e la retta di q2 in meno q2, quindi v è la diagonale di un rettangolo di lati 2 q1 e meno q2.'

@@ -35,7 +35,7 @@ Qui $z$ è libera, la soluzione speciale è $(1, 1, 1)$ e $E_4$ è la retta per 
 :::
 
 ::: figure fig:eigenspace-plane {fig=a1-eigenspace-plane width=0.65}
-I due autospazi di $B$. Il piano in ombra $x + y + z = 0$ è $E_1$, dove $B$ lascia fisso ogni vettore. La retta per $(1, 1, 1)$ è $E_4$, dove $B$ dilata del fattore 4. Le frecce mostrano un vettore $\mathbf{u}$ del piano, che resta, e il vettore $\mathbf{w} = (1, 1, 1)/2$ con la sua immagine $B\mathbf{w} = 4\mathbf{w}$.
+I due autospazi di $B$. Il piano colorato $x + y + z = 0$ è $E_1$, dove $B$ lascia fisso ogni vettore. La retta per $(1, 1, 1)$ è $E_4$, dove $B$ dilata del fattore 4. Le frecce mostrano un vettore $\mathbf{u}$ del piano, che resta, e il vettore $\mathbf{w} = (1, 1, 1)/2$ con la sua immagine $B\mathbf{w} = 4\mathbf{w}$.
 :::
 
 ::: example ex:eig-eigenspaces-shear (Un autospazio piccolo)

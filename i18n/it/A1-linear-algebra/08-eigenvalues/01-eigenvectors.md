@@ -47,7 +47,7 @@ Per una matrice che fa qualcosa di visibile, troviamo gli autovettori senza alcu
 :::
 
 ::: figure fig:eigen-gallery {fig=a1-eigen-gallery width=1}
-Gli autovettori di quattro applicazioni, in evidenza, con alcuni altri vettori $\mathbf{x}$ e le loro immagini in grigio. (a) Una proiezione sulla retta $L$: gli autovalori 1 lungo $L$ e 0 in direzione perpendicolare. (b) La riflessione rispetto a $L$: gli autovalori 1 e $-1$. (c) uno scorrimento: una sola retta di autovettori, relativa all'autovalore 1. (d) Una rotazione di $90^\circ$: nessun autovettore reale.
+Gli autovettori di quattro applicazioni, in evidenza, con alcuni altri vettori $\mathbf{x}$ e le loro immagini in grigio. (a) Una proiezione sulla retta $L$: gli autovalori 1 lungo $L$ e 0 in direzione perpendicolare. (b) La riflessione rispetto a $L$: gli autovalori 1 e $-1$. (c) Uno scorrimento: una sola retta di autovettori, relativa all'autovalore 1. (d) Una rotazione di $90^\circ$: nessun autovettore reale.
 :::
 
 La verifica di un autovettore proposto richiede un solo prodotto, e la verifica di un autovalore proposto richiede un solo sistema.

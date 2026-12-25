@@ -4,4 +4,4 @@ decimals: comma
 '(b)~its image under $A$': '(b)~l''immagine secondo $A$'
 '(c)~$\lVert A\mathbf{x}\rVert$ at $\mathbf{x} = (\cos t, \sin t)$': '(c)~$\lVert A\mathbf{x}\rVert$ in $\mathbf{x} = (\cos t, \sin t)$'
 alt:
-  a1-circle-ellipse: 'Tre pannelli. La circonferenza goniometrica con due vettori unitari perpendicolari v1 e v2. La sua immagine tramite A, un''ellisse inclinata i cui assi sono sigma1 u1 e sigma2 u2, di nuovo perpendicolari. La lunghezza di A x in funzione dell''angolo t, un''onda tra sqrt 5 e 3 sqrt 5 con il massimo in pi/4 e il minimo in 3 pi/4.'
+  a1-circle-ellipse: 'Tre pannelli. La circonferenza goniometrica con due versori perpendicolari v1 e v2. La sua immagine tramite A, un''ellisse inclinata i cui assi sono sigma1 u1 e sigma2 u2, di nuovo perpendicolari. La lunghezza di A x in funzione dell''angolo t, un''onda tra sqrt 5 e 3 sqrt 5 con il massimo in pi/4 e il minimo in 3 pi/4.'

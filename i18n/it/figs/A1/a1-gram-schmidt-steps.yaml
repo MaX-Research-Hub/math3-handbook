@@ -1,4 +1,4 @@
 # The labels and the alt text of figs/A1/a1-gram-schmidt-steps.py in Italian.
 decimals: comma
 alt:
-  a1-gram-schmidt-steps: 'Tre pannelli nello spazio. Nel primo, a1 viene ridotto al vettore unitario q1. Nel secondo, a2 proietta la sua ombra sulla retta di q1, e il resto v2 è perpendicolare a q1. Nel terzo, a3 proietta la sua ombra sul piano di q1 e q2, e il resto v3 è perpendicolare a quel piano.'
+  a1-gram-schmidt-steps: 'Tre pannelli nello spazio. Nel primo, a1 viene ridotto al versore q1. Nel secondo, a2 proietta la sua ombra sulla retta di q1, e il resto v2 è perpendicolare a q1. Nel terzo, a3 proietta la sua ombra sul piano di q1 e q2, e il resto v3 è perpendicolare a quel piano.'

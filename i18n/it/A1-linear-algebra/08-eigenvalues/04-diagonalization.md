@@ -9,7 +9,7 @@ reviewed_by: ""
 Torniamo ad $A = \begin{bmatrix} 4 & 1 \\ 2 & 3 \end{bmatrix}$ e ai suoi autovettori $\mathbf{v}_1 = (1, 1)$ e $\mathbf{v}_2 = (1, -2)$. Scriviamo un vettore $\mathbf{x}$ in questa base, $\mathbf{x} = c_1\mathbf{v}_1 + c_2\mathbf{v}_2$. Allora $A\mathbf{x} = 5c_1\mathbf{v}_1 + 2c_2\mathbf{v}_2$. Nelle coordinate $(c_1, c_2)$, la matrice non fa altro che moltiplicare la prima coordinata per 5 e la seconda per 2. Questa è l'azione della matrice diagonale $\begin{bmatrix} 5 & 0 \\ 0 & 2 \end{bmatrix}$. La @fig:eigenbasis-grid disegna la griglia di queste coordinate prima e dopo $A$.
 
 ::: figure fig:eigenbasis-grid {fig=a1-eigenbasis-grid}
-(a) La griglia delle coordinate degli autovettori di $A$, costruita su $\mathbf{v}_1 = (1, 1)$ e $\mathbf{v}_2 = (1, -2)$, disegnata a metà dimensione. (b) La sua immagine tramite $A$. Ogni cella si dilata del fattore 5 lungo $\mathbf{v}_1$ e del fattore 2 lungo $\mathbf{v}_2$, e le linee della griglia conservano le loro direzioni. In queste coordinate $A$ agisce come una matrice diagonale.
+(a) La griglia delle coordinate degli autovettori di $A$, costruita su $\mathbf{v}_1 = (1, 1)$ e $\mathbf{v}_2 = (1, -2)$, disegnata a metà dimensione. (b) La sua immagine tramite $A$. Ogni quadretto si dilata del fattore 5 lungo $\mathbf{v}_1$ e del fattore 2 lungo $\mathbf{v}_2$, e le linee della griglia conservano le loro direzioni. In queste coordinate $A$ agisce come una matrice diagonale.
 :::
 
 ## La scomposizione

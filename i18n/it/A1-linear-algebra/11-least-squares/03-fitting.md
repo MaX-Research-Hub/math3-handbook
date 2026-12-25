@@ -38,7 +38,7 @@ I residui sono $0.1$, $0.2$, $-0.7$ e $0.4$. La loro somma è 0, e la somma dei 
 :::
 
 ::: figure fig:regression-line {fig=a1-regression-line width=0.7}
-La retta di regressione $y = 0.9 + 0.9t$ dei quattro punti $(0, 1)$, $(1, 2)$, $(2, 2)$ e $(3, 4)$. I segmenti verticali sono i residui $0.1$, $0.2$, $-0.7$ e $0.4$. La retta passa per il punto medio $(\bar t, \bar y) = (1.5, 2.25)$.
+La retta di regressione $y = 0.9 + 0.9t$ dei quattro punti $(0, 1)$, $(1, 2)$, $(2, 2)$ e $(3, 4)$. I segmenti verticali sono i residui $0.1$, $0.2$, $-0.7$ e $0.4$. La retta passa per il punto delle medie $(\bar t, \bar y) = (1.5, 2.25)$.
 :::
 
 Il nome «minimi quadrati» si può disegnare. Disegna un quadrato su ogni residuo, con il residuo come lato. Il quadrato della lunghezza, $\lVert \mathbf{r} \rVert^2$, è l'area totale dei quadrati, e la retta di regressione rende quest'area minima. Qualsiasi altra retta ha un'area maggiore, come mostra la @fig:residuals-squares per la retta $y = 1 + 0.8t$, i cui residui sono $0$, $0.2$, $-0.6$ e $0.6$.

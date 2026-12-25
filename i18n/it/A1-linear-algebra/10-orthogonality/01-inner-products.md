@@ -49,7 +49,7 @@ $$ \langle f, g \rangle = \int_0^1 x \, dx = \tfrac12, \qquad \lVert f \rVert^2 
 Il pannello (a) della @fig:function-angle mostra l'area $\tfrac12$. Con $g(x) = x - \tfrac12$ al posto di $x$, l'area sopra l'asse compensa quella sotto, come mostra il pannello (b), e $\langle 1, x - \tfrac12 \rangle = \tfrac12 - \tfrac12 = 0$. Le due funzioni sono ortogonali.
 
 ::: figure fig:function-angle {fig=a1-function-angle width=0.95}
-Il prodotto interno di due funzioni su $[0, 1]$ è l'area con segno sotto il loro prodotto. (a) Per $f = 1$ e $g = x$ il prodotto è $x$, e l'area tratteggiata è $\tfrac12$. (b) Per $f = 1$ e $g = x - \tfrac12$ l'area grigia sotto l'asse compensa quella tratteggiata sopra, quindi il prodotto interno è 0 e le funzioni sono ortogonali.
+Il prodotto interno di due funzioni su $[0, 1]$ è l'area con segno sotto il loro prodotto. (a) Per $f = 1$ e $g = x$ il prodotto è $x$, e l'area colorata è $\tfrac12$. (b) Per $f = 1$ e $g = x - \tfrac12$ l'area grigia sotto l'asse compensa quella colorata sopra, quindi il prodotto interno è 0 e le funzioni sono ortogonali.
 :::
 
 ::: example ex:orth-not-inner (Prodotti che non sono prodotti interni)

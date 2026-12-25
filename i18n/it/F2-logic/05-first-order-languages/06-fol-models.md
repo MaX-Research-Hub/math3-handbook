@@ -62,7 +62,7 @@ Fissiamo una struttura $\mathfrak{A}$ e un'assegnazione $s$.
 1. Definiamo un'assegnazione di verità $v$ ponendo $v(p_i) = 1$ quando $\mathfrak{A} \models \varphi_i[s]$, e $v(p_i) = 0$ altrimenti. L'induzione su $\theta$, come nel @lem:plf-substitution-values, mostra che $\mathfrak{A}$ soddisfa la formula sostituita rispetto a $s$ esattamente quando $\overline{v}(\theta) = 1$. Poiché $\theta$ è una tautologia, $\overline{v}(\theta) = 1$.
 2. Se $\mathfrak{A} \models \varphi[s(x \mid a)]$ per ogni $a \in A$, allora per un certo $a$, poiché $A$ non è vuoto.
 3. Le clausole 4, 6 e 7 della @def:fol-satisfaction trasformano la prima formula in «non è il caso che per ogni $a$, $\varphi$ valga rispetto a $s(x \mid a)$» e la seconda in «esiste un $a$ per cui $\varphi$ non vale rispetto a $s(x \mid a)$». Queste sono la stessa cosa per la legge di negazione di F1 (@prop:negate-forall). La seconda formula è la stessa con la @prop:negate-exists.
-4. Questa è la @prop:exists-forall-implies-forall-exists di F1, applicata al predicato «$\mathfrak{A} \models \varphi[s(x \mid a)(y \mid b)]$» di $a$ e $b$.
+4. Questa è la @prop:exists-forall-implies-forall-exists, applicata al predicato «$\mathfrak{A} \models \varphi[s(x \mid a)(y \mid b)]$» di $a$ e $b$.
 5. Supponiamo che $\mathfrak{A}$ soddisfi $\forall x \, (\varphi \to \psi)$ e $\forall x \, \varphi$ rispetto a $s$. Per ogni $a$, sia $\varphi \to \psi$ sia $\varphi$ valgono rispetto a $s(x \mid a)$, quindi $\psi$ vale rispetto a $s(x \mid a)$.
 6. Se $\mathfrak{A} \models \varphi[s]$, allora $\mathfrak{A} \models \varphi[s(x \mid a)]$ per ogni $a$ per il @thm:fol-coincidence, perché $s$ e $s(x \mid a)$ concordano su $\operatorname{FV}(\varphi)$.
 7. $t^{\mathfrak{A}}[s] = t^{\mathfrak{A}}[s]$.

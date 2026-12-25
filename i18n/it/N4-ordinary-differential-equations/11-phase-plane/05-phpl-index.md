@@ -12,7 +12,7 @@ In questa sezione e nella successiva identifichiamo $\mathbb{R}^2$ con $\mathbb{
 
 ## Un angolo continuo
 
-L'angolo di un punto di $S^1$ è definito solo a meno di un multiplo di $2\pi$. Per le curve a tratti lisce la dimostrazione del @thm:winding-integer in N2 costruisce un angolo continuo come integrale di linea del campo degli angoli. Ce ne serve uno per le curve continue, e la dimostrazione è più breve.
+L'angolo di un punto di $S^1$ è definito solo a meno di un multiplo di $2\pi$. Per le curve a tratti lisce la dimostrazione del @thm:winding-integer costruisce un angolo continuo come integrale di linea del campo degli angoli. Ce ne serve uno per le curve continue, e la dimostrazione è più breve.
 
 ::: lemma lem:phpl-lift (Un angolo continuo)
 Sia $u \colon [0, 1] \to S^1$ continua e sia $\theta_0$ un numero con $u(0) = (\cos\theta_0, \sin\theta_0)$. Esiste una e una sola funzione continua $\theta \colon [0, 1] \to \mathbb{R}$ con $\theta(0) = \theta_0$ e $u(s) = (\cos\theta(s), \sin\theta(s))$ per ogni $s$.
@@ -38,7 +38,7 @@ Poiché $u(1) = u(0)$, l'indice è un intero. Per l'unicità nel @lem:phpl-lift,
 (a) Il campo $\mathbf{f}(x, y) = (x^2 - y^2, \, 2xy)$, cioè $z \mapsto z^2$, in $16$ punti della circonferenza goniometrica, numerati a partire da $(1, 0)$ in senso antiorario. (b) Le stesse frecce disegnate dall'origine, con gli stessi numeri. Le punte compiono due giri attorno all'origine mentre i punti ne compiono uno attorno alla circonferenza, quindi l'indice della circonferenza è $2$.
 :::
 
-Quando $\gamma$ è a tratti di classe $C^1$ e $\mathbf{f}$ è di classe $C^1$, l'integrale @eq:li-winding di N2 per la curva $\mathbf{f} \circ \gamma$ dà una formula. Scriviamo $F = f \circ \gamma$ e $G = g \circ \gamma$. Allora
+Quando $\gamma$ è a tratti di classe $C^1$ e $\mathbf{f}$ è di classe $C^1$, l'integrale @eq:li-winding per la curva $\mathbf{f} \circ \gamma$ dà una formula. Scriviamo $F = f \circ \gamma$ e $G = g \circ \gamma$. Allora
 $$ I_{\mathbf{f}}(\gamma) = \frac{1}{2\pi} \int_0^1 \frac{F G' - G F'}{F^2 + G^2} \, ds = \frac{1}{2\pi} \oint_\gamma \frac{f \, dg - g \, df}{f^2 + g^2} . $$ {#eq:phpl-index-integral}
 Nell'ultima forma $df$ e $dg$ sono i differenziali di $f$ e $g$ su $W$, e l'integrale è l'integrale di linea di N2 lungo $\gamma$.
 

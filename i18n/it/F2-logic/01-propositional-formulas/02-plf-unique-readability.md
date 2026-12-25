@@ -109,7 +109,7 @@ La dimostrazione del @thm:plf-unique-readability è anche un algoritmo. Legge un
 
 Quando la stringa è una formula, l'algoritmo restituisce il suo albero. Ogni lettura ricorsiva restituisce una formula che inizia nel punto indicato, e il @cor:plf-no-prefix dice che nessuna formula più corta o più lunga inizia lì, quindi nessuna scelta è mai sbagliata. Ogni simbolo viene letto una sola volta, quindi il tempo è lineare nella lunghezza della stringa. Un metodo che decide che cosa fare in base al simbolo successivo, con una chiamata ricorsiva per ogni parte della grammatica, si dice discesa ricorsiva.
 
-Il programma examples/F2/formula segue la @alg:plf-parse. Ecco il corpo del suo metodo `formula`, che legge una formula; `p.next()` fornisce il simbolo successivo.
+Il programma examples/F2/formula segue l'@alg:plf-parse. Ecco il corpo del suo metodo `formula`, che legge una formula; `p.next()` fornisce il simbolo successivo.
 
 ```go file=examples/F2/formula/formula.go region=parse
 t, ok := p.next()

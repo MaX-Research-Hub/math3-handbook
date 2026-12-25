@@ -61,7 +61,7 @@ Gli estremi $\omega_-$ e $\omega_+$ dipendono dal punto iniziale. Quando dobbiam
 Per $y' = y^2$ su $U = \mathbb{R}^2$ e $y(0) = c$, la separazione delle variabili dà $y = c/(1 - ct)$ per $c \ne 0$. Per $c > 0$ questa è una soluzione su $(-\infty, 1/c)$ e tende a $\infty$ per $t \to 1/c$, quindi non può essere prolungata oltre $1/c$. Il suo intervallo massimale è $(-\infty, 1/c)$. Per $c < 0$ l'intervallo massimale è $(1/c, \infty)$, e per $c = 0$ la soluzione $y = 0$ vive su $\mathbb{R}$. La formula $c/(1 - ct)$ per $c > 0$ definisce anche una funzione su $(1/c, \infty)$. Quella funzione è una soluzione massimale diversa, per il punto $(2/c, -c)$, per esempio.
 :::
 
-L'esempio mostra i due modi in cui la formula di una soluzione può trarre in inganno. Fornisce l'intervallo solo dopo che abbiamo trovato dove la soluzione si interrompe, e può unire due soluzioni massimali in un'unica espressione, come aveva avvertito l' @pit:foe-general-solution.
+L'esempio mostra i due modi in cui la formula di una soluzione può trarre in inganno. Fornisce l'intervallo solo dopo che abbiamo trovato dove la soluzione si interrompe, e può unire due soluzioni massimali in un'unica espressione, come aveva avvertito il @pit:foe-general-solution.
 
 ::: check chk:exu-maximal
 1. Trova la soluzione massimale di $y' = -y^2$, $y(0) = 1$, e il suo intervallo massimale.

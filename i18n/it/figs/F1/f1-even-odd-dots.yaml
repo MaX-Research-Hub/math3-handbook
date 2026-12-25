@@ -1,0 +1,8 @@
+'$6 = 3 + 3$, even': '$6 = 3 + 3$, pari'
+'$7 = 3 + 3 + 1$, odd': '$7 = 3 + 3 + 1$, dispari'
+'(a)~pairs, with one dot left or none': '(a)~coppie, con un punto spaiato o nessuno'
+'the two spare dots make a pair': 'i due punti spaiati fanno una coppia'
+'$7 + 5 = 12$, six pairs': '$7 + 5 = 12$, sei coppie'
+'(b)~odd plus odd is even': '(b)~dispari più dispari dà pari'
+alt:
+  f1-even-odd-dots: 'Due pannelli. (a) Sei punti disposti in due file di tre, con l''etichetta «6, pari»; sotto, sette punti: due file di tre e un punto isolato, con l''etichetta «7, dispari». (b) Sette punti, due file di tre e uno in più, accanto a cinque punti, due file di due e uno in più. I due punti in più sono uniti da un ovale, e l''etichetta dice 7 più 5 fa 12, sei coppie.'

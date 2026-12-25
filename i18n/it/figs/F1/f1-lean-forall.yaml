@@ -1,0 +1,8 @@
+'a proof of $P\,0$': 'una dimostrazione di $P\,0$'
+'a proof of $P\,1$': 'una dimostrazione di $P\,1$'
+'a proof of $P\,2$': 'una dimostrazione di $P\,2$'
+'a proof of $P\,3$': 'una dimostrazione di $P\,3$'
+'a proof of $7 \cdot 7 = 49$': 'una dimostrazione di $7 \cdot 7 = 49$'
+'a proof of $\exists n, \; n \cdot n = 49$: a pair': 'una dimostrazione di $\exists n, \; n \cdot n = 49$: una coppia'
+alt:
+  f1-lean-forall: 'A sinistra: i numeri 0, 1, 2, 3 e sotto i puntini. A destra: caselle con le scritte una dimostrazione di P 0, una dimostrazione di P 1, una dimostrazione di P 2, una dimostrazione di P 3, e i puntini. Le frecce collegano ogni numero alla sua casella e sopra le frecce compare l''etichetta h: per ogni n, P n. In basso: una casella divisa in due parti, il testimone 7 e una dimostrazione di 7 per 7 fa 49, con la scritta «una dimostrazione di: esiste n con n · n = 49».'

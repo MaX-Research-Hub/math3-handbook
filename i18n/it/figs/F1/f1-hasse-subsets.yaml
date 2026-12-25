@@ -1,0 +1,2 @@
+alt:
+  f1-hasse-subsets: 'Otto sottoinsiemi su quattro livelli: l''insieme vuoto in basso; sopra {1}, {2}, {3}; sopra questi {1, 2}, {1, 3}, {2, 3}; in alto {1, 2, 3}. Un segmento unisce due sottoinsiemi quando quello superiore ha un elemento in più. Il percorso dall''insieme vuoto a {1}, a {1, 2} e a {1, 2, 3} è colorato.'

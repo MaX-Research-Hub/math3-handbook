@@ -1,0 +1,5 @@
+'$\text{lamp}$': '$\text{lampada}$'
+'(a)~in series: $p \wedge q$': '(a)~in serie: $p \wedge q$'
+'(b)~in parallel: $p \vee q$': '(b)~in parallelo: $p \vee q$'
+alt:
+  f1-switches: 'Due circuiti con una batteria, due interruttori A e B e una lampadina. A sinistra: gli interruttori in serie, entrambi chiusi, la lampadina accesa. A destra: gli interruttori su due rami in parallelo, A aperto e B chiuso, la lampadina accesa. Sotto ciascun circuito una piccola tavola dei quattro stati degli interruttori e della lampadina.'

@@ -1,0 +1,4 @@
+'(a)~two arrows from 2': '(a)~due frecce da 2'
+'(b)~no arrow from 3': '(b)~nessuna freccia da 3'
+alt:
+  f1-not-a-function: 'Tre pannelli. (a) Un diagramma a frecce da {1, 2, 3} a {a, b, c}, dove 2 manda frecce sia a b sia a c. (b) Un diagramma a frecce dove 1 e 2 vanno a b e 3 non ha frecce. (c) La circonferenza goniometrica con una retta verticale tratteggiata in x = 1/2 che la interseca in due punti.'

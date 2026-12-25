@@ -1,0 +1,10 @@
+'what you mean': 'ciò che intendi'
+'the statement': 'l''enunciato'
+'the proof': 'la dimostrazione'
+'you write it': 'lo scrivi tu'
+'only you check this': 'questo lo controlli solo tu'
+'proves': 'dimostra'
+'a reader checks, with some trust': 'un lettore controlla, con un po'' di fiducia'
+'Lean checks, with no trust': 'Lean controlla, senza alcuna fiducia'
+alt:
+  f1-two-checks: 'Tre riquadri in fila, da sinistra a destra: «ciò che intendi», «l''enunciato» e «la dimostrazione». Una freccia tratteggiata con l''etichetta «lo scrivi tu» va da «ciò che intendi» a «l''enunciato», con la scritta «solo tu lo controlli» sotto. Una freccia piena con l''etichetta «dimostra» va da «la dimostrazione» a «l''enunciato». Sotto la dimostrazione ci sono due riquadri ombreggiati, «un lettore: ogni passo, con un po'' di fiducia» e «Lean: ogni passo, senza alcuna fiducia», ciascuno con una freccia verso la dimostrazione.'

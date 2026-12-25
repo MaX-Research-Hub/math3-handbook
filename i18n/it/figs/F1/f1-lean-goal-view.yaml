@@ -1,0 +1,4 @@
+'(a)~after intro': '(a)~dopo intro'
+'(b)~after rcases': '(b)~dopo rcases'
+alt:
+  f1-lean-goal-view: 'Due pannelli che sembrano una finestra dell''editor Lean. (a) Righe: m n : interi; hm : Even m; hn : Even n; poi il simbolo dell''obiettivo e l''obiettivo Even di m più n. (b) Righe: r s : interi; poi il simbolo dell''obiettivo e l''obiettivo Even di r più r più s più s.'

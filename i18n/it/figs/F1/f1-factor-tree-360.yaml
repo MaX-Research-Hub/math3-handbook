@@ -1,0 +1,4 @@
+'(a)~the least prime first': '(a)~prima il primo più piccolo'
+'(b)~start with $12 \cdot 30$': '(b)~si parte da $12 \cdot 30$'
+alt:
+  f1-factor-tree-360: 'Due alberi. A sinistra: 360 si spezza in 2 e 180, 180 in 2 e 90, 90 in 2 e 45, 45 in 3 e 15, 15 in 3 e 5. A destra: 360 si spezza in 12 e 30, 12 in 4 e 3, 4 in 2 e 2, 30 in 5 e 6, 6 in 2 e 3. Le foglie prime sono colorate; entrambi gli alberi hanno le foglie 2, 2, 2, 3, 3, 5.'

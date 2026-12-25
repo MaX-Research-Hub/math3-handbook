@@ -1,0 +1,2 @@
+alt:
+  f1-addition-recursion: 'Una tabella con le righe m da 0 a 4 e le colonne n da 0 a 4; la cella nella riga m e colonna n contiene m + n. La prima colonna è ombreggiata e contiene 0, 1, 2, 3, 4. Piccole frecce con le etichette s portano da ogni cella alla cella alla sua destra. Nella riga 3 le celle 3, 4 e 5 delle colonne 0, 1 e 2 sono in colore.'

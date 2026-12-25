@@ -1,0 +1,4 @@
+'(a)~$P(k)$ gives $P(k + 1)$': '(a)~$P(k)$ dà $P(k + 1)$'
+'(b)~$P(0), \dots, P(5)$ give $P(6)$': '(b)~$P(0), \dots, P(5)$ danno $P(6)$'
+alt:
+  f1-strong-induction-ladder: 'Due file di sette punti numerati da 0 a 6. Nella prima fila una freccia va da ogni punto al successivo. Nella seconda fila frecce curve vanno da ciascuno dei punti da 0 a 5 al punto 6, che è segnato.'

@@ -1,0 +1,10 @@
+'\shortstack{need: $a \mid b$ and $0 < b$ give $a \leq b$}': '\shortstack{serve: $a \mid b$ e $0 < b$ danno $a \leq b$}'
+'\shortstack{guess the name\\from the rules}': '\shortstack{indovina il nome\\dalle regole}'
+'fails': 'fallisce'
+'a name': 'un nome'
+'\shortstack{ask \texttt{exact?}\\or \texttt{apply?}}': '\shortstack{chiedi a \texttt{exact?}\\o \texttt{apply?}}'
+'\shortstack{search the docs,\\Loogle, LeanSearch}': '\shortstack{cerca in rete:\\Loogle, LeanSearch}'
+'\shortstack{test with \texttt{\#check}, then use it}': '\shortstack{prova con \texttt{\#check}, poi usalo}'
+'\texttt{Nat.le\_of\_dvd}?': '\texttt{Nat.le\_of\_dvd}?'
+alt:
+  f1-mathlib-search: 'Un diagramma di flusso. In alto una casella con l''enunciato: se a divide b e 0 < b, allora a è al più b. Una freccia porta a una riga di tre caselle, unite da frecce con le etichette «fallisce»: indovina il nome dalle regole; chiedi a exact? o apply?; cerca nella documentazione, Loogle, LeanSearch. Da ciascuna delle tre caselle una freccia con l''etichetta «un nome» scende a un''unica casella: verifica con #check, poi usalo. Accanto alla prima casella c''è il tentativo Nat.le_of_dvd.'

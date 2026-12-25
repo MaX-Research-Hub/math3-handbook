@@ -1,0 +1,2 @@
+alt:
+  f1-limit-preview: 'Assi con n in orizzontale da 0 a 20 e il valore in verticale da −0,15 a 1. Punti alle altezze 1/n. Una fascia ombreggiata tra meno epsilon e epsilon, con epsilon pari a 0,15. Una linea verticale tratteggiata per n uguale a 7; da lì in poi ogni punto cade nella fascia, e quei punti sono in colore.'

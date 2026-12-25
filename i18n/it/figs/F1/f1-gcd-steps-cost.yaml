@@ -1,0 +1,4 @@
+'(a)~steps for each pair': '(a)~passi per ogni coppia'
+'(b)~most steps with $a \leq n$': '(b)~il massimo dei passi con $a \leq n$'
+alt:
+  f1-gcd-steps-cost: 'Due pannelli. Il primo è un triangolo di quadratini, uno per ogni coppia b < a ≤ 40, colorati in base al numero di passi; i punti segnano le coppie di Fibonacci, come (34, 21), che sono le più scure. Il secondo è una scala a gradini per n fino a 100, che sale di un gradino in corrispondenza di 2, 3, 5, 8, 13, 21, 34, 55 e 89, fino a 9 divisioni.'

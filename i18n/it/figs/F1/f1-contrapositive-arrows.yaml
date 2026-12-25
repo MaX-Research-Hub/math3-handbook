@@ -1,0 +1,4 @@
+'(a)~$n^2$ even $\Rightarrow$ $n$ even': '(a)~$n^2$ pari $\Rightarrow$ $n$ pari'
+'(b)~$n$ odd $\Rightarrow$ $n^2$ odd': '(b)~$n$ dispari $\Rightarrow$ $n^2$ dispari'
+alt:
+  f1-contrapositive-arrows: 'Due file di numeri da 0 a 9, con il quadrato scritto sotto ciascuno. (a) I numeri il cui quadrato è pari sono racchiusi in una cornice, e le cornici corrispondono esattamente ai numeri pari; etichetta: n quadro pari implica n pari. (b) I numeri dispari sono racchiusi in una cornice, e i loro quadrati 1, 9, 25, 49, 81 sono dispari; etichetta: n dispari implica n quadro dispari.'

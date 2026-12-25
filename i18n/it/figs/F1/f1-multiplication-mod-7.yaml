@@ -1,0 +1,2 @@
+alt:
+  f1-multiplication-mod-7: 'Una tabella sei per sei con righe e colonne da 1 a 6. La cella nella riga a e nella colonna b contiene a per b modulo 7, con un''ombreggiatura determinata dal valore. Ogni riga e ogni colonna contiene una sola volta i numeri 1, 2, 3, 4, 5, 6. La riga del 3, cioè 3, 6, 2, 5, 1, 4, è racchiusa in una cornice.'

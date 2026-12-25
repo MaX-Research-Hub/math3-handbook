@@ -1,0 +1,9 @@
+'(a)~direct': '(a)~diretta'
+'(b)~contrapositive': '(b)~contronominale'
+'$\text{false}$': '$\text{falso}$'
+'(c)~contradiction': '(c)~per assurdo'
+'$\text{case 1}$': '$\text{caso 1}$'
+'$\text{case 2}$': '$\text{caso 2}$'
+'(d)~cases': '(d)~per casi'
+alt:
+  f1-proof-shapes: 'Quattro piccoli diagrammi, dall''alto in basso. (a) Diretta: una casella P, una freccia verso i puntini, una freccia verso una casella Q. (b) Per contronominale: una casella non Q, una freccia verso i puntini, una freccia verso una casella non P. (c) Per assurdo: una casella P e non Q, una freccia verso i puntini, una freccia verso una casella falso. (d) Per casi: una casella P con due frecce, verso il caso 1 e verso il caso 2, e una freccia da ciascun caso verso un''unica casella Q.'

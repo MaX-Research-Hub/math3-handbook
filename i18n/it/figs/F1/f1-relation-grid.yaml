@@ -1,0 +1,2 @@
+alt:
+  f1-relation-grid: 'Una tabella con sei righe e sei colonne, entrambe con le etichette da 1 a 6. L''elemento nella riga a e nella colonna b è 1 quando a divide b e 0 altrimenti. La prima riga è composta tutta da uni; la diagonale è ombreggiata e contiene solo uni.'

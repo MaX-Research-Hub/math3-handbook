@@ -1,0 +1,10 @@
+'$\mathsf{T}$': '$\mathsf{V}$'
+'$\mathsf{TTT}$': '$\mathsf{VVV}$'
+'$\mathsf{TTF}$': '$\mathsf{VVF}$'
+'$\mathsf{TFT}$': '$\mathsf{VFV}$'
+'$\mathsf{TFF}$': '$\mathsf{VFF}$'
+'$\mathsf{FTT}$': '$\mathsf{FVV}$'
+'$\mathsf{FTF}$': '$\mathsf{FVF}$'
+'$\mathsf{FFT}$': '$\mathsf{FFV}$'
+alt:
+  f1-truth-rows: 'Un albero binario con tre livelli con le etichette p, q e r. In ogni nodo un ramo porta la lettera V e l''altro F. Le otto foglie sono con le etichette VVV, VVF, VFV, VFF, FVV, FVF, FFV e FFF. Il percorso V, F, V è in colore.'

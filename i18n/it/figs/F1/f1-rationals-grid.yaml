@@ -1,0 +1,2 @@
+alt:
+  f1-rationals-grid: 'Una griglia sei per sei di frazioni a su b, con a da 1 a 6 in orizzontale, in alto, e b da 1 a 6 in verticale, lungo il lato. Un percorso a zigzag segue le diagonali da 1/1: a 1/2, 2/1, poi 3/1, 2/2, 1/3, e così via. Le frazioni non ridotte ai minimi termini, come 2/2, 4/2 e 2/4, sono grigie.'

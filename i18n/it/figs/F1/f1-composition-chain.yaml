@@ -1,0 +1,4 @@
+'(a)~first $f$, then $g$': '(a)~prima $f$, poi $g$'
+'(b)~the composite $g \circ f$': '(b)~la composta $g \circ f$'
+alt:
+  f1-composition-chain: 'Due pannelli. (a) Tre ovali A = {1, 2, 3}, B = {p, q, r, s} e C = {x, y} da sinistra a destra. Le frecce f vanno da 1 a p e da 2 e 3 a r; le frecce g vanno da p e s a y e da q e r a x. (b) Gli ovali A e C soltanto, con frecce colorate g ∘ f da 1 a y e da 2 e 3 a x.'

@@ -1,0 +1,2 @@
+alt:
+  f1-visible-points: 'Un quadrato di punti a coordinate intere da (1, 1) a (12, 12). I punti con coordinate coprime sono pieni; gli altri sono vuoti. Una semiretta dall''origine per (6, 4) incontra per primo il punto pieno (3, 2), che nasconde (6, 4), (9, 6) e (12, 8).'

@@ -1,0 +1,8 @@
+'given': 'dato'
+'so': 'dunque'
+'given false': 'dato falso'
+'so false': 'dunque falso'
+'(a)~modus ponens': '(a)~modus ponens'
+'(b)~modus tollens': '(b)~modus tollens'
+alt:
+  f1-argument-forms: 'Due pannelli, ciascuno con una casella p e una freccia verso una casella q. (a) La casella p ha la scritta «dato» e la casella q la scritta «dunque». (b) La casella q è barrata e ha la scritta «dato falso», e la casella p è barrata e ha la scritta «dunque falso».'

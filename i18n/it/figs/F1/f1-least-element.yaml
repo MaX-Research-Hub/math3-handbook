@@ -1,0 +1,4 @@
+'(a)~$S \subseteq \mathbb{N}$ has a least element': '(a)~$S \subseteq \mathbb{N}$ ha un elemento minimo'
+'(b)~$\{1/n\}$ has no least element': '(b)~$\{1/n\}$ non ha elemento minimo'
+alt:
+  f1-least-element: 'Due rette numeriche. Nella prima sono segnati i punti 3, 5, 6, 9, 10 e 14, e il 3 è disegnato più grande in quanto elemento minimo. Nella seconda i punti 1, 1/2, 1/3, 1/4 e così via si affollano verso 0, che è disegnato come un punto vuoto.'

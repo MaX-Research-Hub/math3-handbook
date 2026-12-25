@@ -1,0 +1,7 @@
+'Alice': 'Alice'
+'open channel': 'canale aperto'
+'Bob': 'Bob'
+'public key $(n, e) = (3233, 17)$': 'chiave pubblica $(n, e) = (3233, 17)$'
+'secret: $61, 53$ and $d = 2753$': 'segreti: $61, 53$ e $d = 2753$'
+alt:
+  f1-rsa-flow: 'Tre caselle in fila. A sinistra Alice con il messaggio m = 65. Al centro il canale aperto, che trasporta c = 2790. A destra Bob, che recupera 65. Una freccia da Alice al canale è con l''etichetta c = m^17 mod 3233, e una freccia dal canale a Bob è con l''etichetta m = c^2753 mod 3233. In alto la chiave pubblica di Bob (3233, 17) arriva ad Alice; sotto la casella di Bob i segreti 61, 53 e 2753.'

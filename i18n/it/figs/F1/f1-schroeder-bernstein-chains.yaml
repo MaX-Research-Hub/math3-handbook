@@ -1,0 +1,4 @@
+'(a)~$f$ down, $g$ up': '(a)~$f$ in giù, $g$ in su'
+'(b)~the bijection $h$': '(b)~la biiezione $h$'
+alt:
+  f1-schroeder-bernstein-chains: 'Due pannelli, ciascuno con una fila superiore di punti A numerati da 0 a 9 e una fila inferiore B numerata da 0 a 9. Nel primo pannello, le frecce vanno da ogni punto superiore n al punto inferiore n + 1, e da ogni punto inferiore n al punto superiore n + 1; la catena che parte dal punto superiore 0 è colorata. Nel secondo pannello le frecce vanno dal superiore 0 all''inferiore 1, dal superiore 1 all''inferiore 0, dal superiore 2 all''inferiore 3, dal superiore 3 all''inferiore 2, e così via.'

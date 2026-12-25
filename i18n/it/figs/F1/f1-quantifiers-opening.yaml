@@ -1,0 +1,5 @@
+'$\text{door } 1$': '$\text{porta } 1$'
+'$\text{door } 2$': '$\text{porta } 2$'
+'$\text{door } 3$': '$\text{porta } 3$'
+alt:
+  f1-quantifiers-opening: 'Due pannelli. (a) Tre carte a sinistra, con le etichette 1, 2 e 3, e tre porte a destra, con le etichette 1, 2 e 3. Ogni carta ha una freccia verso la porta con lo stesso numero. (b) Una carta a sinistra, con l''etichetta M, con tre frecce, una verso ciascuna delle tre porte.'

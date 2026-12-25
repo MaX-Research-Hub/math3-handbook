@@ -1,0 +1,4 @@
+'(a)~$n + 1 = 4$: the groups overlap': '(a)~$n + 1 = 4$: i gruppi si sovrappongono'
+'(b)~$n + 1 = 2$: no overlap': '(b)~$n + 1 = 2$: nessuna sovrapposizione'
+alt:
+  f1-horses-flaw: 'Due file di cavalli disegnate come punti. (a) Quattro punti da h1 a h4; una fascia ombreggiata contiene h1, h2, h3 e una seconda fascia sotto contiene h2, h3, h4; le fasce condividono h2 e h3. (b) Due punti h1 e h2; una fascia contiene h1 e l''altra contiene h2, e le fasce non condividono nulla.'

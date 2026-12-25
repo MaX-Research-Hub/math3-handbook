@@ -1,0 +1,6 @@
+'a Peano system': 'un sistema di Peano'
+'s(0) = s(3): s is not injective': 's(0) = s(3): s non è iniettiva'
+'0 = s(2): 0 is a successor': '0 = s(2): 0 è un successore'
+'an extra chain: induction fails': 'una catena in più: l''induzione non vale'
+alt:
+  f1-peano-chain: 'Quattro file di punti collegate da frecce. Riga a: 0, 1, 2, 3, 4, 5 e puntini, ogni freccia verso il numero successivo. Riga b: 0, 1, 2, 3 e una freccia che da 3 torna a 1. Riga c: 0, 1, 2 e una freccia che da 2 torna a 0. Riga d: la catena 0, 1, 2, 3, 4, 5 e puntini, e sotto una seconda catena 1/2, 3/2, 5/2, 7/2, 9/2 e puntini, non collegata alla prima.'

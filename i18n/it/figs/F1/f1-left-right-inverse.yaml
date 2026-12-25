@@ -1,0 +1,4 @@
+'(a)~$g \circ f = \mathrm{id}_A$: a left inverse': '(a)~$g \circ f = \mathrm{id}_A$: inversa sinistra'
+'(b)~$f \circ h = \mathrm{id}_B$: a right inverse': '(b)~$f \circ h = \mathrm{id}_B$: inversa destra'
+alt:
+  f1-left-right-inverse: 'Due pannelli. (a) A sinistra {1, 2}, a destra {a, b, c}; frecce nere da 1 ad a e da 2 a b; frecce colorate di ritorno da a a 1, da b a 2 e da c a 1. (b) A sinistra {1, 2, 3}, a destra {a, b}; frecce nere da 1 ad a, da 2 e da 3 a b; frecce colorate di ritorno da a a 1 e da b a 3.'

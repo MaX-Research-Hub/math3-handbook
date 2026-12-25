@@ -1,0 +1,5 @@
+'no point': 'nessun punto'
+'exactly one point': 'esattamente un punto'
+'two points': 'due punti'
+alt:
+  f1-unique-point: 'Tre rette numeriche da −4 a 4. (a) Nessun punto è segnato. (b) Il punto 3 è segnato. (c) I punti −2 e 2 sono segnati.'

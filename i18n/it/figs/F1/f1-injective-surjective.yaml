@@ -1,0 +1,6 @@
+'(a)~injective only': '(a)~solo iniettiva'
+'(b)~surjective only': '(b)~solo suriettiva'
+'(c)~bijective': '(c)~biiettiva'
+'(d)~neither': '(d)~né l''una né l''altra'
+alt:
+  f1-injective-surjective: 'Quattro diagrammi a frecce. (a) Da {1, 2, 3} a {a, b, c, d}: frecce diverse arrivano in punti diversi, e b non riceve nessuna freccia. (b) Da {1, 2, 3, 4} a {a, b, c}: 2 e 3 vanno entrambi in b, e ogni punto riceve una freccia. (c) Da {1, 2, 3} a {a, b, c}: ogni punto a destra riceve esattamente una freccia. (d) 1 e 2 vanno in a, e b non riceve nessuna freccia.'

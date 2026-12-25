@@ -1,0 +1,3 @@
+'$\text{primes for } n = 0, 1, \dots, 39$': '$\text{primi per } n = 0, 1, \dots, 39$'
+alt:
+  f1-euler-polynomial: 'Un grafico con n da 0 a 40 sull''asse orizzontale e il valore di n al quadrato più n più 41 da 0 a 1700 sull''asse verticale. Quaranta punti pieni seguono una parabola da 41 a 1601; sono tutti numeri primi. L''ultimo punto, per n uguale a 40 con valore 1681, è vuoto ed è con l''etichetta 41 · 41.'

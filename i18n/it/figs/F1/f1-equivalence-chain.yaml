@@ -1,0 +1,5 @@
+'$\equiv$\ implication as an or': '$\equiv$\ implicazione come «o»'
+'$\equiv$\ commutative law': '$\equiv$\ legge commutativa'
+'$\equiv$\ double negation': '$\equiv$\ doppia negazione'
+alt:
+  f1-equivalence-chain: 'Cinque caselle una sotto l''altra, collegate da frecce: p implica q; non p oppure q; q oppure non p; non non q oppure non p; non q implica non p. Le frecce sono con le etichette con le leggi: implicazione come «o», legge commutativa, doppia negazione, implicazione come «o». La prima e l''ultima casella sono in colore.'

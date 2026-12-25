@@ -1,0 +1,2 @@
+alt:
+  f1-sieve-100: 'Una griglia dieci per dieci dei numeri da 1 a 100. I 25 numeri primi 2, 3, 5, 7, 11, ..., 97 sono in colore. Ognuno degli altri numeri, dal 4 in poi, ha un tratto grigio: una diagonale ascendente per i multipli di 2, una diagonale discendente per gli altri multipli di 3, un tratto orizzontale per gli altri multipli di 5 e un tratto verticale per 49, 77 e 91, gli altri multipli di 7.'

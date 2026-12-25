@@ -1,0 +1,5 @@
+'new guest': 'nuovo ospite'
+'(a)~one new guest: $n$ moves to $n + 1$': '(a)~un nuovo ospite: $n$ va in $n + 1$'
+'(b)~a bus of new guests: $n$ moves to $2n$': '(b)~un pullman di ospiti: $n$ va in $2n$'
+alt:
+  f1-hilbert-hotel: 'Due file di nove stanze d''albergo numerate da 1 a 9. Nella fila superiore archi collegano ogni stanza alla successiva, e la stanza 1 resta vuota a sinistra. Nella fila inferiore gli archi collegano la stanza 1 con la 2, la 2 con la 4, la 3 con la 6 e la 4 con la 8, e le stanze dispari 1, 3, 5, 7, 9 sono ombreggiate perché libere.'

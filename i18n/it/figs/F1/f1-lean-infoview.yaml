@@ -1,0 +1,5 @@
+'(a)~at the start': '(a)~all''inizio'
+'(b)~after rcases': '(b)~dopo rcases'
+'(c)~after use k * l': '(c)~dopo use k * l'
+alt:
+  f1-lean-infoview: 'Tre pannelli che sembrano il pannello delle informazioni dell''editor Lean. (a) Righe: a b c : numeri naturali; h1 : a divide b; h2 : b divide c; poi il simbolo dell''obiettivo e l''obiettivo a divide c. (b) Righe: a b c k : numeri naturali; hk : b = a per k; l : numero naturale; hl : c = b per l; poi l''obiettivo a divide c. (c) Le stesse righe, e l''obiettivo c = a per (k per l).'

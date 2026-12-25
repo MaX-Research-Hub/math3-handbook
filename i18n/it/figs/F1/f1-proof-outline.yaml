@@ -1,0 +1,8 @@
+'$\forall n \; \exists p$: $p$ prime and $p > n$': '$\forall n \; \exists p$: $p$ primo e $p > n$'
+'let $n \in \mathbb{N}$, $m = n! + 1$': 'sia $n \in \mathbb{N}$, $m = n! + 1$'
+'$\exists p$: $p$ prime and $p > n$': '$\exists p$: $p$ primo e $p > n$'
+'$m$ has a prime divisor $p$': '$m$ ha un divisore primo $p$'
+'$p \mid n!$ and $p \mid m$': '$p \mid n!$ e $p \mid m$'
+'suppose $p \leq n$': 'supponiamo $p \leq n$'
+alt:
+  f1-proof-outline: 'Un albero di caselle, letto dall''alto. La casella radice dice: per ogni n esiste un primo p maggiore di n. Una freccia con l''etichetta «sia m = n! + 1» porta alla casella «esiste un primo p maggiore di n». Da questa tre frecce conducono a tre caselle: «m è almeno 2», «m ha un divisore primo p» e «p è maggiore di n». Le prime due sono ombreggiate. Da «p è maggiore di n» una freccia con l''etichetta «supponiamo p al più n» porta alla casella ombreggiata «p divide n! e p divide m», e da questa una freccia porta alla casella «p divide 1», che ha una croce.'

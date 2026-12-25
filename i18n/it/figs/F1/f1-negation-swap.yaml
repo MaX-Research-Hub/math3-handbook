@@ -1,0 +1,4 @@
+'swap $\forall$ to $\exists$': '$\forall$ diventa $\exists$'
+'swap $\exists$ to $\forall$': '$\exists$ diventa $\forall$'
+alt:
+  f1-negation-swap: 'Tre righe una sotto l''altra, dall''alto in basso. In alto: non, per ogni x, esiste y, P di x e y. In mezzo: esiste x, non, esiste y, P. In basso: esiste x, per ogni y, non P. Le frecce curve mostrano che il «non» salta un quantificatore a ogni passaggio, e il quantificatore che attraversa è in colore e cambia.'

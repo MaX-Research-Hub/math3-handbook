@@ -1,0 +1,6 @@
+'(a)~rain, umbrella': '(a)~pioggia, ombrello'
+'(b)~rain, no umbrella': '(b)~pioggia, niente ombrello'
+'(c)~dry, umbrella': '(c)~asciutto, ombrello'
+'(d)~dry, no umbrella': '(d)~asciutto, niente ombrello'
+alt:
+  f1-promise-cases: 'Quattro piccole scene. (a) Una nube di pioggia e un ombrello aperto. (b) Una nube di pioggia e nessun ombrello; questa scena ha una cornice colorata. (c) Un sole e un ombrello. (d) Un sole e nessun ombrello.'

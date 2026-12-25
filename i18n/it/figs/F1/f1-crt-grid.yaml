@@ -1,0 +1,2 @@
+alt:
+  f1-crt-grid: 'Una griglia di 3 righe, con le etichette 0, 1, 2 per il resto modulo 3, e 5 colonne, con le etichette da 0 a 4 per il resto modulo 5. Le celle contengono i numeri da 0 a 14, ciascuno una sola volta: la riga 0 contiene 0, 6, 12, 3, 9; la riga 1 contiene 10, 1, 7, 13, 4; la riga 2 contiene 5, 11, 2, 8, 14. La cella con 8, nella riga 2 e nella colonna 3, è colorata, e frecce grigie uniscono diagonalmente 0 a 1 e 1 a 2.'

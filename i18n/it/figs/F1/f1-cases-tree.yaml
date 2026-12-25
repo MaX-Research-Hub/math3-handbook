@@ -1,0 +1,5 @@
+'$n(n+1) \text{ is even}$': '$n(n+1) \text{ è pari}$'
+'$\text{even}$': '$\text{pari}$'
+'$\text{odd}$': '$\text{dispari}$'
+alt:
+  f1-cases-tree: 'Un albero. In cima una casella: n è un intero. Due frecce scendono verso due caselle: n è pari, n è uguale a 2k; e n è dispari, n è uguale a 2k più 1. Sotto ciascuna una casella con il calcolo: n (n + 1) = 2 k (2k + 1) e n (n + 1) = (2k + 1) 2 (k + 1). Entrambe le frecce convergono verso un''unica casella: n (n + 1) è pari.'

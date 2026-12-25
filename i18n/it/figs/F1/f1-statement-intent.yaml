@@ -1,0 +1,9 @@
+'$\text{the proof: } 2$': '$\text{la dimostrazione: } 2$'
+'(a)~says: some prime exists': '(a)~dice: esiste un primo'
+'(b)~says: a prime above each $n$': '(b)~dice: un primo oltre ogni $n$'
+'\texttt{theorem infinitely\_many\_primes :}': '\texttt{theorem infinitely\_many\_primes :}'
+'\texttt{$\exists$ p : $\mathbb{N}$, p.Prime}': '\texttt{$\exists$ p : $\mathbb{N}$, p.Prime}'
+'\texttt{theorem exists\_prime\_gt :}': '\texttt{theorem exists\_prime\_gt :}'
+'\texttt{$\forall$ n, $\exists$ p, n < p $\land$ p.Prime}': '\texttt{$\forall$ n, $\exists$ p, n < p $\land$ p.Prime}'
+alt:
+  f1-statement-intent: 'Due pannelli, ciascuno con una retta dei numeri da 0 a 20 e punti nei numeri primi 2, 3, 5, 7, 11, 13, 17, 19. (a) Sopra la retta: teorema infinitely_many_primes: esiste p con p primo. Il punto in 2 è colorato e porta la scritta «la dimostrazione: 2». (b) Sopra la retta: teorema exists_prime_gt: per ogni n esiste p con n < p e p primo. Archi collegano 3 a 5, 8 a 11 e 14 a 17.'

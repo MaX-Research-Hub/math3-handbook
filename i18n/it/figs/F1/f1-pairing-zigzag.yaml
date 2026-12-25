@@ -1,0 +1,2 @@
+alt:
+  f1-pairing-zigzag: 'Un triangolo di punti di coordinate intere m e n, ciascuno con un numero. I numeri seguono le diagonali: 0 nell''origine; 1 e 2 sulla diagonale successiva; 3, 4, 5 sulla seguente; e così via fino a 35 nel punto (0, 7). Il punto (3, 4), con il numero 32, è segnato.'

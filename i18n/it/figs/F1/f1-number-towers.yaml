@@ -1,0 +1,5 @@
+'subtraction': 'sottrazione'
+'division': 'divisione'
+'least upper bounds': 'estremi superiori'
+alt:
+  f1-number-towers: 'Quattro caselle una dentro l''altra. La casella interna è N con 0, 1, 2, 3 e i puntini. Attorno c''è Z, con −1 e −7 e la parola sottrazione. Attorno a questa c''è Q, con 1/2 e −2/3 e la parola divisione. La casella esterna è R, con la radice quadrata di 2 e pi greco, e le parole «estremi superiori».'

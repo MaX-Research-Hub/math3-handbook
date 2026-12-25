@@ -1,0 +1,10 @@
+'keyword': 'parola chiave'
+'name': 'nome'
+'hypotheses': 'ipotesi'
+'statement': 'enunciato'
+'proof': 'dimostrazione'
+'\texttt{theorem}': '\texttt{theorem}'
+'\texttt{swap\_parts}': '\texttt{swap\_parts}'
+'\texttt{(p q : Prop) (h : p $\wedge$ q)}': '\texttt{(p q : Prop) (h : p $\wedge$ q)}'
+alt:
+  f1-lean-anatomy: 'Il teorema Lean swap_parts (p q : Prop) (h : p e q) : q e p := coppia di h.2 e h.1, diviso in caselle. Sotto le caselle le parole parola chiave, nome, ipotesi, enunciato e dimostrazione.'

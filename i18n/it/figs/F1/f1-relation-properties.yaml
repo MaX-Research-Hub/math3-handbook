@@ -1,0 +1,6 @@
+'(a)~reflexive': '(a)~riflessiva'
+'(b)~symmetric': '(b)~simmetrica'
+'(c)~antisymmetric': '(c)~antisimmetrica'
+'(d)~transitive': '(d)~transitiva'
+alt:
+  f1-relation-properties: 'Quattro piccoli grafi sui punti 1, 2, 3. (a) Un cappio su ogni punto, in colore, e una freccia da 1 a 2. (b) Frecce in entrambi i sensi tra 1 e 2 e tra 2 e 3. (c) Frecce da 1 a 2, da 2 a 3, da 3 a 1 e un cappio su 2, senza alcuna coppia di frecce in entrambi i sensi. (d) Frecce da 1 a 2 e da 2 a 3, e la scorciatoia da 1 a 3 in colore.'

@@ -1,0 +1,2 @@
+alt:
+  f1-int-from-pairs: 'Una griglia di punti (a, b) con a e b che variano da 0 a 5, con a verso destra e b verso l''alto. Linee tratteggiate uniscono i punti con la stessa differenza a − b, e ogni linea porta scritta la sua differenza, da −2 a 2. La linea per i punti (2, 0), (3, 1), (4, 2) e (5, 3) è in colore e porta il numero 2.'

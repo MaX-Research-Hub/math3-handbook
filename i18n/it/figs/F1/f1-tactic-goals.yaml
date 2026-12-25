@@ -1,0 +1,5 @@
+'\texttt{intro h}': '\texttt{intro h}'
+'\texttt{apply Odd.mul}': '\texttt{apply Odd.mul}'
+'\texttt{rcases h with h1 \textbar{} h2}': '\texttt{rcases h with h1 \textbar{} h2}'
+alt:
+  f1-tactic-goals: 'Tre pannelli, ciascuno con una casella in alto, una freccia verso il basso con l''etichetta con una tattica e una o due caselle sotto, una per ciascun obiettivo. In ogni casella le ipotesi stanno sopra una linea e l''obiettivo sotto. (a) intro h: l''obiettivo P implica Q diventa l''ipotesi h : P con obiettivo Q. (b) apply Odd.mul: l''obiettivo Odd (m volte n) diventa due obiettivi, Odd m e Odd n. (c) rcases h con h1 | h2: l''ipotesi h : P oppure Q con obiettivo R diventa due caselle, h1 : P con obiettivo R e h2 : Q con obiettivo R.'

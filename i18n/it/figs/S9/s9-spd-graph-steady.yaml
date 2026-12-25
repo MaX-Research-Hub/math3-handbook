@@ -1,0 +1,7 @@
+time (h): tempo (h)
+distance (km): distanza (km)
+walk, 4 km/h: a piedi, 4 km/h
+bike, 12 km/h: in bici, 12 km/h
+scooter, 20 km/h: in scooter, 20 km/h
+alt:
+  s9-spd-graph-steady: 'Tre rette che passano per lo zero su una griglia con il tempo in ore sull''asse orizzontale e la distanza in km sull''asse verticale: 4 km/h tratteggiata a punti, 12 km/h continua e 20 km/h tratteggiata a segmenti. Sotto la retta continua è indicato un passo di 1 ora e 12 km.'

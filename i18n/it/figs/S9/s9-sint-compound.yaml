@@ -1,0 +1,10 @@
+year 0: anno 0
+year 1: anno 1
+year 2: anno 2
+year 3: anno 3
+'S: simple': 'S: semplice'
+'C: compound': 'C: composto'
+interest on: interesse su
+interest: interesse
+alt:
+  s9-sint-compound: Coppie di colonne per gli anni da 0 a 3. In ogni coppia la colonna a interesse semplice mostra il capitale e un blocco da 1000 per ogni anno; la colonna a interesse composto ha gli stessi blocchi più un piccolo blocco scuro che rappresenta l'interesse sull'interesse, 100 nell'anno 2 e 310 nell'anno 3.

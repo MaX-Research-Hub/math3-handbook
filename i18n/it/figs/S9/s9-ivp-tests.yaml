@@ -1,0 +1,5 @@
+(a)~proportional: (a)~proporzionali
+(b)~inversely proportional: (b)~inversamente proporzionali
+(c)~neither: (c)~né l'uno né l'altro
+alt:
+  s9-ivp-tests: Tre tabelle di x e y con una riga di verifica. Nella prima, y diviso per x dà 3 ogni volta. Nella seconda, x per y dà 36 ogni volta. Nella terza, nessuna delle due verifiche dà un numero unico.

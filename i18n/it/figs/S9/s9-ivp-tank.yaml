@@ -1,0 +1,4 @@
+time (min): tempo (min)
+water left (L): acqua rimasta (L)
+alt:
+  s9-ivp-tank: Punti dell'acqua rimasta in un serbatoio, da 60 L a 0 minuti a 0 L a 6 minuti, su una retta che scende.

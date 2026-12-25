@@ -1,0 +1,8 @@
+distance (km): distanza (km)
+fare: prezzo
+(a)~a start value: (a)~un valore iniziale
+side (cm): lato (cm)
+area (cm²): area (cm²)
+(b)~a curve: (b)~una curva
+alt:
+  s9-prp-not-origin: 'A sinistra: il prezzo del taxi in funzione della distanza, punti da (0, 5) a (5, 15) su una retta che incontra l''asse verticale in 5. A destra: l''area di un quadrato in funzione del suo lato, punti (0, 0), (1, 1), (2, 4), (3, 9), (4, 16) su una curva.'

@@ -1,0 +1,4 @@
+plan (cm): pianta (cm)
+room (cm): stanza (cm)
+alt:
+  s9-scl-lines: 'Una doppia retta dei numeri. In alto: la lunghezza sulla pianta in centimetri, 0, 1, 4 e 8. In basso: la lunghezza reale in centimetri, 0, 50, 200 e 400. Ogni coppia è in rapporto 1 a 50.'

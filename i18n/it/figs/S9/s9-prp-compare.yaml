@@ -1,0 +1,6 @@
+time (h): tempo (h)
+distance (km): distanza (km)
+car A: auto A
+car B: auto B
+alt:
+  s9-prp-compare: Distanza in km rispetto al tempo in ore, da 0 a 4 ore. L'auto A è una retta dall'origine che passa per (2, 160); l'auto B è una retta meno ripida che passa per (3, 180).

@@ -1,0 +1,6 @@
+time (minutes): tempo (minuti)
+distance from home (km): distanza da casa (km)
+stop: sosta
+12 km/h: 12 km/h
+alt:
+  s9-spd-graph-stop: 'Un grafico dello spazio in km rispetto al tempo in minuti: un segmento crescente fino a 6 km a 30 minuti, un tratto orizzontale fino a 45 minuti, e un segmento crescente fino a 10 km a 65 minuti.'

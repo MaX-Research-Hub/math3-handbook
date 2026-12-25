@@ -1,0 +1,5 @@
+distance (km): distanza (km)
+price: prezzo
+$\text{not}\times 2$: $\text{non}\times 2$
+alt:
+  s9-urt-taxi: 'Una tabella di una corsa in taxi: 3 km per 9 e 6 km per 15. Una freccia «per 2» passa sopra le distanze, e una freccia barrata «per 2» passa sotto i prezzi, perché 15 non è 2 volte 9.'

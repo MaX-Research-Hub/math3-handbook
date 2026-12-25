@@ -1,0 +1,4 @@
+distance (km): distanza (km)
+fuel (L): carburante (L)
+alt:
+  s9-urt-fuel: 'Una tabella dei rapporti tra chilometri e litri: 100 e 6, poi 50 e 3 dopo aver diviso per 2, poi 350 e 21 dopo aver moltiplicato per 7.'

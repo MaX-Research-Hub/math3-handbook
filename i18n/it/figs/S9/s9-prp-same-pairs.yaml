@@ -1,0 +1,6 @@
+hours: ore
+km: km
+(a)~a double number line: (a)~doppia retta dei numeri
+(b)~a graph: (b)~un grafico
+alt:
+  s9-prp-same-pairs: 'A sinistra: una doppia retta dei numeri con le ore 0, 1, 2 e 4 sopra i chilometri 0, 15, 30 e 60. A destra: i punti (1, 15), (2, 30) e (4, 60) su una retta che passa per l''origine.'

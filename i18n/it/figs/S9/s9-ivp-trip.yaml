@@ -1,0 +1,4 @@
+speed (km/h): velocità (km/h)
+time (h): tempo (h)
+alt:
+  s9-ivp-trip: Una tabella con velocità 20, 40, 60 e 120 km/h e tempi 6, 3, 2 e 1 h. Le frecce sopra le velocità indicano per 2, per 1,5, per 2; le frecce sotto i tempi indicano diviso 2, diviso 1,5, diviso 2.

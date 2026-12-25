@@ -1,0 +1,5 @@
+'(a)~two steps: $60 + 9 = 69$': '(a)~due passi: $60 + 9 = 69$'
+amount: quantità
+'(b)~one step: $1.15 \times 60 = 69$': '(b)~un passo: $1.15 \times 60 = 69$'
+alt:
+  s9-pch-increase: 'A sinistra: una barra del 100 per cento sopra 60 con il 15 per cento aggiunto, 115 per cento sopra 69. A destra: una doppia retta dei numeri con 0, 100 e 115 per cento sopra 0, 60 e 69.'

@@ -1,0 +1,4 @@
+time (h): tempo (h)
+distance (km): distanza (km)
+alt:
+  s9-spd-steady: Una doppia retta dei numeri con il tempo 0, 1, 2, 3 ore in alto e la distanza 0, 60, 120, 180 km in basso; la coppia 1 ora e 60 km è evidenziata.

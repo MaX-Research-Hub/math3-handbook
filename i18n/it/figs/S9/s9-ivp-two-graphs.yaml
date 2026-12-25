@@ -1,0 +1,4 @@
+'(a)~direct: $y = 2 \times x$': '(a)~diretta: $y = 2 \times x$'
+'(b)~inverse: $y = 12 \div x$': '(b)~inversa: $y = 12 \div x$'
+alt:
+  s9-ivp-two-graphs: 'A sinistra: punti su una retta che passa per 0 e crescente. A destra: punti su una curva decrescente che si avvicina a entrambi gli assi.'

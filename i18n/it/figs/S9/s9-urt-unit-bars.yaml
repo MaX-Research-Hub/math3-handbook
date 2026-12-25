@@ -1,0 +1,6 @@
+kg: kg
+price: prezzo
+(a)~$12 \div 3 = 4$ for 1 kg: (a)~$12 \div 3 = 4$ per 1 kg
+(b)~$5 \times 4 = 20$ for 5 kg: (b)~$5 \times 4 = 20$ per 5 kg
+alt:
+  s9-urt-unit-bars: 'A sinistra: barre di 3 caselle per 3 kg e 3 caselle per il prezzo 12, ogni casella del prezzo vale 4. A destra: 5 caselle da 1 kg e 5 caselle da 4, che fanno 20.'

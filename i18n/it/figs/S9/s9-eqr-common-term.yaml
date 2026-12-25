@@ -1,0 +1,6 @@
+squash: sciroppo
+water: acqua
+'(a)~jug A: $6 : 9$': '(a)~brocca A: $6 : 9$'
+'(b)~jug B: $6 : 10$': '(b)~brocca B: $6 : 10$'
+alt:
+  s9-eqr-common-term: Barre di 6 tazze di sciroppo e 9 tazze d'acqua per la brocca A, e 6 tazze di sciroppo e 10 tazze d'acqua per la brocca B.

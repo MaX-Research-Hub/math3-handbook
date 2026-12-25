@@ -1,0 +1,4 @@
+mass (kg): massa (kg)
+price: prezzo
+alt:
+  s9-prp-opening: Una griglia con la massa in chilogrammi sull'asse orizzontale e il prezzo sull'asse verticale. I punti (1, 4), (2, 8), (3, 12) e (5, 20) si trovano su una retta che passa per l'origine.

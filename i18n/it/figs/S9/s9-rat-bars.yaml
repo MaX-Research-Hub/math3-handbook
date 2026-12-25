@@ -1,0 +1,6 @@
+cups: tazze
+eggs: uova
+'(a)~one batch: each box is 1': '(a)~una dose: ogni casella è 1'
+'(b)~three batches: each box is 3': '(b)~tre dosi: ogni casella è 3'
+alt:
+  s9-rat-bars: Barre di 3 caselle per la farina e 2 caselle per le uova. A sinistra ogni casella vale 1; a destra ogni casella vale 3, quindi 9 tazze e 6 uova.

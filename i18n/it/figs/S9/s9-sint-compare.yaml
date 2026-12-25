@@ -1,0 +1,6 @@
+years: anni
+amount: quantità
+simple: semplice
+compound: composto
+alt:
+  s9-sint-compare: Un grafico del montante rispetto agli anni da 0 a 10. I punti dell'interesse semplice si trovano su una retta che va da 1000 a 2000. I punti dell'interesse composto partono dallo stesso punto e seguono una curva che sale sempre di più fino a circa 2600.

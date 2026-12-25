@@ -1,0 +1,5 @@
+car: auto
+bus: autobus
+minutes at the dots: minuti accanto ai punti
+alt:
+  s9-spd-not-steady: Due tracce con un punto ogni minuto. I punti dell'auto distano 1 km l'uno dall'altro. I punti dell'autobus hanno spazi irregolari, e due punti stanno nello stesso posto, dove l'autobus si ferma.

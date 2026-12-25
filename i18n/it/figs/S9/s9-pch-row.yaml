@@ -1,0 +1,5 @@
+start: inizio
+up 10\,\%: +10\,\%
+down 10\,\%: −10\,\%
+alt:
+  s9-pch-row: 'Tre barre: 200; poi 220 dopo un aumento del 10 per cento; poi 198 dopo una diminuzione del 10 per cento di 220, un po'' più corta della prima barra.'

@@ -1,0 +1,6 @@
+squash: sciroppo
+water: acqua
+'(a)~jug A: $2 : 3$': '(a)~brocca A: $2 : 3$'
+'(b)~jug B: $3 : 5$': '(b)~brocca B: $3 : 5$'
+alt:
+  s9-eqr-opening: Brocca A come barre di 2 tazze di sciroppo e 3 tazze d'acqua; brocca B come barre di 3 tazze di sciroppo e 5 tazze d'acqua.

@@ -1,0 +1,6 @@
+juice: succo
+water: acqua
+'(a)~juice to water: $1 : 4$': '(a)~succo e acqua: $1 : 4$'
+'(b)~juice to water: $4 : 1$': '(b)~succo e acqua: $4 : 1$'
+alt:
+  s9-rat-order: 'Due bevande come barre: 1 casella di succo e 4 caselle di acqua, e 4 caselle di succo e 1 casella di acqua.'

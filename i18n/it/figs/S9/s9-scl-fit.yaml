@@ -1,0 +1,12 @@
+24 cm: 24 cm
+16 cm: 16 cm
+space 20 cm by 15 cm: spazio 20 cm per 15 cm
+'(a)~$1 : 50$, does not fit': '(a)~$1 : 50$, non ci sta'
+12 cm: 12 cm
+8 cm: 8 cm
+'(b)~$1 : 100$, fits': '(b)~$1 : 100$, ci sta'
+6 cm: 6 cm
+'4 cm': '4 cm'
+'(c)~$1 : 200$, fits': '(c)~$1 : 200$, ci sta'
+alt:
+  s9-scl-fit: 'Tre copie di uno spazio di 20 cm per 15 cm. A sinistra: un giardino di 24 cm per 16 cm in scala 1 a 50 esce dallo spazio. Al centro: un giardino di 12 cm per 8 cm in scala 1 a 100 ci sta. A destra: un giardino di 6 cm per 4 cm in scala 1 a 200 ci sta ma è piccolo.'

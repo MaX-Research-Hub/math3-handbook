@@ -1,0 +1,6 @@
+first: primo
+second: secondo
+'(a)~$1.5 : 2$ is $3 : 4$': '(a)~$1.5 : 2$ è $3 : 4$'
+'(b)~$\tfrac{1}{2} : \tfrac{3}{4}$ is $2 : 3$': '(b)~$\tfrac{1}{2} : \tfrac{3}{4}$ è $2 : 3$'
+alt:
+  s9-eqr-decimals: 'Due tabelle dei rapporti: 1,5 e 2 moltiplicati per 2 danno 3 e 4; un mezzo e tre quarti moltiplicati per 4 danno 2 e 3.'

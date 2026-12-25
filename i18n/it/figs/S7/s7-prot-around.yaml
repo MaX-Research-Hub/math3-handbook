@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/S7/s7-prot-around.py in Italian.
+decimals: comma
+alt:
+  s7-prot-around: 'Quattro semirette che partono da un punto formano angoli di 100, 70 e 80 gradi e un angolo da trovare.'

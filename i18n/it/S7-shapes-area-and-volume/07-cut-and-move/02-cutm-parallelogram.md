@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Kim ha trasformato L'aiuola A in un rettangolo con un taglio e un spostamento. In questa sezione fai lo stesso con un qualsiasi parallelogramma. Poi trovi una regola che ti dà subito l'area.
+Kim ha trasformato l'aiuola A in un rettangolo con un taglio e uno spostamento. In questa sezione fai lo stesso con un qualsiasi parallelogramma. Poi trovi una regola che ti dà subito l'area.
 
 ## Taglia e sposta
 
@@ -30,7 +30,7 @@ Taglia lungo un'altezza che parte da un vertice in alto, come nella @fig:cutm-pa
 
 Per un rettangolo, l'altezza è il lato, quindi la regola è di nuovo lunghezza per larghezza. Un rettangolo è un parallelogramma che non è inclinato.
 
-::: example ex:cutm-bed-a (Di nuovo L'aiuola A)
+::: example ex:cutm-bed-a (Di nuovo l'aiuola A)
 L'aiuola A nella @fig:cutm-opening ha una base di 4 m. La sua altezza è 3 m, perché l'aiuola copre 3 righe di quadratini. La sua area è $4 \times 3 = 12\ \text{m}^2$, la stessa che Kim ha trovato con le forbici. Il lato obliquo dell'aiuola A è più lungo di 3 m, ma non ci serve.
 :::
 

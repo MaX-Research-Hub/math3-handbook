@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/S7/s7-prot-tear.py in Italian.
+decimals: comma
+'(a) a paper triangle': '(a) un triangolo di carta'
+alt:
+  s7-prot-tear: 'Un triangolo con angoli di 50, 60 e 70 gradi, e i tre angoli strappati e messi insieme lungo una retta.'

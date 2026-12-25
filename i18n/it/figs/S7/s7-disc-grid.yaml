@@ -1,0 +1,8 @@
+# The labels and the alt text of figs/S7/s7-disc-grid.py in Italian.
+decimals: comma
+'5 cm': '5 cm'
+'dark: whole squares': 'scuri: interi'
+'light: more than half': 'chiari: più di metà'
+'white: less than half': 'bianchi: meno di metà'
+alt:
+  s7-disc-grid: 'Un cerchio di raggio 5 cm disegnato su quadretti di 1 cm. I 60 quadratini tutti dentro il cerchio sono scuri. I 20 quadratini tagliati con più della metà dentro sono chiari. Gli 8 quadratini con meno della metà dentro sono bianchi.'

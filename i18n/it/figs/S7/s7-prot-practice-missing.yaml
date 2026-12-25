@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/S7/s7-prot-practice-missing.py in Italian.
+decimals: comma
+alt:
+  s7-prot-practice-missing: 'Quattro disegni, ognuno con un angolo da trovare: su una retta, intorno a un punto, in un triangolo e tra due rette che si incrociano.'

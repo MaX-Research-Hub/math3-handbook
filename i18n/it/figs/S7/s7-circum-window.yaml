@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/S7/s7-circum-window.py in Italian.
+decimals: comma
+'half a circle': 'un semicerchio'
+alt:
+  s7-circum-window: 'Una finestra: un rettangolo largo 1 m e alto 1,5 m con un semicerchio sopra. Il telaio le gira tutto intorno.'

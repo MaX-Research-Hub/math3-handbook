@@ -1,0 +1,9 @@
+# The labels and the alt text of figs/S7/s7-pla-compass.py in Italian.
+decimals: comma
+'Ben': 'Ben'
+'N': 'N'
+'E': 'E'
+'S': 'S'
+'W': 'O'
+alt:
+  s7-pla-compass: 'A sinistra: quattro frecce da un punto verso nord, est, sud e ovest. Ben è in piedi nel punto e guarda verso nord. Una freccia curva mostra un quarto di giro in senso orario da nord a est. A destra: un orologio in cui la lancetta dei minuti va dal 12 al 3.'

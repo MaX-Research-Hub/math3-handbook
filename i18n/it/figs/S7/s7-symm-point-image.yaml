@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/S7/s7-symm-point-image.py in Italian.
+decimals: comma
+alt:
+  s7-symm-point-image: 'Un triangolo ABC a sinistra di un asse di simmetria e la sua immagine speculare A''B''C'' a destra. Un segmento tratteggiato unisce A ad A''. Attraversa l''asse in M ad angolo retto, e le sue due metà sono segnate come uguali.'

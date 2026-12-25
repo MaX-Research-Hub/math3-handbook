@@ -1,0 +1,9 @@
+# The labels and the alt text of figs/S7/s7-cutm-tri-same.py in Italian.
+decimals: comma
+'4 cm': '4 cm'
+'6 cm²': '6 cm²'
+'(a)~an acute triangle': '(a)~acutangolo'
+'(b)~a right triangle': '(b)~rettangolo'
+'(c)~an obtuse triangle': '(c)~ottusangolo'
+alt:
+  s7-cutm-tri-same: 'Tre triangoli, ognuno con una base di 4 cm su una retta in basso e il terzo vertice su una retta parallela in alto, a 3 cm di distanza. Il primo è acutangolo, il secondo ha un angolo retto, il terzo è inclinato molto a destra. Ognuno ha area 6 centimetri quadrati.'

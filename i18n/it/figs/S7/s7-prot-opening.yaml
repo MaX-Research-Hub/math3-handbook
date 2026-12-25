@@ -1,0 +1,7 @@
+# The labels and the alt text of figs/S7/s7-prot-opening.py in Italian.
+decimals: comma
+'(a) angle A': '(a) angolo A'
+'(b) angle B': '(b) angolo B'
+'(c) B on A': '(c) B sopra A'
+alt:
+  s7-prot-opening: 'L''angolo A con i lati lunghi e poco aperto, l''angolo B con i lati corti e più aperto, e B messo sopra A: il lato di B sta fuori da A.'

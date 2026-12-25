@@ -81,7 +81,7 @@ Il contorno del giardino è $2 \times (15 + 8) = 46$ m. Il cancello occupa 2 m, 
 :::
 
 ::: hint exr:perim-row-squares
-Conta gli bordi lungo il lato superiore, poi lungo quello inferiore, poi i due estremi.
+Conta i bordi lungo il lato superiore, poi lungo quello inferiore, poi i due estremi.
 :::
 
 ::: solution exr:perim-row-squares

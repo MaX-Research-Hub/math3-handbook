@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/S7/s7-cutm-grid-surround.py in Italian.
+decimals: comma
+alt:
+  s7-cutm-grid-surround: 'Due figure su carta quadrettata, ognuna dentro un rettangolo tratteggiato. (a) Un triangolo obliquo dentro un quadrato di 4 per 4. I tre triangoli chiari agli angoli hanno per aree 2, 2 e 4,5. (b) Un quadrilatero obliquo dentro un rettangolo di 5 per 4. I quattro triangoli chiari agli angoli hanno per aree 2; 1,5; 2 e 1,5.'

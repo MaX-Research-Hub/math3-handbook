@@ -1,0 +1,10 @@
+# The labels and the alt text of figs/S7/s7-shp-sort-table.py in Italian.
+decimals: comma
+'acute': 'acutangolo'
+'right': 'rettangolo'
+'obtuse': 'ottusangolo'
+'equilateral': 'equilatero'
+'isosceles': 'isoscele'
+'scalene': 'scaleno'
+alt:
+  s7-shp-sort-table: 'Una tabella con tre righe, equilatero, isoscele e scaleno, e tre colonne, acutangolo, rettangolo e ottusangolo. Ogni casella contiene un triangolo di quel tipo, con trattini sui lati uguali, tranne due caselle della riga dell''equilatero, sotto rettangolo e ottusangolo, che contengono una croce.'

@@ -1,0 +1,10 @@
+# The labels and the alt text of figs/S7/s7-cubv-stone.py in Italian.
+decimals: comma
+'20 cm': '20 cm'
+'15 cm': '15 cm'
+'10 cm': '10 cm'
+'(a)~before': '(a)~prima'
+'12 cm': '12 cm'
+'(b)~with the stone': '(b)~con il sasso'
+alt:
+  s7-cubv-stone: '(a) Una scatola di vetro lunga 20 cm e larga 15 cm, con l''acqua profonda 10 cm. (b) La stessa scatola con un sasso sul fondo. Ora l''acqua è profonda 12 cm.'

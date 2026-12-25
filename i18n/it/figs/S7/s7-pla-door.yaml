@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/S7/s7-pla-door.py in Italian.
+decimals: comma
+'(a)~open a little': '(a)~aperta poco'
+'(b)~open more': '(b)~aperta di più'
+alt:
+  s7-pla-door: 'Una porta vista dall''alto, che gira intorno al cardine H. Nella prima figura la porta è aperta un po''. Nella seconda è aperta di più. Una freccia mostra ogni rotazione.'

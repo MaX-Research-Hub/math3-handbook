@@ -1,0 +1,9 @@
+# The labels and the alt text of figs/S7/s7-circum-fold-centre.py in Italian.
+decimals: comma
+'fold 1': 'piega 1'
+'(a)~one fold': '(a)~una piega'
+'fold 2': 'piega 2'
+'centre': 'centro'
+'(b)~two folds': '(b)~due pieghe'
+alt:
+  s7-circum-fold-centre: '(a) Un cerchio di carta piegato una volta a metà. (b) Lo stesso cerchio piegato per la seconda volta. Le due pieghe si incrociano al centro.'

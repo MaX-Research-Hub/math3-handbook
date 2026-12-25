@@ -1,0 +1,11 @@
+# The labels and the alt text of figs/S7/s7-shp-family-tree.py in Italian.
+decimals: comma
+'quadrilateral': 'quadrilatero'
+'trapezoid': 'trapezio'
+'kite': 'aquilone'
+'parallelogram': 'parallelogramma'
+'rectangle': 'rettangolo'
+'rhombus': 'rombo'
+'square': 'quadrato'
+alt:
+  s7-shp-family-tree: 'Un albero genealogico di sette figure con quattro lati, ognuna con i suoi segni e il suo nome. Le frecce vanno dal quadrilatero al trapezio e all''aquilone, dal trapezio al parallelogramma, dal parallelogramma al rettangolo e al rombo, dall''aquilone al rombo, e dal rettangolo e dal rombo al quadrato.'

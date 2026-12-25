@@ -1,0 +1,9 @@
+# The labels and the alt text of figs/S7/s7-symm-shapes-lines.py in Italian.
+decimals: comma
+'rectangle: 2': 'rettangolo: 2'
+'square: 4': 'quadrato: 4'
+'equilateral: 3': 'equilatero: 3'
+'isosceles: 1': 'isoscele: 1'
+'scalene: 0': 'scaleno: 0'
+alt:
+  s7-symm-shapes-lines: 'Cinque figure con i loro assi di simmetria disegnati: un rettangolo con 2 assi, un quadrato con 4, un triangolo equilatero con 3, un triangolo isoscele con 1 e un triangolo scaleno con nessuno.'

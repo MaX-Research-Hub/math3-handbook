@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/S7/s7-symm-game.py in Italian.
+decimals: comma
+'Player 1': 'Giocatore 1'
+'Player 2': 'Giocatore 2'
+alt:
+  s7-symm-game: 'Una griglia di 8 per 6 con un asse di simmetria verticale al centro. Cinque quadrati numerati a sinistra e cinque a destra. Il quadrato 4 a destra ha una croce, perché è a una casella di distanza dal posto giusto, che è disegnato tratteggiato.'

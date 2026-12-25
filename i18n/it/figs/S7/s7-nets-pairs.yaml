@@ -1,0 +1,7 @@
+# The labels and the alt text of figs/S7/s7-nets-pairs.py in Italian.
+decimals: comma
+'(a)~top and bottom': '(a)~sopra e sotto'
+'(b)~front and back': '(b)~davanti e dietro'
+'(c)~left and right': '(c)~sinistra e destra'
+alt:
+  s7-nets-pairs: 'La stessa scatola tre volte. Nella prima sono colorate le facce sopra e sotto, nella seconda le facce davanti e dietro, nella terza le facce a sinistra e a destra.'

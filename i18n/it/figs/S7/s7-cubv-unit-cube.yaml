@@ -1,0 +1,7 @@
+# The labels and the alt text of figs/S7/s7-cubv-unit-cube.py in Italian.
+decimals: comma
+'1 cm': '1 cm'
+'(a)~1 cm$^2$': '(a)~1 cm$^2$'
+'(b)~1 cm$^3$': '(b)~1 cm$^3$'
+alt:
+  s7-cubv-unit-cube: '(a) Un quadrato con lati di 1 cm. La sua area è 1 centimetro quadrato. (b) Un cubo con spigoli di 1 cm. Il suo volume è 1 centimetro cubo.'

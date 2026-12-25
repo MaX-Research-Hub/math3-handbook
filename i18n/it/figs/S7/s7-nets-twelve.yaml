@@ -1,0 +1,8 @@
+# The labels and the alt text of figs/S7/s7-nets-twelve.py in Italian.
+decimals: comma
+'(a)~12 by 1 by 1': '(a)~12 per 1 per 1'
+'(b)~6 by 2 by 1': '(b)~6 per 2 per 1'
+'(c)~4 by 3 by 1': '(c)~4 per 3 per 1'
+'(d)~3 by 2 by 2': '(d)~3 per 2 per 2'
+alt:
+  s7-nets-twelve: 'Quattro scatole formate da 12 cubetti: una fila di 12; due file di 6; tre file di 4; e un blocco lungo 3, largo 2 e alto 2.'

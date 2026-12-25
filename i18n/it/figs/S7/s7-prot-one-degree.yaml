@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/S7/s7-prot-one-degree.py in Italian.
+decimals: comma
+'10 cm': '10 cm'
+'less than 2 mm': 'meno di 2 mm'
+alt:
+  s7-prot-one-degree: 'Due lati lunghi 10 cm con un angolo di un grado tra loro; un ingrandimento della fine mostra uno spazio di meno di 2 mm.'

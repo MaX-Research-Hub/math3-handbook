@@ -1,0 +1,8 @@
+# The labels and the alt text of figs/S7/s7-disc-practice.py in Italian.
+decimals: comma
+'7 cm': '7 cm'
+'12 cm': '12 cm'
+'20 cm': '20 cm'
+'4 cm': '4 cm'
+alt:
+  s7-disc-practice: 'Quattro figure. (a) Un cerchio di raggio 7 cm. (b) Un cerchio di diametro 12 cm. (c) Un semicerchio di diametro 20 cm. (d) Un quarto di cerchio di raggio 4 cm.'

@@ -1,0 +1,7 @@
+# The labels and the alt text of figs/S7/s7-shp-by-sides.py in Italian.
+decimals: comma
+'(a)~equilateral': '(a)~equilatero'
+'(b)~isosceles': '(b)~isoscele'
+'(c)~scalene': '(c)~scaleno'
+alt:
+  s7-shp-by-sides: 'Tre triangoli. Un triangolo equilatero con un trattino su ognuno dei tre lati. Un triangolo isoscele con un trattino su ognuno dei due lati obliqui. Un triangolo scaleno con uno, due e tre trattini sui lati.'

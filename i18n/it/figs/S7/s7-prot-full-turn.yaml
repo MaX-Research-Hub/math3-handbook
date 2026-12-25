@@ -1,0 +1,10 @@
+# The labels and the alt text of figs/S7/s7-prot-full-turn.py in Italian.
+decimals: comma
+'(a) 360 parts': '(a) 360 parti'
+'quarter turn': 'un quarto di giro'
+'half turn': 'mezzo giro'
+'three quarters': 'tre quarti'
+'full turn': 'giro completo'
+'(b) turns in degrees': '(b) i giri in gradi'
+alt:
+  s7-prot-full-turn: 'Un cerchio con un tratto ogni 10 gradi e i numeri 0, 90, 180 e 270, e quattro cerchietti piccoli colorati per 90, 180, 270 e 360 gradi.'

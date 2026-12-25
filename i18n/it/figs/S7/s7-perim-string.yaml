@@ -1,0 +1,8 @@
+# The labels and the alt text of figs/S7/s7-perim-string.py in Italian.
+decimals: comma
+'start and end': 'inizio e fine'
+'(a)~the string goes all around': '(a)~lo spago fa tutto il giro'
+'cm': 'cm'
+'(b)~the same string, pulled straight: 17 cm': '(b)~lo stesso spago, teso: 17 cm'
+alt:
+  s7-perim-string: 'Uno spago lungo il bordo di una foglia, e lo stesso spago teso diritto sopra un righello, dove arriva alla tacca dei 17 centimetri.'

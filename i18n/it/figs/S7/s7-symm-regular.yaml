@@ -1,0 +1,8 @@
+# The labels and the alt text of figs/S7/s7-symm-regular.py in Italian.
+decimals: comma
+'(a) pentagon: 5 lines': '(a) pentagono: 5 assi'
+'(b) hexagon: 6 lines': '(b) esagono: 6 assi'
+'(c) circle: every line': '(c) cerchio: ogni retta'
+'through the centre': 'per il centro'
+alt:
+  s7-symm-regular: 'Un pentagono regolare con 5 assi di simmetria, un esagono regolare con 6 assi di simmetria e un cerchio con 8 rette disegnate per il centro, con la scritta ogni retta per il centro.'

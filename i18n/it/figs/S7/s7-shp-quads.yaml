@@ -1,0 +1,8 @@
+# The labels and the alt text of figs/S7/s7-shp-quads.py in Italian.
+decimals: comma
+'(a)~trapezoid': '(a)~trapezio'
+'(b)~parallelogram': '(b)~parallelogramma'
+'(c)~rhombus': '(c)~rombo'
+'(d)~kite': '(d)~aquilone'
+alt:
+  s7-shp-quads: 'Quattro figure con i loro segni. Un trapezio con frecce sui lati in alto e in basso. Un parallelogramma con frecce su entrambe le coppie di lati opposti e un trattino su ogni lato. Un rombo con frecce su entrambe le coppie di lati opposti e un trattino su ogni lato. Un aquilone con un trattino sui due lati lunghi e due trattini sui due lati corti.'

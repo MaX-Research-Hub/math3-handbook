@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/S7/s7-nets-eleven.py in Italian.
+decimals: comma
+alt:
+  s7-nets-eleven: 'Gli 11 sviluppi di un cubo, disposti in due righe. La prima riga contiene sei sviluppi, ognuno formato da una fila di quattro quadrati con un quadrato sopra e uno sotto la fila. La seconda riga contiene cinque sviluppi.'

@@ -1,0 +1,9 @@
+# The labels and the alt text of figs/S7/s7-cubv-base-height.py in Italian.
+decimals: comma
+'5 cm': '5 cm'
+'4 cm': '4 cm'
+'(a)~the base: 20 cm$^2$': '(a)~il fondo: 20 cm$^2$'
+'3 cm': '3 cm'
+'(b)~3 layers: 60 cm$^3$': '(b)~3 strati: 60 cm$^3$'
+alt:
+  s7-cubv-base-height: '(a) Il fondo di una scatola, un rettangolo di 5 cm per 4 cm, diviso in 20 quadratini. (b) La scatola lunga 5 cm, larga 4 cm e alta 3 cm, con i quadratini sulle sue facce.'

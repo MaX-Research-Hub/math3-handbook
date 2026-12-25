@@ -1,0 +1,8 @@
+# The labels and the alt text of figs/S7/s7-circum-double.py in Italian.
+decimals: comma
+'2 cm': '2 cm'
+'6.28 cm': '6.28 cm'
+'4 cm': '4 cm'
+'12.56 cm': '12.56 cm'
+alt:
+  s7-circum-double: 'Un cerchio di 2 cm di diametro con la sua circonferenza stesa diritta, 6,28 cm, e un cerchio di 4 cm di diametro con la sua circonferenza stesa diritta, 12,56 cm.'

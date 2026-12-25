@@ -1,0 +1,7 @@
+# The labels and the alt text of figs/S7/s7-cutm-composite.py in Italian.
+decimals: comma
+'door': 'porta'
+'(a)~a wall': '(a)~una parete'
+'(b)~a field': '(b)~un campo'
+alt:
+  s7-cutm-composite: '(a) La parete di un capanno: un rettangolo largo 6 m e alto 3 m con un triangolo sopra alto 2 m. Una porta bianca larga 1 m e alta 2 m è in mezzo. (b) Un campo ABCD con quattro lati diritti. Un sentiero AC, lungo 10 m, lo divide in due triangoli. Le altezze tratteggiate di 4 m da B e di 3 m da D incontrano il sentiero ad angolo retto.'

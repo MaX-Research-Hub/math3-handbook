@@ -1,0 +1,10 @@
+# The labels and the alt text of figs/S7/s7-disc-composite.py in Italian.
+decimals: comma
+'(a)~a sports field': '(a)~un campo sportivo'
+'60 cm': '60 cm'
+'80 cm': '80 cm'
+'(b)~a window': '(b)~una finestra'
+'8 cm': '8 cm'
+'(c)~a square with a corner cut': '(c)~un quadrato tagliato'
+alt:
+  s7-disc-composite: '(a) Un campo sportivo: un rettangolo lungo 100 m e largo 60 m con un semicerchio a ogni estremità. (b) Una finestra: un rettangolo largo 60 cm e alto 80 cm con un semicerchio in cima. (c) Un quadrato di 8 cm da cui è tagliato via un quarto di cerchio.'

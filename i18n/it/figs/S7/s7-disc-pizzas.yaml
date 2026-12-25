@@ -1,0 +1,8 @@
+# The labels and the alt text of figs/S7/s7-disc-pizzas.py in Italian.
+decimals: comma
+'30 cm': '30 cm'
+'(a)~one pizza, 30 cm across': '(a)~una pizza larga 30 cm'
+'20 cm': '20 cm'
+'(b)~two pizzas, 20 cm across': '(b)~due pizze larghe 20 cm'
+alt:
+  s7-disc-pizzas: '(a) Una pizza rotonda con diametro 30 cm, tagliata in 8 fette. (b) Due pizze rotonde con diametro 20 cm ciascuna, disegnate nella stessa scala.'

@@ -1,0 +1,7 @@
+# The labels and the alt text of figs/S7/s7-prot-draw-steps.py in Italian.
+decimals: comma
+'(1) one arm': '(1) un lato'
+'(2) a dot at 65': '(2) un punto sul 65'
+'(3) join V to the dot': '(3) unisci V al punto'
+alt:
+  s7-prot-draw-steps: 'Tre passi per disegnare un angolo di 65 gradi: disegna un lato, appoggia il goniometro e segna 65, poi unisci il vertice al segno.'

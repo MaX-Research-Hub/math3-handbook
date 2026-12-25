@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/S7/s7-symm-complete.py in Italian.
+decimals: comma
+'(a) half a rocket': '(a) mezzo razzo'
+'(b) the copy makes it whole': '(b) la copia lo completa'
+alt:
+  s7-symm-complete: 'Due griglie di 8 per 6 quadratini con un asse di simmetria al centro. Nella prima, metà di un razzo è colorata a sinistra. Nella seconda, i quadratini sono copiati dall''altra parte dell''asse e il razzo è intero.'

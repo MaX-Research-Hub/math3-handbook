@@ -1,0 +1,8 @@
+# The labels and the alt text of figs/S7/s7-arect-missing.py in Italian.
+decimals: comma
+'$\text{area } 24\ \text{m}^2$': '$\text{area } 24\ \text{m}^2$'
+'(a)~a rectangle': '(a)~un rettangolo'
+'$\text{area } 49\ \text{cm}^2$': '$\text{area } 49\ \text{cm}^2$'
+'(b)~a square': '(b)~un quadrato'
+alt:
+  s7-arect-missing: '(a) Un rettangolo lungo 6 m con scritto dentro 24 metri quadrati e un punto interrogativo per la larghezza. (b) Un quadrato con scritto dentro 49 centimetri quadrati e un punto interrogativo per il lato.'

@@ -1,0 +1,8 @@
+# The labels and the alt text of figs/S7/s7-disc-pitfall.py in Italian.
+decimals: comma
+'3 cm': '3 cm'
+'(a)~$r \times r = 9$ squares': '(a)~$r \times r = 9$ quadratini'
+'6 cm': '6 cm'
+'(b)~$r \times 2 = 6$ cm, a length': '(b)~$r \times 2 = 6$ cm, una lunghezza'
+alt:
+  s7-disc-pitfall: '(a) Un cerchio di raggio 3 cm. Sul raggio, dal centro al bordo, è costruito un quadrato di 3 cm per 3 cm, diviso in 9 quadratini. (b) Lo stesso cerchio con un diametro di 6 cm disegnato sopra.'

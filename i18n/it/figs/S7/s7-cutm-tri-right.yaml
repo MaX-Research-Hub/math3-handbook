@@ -1,0 +1,8 @@
+# The labels and the alt text of figs/S7/s7-cutm-tri-right.py in Italian.
+decimals: comma
+'6 cm': '6 cm'
+'4 cm': '4 cm'
+'(a)~half of a rectangle': '(a)~metà di un rettangolo'
+'(b)~two halves': '(b)~due metà'
+alt:
+  s7-cutm-tri-right: '(a) Un rettangolo di 6 cm per 4 cm tagliato da una diagonale in due triangoli rettangoli; quello in basso è colorato. (b) Un rettangolo di 6 cm per 4 cm con un triangolo colorato all''interno che ha tutto il lato in basso come base e il terzo vertice sul lato in alto. Un''altezza tratteggiata divide il rettangolo in due parti. In ogni parte il pezzo colorato e il pezzo bianco hanno lo stesso numero, 1 o 2.'

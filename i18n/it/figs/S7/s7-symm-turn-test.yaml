@@ -1,0 +1,9 @@
+# The labels and the alt text of figs/S7/s7-symm-turn-test.py in Italian.
+decimals: comma
+'(a) no turn': '(a) senza girare'
+'(b) a quarter turn': '(b) un quarto di giro'
+'(c) a half turn': '(c) mezzo giro'
+'does not fit': 'non combacia'
+'fits': 'combacia'
+alt:
+  s7-symm-turn-test: 'Un parallelogramma tre volte, con uno spillo nel centro e una copia tratteggiata su carta velina. Nella prima figura la copia sta sopra il parallelogramma. Nella seconda la copia ha fatto un quarto di giro e sta di traverso. Nella terza la copia ha fatto mezzo giro e combacia di nuovo.'

@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/S7/s7-prot-reflex.py in Italian.
+decimals: comma
+'(a) 60° inside, 300° outside': '(a) 60° dentro, 300° fuori'
+'(b) draw 110° to get 250°': '(b) disegna 110° per avere 250°'
+alt:
+  s7-prot-reflex: 'Due angoli. In (a) i lati formano 60 gradi all''interno e 300 gradi all''esterno. In (b) un angolo di 250 gradi è disegnato segnando 110 gradi all''interno.'

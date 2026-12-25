@@ -1,0 +1,7 @@
+# The labels and the alt text of figs/S7/s7-pla-angle-parts.py in Italian.
+decimals: comma
+'arm': 'lato'
+'vertex': 'vertice'
+'turn': 'rotazione'
+alt:
+  s7-pla-angle-parts: 'Un angolo ABC. Il vertice B è in basso a sinistra. Un lato va da B a C lungo la base, e l''altro va da B verso l''alto fino ad A. Un arco tra i lati mostra la rotazione.'

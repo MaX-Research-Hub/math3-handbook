@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/S7/s7-pla-tilted.py in Italian.
+decimals: comma
+alt:
+  s7-pla-tilted: 'Tre angoli retti inclinati: un angolo con i lati che pendono verso destra, un quadrato girato con il segno di angolo retto in ogni vertice, e un angolo che si apre verso destra.'

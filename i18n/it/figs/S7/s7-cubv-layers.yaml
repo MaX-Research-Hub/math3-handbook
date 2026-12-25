@@ -1,0 +1,10 @@
+# The labels and the alt text of figs/S7/s7-cubv-layers.py in Italian.
+decimals: comma
+'(a)~one layer: 12 cubes': '(a)~uno strato: 12 cubi'
+'(b)~two layers: 24 cubes': '(b)~due strati: 24 cubi'
+'4 cm': '4 cm'
+'2 cm': '2 cm'
+'3 cm': '3 cm'
+'(c)~the box': '(c)~la scatola'
+alt:
+  s7-cubv-layers: '(a) Uno strato di cubi, lungo 4 e largo 3: 12 cubi. (b) Un secondo strato sopra: 24 cubi. (c) La scatola lunga 4 cm, larga 3 cm e alta 2 cm.'

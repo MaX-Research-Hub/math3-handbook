@@ -1,0 +1,8 @@
+# The labels and the alt text of figs/S7/s7-symm-turn-orders.py in Italian.
+decimals: comma
+'order 2': 'ordine 2'
+'order 3': 'ordine 3'
+'order 4': 'ordine 4'
+'order 6': 'ordine 6'
+alt:
+  s7-symm-turn-orders: 'Quattro figure: una lettera S a blocchi con ordine 2 e rotazione più piccola di 180 gradi, un''elica con tre pale con ordine 3 e 120 gradi, un quadrato con ordine 4 e 90 gradi, e un esagono regolare con ordine 6 e 60 gradi.'

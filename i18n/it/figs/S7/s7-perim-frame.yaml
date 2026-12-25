@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/S7/s7-perim-frame.py in Italian.
+decimals: comma
+'2 cm': '2 cm'
+alt:
+  s7-perim-frame: 'Una foto lunga 20 centimetri e alta 15 centimetri in una cornice larga 2 centimetri. Il lato esterno della cornice è lungo 24 centimetri e alto 19 centimetri.'

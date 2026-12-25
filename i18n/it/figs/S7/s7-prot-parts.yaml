@@ -1,0 +1,9 @@
+# The labels and the alt text of figs/S7/s7-prot-parts.py in Italian.
+decimals: comma
+'80 and 100': '80 e 100'
+'centre mark': 'segno del centro'
+'base line': 'linea di base'
+'outer ring: 0 on the left': 'anello esterno: 0 a sinistra'
+'inner ring: 0 on the right': 'anello interno: 0 a destra'
+alt:
+  s7-prot-parts: 'Un goniometro con le sue parti nominate: la linea di base, il segno del centro, l''anello esterno di numeri con lo zero a sinistra e l''anello interno con lo zero a destra.'

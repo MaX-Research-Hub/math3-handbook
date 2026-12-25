@@ -1,0 +1,7 @@
+# The labels and the alt text of figs/S7/s7-front-measures.py in Italian.
+decimals: comma
+'(a)~around: perimeter 20': '(a)~intorno: perimetro 20'
+'(b)~cover: area 24': '(b)~coprire: area 24'
+'(c)~fill: volume 24': '(c)~riempire: volume 24'
+alt:
+  s7-front-measures: 'Tre misure. Un giardino di 6 per 4 unità con una recinzione intorno di lunghezza 20 unità. Lo stesso giardino coperto da 24 quadratini di lato 1. Una scatola riempita con 24 cubi unità in 2 strati.'

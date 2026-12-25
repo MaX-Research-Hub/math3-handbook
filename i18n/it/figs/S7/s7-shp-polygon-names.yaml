@@ -1,0 +1,14 @@
+# The labels and the alt text of figs/S7/s7-shp-polygon-names.py in Italian.
+decimals: comma
+'triangle': 'triangolo'
+'3 sides': '3 lati'
+'quadrilateral': 'quadrilatero'
+'4 sides': '4 lati'
+'pentagon': 'pentagono'
+'5 sides': '5 lati'
+'hexagon': 'esagono'
+'6 sides': '6 lati'
+'octagon': 'ottagono'
+'8 sides': '8 lati'
+alt:
+  s7-shp-polygon-names: 'Cinque figure con il loro nome sotto: un triangolo con 3 lati, un quadrilatero con 4, un pentagono con 5, un esagono con 6 e un ottagono con 8. Le figure sono un po'' irregolari.'

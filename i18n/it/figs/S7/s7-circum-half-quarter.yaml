@@ -1,0 +1,10 @@
+# The labels and the alt text of figs/S7/s7-circum-half-quarter.py in Italian.
+decimals: comma
+'10 cm': '10 cm'
+'15.7 cm': '15.7 cm'
+'(a)~a semicircle': '(a)~un semicerchio'
+'4 cm': '4 cm'
+'6.28 cm': '6.28 cm'
+'(b)~a quarter circle': '(b)~un quarto di cerchio'
+alt:
+  s7-circum-half-quarter: '(a) Un semicerchio con diametro di 10 cm; il suo bordo curvo è di 15,7 cm. (b) Un quarto di cerchio con due raggi di 4 cm; il suo bordo curvo è di 6,28 cm.'

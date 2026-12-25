@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/S7/s7-cubv-stacks.py in Italian.
+decimals: comma
+alt:
+  s7-cubv-stacks: 'Quattro solidi formati da cubetti. A è lungo 2 cubetti, largo 2 e alto 2. B è una scala con colonne di 1, 2 e 3 cubetti. C è uno strato di 3 per 2 cubetti con una fila di 2 cubetti sopra, a sinistra. D è lungo 3 cubetti, largo 2 e alto 2.'

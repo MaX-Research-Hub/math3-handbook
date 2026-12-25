@@ -1,0 +1,9 @@
+# The labels and the alt text of figs/S7/s7-shp-diagonals.py in Italian.
+decimals: comma
+'(a)~square': '(a)~quadrato'
+'(b)~rectangle': '(b)~rettangolo'
+'(c)~rhombus': '(c)~rombo'
+'(d)~parallelogram': '(d)~parallelogramma'
+'(e)~kite': '(e)~aquilone'
+alt:
+  s7-shp-diagonals: 'Cinque figure con le due diagonali tratteggiate: un quadrato, un rettangolo, un rombo, un parallelogramma e un aquilone. I trattini mostrano quali metà delle diagonali sono uguali, e un quadratino mostra dove le diagonali si incontrano ad angolo retto: nel quadrato, nel rombo e nell''aquilone.'

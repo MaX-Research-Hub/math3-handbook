@@ -1,0 +1,7 @@
+# The labels and the alt text of figs/S7/s7-shp-by-angles.py in Italian.
+decimals: comma
+'(a)~right': '(a)~rettangolo'
+'(b)~acute': '(b)~acutangolo'
+'(c)~obtuse': '(c)~ottusangolo'
+alt:
+  s7-shp-by-angles: 'Tre triangoli. Un triangolo rettangolo con un quadratino in un vertice. Un triangolo acutangolo con un piccolo arco in ognuno dei suoi tre vertici. Un triangolo ottusangolo con un arco ampio nel vertice che si apre più di un angolo retto.'

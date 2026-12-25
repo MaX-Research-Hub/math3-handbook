@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/S7/s7-shp-two-right.py in Italian.
+decimals: comma
+'(a)~two right angles': '(a)~due angoli retti'
+'(b)~two obtuse angles': '(b)~due angoli ottusi'
+alt:
+  s7-shp-two-right: 'Due tentativi di triangolo. Su una base AB, due lati salgono diritti da A e B ad angolo retto con la base; restano alla stessa distanza e non si incontrano. Su una base AB, due lati si inclinano verso l''esterno da A e B; si allontanano e non si incontrano.'

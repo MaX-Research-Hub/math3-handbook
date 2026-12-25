@@ -1,0 +1,10 @@
+# The labels and the alt text of figs/S7/s7-cubv-composite.py in Italian.
+decimals: comma
+'5 cm': '5 cm'
+'4 cm': '4 cm'
+'3 cm': '3 cm'
+'2 cm': '2 cm'
+'(a)~a cut across': '(a)~un taglio orizzontale'
+'(b)~a cut up and down': '(b)~un taglio verticale'
+alt:
+  s7-cubv-composite: 'Un solido formato da cubi: una scatola lunga 5 cm, larga 3 cm e alta 2 cm, con una scatola lunga 2 cm sopra, a sinistra, così il solido è alto 4 cm a sinistra. (a) La scatola in alto è grigia e quella in basso è colorata. (b) La parte sinistra, lunga 2 cm e alta 4 cm, è grigia e la parte destra, lunga 3 cm e alta 2 cm, è colorata.'

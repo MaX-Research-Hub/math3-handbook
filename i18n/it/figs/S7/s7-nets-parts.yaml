@@ -1,0 +1,7 @@
+# The labels and the alt text of figs/S7/s7-nets-parts.py in Italian.
+decimals: comma
+'face': 'faccia'
+'edge': 'spigolo'
+'vertex': 'vertice'
+alt:
+  s7-nets-parts: 'Un cubo. La faccia davanti è colorata e porta la scritta faccia. Lo spigolo davanti a destra è spesso e porta la scritta spigolo. Il vertice davanti, in alto a destra, ha un punto e la scritta vertice. Tre spigoli dietro sono tratteggiati.'

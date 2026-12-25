@@ -1,0 +1,9 @@
+# The labels and the alt text of figs/S7/s7-arect-plan.py in Italian.
+decimals: comma
+'living room': 'soggiorno'
+'kitchen': 'cucina'
+'bedroom': 'camera'
+'hall': 'ingresso'
+'bath': 'bagno'
+alt:
+  s7-arect-plan: 'La pianta di un appartamento lungo 10 m e largo 7 m. In alto ci sono un soggiorno di 6 m per 4 m e una cucina di 4 m per 4 m. In basso ci sono una camera da letto di 5 m per 3 m, un ingresso di 3 m per 3 m e un bagno di 2 m per 3 m.'

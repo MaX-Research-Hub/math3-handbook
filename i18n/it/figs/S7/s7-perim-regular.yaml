@@ -1,0 +1,7 @@
+# The labels and the alt text of figs/S7/s7-perim-regular.py in Italian.
+decimals: comma
+'(a)~4 × 7 = 28 cm': '(a)~4 × 7 = 28 cm'
+'(b)~3 × 5 = 15 cm': '(b)~3 × 5 = 15 cm'
+'(c)~6 × 3 = 18 cm': '(c)~6 × 3 = 18 cm'
+alt:
+  s7-perim-regular: 'Un quadrato con lati di 7 centimetri, un triangolo equilatero con lati di 5 centimetri e un esagono regolare con lati di 3 centimetri. Ogni lato ha un trattino.'

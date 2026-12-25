@@ -1,0 +1,9 @@
+# The labels and the alt text of figs/S7/s7-disc-ring.py in Italian.
+decimals: comma
+'4 cm': '4 cm'
+'(a)~a circle': '(a)~un cerchio'
+'2 cm': '2 cm'
+'(b)~take away a circle': '(b)~togli un cerchio'
+'(c)~the ring that is left': '(c)~la corona che resta'
+alt:
+  s7-disc-ring: '(a) Un cerchio di raggio 4 cm. (b) Un cerchio piccolo di raggio 2 cm, che viene tolto. (c) Una corona: il cerchio grande senza il cerchio piccolo al centro.'

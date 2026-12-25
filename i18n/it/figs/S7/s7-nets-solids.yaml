@@ -1,0 +1,8 @@
+# The labels and the alt text of figs/S7/s7-nets-solids.py in Italian.
+decimals: comma
+'(a)~a triangular prism': '(a)~prisma triangolare'
+'(b)~a hexagonal prism': '(b)~prisma esagonale'
+'(c)~a square pyramid': '(c)~piramide quadrangolare'
+'(d)~a triangular pyramid': '(d)~piramide triangolare'
+alt:
+  s7-nets-solids: 'Quattro solidi con gli spigoli dietro tratteggiati: un prisma triangolare, un prisma esagonale, una piramide quadrangolare e una piramide triangolare.'

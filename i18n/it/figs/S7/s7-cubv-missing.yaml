@@ -1,0 +1,10 @@
+# The labels and the alt text of figs/S7/s7-cubv-missing.py in Italian.
+decimals: comma
+'6 cm': '6 cm'
+'5 cm': '5 cm'
+'120 cm$^3$': '120 cm$^3$'
+'(a)~the height?': '(a)~l''altezza?'
+'64 cm$^3$': '64 cm$^3$'
+'(b)~the edge?': '(b)~lo spigolo?'
+alt:
+  s7-cubv-missing: '(a) Una scatola lunga 6 cm e larga 5 cm con volume di 120 centimetri cubi. La sua altezza è indicata con un punto interrogativo. (b) Un cubo con volume di 64 centimetri cubi. Il suo spigolo è indicato con un punto interrogativo.'

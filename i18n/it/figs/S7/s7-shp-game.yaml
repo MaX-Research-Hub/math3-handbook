@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/S7/s7-shp-game.py in Italian.
+decimals: comma
+alt:
+  s7-shp-game: 'Sei carte con lettere dalla P alla U. Ognuna mostra una figura con quattro lati e i suoi segni: un quadrato, un rettangolo, un rombo, un parallelogramma, un trapezio e un aquilone.'

@@ -1,0 +1,8 @@
+# The labels and the alt text of figs/S7/s7-circum-arcs.py in Italian.
+decimals: comma
+'8 cm': '8 cm'
+'(a)~one semicircle': '(a)~un semicerchio'
+'(b)~two semicircles': '(b)~due semicerchi'
+'(c)~four semicircles': '(c)~quattro semicerchi'
+alt:
+  s7-circum-arcs: 'Tre percorsi da A a B, che distano 8 cm: uno fatto di un semicerchio, uno di due semicerchi e uno di quattro semicerchi. Ogni percorso è lungo 12,56 cm.'

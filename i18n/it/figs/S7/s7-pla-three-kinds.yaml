@@ -1,0 +1,7 @@
+# The labels and the alt text of figs/S7/s7-pla-three-kinds.py in Italian.
+decimals: comma
+'(a)~line segment AB': '(a)~segmento AB'
+'(b)~line CD': '(b)~retta CD'
+'(c)~ray EF': '(c)~semiretta EF'
+alt:
+  s7-pla-three-kinds: 'Tre percorsi diritti. Un segmento AB con un punto a ogni estremità. Una retta per C e D con una freccia a ogni estremità. Una semiretta che parte da E, passa per F e ha una freccia a un''estremità.'

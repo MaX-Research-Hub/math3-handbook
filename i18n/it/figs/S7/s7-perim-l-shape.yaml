@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/S7/s7-perim-l-shape.py in Italian.
+decimals: comma
+'(a)~two sides are missing': '(a)~mancano due lati'
+'(b)~4 + 6 = 10 and 3 + 4 = 7': '(b)~4 + 6 = 10 e 3 + 4 = 7'
+alt:
+  s7-perim-l-shape: 'Un''aiuola a forma di L. La base è di 10 metri, il lato sinistro di 7 metri, il lato in alto di 4 metri e il lato destro di 3 metri. I due lati del gradino sono di 6 metri e 4 metri.'

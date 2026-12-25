@@ -1,0 +1,8 @@
+# The labels and the alt text of figs/S7/s7-mile-shapes.py in Italian.
+decimals: comma
+'10 cm': '10 cm'
+'7 cm': '7 cm'
+'6 cm': '6 cm'
+'4 cm': '4 cm'
+alt:
+  s7-mile-shapes: 'Una figura a L con angoli retti. La base misura 10 cm, il lato sinistro 7 cm, il lato in alto 6 cm e il lato in basso a destra 4 cm.'

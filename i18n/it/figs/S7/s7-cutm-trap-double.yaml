@@ -1,0 +1,9 @@
+# The labels and the alt text of figs/S7/s7-cutm-trap-double.py in Italian.
+decimals: comma
+'7 cm': '7 cm'
+'3 cm': '3 cm'
+'4 cm': '4 cm'
+'(a)~a trapezoid': '(a)~un trapezio'
+'(b)~two trapezoids': '(b)~due trapezi'
+alt:
+  s7-cutm-trap-double: '(a) Un trapezio ABCD con i lati paralleli di 7 cm in basso e 3 cm in alto, e un''altezza tratteggiata di 4 cm. (b) Il trapezio e una copia più scura, ruotata di mezzo giro intorno a M, il punto medio di BC. Insieme formano un parallelogramma. La base è di 7 cm più 3 cm, e il lato opposto di 3 cm più 7 cm.'

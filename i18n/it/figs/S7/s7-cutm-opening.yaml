@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/S7/s7-cutm-opening.py in Italian.
+decimals: comma
+alt:
+  s7-cutm-opening: 'Una griglia di quadretti di 1 m con tre aiuole. L''aiuola A è un parallelogramma con 4 m di base e 3 m di altezza. L''aiuola B è un triangolo con 4 m di base e 3 m di altezza. L''aiuola C è un trapezio con 5 m di base, 3 m di lato in alto e 3 m di altezza. I loro lati obliqui tagliano molti quadretti in pezzi.'

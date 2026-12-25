@@ -1,0 +1,7 @@
+# The labels and the alt text of figs/S7/s7-cubv-double.py in Italian.
+decimals: comma
+'(a)~1 cube': '(a)~1 cubo'
+'(b)~8 cubes': '(b)~8 cubi'
+'(c)~27 cubes': '(c)~27 cubi'
+alt:
+  s7-cubv-double: 'Tre cubi formati da cubetti piccoli: un cubetto piccolo, un cubo lungo 2 cubetti fatto di 8, e un cubo lungo 3 cubetti fatto di 27.'

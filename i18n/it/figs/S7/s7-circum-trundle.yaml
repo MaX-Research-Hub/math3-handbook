@@ -1,0 +1,7 @@
+# The labels and the alt text of figs/S7/s7-circum-trundle.py in Italian.
+decimals: comma
+'31.8 cm across': 'larga 31.8 cm'
+'one turn: 1 m': 'un giro: 1 m'
+'click': 'clic'
+alt:
+  s7-circum-trundle: 'Una ruota metrica con il manico, larga 31,8 cm, appoggiata a terra. Dei segni per terra a 0, 1 m, 2 m e 3 m indicano dove ha fatto clic.'

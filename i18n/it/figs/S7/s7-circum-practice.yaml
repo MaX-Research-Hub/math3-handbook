@@ -1,0 +1,11 @@
+# The labels and the alt text of figs/S7/s7-circum-practice.py in Italian.
+decimals: comma
+'6 cm': '6 cm'
+'4 cm': '4 cm'
+'(a)~a round end': '(a)~un''estremità rotonda'
+'10 cm': '10 cm'
+'(b)~a quarter circle': '(b)~un quarto di cerchio'
+'(c)~a bite': '(c)~un morso'
+'(d)~a leaf': '(d)~una foglia'
+alt:
+  s7-circum-practice: 'Quattro figure. A: un rettangolo di 6 cm per 4 cm con un semicerchio su uno dei lati corti. B: un quarto di cerchio con raggio di 10 cm. C: un quadrato di lato 4 cm con un semicerchio ritagliato dal lato in alto. D: una foglia formata da due quarti di cerchio in un quadrato di lato 4 cm.'

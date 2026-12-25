@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/S7/s7-cubv-practice-solids.py in Italian.
+decimals: comma
+alt:
+  s7-cubv-practice-solids: 'Quattro solidi formati da cubi. P è uno strato di 3 per 2 cubi con una fila di 3 cubi sopra, dietro. Q è una scatola lunga 2 cubi, larga 2 e alta 3. R è una scala di strati: uno strato di 3 per 3, uno strato di 2 per 2 sopra, in fondo a sinistra, e un cubo in cima. S è una colonna di 3 cubi con un cubo per parte in basso.'

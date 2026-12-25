@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/S7/s7-symm-letters.py in Italian.
+decimals: comma
+'no line': 'nessun asse'
+alt:
+  s7-symm-letters: 'Le lettere A, T, M, E, H, X, N, Z e F. A, T e M hanno una linea tratteggiata verticale; E ha una linea orizzontale; H e X hanno entrambe; N, Z e F non hanno nessuna linea.'

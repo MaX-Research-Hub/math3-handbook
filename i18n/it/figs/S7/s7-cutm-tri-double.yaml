@@ -1,0 +1,8 @@
+# The labels and the alt text of figs/S7/s7-cutm-tri-double.py in Italian.
+decimals: comma
+'5 cm': '5 cm'
+'3 cm': '3 cm'
+'(a)~a triangle': '(a)~un triangolo'
+'(b)~two triangles': '(b)~due triangoli'
+alt:
+  s7-cutm-tri-double: '(a) Un triangolo ABC con una base di 5 cm e un''altezza tratteggiata di 3 cm. (b) Lo stesso triangolo e una copia più scura. La copia è girata di mezzo giro intorno a M, il punto medio del lato BC, e combacia con quel lato. Insieme formano un parallelogramma con una base di 5 cm e un''altezza di 3 cm.'

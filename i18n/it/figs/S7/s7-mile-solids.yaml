@@ -1,0 +1,9 @@
+# The labels and the alt text of figs/S7/s7-mile-solids.py in Italian.
+decimals: comma
+'5 cm': '5 cm'
+'3 cm': '3 cm'
+'4 cm': '4 cm'
+'(a)~a box': '(a)~un parallelepipedo'
+'(b)~three patterns': '(b)~tre figure'
+alt:
+  s7-mile-solids: 'Un parallelepipedo lungo 5 cm, largo 4 cm e alto 3 cm. Tre figure di sei quadrati: A è una croce, B è una fila di quattro con un quadrato sopra il primo e uno sotto l''ultimo, e C è formata da due file di tre.'

@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/S7/s7-pla-draw-parallel.py in Italian.
+decimals: comma
+'slide': 'scorri'
+'ruler': 'righello'
+alt:
+  s7-pla-draw-parallel: 'Un righello è appoggiato sul foglio. Contro il righello c''è una squadretta in due posizioni, la prima tratteggiata. In ogni posizione si traccia una retta lungo il lato della squadretta. Una freccia lungo il righello mostra lo spostamento. Le due rette sono parallele.'

@@ -1,0 +1,9 @@
+# The labels and the alt text of figs/S7/s7-perim-same-twenty.py in Italian.
+decimals: comma
+'$9 \text{ by } 1$': '$9 \text{ per } 1$'
+'$8 \text{ by } 2$': '$8 \text{ per } 2$'
+'$7 \text{ by } 3$': '$7 \text{ per } 3$'
+'$6 \text{ by } 4$': '$6 \text{ per } 4$'
+'$5 \text{ by } 5$': '$5 \text{ per } 5$'
+alt:
+  s7-perim-same-twenty: 'Cinque rettangoli su carta quadrettata, ognuno con perimetro 20 centimetri: 9 per 1, 8 per 2, 7 per 3, 6 per 4 e 5 per 5. Le loro aree sono 9, 16, 21, 24 e 25 quadratini.'

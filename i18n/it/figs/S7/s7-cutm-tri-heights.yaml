@@ -1,0 +1,7 @@
+# The labels and the alt text of figs/S7/s7-cutm-tri-heights.py in Italian.
+decimals: comma
+'(a)~an acute triangle': '(a)~acutangolo'
+'(b)~a right triangle': '(b)~rettangolo'
+'(c)~an obtuse triangle': '(c)~ottusangolo'
+alt:
+  s7-cutm-tri-heights: 'Tre triangoli con la base in basso e l''altezza tratteggiata dal vertice in alto. (a) Un triangolo acutangolo: l''altezza è dentro. (b) Un triangolo rettangolo: l''altezza è il lato verticale. (c) Un triangolo ottusangolo: la base è prolungata con una linea tratteggiata, e l''altezza cade fuori dal triangolo, su questa linea.'

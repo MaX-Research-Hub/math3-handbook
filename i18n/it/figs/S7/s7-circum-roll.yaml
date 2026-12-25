@@ -1,0 +1,7 @@
+# The labels and the alt text of figs/S7/s7-circum-roll.py in Italian.
+decimals: comma
+'cm': 'cm'
+'start': 'partenza'
+'after one turn': 'dopo un giro'
+alt:
+  s7-circum-roll: 'Una moneta larga 2,5 cm con un segno sul bordo, appoggiata sullo 0 di un righello. Fa un giro completo lungo il righello e il segno torna a toccare il righello a circa 7,9 cm.'

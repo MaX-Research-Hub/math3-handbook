@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/S7/s7-circum-between.py in Italian.
+decimals: comma
+'(a)~a hexagon inside: 3 d': '(a)~un esagono dentro: 3 d'
+'(b)~a square outside: 4 d': '(b)~un quadrato fuori: 4 d'
+alt:
+  s7-circum-between: '(a) Un esagono regolare dentro un cerchio, diviso in sei triangoli equilateri con i lati uguali al raggio r. (b) Un quadrato intorno allo stesso cerchio, con il lato uguale al diametro d.'

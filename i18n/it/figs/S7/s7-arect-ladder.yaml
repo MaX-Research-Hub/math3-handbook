@@ -1,0 +1,11 @@
+# The labels and the alt text of figs/S7/s7-arect-ladder.py in Italian.
+decimals: comma
+'km²': 'km²'
+'ha': 'ha'
+'m²': 'm²'
+'cm²': 'cm²'
+'mm²': 'mm²'
+'to a smaller unit': 'a un''unità più piccola'
+'to a bigger unit': 'a un''unità più grande'
+alt:
+  s7-arect-ladder: 'Cinque caselle in fila: chilometro quadrato, ettaro, metro quadrato, centimetro quadrato e millimetro quadrato. Le frecce sopra vanno verso destra e dicono per 100, per 10 000, per 10 000 e per 100. Le frecce sotto vanno verso sinistra e dicono dividi per gli stessi numeri.'

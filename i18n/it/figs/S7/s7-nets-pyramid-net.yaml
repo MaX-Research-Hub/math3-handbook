@@ -1,0 +1,10 @@
+# The labels and the alt text of figs/S7/s7-nets-pyramid-net.py in Italian.
+decimals: comma
+'6 cm': '6 cm'
+'(a)~the pyramid': '(a)~la piramide'
+'5 cm': '5 cm'
+'(b)~a net': '(b)~uno sviluppo'
+'too short': 'troppo corti'
+'(c)~not a net': '(c)~non è uno sviluppo'
+alt:
+  s7-nets-pyramid-net: '(a) Una piramide quadrangolare. (b) Il suo sviluppo: un quadrato con un triangolo su ogni lato, come una stella. (c) Un quadrato con quattro triangoli corti, che non si piega in una piramide.'

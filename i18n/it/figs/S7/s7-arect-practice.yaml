@@ -1,0 +1,9 @@
+# The labels and the alt text of figs/S7/s7-arect-practice.py in Italian.
+decimals: comma
+'8 cm': '8 cm'
+'2 cm': '2 cm'
+'6 cm': '6 cm'
+'9 cm': '9 cm'
+'3 cm': '3 cm'
+alt:
+  s7-arect-practice: 'Tre figure con tutti gli angoli retti. A è una T: una barra in alto lunga 8 cm e alta 2 cm su un gambo largo 2 cm; la T è alta 6 cm. B è un rettangolo di 9 cm per 6 cm con un foro di 3 cm per 2 cm dentro. C è una scala larga 6 cm e alta 6 cm con tre gradini uguali, ognuno largo 2 cm e alto 2 cm.'

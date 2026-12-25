@@ -1,0 +1,7 @@
+# The labels and the alt text of figs/S7/s7-disc-sectors.py in Italian.
+decimals: comma
+'a sector': 'un settore'
+'(a)~8 sectors': '(a)~8 settori'
+'(b)~16 sectors': '(b)~16 settori'
+alt:
+  s7-disc-sectors: '(a) Un cerchio diviso in 8 settori uguali, come una torta. La metà in alto è scura e la metà in basso è chiara. Un settore è colorato e porta il suo nome. (b) Lo stesso cerchio diviso in 16 settori.'

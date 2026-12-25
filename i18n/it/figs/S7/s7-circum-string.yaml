@@ -1,0 +1,9 @@
+# The labels and the alt text of figs/S7/s7-circum-string.py in Italian.
+decimals: comma
+'7.4 cm': '7.4 cm'
+'(a)~a string around a can': '(a)~uno spago intorno a una lattina'
+'cm': 'cm'
+'mark': 'segno'
+'(b)~the string pulled straight: about 23.2 cm': '(b)~lo spago steso diritto: circa 23.2 cm'
+alt:
+  s7-circum-string: '(a) Il coperchio rotondo di una lattina largo 7,4 cm, con uno spago avvolto una volta intorno e un segno nel punto in cui lo spago incontra il suo inizio. (b) Lo spago steso diritto lungo un righello, con il segno a circa 23,2 cm.'

@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/S7/s7-pla-grid-lines.py in Italian.
+decimals: comma
+alt:
+  s7-pla-grid-lines: 'Carta quadrettata con sei rette, da a a f. Le rette a e b sono orizzontali. La retta c è verticale e le attraversa tutte e due. Le rette d ed e salgono poco. La retta f scende ripida e attraversa d.'

@@ -1,0 +1,8 @@
+# The labels and the alt text of figs/S7/s7-cubv-opening.py in Italian.
+decimals: comma
+'4 cubes': '4 cubi'
+'(a)~Ben''s box': '(a)~la scatola di Ben'
+'3 cubes': '3 cubi'
+'(b)~Lan''s box': '(b)~la scatola di Lan'
+alt:
+  s7-cubv-opening: '(a) La scatola di Ben piena di cubi: lunga 4 cubi, larga 3 e alta 2. (b) La scatola di Lan piena di cubi: lunga 3, larga 3 e alta 3. La scatola di Lan è più alta e più corta.'

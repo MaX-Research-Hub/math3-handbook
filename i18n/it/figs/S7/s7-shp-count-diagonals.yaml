@@ -1,0 +1,7 @@
+# The labels and the alt text of figs/S7/s7-shp-count-diagonals.py in Italian.
+decimals: comma
+'(a)~2 diagonals': '(a)~2 diagonali'
+'(b)~5 diagonals': '(b)~5 diagonali'
+'(c)~9 diagonals': '(c)~9 diagonali'
+alt:
+  s7-shp-count-diagonals: 'Tre figure con tutte le loro diagonali tratteggiate: un quadrilatero con 2 diagonali, un pentagono con 5 e un esagono con 9.'

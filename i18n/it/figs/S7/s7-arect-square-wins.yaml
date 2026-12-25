@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/S7/s7-arect-square-wins.py in Italian.
+decimals: comma
+'(a)~7 by 3: cut off a strip': '(a)~7 per 3: taglia una striscia'
+'2 by 2': '2 × 2'
+alt:
+  s7-arect-square-wins: '(a) Un rettangolo di 7 per 3 quadratini; le ultime 2 colonne sono colorate: sono una striscia di 2 per 3. (b) La striscia è girata e messa sopra il resto, a sinistra. Insieme riempiono un quadrato di 5 per 5, tranne un angolo di 2 per 2 in alto a destra, disegnato tratteggiato.'

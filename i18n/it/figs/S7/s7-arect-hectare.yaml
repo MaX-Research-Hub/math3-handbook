@@ -1,0 +1,10 @@
+# The labels and the alt text of figs/S7/s7-arect-hectare.py in Italian.
+decimals: comma
+'100 m²': '100 m²'
+'(a)~1 hectare = 10 000 m²': '(a)~1 ettaro = 10 000 m²'
+'1 km = 1000 m': '1 km = 1000 m'
+'1 km': '1 km'
+'1 ha': '1 ha'
+'(b)~1 km² = 100 hectares': '(b)~1 km² = 100 ettari'
+alt:
+  s7-arect-hectare: '(a) Un quadrato di 100 m per 100 m, un ettaro, diviso in 10 righe di 10 quadratini piccoli di 10 m per 10 m; un quadratino piccolo è colorato e con la scritta 100 metri quadrati. (b) Un quadrato di 1000 m per 1000 m, un chilometro quadrato, diviso in 10 righe di 10 ettari; uno è colorato e con la scritta 1 ha.'

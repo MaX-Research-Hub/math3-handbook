@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/S7/s7-cutm-game.py in Italian.
+decimals: comma
+'Lan': 'Lan'
+'Ben': 'Ben'
+alt:
+  s7-cutm-game: 'Carta punteggiata con quattro figure, ognuna di area 6 quadratini e con i vertici sui punti: un rettangolo di 3 per 2, un parallelogramma con base 3 e altezza 2, un triangolo con base 4 e altezza 3, e un trapezio con lati paralleli 4 e 2 e altezza 2. Sotto, i nomi Lan, Ben, Lan e Ben dicono chi ha disegnato ogni figura.'

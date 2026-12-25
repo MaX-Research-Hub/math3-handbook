@@ -1,0 +1,8 @@
+# The labels and the alt text of figs/S7/s7-disc-same-fence.py in Italian.
+decimals: comma
+'(a)~a rectangle: 214 m$^2$': '(a)~un rettangolo: 214 m$^2$'
+'(b)~a square: 246.49 m$^2$': '(b)~un quadrato: 246.49 m$^2$'
+'radius 10 m': 'raggio 10 m'
+'(c)~a circle: 314 m$^2$': '(c)~un cerchio: 314 m$^2$'
+alt:
+  s7-disc-same-fence: 'Tre recinti disegnati nella stessa scala, ognuno con una rete lunga 62,8 m. (a) Un rettangolo di 21,4 m per 10 m. (b) Un quadrato con lati di 15,7 m. (c) Un cerchio con raggio di 10 m.'

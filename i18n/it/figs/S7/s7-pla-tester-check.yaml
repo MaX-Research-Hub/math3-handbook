@@ -1,0 +1,7 @@
+# The labels and the alt text of figs/S7/s7-pla-tester-check.py in Italian.
+decimals: comma
+'acute': 'acuto'
+'right': 'retto'
+'obtuse': 'ottuso'
+alt:
+  s7-pla-tester-check: 'La squadra di carta su tre angoli. Nel primo, il lato in alto è coperto dalla squadra, quindi l''angolo è acuto. Nel secondo, il lato in alto segue il bordo della squadra, quindi l''angolo è retto. Nel terzo, il lato in alto sta fuori dalla squadra, quindi l''angolo è ottuso.'

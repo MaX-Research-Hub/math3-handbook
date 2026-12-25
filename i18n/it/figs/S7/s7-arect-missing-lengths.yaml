@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/S7/s7-arect-missing-lengths.py in Italian.
+decimals: comma
+alt:
+  s7-arect-missing-lengths: 'Una figura a U: un rettangolo lungo 10 m e alto 6 m con una rientranza in mezzo al lato in alto. I due pezzi del lato in alto, a sinistra e a destra della rientranza, sono di 3 m ciascuno, e la rientranza è profonda 2 m. Due punti interrogativi segnano la larghezza della rientranza e il lato destro.'

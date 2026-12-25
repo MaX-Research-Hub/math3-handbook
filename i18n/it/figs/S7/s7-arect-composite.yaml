@@ -1,0 +1,9 @@
+# The labels and the alt text of figs/S7/s7-arect-composite.py in Italian.
+decimals: comma
+'27 m²': '27 m²'
+'16 m²': '16 m²'
+'28 m²': '28 m²'
+'15 m²': '15 m²'
+'20 m²': '20 m²'
+alt:
+  s7-arect-composite: 'La stessa figura a L tre volte. (a) Un taglio orizzontale dà un rettangolo di 9 m per 3 m e un rettangolo di 4 m per 4 m. (b) Un taglio verticale dà un rettangolo di 4 m per 7 m e un rettangolo di 5 m per 3 m. (c) La L è un rettangolo di 9 m per 7 m a cui è tolto un pezzo di 5 m per 4 m, disegnato tratteggiato.'

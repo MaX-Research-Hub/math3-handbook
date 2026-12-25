@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/S7/s7-arect-square-metre.py in Italian.
+decimals: comma
+'1 m = 100 cm': '1 m = 100 cm'
+'10 cm by 10 cm = 100 cm²': '10 cm per 10 cm = 100 cm²'
+alt:
+  s7-arect-square-metre: 'Un quadrato di lato 1 m, cioè 100 cm, diviso in 10 righe di 10 quadrati. Ogni quadrato è di 10 cm per 10 cm. Il quadrato nell''angolo in basso a sinistra è colorato ed è diviso in 10 righe di 10 centimetri quadrati.'

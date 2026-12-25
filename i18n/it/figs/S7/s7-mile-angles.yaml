@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/S7/s7-mile-angles.py in Italian.
+decimals: comma
+'(a)~four angles': '(a)~quattro angoli'
+'(b)~a triangle': '(b)~un triangolo'
+alt:
+  s7-mile-angles: 'Quattro angoli P, Q, R e S: un angolo acuto, un angolo retto, un angolo ottuso e un angolo piatto. Un triangolo ABC con l''angolo di 48 gradi in A e 75 gradi in B.'

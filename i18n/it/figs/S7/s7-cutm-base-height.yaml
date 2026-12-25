@@ -1,0 +1,10 @@
+# The labels and the alt text of figs/S7/s7-cutm-base-height.py in Italian.
+decimals: comma
+'base 6 cm': 'base 6 cm'
+'4 cm': '4 cm'
+'(a)~base AB': '(a)~base AB'
+'base 5 cm': 'base 5 cm'
+'4.8 cm': '4.8 cm'
+'(b)~base AD': '(b)~base AD'
+alt:
+  s7-cutm-base-height: 'Lo stesso parallelogramma ABCD due volte. (a) La base è AB, 6 cm, e un''altezza tratteggiata di 4 cm scende da D ad angolo retto su AB. (b) La base è AD, 5 cm, e un''altezza tratteggiata di 4,8 cm va da B ad AD e la incontra ad angolo retto.'

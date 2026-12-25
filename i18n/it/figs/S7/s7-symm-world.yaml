@@ -1,0 +1,7 @@
+# The labels and the alt text of figs/S7/s7-symm-world.py in Italian.
+decimals: comma
+'(a) a leaf: 1 line': '(a) una foglia: 1 asse'
+'(b) a flower: 5 lines': '(b) un fiore: 5 assi'
+'(c) a snowflake: 6 lines': '(c) un fiocco di neve: 6 assi'
+alt:
+  s7-symm-world: 'Una foglia con un asse di simmetria lungo la nervatura; un fiore con cinque petali e cinque assi di simmetria; un fiocco di neve con sei braccia e sei assi di simmetria.'

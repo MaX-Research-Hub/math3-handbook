@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/S7/s7-perim-posts.py in Italian.
+decimals: comma
+'(a)~around the garden: 16 posts': '(a)~intorno al giardino: 16 pali'
+'(b)~a straight fence: 6 posts': '(b)~una recinzione diritta: 6 pali'
+alt:
+  s7-perim-posts: 'Un giardino di 10 metri per 6 metri con un palo della recinzione ogni 2 metri: 16 pali. Una recinzione diritta lunga 10 metri con un palo ogni 2 metri: 6 pali.'

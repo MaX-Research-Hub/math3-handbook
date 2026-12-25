@@ -1,0 +1,8 @@
+# The labels and the alt text of figs/S7/s7-perim-opening.py in Italian.
+decimals: comma
+'start': 'partenza'
+'Ben: 6 + 4 = 10 m of fence?': 'Ben: 6 + 4 = 10 m di recinzione?'
+'Kim: I walked all the way': 'Kim: ho fatto tutto il giro'
+'around. It is 20 m.': 'a piedi. Sono 20 m.'
+alt:
+  s7-perim-opening: 'Un giardino lungo 6 metri e largo 4 metri, con un palo ogni metro della recinzione. Le frecce fanno tutto il giro. Ben dice che 6 più 4 fa 10 metri. Kim dice di aver camminato 20 metri.'

@@ -1,0 +1,8 @@
+# The labels and the alt text of figs/S7/s7-pla-count-segments.py in Italian.
+decimals: comma
+'(a)~2 points: 1 segment': '(a)~2 punti: 1 segmento'
+'(b)~3 points: 3 segments': '(b)~3 punti: 3 segmenti'
+'(c)~4 points: 6 segments': '(c)~4 punti: 6 segmenti'
+'(d)~5 points: 10 segments': '(d)~5 punti: 10 segmenti'
+alt:
+  s7-pla-count-segments: 'Punti uniti da segmenti. 2 punti danno 1 segmento, 3 punti danno 3 segmenti, 4 punti danno 6 segmenti e 5 punti danno 10 segmenti.'

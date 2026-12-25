@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/S7/s7-arect-frame.py in Italian.
+decimals: comma
+'lawn': 'prato'
+'path': 'sentiero'
+alt:
+  s7-arect-frame: 'Un prato lungo 8 m e largo 5 m, con un sentiero largo 1 m tutto intorno. Il sentiero è colorato più scuro del prato.'

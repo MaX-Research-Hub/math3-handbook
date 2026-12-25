@@ -1,0 +1,8 @@
+# The labels and the alt text of figs/S7/s7-pla-angle-kinds.py in Italian.
+decimals: comma
+'acute': 'acuto'
+'right': 'retto'
+'obtuse': 'ottuso'
+'straight': 'piatto'
+alt:
+  s7-pla-angle-kinds: 'Quattro angoli con i lati della stessa lunghezza: un angolo acuto, aperto meno di un angolo retto; un angolo retto, con il quadratino; un angolo ottuso, aperto di più; e un angolo piatto, con i lati sulla stessa retta.'

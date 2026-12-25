@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/S7/s7-prot-read.py in Italian.
+decimals: comma
+'(a) read the inner ring: 50°': '(a) leggi l''anello interno: 50°'
+'(b) read the outer ring: 35°': '(b) leggi l''anello esterno: 35°'
+alt:
+  s7-prot-read: 'Due goniometri. Nella (a) l''angolo si apre dal lato destro e segna 50 sull''anello interno. Nella (b) l''angolo si apre dal lato sinistro e segna 35 sull''anello esterno.'

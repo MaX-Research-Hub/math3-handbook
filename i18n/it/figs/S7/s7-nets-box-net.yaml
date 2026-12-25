@@ -1,0 +1,15 @@
+# The labels and the alt text of figs/S7/s7-nets-box-net.py in Italian.
+decimals: comma
+'6 cm': '6 cm'
+'2 cm': '2 cm'
+'4 cm': '4 cm'
+'(a)~the box': '(a)~la scatola'
+'bottom': 'sotto'
+'front': 'davanti'
+'back': 'dietro'
+'top': 'sopra'
+'left': 'sin.'
+'right': 'des.'
+'(b)~a net': '(b)~uno sviluppo'
+alt:
+  s7-nets-box-net: '(a) Una scatola lunga 6 cm, larga 4 cm e alta 2 cm. (b) Il suo sviluppo: un rettangolo di 6 per 4 con due rettangoli di 6 per 2 sopra e sotto, due rettangoli di 2 per 4 ai lati, e un secondo rettangolo di 6 per 4 in cima.'

@@ -1,0 +1,7 @@
+# The labels and the alt text of figs/S7/s7-disc-rearrange.py in Italian.
+decimals: comma
+'8 sectors': '8 settori'
+'16 sectors': '16 settori'
+'32 sectors': '32 settori'
+alt:
+  s7-disc-rearrange: 'Tre file. In ogni fila i settori di un cerchio stanno uno accanto all''altro, uno con la punta in alto e il successivo con la punta in basso. Con 8 settori i bordi sopra e sotto sono ondulati. Con 16 lo sono meno, e con 32 la figura sembra quasi un parallelogramma.'

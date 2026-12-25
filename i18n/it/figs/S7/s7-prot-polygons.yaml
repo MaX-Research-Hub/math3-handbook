@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/S7/s7-prot-polygons.py in Italian.
+decimals: comma
+alt:
+  s7-prot-polygons: 'Una figura con quattro lati divisa da una diagonale in due triangoli, e una figura con cinque lati divisa da due diagonali che partono da un vertice in tre triangoli.'

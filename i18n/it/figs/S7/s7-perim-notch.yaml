@@ -1,0 +1,7 @@
+# The labels and the alt text of figs/S7/s7-perim-notch.py in Italian.
+decimals: comma
+'(a)~from a corner: 20 cm': '(a)~da un angolo: 20 cm'
+'2 new sides': '2 lati nuovi'
+'(b)~from the middle: 24 cm': '(b)~dal mezzo: 24 cm'
+alt:
+  s7-perim-notch: 'Un cartoncino di 6 per 4 centimetri. Nella prima figura si taglia un quadrato di 2 centimetri da un angolo, e il perimetro resta 20 centimetri. Nella seconda si taglia dal mezzo del lato in alto, e il perimetro è 24 centimetri.'

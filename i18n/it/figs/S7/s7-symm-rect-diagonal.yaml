@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/S7/s7-symm-rect-diagonal.py in Italian.
+decimals: comma
+alt:
+  s7-symm-rect-diagonal: 'Un rettangolo ABCD con la diagonale AC disegnata come linea di piega. Il triangolo ABC piegato lungo AC finisce nel triangolo tratteggiato, con il vertice B'' che sporge sopra il lato in alto DC.'

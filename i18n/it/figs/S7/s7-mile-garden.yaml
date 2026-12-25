@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/S7/s7-mile-garden.py in Italian.
+decimals: comma
+'grass': 'erba'
+'pond': 'stagno'
+alt:
+  s7-mile-garden: 'Un giardino rettangolare lungo 12 m e largo 8 m, coperto d''erba, con dentro uno stagno rotondo di raggio 2 m.'

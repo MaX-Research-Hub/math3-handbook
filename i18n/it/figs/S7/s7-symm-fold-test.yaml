@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/S7/s7-symm-fold-test.py in Italian.
+decimals: comma
+'(a) the halves match': '(a) le metà combaciano'
+'(b) they do not match': '(b) non combaciano'
+alt:
+  s7-symm-fold-test: 'Un cuore con una linea a tratto e punto che lo attraversa in verticale per il centro. Una figura a L con una linea a tratto e punto che la attraversa in verticale per il centro, e una copia tratteggiata della L riflessa rispetto alla linea, che non coincide con la L.'

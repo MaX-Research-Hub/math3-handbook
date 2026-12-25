@@ -1,0 +1,9 @@
+# The labels and the alt text of figs/S7/s7-nets-prism-net.py in Italian.
+decimals: comma
+'6 cm': '6 cm'
+'5 cm': '5 cm'
+'8 cm': '8 cm'
+'(a)~the prism': '(a)~il prisma'
+'(b)~a net': '(b)~uno sviluppo'
+alt:
+  s7-nets-prism-net: '(a) Un prisma a forma di tenda, lungo 8 cm, con triangoli alle estremità. (b) Il suo sviluppo: tre rettangoli in fila, larghi 5, 6 e 5 cm e lunghi 8 cm, con un triangolo sopra e uno sotto il rettangolo centrale.'

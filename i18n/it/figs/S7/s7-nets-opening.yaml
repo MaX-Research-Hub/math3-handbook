@@ -1,0 +1,15 @@
+# The labels and the alt text of figs/S7/s7-nets-opening.py in Italian.
+decimals: comma
+'14 cm': '14 cm'
+'20 cm': '20 cm'
+'5 cm': '5 cm'
+'(a)~a box of cereal': '(a)~una scatola di cereali'
+'front': 'davanti'
+'left': 'sin.'
+'right': 'des.'
+'back': 'dietro'
+'top': 'sopra'
+'bottom': 'sotto'
+'(b)~the box opened out': '(b)~la scatola aperta'
+alt:
+  s7-nets-opening: '(a) Una scatola alta di cereali disegnata in prospettiva. (b) La stessa scatola aperta e distesa: quattro rettangoli alti in fila, davanti, lato destro, dietro e lato sinistro, con un rettangolo corto sopra e sotto quello davanti.'

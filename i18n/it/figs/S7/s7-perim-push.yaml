@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/S7/s7-perim-push.py in Italian.
+decimals: comma
+'(a)~push the steps up and out': '(a)~spingi i gradini in su e in fuori'
+'(b)~the whole rectangle: 22 cm': '(b)~il rettangolo intero: 22 cm'
+alt:
+  s7-perim-push: 'Una figura con tre gradini nell''angolo in alto a destra, dentro un rettangolo tratteggiato di 6 per 5 centimetri. Delle frecce spingono i gradini verso l''alto e verso destra. Nella seconda figura i lati spinti formano il rettangolo intero.'

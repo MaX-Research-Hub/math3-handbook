@@ -1,0 +1,8 @@
+# The labels and the alt text of figs/S7/s7-disc-limit.py in Italian.
+decimals: comma
+'(a)~a circle': '(a)~un cerchio'
+'half the circumference: $3.14 \times r$': 'metà circonferenza: $3.14 \times r$'
+'the other half': 'l''altra metà'
+'(b)~very many sectors': '(b)~tantissimi settori'
+alt:
+  s7-disc-limit: '(a) Un cerchio di raggio r. La metà in alto del suo bordo è disegnata spessa e scura, la metà in basso spessa e chiara. (b) Un rettangolo di altezza r. Il suo lato in alto è la metà scura del bordo e il suo lato in basso è la metà chiara, ognuno lungo 3,14 volte r.'

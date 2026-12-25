@@ -1,0 +1,7 @@
+# The labels and the alt text of figs/S7/s7-cubv-same-cubes.py in Italian.
+decimals: comma
+'(a)~a row': '(a)~una fila'
+'(b)~a wall': '(b)~un muro'
+'(c)~a staircase': '(c)~una scala'
+alt:
+  s7-cubv-same-cubes: 'Tre solidi, ognuno formato dagli stessi 6 cubi: una fila di 6 cubi, un blocco lungo 3 cubi e alto 2, e una scala con colonne di 3, 2 e 1 cubi.'

@@ -1,0 +1,7 @@
+# The labels and the alt text of figs/S7/s7-shp-regular.py in Italian.
+decimals: comma
+'(a)~regular': '(a)~regolare'
+'(b)~equal sides only': '(b)~solo i lati uguali'
+'(c)~equal angles only': '(c)~solo gli angoli uguali'
+alt:
+  s7-shp-regular: 'Tre figure. Un esagono regolare con un trattino su ogni lato e un arco in ogni vertice. Un esagono con un trattino su ogni lato ma con gli angoli di due misure diverse. Un rettangolo con un quadratino in ogni vertice ma con due lati lunghi e due corti.'

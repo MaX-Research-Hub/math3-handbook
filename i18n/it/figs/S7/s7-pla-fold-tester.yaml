@@ -1,0 +1,8 @@
+# The labels and the alt text of figs/S7/s7-pla-fold-tester.py in Italian.
+decimals: comma
+'(a)~fold once': '(a)~piega una volta'
+'(b)~fold edge on edge': '(b)~bordo su bordo'
+'(c)~a right angle': '(c)~un angolo retto'
+'(d)~open: four right angles': '(d)~aperto: quattro angoli retti'
+alt:
+  s7-pla-fold-tester: 'Quattro passi. Un pezzo di carta strappata attraversato da una linea tratteggiata. Il pezzo di carta piegato a metà, con un bordo diritto in basso e una linea tratteggiata nel mezzo. Il pezzo di carta piegato di nuovo in un angolo, con il segno di angolo retto. Il pezzo di carta aperto, con due pieghe che si incrociano e quattro segni di angolo retto.'

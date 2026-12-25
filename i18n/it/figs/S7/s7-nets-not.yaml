@@ -1,0 +1,8 @@
+# The labels and the alt text of figs/S7/s7-nets-not.py in Italian.
+decimals: comma
+'(a)~two rows of three': '(a)~due file di tre'
+'(b)~one above, one below': '(b)~uno sopra, uno sotto'
+'(c)~a row of five': '(c)~una fila di cinque'
+'(d)~two above': '(d)~due sopra'
+alt:
+  s7-nets-not: 'Quattro figure di sei quadrati: due file di tre; una fila di quattro con un quadrato sopra il primo e uno sotto il terzo; una fila di cinque con un quadrato sopra; una fila di quattro con due quadrati vicini sopra.'

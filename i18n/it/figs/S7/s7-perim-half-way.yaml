@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/S7/s7-perim-half-way.py in Italian.
+decimals: comma
+'there: 8 + 5 = 13 cm': 'andata: 8 + 5 = 13 cm'
+'back: 8 + 5 = 13 cm': 'ritorno: 8 + 5 = 13 cm'
+alt:
+  s7-perim-half-way: 'Un rettangolo lungo 8 centimetri e largo 5 centimetri. Il lato in basso e il lato destro sono spessi e insieme misurano 8 più 5, cioè 13 centimetri. Il lato in alto e il lato sinistro sono tratteggiati e misurano ancora 13 centimetri.'

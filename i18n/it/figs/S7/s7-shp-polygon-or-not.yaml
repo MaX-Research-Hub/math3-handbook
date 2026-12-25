@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/S7/s7-shp-polygon-or-not.py in Italian.
+decimals: comma
+alt:
+  s7-shp-polygon-or-not: 'Sei figure, con le lettere da A a F. A ha cinque lati diritti. B è aperta: i suoi due estremi non si incontrano. C è una freccia con sette lati diritti. D ha un lato curvo. E è un triangolo. F è formata da quattro lati diritti e due di essi si incrociano.'

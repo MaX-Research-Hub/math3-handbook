@@ -1,0 +1,10 @@
+# The labels and the alt text of figs/S7/s7-cutm-practice.py in Italian.
+decimals: comma
+'9 cm': '9 cm'
+'5 cm': '5 cm'
+'4 cm': '4 cm'
+'10 cm': '10 cm'
+'6 cm': '6 cm'
+'11 cm': '11 cm'
+alt:
+  s7-cutm-practice: 'Quattro figure con le altezze tratteggiate. A: un parallelogramma con base 9 cm, lato obliquo 5 cm e altezza 4 cm. B: un triangolo con base 10 cm e altezza 6 cm. C: un triangolo ottusangolo con base 5 cm; la base è prolungata con una linea tratteggiata e l''altezza di 4 cm cade fuori. D: un trapezio con lati paralleli di 11 cm e 5 cm e altezza 4 cm.'

@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/S7/s7-symm-opening.py in Italian.
+decimals: comma
+'(a) paint on one half': '(a) colore su una metà'
+'(b) fold, press and open': '(b) piega, premi e apri'
+alt:
+  s7-symm-opening: 'Due fogli di carta. Sul primo c''è una macchia di colore a destra della piega. Sul secondo, dopo aver piegato e premuto, la macchia si è stampata anche a sinistra, e le due metà formano una farfalla.'

@@ -1,0 +1,9 @@
+# The labels and the alt text of figs/S7/s7-circum-opening.py in Italian.
+decimals: comma
+'50 cm': '50 cm'
+'start': 'partenza'
+'after one turn': 'dopo un giro'
+'157 cm': '157 cm'
+'the path of the chalk mark': 'la strada del segno di gesso'
+alt:
+  s7-circum-opening: 'Una ruota di bicicletta larga 50 cm con un segno di gesso in basso. Fa un giro completo per terra. Il segno di gesso sale sopra la ruota e torna giù 157 cm più avanti.'

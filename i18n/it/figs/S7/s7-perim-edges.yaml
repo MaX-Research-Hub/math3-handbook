@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/S7/s7-perim-edges.py in Italian.
+decimals: comma
+'(a)~count the edges: 14 cm': '(a)~conta i bordi: 14 cm'
+'(b)~Ben counts squares: 10 is wrong': '(b)~Ben conta i quadratini: 10 è sbagliato'
+alt:
+  s7-perim-edges: 'Due volte lo stesso rettangolo di 4 per 3 quadratini. A sinistra sono numerati i 14 bordi tutto intorno. A destra sono numerati i 10 quadratini lungo il bordo, che è un modo sbagliato di trovare il perimetro.'

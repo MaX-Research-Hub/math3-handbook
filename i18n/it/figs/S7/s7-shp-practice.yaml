@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/S7/s7-shp-practice.py in Italian.
+decimals: comma
+alt:
+  s7-shp-practice: 'Otto figure, con le lettere da A a H, con trattini, frecce e quadratini. A è un triangolo rettangolo con due lati uguali. B è un triangolo con un angolo ottuso. C è un rombo appoggiato su un vertice. D ha due angoli retti e una coppia di lati paralleli. E è un aquilone. F è un triangolo equilatero. G è un parallelogramma. H è un quadrato appoggiato su un vertice.'

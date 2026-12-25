@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/S7/s7-perim-walk.py in Italian.
+decimals: comma
+'(a)~4 + 5 + 3 = 12 cm': '(a)~4 + 5 + 3 = 12 cm'
+'(b)~4 + 2 + 2.5 + 2.5 + 2 = 13 cm': '(b)~4 + 2 + 2.5 + 2.5 + 2 = 13 cm'
+alt:
+  s7-perim-walk: 'Una formica cammina intorno a un triangolo con lati di 4, 5 e 3 centimetri, e intorno a una figura a forma di casa con lati di 4, 2, 2,5, 2,5 e 2 centimetri.'

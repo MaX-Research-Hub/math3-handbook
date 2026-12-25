@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/S7/s7-prot-game.py in Italian.
+decimals: comma
+alt:
+  s7-prot-game: 'Quattro carte, ognuna con un angolo e una lettera: P, Q, R e S.'

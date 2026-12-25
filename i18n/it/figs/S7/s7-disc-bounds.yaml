@@ -1,0 +1,8 @@
+# The labels and the alt text of figs/S7/s7-disc-bounds.py in Italian.
+decimals: comma
+'5 cm': '5 cm'
+'(a)~the square inside: 50 cm$^2$': '(a)~il quadrato dentro: 50 cm$^2$'
+'10 cm': '10 cm'
+'(b)~the square outside: 100 cm$^2$': '(b)~il quadrato fuori: 100 cm$^2$'
+alt:
+  s7-disc-bounds: '(a) Un cerchio di raggio 5 cm con un quadrato dentro. I vertici del quadrato stanno sul cerchio, e due linee tratteggiate dividono il quadrato in 4 triangoli. (b) Lo stesso cerchio dentro un quadrato di 10 cm per 10 cm.'

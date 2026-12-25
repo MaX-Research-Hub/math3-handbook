@@ -1,0 +1,8 @@
+# The labels and the alt text of figs/S7/s7-circum-three-diameters.py in Italian.
+decimals: comma
+'(a)~a circle': '(a)~un cerchio'
+'the circumference, laid straight': 'la circonferenza, stesa diritta'
+'a small piece': 'un pezzetto'
+'(b)~about 3 and a seventh diameters': '(b)~circa 3 diametri e un settimo'
+alt:
+  s7-circum-three-diameters: '(a) Un cerchio con il suo diametro d. (b) La circonferenza stesa diritta e, sotto, tre diametri in fila: avanza un pezzetto.'

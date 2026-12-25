@@ -1,0 +1,7 @@
+# The labels and the alt text of figs/S7/s7-pla-meet-or-not.py in Italian.
+decimals: comma
+'perpendicular': 'perpendicolari'
+'parallel': 'parallele'
+'not parallel: they meet': 'non parallele: si incontrano'
+alt:
+  s7-pla-meet-or-not: 'Tre coppie di rette. Due rette che si incontrano ad angolo retto. Due rette che restano sempre alla stessa distanza. Due rette che si avvicinano e si incontrano se vengono prolungate.'

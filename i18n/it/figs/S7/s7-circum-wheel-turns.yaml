@@ -1,0 +1,10 @@
+# The labels and the alt text of figs/S7/s7-circum-wheel-turns.py in Italian.
+decimals: comma
+'turn 1': 'giro 1'
+'157 cm': '157 cm'
+'turn 2': 'giro 2'
+'314 cm': '314 cm'
+'turn 3': 'giro 3'
+'471 cm': '471 cm'
+alt:
+  s7-circum-wheel-turns: 'Una ruota larga 50 cm all''inizio di una strada e dopo uno, due e tre giri. Il segno di gesso tocca il terreno a 0, 157, 314 e 471 cm.'

@@ -1,0 +1,8 @@
+# The labels and the alt text of figs/S7/s7-cubv-tank.py in Italian.
+decimals: comma
+'50 cm': '50 cm'
+'30 cm': '30 cm'
+'40 cm': '40 cm'
+'20 cm': '20 cm'
+alt:
+  s7-cubv-tank: 'Un acquario di vetro lungo 50 cm, largo 40 cm e alto 30 cm. L''acqua è profonda 20 cm.'

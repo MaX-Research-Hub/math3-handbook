@@ -1,0 +1,9 @@
+# The labels and the alt text of figs/S7/s7-disc-parts.py in Italian.
+decimals: comma
+'4 cm': '4 cm'
+'(a)~a semicircle': '(a)~un semicerchio'
+'6 cm': '6 cm'
+'(b)~a quarter circle': '(b)~un quarto di cerchio'
+'(c)~one sixth of a circle': '(c)~un sesto di cerchio'
+alt:
+  s7-disc-parts: '(a) Un semicerchio con raggio di 4 cm. (b) Un quarto di cerchio con raggio di 6 cm e un angolo retto. (c) Un settore con un angolo di 60 gradi e un raggio di 6 cm.'

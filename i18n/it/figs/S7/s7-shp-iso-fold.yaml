@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/S7/s7-shp-iso-fold.py in Italian.
+decimals: comma
+'(a)~isosceles': '(a)~isoscele'
+'(b)~equilateral': '(b)~equilatero'
+alt:
+  s7-shp-iso-fold: 'Due triangoli. Un triangolo isoscele ABC con una linea tratteggiata di piega da A al punto medio M di BC; gli angoli in B e C hanno ciascuno un archetto. Un triangolo equilatero con tre linee tratteggiate di piega, una da ogni vertice al punto medio del lato opposto, e 60 gradi in ogni vertice.'

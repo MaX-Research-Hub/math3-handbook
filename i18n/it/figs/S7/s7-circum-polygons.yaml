@@ -1,0 +1,7 @@
+# The labels and the alt text of figs/S7/s7-circum-polygons.py in Italian.
+decimals: comma
+'(a)~6 sides: 3.00 m': '(a)~6 lati: 3.00 m'
+'(b)~12 sides: 3.11 m': '(b)~12 lati: 3.11 m'
+'(c)~24 sides: 3.13 m': '(c)~24 lati: 3.13 m'
+alt:
+  s7-circum-polygons: 'Tre cerchi di diametro 1 m. Dentro ci sono poligoni regolari con 6, 12 e 24 lati. I loro perimetri sono 3,00 m, 3,11 m e 3,13 m.'

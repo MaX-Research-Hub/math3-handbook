@@ -1,0 +1,8 @@
+# The labels and the alt text of figs/S7/s7-ready-grid.py in Italian.
+decimals: comma
+'cm': 'cm'
+'(a)~a pencil': '(a)~una matita'
+'(b)~count the squares': '(b)~conta i quadratini'
+'(c)~an L shape': '(c)~una figura a L'
+alt:
+  s7-ready-grid: 'Una matita sopra un righello dalla tacca di 2 centimetri a quella di 8,5 centimetri. Una figura fatta di righe di 4, 5 e 2 quadratini. Una figura a L con lati di 8, 6, 3 e 2 centimetri.'

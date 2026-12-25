@@ -1,0 +1,7 @@
+# The labels and the alt text of figs/S7/s7-circum-track.py in Italian.
+decimals: comma
+'start of lane 1': 'partenza corsia 1'
+'start of lane 2': 'partenza corsia 2'
+'run this way': 'si corre di qua'
+alt:
+  s7-circum-track: 'Una pista di atletica, con le corsie disegnate più larghe di come sono, con due rettilinei di 85 m e un semicerchio a ogni estremità. La linea interna della corsia 1 segue semicerchi di diametro 70 m. La corsia 2 sta all''esterno, e la sua linea di partenza è più avanti di quella della corsia 1.'

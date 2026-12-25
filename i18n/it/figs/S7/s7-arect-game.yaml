@@ -1,0 +1,8 @@
+# The labels and the alt text of figs/S7/s7-arect-game.py in Italian.
+decimals: comma
+'Lan': 'Lan'
+'area 6, fence 14': 'area 6, recinzione 14'
+'Ben': 'Ben'
+'area 9, fence 12': 'area 9, recinzione 12'
+alt:
+  s7-arect-game: 'Carta quadrettata con due figure. A sinistra, due dadi mostrano 6 e 1, e Lan ha disegnato un rettangolo di 6 quadratini per 1, con area 6 e perimetro 14. A destra, due dadi mostrano 3 e 3, e Ben ha disegnato un quadrato 3 per 3, con area 9 e perimetro 12.'

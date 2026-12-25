@@ -1,0 +1,7 @@
+# The labels and the alt text of figs/S7/s7-disc-radius-squares.py in Italian.
+decimals: comma
+'(a)~4 radius squares': '(a)~4 quadrati del raggio'
+'0.14 of a square': '0.14 di quadrato'
+'(b)~the circle: about 3.14 radius squares': '(b)~il cerchio: circa 3.14 quadrati del raggio'
+alt:
+  s7-disc-radius-squares: '(a) Un cerchio dentro un quadrato. Due linee tratteggiate dividono il quadrato in 4 quadrati più piccoli, ognuno con il lato uguale al raggio. I 4 angoli fuori dal cerchio sono grigi. (b) Tre quadrati del raggio uno accanto all''altro e una striscia sottile: insieme sono grandi come il cerchio.'

@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/S7/s7-ready-shapes.py in Italian.
+decimals: comma
+'(a)~flat shapes': '(a)~figure piane'
+'(b)~solid shapes': '(b)~solidi'
+alt:
+  s7-ready-shapes: 'Sei figure piane, da A a F: tre rettangoli, uno dei quali un quadrato girato, due triangoli e un cerchio. Quattro solidi, da P a S: un cilindro, un cubo, un cono e una sfera.'

@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/S7/s7-symm-pinwheel.py in Italian.
+decimals: comma
+'(a) start': '(a) inizio'
+'(b) after a quarter turn': '(b) dopo un quarto di giro'
+alt:
+  s7-symm-pinwheel: 'Due girandole con quattro pale. Nella prima, la pala a destra è segnata con un punto. Nella seconda, dopo un quarto di giro, la pala segnata è in alto, e la girandola sembra la stessa.'

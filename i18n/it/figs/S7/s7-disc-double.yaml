@@ -1,0 +1,10 @@
+# The labels and the alt text of figs/S7/s7-disc-double.py in Italian.
+decimals: comma
+'radius 1 cm': 'raggio 1 cm'
+'4 squares': '4 quadratini'
+'radius 2 cm': 'raggio 2 cm'
+'16 squares': '16 quadratini'
+'radius 3 cm': 'raggio 3 cm'
+'36 squares': '36 quadratini'
+alt:
+  s7-disc-double: 'Tre cerchi su quadretti di 1 cm, uno accanto all''altro. Il primo ha raggio 1 cm e sta in un quadrato di 4 quadratini. Il secondo ha raggio 2 cm e sta in un quadrato di 16 quadratini. Il terzo ha raggio 3 cm e sta in un quadrato di 36 quadratini.'

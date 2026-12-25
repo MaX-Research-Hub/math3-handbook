@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/S7/s7-nets-dice.py in Italian.
+decimals: comma
+'(a)~a cross': '(a)~una croce'
+'(b)~a row of four': '(b)~una fila di quattro'
+alt:
+  s7-nets-dice: '(a) Una croce di sei quadrati. Il quadrato in alto porta 1, quello a sinistra 2 e quello in basso 3. (b) Una fila di quattro quadrati con un quadrato sopra il secondo e uno sotto il terzo. Il primo quadrato della fila porta 1, il secondo 4 e il quadrato sopra il secondo porta 2.'

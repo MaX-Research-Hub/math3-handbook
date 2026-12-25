@@ -1,0 +1,8 @@
+# The labels and the alt text of figs/S7/s7-pla-turns.py in Italian.
+decimals: comma
+'(a)~quarter turn': '(a)~un quarto di giro'
+'(b)~half turn': '(b)~mezzo giro'
+'(c)~three quarter turn': '(c)~tre quarti di giro'
+'(d)~full turn': '(d)~un giro completo'
+alt:
+  s7-pla-turns: 'Una lancetta che inizia puntando in alto ruota in senso orario. Dopo un quarto di giro punta a destra. Dopo un mezzo giro punta in basso. Dopo tre quarti di giro punta a sinistra. Dopo un giro completo punta di nuovo in alto.'

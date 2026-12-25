@@ -1,0 +1,7 @@
+# The labels and the alt text of figs/S7/s7-pla-robot-game.py in Italian.
+decimals: comma
+'F': 'A'
+'R': 'D'
+'L': 'S'
+alt:
+  s7-pla-robot-game: 'Una griglia di 6 per 4 caselle. Un robot sta nella casella in basso a sinistra e guarda verso l''alto. In quattro caselle ci sono dei sassi. Una bandiera è nella riga in alto. Un percorso sale di due caselle, va a destra di tre caselle e sale di una casella fino alla bandiera. Sotto la griglia ci sono otto carte: A A D A A A S A.'

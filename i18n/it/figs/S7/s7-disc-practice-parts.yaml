@@ -1,0 +1,8 @@
+# The labels and the alt text of figs/S7/s7-disc-practice-parts.py in Italian.
+decimals: comma
+'10 cm': '10 cm'
+'6 cm': '6 cm'
+'the hole: radius 2 cm': 'il buco: raggio 2 cm'
+'8 cm': '8 cm'
+alt:
+  s7-disc-practice-parts: 'Tre figure. (a) Un rettangolo lungo 10 cm e alto 6 cm con un semicerchio sul lato destro. (b) Un quadrato di 8 cm con un buco rotondo di raggio 2 cm al centro. (c) Un rettangolo lungo 10 cm e alto 8 cm con un semicerchio di diametro 10 cm ritagliato dal lato in alto.'

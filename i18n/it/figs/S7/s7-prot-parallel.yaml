@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/S7/s7-prot-parallel.py in Italian.
+decimals: comma
+alt:
+  s7-prot-parallel: 'Un triangolo ABC con una retta che passa per C parallela ad AB. L''angolo in A si riproduce in C a sinistra, e l''angolo in B si riproduce in C a destra.'

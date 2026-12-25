@@ -1,0 +1,6 @@
+# The labels and the alt text of figs/S7/s7-arect-fraction.py in Italian.
+decimals: comma
+'(a)~1 of 6 parts': '(a)~1 parte su 6'
+'(b)~6 of 12 parts': '(b)~6 parti su 12'
+alt:
+  s7-arect-fraction: 'Due quadrati di 1 metro per 1 metro. (a) Il quadrato è diviso in 2 colonne e 3 righe; il rettangolo di mezzo metro per un terzo di metro nell''angolo è una delle 6 parti. (b) Il quadrato è diviso in 4 colonne e 3 righe; il rettangolo di tre quarti di metro per due terzi di metro copre 6 delle 12 parti.'

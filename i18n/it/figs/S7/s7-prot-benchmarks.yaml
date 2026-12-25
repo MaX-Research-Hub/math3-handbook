@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/S7/s7-prot-benchmarks.py in Italian.
+decimals: comma
+alt:
+  s7-prot-benchmarks: 'Sei angoli con un lato rivolto verso destra: 30, 45, 60, 90, 120 e 150 gradi.'

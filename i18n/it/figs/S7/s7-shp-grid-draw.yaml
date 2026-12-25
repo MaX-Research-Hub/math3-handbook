@@ -1,0 +1,4 @@
+# The labels and the alt text of figs/S7/s7-shp-grid-draw.py in Italian.
+decimals: comma
+alt:
+  s7-shp-grid-draw: 'Carta quadrettata, larga 14 quadratini e alta 4, con tre figure con i vertici negli incroci: un trapezio, un parallelogramma e un aquilone. Le frecce indicano i lati paralleli e i trattini indicano i lati uguali.'

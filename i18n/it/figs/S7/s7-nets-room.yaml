@@ -1,0 +1,13 @@
+# The labels and the alt text of figs/S7/s7-nets-room.py in Italian.
+decimals: comma
+'floor': 'pavimento'
+'not painted': 'non dipinto'
+'front': 'davanti'
+'back wall': 'parete di fondo'
+'left': 'sinistra'
+'right': 'destra'
+'ceiling': 'soffitto'
+'door': 'porta'
+'window': 'finestra'
+alt:
+  s7-nets-room: 'Lo sviluppo di una stanza: il pavimento al centro, quattro pareti intorno e il soffitto oltre la parete di fondo. La parete davanti ha una porta e la parete destra ha una finestra.'

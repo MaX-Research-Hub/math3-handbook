@@ -1,0 +1,8 @@
+# The labels and the alt text of figs/S7/s7-circum-parts.py in Italian.
+decimals: comma
+'radius': 'raggio'
+'(a)~the centre and radii': '(a)~il centro e i raggi'
+'diameter': 'diametro'
+'(b)~a diameter': '(b)~un diametro'
+alt:
+  s7-circum-parts: '(a) Un cerchio con il centro O e quattro raggi che vanno dal centro al cerchio; uno è OA. (b) Lo stesso cerchio con un diametro BC che passa per il centro, fatto di due raggi uguali.'

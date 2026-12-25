@@ -1,0 +1,12 @@
+# The labels and the alt text of figs/S7/s7-nets-fold.py in Italian.
+decimals: comma
+'bottom': 'sotto'
+'left': 'sinistra'
+'right': 'destra'
+'back': 'dietro'
+'front': 'davanti'
+'top': 'sopra'
+'(a)~the net': '(a)~lo sviluppo'
+'(b)~the cube': '(b)~il cubo'
+alt:
+  s7-nets-fold: '(a) Una croce di sei quadrati con le parole dietro, sinistra, sotto, destra, davanti e sopra. (b) Un cubo con le parole sopra, davanti e destra sulle facce che si vedono.'

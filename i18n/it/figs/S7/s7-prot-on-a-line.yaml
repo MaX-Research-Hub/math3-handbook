@@ -1,0 +1,5 @@
+# The labels and the alt text of figs/S7/s7-prot-on-a-line.py in Italian.
+decimals: comma
+'(b) what is the third angle?': '(b) quanto misura il terzo angolo?'
+alt:
+  s7-prot-on-a-line: 'Due rette. Nella (a) una semiretta forma angoli di 50 e 130 gradi. Nella (b) due semirette formano 40, 75 e un angolo da trovare.'

@@ -138,7 +138,7 @@ Per la (a) usa $|z|^2 = z\overline{z}$. Per la (b), un numero $w$ con $\overline
 $$ \overline{w} = \frac{\overline{z} + 1}{\overline{z} - 1} = \frac{\frac{1}{z} + 1}{\frac{1}{z} - 1} = \frac{1 + z}{1 - z} = -w. $$
 Quindi $\operatorname{Re} w = \frac{w + \overline{w}}{2} = 0$. Inoltre $w \ne 0$ perché $z \ne -1$. Quindi $w$ è puramente immaginario.
 
-(c) Sia $u = z - 1$ e $v = z + 1$. Allora $\overline{u}v = |u|^2 \frac{v}{u} = |u|^2 w$ è puramente immaginario. Per i'@rem:plane-dot le frecce da $1$ a $z$ e da $-1$ a $z$ sono perpendicolari. Quindi il triangolo con vertici $-1$, $1$ e $z$ ha un angolo retto in $z$. È l'angolo inscritto in una semicirconferenza (@thm:dot-thales): il segmento da $-1$ a $1$ è un diametro della circonferenza $|z| = 1$.
+(c) Sia $u = z - 1$ e $v = z + 1$. Allora $\overline{u}v = |u|^2 \frac{v}{u} = |u|^2 w$ è puramente immaginario. Per l'@rem:plane-dot le frecce da $1$ a $z$ e da $-1$ a $z$ sono perpendicolari. Quindi il triangolo con vertici $-1$, $1$ e $z$ ha un angolo retto in $z$. È l'angolo inscritto in una semicirconferenza (@thm:dot-thales): il segmento da $-1$ a $1$ è un diametro della circonferenza $|z| = 1$.
 :::
 
 ::: hint exr:plane-square-turn

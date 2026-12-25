@@ -41,7 +41,7 @@ Per $z = a + bi$ si ha $iz = -b + ai$, il punto $(-b, a)$. La @sec:angle mostra 
 ::: lean prop:plane-i-turn
 :::
 
-Verifica con i'@rem:plane-dot: $\overline{z} \cdot iz = i|z|^2$ è puramente immaginario, quindi le frecce di $z$ e $iz$ sono perpendicolari (@fig:plane-turn (a)), e $|iz| = |i|\,|z| = |z|$.
+Verifica con l'@rem:plane-dot: $\overline{z} \cdot iz = i|z|^2$ è puramente immaginario, quindi le frecce di $z$ e $iz$ sono perpendicolari (@fig:plane-turn (a)), e $|iz| = |i|\,|z| = |z|$.
 
 ::: figure fig:plane-turn {fig=s23-plane-turn width=0.85}
 (a) La freccia di $iz = -b + ai$ è la freccia di $z = a + bi$ ruotata di $90^\circ$ attorno a 0. (b) Moltiplica ogni punto di una figura $H$ per $i$: la figura ruota di $90^\circ$. Quattro quarti di giro la riportano com'era, perché $i^4 = 1$.

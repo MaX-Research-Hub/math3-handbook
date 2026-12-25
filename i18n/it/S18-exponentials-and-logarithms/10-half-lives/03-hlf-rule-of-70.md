@@ -24,7 +24,7 @@ $$ \frac{r}{1 + r} < \ln(1 + r) < r. $$
 :::
 
 ::: proof
-Poniamo $x = \ln(1 + r)$, così che $e^x = 1 + r$. Poiché $r \ne 0$, $1 + r \ne 1$, e quindi $x \ne 0$. Per il @rem:hlf-tangent, $e^x > 1 + x$, cioè $1 + r > 1 + \ln(1 + r)$. Quindi $\ln(1 + r) < r$. Poi usiamo il @rem:hlf-tangent con $-x$: $e^{-x} > 1 - x$. Qui $e^{-x} = \frac{1}{1 + r}$, quindi $\frac{1}{1 + r} > 1 - \ln(1 + r)$, e
+Poniamo $x = \ln(1 + r)$, così che $e^x = 1 + r$. Poiché $r \ne 0$, $1 + r \ne 1$, e quindi $x \ne 0$. Per l'@rem:hlf-tangent, $e^x > 1 + x$, cioè $1 + r > 1 + \ln(1 + r)$. Quindi $\ln(1 + r) < r$. Poi usiamo l'@rem:hlf-tangent con $-x$: $e^{-x} > 1 - x$. Qui $e^{-x} = \frac{1}{1 + r}$, quindi $\frac{1}{1 + r} > 1 - \ln(1 + r)$, e
 $$ \ln(1 + r) > 1 - \frac{1}{1 + r} = \frac{r}{1 + r}. $$
 :::
 

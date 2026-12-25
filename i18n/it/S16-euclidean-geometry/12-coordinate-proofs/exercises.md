@@ -154,5 +154,5 @@ Usa la collocazione della @sec:cop-centres, e sia $N$ il punto medio di $OH$.
 
 (c) Mostra che questa distanza è metà del raggio della circonferenza circoscritta $R = OB$.
 
-(d) Spiega perché (b) e (c) dimostrano che i nove punti del @rem:ctr-nine-point stanno sulla circonferenza di centro $N$ e raggio $\frac12 R$.
+(d) Spiega perché (b) e (c) dimostrano che i nove punti dell'@rem:ctr-nine-point stanno sulla circonferenza di centro $N$ e raggio $\frac12 R$.
 :::

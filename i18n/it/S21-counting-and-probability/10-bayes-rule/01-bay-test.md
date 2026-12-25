@@ -59,7 +59,7 @@ $$ P(I \mid T^{c}) = \frac{10}{9415} \approx 0.0011. $$
 Per una malattia rara, un risultato negativo è un forte indizio. Un risultato positivo è un indizio più debole di quanto pensa la maggior parte delle persone, perché il gruppo dei sani è molto numeroso. Una piccola parte di un gruppo grande può essere più numerosa di una grande parte di un gruppo piccolo.
 
 ::: pitfall pit:bay-base-rate (Dimenticare la prevalenza)
-La sensibilità 90% è $P(T \mid I)$. La domanda riguarda $P(I \mid T)$. Confonderle è l'errore della @pit:cnd-prosecutor, e ignora la prevalenza. Ogni volta che leggi «il test è affidabile al 90%», chiediti: quante persone nel gruppo hanno la malattia, e quanti falsi positivi vengono dai sani?
+La sensibilità 90% è $P(T \mid I)$. La domanda riguarda $P(I \mid T)$. Confonderle è l'errore del @pit:cnd-prosecutor, e ignora la prevalenza. Ogni volta che leggi «il test è affidabile al 90%», chiediti: quante persone nel gruppo hanno la malattia, e quanti falsi positivi vengono dai sani?
 :::
 
 ::: check chk:bay-test

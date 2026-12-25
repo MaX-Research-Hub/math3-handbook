@@ -120,7 +120,7 @@ $\mathbf{u} \cdot \mathbf{v} = a + b$, $\lVert \mathbf{u} \rVert = \sqrt{a^2 + b
 :::
 
 ::: solution exr:dot-sum-of-squares
-Per i'@rem:dot-bound, $|a + b| \le \sqrt{a^2 + b^2}\,\sqrt{2}$. Entrambi i membri non sono negativi, quindi possiamo elevarli al quadrato: $(a + b)^2 \le 2(a^2 + b^2)$. L'uguaglianza vale quando $\cos\theta = \pm 1$ oppure $\mathbf{u} = \mathbf{0}$, cioè quando $(a, b)$ è un multiplo di $(1, 1)$: esattamente quando $a = b$. Direttamente: $2(a^2 + b^2) - (a + b)^2 = (a - b)^2 \ge 0$.
+Per l'@rem:dot-bound, $|a + b| \le \sqrt{a^2 + b^2}\,\sqrt{2}$. Entrambi i membri non sono negativi, quindi possiamo elevarli al quadrato: $(a + b)^2 \le 2(a^2 + b^2)$. L'uguaglianza vale quando $\cos\theta = \pm 1$ oppure $\mathbf{u} = \mathbf{0}$, cioè quando $(a, b)$ è un multiplo di $(1, 1)$: esattamente quando $a = b$. Direttamente: $2(a^2 + b^2) - (a + b)^2 = (a - b)^2 \ge 0$.
 :::
 
 ::: hint exr:dot-bisector
@@ -144,7 +144,7 @@ Dimostra che $\lVert \mathbf{u} + \mathbf{v} \rVert^2 \le (\lVert \mathbf{u} \rV
 :::
 
 ::: solution exr:dot-triangle-inequality
-Per l'@eq:dot-square-sum e i'@rem:dot-bound,
+Per l'@eq:dot-square-sum e l'@rem:dot-bound,
 $$ \lVert \mathbf{u} + \mathbf{v} \rVert^2 = \lVert \mathbf{u} \rVert^2 + 2\,\mathbf{u} \cdot \mathbf{v} + \lVert \mathbf{v} \rVert^2 \le \lVert \mathbf{u} \rVert^2 + 2\lVert \mathbf{u} \rVert \, \lVert \mathbf{v} \rVert + \lVert \mathbf{v} \rVert^2 = (\lVert \mathbf{u} \rVert + \lVert \mathbf{v} \rVert)^2. $$
 Entrambi i membri sono moduli, quindi non sono negativi, e possiamo estrarre le radici quadrate. Il @pit:sum-of-lengths diceva che i moduli non si sommano. Questa disuguaglianza dice che il modulo di una somma non è mai maggiore della somma dei moduli.
 :::

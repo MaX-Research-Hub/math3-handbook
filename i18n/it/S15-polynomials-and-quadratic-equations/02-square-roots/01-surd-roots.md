@@ -59,7 +59,7 @@ Per ogni numero $a$, $\sqrt{a^2} = |a|$.
 :::
 
 ::: proof
-Il numero $|a|$ è 0 o positivo. Il suo quadrato è $|a|^2 = a^2$: per $a \ge 0$ è $a \cdot a$, e per $a < 0$ è $(-a)(-a) = a^2$. Quindi $|a|$ è il numero che è 0 o positivo e ha quadrato $a^2$. Per il @rem:surd-sqrt questo numero è $\sqrt{a^2}$.
+Il numero $|a|$ è 0 o positivo. Il suo quadrato è $|a|^2 = a^2$: per $a \ge 0$ è $a \cdot a$, e per $a < 0$ è $(-a)(-a) = a^2$. Quindi $|a|$ è il numero che è 0 o positivo e ha quadrato $a^2$. Per l'@rem:surd-sqrt questo numero è $\sqrt{a^2}$.
 :::
 
 La @fig:surd-abs mostra i due casi sul grafico. Per $x \ge 0$ il grafico di $\sqrt{x^2}$ è la retta $y = x$, e per $x < 0$ è la retta $y = -x$.

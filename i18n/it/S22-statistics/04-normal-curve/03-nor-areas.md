@@ -49,7 +49,7 @@ Sia $z$ un numero reale e $a < b$. Allora:
 :::
 
 ::: proof
-Usiamo l'area totale 1 del @rem:nor-area-one, e il fatto che una retta ha area 0 (@prop:nor-point).
+Usiamo l'area totale 1 dell'@rem:nor-area-one, e il fatto che una retta ha area 0 (@prop:nor-point).
 
 1. La retta verticale in $z$ divide la regione sotto la curva nella parte a sinistra di $z$ e la parte a destra. Le loro aree hanno somma 1. Quindi l'area a destra è $1 - \Phi(z)$.
 

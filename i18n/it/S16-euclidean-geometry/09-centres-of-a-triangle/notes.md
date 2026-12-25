@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Due dei quattro centri si trovano negli *Elementi* di Euclide. Il Libro IV, Proposizione 4, inscrive una circonferenza in un triangolo dato: Euclide divide a metà due angoli, prende il loro punto d'incontro come centro e dimostra che le perpendicolari ai tre lati sono uguali [@joyce1996iv4]. La Proposizione 5 circoscrive una circonferenza a un triangolo, con due assi [@joyce1996iv5]. Euclide non afferma che la terza bisettrice passa per lo stesso punto, anche se le sue dimostrazioni lo mostrano [@heath1908].
 
-Archimede, nel III secolo a.C., scrisse un libro sull'equilibrio delle figure piane. Vi dimostrò che il centro di gravità di un triangolo sta su ciascuna mediana e quindi nel punto dove le mediane si incontrano [@heath1897]. Il ragionamento con le strisce sottili nel @rem:ctr-balance è una versione abbreviata della sua dimostrazione.
+Archimede, nel III secolo a.C., scrisse un libro sull'equilibrio delle figure piane. Vi dimostrò che il centro di gravità di un triangolo sta su ciascuna mediana e quindi nel punto dove le mediane si incontrano [@heath1897]. Il ragionamento con le strisce sottili nell'@rem:ctr-balance è una versione abbreviata della sua dimostrazione.
 
 La concorrenza delle altezze non si trova negli *Elementi*. I geometri greci forse la conoscevano: un lemma attribuito ad Archimede e un passo di Pappo la usano senza dimostrazione. Una delle più antiche dimostrazioni stampate è nel *Cursus Mathematicus* di Pierre Hérigone, del 1634. La dimostrazione con il triangolo più grande nel @thm:ctr-orthocentre fu pubblicata da François-Joseph Servois nel 1804, e Carl Friedrich Gauss la ripresentò nel 1810. Il nome «ortocentro» arrivò solo negli anni Sessanta dell'Ottocento [@mackay1883].
 

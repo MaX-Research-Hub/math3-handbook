@@ -19,12 +19,12 @@ Sia $a_k \ge 0$ per ogni $k$. Se esiste un numero $M$ tale che $S_n \le M$ per o
 ::: proof
 Costruiamo intervalli chiusi $[L_0, R_0]$, $[L_1, R_1]$, $\dots$, ciascuno contenuto nel precedente e largo la metà. Ogni intervallo ha due proprietà: qualche somma parziale è maggiore o uguale al suo estremo sinistro, e nessuna somma parziale supera il suo estremo destro. Il primo intervallo è $[S_1, M]$. Se $[L, R]$ è stato costruito, sia $c = \frac{L + R}{2}$ il suo punto medio. Se qualche somma parziale è maggiore o uguale a $c$, l'intervallo successivo è $[c, R]$. Altrimenti è $[L, c]$. In entrambi i casi le due proprietà valgono ancora.
 
-Le ampiezze sono $\frac{M - S_1}{2^j}$ e diventano piccole quanto si vuole. Per il @rem:rexp-complete, esattamente un numero reale $S$ appartiene a tutti gli intervalli. Sta in $[S_1, M]$, quindi $S \le M$.
+Le ampiezze sono $\frac{M - S_1}{2^j}$ e diventano piccole quanto si vuole. Per l'@rem:rexp-complete, esattamente un numero reale $S$ appartiene a tutti gli intervalli. Sta in $[S_1, M]$, quindi $S \le M$.
 
 Ora sia $\varepsilon > 0$. Scegliamo $j$ tale che l'ampiezza di $[L_j, R_j]$ sia minore di $\varepsilon$. Qualche somma parziale $S_N$ è maggiore o uguale a $L_j$. Le somme parziali non decrescono mai, quindi $S_n \ge L_j$ per ogni $n \ge N$. Inoltre $S_n \le R_j$. Quindi sia $S_n$ sia $S$ stanno in $[L_j, R_j]$, e $|S_n - S| < \varepsilon$ per ogni $n \ge N$.
 :::
 
-La dimostrazione si basa sul @rem:rexp-complete, che S18 ha accettato senza dimostrarlo. Senza questo fatto il teorema non vale: in un mondo di sole frazioni, una serie di frazioni con somme parziali limitate può non avere per somma una frazione. Le cifre decimali di $\sqrt2$ ne danno un esempio: $1 + 0.4 + 0.01 + 0.004 + \dots$
+La dimostrazione si basa sull'@rem:rexp-complete, che S18 ha accettato senza dimostrarlo. Senza questo fatto il teorema non vale: in un mondo di sole frazioni, una serie di frazioni con somme parziali limitate può non avere per somma una frazione. Le cifre decimali di $\sqrt2$ ne danno un esempio: $1 + 0.4 + 0.01 + 0.004 + \dots$
 
 ## Quadrati al denominatore
 

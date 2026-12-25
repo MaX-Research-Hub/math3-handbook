@@ -66,7 +66,7 @@ Per l'ultima affermazione, $D$ sta dalla parte di $AB$ che contiene $C$ (@lem:pr
 
 ::: check chk:ctr-concurrent
 1. Sono date tre rette, a due a due non parallele. Quanti punti possono appartenere a due delle rette?
-2. Nel @rem:ctr-method, perché non basta mostrare in un disegno che il punto $P$ comune a $\ell$ e $m$ appartiene a $n$?
+2. Nell'@rem:ctr-method, perché non basta mostrare in un disegno che il punto $P$ comune a $\ell$ e $m$ appartiene a $n$?
 3. In un triangolo $ABC$, $E$ è il punto medio di $AB$ e $D$ è il punto medio di $AC$. Perché i segmenti $BD$ e $CE$ si attraversano?
 4. Nel sistema di Hilbert l'enunciato di Pasch è un assioma. Da quale assioma di questo libro il Capitolo 1 lo ha dimostrato?
 :::

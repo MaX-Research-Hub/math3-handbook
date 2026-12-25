@@ -97,7 +97,7 @@ Un triangolo $ABC$ ha $AB = 7$, $BC = 8$ e $CA = 9$, e una circonferenza tocca i
 :::
 
 ::: pitfall pit:cir-touch-cross (Tangenti ad altre curve)
-Per una circonferenza, una retta con un solo punto in comune è la stessa cosa di una retta che tocca la circonferenza senza attraversarla, per il @rem:cir-one-side. Per altre curve le due idee differiscono. La retta $x = 1$ incontra la parabola $y = x^2$ solo nel punto $(1, 1)$, ma lì la attraversa, e non è tangente nel senso di S15. Non usare la definizione con un solo punto comune per curve diverse dalle circonferenze.
+Per una circonferenza, una retta con un solo punto in comune è la stessa cosa di una retta che tocca la circonferenza senza attraversarla, per l'@rem:cir-one-side. Per altre curve le due idee differiscono. La retta $x = 1$ incontra la parabola $y = x^2$ solo nel punto $(1, 1)$, ma lì la attraversa, e non è tangente nel senso di S15. Non usare la definizione con un solo punto comune per curve diverse dalle circonferenze.
 :::
 
 ::: check chk:cir-tangents

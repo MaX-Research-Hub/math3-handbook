@@ -82,7 +82,7 @@ Tre errori nascono dall'intervallo $(-\pi, \pi]$.
 
 1. Alcuni libri e calcolatrici usano l'intervallo $[0, 2\pi)$. Lì $\arg(-i) = 3\pi/2$, mentre in questo libro $\arg(-i) = -\pi/2$. Entrambi gli angoli danno la stessa semiretta. Di' sempre quale intervallo usi.
 2. L'arcotangente dà solo angoli tra $-\pi/2$ e $\pi/2$. Per $-1 - i$ si ha $b/a = 1$ e $\arctan 1 = \pi/4$, ma $-1 - i$ sta nel terzo quadrante, e $\arg(-1 - i) = -3\pi/4$ (@fig:polar-arctan). Trova prima il quadrante, poi usa l'@eq:polar-arg-formula.
-3. La somma $\arg z + \arg w$ può uscire dall'intervallo. Allora non è $\arg(zw)$, benché sia un argomento di $zw$. I'@rem:polar-arg-product nella Sezione 3 dà un esempio e la regola corretta.
+3. La somma $\arg z + \arg w$ può uscire dall'intervallo. Allora non è $\arg(zw)$, benché sia un argomento di $zw$. L'@rem:polar-arg-product nella Sezione 3 dà un esempio e la regola corretta.
 :::
 
 ::: figure fig:polar-arctan {fig=s23-polar-arctan width=0.5}

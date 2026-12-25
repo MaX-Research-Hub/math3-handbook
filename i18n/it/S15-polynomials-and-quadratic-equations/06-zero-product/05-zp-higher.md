@@ -17,7 +17,7 @@ Il fattore comune è $x$ e il resto è una differenza di due quadrati:
 $$ x^3 - 4x = x(x^2 - 4) = x(x - 2)(x + 2). $$
 Per il @cor:zp-three-factors, $x = 0$ oppure $x - 2 = 0$ oppure $x + 2 = 0$. Quindi le radici sono $-2$, 0 e 2. La @fig:zp-cubic le mostra come i tre punti in cui il grafico interseca l'asse $x$.
 
-Uno studente che divide per $x$ all'inizio ottiene $x^2 = 4$ e perde la radice 0, come nell'@pit:zp-divide.
+Uno studente che divide per $x$ all'inizio ottiene $x^2 = 4$ e perde la radice 0, come nel @pit:zp-divide.
 :::
 
 ::: figure fig:zp-cubic {fig=s15-zp-cubic width=0.5}

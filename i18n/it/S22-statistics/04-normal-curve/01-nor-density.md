@@ -44,7 +44,7 @@ Sia $f$ una curva di densità con $f(x) \le M$ per ogni $x$. Allora l'area sotto
 La regione sotto la curva sul numero $c$ è un segmento verticale da $(c, 0)$ a $(c, f(c))$. Sia $h > 0$. Il segmento è contenuto nel rettangolo con vertici $(c, 0)$ e $(c + h, M)$, che ha area $Mh$. Quindi l'area del segmento è un numero $A \ge 0$ con $A \le Mh$ per ogni $h > 0$. Se $A > 0$ e $M > 0$, la scelta $h = \frac{A}{2M}$ dà $A \le \frac{A}{2}$, il che è falso. Se $M = 0$, allora $A \le 0$. Quindi $A = 0$. Gli intervalli dell'enunciato differiscono da $[a, b]$ per uno o due numeri singoli, quindi le loro aree sono uguali.
 :::
 
-Per i dati, questo significa che a una curva di densità non importa se scriviamo «minore di» oppure «minore o uguale». Per i conteggi, come il numero di teste, importa, e torneremo su questo nell'@sec:nor-data.
+Per i dati, questo significa che a una curva di densità non importa se scriviamo «minore di» oppure «minore o uguale». Per i conteggi, come il numero di teste, importa, e torneremo su questo nella @sec:nor-data.
 
 ## La mediana di una curva di densità
 

@@ -91,7 +91,7 @@ Sia $ABC$ un triangolo con $AB = AC$, e siano $D$ ed $E$ i punti che dividono $B
 :::
 
 ::: exercise exr:cns-neusis-proof {level=3}
-Dimostra l'enunciato della @rem:cns-neusis: con $CD = CO = OB$ come nella @fig:cns-neusis, $\angle AOB = 3 \angle ODC$.
+Dimostra l'enunciato dell'@rem:cns-neusis: con $CD = CO = OB$ come nella @fig:cns-neusis, $\angle AOB = 3 \angle ODC$.
 :::
 
 ::: exercise exr:cns-pentagon {level=3}

@@ -116,4 +116,4 @@ Qual è la somma per $n = 2$, e perché la dimostrazione non funziona in quel ca
 1. Un amico dice che $(-8)^{1/3} = -2$. Un altro amico usa la formula di De Moivre con $-8 = 8(\cos\pi + i\sin\pi)$ e ottiene $1 + \sqrt{3}\,i$. Discutete chi ha ragione e che cosa ne dice il @pit:moivre-integer-only.
 2. Abbiamo definito $e^{i\theta}$ senza dimostrarlo. Discutete la differenza tra una definizione e un teorema in questo caso, e quali motivi rendono buona questa definizione.
 3. Dimostra che $\cos 3\theta = 4\cos^3\theta - 3\cos\theta$ con le formule di addizione applicate a $\cos(2\theta + \theta)$. Confronta il lavoro con la dimostrazione della @prop:moivre-triple.
-4. La notazione $e^{i\theta}$ va bene anche quando $\theta$ è misurato in gradi? Usa i'@rem:moivre-derivative nella tua risposta.
+4. La notazione $e^{i\theta}$ va bene anche quando $\theta$ è misurato in gradi? Usa l'@rem:moivre-derivative nella tua risposta.

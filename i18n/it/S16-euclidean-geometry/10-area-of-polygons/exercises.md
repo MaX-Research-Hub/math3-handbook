@@ -91,7 +91,7 @@ Un punto $P$ interno al triangolo $ABC$ è tale che $\operatorname{area}(PAB) = 
 :::
 
 ::: exercise exr:ara-fractions {level=3}
-Usa solo le parti (a), (b) e (c) dell'Assioma 7 e la regola che il quadrato unitario ha area 1. Dimostra, come nel @rem:ara-rectangle-axiom, che un rettangolo di lati $\tfrac23$ e $\tfrac54$ ha area $\tfrac56$.
+Usa solo le parti (a), (b) e (c) dell'Assioma 7 e la regola che il quadrato unitario ha area 1. Dimostra, come nell'@rem:ara-rectangle-axiom, che un rettangolo di lati $\tfrac23$ e $\tfrac54$ ha area $\tfrac56$.
 :::
 
 ::: exercise exr:ara-heron {level=3}

@@ -79,7 +79,7 @@ Trova la lunghezza della mediana $AM$ quando $a = 6$, $b = 5$ e $c = 7$.
 :::
 
 ::: exercise exr:dot-sum-of-squares {level=3}
-Applica i'@rem:dot-bound a $\mathbf{u} = (a, b)$ e $\mathbf{v} = (1, 1)$, e dimostra che $(a + b)^2 \le 2(a^2 + b^2)$ per tutti i numeri $a$ e $b$. Quando vale l'uguaglianza?
+Applica l'@rem:dot-bound a $\mathbf{u} = (a, b)$ e $\mathbf{v} = (1, 1)$, e dimostra che $(a + b)^2 \le 2(a^2 + b^2)$ per tutti i numeri $a$ e $b$. Quando vale l'uguaglianza?
 :::
 
 ::: exercise exr:dot-bisector {level=3}
@@ -91,7 +91,7 @@ Sia $ABCD$ un quadrato, sia $M$ il punto medio di $BC$ e sia $N$ il punto medio 
 :::
 
 ::: exercise exr:dot-triangle-inequality {level=3}
-Usa l'@eq:dot-square-sum e i'@rem:dot-bound per dimostrare che $\lVert \mathbf{u} + \mathbf{v} \rVert \le \lVert \mathbf{u} \rVert + \lVert \mathbf{v} \rVert$ per tutti i vettori $\mathbf{u}$ e $\mathbf{v}$. Confronta con il @pit:sum-of-lengths del Capitolo 1.
+Usa l'@eq:dot-square-sum e l'@rem:dot-bound per dimostrare che $\lVert \mathbf{u} + \mathbf{v} \rVert \le \lVert \mathbf{u} \rVert + \lVert \mathbf{v} \rVert$ per tutti i vettori $\mathbf{u}$ e $\mathbf{v}$. Confronta con il @pit:sum-of-lengths del Capitolo 1.
 :::
 
 ::: exercise exr:dot-altitudes {level=4 source=coxeter1967}

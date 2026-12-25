@@ -18,7 +18,7 @@ Per il @thm:pll-perpendicular-exists ogni vertice ha esattamente un'altezza. Il 
 
 Piega la carta lungo una retta per il vertice $A$, in modo che il lato $BC$ ricada su sé stesso, e sia $P$ il punto in cui la piega incontra la retta $BC$. Il foglio, piegandosi, porta la parte della retta $BC$ che sta da un lato della piega su quella che sta dall'altro lato. Quindi porta l'angolo tra la piega e la semiretta $PB$ sull'angolo tra la piega e la semiretta $PC$, e questi due angoli sono uguali. Formano una coppia di angoli adiacenti, quindi la loro somma è $180^\circ$, e ciascuno è $90^\circ$. La piega è la retta passante per $A$ perpendicolare a $BC$: è l'altezza da $A$.
 
-Quindi la domanda della pagina iniziale è: le tre altezze di un triangolo sono concorrenti? Il metodo del @rem:ctr-method non funziona subito, perché non conosciamo nessuna proprietà che descriva i punti di un'altezza, come invece le distanze uguali descrivono l'asse di un segmento. Trasformiamo allora le altezze negli assi di un triangolo più grande (@fig:ctr-orthocentre).
+Quindi la domanda della pagina iniziale è: le tre altezze di un triangolo sono concorrenti? Il metodo dell'@rem:ctr-method non funziona subito, perché non conosciamo nessuna proprietà che descriva i punti di un'altezza, come invece le distanze uguali descrivono l'asse di un segmento. Trasformiamo allora le altezze negli assi di un triangolo più grande (@fig:ctr-orthocentre).
 
 ::: theorem thm:ctr-orthocentre (Le altezze sono concorrenti)
 Le tre altezze di un triangolo $ABC$ si incontrano in un punto $H$.
@@ -57,6 +57,6 @@ Sia $AB = AC$, e sia $D$ il punto medio di $BC$. Per il @cor:cgr-isosceles-half 
 ::: check chk:ctr-orthocentre
 1. Un triangolo ha un angolo retto in $B$. Dove sta il suo ortocentro?
 2. Nella dimostrazione del @thm:ctr-orthocentre, quale teorema dà $BA' = AC$?
-3. Perché il metodo del @rem:ctr-method non funziona subito per le altezze?
+3. Perché il metodo dell'@rem:ctr-method non funziona subito per le altezze?
 4. Un triangolo isoscele ha $AB = AC = 5$ cm e $BC = 6$ cm. A che distanza dal lato $BC$ sta il suo baricentro?
 :::

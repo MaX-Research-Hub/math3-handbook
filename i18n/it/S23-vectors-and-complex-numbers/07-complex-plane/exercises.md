@@ -65,7 +65,7 @@ Usa il metodo dell'@ex:plane-sqrt per trovare le radici quadrate di $15 + 8i$ e 
 :::
 
 ::: exercise exr:plane-perpendicular {level=2}
-Usa i'@rem:plane-dot per stabilire se le frecce di $z$ e $w$ sono perpendicolari, parallele o né l'una né l'altra cosa.
+Usa l'@rem:plane-dot per stabilire se le frecce di $z$ e $w$ sono perpendicolari, parallele o né l'una né l'altra cosa.
 
 (a) $z = 3 + 2i$, $w = -2 + 3i$ (b) $z = 1 - 2i$, $w = -3 + 6i$ (c) $z = 2 + i$, $w = 1 + 3i$
 :::
@@ -97,7 +97,7 @@ Sia $k > 0$ un numero reale con $k \ne 1$.
 
 (b) Sia $|z| = 1$ e $z \ne \pm 1$. Dimostra che $\frac{z + 1}{z - 1}$ è puramente immaginario. Suggerimento: calcola il suo coniugato usando la (a).
 
-(c) Interpreta la (b) con i'@rem:plane-dot e con un teorema del Capitolo 3 sull'angolo inscritto in una semicirconferenza.
+(c) Interpreta la (b) con l'@rem:plane-dot e con un teorema del Capitolo 3 sull'angolo inscritto in una semicirconferenza.
 :::
 
 ::: exercise exr:plane-square-turn {level=3}

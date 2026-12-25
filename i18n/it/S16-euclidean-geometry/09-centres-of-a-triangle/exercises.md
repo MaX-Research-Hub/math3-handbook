@@ -89,7 +89,7 @@ Le tre mediane dividono un triangolo $ABC$ in sei triangoli piccoli. Dimostra ch
 :::
 
 ::: exercise exr:ctr-median-strips {level=2}
-Nel triangolo $ABC$ con la mediana $AD$, una retta parallela a $BC$ incontra $AB$ in $P$, $AC$ in $Q$ e $AD$ in $R$. Dimostra che $PR = RQ$. Questo è il passo sulle strisce nel @rem:ctr-balance.
+Nel triangolo $ABC$ con la mediana $AD$, una retta parallela a $BC$ incontra $AB$ in $P$, $AC$ in $Q$ e $AD$ in $R$. Dimostra che $PR = RQ$. Questo è il passo sulle strisce nell'@rem:ctr-balance.
 :::
 
 ::: exercise exr:ctr-centroid-mean {level=2}

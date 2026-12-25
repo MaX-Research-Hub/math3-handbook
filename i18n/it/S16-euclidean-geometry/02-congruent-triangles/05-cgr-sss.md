@@ -34,7 +34,7 @@ $$ \angle ACB = \angle ACG + \angle GCB = \angle AGC + \angle CGB = \angle AGB. 
 **Caso (c): $H$ oltre $A$.** Ora $A$ è compreso tra $H$ e $B$, e $A$ è interno all'angolo $\angle BCG$ e interno a $\angle BGC$. I due triangoli isosceli danno $\angle BCG = \angle BGC$ e $\angle ACG = \angle AGC$, come nel caso (a). Questa volta sottraiamo:
 $$ \angle ACB = \angle BCG - \angle ACG = \angle BGC - \angle AGC = \angle AGB. $$
 
-**Passo 3: la conclusione.** In ogni caso $CA = GA$, $\angle ACB = \angle AGB$ e $CB = GB$. Quindi LAL dà $\triangle CAB \cong \triangle GAB$, cioè $\triangle ABC \cong \triangle ABG$. Con $\triangle ABG \cong \triangle DEF$ del Passo 1 e la regola 3 del @rem:cgr-rules, si ottiene $\triangle ABC \cong \triangle DEF$.
+**Passo 3: la conclusione.** In ogni caso $CA = GA$, $\angle ACB = \angle AGB$ e $CB = GB$. Quindi LAL dà $\triangle CAB \cong \triangle GAB$, cioè $\triangle ABC \cong \triangle ABG$. Con $\triangle ABG \cong \triangle DEF$ del Passo 1 e la regola 3 dell'@rem:cgr-rules, si ottiene $\triangle ABC \cong \triangle DEF$.
 :::
 
 Questo risponde alla domanda iniziale del capitolo. Le lunghezze di tre aste determinano tutte e sei le parti del triangolo, anche i suoi angoli. Quindi un triangolo di aste non può cambiare forma se non cambia la lunghezza di un'asta. Quattro aste non determinano un quadrilatero: un quadrato e un rombo possono avere gli stessi quattro lati, come mostra la @fig:cgr-opening.

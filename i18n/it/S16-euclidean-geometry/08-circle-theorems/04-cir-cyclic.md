@@ -64,7 +64,7 @@ La tangente in $A$ e la corda $AB$ formano l'angolo $\angle TAB$. È uguale all'
 :::
 
 ::: proof
-Per il @thm:cir-tangent-radius, $\angle TAO = 90^\circ$. Per il @rem:cir-one-side, $B$ e $O$ stanno dalla stessa parte della tangente.
+Per il @thm:cir-tangent-radius, $\angle TAO = 90^\circ$. Per l'@rem:cir-one-side, $B$ e $O$ stanno dalla stessa parte della tangente.
 
 Se $AB$ è un diametro, allora $\angle TAB = 90^\circ$, e $\angle ACB = 90^\circ$ per il @cor:cir-semicircle.
 

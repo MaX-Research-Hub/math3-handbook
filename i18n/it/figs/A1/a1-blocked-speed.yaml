@@ -1,6 +1,6 @@
 'billions of operations per second': 'miliardi di operazioni al secondo'
 'by rows': 'per righe'
-'tiled, $t = 64$': 'a riquadri, $t = 64$'
+'tiled, $t = 64$': 'a tessere, $t = 64$'
 'by entries': 'per elementi'
 alt:
-  a1-blocked-speed: 'Tre linee per n = 128, 256, 512 e 1024, su una scala da 0 a 1. A riquadri, t = 64: scende da 0,86 a 0,56. Per righe: da 0,85 a 0,5. Per elementi, tratteggiata e la più bassa: 0,64, 0,31, 0,26 e 0,11.'
+  a1-blocked-speed: 'Tre linee per n = 128, 256, 512 e 1024, su una scala da 0 a 1. A tessere, t = 64: scende da 0,86 a 0,56. Per righe: da 0,85 a 0,5. Per elementi, tratteggiata e la più bassa: 0,64, 0,31, 0,26 e 0,11.'

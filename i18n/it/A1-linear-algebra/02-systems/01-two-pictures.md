@@ -14,7 +14,7 @@ Forse hai già risolto a scuola una coppia di questo tipo per sostituzione. La p
 
 ## L'immagine per righe
 
-Prendi un'equazione alla volta. Le coppie $(x, y)$ con $x - 2y = 1$ formano una [[line>|line]] nel piano; $(1, 0)$, $(3, 1)$ e $(5, 2)$ sono tre suoi punti. Le coppie con $3x + 2y = 11$ formano una seconda retta, passante per $(1, 4)$ e $(3, 1)$. Una soluzione del sistema deve soddisfare entrambe le equazioni, quindi è un punto su entrambe le rette. La @fig:row-picture-2d disegna le due rette. Si intersecano in $(3, 1)$, e puoi verificare quel punto in entrambe le equazioni: $3 - 2 = 1$ e $9 + 2 = 11$.
+Prendi un'equazione alla volta. Le coppie $(x, y)$ con $x - 2y = 1$ formano una [[line>|retta]] nel piano; $(1, 0)$, $(3, 1)$ e $(5, 2)$ sono tre suoi punti. Le coppie con $3x + 2y = 11$ formano una seconda retta, passante per $(1, 4)$ e $(3, 1)$. Una soluzione del sistema deve soddisfare entrambe le equazioni, quindi è un punto su entrambe le rette. La @fig:row-picture-2d disegna le due rette. Si intersecano in $(3, 1)$, e puoi verificare quel punto in entrambe le equazioni: $3 - 2 = 1$ e $9 + 2 = 11$.
 
 ::: figure fig:row-picture-2d {fig=a1-row-picture-2d width=0.55}
 L'immagine per righe dell'@eq:two-by-two. Ogni equazione è una retta, e la soluzione $(3, 1)$ è l'unico punto che appartiene a entrambe le rette.

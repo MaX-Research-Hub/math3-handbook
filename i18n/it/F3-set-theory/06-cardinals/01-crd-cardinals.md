@@ -89,7 +89,7 @@ Siano $A$ e $B$ insiemi con buon ordinamento.
 ::: lean prop:crd-compare
 :::
 
-Il punto 3 richiede buoni ordinamenti. Senza di essi, il confronto di due insiemi qualsiasi è equivalente all'assioma della scelta. Hartogs lo dimostrò nel 1915, con il teorema della sezione successiva. F1 lo ha enunciato nel @rem:card-axiom-of-choice.
+Il punto 3 richiede buoni ordinamenti. Senza di essi, il confronto di due insiemi qualsiasi è equivalente all'assioma della scelta. Hartogs lo dimostrò nel 1915, con il teorema della sezione successiva. F1 lo ha enunciato nell'@rem:card-axiom-of-choice.
 
 ::: pitfall
 L'ordinale $\omega + 1$ e il cardinale $|\omega + 1|$ sono insiemi diversi. L'ordinale $\omega + 1$ è $\omega \cup \{\omega\}$, mentre $|\omega + 1| = \omega = \aleph_0$. Un ordinale è un cardinale solo quando è iniziale, e la maggior parte degli ordinali infiniti non lo è.

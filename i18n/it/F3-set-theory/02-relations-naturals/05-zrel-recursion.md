@@ -56,7 +56,7 @@ $$ f(0) = a \quad \text{e} \quad f(S(n)) = g(f(n)) \text{ per ogni } n \in \omeg
 :::
 
 ::: proof
-Per il @thm:zrel-omega-peano, $(\omega, 0, s)$ è un sistema di Peano, quindi il @thm:recursion-theorem di F1 dà esattamente una tale $f$. La sua dimostrazione è una dimostrazione in ZF. Gli insiemi chiusi di quella dimostrazione sono sottoinsiemi di $\omega \times X$, quindi sono elementi dell'insieme $\mathcal{P}(\omega \times X)$. L'insieme dei chiusi si ricava da $\mathcal{P}(\omega \times X)$ per separazione, e la loro intersezione è un insieme per la @prop:zfc-intersection-set. Ogni altro passo è un passo di logica o un uso degli assiomi di Peano.
+Per il @thm:zrel-omega-peano, $(\omega, 0, s)$ è un sistema di Peano, quindi il @thm:recursion-theorem dà esattamente una tale $f$. La sua dimostrazione è una dimostrazione in ZF. Gli insiemi chiusi di quella dimostrazione sono sottoinsiemi di $\omega \times X$, quindi sono elementi dell'insieme $\mathcal{P}(\omega \times X)$. L'insieme dei chiusi si ricava da $\mathcal{P}(\omega \times X)$ per separazione, e la loro intersezione è un insieme per la @prop:zfc-intersection-set. Ogni altro passo è un passo di logica o un uso degli assiomi di Peano.
 :::
 
 ::: lean thm:zrel-recursion

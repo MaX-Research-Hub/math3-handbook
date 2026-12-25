@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.78pt" height="164.73pt" viewBox="0 0 301.78 164.73">
 <!-- figure a1-singular-value-decay from figs/A1/a1-singular-value-decay.py, function decay; fig:singular-value-decay -->
-<metadata id="m3-figure">{"name": "a1-singular-value-decay", "source": "figs/A1/a1-singular-value-decay.py", "function": "decay", "labels": ["fig:singular-value-decay"], "sha256": "63f390cf686412acdae9dfee9a98bda29116dca9097e5aac1d9b82974f2588c2", "alt": "Due sequenze decrescenti di punti su scala logaritmica rispetto a k da 1 a 128. I valori dell'immagine scendono sotto un millesimo del primo dopo k = 50 e si fermano a k = 66. I valori del rumore calano una volta dopo il primo, poi restano tra un decimo e un millesimo del primo fino a k = 128."}</metadata>
+<metadata id="m3-figure">{"name": "a1-singular-value-decay", "source": "figs/A1/a1-singular-value-decay.py", "function": "decay", "labels": ["fig:singular-value-decay"], "sha256": "603a4d02d2778e919ca2e6dab2f9c1090c4fbe30c0c4de363763cab889503841", "alt": "Due sequenze decrescenti di punti su scala logaritmica rispetto a k da 1 a 128. I valori dell'immagine scendono sotto un centesimo del primo vicino a k = 30, sotto un millesimo vicino a k = 60, e si fermano a k = 66. I valori del rumore calano una volta a un decimo del primo e poi scendono piano, fino a un centesimo vicino a k = 110 e a circa un decimillesimo per k = 128."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

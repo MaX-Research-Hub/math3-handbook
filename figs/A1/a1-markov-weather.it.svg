@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="234.03pt" height="143.49pt" viewBox="0 0 234.03 143.49">
 <!-- figure a1-markov-weather from figs/A1/a1-markov-weather.py, function markov_weather; fig:markov-weather -->
-<metadata id="m3-figure">{"name": "a1-markov-weather", "source": "figs/A1/a1-markov-weather.py", "function": "markov_weather", "labels": ["fig:markov-weather"], "sha256": "d7d6e601839eb4d6bbc4a79ccff2f9b08165d64c2d2495943b562a22ba9ca857", "alt": "Tre cerchi segnati sereno, nuvoloso e piovoso, uniti a coppie da frecce curve in entrambe le direzioni, ciascuna con una probabilità, e un cappio con una probabilità su ogni cerchio."}</metadata>
+<metadata id="m3-figure">{"name": "a1-markov-weather", "source": "figs/A1/a1-markov-weather.py", "function": "markov_weather", "labels": ["fig:markov-weather"], "sha256": "d2b4aa559018db7e4d95c02317f03c7ade58e5d9968a43e29107685e82ab85f6", "alt": "Tre cerchi segnati sereno, nuvoloso e piovoso, uniti a coppie da frecce curve in entrambe le direzioni, ciascuna con una probabilità: da sereno a nuvoloso 0,2, da sereno a piovoso 0,1, da nuvoloso a sereno 0,3, da nuvoloso a piovoso 0,1, da piovoso a sereno 0,3, da piovoso a nuvoloso 0,2. I cappi hanno 0,7 su sereno, 0,6 su nuvoloso e 0,5 su piovoso."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

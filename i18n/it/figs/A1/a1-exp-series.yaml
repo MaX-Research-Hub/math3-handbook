@@ -1,4 +1,4 @@
 # The labels and the alt text of figs/A1/a1-exp-series.py in Italian.
 decimals: comma
 alt:
-  a1-exp-series: 'Una circonferenza goniometrica e quattro curve che partono dal punto (1, 0) e seguono la circonferenza in senso antiorario. La prima curva lascia la circonferenza dopo un quarto di giro; ogni curva successiva la segue più a lungo, fino all''ultima che segue quasi tutto il giro.'
+  a1-exp-series: 'Una circonferenza goniometrica e quattro curve che partono dal punto (1, 0) e seguono la circonferenza in senso antiorario. La prima curva lascia la circonferenza dopo circa un ottavo di giro; ogni curva successiva la segue più a lungo, fino all''ultima che segue quasi tutto il giro.'

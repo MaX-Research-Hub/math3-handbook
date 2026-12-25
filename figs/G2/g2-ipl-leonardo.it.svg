@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="261.37pt" height="133.67pt" viewBox="0 0 261.37 133.67">
 <!-- figure g2-ipl-leonardo from figs/G2/g2-ipl-leonardo.py, function leonardo; fig:ipl-leonardo -->
-<metadata id="m3-figure">{"name": "g2-ipl-leonardo", "source": "figs/G2/g2-ipl-leonardo.py", "function": "leonardo", "labels": ["fig:ipl-leonardo"], "sha256": "c901b64727a29a5d173cf6173bc10d027342bc2d794bab7b2aa0d403a36ab8cf", "alt": "Due rosette. (a) Cinque lame uncinate attorno a un centro, ciascuna ruotata di 72 gradi rispetto alla precedente, quindi il motivo ha rotazioni ma nessuno specchio. (b) Cinque petali a forma di aquilone attorno a un centro, con cinque assi di simmetria tratteggiati per il centro, uno lungo ogni petalo e uno fra ogni coppia di petali."}</metadata>
+<metadata id="m3-figure">{"name": "g2-ipl-leonardo", "source": "figs/G2/g2-ipl-leonardo.py", "function": "leonardo", "labels": ["fig:ipl-leonardo"], "sha256": "4508c7a25aa55d249615d5efed88eaca1f249e979c57c17594e426c1a2f03387", "alt": "Due rosette. (a) Cinque lame uncinate attorno a un centro, ciascuna ruotata di 72 gradi rispetto alla precedente, quindi il motivo ha rotazioni ma nessuno specchio. (b) Cinque petali a forma di aquilone attorno a un centro, con cinque assi di simmetria tratteggiati per il centro, ciascuno lungo un petalo e, dall'altra parte del centro, fra due petali."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

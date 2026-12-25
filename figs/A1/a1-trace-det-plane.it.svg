@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="277.01pt" height="194.36pt" viewBox="0 0 277.01 194.36">
 <!-- figure a1-trace-det-plane from figs/A1/a1-trace-det-plane.py, function trace_det; fig:trace-det-plane -->
-<metadata id="m3-figure">{"name": "a1-trace-det-plane", "source": "figs/A1/a1-trace-det-plane.py", "function": "trace_det", "labels": ["fig:trace-det-plane"], "sha256": "8d388e2b24775da0f0c7c6dd8590a5eb92ef2b4b28ed344fc741e26cd7114f2e", "alt": "Una parabola con concavità verso l'alto passante per l'origine nel piano della traccia e del determinante. L'interno della parabola è colorato ed segnato «complesso»; sotto di essa è segnato «reale». Cinque matrici sono indicate come punti."}</metadata>
+<metadata id="m3-figure">{"name": "a1-trace-det-plane", "source": "figs/A1/a1-trace-det-plane.py", "function": "trace_det", "labels": ["fig:trace-det-plane"], "sha256": "8d388e2b24775da0f0c7c6dd8590a5eb92ef2b4b28ed344fc741e26cd7114f2e", "alt": "Una parabola con concavità verso l'alto passante per l'origine nel piano della traccia e del determinante. L'interno della parabola è colorato e segnato «complesso»; sotto di essa è segnato «reale». Cinque matrici sono indicate come punti."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

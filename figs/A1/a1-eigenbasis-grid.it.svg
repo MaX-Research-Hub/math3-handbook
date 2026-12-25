@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359.51pt" height="184.25pt" viewBox="0 0 359.51 184.25">
 <!-- figure a1-eigenbasis-grid from figs/A1/a1-eigenbasis-grid.py, function eigenbasis; fig:eigenbasis-grid -->
-<metadata id="m3-figure">{"name": "a1-eigenbasis-grid", "source": "figs/A1/a1-eigenbasis-grid.py", "function": "eigenbasis", "labels": ["fig:eigenbasis-grid"], "sha256": "8c7fb5fcd46b9e574971f94dc28f16750ea5c84a33a034f4b2f96d44c3ab72b0", "alt": "Due pannelli. A sinistra: una griglia obliqua costruita su due frecce corte lungo due rette per l'origine, con un quadretto colorato. A destra: la griglia immagine, con i quadretti dilatate lungo le stesse due rette."}</metadata>
+<metadata id="m3-figure">{"name": "a1-eigenbasis-grid", "source": "figs/A1/a1-eigenbasis-grid.py", "function": "eigenbasis", "labels": ["fig:eigenbasis-grid"], "sha256": "8c7fb5fcd46b9e574971f94dc28f16750ea5c84a33a034f4b2f96d44c3ab72b0", "alt": "Due pannelli. A sinistra: una griglia obliqua costruita su due frecce corte lungo due rette per l'origine, con un quadretto colorato. A destra: la griglia immagine, con i quadretti dilatati lungo le stesse due rette."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -4,4 +4,4 @@ decimals: comma
 'cloudy': 'nuvoloso'
 'rainy': 'piovoso'
 alt:
-  a1-markov-weather: 'Tre cerchi segnati sereno, nuvoloso e piovoso, uniti a coppie da frecce curve in entrambe le direzioni, ciascuna con una probabilità, e un cappio con una probabilità su ogni cerchio.'
+  a1-markov-weather: 'Tre cerchi segnati sereno, nuvoloso e piovoso, uniti a coppie da frecce curve in entrambe le direzioni, ciascuna con una probabilità: da sereno a nuvoloso 0,2, da sereno a piovoso 0,1, da nuvoloso a sereno 0,3, da nuvoloso a piovoso 0,1, da piovoso a sereno 0,3, da piovoso a nuvoloso 0,2. I cappi hanno 0,7 su sereno, 0,6 su nuvoloso e 0,5 su piovoso.'

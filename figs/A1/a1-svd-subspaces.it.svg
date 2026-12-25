@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="191.61pt" viewBox="0 0 378.1 191.61">
 <!-- figure a1-svd-subspaces from figs/A1/a1-svd-subspaces.py, function subspaces; fig:svd-subspaces -->
-<metadata id="m3-figure">{"name": "a1-svd-subspaces", "source": "figs/A1/a1-svd-subspaces.py", "function": "subspaces", "labels": ["fig:svd-subspaces"], "sha256": "d2daf6e7b8a9ee3959ba068c781142f2c860d2d2091406ffc894139d6ec4d409", "alt": "Due croci di rettangoli come nel Capitolo 5. In R^n lo spazio delle righe contiene da v1 a vr e lo spazio nullo contiene da v_{r+1} a vn. In R^m lo spazio delle colonne contiene da u1 a ur e lo spazio nullo sinistro contiene da u_{r+1} a um. Una freccia con la scritta A v_i = sigma_i u_i attraversa da una croce all'altra, e una freccia dallo spazio nullo porta a 0."}</metadata>
+<metadata id="m3-figure">{"name": "a1-svd-subspaces", "source": "figs/A1/a1-svd-subspaces.py", "function": "subspaces", "labels": ["fig:svd-subspaces"], "sha256": "38e132f037ae31d28a00758ab2ece4a9f670dffc225600e89b75ab264a96ee0b", "alt": "Due croci di rettangoli come nel Capitolo 5. In R^n lo spazio delle righe contiene da v1 a vr e lo spazio nullo contiene da v_{r+1} a vn. In R^m lo spazio delle colonne contiene da u1 a ur e lo spazio nullo sinistro contiene da u_{r+1} a um. Una freccia con la scritta A v_i = sigma_i u_i va dallo spazio delle righe allo spazio delle colonne, una freccia con la scritta A trasposta u_i = sigma_i v_i torna indietro, e una freccia dallo spazio nullo porta a 0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

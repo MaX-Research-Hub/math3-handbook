@@ -1,4 +1,4 @@
 # The labels and the alt text of figs/A1/a1-power-method.py in Italian.
 decimals: comma
 alt:
-  a1-power-method: 'Un arco della circonferenza goniometrica con cinque frecce dal centro. Partono dall''asse orizzontale e tendono a una retta diagonale; a ogni passo la rotazione è più piccola. Una seconda retta tratteggiata scende verso destra.'
+  a1-power-method: 'Un arco della circonferenza goniometrica con sei frecce dal centro, le ultime due quasi sovrapposte. Partono dall''asse orizzontale e tendono a una retta diagonale; a ogni passo la rotazione è più piccola. Una seconda retta tratteggiata scende verso destra.'

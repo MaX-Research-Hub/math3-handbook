@@ -1,4 +1,4 @@
 # The labels and the alt text of figs/A1/a1-svd-subspaces.py in Italian.
 decimals: comma
 alt:
-  a1-svd-subspaces: 'Due croci di rettangoli come nel Capitolo 5. In R^n lo spazio delle righe contiene da v1 a vr e lo spazio nullo contiene da v_{r+1} a vn. In R^m lo spazio delle colonne contiene da u1 a ur e lo spazio nullo sinistro contiene da u_{r+1} a um. Una freccia con la scritta A v_i = sigma_i u_i attraversa da una croce all''altra, e una freccia dallo spazio nullo porta a 0.'
+  a1-svd-subspaces: 'Due croci di rettangoli come nel Capitolo 5. In R^n lo spazio delle righe contiene da v1 a vr e lo spazio nullo contiene da v_{r+1} a vn. In R^m lo spazio delle colonne contiene da u1 a ur e lo spazio nullo sinistro contiene da u_{r+1} a um. Una freccia con la scritta A v_i = sigma_i u_i va dallo spazio delle righe allo spazio delle colonne, una freccia con la scritta A trasposta u_i = sigma_i v_i torna indietro, e una freccia dallo spazio nullo porta a 0.'

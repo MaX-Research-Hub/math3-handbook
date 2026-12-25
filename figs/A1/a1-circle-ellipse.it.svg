@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="380.04pt" height="141.05pt" viewBox="0 0 380.04 141.05">
 <!-- figure a1-circle-ellipse from figs/A1/a1-circle-ellipse.py, function circle; fig:circle-ellipse -->
-<metadata id="m3-figure">{"name": "a1-circle-ellipse", "source": "figs/A1/a1-circle-ellipse.py", "function": "circle", "labels": ["fig:circle-ellipse"], "sha256": "f5a5fa07dfa4511732cf1d8c5ed4b9b4f6997646a474d8c5747e17f9e75454f3", "alt": "Tre pannelli. La circonferenza goniometrica con due vettori unitari perpendicolari v1 e v2. La sua immagine tramite A, un'ellisse inclinata i cui assi sono sigma1 u1 e sigma2 u2, di nuovo perpendicolari. La lunghezza di A x in funzione dell'angolo t, un'onda tra sqrt 5 e 3 sqrt 5 con il massimo in pi/4 e il minimo in 3 pi/4."}</metadata>
+<metadata id="m3-figure">{"name": "a1-circle-ellipse", "source": "figs/A1/a1-circle-ellipse.py", "function": "circle", "labels": ["fig:circle-ellipse"], "sha256": "f5a5fa07dfa4511732cf1d8c5ed4b9b4f6997646a474d8c5747e17f9e75454f3", "alt": "Tre pannelli. La circonferenza goniometrica con due versori perpendicolari v1 e v2. La sua immagine tramite A, un'ellisse inclinata i cui assi sono sigma1 u1 e sigma2 u2, di nuovo perpendicolari. La lunghezza di A x in funzione dell'angolo t, un'onda tra sqrt 5 e 3 sqrt 5 con il massimo in pi/4 e il minimo in 3 pi/4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

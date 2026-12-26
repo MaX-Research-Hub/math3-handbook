@@ -58,7 +58,7 @@ La dimostrazione usa la cancellazione. In un anello con divisori dello zero due 
 :::
 
 ::: figure fig:ufd-associates {fig=a4-ufd-associates width=0.75}
-I quattro associati di $3 + 2i$ in $\mathbb{Z}[i]$: $3 + 2i$, $i(3 + 2i) = -2 + 3i$, $-3 - 2i$ e $2 - 3i$. Sono i vertici di un quadrato con centro $0$. il quadrante ombreggiato contiene esattamente un associato di ogni intero gaussiano non nullo.
+I quattro associati di $3 + 2i$ in $\mathbb{Z}[i]$: $3 + 2i$, $i(3 + 2i) = -2 + 3i$, $-3 - 2i$ e $2 - 3i$. Sono i vertici di un quadrato con centro $0$. Il quadrante in ombra contiene esattamente un associato di ogni intero gaussiano non nullo.
 :::
 
 In ciascuno di questi anelli scegliamo una forma normale per ogni classe di associati: l'intero positivo, il polinomio monico, l'intero gaussiano nel quadrante ombreggiato. Allora un enunciato come «la scomposizione è unica a meno di associati» diventa «la scomposizione in forme normali è unica, con un elemento invertibile davanti».

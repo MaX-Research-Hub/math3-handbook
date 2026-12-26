@@ -127,7 +127,7 @@ Quindi i valori di una serie di potenze su una circonferenza determinano tutti i
 
 ## Calcolo degli integrali su circonferenze
 
-Sulla circonferenza $C(c, r)$ prendi $N$ punti equidistanti $z_k = c + r \omega^k$ con $\omega = e^{2\pi i/N}$ e $k = 0, \dots, N - 1$. il metodo dei trapezi per la funzione integranda periodica $f(c + re^{it}) \, i r e^{it}$ su $[0, 2\pi]$ dà
+Sulla circonferenza $C(c, r)$ prendi $N$ punti equidistanti $z_k = c + r \omega^k$ con $\omega = e^{2\pi i/N}$ e $k = 0, \dots, N - 1$. Il metodo dei trapezi per la funzione integranda periodica $f(c + re^{it}) \, i r e^{it}$ su $[0, 2\pi]$ dà
 $$ T_N = \frac{2\pi i}{N} \sum_{k=0}^{N-1} f(z_k) (z_k - c) . $$ {#eq:cint-trapezoid}
 
 ::: algorithm alg:cint-trapezoid (Integrali su circonferenze con il metodo dei trapezi)

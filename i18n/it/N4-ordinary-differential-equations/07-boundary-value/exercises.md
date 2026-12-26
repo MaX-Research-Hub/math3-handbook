@@ -116,12 +116,12 @@ Sia $G_0$ il nucleo dell'@eq:bvp-green-tent.
 
 1. Calcola $\int_0^1 G_0(t, t) \, dt$.
 2. Usa l'@eq:bvp-green-eigen per mostrare che i coefficienti dello sviluppo in seni di $s \mapsto G_0(t, s)$ sono $\frac{2 \sin n\pi t}{n^2 \pi^2}$.
-3. Supponi, come dimostra il Capitolo 8, che $G_0(t, s) = \sum_{n \ge 1} \frac{2 \sin (n\pi t) \sin (n\pi s)}{n^2 \pi^2}$ con convergenza uniforme sul quadrato. poni $s = t$, integra, e concludi che $\sum_{n \ge 1} \frac{1}{n^2} = \frac{\pi^2}{6}$.
+3. Supponi, come dimostra il Capitolo 8, che $G_0(t, s) = \sum_{n \ge 1} \frac{2 \sin (n\pi t) \sin (n\pi s)}{n^2 \pi^2}$ con convergenza uniforme sul quadrato. Poni $s = t$, integra, e concludi che $\sum_{n \ge 1} \frac{1}{n^2} = \frac{\pi^2}{6}$.
 :::
 
 ::: exercise exr:bvp-fourier-tent {level=3}
 1. Calcola i coefficienti $b_n$ dell'@ex:bvp-sine-series con due integrazioni per parti.
-2. Supponi, come dimostra il Capitolo 8, che la serie di seni di $t(1 - t)$ converga a $t(1 - t)$. poni $t = \frac12$ e mostra che
+2. Supponi, come dimostra il Capitolo 8, che la serie di seni di $t(1 - t)$ converga a $t(1 - t)$. Poni $t = \frac12$ e dimostra che
 $$ 1 - \frac{1}{3^3} + \frac{1}{5^3} - \frac{1}{7^3} + \cdots = \frac{\pi^3}{32} . $$
 3. Calcola la somma dei primi $10$ termini di questa serie, e confronta con $\frac{\pi^3}{32}$.
 :::

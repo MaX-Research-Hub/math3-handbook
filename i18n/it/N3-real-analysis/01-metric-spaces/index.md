@@ -18,7 +18,7 @@ Quindi la domanda «quali punti sono vicini a questo?» non ha una risposta unic
 
 Dopo questo capitolo saprai:
 
-- verificare le tre regole di una metrica per una data funzione, e dimostrare la disuguaglianza triangolare con la disuguaglianza di Cauchy-Schwarz o con con una breve distinzione di casi;
+- verificare le tre regole di una metrica per una data funzione, e dimostrare la disuguaglianza triangolare con la disuguaglianza di Cauchy-Schwarz o con una breve distinzione di casi;
 - calcolare distanze nel piano con le distanze del taxi, euclidea e del massimo, negli spazi di successioni $\ell^1$, $\ell^2$ e $\ell^\infty$, e tra funzioni con la distanza uniforme e la distanza $L^1$;
 - calcolare distanze di Hamming, distanze di modifica tramite una tabella, e valori assoluti $p$-adici di numeri razionali;
 - usare la disuguaglianza ultrametrica, e dimostrare che due palle di uno spazio ultrametrico sono incapsulate o disgiunte;

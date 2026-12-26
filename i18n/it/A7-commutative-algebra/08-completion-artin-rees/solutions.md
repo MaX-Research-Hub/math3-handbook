@@ -158,8 +158,6 @@ I risultati sono $7$, $57$, $182$, $2057$ e $14557$. Le cifre di $14557$ sono $2
 ::: solution exr:acmp-lean
 Mathlib contiene il teorema per gli anelli locali.
 
-import Mathlib
-
 ```lean
 import Mathlib
 

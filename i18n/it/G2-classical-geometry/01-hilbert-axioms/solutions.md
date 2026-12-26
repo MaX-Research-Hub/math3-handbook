@@ -11,7 +11,7 @@ reviewed_by: ""
 ::: answer chk:hax-euclid
 1. No. Un punto comune ha $y = x$ e $2x^2 = 1$, quindi $x^2 = 1/2$, e nessun numero razionale ha questo quadrato.
 2. Esiste una retta $\ell$ e un punto $P$ non su $\ell$ tale che almeno due rette per $P$ siano parallele a $\ell$.
-3. La prima: cose uguali a una stessa che cosa sono uguali tra loro. Trasforma $AC = AB$ e $BC = AB$ in $AC = BC$.
+3. La prima: cose uguali a una stessa cosa sono uguali tra loro. Trasforma $AC = AB$ e $BC = AB$ in $AC = BC$.
 :::
 
 ::: answer chk:hax-incidence

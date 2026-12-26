@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Una dichiarazione legata promette più di un nome. per i volumi di scuola e del primo livello universitario, una dichiarazione legata deve avere una dimostrazione completa che usi solo i tre assiomi standard della @def:tac-standard-axioms. I programmi verificano questo a ogni modifica.
+Una dichiarazione legata promette più di un nome. Per i volumi di scuola e del primo livello universitario, una dichiarazione legata deve avere una dimostrazione completa che usi solo i tre assiomi standard della @def:tac-standard-axioms. I programmi verificano questo a ogni modifica.
 
 ## Assiomi e sorry
 

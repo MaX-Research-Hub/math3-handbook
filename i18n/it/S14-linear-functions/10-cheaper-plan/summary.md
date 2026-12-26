@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 - Un modello lineare di una situazione è una funzione lineare $y = mx + b$ con tre dati: il significato di $x$ e $y$ con le loro unità, il significato di $m$ e $b$ e i valori in ingresso che hanno senso.
-- e i valori in ingresso che hanno senso. un modello lineare. Un modello si può ottenere da un tasso e da un valore iniziale, oppure da due dati, con la retta passante per due punti.
+- Una situazione con un tasso costante ha un modello lineare. Un modello si può ottenere da un tasso e da un valore iniziale, oppure da due dati, con la retta passante per due punti.
 - La somma e la differenza di due modelli lineari con lo stesso valore in ingresso sono modelli lineari. I tassi si sommano o si sottraggono, e così pure i valori iniziali.
 - Tra due modelli lineari con tassi diversi, quello con il tasso maggiore sta più in basso prima del punto d'incontro $x^{*} = \frac{b_2 - b_1}{m_1 - m_2}$ e più in alto dopo. La risposta a «quale tariffa conviene?» indica una tariffa per ogni intervallo di valori in ingresso.
 - Modelli con lo stesso tasso non si incontrano mai. Un punto d'incontro fuori dai valori in ingresso che hanno senso significa che una tariffa conviene sempre.

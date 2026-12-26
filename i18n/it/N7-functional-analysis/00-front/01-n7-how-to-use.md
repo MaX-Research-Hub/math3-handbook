@@ -55,7 +55,7 @@ Ogni capitolo ha le stesse parti.
 9. Un riepilogo.
 10. Gli esercizi, su quattro livelli. Una stella (★) è un uso diretto di una sezione. Due stelle (★★) richiedono una scelta di metodo o due sezioni insieme. Tre stelle (★★★) richiedono un'idea, e alcune hanno un suggerimento. Quattro stelle (★★★★) sono problemi più duri, alcuni tratti da articoli e libri classici. Ogni esercizio ha una soluzione o un suggerimento alla fine del capitolo.
 
-alla fine del capitolo. sono enunciati senza dimostrazione, perché le loro dimostrazioni sono lunghe o richiedono strumenti di libri successivi. Il testo lo dice ogni volta, indica dove trovare la dimostrazione e li verifica su esempi. Alcuni capitoli si chiudono con una sezione il cui titolo inizia con «Collegamento». Mostra dove il capitolo incontra un libro esterno alla chiusura, come N4 Equazioni differenziali ordinarie o N5 Analisi complessa. Nessuna sezione successiva di questo libro usa una sezione «Collegamento».
+Alcuni teoremi sono enunciati senza dimostrazione, perché le loro dimostrazioni sono lunghe o richiedono strumenti di libri successivi. Il testo lo dice ogni volta, indica dove trovare la dimostrazione e li verifica su esempi. Alcuni capitoli si chiudono con una sezione il cui titolo inizia con «Collegamento». Mostra dove il capitolo incontra un libro che non è fra i prerequisiti, come N4, *Equazioni differenziali*, o N5, *Analisi complessa*. Nessuna sezione successiva di questo libro usa una sezione «Collegamento».
 
 ## Come leggere
 
@@ -89,7 +89,7 @@ La parte I, Capitoli da 1 a 3, introduce gli spazi e gli operatori. Il Capitolo 
 Puoi leggere il libro in ordine. I percorsi qui sotto sono più brevi, e ogni percorso dopo il nucleo porta a un gruppo di libri successivi. Ogni percorso contiene tutte le sezioni che le sue sezioni usano.
 
 - Il nucleo, per ogni lettore: Capitoli da 1 a 5.
-Capitoli da 1 a 5. il nucleo, poi le Sezioni 7.1 e 7.2, e i Capitoli 8, 9 e 10. Per il calcolo funzionale, aggiungi le Sezioni 7.4 e 7.5 e il Capitolo 11.
+- Il percorso verso il traguardo e verso N12, *Teoria spettrale*: il nucleo, poi le Sezioni 7.1 e 7.2, e i Capitoli 8, 9 e 10. Per il calcolo funzionale, aggiungi le Sezioni 7.4 e 7.5 e il Capitolo 11.
 - Il percorso verso N8, *Analisi di Fourier*, e da lì verso N9, *Equazioni alle derivate parziali*, e N11, *Equazioni ellittiche*: il nucleo, poi i Capitoli da 6 a 10 e 12.
 - Il percorso verso la probabilità (P6 e P8): il nucleo, poi i Capitoli 6 e 7, le Sezioni da 8.1 a 8.6, le Sezioni 9.1 e 9.2, e le Sezioni da 10.1 a 10.6.
 - Un corso di un semestre: Capitoli da 1 a 5, Sezioni 7.1 e 7.2, e Capitoli da 8 a 10, con le Sezioni da 7.3 a 7.5 come progetto.

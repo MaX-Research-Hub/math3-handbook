@@ -14,7 +14,7 @@ Il Libro I degli [Elementi]{.idx} di Euclide inizia con 23 definizioni, 5 postul
 4. che tutti gli angoli retti siano uguali tra loro;
 5. che, se una retta che cade su due rette forma dalla stessa parte angoli interni minori di due angoli retti, le due rette, prolungate all'infinito, si incontrano dalla parte in cui gli angoli sono minori di due angoli retti.
 
-Le nozioni comuni sono regole generali sulle grandezze. La prima dice che cose uguali alla stessa che cosa sono anche uguali tra loro. L'ultima dice che il tutto è maggiore della parte.
+Le nozioni comuni sono regole generali sulle grandezze. La prima dice che cose uguali alla stessa cosa sono anche uguali tra loro. L'ultima dice che il tutto è maggiore della parte.
 
 Euclide dimostra poi 48 proposizioni nel Libro I, e ogni dimostrazione cita i postulati, le nozioni comuni e le proposizioni precedenti. Questa forma, un breve elenco di enunciati iniziali e una catena di dimostrazioni a partire da essi, è il metodo assiomatico. Promette che ogni teorema segua dagli enunciati iniziali per sola logica, così che la figura non serva mai.
 

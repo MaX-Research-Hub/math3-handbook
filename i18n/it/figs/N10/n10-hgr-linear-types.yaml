@@ -1,0 +1,8 @@
+'(a)~sink': '(a)~pozzo'
+'(b)~source': '(b)~sorgente'
+'(c)~saddle': '(c)~sella'
+'(d)~sink with reflection': '(d)~pozzo con riflessione'
+'(e)~saddle with reflection': '(e)~sella con riflessione'
+'(f)~spiral sink': '(f)~pozzo a spirale'
+alt:
+  n10-hgr-linear-types: 'Sei riquadri quadrati su due righe, ognuno con gli assi, curve tratteggiate e una o due orbite fatte di punti in colore uniti da frecce. (a) Le curve sono parabole piatte che passano per l''origine e le frecce vanno verso l''origine. (b) Le stesse parabole con le frecce che si allontanano. (c) Iperboli tra gli assi; le frecce arrivano lungo l''asse orizzontale e se ne vanno lungo quello verticale. (d) Parabole, con le frecce che saltano tra i semipiani sinistro e destro mentre si avvicinano. (e) Iperboli, con le frecce che saltano tra i semipiani superiore e inferiore mentre si allontanano. (f) Una spirale che si avvolge verso l''origine.'

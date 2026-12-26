@@ -1,0 +1,4 @@
+'(a)~the square and its image': '(a)~il quadrato e l''immagine'
+'(b)~the pieces, moved back': '(b)~i pezzi, riportati indietro'
+alt:
+  n10-sst-cat-map: 'Due riquadri. A sinistra, il quadrato unitario, colorato, e la sua immagine con la matrice di righe 2, 1 e 1, 1: un parallelogramma lungo e sottile dall''origine al punto (3, 2), sopra la griglia dei punti a coordinate intere, tagliato dalle rette della griglia in quattro pezzi colorati. A destra, i quattro pezzi riportati nel quadrato unitario con traslazioni intere, dove si accostano e lo riempiono.'

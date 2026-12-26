@@ -1,0 +1,4 @@
+'(a)~the arcs $I_n$': '(a)~gli archi $I_n$'
+'(b)~the map $f$': '(b)~l''applicazione $f$'
+alt:
+  n10-rotn-denjoy: 'Due riquadri. A sinistra: una circonferenza sottile con diciassette archi spessi di lunghezza decrescente, il più lungo con il numero 0 a destra, i successivi con i numeri 1, -1, 2, -2 e così via, sparsi lungo la circonferenza. A destra: il grafico di una funzione crescente su [0, 1) con un solo salto da 1 a 0; è fatto di molti brevi segmenti con pendenze visibilmente diverse sugli archi più lunghi.'

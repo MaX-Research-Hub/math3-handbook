@@ -1,0 +1,2 @@
+alt:
+  n10-sst-cat-periods: 'Punti per N da 2 a 120: il periodo dell''applicazione del gatto sulla griglia di N per N punti, in funzione di N. I punti sono sparsi tra valori piccoli e una retta grigia che passa per l''origine con pendenza 3, che non superano mai; due punti, per N = 10 e 50, stanno sulla retta.'

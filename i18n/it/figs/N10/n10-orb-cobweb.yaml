@@ -1,0 +1,4 @@
+'(a)~attracting, $\mu = 2.8$': '(a)~attrattivo, $\mu = 2.8$'
+'(b)~repelling, $\mu = 3.3$': '(b)~repulsivo, $\mu = 3.3$'
+alt:
+  n10-orb-cobweb: 'Due riquadri quadrati con una gobba parabolica su [0, 1] e la diagonale tratteggiata. A sinistra: un percorso a gradini parte dal basso e si avvolge verso l''interno attorno all''incontro tra la parabola e la diagonale, in una spirale quadrata che si stringe. A destra: un percorso parte vicino all''incontro e si allarga in una spirale quadrata.'

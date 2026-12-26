@@ -1,0 +1,3 @@
+'(b)~radii and hysteresis': '(b)~raggi e isteresi'
+alt:
+  n10-bif-hopf-sub: 'Due riquadri. (a) Un punto nell''origine, una circonferenza tratteggiata di raggio 0,43 e una circonferenza continua di raggio 0,90. Una spirale parte poco dentro la circonferenza tratteggiata e si avvolge verso l''origine; un''altra parte poco fuori e si avvolge verso la circonferenza continua. (b) Raggi in funzione di mu: l''asse r = 0 è continuo per mu < 0 e tratteggiato per mu > 0, un ramo tratteggiato sale dall''origine verso sinistra fino a una piega in mu = -1/4, e un ramo continuo va dalla piega verso destra. Le frecce indicano un salto verso l''alto in mu = 0 e uno verso il basso in mu = -1/4.'

@@ -1,0 +1,6 @@
+'(a)~fold': '(a)~piega'
+'(b)~transcritical': '(b)~transcritica'
+'(c)~pitchfork': '(c)~a forcone'
+'(d)~flip': '(d)~flip'
+alt:
+  n10-bif-opening: 'Quattro piccoli diagrammi di biforcazione, con il parametro in orizzontale e lo stato in verticale. (a) Una parabola aperta verso destra, continua nella metà superiore e tratteggiata in quella inferiore. (b) Due rette che si incontrano, l''asse orizzontale e la diagonale, ognuna continua da una parte dell''incontro e tratteggiata dall''altra. (c) L''asse orizzontale, continuo a sinistra e tratteggiato a destra, con una parabola continua aperta verso destra. (d) La curva dei punti fissi dell''applicazione logistica, continua fino a mu = 3 e poi tratteggiata, con i due rami continui di un ciclo di periodo 2 che partono in mu = 3.'

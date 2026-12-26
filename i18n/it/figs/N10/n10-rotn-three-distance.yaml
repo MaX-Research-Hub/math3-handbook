@@ -1,0 +1,2 @@
+alt:
+  n10-rotn-three-distance: 'Punti in funzione di N da 2 a 40 su una scala logaritmica della lunghezza; per ogni N ci sono due o tre punti su pochi livelli fissi, le potenze di 0,618 fino alla nona, e il livello più basso scende ogni volta che N supera un numero di Fibonacci. Quando N è un numero di Fibonacci i punti sono due, negli altri casi tre.'

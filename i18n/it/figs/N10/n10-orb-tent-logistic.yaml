@@ -1,0 +1,2 @@
+alt:
+  n10-orb-tent-logistic: 'Tre riquadri quadrati su [0, 1]. A sinistra: l''applicazione a tenda, che sale da 0 a 1 e poi scende a 0. Al centro: il grafico crescente a S di h. A destra: la parabola dell''applicazione logistica. In ogni riquadro linee tratteggiate in colore indicano un punto e la sua immagine: da 0,3 a 0,6 nella tenda, da 0,3 a 0,21 in h, da 0,21 a circa 0,65 nella logistica.'

@@ -1,0 +1,4 @@
+'(a)~the cycle $a \to b \to c \to a$': '(a)~il ciclo $a \to b \to c \to a$'
+'(b)~the covering graph': '(b)~il grafo di copertura'
+alt:
+  n10-logi-covering: 'Due riquadri. A sinistra: la gobba logistica per un parametro con periodo tre, con la diagonale tratteggiata e la ragnatela del ciclo a, b, c, un percorso chiuso di tre passi; le graffe sotto l''asse x indicano I da a a b e J da b a c. A destra: due nodi, I e J, con una freccia da I a J, una da J a I e un cappio da J a se stesso.'

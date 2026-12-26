@@ -1,0 +1,3 @@
+'(b)~$n \le 5000$, near the start': '(b)~$n \le 5000$, vicino all''inizio'
+alt:
+  n10-erg-recurrence: 'Due quadrati. A sinistra: il quadrato unitario con il punto iniziale al centro e cinquanta puntini sparsi; i puntini numerati 1, 3, 7, 19, 22, 34 e 41 si avvicinano sempre più al centro, e il 41 quasi coincide con il centro. A destra: un quadrato piccolo attorno al punto iniziale, con i sedici puntini che ci ritornano fino a n = 5000; i ritorni via via più vicini, 41, 1183, 1463, 2646 e 4109, sono numerati.'

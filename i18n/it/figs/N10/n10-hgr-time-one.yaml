@@ -1,0 +1,4 @@
+'(a)~solutions': '(a)~soluzioni'
+'(b)~time-one map': '(b)~al tempo uno'
+alt:
+  n10-hgr-time-one: 'Due riquadri quadrati della stessa finestra. A sinistra: la sella del sistema x'' = -x, y'' = y + x al quadrato. L''asse verticale è la curva instabile, una parabola rivolta verso il basso che passa per l''origine è la curva stabile, e le curve grigie arrivano lungo la parabola e se ne vanno lungo l''asse, con le frecce. A destra: le stesse curve tratteggiate, con i punti in cui otto soluzioni passano negli istanti interi; i punti consecutivi sono sempre più lontani mentre se ne vanno lungo l''asse verticale.'

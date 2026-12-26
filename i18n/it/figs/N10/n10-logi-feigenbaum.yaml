@@ -1,0 +1,4 @@
+'(a)~the gaps $s_n - s_{n-1}$': '(a)~le distanze $s_n - s_{n-1}$'
+'(b)~the ratios $(s_n - s_{n-1})/(s_{n+1} - s_n)$': '(b)~i rapporti $(s_n - s_{n-1})/(s_{n+1} - s_n)$'
+alt:
+  n10-logi-feigenbaum: 'Due grafici in funzione di n. A sinistra: le distanze tra parametri superstabili consecutivi su scala logaritmica, nove punti su una retta decrescente da circa 1 fino a pochi milionesimi. A destra: i rapporti tra distanze consecutive, otto punti che partono da 4,7 e si assestano su una linea tratteggiata a delta = 4,669.'

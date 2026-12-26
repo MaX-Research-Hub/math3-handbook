@@ -1,0 +1,4 @@
+'(a)~$\varphi$ on $(-1, \frac12)$': '(a)~$\varphi$ su $(-1, \frac12)$'
+'(b)~$x_n$ and $\varphi(x_n)$': '(b)~$x_n$ e $\varphi(x_n)$'
+alt:
+  n10-hgr-koenigs: 'Due riquadri. A sinistra: il grafico di phi sull''intervallo da -1 a 1/2, una curva a U con il punto più basso poco sotto zero in x = -1/4, che sale ripida ai due estremi, con una cubica tratteggiata che la segue vicino a 0. A destra: due file di punti in funzione di n da 0 a 12 su scala verticale logaritmica; i punti in colore stanno su una retta decrescente, mentre quelli in nero partono più in basso e si uniscono alla retta.'

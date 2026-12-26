@@ -1,0 +1,4 @@
+'(a)~a grid': '(a)~una griglia'
+'(b)~its image under $h$': '(b)~la sua immagine con $h$'
+alt:
+  n10-hgr-conjugacy-grid: 'Due riquadri quadrati. A sinistra: una griglia di rette orizzontali e verticali con una circonferenza tratteggiata di raggio 2 e centro nell''origine. A destra: l''immagine della griglia con la coniugazione h. Le linee restano quasi rette lontano dalla circonferenza e si curvano dentro la circonferenza e lungo gli assi, dove le orbite attraversano il disco.'

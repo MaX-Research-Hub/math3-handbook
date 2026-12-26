@@ -1,0 +1,4 @@
+'(a)~$s_{-1}$ and $s_0$': '(a)~$s_{-1}$ e $s_0$'
+'(b)~$s_{-2} s_{-1}$ and $s_0 s_1$': '(b)~$s_{-2} s_{-1}$ e $s_0 s_1$'
+alt:
+  n10-hors-nested: 'Due riquadri, ognuno un quadrato. A sinistra: quattro rettangoli in ombra negli angoli, con 0 e 1 scritti sotto le due colonne e 0 e 1 a sinistra delle due righe. A destra: sedici rettangoli in ombra più piccoli, quattro dentro ogni rettangolo del riquadro di sinistra, con 00, 01, 11, 10 sotto le colonne da sinistra a destra e 00, 10, 11, 01 a sinistra delle righe dal basso verso l''alto.'

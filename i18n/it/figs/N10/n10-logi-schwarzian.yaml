@@ -1,0 +1,2 @@
+alt:
+  n10-logi-schwarzian: 'Due grafici su [0, 1] con scala logaritmica da meno 1 a meno 10 alla quarta. A sinistra: la derivata schwarziana dell''applicazione logistica, un solo avvallamento che va a meno infinito in x = 1/2 e vale meno 6 agli estremi. A destra: la derivata schwarziana della seconda iterata per mu = 3,2, con tre avvallamenti, in 1/2 e nei due punti che l''applicazione manda in 1/2. Le due curve restano sotto l''asse.'

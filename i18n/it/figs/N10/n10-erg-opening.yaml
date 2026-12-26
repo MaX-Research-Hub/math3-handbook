@@ -1,0 +1,5 @@
+'logistic': 'logistica'
+'doubling': 'raddoppio'
+'rotation': 'rotazione'
+alt:
+  n10-erg-opening: 'Tre curve di medie in funzione di n da 1 a 10 000 su scala logaritmica. La curva della rotazione, in colore, parte da 1 e scende in fretta a 0. La curva del raddoppio, tratteggiata, oscilla e si assesta lentamente vicino a 0. La curva logistica, in nero, si assesta vicino a una linea orizzontale tratteggiata a 0,304.'

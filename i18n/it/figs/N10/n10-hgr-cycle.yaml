@@ -1,0 +1,4 @@
+'(a)~the flow': '(a)~il flusso'
+'(b)~the Poincaré map $P$': '(b)~l''applicazione $P$'
+alt:
+  n10-hgr-cycle: 'Due riquadri. A sinistra, nello spazio: una circonferenza in colore di raggio 1 nel piano orizzontale; due soluzioni grigie nello stesso piano le si avvicinano a spirale, una da dentro e una da fuori, e due soluzioni grigie sul cilindro verticale che passa per la circonferenza se ne allontanano, una verso l''alto e una verso il basso. A destra: il piano (r, z) con una linea orizzontale in colore z = 0 e una linea verticale in colore r = 1 che si incontrano nella sella (1, 0); i punti di sei orbite si avvicinano alla linea verticale e poi la seguono verso l''alto o verso il basso, due lungo la linea orizzontale, con frecce tra punti consecutivi.'

@@ -1,0 +1,4 @@
+'(a)~the cycle under $f$': '(a)~il ciclo di $f$'
+'(b)~the graph of $f^2$': '(b)~il grafico di $f^2$'
+alt:
+  n10-orb-two-cycle: 'Due riquadri quadrati su [0, 1] con la diagonale tratteggiata. A sinistra: la gobba dell''applicazione logistica e un quadrato in colore i cui vertici stanno a turno sulla gobba e sulla diagonale, nei due punti del ciclo. A destra: il grafico della seconda iterata, con due gobbe e un avvallamento, incontra la diagonale in quattro punti segnati: 0, q1, p e q2.'

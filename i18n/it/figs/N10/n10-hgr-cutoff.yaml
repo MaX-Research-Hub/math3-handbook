@@ -1,0 +1,3 @@
+'(b)~$x^2$ and $\chi(|x|/r)\, x^2$': '(b)~$x^2$ e $\chi(|x|/r)\, x^2$'
+alt:
+  n10-hgr-cutoff: 'Due grafici. A sinistra: la funzione di taglio, uguale a 1 da 0 a 1, che scende in modo liscio fino a 0 in 2 e poi vale 0. A destra: la parabola x al quadrato in grigio e, in colore, la curva che coincide con la parabola tra -0,5 e 0,5, scende a 0 in -1 e 1, e fuori vale 0.'

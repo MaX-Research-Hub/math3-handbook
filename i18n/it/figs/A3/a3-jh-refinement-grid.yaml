@@ -1,0 +1,2 @@
+alt:
+  a3-jh-refinement-grid: 'Una griglia di due righe e tre colonne. Le righe sono i passi Z/60 a <6> e <6> a {0} della prima serie, e le colonne sono i passi Z/60 a <4>, <4> a <20> e <20> a {0} della seconda. Le caselle contengono i fattori corrispondenti: Z/2, banale, Z/3 nella prima riga, e Z/2, Z/5, banale nella seconda. Le caselle banali sono di colore chiaro.'

@@ -1,0 +1,5 @@
+'(a)~diagonals $\{1,3\}, \{2,4\}$': '(a)~diagonali $\{1,3\}, \{2,4\}$'
+'(b)~diagonals $\{1,4\}, \{2,3\}$': '(b)~diagonali $\{1,4\}, \{2,3\}$'
+'(c)~diagonals $\{1,2\}, \{3,4\}$': '(c)~diagonali $\{1,2\}, \{3,4\}$'
+alt:
+  a3-syl-s4-two-subgroups: 'Tre quadrati. I vertici del primo portano i numeri 1, 2, 3, 4 in ordine attorno al quadrato, quelli del secondo 1, 2, 4, 3 e quelli del terzo 1, 3, 2, 4. Le diagonali sono tratteggiate: nel primo quadrato accoppiano 1 con 3 e 2 con 4, nel secondo 1 con 4 e 2 con 3, nel terzo 1 con 2 e 3 con 4. Sotto ogni quadrato è indicato il gruppo delle sue simmetrie, una copia di D4 in S4.'

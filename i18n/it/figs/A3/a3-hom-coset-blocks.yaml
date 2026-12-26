@@ -1,0 +1,4 @@
+'(a)~cosets of $A_3$: blocks of one colour': '(a)~classi di $A_3$: blocchi di un colore'
+'(b)~cosets of $\langle (1\,2) \rangle$: mixed blocks': '(b)~classi di $\langle (1\,2) \rangle$: blocchi misti'
+alt:
+  a3-hom-coset-blocks: 'Due tabelle sei per sei dei prodotti in S3. In quella di sinistra, ordinata per le classi laterali delle rotazioni, delle linee spesse dividono la tabella in quattro blocchi tre per tre, ciascuno di un colore. In quella di destra, ordinata per le classi laterali del sottogruppo generato da (1 2), delle linee spesse la dividono in nove blocchi due per due, e diversi blocchi contengono due o tre colori.'

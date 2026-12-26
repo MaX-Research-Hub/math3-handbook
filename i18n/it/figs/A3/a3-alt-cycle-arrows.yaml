@@ -1,0 +1,4 @@
+'(a)~arrows': '(a)~frecce'
+'(b)~cycles (1 5 9 4)(2 7 3)(6 8)': '(b)~cicli (1 5 9 4)(2 7 3)(6 8)'
+alt:
+  a3-alt-cycle-arrows: 'A sinistra: nove punti numerati da 1 a 9 su una circonferenza, con una freccia da ogni punto alla sua immagine sotto sigma, in tre colori. A destra: le stesse frecce ordinate in tre cicli, un quadrato 1, 5, 9, 4, un triangolo 2, 7, 3 e una coppia 6, 8, ciascuno nel proprio colore.'

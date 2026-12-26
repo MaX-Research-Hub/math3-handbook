@@ -1,0 +1,4 @@
+'(a)~the subgroups of $\mathbb{Z}/12$': '(a)~i sottogruppi di $\mathbb{Z}/12$'
+'(b)~the divisors of 12': '(b)~i divisori di 12'
+alt:
+  a3-cos-lattice-z12: 'Due diagrammi della stessa forma. Quello a sinistra ha sei nodi per i sottogruppi di Z/12: il sottogruppo generato da 0 in basso, poi quelli generati da 6 e 4, poi da 3 e 2, e Z/12 in alto, con segmenti che rappresentano l''inclusione. Quello a destra ha i divisori 1, 2, 3, 4, 6, 12 di 12 nelle stesse posizioni, con segmenti che rappresentano la divisibilità.'

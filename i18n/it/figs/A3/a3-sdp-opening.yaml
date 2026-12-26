@@ -1,0 +1,4 @@
+'(a)~$\mathbb{Z}/3 \times \mathbb{Z}/2$: the triangles turn the same way': '(a)~$\mathbb{Z}/3 \times \mathbb{Z}/2$: stesso verso'
+'(b)~$S_3$: the outer triangle turns the other way': '(b)~$S_3$: il triangolo esterno gira al contrario'
+alt:
+  a3-sdp-opening: 'Due grafi con sei vertici ciascuno: un triangolo interno con frecce che ruotano in senso antiorario, un triangolo esterno e tre raggi tratteggiate. A sinistra, per Z/3 × Z/2, anche le frecce esterne ruotano in senso antiorario. A destra, per S_3, le frecce esterne ruotano in senso orario.'

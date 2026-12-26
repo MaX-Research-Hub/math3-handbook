@@ -1,0 +1,4 @@
+'$27 \text{ elements } (a, b, c)$': '$27 \text{ elementi } (a, b, c)$'
+'$\text{stack} = \text{one coset of } Z$': '$\text{pila} = \text{una classe di } Z$'
+alt:
+  a3-solv-heisenberg: 'Una griglia 3 per 3 di caselle, indicate da a e c da 0 a 2. Ogni casella contiene una pila di 3 punti per b = 0, 1, 2: in tutto 27 punti. La casella con a = 0 e c = 0 è ombreggiata: i suoi 3 punti formano il centro Z, che è anche il sottogruppo dei commutatori. Le caselle della griglia sono il quoziente abeliano H/Z, isomorfo a (Z/3)².'

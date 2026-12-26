@@ -1,0 +1,4 @@
+'(a)~8 slides, back home': '(a)~8 mosse e ritorno'
+'(b)~one loop: a 3-cycle': '(b)~un giro: un 3-ciclo'
+alt:
+  a3-alt-fifteen-parity: 'A sinistra: una tavola 4 per 4 colorata come una scacchiera, con un percorso chiuso che parte dalla casella in basso a destra, sale di due caselle, va a sinistra di due, scende di due e torna a destra di due fino al punto di partenza: in tutto 8 passi. A destra: un blocco 2 per 2 prima e dopo un giro completo del vuoto; le tessere a, b, c nelle caselle in alto a sinistra, in alto a destra e in basso a sinistra diventano c, a, b.'

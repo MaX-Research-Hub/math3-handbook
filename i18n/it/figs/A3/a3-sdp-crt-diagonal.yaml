@@ -1,0 +1,4 @@
+'(a)~$\mathbb{Z}/2 \times \mathbb{Z}/3$: six steps, every cell': '(a)~$\mathbb{Z}/2 \times \mathbb{Z}/3$: sei passi, tutte le caselle'
+'(b)~$\mathbb{Z}/2 \times \mathbb{Z}/4$: four steps, half of the cells': '(b)~$\mathbb{Z}/2 \times \mathbb{Z}/4$: quattro passi, metà caselle'
+alt:
+  a3-sdp-crt-diagonal: 'A sinistra: una tabella con due colonne e tre righe; i numeri da 0 a 5 riempiono tutte e sei le caselle lungo una diagonale che esce da un bordo e rientra da quello opposto. A destra: una tabella con due colonne e quattro righe; i numeri da 0 a 3 riempiono quattro caselle, mentre le altre quattro restano vuote e ombreggiate.'

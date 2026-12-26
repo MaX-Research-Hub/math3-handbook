@@ -1,0 +1,3 @@
+'(b)~the determinant': '(b)~il determinante'
+alt:
+  a3-hom-first-isomorphism: 'Due triangoli commutativi. A sinistra: G in alto a sinistra, G modulo il nucleo di phi in basso a sinistra e l''immagine di phi a destra. Una freccia phi va da G all''immagine, una freccia pi scende da G al quoziente e una freccia phi barra, segnata come isomorfismo, va dal quoziente all''immagine. A destra: lo stesso triangolo con GL n di R, GL n modulo SL n e i reali non nulli, con la freccia det.'

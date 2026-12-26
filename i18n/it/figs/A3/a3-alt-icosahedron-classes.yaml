@@ -1,0 +1,10 @@
+'(a)~an axis of each kind': '(a)~un asse per tipo'
+'identity': 'identità'
+'half turns, edge axes': 'mezzi giri, assi per spigoli'
+'turns by a third, face axes': 'terzi di giro, assi per facce'
+'turns by $\pm 2\pi/5$, vertex axes': 'giri di $\pm 2\pi/5$, assi per vertici'
+'turns by $\pm 4\pi/5$, vertex axes': 'giri di $\pm 4\pi/5$, assi per vertici'
+'rotations in all': 'rotazioni in tutto'
+'(b)~the rotations by kind': '(b)~le rotazioni per tipo'
+alt:
+  a3-alt-icosahedron-classes: 'A sinistra: un icosaedro con gli spigoli nascosti tratteggiati e tre assi per il suo centro: uno per due vertici opposti, uno per i centri di due facce opposte e uno per i punti medi di due spigoli opposti. A destra: un elenco delle rotazioni per tipo: l''identità, 1; i mezzi giri attorno ai 15 assi per gli spigoli, 15; i terzi di giro attorno ai 10 assi per le facce, 20; i giri di un quinto nei due versi, 12, e di due quinti nei due versi, 12, attorno ai 6 assi per i vertici.'

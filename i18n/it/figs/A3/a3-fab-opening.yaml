@@ -1,0 +1,2 @@
+alt:
+  a3-fab-opening: 'Una griglia quadrata di punti a coordinate intere da (-1, -1) a (7, 5), ciascuno con la scritta con un numero da 0 a 4, il valore di x + 2y modulo 5. I punti con lo 0 sono grandi e formano il reticolo L, generato dalle frecce (3, 1) e (1, 2) a partire dall''origine. Un parallelogramma ombreggiato con vertici 0, (3, 1), (4, 3) e (1, 2) contiene cinque punti, uno per ogni etichetta.'

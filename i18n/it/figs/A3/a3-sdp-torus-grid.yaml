@@ -1,0 +1,4 @@
+'(a)~adding $(1,0)$ and $(0,1)$ in $\mathbb{Z}/3 \times \mathbb{Z}/4$': '(a)~sommare $(1,0)$ e $(0,1)$ in $\mathbb{Z}/3 \times \mathbb{Z}/4$'
+'(b)~the cell $(k \bmod 3, k \bmod 4)$ holds $k$': '(b)~$k$ sta in $(k \bmod 3, k \bmod 4)$'
+alt:
+  a3-sdp-torus-grid: 'A sinistra: una griglia di dodici punti con la scritta (a, b), tre in orizzontale e quattro in verticale, con frecce continue verso destra e frecce tratteggiate verso l''alto, e dei trattini sui bordi destro e superiore dove le frecce escono e rientrano dal bordo opposto. A destra: una tabella di tre per quattro in cui la casella (a, b) contiene il numero k da 0 a 11 con k modulo 3 uguale ad a e k modulo 4 uguale a b; ogni numero compare una sola volta.'

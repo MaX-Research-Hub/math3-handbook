@@ -1,0 +1,2 @@
+alt:
+  a3-cos-lagrange-bricks: 'Due pareti di caselle numerate. La parete sinistra ha quattro righe di tre caselle: 0 4 8, 1 5 9, 2 6 10, 3 7 11, con la prima riga evidenziata come sottogruppo. La parete destra ha tre righe di quattro caselle: 0 3 6 9, 1 4 7 10, 2 5 8 11. Le graffe indicano il numero di righe come indice e la lunghezza di una riga come ordine del sottogruppo.'

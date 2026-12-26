@@ -1,0 +1,6 @@
+'$\text{finite}$': '$\text{finiti}$'
+'$\text{solvable}$': '$\text{risolubili}$'
+'$\text{nilpotent}$': '$\text{nilpotenti}$'
+'$\text{abelian}$': '$\text{abeliani}$'
+alt:
+  a3-solv-nested-classes: 'Quattro scatole arrotondate una dentro l''altra. La scatola esterna è l''insieme di tutti i gruppi finiti e contiene A_5. Al suo interno i gruppi risolubili contengono S_3. Dentro questi, i gruppi nilpotenti contengono Q_8. La scatola più interna, i gruppi abeliani, contiene Z/6. Ogni gruppo si trova nella scatola più piccola che lo contiene.'

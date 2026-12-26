@@ -1,0 +1,2 @@
+alt:
+  a3-pres-schreier-graph: 'Tre vertici in fila, con le scritte H, Ha e Hab. Le frecce dell''albero, continue: una a da H a Ha e una b da Ha a Hab. Le frecce fuori dall''albero, tratteggiate: una a da Ha a H, una b da Hab a Ha, un cappio b in H e un cappio a in Hab. Ogni freccia tratteggiata porta il suo generatore libero di H: a al quadrato, a b al quadrato a inversa, b, e a b a b inversa a inversa.'

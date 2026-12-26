@@ -1,0 +1,4 @@
+'(a)~12 points of $\mathbb{Z}^2$, one in each coset of $L$': '(a)~12 punti di $\mathbb{Z}^2$, uno per classe di $L$'
+'(b)~$\mathbb{Z}/2 \times \mathbb{Z}/6$; arrows add $(0,1)$, lines add $(1,0)$': '(b)~$\mathbb{Z}/2 \times \mathbb{Z}/6$; frecce: $+(0,1)$, linee: $+(1,0)$'
+alt:
+  a3-fab-torus: 'A sinistra: i punti a coordinate intere con il parallelogramma generato da (2, 4) e (4, 2) ombreggiato; i suoi dodici punti portano etichette come 0,0 e 1,4, le coppie (x modulo 2, (y − 2x) modulo 6), e nessuna etichetta si ripete. A destra: una griglia di due righe e sei colonne di coppie (a, b), con a in Z/2 e b in Z/6; delle frecce tratteggiate percorrono le righe e in fondo tornano all''inizio, e delle linee continue uniscono le due righe.'

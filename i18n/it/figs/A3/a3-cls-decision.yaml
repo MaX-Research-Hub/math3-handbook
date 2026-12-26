@@ -1,0 +1,6 @@
+'$\text{order } 8?$': '$\text{ordine } 8?$'
+'(a)~order $8$': '(a)~ordine $8$'
+'$\text{order } 12?$': '$\text{ordine } 12?$'
+'(b)~order $12$': '(b)~ordine $12$'
+alt:
+  a3-cls-decision: 'Due alberi decisionali. (a) Ordine 8: la radice chiede n_2, il numero di elementi di ordine 2. Se n_2 = 1, una seconda casella chiede un elemento di ordine 8: sì dà Z/8, no dà Q_8. n_2 = 3 dà Z/4 x Z/2, n_2 = 5 dà D_4 e n_2 = 7 dà (Z/2)^3. (b) Ordine 12: n_2 = 1 porta a una casella che chiede un elemento di ordine 12: sì dà Z/12, no dà Dic_3. n_2 = 3 porta a una casella che chiede n_3: n_3 = 2 dà Z/2 x Z/6, n_3 = 8 dà A_4. n_2 = 7 dà D_6.'

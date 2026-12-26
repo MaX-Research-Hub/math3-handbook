@@ -1,0 +1,2 @@
+alt:
+  a3-pres-reduction: 'Due colonne di parole. Ognuna inizia con la parola a b a-inversa a b-inversa b-inversa b a e a ogni riga elimina una coppia evidenziata formata da una lettera e dalla sua inversa. La colonna di sinistra elimina ogni volta la prima coppia, quella di destra l''ultima. Dopo tre passi entrambe le colonne arrivano alla parola ridotta a a.'

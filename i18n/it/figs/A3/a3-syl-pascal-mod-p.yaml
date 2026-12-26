@@ -1,0 +1,3 @@
+'row 26': 'riga 26'
+alt:
+  a3-syl-pascal-mod-p: 'Un triangolo di 27 righe di puntini: il triangolo di Pascal con ogni numero colorato secondo il resto modulo 3, bianco per 0, chiaro per 1 e scuro per 2. I puntini bianchi formano triangoli dentro triangoli. In ogni riga n è cerchiato il numero C(n, 3^k), dove 3^k è la più grande potenza di 3 che divide n, e nessuno dei puntini cerchiati è bianco.'

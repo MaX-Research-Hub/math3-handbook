@@ -1,0 +1,5 @@
+'places 2, 3': 'posti 2, 3'
+'places 3, 4': 'posti 3, 4'
+'places 1, 2': 'posti 1, 2'
+alt:
+  a3-alt-adjacent-swaps: 'Quattro fili orizzontali, colorati e numerati da 1 a 4 a sinistra. Procedendo verso destra si incontrano tre incroci, ciascuno tra due fili vicini. A destra i fili terminano nell''ordine 3, 1, 4, 2 dall''alto in basso. Sotto ogni incrocio sono indicati i due posti che vengono scambiati.'

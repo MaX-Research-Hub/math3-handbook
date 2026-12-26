@@ -1,0 +1,4 @@
+'(a)~$x \mapsto 2x$, of order $3$: order $21$': '(a)~$x \mapsto 2x$, di ordine $3$: ordine $21$'
+'(b)~$x \mapsto -x$, of order $2$: $D_7$': '(b)~$x \mapsto -x$, di ordine $2$: $D_7$'
+alt:
+  a3-cls-order-pq: 'Due circonferenze di sette punti numerati da 0 a 6. (a) Frecce da ogni x a 2x: un triangolo di frecce da 1 a 2 a 4 a 1 e un secondo triangolo da 3 a 6 a 5 a 3, con 0 fisso. (b) Frecce doppie che uniscono 1 e 6, 2 e 5, e 3 e 4, con 0 fisso.'

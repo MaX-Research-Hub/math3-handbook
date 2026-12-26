@@ -1,0 +1,4 @@
+'(a)~subgroups of $\mathbb{Z}/24$ above $N = \langle 4 \rangle$': '(a)~sottogruppi di $\mathbb{Z}/24$ sopra $N = \langle 4 \rangle$'
+'(b)~subgroups of $(\mathbb{Z}/24)/N \cong \mathbb{Z}/4$': '(b)~sottogruppi di $(\mathbb{Z}/24)/N \cong \mathbb{Z}/4$'
+alt:
+  a3-hom-correspondence: 'A sinistra: gli otto sottogruppi di Z modulo 24, generati da 1, 2, 3, 4, 6, 8, 12 e 0, disposti a scala secondo l''ordine, con linee che indicano l''inclusione. I tre sottogruppi generati da 1, 2 e 4 sono colorati di blu e uniti da linee spesse blu; gli altri sono bianchi. A destra: una catena di tre sottogruppi del quoziente di ordine 4, dal sottogruppo banale al sottogruppo di ordine 2 fino al gruppo intero, colorati di blu.'

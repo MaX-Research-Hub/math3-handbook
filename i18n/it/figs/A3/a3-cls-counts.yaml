@@ -1,0 +1,2 @@
+alt:
+  a3-cls-counts: 'Grafico a barre del numero di gruppi di ordine n per n da 1 a 32. La maggior parte delle barre ha altezza 1 o 2. Ci sono barre più alte per n = 8 e 12 (5 ciascuna), 16 (14), 18 e 20 (5 ciascuna), 24 (15), 27 (5), 28 e 30 (4 ciascuna) e 32 (51). La parte inferiore di ogni barra, in un secondo colore, conta i gruppi abeliani.'

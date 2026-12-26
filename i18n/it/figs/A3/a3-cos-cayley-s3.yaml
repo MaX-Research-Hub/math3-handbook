@@ -1,0 +1,4 @@
+'(a)~generators $(1\,2\,3)$ and $(1\,2)$': '(a)~generatori $(1\,2\,3)$ e $(1\,2)$'
+'(b)~generators $(1\,2)$ and $(2\,3)$': '(b)~generatori $(1\,2)$ e $(2\,3)$'
+alt:
+  a3-cos-cayley-s3: 'Due grafi con sei vertici che portano il nome di una permutazione. Nel grafo di sinistra un triangolo interno, e, (1 2 3), (1 3 2), ha frecce orientate in senso antiorario, un triangolo esterno delle trasposizioni ha frecce orientate in senso orario, e tre tratteggi uniscono ogni vertice interno al vertice esterno che gli sta di fronte. Il grafo di destra è un esagono con i lati alternati, a tratto continuo per (1 2) e tratteggiati per (2 3).'

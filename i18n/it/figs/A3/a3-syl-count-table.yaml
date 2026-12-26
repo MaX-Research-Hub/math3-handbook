@@ -1,0 +1,6 @@
+'prime': 'primo'
+'prime power': 'potenza di un primo'
+'some $n_p = 1$ is forced': 'qualche $n_p = 1$ è obbligato'
+'left open': 'resta aperto'
+alt:
+  a3-syl-count-table: 'Una griglia di 60 caselle disposte in sei righe di dieci, contenente i numeri da 1 a 60. I numeri primi sono evidenziati con un colore, le altre potenze di primi con un secondo, gli ordini per cui qualche n_p deve essere 1 con un terzo, e i sette ordini 12, 24, 30, 36, 48, 56 e 60, che i conteggi lasciano aperti, con un quarto colore scuro. Una legenda sotto la griglia indica i colori.'

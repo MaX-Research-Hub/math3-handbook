@@ -1,0 +1,2 @@
+alt:
+  a3-pres-coset-table: 'A sinistra: una tabella con righe da 1 a 6 e colonne a, b e b inversa. La riga 1 contiene 1, 2, 3; la riga 2 contiene 4, 3, 1; la riga 3 contiene 5, 1, 2; la riga 4 contiene 2, 5, 6; la riga 5 contiene 3, 6, 4; la riga 6 contiene 6, 4, 5. A destra: la stessa tabella come grafo. Le frecce b formano due triangoli, da 1 a 2 a 3 all''interno e da 4 a 5 a 6 all''esterno. Gli archi a uniscono 2 con 4 e 3 con 5, con cappi in 1 e 6.'

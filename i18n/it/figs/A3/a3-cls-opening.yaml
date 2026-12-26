@@ -1,0 +1,2 @@
+alt:
+  a3-cls-opening: 'Quindici righe, una per ogni ordine n da 1 a 15. Ogni riga contiene una casella per ciascun gruppo di quell''ordine. Le righe relative agli ordini primi contengono una sola casella, il gruppo ciclico. Le righe degli ordini 4, 6, 9, 10 e 14 contengono due caselle; quelle degli ordini 8 e 12 ne contengono cinque ciascuna. I gruppi abeliani sono colorati con un colore e gli altri con un secondo colore. In tutto ci sono 28 caselle.'

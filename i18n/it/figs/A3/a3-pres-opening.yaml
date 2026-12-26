@@ -1,0 +1,2 @@
+alt:
+  a3-pres-opening: 'Un albero disegnato su una griglia quadrata. Dall''identità e al centro, quattro spigoli conducono a destra verso a, in alto verso b, a sinistra verso l''inverso di a e in basso verso l''inverso di b. Da ogni nuovo vertice tre spigoli proseguono, ciascuno lungo la metà del precedente, così l''albero si ramifica cinque volte e riempie un quadrato. Gli spigoli per a sono orizzontali, quelli per b sono verticali.'

@@ -1,0 +1,4 @@
+'(a)~reachable': '(a)~raggiungibile'
+'(b)~not reachable': '(b)~non raggiungibile'
+alt:
+  a3-alt-opening: 'Due tavole 4 per 4 di tessere numerate, con la casella vuota in basso a destra. La tavola di sinistra ha le tessere da 1 a 15 mescolate, in una posizione che si può raggiungere facendo scorrere le tessere. La tavola di destra ha le tessere in ordine, tranne la 14 e la 15 che sono scambiate: queste due tessere sono colorate, e la posizione non si può raggiungere.'

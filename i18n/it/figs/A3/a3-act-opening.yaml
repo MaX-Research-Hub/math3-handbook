@@ -1,0 +1,13 @@
+'4 turns': '4 giri'
+'top face': 'faccia in alto'
+'(a)~the stabilizer of the top face: 4 rotations': '(a)~stabilizzatore della faccia in alto: 4 rotazioni'
+'top': 'sopra'
+'front': 'davanti'
+'back': 'dietro'
+'left': 'sinistra'
+'right': 'destra'
+'bottom': 'sotto'
+'$6 \cdot 4 = 24$ rotations': '$6 \cdot 4 = 24$ rotazioni'
+'(b)~the orbit of the top face: all 6 faces': '(b)~orbita della faccia in alto: tutte le 6 facce'
+alt:
+  a3-act-opening: 'A sinistra: un cubo con la faccia superiore ombreggiata e un asse verticale per i centri della faccia superiore e di quella inferiore, con una freccia curva attorno all''asse: le quattro rotazioni attorno a questo asse fissano la faccia superiore. A destra: le sei facce del cubo distese in una croce, tutte ombreggiate: le rotazioni mandano la faccia superiore in ciascuna di esse. Sotto: 6 per 4 uguale 24.'

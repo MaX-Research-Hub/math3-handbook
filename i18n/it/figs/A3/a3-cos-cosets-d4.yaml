@@ -1,0 +1,4 @@
+'(a)~the cosets of $\langle s\rangle$': '(a)~classi laterali di $\langle s\rangle$'
+'(b)~the cosets of $\langle r^2\rangle$': '(b)~classi laterali di $\langle r^2\rangle$'
+alt:
+  a3-cos-cosets-d4: 'Due copie del grafo di Cayley di D4: un quadrato interno di rotazioni con frecce in senso antiorario, un quadrato esterno di riflessioni con frecce in senso orario, e raggi tratteggiati. Nella copia di sinistra i vertici hanno quattro colori, e ogni raggio unisce due vertici dello stesso colore: sono le classi laterali del sottogruppo generato da s. Nella copia di destra hanno lo stesso colore i vertici opposti del quadrato interno, e così quelli opposti del quadrato esterno: sono le classi laterali del sottogruppo generato da r al quadrato.'

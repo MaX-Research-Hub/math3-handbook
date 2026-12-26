@@ -1,0 +1,4 @@
+'(a)~$D_4$, sorted by the cosets of $Z = \{e, r^2\}$': '(a)~$D_4$, ordinato per classi di $Z = \{e, r^2\}$'
+'(b)~the table of $D_4/Z$': '(b)~la tabella di $D_4/Z$'
+alt:
+  a3-hom-opening: 'A sinistra: la tabella otto per otto delle simmetrie di un quadrato, con righe e colonne nell''ordine e, r al quadrato, r, r al cubo, s, r al quadrato s, r s, r al cubo s. Ogni casella è colorata con uno dei quattro colori, e linee spesse dividono la tabella in blocchi due per due, ciascuno di un unico colore. A destra: la tabella quattro per quattro delle classi laterali Z, rZ, sZ, rsZ negli stessi colori, con Z sulla diagonale.'

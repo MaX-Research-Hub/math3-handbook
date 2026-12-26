@@ -1,0 +1,4 @@
+'(a)~$U$: every twist is $0$': '(a)~$U$: tutte le torsioni sono $0$'
+'(b)~$F$: twists $1 + 2 + 1 + 2 = 6 \equiv 0$': '(b)~$F$: torsioni $1 + 2 + 1 + 2 = 6 \equiv 0$'
+alt:
+  a3-sdp-rubik-twists: 'Due facce tre per tre del cubo. A sinistra: la faccia superiore dopo un quarto di giro U, con 0 scritto in ogni casella angolare e una freccia curva per il giro. A destra: la faccia frontale dopo un quarto di giro F, con le torsioni 1, 2, 1, 2 scritte nelle caselle angolari partendo dall''angolo in alto a sinistra in senso orario, e l''annotazione che la somma è 6.'

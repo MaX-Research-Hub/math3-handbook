@@ -1,0 +1,8 @@
+'top': 'sopra'
+'left': 'sinistra'
+'front': 'davanti'
+'right': 'destra'
+'rear': 'dietro'
+'bottom': 'sotto'
+alt:
+  a3-alt-rubik-net: 'Lo sviluppo di un cubo, a forma di croce: la faccia superiore in alto, le facce sinistra, frontale, destra e posteriore in una riga, e la faccia inferiore sotto la frontale. Ogni faccia è una griglia 3 per 3 con il nome della faccia al centro; le altre otto faccette sono numerate riga per riga: superiore da 1 a 8, sinistra da 9 a 16, frontale da 17 a 24, destra da 25 a 32, posteriore da 33 a 40, inferiore da 41 a 48.'

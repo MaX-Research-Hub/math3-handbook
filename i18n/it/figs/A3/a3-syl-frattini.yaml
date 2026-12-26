@@ -1,0 +1,3 @@
+'$P$, Sylow in $H$': '$P$, di Sylow in $H$'
+alt:
+  a3-syl-frattini: 'Uno schema di sottogruppi uniti da segmenti. G è in alto. Sotto a sinistra c''è il sottogruppo normale H e a destra il normalizzatore N_G(P). Sotto entrambi si trova la loro intersezione, il normalizzatore di P in H, e in basso c''è P. Una nota dice che G = H N_G(P).'

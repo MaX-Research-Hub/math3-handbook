@@ -1,0 +1,4 @@
+'$\text{same}$': '$\text{uguali}$'
+'$\text{stuck: never } \{e\}$': '$\text{ferma: mai } \{e\}$'
+alt:
+  a3-solv-s5-stuck: 'Tre barre di altezze 120, 60 e 60: S_5, il suo sottogruppo dei commutatori A_5 e il sottogruppo dei commutatori di A_5, che è di nuovo A_5. Una freccia ad anello sull''ultima barra indica che la serie si ferma lì e non arriva mai a 1.'

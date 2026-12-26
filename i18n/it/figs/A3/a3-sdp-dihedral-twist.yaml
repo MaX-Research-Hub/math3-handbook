@@ -1,0 +1,4 @@
+'(a)~$r$ turns the corners counterclockwise': '(a)~$r$ gira in senso antiorario'
+'(b)~$s r s^{-1}$ turns them clockwise: it is $r^{-1}$': '(b)~$s r s^{-1}$ gira in senso orario: è $r^{-1}$'
+alt:
+  a3-sdp-dihedral-twist: 'Due triangoli equilateri con i vertici p1 in alto, p2 in basso a sinistra e p3 in basso a destra. A sinistra, delle frecce curve girano in senso antiorario, da p1 a p2 a p3, con la scritta r. A destra, una retta di riflessione verticale e tratteggiata passa per p1, e delle frecce curve girano in senso orario, da p1 a p3 a p2, con la scritta s r s^-1 = r^-1.'

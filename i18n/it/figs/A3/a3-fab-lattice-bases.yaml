@@ -1,0 +1,5 @@
+'(a)~$e_1, e_2$: a basis, $\det = 1$': '(a)~$e_1, e_2$: base, $\det = 1$'
+'(b)~$(2,1), (3,2)$: a basis, $\det = 1$': '(b)~$(2,1), (3,2)$: base, $\det = 1$'
+'(c)~$(2,1), (1,3)$: $\det = 5$, not a basis': '(c)~$(2,1), (1,3)$: $\det = 5$, non è una base'
+alt:
+  a3-fab-lattice-bases: 'Tre pannelli di punti a coordinate intere. A sinistra: i vettori (1, 0) e (0, 1) e il quadrato unitario ombreggiato. Al centro: i vettori (2, 1) e (3, 2) e il loro parallelogramma ombreggiato di area 1, che non contiene altri punti a coordinate intere. A destra: i vettori (2, 1) e (1, 3) e il loro parallelogramma ombreggiato di area 5, che contiene quattro punti a coordinate intere al suo interno.'

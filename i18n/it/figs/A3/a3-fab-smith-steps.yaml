@@ -1,0 +1,2 @@
+alt:
+  a3-fab-smith-steps: 'Cinque griglie tre per tre di numeri disposte in fila, collegate da frecce. La prima è la matrice con righe 2 4 4, -6 6 12, 10 -4 -16. La successiva è 2 0 0, 0 18 24, 0 -24 -36. Poi 2 0 0, 0 18 24, 0 -6 -12. Poi 2 0 0, 0 -6 -12, 0 0 -12. L''ultima è la matrice diagonale 2, 6, 12. Gli elementi non nulli fuori dalla diagonale sono ombreggiati, e il loro numero scende fino a zero. Le frecce riportano i numeri dei passi da 1 a 4.'

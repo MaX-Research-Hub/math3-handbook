@@ -1,0 +1,4 @@
+'(a)~left cosets $gH$': '(a)~classi sinistre $gH$'
+'(b)~right cosets $Hg$': '(b)~classi destre $Hg$'
+alt:
+  a3-cos-left-right: 'Due pannelli con le stesse sei permutazioni di S3 disposte in tre colonne di due. Nel pannello sinistro i due elementi di ogni colonna sono uniti da una linea, in tre colori: le classi laterali sinistre del sottogruppo generato da (1 2). Nel pannello destro la prima colonna è ancora unita, ma le altre due linee si incrociano tra le colonne: le classi laterali destre.'

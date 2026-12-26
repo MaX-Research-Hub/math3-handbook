@@ -1,0 +1,4 @@
+'(a)~$k(1,1)$ in $\mathbb{Z}/4 \times \mathbb{Z}/3$': '(a)~$k(1,1)$ in $\mathbb{Z}/4 \times \mathbb{Z}/3$'
+'(b)~$k(1,1)$ in $\mathbb{Z}/2 \times \mathbb{Z}/6$': '(b)~$k(1,1)$ in $\mathbb{Z}/2 \times \mathbb{Z}/6$'
+alt:
+  a3-fab-crt-grid: 'A sinistra: una griglia di quattro colonne e tre righe; la casella nella colonna a e nella riga b contiene il numero k tale che k modulo 4 è a e k modulo 3 è b, e ogni numero da 0 a 11 appare una sola volta. A destra: una griglia di due colonne e sei righe in cui solo sei caselle contengono numeri, da 0 a 5, mentre le altre sei sono vuote.'

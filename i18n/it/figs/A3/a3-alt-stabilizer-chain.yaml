@@ -1,0 +1,5 @@
+'(a)~the base points 1 and 2': '(a)~i punti base 1 e 2'
+'orbit of size 8': 'orbita di 8 elementi'
+'orbit of size 3': 'orbita di 3 elementi'
+alt:
+  a3-alt-stabilizer-chain: 'A sinistra: un cubo con i vertici numerati, da 1 a 4 in basso e da 5 a 8 in alto. Il vertice 1 è indicato come primo punto base, e i suoi tre vicini 2, 4 e 5 sono indicati come orbita del secondo punto base. A destra: una catena verticale di tre caselle, G di ordine 24, G_1 di ordine 3 e G_12 di ordine 1, collegate da frecce con il numero di elementi delle orbite, 8 e 3; 24 è uguale a 8 per 3.'

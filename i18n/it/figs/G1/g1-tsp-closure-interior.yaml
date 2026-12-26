@@ -1,0 +1,2 @@
+alt:
+  g1-tsp-closure-interior: 'Quattro riquadri per uno stesso insieme A. Primo, A: un disco colorato con il bordo tratteggiato, una fessura bianca dal centro al bordo destro, un breve segmento che spunta in alto dal disco, e un solo punto in basso a destra. Secondo, la parte interna: il disco con la fessura e il bordo tratteggiato, senza il segmento e senza il punto. Terzo, la chiusura: il disco con il bordo continuo e la fessura riempita, il segmento e il punto. Quarto, il bordo: la circonferenza, la fessura, il segmento e il punto, senza colore dentro.'

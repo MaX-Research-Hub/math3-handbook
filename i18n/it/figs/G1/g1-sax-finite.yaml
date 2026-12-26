@@ -1,0 +1,5 @@
+all: tutte
+closed sets: chiusi
+points and closed sets: punti e chiusi
+alt:
+  g1-sax-finite: 'Diagramma a barre raggruppate in scala logaritmica. Per n da 1 a 5 ci sono cinque barre: tutte le topologie (1, 4, 29, 355, 6942), quelle che separano gli insiemi chiusi (1, 4, 26, 255, 3642), le topologie T0 (1, 3, 19, 219, 4231), quelle che separano i punti dagli insiemi chiusi (1, 2, 5, 15, 52) e le topologie T1 (1 per ogni n).'

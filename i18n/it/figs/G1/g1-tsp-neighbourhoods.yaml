@@ -1,0 +1,4 @@
+(a)~$N$ is a neighbourhood of $x$: (a)~$N$ è un intorno di $x$
+(b)~$S$ is not a neighbourhood of $x$: (b)~$S$ non è un intorno di $x$
+alt:
+  g1-tsp-neighbourhoods: 'Due riquadri. A sinistra: una regione arrotondata N con il bordo spesso. Dentro, un punto x e un disco tratteggiato U attorno a x che resta in N. A destra: un quadrato S con un punto x sul suo lato destro. Un disco tratteggiato attorno a x esce dal quadrato a destra, e quella parte del disco non è colorata.'

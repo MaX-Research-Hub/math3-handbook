@@ -1,0 +1,2 @@
+alt:
+  g1-cplt-opening: Un albero con la radice in alto. La radice ha i figli 0, 1, 2 e 3, seguiti da puntini. Il figlio 1 ha i figli 10, 11 e 12, e il figlio 10 ha i figli 100, 101 e 102, sempre seguiti da puntini. Un cammino più spesso parte dalla radice, passa per 1 e 10, arriva a 102 e continua verso il basso con una freccia, x. Un triangolo colorato sotto il nodo 10 è N_s.

@@ -1,0 +1,5 @@
+1 topology: 1 topologia
+3 topologies: 3 topologie
+6 topologies: 6 topologie
+alt:
+  g1-tsp-opening: 'Nove piccoli disegni in una griglia di tre righe e tre colonne. Ognuno mostra tre punti ai vertici di un triangolo dentro un triangolo grigio arrotondato, l''intero spazio. I contorni arrotondati in colore attorno a uno o due punti sono gli altri insiemi aperti. Il primo disegno non ha contorni, l''ultimo ne ha uno attorno a ogni punto e attorno a ogni coppia di punti. Sotto ogni disegno c''è il numero di topologie su tre punti di quella forma: 1, 3, 3, 3, 6, 3, 3, 6 e 1, in tutto 29.'

@@ -1,0 +1,9 @@
+$\mathcal{U} \text{ on } X$: $\mathcal{U} \text{ su } X$
+$p_i(\mathcal{U}) \text{ ultrafilters}$: $p_i(\mathcal{U}) \text{ ultrafiltri}$
+$p_i(\mathcal{U}) \text{ converge}$: $p_i(\mathcal{U}) \text{ convergono}$
+$\text{choose a limit } x_i$: $\text{scegli un limite } x_i$
+choice of the limits: scelta dei limiti
+$X \text{ compact}$: $X \text{ compatto}$
+ultrafilter lemma: lemma sugli ultrafiltri
+alt:
+  g1-tych-proof-map: 'Sei riquadri arrotondati su due file di tre, collegati da frecce. Prima fila: U su X, poi gli ultrafiltri p_i(U), poi la loro convergenza. Una freccia porta alla seconda fila: scegli un limite x_i, poi U tende a x, poi X compatto. I riquadri «scegli un limite» e «X compatto» sono in colore, con sotto le note: scelta dei limiti e lemma sugli ultrafiltri.'

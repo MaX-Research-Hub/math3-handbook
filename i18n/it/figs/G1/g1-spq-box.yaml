@@ -1,0 +1,2 @@
+alt:
+  g1-spq-box: 'Dodici rette verticali numerate da 1 a 12. Sulla retta n è segnato un intervallo spesso da -1/n a 1/n, quindi gli intervalli si restringono da sinistra a destra. Una fila di punti all''altezza 0,3 attraversa tutte le rette: sulle rette da 1 a 3 i punti stanno dentro gli intervalli e sono pieni, dalla retta 4 in poi stanno sopra gli intervalli e sono vuoti.'

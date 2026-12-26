@@ -1,0 +1,7 @@
+Hausdorff: Hausdorff
+normal: normale
+first countable: primo numerabile
+metrizable: metrizzabile
+Moore plane: piano di Moore
+alt:
+  g1-metz-necessary: Un riquadro arrotondato, Hausdorff, contiene due ellissi sovrapposte, normale a sinistra e primo numerabile a destra. Nella parte comune c'è una piccola ellisse, metrizzabile, con R al suo interno. La retta di Sorgenfrey sta nella parte comune ma fuori dalla piccola ellisse. [0, omega_1] e il cubo [0, 1] elevato a R stanno solo nell'ellisse normale. Il piano di Moore sta solo nell'ellisse primo numerabile.

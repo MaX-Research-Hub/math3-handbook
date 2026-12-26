@@ -1,0 +1,4 @@
+(a)~from $p$ to $q$, $p_1<q_1$: (a)~da $p$ a $q$, $p_1<q_1$
+(b)~from $(s,t)$ to $(s,u)$: (b)~da $(s,t)$ a $(s,u)$
+alt:
+  g1-tsp-ordered-square: 'Due quadrati unitari. A sinistra: una fascia riempita di linee verticali tra x = 0,3 e x = 0,7, con la parte della retta x = 0,3 sopra un cerchietto vuoto p e la parte della retta x = 0,7 sotto un cerchietto vuoto q. A destra: un solo breve segmento verticale al centro del quadrato, con gli estremi vuoti.'

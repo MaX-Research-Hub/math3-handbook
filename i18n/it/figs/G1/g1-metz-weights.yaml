@@ -1,0 +1,3 @@
+$\text{tail} \le 2^{1 - N}$: $\text{coda} \le 2^{1 - N}$
+alt:
+  g1-metz-weights: Istogramma con dieci barre, per n da 0 a 9. Sopra ogni barra un contorno tratteggiato mostra il valore massimo 2 elevato a -n, quindi i contorni si dimezzano da sinistra a destra. Ogni barra piena riempie il suo contorno in parte o del tutto. Una linea verticale tra le barre 3 e 4 è N, e le barre alla sua destra sono tutte piccole.

@@ -1,0 +1,18 @@
+reg: reg
+nor: nor
+sep: sep
+Lin: Lin
+cpt: cpt
+Hilbert cube: cubo di Hilbert
+uncountable discrete: discreto non numerabile
+indiscrete on 2 points: indiscreto su 2 punti
+Sierpiński space: spazio di Sierpiński
+cofinite line: retta cofinita
+cocountable line: retta conumerabile
+line with two origins: retta con due origini
+Sorgenfrey line: retta di Sorgenfrey
+Sorgenfrey plane: piano di Sorgenfrey
+Moore plane: piano di Moore
+ordered square: quadrato ordinato
+alt:
+  g1-sax-table: Una tabella con quindici righe e dieci colonne. Le righe sono gli spazi R, Q, il cubo di Hilbert, uno spazio discreto non numerabile, lo spazio indiscreto su due punti, lo spazio di Sierpiński, la retta cofinita, la retta conumerabile, la retta con due origini, la retta di Sorgenfrey, il piano di Sorgenfrey, il piano di Moore, [0, omega_1), [0, omega_1] e il quadrato ordinato. Le colonne sono T0, T1, T2, regolare, normale, primo numerabile, secondo numerabile, separabile, Lindelöf e compatto. Ogni cella è un quadrato pieno quando lo spazio ha la proprietà e un quadrato vuoto quando non ce l'ha.

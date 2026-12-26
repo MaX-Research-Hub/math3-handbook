@@ -1,0 +1,2 @@
+alt:
+  g1-tsp-sorgenfrey: Due rette dei numeri. Su quella in alto c'è un intervallo aperto da a a b con gli estremi vuoti, che contiene un intervallo semiaperto da x a b, pieno in x e vuoto in b. Su quella in basso c'è un intervallo semiaperto da x a x + epsilon, pieno in x. Un intervallo aperto tratteggiato attorno a x comincia a sinistra di x, e la parte da lì a x resta fuori dall'intervallo semiaperto.

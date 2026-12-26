@@ -1,0 +1,6 @@
+nets: reti
+filters: filtri
+filter of tails: filtro delle code
+net of the filter: rete del filtro
+alt:
+  g1-fil-correspondence: 'Due riquadri arrotondati affiancati: a sinistra le reti, con una rete x_d di indici in D; a destra i filtri, con una F corsiva. Una freccia curva in alto va dalle reti ai filtri: è il filtro delle code. Una freccia curva in basso va dai filtri alle reti: è la rete di F, con indici le coppie (x, A), dove x sta in A e A sta in F.'

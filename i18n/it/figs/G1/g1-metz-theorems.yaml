@@ -1,0 +1,11 @@
+metrizable: metrizzabile
+regular, countable basis: regolare, base numerabile
+Urysohn: Urysohn
+regular, $\sigma$-locally finite basis: regolare, base $\sigma$-localmente finita
+Nagata-Smirnov: Nagata-Smirnov
+regular, $\sigma$-discrete basis: regolare, base $\sigma$-discreta
+Bing: Bing
+paracompact Hausdorff, locally metrizable: paracompatto di Hausdorff, localm. metrizzabile
+Smirnov: Smirnov
+alt:
+  g1-metz-theorems: 'Quattro riquadri a sinistra, uno sopra l''altro: regolare con base numerabile, di Urysohn; regolare con base sigma-localmente finita, di Nagata e Smirnov; regolare con base sigma-discreta, di Bing; paracompatto di Hausdorff e localmente metrizzabile, di Smirnov. Da ogni riquadro parte una freccia verso un solo riquadro a destra, metrizzabile. La prima freccia ha una punta sola, le altre tre hanno la punta ai due estremi.'

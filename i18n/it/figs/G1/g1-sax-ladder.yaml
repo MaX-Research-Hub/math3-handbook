@@ -1,0 +1,12 @@
+normal: normale
+regular: regolare
+Hausdorff: Hausdorff
+compact: compatto
+second countable: secondo numerabile
+first countable: primo numerabile
+separable: separabile
+Lindelöf: Lindelöf
+with regular: se regolare
+with Hausdorff: se Hausdorff
+alt:
+  g1-sax-ladder: 'Uno schema di riquadri e frecce. A sinistra una colonna: normale, regolare, Hausdorff, T1 e T0, con una freccia verso il basso da ogni riquadro al successivo. A destra: secondo numerabile in alto, con frecce verso primo numerabile, separabile e Lindelöf, e compatto in alto a destra, con una freccia verso Lindelöf. Due frecce tratteggiate arrivano a normale: una da compatto, se lo spazio è di Hausdorff, e una da Lindelöf, se lo spazio è regolare.'

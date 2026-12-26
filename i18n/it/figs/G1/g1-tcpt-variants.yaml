@@ -1,0 +1,6 @@
+compact: compatto
+sequentially compact: sequenzialmente compatto
+countably compact: numerabilmente compatto
+limit point compact: compatto per punti di accumulazione
+alt:
+  g1-tcpt-variants: Quattro riquadri. In alto a sinistra compatto, in alto a destra sequenzialmente compatto, al centro numerabilmente compatto, in basso compatto per punti di accumulazione. Le frecce continue vanno da compatto e da sequenzialmente compatto a numerabilmente compatto, e da questo a compatto per punti di accumulazione. Le frecce tratteggiate con una croce vanno nei due versi tra compatto e sequenzialmente compatto, con accanto il prodotto di copie di {0, 1} e gli ordinali minori di omega_1, e da compatto per punti di accumulazione a numerabilmente compatto, con accanto N × {a, b}.

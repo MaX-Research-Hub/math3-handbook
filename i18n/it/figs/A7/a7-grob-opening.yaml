@@ -1,0 +1,4 @@
+'$xy - 1 \text{ first}$': '$\text{prima } xy - 1$'
+'$y^2 - 1 \text{ first}$': '$\text{prima } y^2 - 1$'
+alt:
+  a7-grob-opening: 'Due colonne di polinomi collegate da frecce. A sinistra, partendo da xy − 1: x²y + xy² + y², poi sottraendo x(xy − 1) si ottiene xy² + y² + x, poi sottraendo y(xy − 1) si ottiene y² + x + y, poi sottraendo 1(y² − 1) si ottiene x + y + 1 in un riquadro. A destra, partendo da y² − 1: il primo passaggio è lo stesso, poi sottraendo x(y² − 1) si ottiene y² + 2x, poi sottraendo 1(y² − 1) si ottiene 2x + 1 in un riquadro.'

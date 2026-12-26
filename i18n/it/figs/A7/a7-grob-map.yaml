@@ -1,0 +1,11 @@
+'monomial orders': 'ordini monomiali'
+'division': 'divisione'
+'Gröbner bases': 'basi di Gröbner'
+'Buchberger''s algorithm': 'algoritmo di Buchberger'
+'membership': 'appartenenza'
+'elimination': 'eliminazione'
+'Hilbert functions': 'funzioni di Hilbert'
+'zeros, radicals': 'zeri, radicali'
+'intersections, quotients': 'intersezioni, quozienti'
+alt:
+  a7-grob-map: 'Nove riquadri. Riga superiore: ordini monomiali con una freccia verso la divisione. Entrambi hanno frecce verso le basi di Gröbner nella seconda riga, e anche l''algoritmo di Buchberger a destra ne ha una. Dalle basi di Gröbner le frecce conducono a appartenenza, eliminazione e funzioni di Hilbert. Più in basso, l''appartenenza conduce a zeri e radicali, e l''eliminazione conduce a intersezioni e quozienti.'

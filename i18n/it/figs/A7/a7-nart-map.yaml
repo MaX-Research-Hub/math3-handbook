@@ -1,0 +1,9 @@
+'Artinian': 'artiniano'
+'Noetherian, dim 0': 'noetheriano, dim 0'
+'finite length': 'lunghezza finita'
+'product of Artinian local': 'prodotto di locali artiniani'
+'Akizuki': 'Akizuki'
+'chain lemma': 'lemma delle catene'
+'structure': 'struttura'
+alt:
+  a7-nart-map: 'Quattro caselle disposte a quadrato. In alto a sinistra: artiniano. In alto a destra: noetheriano di dimensione 0. In basso a sinistra: lunghezza finita. In basso a destra: prodotto finito di anelli locali artiniani. Doppie frecce collegano la casella «artiniano» con ciascuna delle altre tre, con i nomi dei teoremi: Akizuki, il lemma delle catene e il teorema di struttura.'

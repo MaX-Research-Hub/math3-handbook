@@ -1,0 +1,6 @@
+'lex': 'lex'
+'grlex = grevlex': 'grlex = grevlex'
+'grlex': 'grlex'
+'grevlex': 'grevlex'
+alt:
+  a7-grob-orders: 'Quattro riquadri. Primo, lex: dieci punti in (a, b) con a + b al più 3, numerati lungo la prima colonna da 1 a 4, poi dal 5 al 7, l''8 e il 9, e il 10 in x^3. Secondo, grlex: gli stessi punti numerati lungo le diagonali, 1, poi 2 e 3, dal 4 al 6, dal 7 al 10, terminando in x^3. Terzo e quarto, un triangolo con vertici x^2, y^2, z^2 e punti medi xy, xz, yz. In grlex y^2 ha il numero 3 e xz il numero 4; in grevlex xz ha 3 e y^2 ha 4. Gli altri numeri coincidono.'

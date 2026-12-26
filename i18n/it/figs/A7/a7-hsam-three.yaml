@@ -1,0 +1,8 @@
+'equations': 'equazioni'
+'growth': 'crescita'
+'chains': 'catene'
+'Section 5': 'Sezione 5'
+'$\ge \ \text{Section 5}$': '$\ge \ \text{Sezione 5}$'
+'$\text{Chapter 7} \ \ge$': '$\text{Capitolo 7} \ \ge$'
+alt:
+  a7-hsam-three: 'Tre riquadri arrotondati disposti a triangolo: delta(A), equazioni, in alto a sinistra; d(A), crescita, in alto a destra; e dim A, catene, in basso. Le frecce vanno da delta(A) a d(A), con la scritta Sezione 5, da d(A) a dim A, con la scritta Sezione 5, e da dim A di nuovo a delta(A), con la scritta Capitolo 7. Ogni freccia è segnata dal simbolo di almeno.'

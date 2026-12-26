@@ -1,0 +1,2 @@
+alt:
+  a7-dede-lex: 'Una griglia di punti a coordinate intere da -2 a 2 in entrambe le direzioni. È colorata la regione dei valori almeno pari a 0: l''origine, i punti sopra di essa e tutto ciò che si trova alla sua destra. I suoi punti sono pieni, gli altri punti sono vuoti. L''origine porta la scritta 0, il punto alla sua destra v(x) e i punti sopra di essa v(y) e v(y^2).'

@@ -1,0 +1,2 @@
+alt:
+  a7-pdec-staircase: 'Quattro riquadri di griglie di punti quattro per quattro, con gli esponenti di x in orizzontale e quelli di y in verticale, ciascuno con una regione ombreggiata sopra e a destra di una scalinata. (x): tutte le colonne tranne la prima. (x², y): tutto tranne i punti 1 e x. (x, y)²: tutto tranne 1, x e y. (x², xy): tutte le colonne tranne la prima, e in questa anche il punto x è fuori: è l''intersezione del primo ideale con il secondo, e anche del primo con il terzo.'

@@ -1,0 +1,4 @@
+'$\text{basis } 1, x, y,\ \ell = 3$': '$\text{base } 1, x, y,\ \ell = 3$'
+'$\text{basis } 1, x,\ \ell = 2$': '$\text{base } 1, x,\ \ell = 2$'
+alt:
+  a7-nart-fat-points: 'Due riquadri. A sinistra, con la scritta k[x, y]/(x, y)^2 con base 1, x, y: un punto nell''origine con otto frecce corte che puntano verso tutte le direzioni. A destra, con la scritta k[x, y]/(x^2, y) con base 1, x: un punto nell''origine con due frecce corte solo lungo l''asse orizzontale.'

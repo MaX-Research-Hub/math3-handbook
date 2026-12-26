@@ -1,0 +1,5 @@
+'mod 5': 'mod 5'
+'mod 25': 'mod 25'
+'mod 125': 'mod 125'
+alt:
+  a7-acmp-opening: 'Tre livelli di cinque punti. Il livello superiore ha i resti da 0 a 4 modulo 5, con il 3 vuoto. Delle linee scendono da 2 verso 2, 7, 12, 17 e 22 modulo 25, e da 7 verso 7, 32, 57, 82 e 107 modulo 125. Il percorso 2, 7, 57 è spesso, con punti grandi.'

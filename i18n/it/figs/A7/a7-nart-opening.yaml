@@ -1,0 +1,5 @@
+'rising in $\mathbb{Z}$': 'crescente in $\mathbb{Z}$'
+'falling in $\mathbb{Z}$': 'decrescente in $\mathbb{Z}$'
+'falling in $\mathbb{Z}/12$': 'decrescente in $\mathbb{Z}/12$'
+alt:
+  a7-nart-opening: 'Tre colonne di punti collegate da frecce. Colonna di sinistra, con la scritta «crescente in Z»: (12), (6), (3), (1) dal basso verso l''alto, che termina con una barra. Colonna centrale, con la scritta «decrescente in Z»: (2), (4), (8), (16) dall''alto verso il basso, che prosegue con dei puntini. Colonna di destra, con la scritta «decrescente in Z/12»: (2), (4), poi (8) = (4), che termina con una barra.'

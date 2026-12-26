@@ -1,0 +1,9 @@
+'principal ideal theorem': 'ideale principale'
+'height theorem': 'teorema dell''altezza'
+'finite local dimension': 'dimensione locale finita'
+'prime avoidance': 'scansare i primi'
+'converse': 'viceversa'
+'UFD test': 'criterio per gli UFD'
+'fibre bound': 'stima con le fibre'
+alt:
+  a7-kpit-map: 'Otto riquadri arrotondati disposti su tre righe. Riga superiore: teorema dell''ideale principale, teorema dell''altezza, dimensione locale finita, uniti da sinistra a destra mediante frecce. Riga centrale: scansamento dei primi, con una freccia verso il viceversa, che riceve una freccia anche dal teorema dell''altezza. Riga inferiore: criterio per il dominio a fattorizzazione unica, raggiunto dal teorema dell''ideale principale; dim A[x] = dim A + 1, raggiunto dal viceversa; la limitazione con le fibre, raggiunta dal viceversa e dalla dimensione locale.'

@@ -1,0 +1,10 @@
+'filtrations': 'filtrazioni'
+'completion': 'completamento'
+'lifting roots': 'sollevare le radici'
+'Artin-Rees lemma': 'lemma di Artin-Rees'
+'exactness': 'esattezza'
+'Noetherian completion': 'completamento noetheriano'
+'Krull intersection': 'intersezione di Krull'
+'tensor product': 'prodotto tensoriale'
+alt:
+  a7-acmp-map: 'Otto riquadri. Le filtrazioni conducono al completamento e al lemma di Artin-Rees. Il completamento conduce al sollevamento delle radici, al completamento noetheriano e all''esattezza. Il lemma di Artin-Rees, con un bordo spesso, conduce all''esattezza e all''intersezione di Krull. L''esattezza conduce al prodotto tensoriale.'

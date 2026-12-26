@@ -1,0 +1,2 @@
+alt:
+  a7-pdec-tree: 'Un albero con tre livelli. La radice (xy, xz, yz) ha due figli, (x, yz) e (y, xz). Il figlio (x, yz) ha come foglie (x, y) e (x, z). Il figlio (y, xz) ha come foglie (x, y) e (y, z). Le due copie della foglia (x, y) sono evidenziate.'

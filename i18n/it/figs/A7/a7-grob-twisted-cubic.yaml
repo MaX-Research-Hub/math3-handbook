@@ -1,0 +1,3 @@
+'degree 3': 'grado 3'
+alt:
+  a7-grob-twisted-cubic: 'A sinistra, una griglia con la potenza di y in orizzontale e la potenza di z in verticale. Tre punti vuoti, 1, y e z, si trovano all''esterno di una regione ombreggiata i cui vertici, y^2, yz e z^2, sono punti pieni. A destra, tre file di monomi standard di grado 3. Riga 1: x^3, x^2w, xw^2, w^3. Riga y: x^2y, xyw, yw^2. Riga z: x^2z, xzw, zw^2.'

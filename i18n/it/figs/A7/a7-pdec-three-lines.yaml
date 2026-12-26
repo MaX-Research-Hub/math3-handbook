@@ -1,0 +1,5 @@
+'$x\text{-axis: } (y, z)$': '$\text{asse } x\text{: } (y, z)$'
+'$y\text{-axis: } (x, z)$': '$\text{asse } y\text{: } (x, z)$'
+'$z\text{-axis: } (x, y)$': '$\text{asse } z\text{: } (x, y)$'
+alt:
+  a7-pdec-three-lines: 'Tre assi coordinati nello spazio disegnati più spessi, che si intersecano nell''origine. Ogni asse porta la scritta alla sua estremità con le componenti corrispondenti: asse x (y, z), asse y (x, z) e asse z (x, y).'

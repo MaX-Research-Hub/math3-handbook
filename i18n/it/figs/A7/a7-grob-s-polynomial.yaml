@@ -1,0 +1,2 @@
+alt:
+  a7-grob-s-polynomial: 'Punti su una griglia con l''esponente di x in orizzontale e quello di y in verticale. Le frecce spostano i termini x^3 e y^2 di f verso l''alto di due, portandoli a x^3y^2 e y^4. Le frecce spostano i termini xy^2 e x di g verso destra di due, portandoli a x^3y^2 e x^3. Il punto x^3y^2 è segnato con L. I punti y^4 e x^3 hanno un anello, e x^3 ha anche un punto pieno, poiché è un termine di f.'

@@ -1,0 +1,10 @@
+'$\text{primary component } \mathfrak{q}_i$': '$\text{componente primaria } \mathfrak{q}_i$'
+'a piece of $V(I)$ with extra structure': 'un pezzo di $V(I)$ con più struttura'
+'$\text{associated prime } \mathfrak{p}_i$': '$\text{primo associato } \mathfrak{p}_i$'
+'the generic point of that piece': 'il punto generico di quel pezzo'
+'$\text{isolated prime } (x)$': '$\text{primo isolato } (x)$'
+'an irreducible component: the line $x = 0$': 'una componente irriducibile: la retta $x = 0$'
+'$\text{embedded prime } (x, y)$': '$\text{primo immerso } (x, y)$'
+'an embedded point: the origin': 'un punto immerso: l''origine'
+alt:
+  a7-pdec-dictionary: 'Una tabella di quattro righe con frecce da sinistra a destra, accanto a un piccolo disegno. La componente primaria q_i va a un pezzo di V(I) con più struttura. Il primo associato p_i va al punto generico di quel pezzo. Il primo isolato (x) va alla retta x = 0. Il primo immerso (x, y) va all''origine. Il disegno mostra la retta verticale x = 0 tracciata più spessa, con un anello attorno all''origine.'

@@ -1,0 +1,2 @@
+alt:
+  a7-flt-equational: 'Due righe. La riga superiore mostra i blocchi: una riga a di tre caselle per una colonna x di tre caselle dà 0; la colonna x è uguale al blocco B di tre righe e due colonne per una colonna y di due caselle; e a per B dà 0. Le caselle di a e B sono colorate, quelle di x e y sono bianche. La riga inferiore mostra i numeri: (6, -4) per la colonna (4, 6) dà 0, la colonna (4, 6) è la colonna (2, 3) moltiplicata per 2, e (6, -4) per la colonna (2, 3) dà 0.'

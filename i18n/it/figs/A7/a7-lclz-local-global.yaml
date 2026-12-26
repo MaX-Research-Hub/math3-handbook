@@ -1,0 +1,4 @@
+'injective at $p$': 'iniettiva in $p$'
+'onto at $p$': 'suriettiva in $p$'
+alt:
+  a7-lclz-local-global: 'Una tabella disegnata su una riga di primi 2, 3, 5, 7, 11 e 13. Nella riga «iniettiva» ogni primo ha un punto pieno. Nella riga «suriettiva» i primi 5, 7, 11 e 13 hanno punti pieni, mentre i primi 2 e 3 hanno punti vuoti.'

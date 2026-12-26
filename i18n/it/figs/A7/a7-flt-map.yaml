@@ -1,0 +1,12 @@
+'projective': 'proiettivo'
+'locally free': 'localmente libero'
+'flat': 'piatto'
+'faithfully flat': 'fedelmente piatto'
+'going down': 'going down'
+'dimension formula': 'formula dim.'
+'flat local map': 'locale e piatto'
+'finitely presented modules': 'moduli finitamente presentati'
+'ring maps': 'omomorfismi di anelli'
+'Noetherian local rings': 'anelli locali noetheriani'
+alt:
+  a7-flt-map: 'Otto riquadri arrotondati. Nella riga superiore, con il titolo moduli finitamente presentati: proiettivi, localmente liberi e piatti, uniti da frecce doppie. Sotto, con il titolo omomorfismi di anelli: fedelmente piatto, piatto, going down e formula della dimensione, uniti da frecce semplici da sinistra a destra. Sotto il riquadro fedelmente piatto, il riquadro «locale e piatto» ha una freccia diretta verso di esso.'

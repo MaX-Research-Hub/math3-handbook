@@ -1,0 +1,6 @@
+'space': 'spazio'
+'plane': 'piano'
+'line': 'retta'
+'point': 'punto'
+alt:
+  a7-nlst-chain: 'Quattro cubi in fila, uniti da segni di inclusione. Nel primo tutto il cubo è ombreggiato, nel secondo il piano orizzontale per il suo centro, nel terzo una retta per il centro è disegnata più spessa, e nel quarto il centro è segnato con un punto. Sotto di essi sono scritti (0), (z), (y, z) e (x, y, z).'

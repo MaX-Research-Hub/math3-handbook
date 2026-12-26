@@ -1,0 +1,4 @@
+'what is left': 'ciò che resta'
+'$\text{remainder}$': '$\text{resto}$'
+alt:
+  a7-grob-division: 'Una tabella con la colonna dei termini da eliminare e tre colonne: q1 per x^2 - y, q2 per xy - 1 e r. Da x^3 + 2xy + y una freccia porta a x nella colonna q1. Da 3xy + y una freccia porta a 3 nella colonna q2. Da y + 3 una freccia porta a y nella colonna r, e da 3 una freccia porta a 3 nella colonna r. L''ultima riga è 0. Le somme sotto le colonne sono x, 3 e y + 3.'

@@ -1,0 +1,5 @@
+'$\text{generators of } M$': '$\text{generatori di } M$'
+'$\text{the matrix } P$': '$\text{la matrice } P$'
+'$\text{kills } M$': '$\text{annulla } M$'
+alt:
+  a7-intx-determinant-trick: 'Tre riquadri arrotondati in fila, uniti da frecce. Il primo contiene i generatori m_1 fino a m_n di M, con theta che agisce su di essi. Il secondo contiene l''equazione (theta I_n - P) m = 0. Il terzo contiene det(theta I_n - P) m = 0. La freccia che porta al terzo riquadro porta la scritta con l''aggiunta.'

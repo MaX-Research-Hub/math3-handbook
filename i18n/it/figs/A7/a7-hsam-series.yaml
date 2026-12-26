@@ -1,0 +1,6 @@
+'$\text{value } 2 \text{ at } t = 1$': '$\text{valore } 2 \text{ in } t = 1$'
+'leading coefficient 2': 'coefficiente direttore 2'
+'$\text{pole of order } 2$': '$\text{polo di ordine } 2$'
+'degree 1': 'grado 1'
+alt:
+  a7-hsam-series: 'L''equazione 1 + 3t + 5t^2 + 7t^3 + ... = (1 + t)/(1 - t)^2 in grandi caratteri. Una freccia dal numeratore porta a una casella: valore 2 in t = 1, coefficiente direttore 2. Una freccia dal denominatore porta a una casella: polo di ordine 2, grado 1.'

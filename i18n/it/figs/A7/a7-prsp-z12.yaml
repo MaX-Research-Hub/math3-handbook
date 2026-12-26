@@ -1,0 +1,2 @@
+alt:
+  a7-prsp-z12: 'Una griglia di due colonne e tre righe. Le colonne sono i valori 0 e 1 di a modulo 2, le righe i valori 0, 1 e 2 di a modulo 3. Ogni casella contiene due numeri: 0 e 6 nella casella (0, 0), che è colorata, poi 4 e 10, 2 e 8 nella prima colonna, e 3 e 9, 1 e 7, 5 e 11 nella seconda.'

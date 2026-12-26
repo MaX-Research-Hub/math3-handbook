@@ -1,0 +1,5 @@
+'norm': 'norma'
+'principal': 'principali'
+'$\text{class of } P$': '$\text{classe di } P$'
+alt:
+  a7-dede-class-group: 'Due colonne di ideali lungo un asse verticale delle norme da 1 a 10. A sinistra, gli ideali principali: (1), (2) a 4, (radice di -5) a 5, (1 + radice di -5) e (1 - radice di -5) a 6, (3), (2 + radice di -5) e (2 - radice di -5) a 9. A destra, la classe di P: P a 2, Q e Q-primo a 3, S e S-primo a 7, 2P a 8, radice di -5 P a 10. Una linea tratteggiata passa sopra la norma 2.'

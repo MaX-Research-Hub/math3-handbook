@@ -1,0 +1,4 @@
+'mod 5': 'mod 5'
+'mod 25': 'mod 25'
+alt:
+  a7-acmp-metric: 'Un albero con quattro piani. In cima c''è Z, sotto di esso le classi 0 e 2 modulo 5, poi le classi 0, 5, 2 e 7 modulo 25, e infine dodici interi: 0, 25, 50, poi 5, 30, 55, poi 2, 27, 52, poi 7, 32, 57. A destra sono indicate le distanze 1, 1/2 e 1/4 di due foglie i cui cammini si incontrano rispettivamente al primo, al secondo e al terzo piano.'

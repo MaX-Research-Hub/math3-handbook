@@ -1,0 +1,2 @@
+alt:
+  a7-nart-staircase: 'Una griglia di punti quattro per quattro, con le potenze di x in orizzontale e quelle di y in verticale. I punti 1, x, y e y^2 sono pieni. Tutti gli altri punti sono vuoti, e i generatori x^2, xy e y^3 sono cerchiati. Una linea a gradini separa i punti pieni dal resto, e una linea tratteggiata passa per i punti di grado 3.'

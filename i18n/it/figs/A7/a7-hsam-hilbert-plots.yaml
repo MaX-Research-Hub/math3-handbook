@@ -1,0 +1,4 @@
+'$\text{cone}$': '$\text{cono}$'
+'$\text{twisted cubic}$': '$\text{cubica gobba}$'
+alt:
+  a7-hsam-hilbert-plots: 'Tre grafici con n che va da 0 a 5 sull''asse orizzontale. I punti del primo giacciono sulla retta 2n + 1, da 1 a 11. I punti del secondo giacciono sulla retta più ripida 3n + 1, da 1 a 16. Nel terzo i punti giacciono sulla retta orizzontale a quota 1, tranne il punto in n = 1, che ha altezza 2 ed è disegnato vuoto.'

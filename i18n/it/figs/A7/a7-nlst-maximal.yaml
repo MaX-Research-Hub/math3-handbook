@@ -1,0 +1,2 @@
+alt:
+  a7-nlst-maximal: 'A sinistra un piano con assi x e y e quattro punti, (1, 2), (-1, 1), (0, 0) e (2, -1). A destra una colonna di quattro caselle con gli ideali (x - 1, y - 2), (x + 1, y - 1), (x, y) e (x - 2, y + 1). Una freccia bidirezionale unisce ogni punto alla casella del suo ideale.'

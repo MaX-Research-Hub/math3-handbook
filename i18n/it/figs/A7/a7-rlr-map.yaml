@@ -1,0 +1,10 @@
+'integral domain': 'dominio d''integrità'
+'$A/(x_1, \dots, x_i) \text{ regular}$': '$A/(x_1, \dots, x_i) \text{ regolare}$'
+'$\hat A \text{ regular}$': '$\hat A \text{ regolare}$'
+'$A_{\mathfrak{p}} \text{ regular}$': '$A_{\mathfrak{p}} \text{ regolare}$'
+'Serre': 'Serre'
+'$\text{DVR, if } d = 1$': '$\text{DVR, se } d = 1$'
+'$\text{unique factorization}$': '$\text{fattorizzazione unica}$'
+'Auslander, Buchsbaum': 'Auslander, Buchsbaum'
+alt:
+  a7-rlr-map: 'Una casella al centro, con la scritta dim A = edim A, con frecce verso otto caselle attorno. Le frecce bidirezionali conducono all''anello dei polinomi gr(A), al completamento, al rango di J(a) e agli anelli di valutazione discreta per d = 1. Le frecce unidirezionali conducono ai domini d''integrità, ai quozienti regolari e a due caselle tratteggiate, per il teorema di Serre e per il teorema di Auslander e Buchsbaum.'

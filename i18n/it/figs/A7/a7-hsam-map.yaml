@@ -1,0 +1,11 @@
+'graded rings': 'anelli graduati'
+'Hilbert''s theorem': 'teorema di Hilbert'
+'associated graded ring': 'graduato associato'
+'Hilbert-Samuel polynomial': 'polinomio di Hilbert-Samuel'
+'systems of parameters': 'sistemi di parametri'
+'dimension theorem': 'teor. dimensione'
+'multiplicity': 'molteplicità'
+'degree': 'grado'
+'leading coefficient': 'coeff. direttore'
+alt:
+  a7-hsam-map: 'Sette riquadri arrotondati. Riga superiore: anelli graduati, con una freccia verso il teorema di Hilbert. Riga centrale: anello graduato associato, con una freccia verso il polinomio di Hilbert-Samuel, che ha anche una freccia in ingresso dal teorema di Hilbert. Riga inferiore: sistemi di parametri, teorema della dimensione e molteplicità. Dal polinomio una freccia con la scritta «grado» va al teorema della dimensione e una con la scritta «coefficiente direttore» va alla molteplicità. Il teorema della dimensione ha frecce verso i sistemi di parametri e verso la molteplicità.'

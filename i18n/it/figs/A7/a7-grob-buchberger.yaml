@@ -1,0 +1,6 @@
+'pair': 'coppia'
+'S-polynomial': 'S-polinomio'
+'remainder': 'resto'
+'new element': 'nuovo elemento'
+alt:
+  a7-grob-buchberger: 'Una tabella con dieci righe e le colonne coppia, S-polinomio, resto e nuovo elemento. Righe in grassetto: coppia (1, 2) con resto -xy + z e nuovo g3 = xy - z; coppia (1, 3) con resto xz - y² e nuovo g4 = xz - y²; coppia (2, 4) con resto y³ - z² e nuovo g5 = y³ - z². Le coppie (2, 3), (1, 4), (3, 4), (1, 5), (2, 5), (3, 5) e (4, 5) hanno resto 0.'

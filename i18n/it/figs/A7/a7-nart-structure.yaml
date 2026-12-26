@@ -1,0 +1,2 @@
+alt:
+  a7-nart-structure: 'Un cubo disegnato in prospettiva con un numero a ogni vertice. Il vertice in basso è 0 e quello in alto è 1. I tre vertici accanto a 0 sono 225, 280 e 216, gli idempotenti che valgono 1 in uno solo tra Z/8, Z/9, Z/5. I tre vertici accanto a 1 sono 145 = 225 + 280, 81 = 225 + 216 e 136 = 280 + 216.'

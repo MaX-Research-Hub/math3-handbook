@@ -1,0 +1,11 @@
+'$G$: the $f_i$ that are not $0$': '$G$: gli $f_i$ diversi da $0$'
+'is a pair left?': 'resta una coppia?'
+'$G$ is a Gröbner basis': '$G$ è una base di Gröbner'
+'$r$ = remainder of $S(g, g'')$': '$r$ = resto di $S(g, g'')$'
+'is $r = 0$?': '$r = 0$?'
+'append $r$ to $G$': 'aggiungi $r$ a $G$'
+'no': 'no'
+'yes': 'sì'
+'new pairs': 'nuove coppie'
+alt:
+  a7-grob-flow: 'Un diagramma di flusso. La casella «G: gli f_i diversi da 0» porta alla domanda: resta una coppia? No porta alla fine: G è una base di Gröbner. Sì porta alla casella: r = resto della divisione di S(g, g'') per G. Una freccia porta alla domanda: r = 0? Sì riporta alla prima domanda. No porta alla casella aggiungi r a G e da lì alla prima domanda.'

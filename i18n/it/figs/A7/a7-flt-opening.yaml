@@ -1,0 +1,4 @@
+'$\text{over } (0, 0)$': '$\text{sopra } (0, 0)$'
+'$\text{over } (1, 1)$': '$\text{sopra } (1, 1)$'
+alt:
+  a7-flt-opening: 'Due riquadri. A sinistra: il piano xy con i due assi disegnati più spessi, per t = 0, l''iperbole di t = 1 nel primo e terzo quadrante sottile e l''iperbole di t = -1 negli altri due quadranti tratteggiata. A destra: il piano (x, u) con la retta verticale x = 0 più spessa e un singolo punto in (1, 1).'

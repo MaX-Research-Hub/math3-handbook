@@ -1,0 +1,6 @@
+'prime': 'primo'
+'maximal': 'massimale'
+'radical ideals': 'ideali radicali'
+'varieties': 'varietà'
+alt:
+  a7-nlst-dictionary: 'Quattro righe, collegate da sinistra a destra con frecce bidirezionali. Dalla colonna di sinistra, dal basso verso l''alto, si trovano gli ideali (0), (y - x^2), (x, y) e (1), con segni di inclusione rivolti verso l''alto tra loro. La colonna di destra mostra il piano intero come rettangolo ombreggiato, una parabola, un punto all''incrocio degli assi e il simbolo dell''insieme vuoto, con segni di inclusione rivolti verso il basso.'

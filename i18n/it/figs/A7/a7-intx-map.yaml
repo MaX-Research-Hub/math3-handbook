@@ -1,0 +1,9 @@
+'finite algebra': 'algebra finita'
+'integral extension': 'estensione intera'
+'lying over, going up, incomparability': 'lying over, going up, incomparabilità'
+'going down': 'going down'
+'$A \text{ integrally closed}$': '$A \text{ integralmente chiuso}$'
+'finitely generated': 'finitamente generata'
+'$B \text{ integral, a domain}$': '$B \text{ intero, un dominio}$'
+alt:
+  a7-intx-map: 'Sei riquadri arrotondati. Riga superiore: algebra finita, con frecce nei due versi verso estensione intera; sulla freccia di ritorno c''è scritto «finitamente generata». Sotto estensione intera: lying over, going up, incomparabilità, e più sotto dim B = dim A. Sotto algebra finita: A integralmente chiuso, con una freccia verso going down e la scritta «B intero, un dominio».'

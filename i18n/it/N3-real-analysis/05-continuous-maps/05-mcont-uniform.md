@@ -16,7 +16,7 @@ $$ d_Y(f(x), f(y)) < \varepsilon \quad \text{per ogni } x, y \in X \text{ con } 
 ::: lean def:mcont-uniformly-continuous
 :::
 
-L'unica differenza rispetto alla continuità è l'ordine delle parole. La continuità dice: per ogni $x$ e ogni $\varepsilon$ esiste un $\delta$. La continuità uniforme dice: per ogni $\varepsilon$ esiste un $\delta$ che funziona per tutti gli $x$. Per le funzioni reali su un intervallo questo è la @def:uniformly-continuous di N1. Una funzione uniformemente continua è continua.
+L'unica differenza rispetto alla continuità è l'ordine delle parole. La continuità dice: per ogni $x$ e ogni $\varepsilon$ esiste un $\delta$. La continuità uniforme dice: per ogni $\varepsilon$ esiste un $\delta$ che funziona per tutti gli $x$. Per le funzioni reali su un intervallo questo è la @def:uniformly-continuous. Una funzione uniformemente continua è continua.
 
 Due successioni mostrano che un'applicazione non è uniformemente continua. Se esistono un $\varepsilon > 0$ e punti $x_n, y_n$ tali che $d(x_n, y_n) \to 0$ e $d(f(x_n), f(y_n)) \ge \varepsilon$, allora nessun $\delta$ va bene per questo $\varepsilon$. Su $(0, 1]$, i punti $x_n = 1/n$ e $y_n = 1/(n + 1)$ lo mostrano per $1/x$, con $\varepsilon = 1$. Su $\mathbb{R}$, i punti $x_n = n$ e $y_n = n + 1/n$ lo mostrano per $x^2$ (@exr:mcont-square-not-uniform).
 

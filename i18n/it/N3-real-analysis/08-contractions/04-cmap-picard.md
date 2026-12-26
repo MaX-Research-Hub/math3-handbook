@@ -19,7 +19,7 @@ Lo spazio $C([a, b], \mathbb{R}^n)$ delle funzioni continue $[a, b] \to \mathbb{
 
 Una funzione continua $y$ risolve l'@eq:cmap-ivp esattamente quando
 $$ y(t) = y_0 + \int_a^t f(s, y(s)) \, ds \qquad (a \le t \le b) . $$ {#eq:cmap-ivp-integral}
-Questo è il @lem:ode-integral-equation di N1, applicato a ogni coordinata. Quindi le soluzioni sono i punti fissi dell'operatore di Picard $\Phi$, che manda $y \in C([a, b], \mathbb{R}^n)$ nella funzione
+Questo è il @lem:ode-integral-equation, applicato a ogni coordinata. Quindi le soluzioni sono i punti fissi dell'operatore di Picard $\Phi$, che manda $y \in C([a, b], \mathbb{R}^n)$ nella funzione
 $$ \Phi y(t) = y_0 + \int_a^t f(s, y(s)) \, ds . $$
 La funzione $s \mapsto f(s, y(s))$ è continua, quindi $\Phi y$ è continua per il @thm:ftc-first. Le iterate $\Phi^k y_0$ della funzione costante $y_0$ sono le iterate di Picard di N1.
 

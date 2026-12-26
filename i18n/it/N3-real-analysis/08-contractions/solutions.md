@@ -162,7 +162,7 @@ L'insieme $[0, 1]$ è chiuso in $\mathbb{R}$, quindi il sottotipo è completo, e
 ::: solution exr:cmap-power-contraction
 1. Sia $g = f^m$ e sia $p$ il suo punto fisso. Allora $g(f(p)) = f(g(p)) = f(p)$, quindi $f(p)$ è un punto fisso di $g$ e $f(p) = p$. Ogni punto fisso di $f$ è un punto fisso di $g$, quindi $p$ è l'unico.
 2. Per $r = 0, \dots, m - 1$, la successione $f^{km + r}(x_0) = g^k(f^r(x_0))$ tende a $p$ per $k \to \infty$. Queste $m$ successioni contengono tutte le iterazioni, quindi $f^n(x_0) \to p$.
-3. Per induzione su $k$, $|\Phi^k y(t) - \Phi^k z(t)| \le \dfrac{L^k (t - a)^k}{k!} \lVert y - z \rVert_\infty$. Il passo da $k$ a $k + 1$ inserisce questa stima in @eq:cmap-picard-difference e integra. Poiché $c^m/m! \to 0$, l'applicazione $\Phi^m$ è una contrazione per un opportuno $m$ e le parti 1 e 2 danno il teorema.
+3. Per induzione su $k$, $|\Phi^k y(t) - \Phi^k z(t)| \le \dfrac{L^k (t - a)^k}{k!} \lVert y - z \rVert_\infty$. Il passo da $k$ a $k + 1$ inserisce questa stima nell'@eq:cmap-picard-difference e integra. Poiché $c^m/m! \to 0$, l'applicazione $\Phi^m$ è una contrazione per un opportuno $m$ e le parti 1 e 2 danno il teorema.
 :::
 
 ::: solution exr:cmap-attractor-points
@@ -174,7 +174,7 @@ L'insieme $[0, 1]$ è chiuso in $\mathbb{R}$, quindi il sottotipo è completo, e
 
 ::: solution exr:cmap-cantor-ifs
 1. La mappa $f_1$ sposta le cifre ternarie di una posizione a destra e mette $0$ davanti, e $f_2$ mette $2$ davanti. Quindi $f_1(C) \cup f_2(C)$ è l'insieme dei numeri con tutte le cifre $0$ o $2$, che è $C$ per la @prop:cpt-cantor-digits. Poiché l'attrattore è unico, è $C$.
-2. Il passo @eq:cpt-cantor-step dice $C_{n+1} = H(C_n)$, e $C_0 = [0, 1]$. La @thm:cmap-hutchinson dà $d_H(C_n, C) \le 3^{-n} d_H([0, 1], C)$, e $d_H([0, 1], C) = \tfrac16$. Questo dà $\tfrac16 3^{-n}$, migliore della stima $\tfrac12 3^{-n}$ dell'@ex:cmap-hausdorff-cantor.
+2. Il passo @eq:cpt-cantor-step dice $C_{n+1} = H(C_n)$, e $C_0 = [0, 1]$. Il @thm:cmap-hutchinson dà $d_H(C_n, C) \le 3^{-n} d_H([0, 1], C)$, e $d_H([0, 1], C) = \tfrac16$. Questo dà $\tfrac16 3^{-n}$, migliore della stima $\tfrac12 3^{-n}$ dell'@ex:cmap-hausdorff-cantor.
 3. L'attrattore è l'insieme dei numeri $\sum_k a_k 4^{-k}$ con ogni $a_k \in \{ 0, 3 \}$, come nella parte 1. È l'insieme $D$ dell'@exr:cpt-box-dimension, poiché il passo da $D_n$ a $D_{n+1}$ è l'operatore $H$ di questo sistema.
 :::
 

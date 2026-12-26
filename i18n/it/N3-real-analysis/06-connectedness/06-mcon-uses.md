@@ -64,7 +64,7 @@ L'@exr:mcon-letters classifica tutto l'alfabeto nello stesso modo. Alcune coppie
 La connessione dà anche risultati di esistenza, attraverso il @cor:mcon-ivt.
 
 ::: example ex:mcon-fixed-point (Un punto fisso su un intervallo)
-Sia $f \colon [0, 1] \to [0, 1]$ continua. La funzione $g(x) = f(x) - x$ è continua, con $g(0) = f(0) \ge 0$ e $g(1) = f(1) - 1 \le 0$. Per il @cor:mcon-ivt esiste un $x$ tale che $g(x) = 0$, cioè $f(x) = x$. Questa è la @prop:fixed-point-interval di N1.
+Sia $f \colon [0, 1] \to [0, 1]$ continua. La funzione $g(x) = f(x) - x$ è continua, con $g(0) = f(0) \ge 0$ e $g(1) = f(1) - 1 \le 0$. Per il @cor:mcon-ivt esiste un $x$ tale che $g(x) = 0$, cioè $f(x) = x$. Questa è la @prop:fixed-point-interval.
 :::
 
 Uno spazio $X$ ha la [proprietà del punto fisso]{.idx} quando ogni applicazione continua $X \to X$ ha un punto fisso. Questa è una proprietà topologica. Se $h \colon X \to Y$ è un omeomorfismo e $f \colon Y \to Y$ è continua, allora $h^{-1} \circ f \circ h$ ha un punto fisso $x$, e $h(x)$ è un punto fisso di $f$. La circonferenza non ha questa proprietà, poiché una rotazione di angolo $\pi$ sposta ogni punto. Quindi questa è una seconda dimostrazione che la circonferenza e $[0, 1]$ non sono omeomorfe.

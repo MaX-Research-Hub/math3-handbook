@@ -52,7 +52,7 @@ sono aperti per il @thm:mcont-open-preimage, sono disgiunti e coprono $X$. Uno d
 ::: lean cor:mcon-ivt
 :::
 
-Con $X = [a, b]$, che è connesso per il @thm:mcon-intervals, si ottiene il @thm:intermediate-value di N1. Il lavoro della dimostrazione di N1 è ora nel teorema sugli intervalli, e il corollario stesso è un breve ragionamento con le controimmagini.
+Con $X = [a, b]$, che è connesso per il @thm:mcon-intervals, si ottiene il @thm:intermediate-value. Il lavoro della dimostrazione di N1 è ora nel teorema sugli intervalli, e il corollario stesso è un breve ragionamento con le controimmagini.
 
 Il corollario non vale senza connessione. Su $X = \{ x \in \mathbb{Q} : 0 \le x \le 2 \}$ la funzione continua $f(x) = x^2$ assume i valori $0$ e $4$, ma non il valore $2$.
 

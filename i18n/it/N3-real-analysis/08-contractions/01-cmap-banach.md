@@ -62,7 +62,7 @@ Per l'@eq:cmap-distance-bound, un punto che $f$ sposta poco è vicino al punto f
 
 ## Il caso dell'intervallo
 
-Un intervallo chiuso $I$ di $\mathbb{R}$ è un insieme chiuso dello spazio completo $\mathbb{R}$, quindi è completo per il @thm:cmpl-closed-subspace. Con $X = I$, il @thm:cmap-banach e la @prop:cmap-a-posteriori danno di nuovo il @thm:contraction-fixed-point di N1. N1 ha trovato costanti di contrazione tramite derivate: se $g$ manda $I$ in se stesso e $|g'| \le L < 1$ su $I$, allora $g$ è una contrazione con costante $L$ (@prop:num-derivative-contraction).
+Un intervallo chiuso $I$ di $\mathbb{R}$ è un insieme chiuso dello spazio completo $\mathbb{R}$, quindi è completo per il @thm:cmpl-closed-subspace. Con $X = I$, il @thm:cmap-banach e la @prop:cmap-a-posteriori danno di nuovo il @thm:contraction-fixed-point. N1 ha trovato costanti di contrazione tramite derivate: se $g$ manda $I$ in se stesso e $|g'| \le L < 1$ su $I$, allora $g$ è una contrazione con costante $L$ (@prop:num-derivative-contraction).
 
 Per $g = \cos$ su $[0, 1]$, i valori appartengono a $[\cos 1, 1] \subseteq [0, 1]$, e $|g'| = |\sin| \le \sin 1 \approx 0.8415$. La @fig:cmap-opening mostra le iterate da $x_0 = 0$, e l'@exr:cmap-cosine confronta per esse le due stime.
 

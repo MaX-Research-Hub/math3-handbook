@@ -1,0 +1,4 @@
+'one point of each': 'un punto per ogni classe'
+'class in every tile': 'in ogni piastrella'
+alt:
+  a4-rquo-gaussian-classes: 'Una griglia otto per otto di interi gaussiani, con linee tratteggiate che dividono il piano in piastrelle tre per tre. La piastrella con vertici 0 e 2 + 2i è ombreggiata, e i suoi nove punti sono indicati con 0, 1, 2, i, 1 + i, 2 + i, 2i, 1 + 2i e 2 + 2i. Ogni altro punto è un puntino grigio. Le frecce da 0 a 3 e da 0 a 3i mostrano gli spostamenti che portano la piastrella sulle sue vicine.'

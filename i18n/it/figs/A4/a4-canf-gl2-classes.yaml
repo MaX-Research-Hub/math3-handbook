@@ -1,0 +1,5 @@
+'$\text{scalar}$': '$\text{scalare}$'
+'$\text{two eigenvalues}$': '$\text{due autovalori}$'
+'$\text{no eigenvalue}$': '$\text{nessun autovalore}$'
+alt:
+  a4-canf-gl2-classes: 'Quattro file di riquadri, una per ogni tipo, con larghezze proporzionali al numero di matrici della classe. Fila «scalare»: tre riquadri sottili con 1 matrice ciascuno, per x due volte, x − 1 due volte e x − 2 due volte. Fila J₂(a): tre riquadri con 8 matrici ciascuno, per x², (x − 1)² e (x − 2)². Fila «due autovalori»: tre riquadri con 12 matrici ciascuno, per x(x − 1), x(x − 2) e (x − 1)(x − 2). Fila «nessun autovalore»: tre riquadri con 6 matrici ciascuno, per x² + 1, x² + x + 2 e x² + 2x + 2. I riquadri con la radice 0 sono ombreggiati: uno in ciascuna delle prime due file e due nella terza.'

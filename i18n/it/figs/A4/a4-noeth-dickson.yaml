@@ -1,0 +1,2 @@
+alt:
+  a4-noeth-dickson: 'Una griglia dei punti di N^2 con coordinate da 0 a 8, senza numeri sugli assi. Sette punti sono numerati da 1 a 7 nell''ordine della successione: (1, 6), (2, 4), (4, 3), (5, 1), (0, 7), (7, 0), (3, 5). La regione sopra e a destra dei primi sei punti è ombreggiata, con una scalinata come bordo. Il settimo punto (3, 5) è il primo a cadere nella regione, e una freccia gli arriva dal secondo punto (2, 4).'

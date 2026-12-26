@@ -1,0 +1,2 @@
+alt:
+  a4-irrt-count: 'Un grafico con n da 1 a 12 in orizzontale e una scala logaritmica in verticale, da 1 a 1000. I punti segnano N_2(n): 2, 1, 2, 3, 6, 9, 18, 30, 56, 99, 186, 335. Una curva rappresenta 2^n/n. I punti per n da 1 a 4 si discostano leggermente dalla curva; da n = 5 in poi le stanno vicini.'

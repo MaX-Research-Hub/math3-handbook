@@ -1,0 +1,2 @@
+alt:
+  a4-snf-torsion-free: 'Due pannelli, ciascuno una griglia di punti con a da 0 a 8 in orizzontale e b da 0 a 5 in verticale. La colonna a = 0 è ombreggiata in entrambi. A sinistra: la riga inferiore b = 0 è segnata e unita da una linea. A destra: sono segnati i punti (a, a modulo 6), che salgono di una riga a ogni passo da (0, 0) a (5, 5), poi ripartono da (6, 0) e salgono fino a (8, 2).'

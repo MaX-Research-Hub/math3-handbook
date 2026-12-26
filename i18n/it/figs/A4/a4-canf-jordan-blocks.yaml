@@ -1,0 +1,3 @@
+'(b)~$\text{block sizes } 3, 1, 1, 1$': '(b)~$\text{blocchi di dimensioni } 3, 1, 1, 1$'
+alt:
+  a4-canf-jordan-blocks: 'Due pannelli. A sinistra: una griglia 6 per 6 di zeri e uni con un blocco 3 per 3 ombreggiato nell''angolo in alto a sinistra, con gli uni sopra la sua diagonale, e tre blocchi 1 per 1 ombreggiati più sotto sulla diagonale. A destra: quattro righe di caselle allineate a sinistra, con rispettivamente 3, 1, 1 e 1 caselle. Sotto le tre colonne ci sono le lunghezze 4, 1 e 1, cioè le diminuzioni dei ranghi: r con indice k meno 1, meno r con indice k.'

@@ -1,0 +1,4 @@
+'(a)~$\mathbb{Z}[\sqrt{-3}]$ inside $\mathbb{Z}[\omega]$': '(a)~$\mathbb{Z}[\sqrt{-3}]$ in $\mathbb{Z}[\omega]$'
+'(b)~the six units and the associates of $2$': '(b)~i sei invertibili e gli associati di $2$'
+alt:
+  a4-ufd-sqrt-minus-three: 'Due pannelli. A sinistra: un reticolo triangolare di punti attorno all''origine. I punti di una riga ogni due sono pieni e formano Z[radice di −3]; i punti delle righe in mezzo sono vuoti. Una circonferenza di raggio 2 passa per i sei punti pieni 2, −2, 1 più o meno radice di −3 e −1 più o meno radice di −3. A destra: la circonferenza unitaria con sei punti nelle radici seste dell''unità, con le scritte 1, −ω², ω, −1, ω² e −ω, e una circonferenza tratteggiata di raggio 2 per 2, 1 + √−3 e 1 − √−3.'

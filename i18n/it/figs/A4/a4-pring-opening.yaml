@@ -1,0 +1,2 @@
+alt:
+  a4-pring-opening: 'Tre righe, relative ai primi 2, 3 e 5, e tre gruppi di caselle, relativi a f = 6x^2 + 10x + 15, g = 10x + 3 e al loro prodotto 60x^3 + 118x^2 + 180x + 45. Ogni casella contiene un coefficiente modulo il primo considerato, partendo dal coefficiente direttore. Modulo 2 le righe sono 0 0 1, 0 1 e 0 0 0 1. Modulo 3 sono 0 1 0, 1 0 e 0 1 0 0. Modulo 5 sono 1 0 0, 0 3 e 0 3 0 0. Le caselle non nulle sono ombreggiate, e ogni gruppo ne ha almeno una in ogni riga.'

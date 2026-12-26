@@ -1,0 +1,5 @@
+'unit': 'invertibile'
+'zero divisor': 'divisore dello zero'
+'zero': 'zero'
+alt:
+  a4-rng-units-zn: 'Una scalinata di 29 righe di quadratini, una riga per ogni n da 2 a 30, con n quadratini nella riga di n. Il primo quadratino di ogni riga, corrispondente a 0, è grigio. Gli altri quadratini sono chiari per gli elementi invertibili e scuri per i divisori dello zero. Le righe dei numeri primi 2, 3, 5, 7, 11, 13, 17, 19, 23 e 29 non hanno alcun quadratino scuro, e i quadratini scuri delle righe pari sono almeno uno ogni due.'

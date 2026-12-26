@@ -1,0 +1,7 @@
+'domains': 'domini'
+'UFDs': 'UFD'
+'PIDs': 'PID'
+'Euclidean domains': 'domini euclidei'
+'fields': 'campi'
+alt:
+  a4-ufd-hierarchy: 'Cinque riquadri uno dentro l''altro. Il riquadro esterno sono i domini d''integrità, con l''esempio Z[radice di −5]. Dentro ci sono i domini a fattorizzazione unica, con Z[x] e F[x, y]. Più dentro i domini a ideali principali, con l''anello che si ottiene aggiungendo a Z la metà di 1 più radice di −19. Più dentro ancora i domini euclidei, con Z, F[x] e Z[i]. Il riquadro più interno sono i campi, con Q e F_p.'

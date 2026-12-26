@@ -1,0 +1,2 @@
+alt:
+  a4-snf-sublattice-count: 'Grafico a barre con n da 1 a 40 e asse verticale da 0 a 100. Ogni barra ha altezza sigma(n). La sua parte inferiore, in grigio, conta i sottogruppi con quoziente ciclico. Una parte superiore, colorata, compare solo quando n ha un fattore quadrato, come per n = 4, 8, 9, 12 e 36. La barra più alta è in n = 36, con 72 + 19 = 91.'

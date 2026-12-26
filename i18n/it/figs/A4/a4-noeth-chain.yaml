@@ -1,0 +1,4 @@
+'$\text{in } \mathbb{Z} \text{, the chain stops}$': '$\text{in } \mathbb{Z} \text{ la catena si ferma}$'
+'$\text{in } \mathbb{Z}[x_1, x_2, \dots] \text{, it never stops}$': '$\text{in } \mathbb{Z}[x_1, x_2, \dots] \text{ non si ferma mai}$'
+alt:
+  a4-noeth-chain: 'Due pannelli. A sinistra: quattro righe di interi da 0 a 12; dal basso verso l''alto gli ideali (12), (6), (3) e (1). Ciascuna riga segna i multipli del proprio generatore e la scritta a sinistra dice quale generatore aggiunge quel passo: 18, poi 15, poi 10. La riga superiore segna ogni intero e la catena si ferma. A destra: una colonna degli ideali (x_1), (x_1, x_2), (x_1, x_2, x_3), (x_1, ..., x_4) unita da frecce verso l''alto che segnano inclusioni strette, con dei puntini in alto a mostrare che la catena non si ferma mai.'

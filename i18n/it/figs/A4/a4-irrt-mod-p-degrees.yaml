@@ -1,0 +1,2 @@
+alt:
+  a4-irrt-mod-p-degrees: 'Un grafico con una riga per ogni primo minore di 50, dal 2 in alto fino al 47 in basso, diviso in due colonne. Ogni riga mostra i fattori di x^5 - x - 1 modulo quel primo come barre la cui lunghezza è pari al loro grado. p = 2: 2, 3; p = 3: 5; p = 5: 5; p = 7: 2, 3; p = 11: 5; p = 13: 5; p = 17: 1, 1, 3; p = 19: 1, 1, 3; p = 23: 1, 4; p = 29: 1, 4; p = 31: 1, 4; p = 37: 2, 3; p = 41: 1, 1, 3; p = 43: 1, 1, 3; p = 47: 1, 1, 3.'

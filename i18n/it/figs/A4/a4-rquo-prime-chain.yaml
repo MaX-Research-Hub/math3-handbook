@@ -1,0 +1,6 @@
+'prime': 'primo'
+'a domain, not a field': 'un dominio, non un campo'
+'prime and maximal': 'primo e massimale'
+'a field': 'un campo'
+alt:
+  a4-rquo-prime-chain: 'Tre riquadri in fila, collegati da simboli di inclusione: l''ideale nullo, l''ideale generato da x e l''ideale generato da x e 2, tutti in Z[x]. Sotto ogni riquadro una freccia scende all''anello quoziente corrispondente: Z[x], Z e F_2. Sotto i quozienti le scritte dicono che i primi due sono domini d''integrità ma non campi, mentre l''ultimo è un campo.'

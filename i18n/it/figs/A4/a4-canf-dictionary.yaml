@@ -1,0 +1,12 @@
+'$\text{over } \mathbb{Z}$': '$\text{su } \mathbb{Z}$'
+'$\text{over } F[x]$': '$\text{su } F[x]$'
+'$\text{structure theorem}$': '$\text{teorema di struttura}$'
+'$\text{elementary divisors}$': '$\text{divisori elementari}$'
+'$G \cong H \iff \text{same } d_i$': '$G \cong H \iff \text{stessi } d_i$'
+'$\text{uniqueness}$': '$\text{unicità}$'
+'$A \sim B \iff \text{same } d_i$': '$A \sim B \iff \text{stessi } d_i$'
+'$\text{exponent of } G = d_t$': '$\text{esponente di } G = d_t$'
+'$\text{annihilator}$': '$\text{annullatore}$'
+'$\text{Chinese remainder}$': '$\text{teorema cinese}$'
+alt:
+  a4-canf-dictionary: 'Una tabella di cinque righe con due colonne, con le intestazioni Z e F[x], e in mezzo una colonna centrale. Riga 1: G è una somma di Z modulo d i, teorema di struttura, A è simile a una somma di matrici compagne C di d i. Riga 2: G è una somma di Z modulo p elevato a e, divisori elementari, A è simile a una somma di C di q elevato a e. Riga 3: G è isomorfo a H esattamente quando hanno gli stessi d i, unicità, A è simile a B esattamente quando hanno gli stessi d i. Riga 4: l''esponente di G è d t, annullatore, m A è d s. Riga 5: G è la somma delle sue p-parti, teorema cinese dei resti, V è la somma dei nuclei di q(A) elevato a k.'

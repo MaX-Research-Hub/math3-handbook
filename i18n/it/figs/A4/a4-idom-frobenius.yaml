@@ -1,0 +1,3 @@
+'fixed: the prime field': 'fissi: il campo primo'
+alt:
+  a4-idom-frobenius: 'Una griglia tre per tre con i nove elementi a + bα di F_9, con a per la colonna e b per la riga. La riga inferiore 0, 1, 2 è ombreggiata: sono gli elementi che l''applicazione lascia fissi. Le frecce verticali doppie collegano α con 2α, 1 + α con 1 + 2α e 2 + α con 2 + 2α, le tre coppie che l''applicazione scambia.'

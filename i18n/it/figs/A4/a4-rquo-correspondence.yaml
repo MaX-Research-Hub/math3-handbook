@@ -1,0 +1,4 @@
+'(a)~ideals of $\mathbb{Z}$ that contain $12\mathbb{Z}$': '(a)~ideali di $\mathbb{Z}$ che contengono $12\mathbb{Z}$'
+'(b)~ideals of $\mathbb{Z}/12$, with their sizes': '(b)~ideali di $\mathbb{Z}/12$, con il numero di elementi'
+alt:
+  a4-rquo-correspondence: 'Due diagrammi della stessa forma. A sinistra: Z in alto, 2Z e 3Z sotto, 4Z e 6Z più sotto, e 12Z in basso, uniti da segmenti che collegano ogni ideale agli ideali subito sotto che contiene. A destra: lo stesso diagramma per gli ideali di Z modulo 12, dall''anello intero, generato da 1, fino all''ideale nullo, ciascuno con il proprio numero di elementi.'

@@ -1,0 +1,6 @@
+'degree 1': 'grado 1'
+'degree 2': 'grado 2'
+'degree 3': 'grado 3'
+'degree 4': 'grado 4'
+alt:
+  a4-irrt-f2-tree: 'Un albero disegnato da sinistra a destra. La prima colonna contiene 10 e 11, i polinomi x e x + 1. Ogni nodo ha due figli alla sua destra, f0 e f1, cioè xf e xf + 1. La quarta colonna contiene i sedici polinomi da 10000 a 11111. I cerchi pieni segnano quelli irriducibili: 10 e 11; 111; 1011 e 1101; e 10011, 11001 e 11111.'

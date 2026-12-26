@@ -1,0 +1,2 @@
+alt:
+  a4-snf-steps: 'Sei matrici 2 per 3 disposte in due file di tre, ciascuna con l''operazione che l''ha prodotta scritta sopra. A: righe 4, 6, 2 e 6, 4, 8. Scambia le colonne 1 e 3: righe 2, 6, 4 e 8, 4, 6. Riga 2 meno 4 volte la riga 1: righe 2, 6, 4 e 0, −20, −10. Azzera la riga 1: righe 2, 0, 0 e 0, −20, −10. Scambia le colonne 2 e 3 e sottrai: righe 2, 0, 0 e 0, −10, 0. Cambia il segno della riga 2: righe 2, 0, 0 e 0, 10, 0. Gli elementi non nulli fuori dalla diagonale sono ombreggiati.'

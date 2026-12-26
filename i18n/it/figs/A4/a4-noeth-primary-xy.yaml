@@ -1,0 +1,2 @@
+alt:
+  a4-noeth-primary-xy: 'Tre pannelli, ciascuno una griglia di punti (a, b) con a da 0 a 4 e b da 0 a 3. A sinistra, (x): sono ombreggiati i punti con a almeno 1. Al centro, (x^2, y): sono ombreggiati i punti con a almeno 2 oppure b almeno 1, quindi solo (0, 0) e (1, 0) restano fuori. A destra, (x^2, xy): sono ombreggiati i punti con a almeno 2, oppure con a almeno 1 e b almeno 1; restano fuori la colonna a = 0 e il punto (1, 0).'

@@ -1,0 +1,3 @@
+'$\text{remainder } 3$': '$\text{resto } 3$'
+alt:
+  a4-pring-long-division: 'Sette righe di cinque caselle sotto le potenze x^4, x^3, x^2, x e 1. Le righe sono: f = 1 0 0 3 1; x^2 g = 1 −1 2 0 0; poi 1 −2 3 1 a partire da x^3; x g = 1 −1 2 a partire da x^3; poi −1 1 1 a partire da x^2; -g = −1 1 −2; e infine il resto 3 nell''ultima colonna. Accanto ai tre multipli di g stanno i termini del quoziente x^2, x e −1, e una linea sotto ogni multiplo indica una sottrazione.'

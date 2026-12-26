@@ -1,0 +1,5 @@
+'(a)~$\mathbb{Z}/12$: 2 nilpotents': '(a)~$\mathbb{Z}/12$: 2 nilpotenti'
+'(b)~$\mathbb{Z}/36$: 6 nilpotents': '(b)~$\mathbb{Z}/36$: 6 nilpotenti'
+'(c)~$\mathbb{Z}/72$: 12 nilpotents': '(c)~$\mathbb{Z}/72$: 12 nilpotenti'
+alt:
+  a4-rng-nilpotent: 'Tre blocchi di caselle con dodici caselle in ogni riga: una riga per Z/12, tre righe per Z/36 e sei righe per Z/72, numerate da 0 in ordine di lettura. In ogni blocco le caselle delle colonne 0 e 6 sono scure: sono i nilpotenti, 2, 6 e 12 rispettivamente. In ogni blocco quattro caselle sono cerchiate, gli idempotenti: 0, 1, 4 e 9 in Z/12; 0, 1, 9 e 28 in Z/36; 0, 1, 9 e 64 in Z/72.'

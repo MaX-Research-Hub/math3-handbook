@@ -1,0 +1,2 @@
+alt:
+  a4-rcrt-units-grid: 'Una griglia di 3 righe, per i resti 0, 1, 2 modulo 3, e 7 colonne, per i resti da 0 a 6 modulo 7. Ogni casella contiene il numero da 0 a 20 con quei resti. Le 12 caselle fuori dalla riga 0 e fuori dalla colonna 0 sono ombreggiate; contengono gli elementi invertibili 1, 2, 4, 5, 8, 10, 11, 13, 16, 17, 19 e 20.'

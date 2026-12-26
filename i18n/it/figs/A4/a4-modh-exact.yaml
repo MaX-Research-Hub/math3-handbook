@@ -1,0 +1,3 @@
+'mod 3': 'mod 3'
+alt:
+  a4-modh-exact: 'Tre righe. In alto: cinque punti per gli interi da −2 a 2, ben distanziati. Al centro: tredici punti per gli interi da −6 a 6, con i multipli di 3 disegnati più grandi. Una freccia verticale va da ogni punto superiore n al punto 3n. In basso: tre punti per le classi 0, 1 e 2 di Z/3. Linee sottili collegano ogni punto centrale alla sua classe, e le linee dei multipli di 3 arrivano tutte alla classe 0.'

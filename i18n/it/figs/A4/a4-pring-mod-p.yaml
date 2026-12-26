@@ -1,0 +1,2 @@
+alt:
+  a4-pring-mod-p: 'Due pannelli di tre righe ciascuno, per 4x + 6, 3x + 3 e il loro prodotto 12x^2 + 30x + 18. Ogni riga mostra i coefficienti ridotti modulo un primo, a partire dal coefficiente direttore. A sinistra, modulo 2: 0 0, 1 1 e 0 0 0. A destra, modulo 3: 1 0, 0 0 e 0 0 0. Le caselle non nulle sono ombreggiate, quindi in ogni pannello un fattore e il prodotto risultano vuoti.'

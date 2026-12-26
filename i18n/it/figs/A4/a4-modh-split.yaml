@@ -1,0 +1,2 @@
+alt:
+  a4-modh-split: 'Due pannelli, ciascuno con tre colonne di punti collegate da frecce. A sinistra: una colonna 0, 1 per Z/2, una colonna (0, 0), (1, 0), (0, 1), (1, 1) per Z/2 + Z/2 e una colonna 0, 1 per Z/2. Le frecce f vanno da 0 e 1 a (0, 0) e (1, 0); le frecce g vanno da (0, 0) e (1, 0) a 0, e da (0, 1) e (1, 1) a 1. Una freccia tratteggiata s ritorna da 1 a (0, 1). A destra: lo stesso schema con una colonna centrale 0, 2, 1, 3 per Z/4. Le frecce f vanno da 0 e 1 a 0 e 2, e le frecce g vanno da 0 e 2 a 0 e da 1 e 3 a 1. Non c''è alcuna freccia tratteggiata.'

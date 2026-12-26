@@ -1,0 +1,8 @@
+'roots, if $\deg f \leq 3$': 'radici, se $\deg f \leq 3$'
+'irreducible modulo a small $p$?': 'irriducibile modulo un $p$ piccolo?'
+'Eisenstein after a shift?': 'Eisenstein dopo una traslazione?'
+'search for factors': 'ricerca dei fattori'
+'reducible': 'riducibile'
+'irreducible': 'irriducibile'
+alt:
+  a4-irrt-opening: 'Due pannelli. A sinistra: quattro riquadri arrotondati dall''alto in basso, collegati da frecce: radici, se il grado è al più 3; irriducibile modulo un primo piccolo; Eisenstein dopo una traslazione; ricerca dei fattori. A destra: tre colonne intitolate x^4 + 4, x^4 + 1 e x^5 - x - 1, con una riga per ogni criterio. Ogni colonna ha punti vuoti per i criteri che non danno risposta e un punto pieno con la risposta nel criterio decisivo: x^4 + 4 alla ricerca, riducibile; x^4 + 1 a Eisenstein, irriducibile; x^5 - x - 1 alla riduzione modulo 5, irriducibile.'

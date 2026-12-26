@@ -1,0 +1,4 @@
+'$x \mapsto 3x$ in $\mathbb{Z}/6$': '$x \mapsto 3x$ in $\mathbb{Z}/6$'
+'$x \mapsto 3x$ in $\mathbb{Z}/7$': '$x \mapsto 3x$ in $\mathbb{Z}/7$'
+alt:
+  a4-idom-cancellation: 'Due pannelli. In ciascuno, una fila superiore di punti contiene gli elementi di un anello e una fila inferiore li contiene di nuovo, e una freccia unisce ogni x in alto con 3x in basso. A sinistra, per Z/6: le frecce provenienti da 0, 2 e 4 arrivano tutte a 0, e le frecce provenienti da 1, 3 e 5 arrivano tutte a 3; i punti 1, 2, 4 e 5 in basso non ricevono alcuna freccia. A destra, per Z/7: ogni punto in basso riceve esattamente una freccia.'

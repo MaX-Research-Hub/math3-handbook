@@ -1,0 +1,2 @@
+alt:
+  a4-rng-reduction: 'Una spirale che parte vicino al centro e compie quattro giri in senso orario. I interi da 0 a 19 sono punti sulla spirale, cinque per giro. Cinque raggi escono dal centro verso i vertici di un pentagono regolare, e ogni raggio passa per i numeri di una classe modulo 5, come 0, 5, 10, 15, e termina in un punto cerchiato con la scritta con la classe 0, 1, 2, 3 o 4 su una circonferenza esterna.'

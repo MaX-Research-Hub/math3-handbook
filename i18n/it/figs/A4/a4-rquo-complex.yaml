@@ -1,0 +1,4 @@
+'classes $a + b\alpha$': 'classi $a + b\alpha$'
+'numbers $a + bi$': 'numeri $a + bi$'
+alt:
+  a4-rquo-complex: 'Due piani affiancati. A sinistra: gli assi 1 e α, con i punti 1, α, α al quadrato uguale a meno 1, un punto p uguale a 1,5 più 0,5 α e α p uguale a meno 0,5 più 1,5 α, con una freccia curva di un quarto di giro da p ad α p. A destra: il piano complesso con gli stessi punti, chiamati 1, i, meno 1, z e i z.'

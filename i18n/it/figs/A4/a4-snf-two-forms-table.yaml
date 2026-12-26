@@ -1,0 +1,3 @@
+'$\text{product}$': '$\text{prodotto}$'
+alt:
+  a4-snf-two-forms-table: 'Una tabella con tre righe e tre colonne. La riga p = 2 contiene 2, 2, 4. La riga p = 3 contiene un posto vuoto, poi 3, 3. La riga p = 5 contiene due posti vuoti, poi 5. Sotto le colonne si trovano i loro prodotti, 2, 6 e 60, i fattori invarianti.'

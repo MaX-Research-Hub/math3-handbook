@@ -1,0 +1,2 @@
+alt:
+  a4-rng-two-tables: 'Due tabelle sei per sei con intestazioni da 0 a 5. La tabella di sinistra è l''addizione modulo 6; le caselle che contengono 0 sono ombreggiate e formano una diagonale dall''angolo in alto a sinistra che continua sul bordo opposto. La tabella di destra è la moltiplicazione modulo 6; le caselle che contengono 0 sono ombreggiate, comprese la prima riga e la prima colonna, e le caselle che contengono 1 sono cerchiate, nelle righe di 1 e 5.'

@@ -1,0 +1,2 @@
+alt:
+  a4-rcrt-not-coprime: 'A sinistra: i quattro elementi di Z/4 in una colonna, 0 e 2 sopra 1 e 3. A destra: una griglia 2 per 2 delle coppie di Z/2 × Z/2. Le frecce mandano 0 e 2 nella casella (0, 0) e 1 e 3 nella casella (1, 1). Le caselle (0, 1) e (1, 0) non ricevono alcuna freccia e restano vuote. Le frecce provenienti da 1 e 3 passano sotto la griglia ed entrano nella casella (1, 1).'

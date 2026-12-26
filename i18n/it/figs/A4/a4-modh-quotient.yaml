@@ -1,0 +1,2 @@
+alt:
+  a4-modh-quotient: 'I punti di Z² con entrambe le coordinate comprese tra 0 e 5, e al posto di ogni punto un numero da 0 a 5, l''indice j della sua classe. Lungo la riga inferiore i numeri sono 0, 3, 0, 3, 0, 3, e salendo di una colonna ogni numero aumenta di 1 modulo 6. I punti con il numero 0, come (0, 0), (2, 0) e (1, 3), sono cerchiati.'

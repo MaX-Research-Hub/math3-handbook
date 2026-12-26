@@ -1,0 +1,9 @@
+'domains': 'domini'
+'UFDs': 'UFD'
+'PIDs': 'PID'
+'Euclidean': 'euclidei'
+'fields': 'campi'
+'UFD': 'UFD'
+'field': 'campo'
+alt:
+  a4-pring-hierarchy: 'A sinistra: cinque riquadri annidati, dall''esterno verso l''interno: domini; UFD, con Z[x] e F[x, y]; PID; domini euclidei, con Z e F[x]; campi, con Q e F. A destra: tre file di frecce. La fila superiore va da R a R[x] a R[x, y], con UFD sotto ciascuno. La seconda va da Z a Z[x] a Z[x, y], con le scritte euclidei, UFD, UFD. La terza va da F a F[x] a F[x, y], con le scritte campo, euclidei, UFD.'

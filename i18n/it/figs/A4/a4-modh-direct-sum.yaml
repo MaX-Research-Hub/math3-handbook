@@ -1,0 +1,2 @@
+alt:
+  a4-modh-direct-sum: 'Una griglia di due righe e tre colonne. Le righe sono 0 e 3, elementi di N, e le colonne 0, 2 e 4, elementi di K. La riga superiore contiene 0, 2, 4 e quella inferiore contiene 3, 5, 1; ogni casella è la somma, modulo 6, del numero della riga e di quello della colonna.'

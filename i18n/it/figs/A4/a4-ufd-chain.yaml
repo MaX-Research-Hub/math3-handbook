@@ -1,0 +1,2 @@
+alt:
+  a4-ufd-chain: 'Sette righe, una per ciascun ideale (360), (120), (40), (20), (10), (5) e (1) degli interi, dall''alto verso il basso. Ogni riga è un segmento da 0 a 360 con una tacca in ogni multiplo positivo del generatore. La riga superiore ha una sola tacca, e le righe sotto ne hanno 3, 9, 18, 36, 72 e 360, con l''ultima riga tutta piena. Tra le righe sono indicati i primi 3, 3, 2, 2, 2 e 5 per cui viene diviso il generatore.'

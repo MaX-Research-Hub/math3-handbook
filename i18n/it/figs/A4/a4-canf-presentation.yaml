@@ -1,0 +1,3 @@
+'(b)~$\text{Smith normal form}$': '(b)~$\text{forma normale di Smith}$'
+alt:
+  a4-canf-presentation: 'Tre pannelli. A sinistra: la matrice 3 per 3 x I meno A, con righe x, 0, meno 1; 2, x meno 3, 0; 2, meno 2, x meno 1, con l''elemento meno 1 ombreggiato. Al centro: la matrice diagonale 1, 1, (x meno 1) al quadrato per (x meno 2). A destra: tre punti v, A v, A al quadrato v in riga, uniti da frecce con la scritta x, e sotto la relazione x per A al quadrato v uguale a 4 A al quadrato v meno 5 A v più 2 v.'

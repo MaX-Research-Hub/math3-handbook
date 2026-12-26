@@ -1,0 +1,2 @@
+alt:
+  a4-rcrt-opening: 'Una griglia di 3 righe, 0, 1 e 2, per il resto modulo 3, e 5 colonne, da 0 a 4, per il resto modulo 5. Ogni casella contiene il numero da 0 a 14 con questi resti. La riga 0 contiene 0, 6, 12, 3, 9; la riga 1 contiene 10, 1, 7, 13, 4; la riga 2 contiene 5, 11, 2, 8, 14. Le caselle contenenti 10, alla riga 1 e colonna 0, e 6, alla riga 0 e colonna 1, sono ombreggiate.'

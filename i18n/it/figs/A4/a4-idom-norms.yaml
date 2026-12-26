@@ -1,0 +1,2 @@
+alt:
+  a4-idom-norms: 'Una griglia nove per nove di caselle per i numeri a + bi con a e b compresi tra −4 e 4, con 0 nella casella centrale. Ogni casella contiene a² + b², con un colore più scuro per i valori maggiori, così che i colori formano anelli attorno al centro. Le caselle di 1 + i (norma 2), 2 + i (norma 5) e 1 + 3i (norma 10) sono cerchiate. I numeri 3, 7, 11 e 12 non compaiono in nessuna casella.'

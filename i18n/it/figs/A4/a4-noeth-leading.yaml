@@ -1,0 +1,2 @@
+alt:
+  a4-noeth-leading: 'Cinque righe di interi da −8 a 8, per d da 0 a 4 dal basso verso l''alto. La riga 0, L_0 = (4), segna i multipli di 4; la riga 1, L_1 = (2), segna i numeri pari; le righe 2, 3 e 4, L_d = (1), segnano ogni intero. A destra di ogni riga c''è un polinomio di I di grado d con quel coefficiente direttore: 4, 2x + 2, x^2 + 3, x^3 + 3x, x^4 + 3x^2.'

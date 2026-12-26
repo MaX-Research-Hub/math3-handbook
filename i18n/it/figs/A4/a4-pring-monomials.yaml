@@ -1,0 +1,2 @@
+alt:
+  a4-pring-monomials: 'Un triangolo di 15 punti con coordinate (i, j) e i + j al più 4, con i monomi 1, x, y, x^2, xy, y^2 e così via fino a x^4, x^3y, x^2y^2, xy^3 e y^4. Delle linee tratteggiate oblique uniscono i punti di grado totale uguale, da 0 all''angolo fino a 4 sul lato lungo.'

@@ -1,0 +1,5 @@
+'$\mathbb{R}^2 \text{ over } \mathbb{R}$': '$\mathbb{R}^2 \text{ su } \mathbb{R}$'
+'$\mathbb{Z}/6 \text{ over } \mathbb{Z}$': '$\mathbb{Z}/6 \text{ su } \mathbb{Z}$'
+'$\mathbb{R}^2 \text{ over } \mathbb{R}[x]$': '$\mathbb{R}^2 \text{ su } \mathbb{R}[x]$'
+alt:
+  a4-modh-opening: 'Tre pannelli. A sinistra: gli assi nel piano, una freccia v e una freccia più lunga 2v nella stessa direzione. Al centro: sei punti su una circonferenza numerati da 0 a 5, con frecce da 1 a 2, da 2 a 4, da 3 a 0, da 4 a 2 e da 5 a 4, l''azione di 2 su Z/6. A destra: gli assi, una freccia v e la freccia Tv, ruotata di un angolo retto rispetto a v, con una freccia curva da v a Tv con la scritta x.'

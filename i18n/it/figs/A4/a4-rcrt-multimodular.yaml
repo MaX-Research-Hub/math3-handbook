@@ -1,0 +1,5 @@
+'reduce': 'riduci'
+'multiply': 'moltiplica'
+'rebuild': 'ricostruisci'
+alt:
+  a4-rcrt-multimodular: 'In alto: i numeri a = 1234 e b = 5678. Delle frecce scendono a quattro riquadri, uno per ogni primo 97, 101, 103 e 107. Ogni riquadro mostra i resti di a e b e del loro prodotto modulo il primo: 70 per 52 dà 51 modulo 97, 22 per 22 dà 80 modulo 101, 101 per 13 dà 77 modulo 103, e 57 per 7 dà 78 modulo 107. Dai quattro riquadri delle frecce scendono ad ab = 7006652, ricostruito con il teorema cinese dei resti.'

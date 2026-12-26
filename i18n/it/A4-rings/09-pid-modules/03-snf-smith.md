@@ -18,7 +18,7 @@ $$ d_1 \mid d_2 \mid \dots \mid d_m . $$
 ::: lean def:snf-smith-form
 :::
 
-Poiché $0$ divide solo $0$, gli elementi nulli della diagonale vengono per ultimi. Quindi $D = \operatorname{diag}(d_1, \dots, d_r, 0, \dots, 0)$ con $d_1, \dots, d_r$ non nulli, e chiamiamo $r$ il *rango* di $D$. Ciascun $d_i$ può essere sostituito con un elemento associato $u_i d_i$, con $u_i$ invertibile, moltiplicando la riga $i$ per $u_i$. Su $\mathbb{Z}$ rendiamo i $d_i$ positivi e otteniamo la forma della @def:fab-smith-form in A3. Su $F[x]$ li rendiamo monici e otteniamo la forma della @def:rcf-smith-form in A2.
+Poiché $0$ divide solo $0$, gli elementi nulli della diagonale vengono per ultimi. Quindi $D = \operatorname{diag}(d_1, \dots, d_r, 0, \dots, 0)$ con $d_1, \dots, d_r$ non nulli, e chiamiamo $r$ il *rango* di $D$. Ciascun $d_i$ può essere sostituito con un elemento associato $u_i d_i$, con $u_i$ invertibile, moltiplicando la riga $i$ per $u_i$. Su $\mathbb{Z}$ rendiamo i $d_i$ positivi e otteniamo la forma della @def:fab-smith-form. Su $F[x]$ li rendiamo monici e otteniamo la forma della @def:rcf-smith-form.
 
 ## Il passo di Bézout
 

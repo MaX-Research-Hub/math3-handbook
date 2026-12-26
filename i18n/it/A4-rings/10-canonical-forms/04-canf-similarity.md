@@ -55,7 +55,7 @@ Siano $F \subseteq E$ campi e siano $A$ e $B$ matrici $n \times n$ su $F$.
 2. Se $A$ e $B$ sono simili su $F$, lo sono su $E$ con la stessa $S$. Viceversa, se sono simili su $E$, per il @thm:canf-similarity su $E$ hanno gli stessi fattori invarianti su $E$. Per il punto 1 questi sono i loro fattori invarianti su $F$, e il @thm:canf-similarity su $F$ li rende simili su $F$.
 :::
 
-Questo è il @thm:rcf-field-independent di A2. La dimostrazione non fornisce una matrice $S$ su $F$. Mostra che ne esiste una, poiché entrambe le matrici sono simili alla stessa forma razionale su $F$, e la forma razionale deriva da un calcolo su $F$.
+Questo è il @thm:rcf-field-independent. La dimostrazione non fornisce una matrice $S$ su $F$. Mostra che ne esiste una, poiché entrambe le matrici sono simili alla stessa forma razionale su $F$, e la forma razionale deriva da un calcolo su $F$.
 
 ::: example ex:canf-field-extension (Due matrici reali)
 Siano

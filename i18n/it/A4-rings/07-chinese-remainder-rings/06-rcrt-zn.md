@@ -26,7 +26,7 @@ Le classi di $\mathbb{Z}/21$ in una griglia, con le righe per i resti modulo $3$
 
 A3, Capitolo 8, ha trovato il gruppo $(\mathbb{Z}/p^k)^\times$ per ogni potenza prima (@prop:fab-units-structure). Per un primo dispari è ciclico di ordine $p^{k-1}(p - 1)$. Per $p = 2$ è banale per $k = 1$, ciclico di ordine $2$ per $k = 2$, e $\mathbb{Z}/2 \times \mathbb{Z}/2^{k-2}$ per $k \geq 3$. Con l'@eq:rcrt-units-zn questo dà la struttura di ogni $(\mathbb{Z}/n)^\times$. Per esempio,
 $$ (\mathbb{Z}/21)^\times \cong \mathbb{Z}/2 \times \mathbb{Z}/6, \qquad (\mathbb{Z}/40)^\times \cong (\mathbb{Z}/2 \times \mathbb{Z}/2) \times \mathbb{Z}/4 . $$
-La @cor:fab-units-cyclic dice quali di questi gruppi sono ciclici.
+Il @cor:fab-units-cyclic dice quali di questi gruppi sono ciclici.
 
 ## Gli idempotenti
 

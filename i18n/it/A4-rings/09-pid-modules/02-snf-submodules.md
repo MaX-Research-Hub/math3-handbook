@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Un sottospazio di $F^n$ ha una base di al più $n$ vettori. Su un anello questo può non valere. In $\mathbb{Z}[x]$ l'ideale $(2, x)$ è un sottomodulo del modulo libero $\mathbb{Z}[x]^1$, e la @pit:snf-not-pid mostra che non ha base. Su un dominio a ideali principali l'enunciato dell'algebra lineare resta vero, con una nuova dimostrazione, poiché non possiamo dividere.
+Un sottospazio di $F^n$ ha una base di al più $n$ vettori. Su un anello questo può non valere. In $\mathbb{Z}[x]$ l'ideale $(2, x)$ è un sottomodulo del modulo libero $\mathbb{Z}[x]^1$, e il @pit:snf-not-pid mostra che non ha base. Su un dominio a ideali principali l'enunciato dell'algebra lineare resta vero, con una nuova dimostrazione, poiché non possiamo dividere.
 
 ::: theorem thm:snf-submodule-free (Sottomoduli di un modulo libero)
 Sia $R$ un dominio a ideali principali e $N$ un sottomodulo di $R^n$. Allora $N$ è libero di rango al più $n$.
@@ -23,7 +23,7 @@ Se $d = 0$, allora $N = N'$ e abbiamo finito. Altrimenti scegliamo $h \in N$ con
 ::: lean thm:snf-submodule-free
 :::
 
-La dimostrazione è quella del @thm:fab-subgroup-free in A3, con una variante. A3 usava che un sottogruppo di $\mathbb{Z}$ è $d\mathbb{Z}$. Qui usiamo che un ideale di $R$ è $(d)$ e che $R$ non ha divisori dello zero. Questi sono i due punti in cui entra l'ipotesi su $R$.
+La dimostrazione è quella del @thm:fab-subgroup-free, con una variante. A3 usava che un sottogruppo di $\mathbb{Z}$ è $d\mathbb{Z}$. Qui usiamo che un ideale di $R$ è $(d)$ e che $R$ non ha divisori dello zero. Questi sono i due punti in cui entra l'ipotesi su $R$.
 
 ::: example ex:snf-submodules (Basi dei sottomoduli)
 1. Sia $N = \{ (a, b) \in \mathbb{Z}^2 : a + b \text{ pari} \}$. Le ultime componenti dei vettori di $N$ riempiono $\mathbb{Z}$, poiché $(1, 1) \in N$, quindi $d = 1$ e $h = (1, 1)$. I vettori di $N$ con ultima componente $0$ sono gli $(a, 0)$ con $a$ pari, con base $(2, 0)$. Quindi $N$ ha base $(2, 0), (1, 1)$.
@@ -54,7 +54,7 @@ Sia $\pi: R^n \to M$ l'applicazione che manda $e_i$ nell'$i$-esimo generatore. �
 ::: lean prop:snf-presentation-exists
 :::
 
-Su $\mathbb{Z}$ il punto 1 è il @cor:fab-subgroup-fg di A3. Su un anello che non è a ideali principali può non valere. Il Capitolo 11 studia gli anelli per cui ogni sottomodulo di un modulo finitamente generato è finitamente generato, e l'@exr:modh-not-finitely-generated dà un anello per cui questo è falso.
+Su $\mathbb{Z}$ il punto 1 è il @cor:fab-subgroup-fg. Su un anello che non è a ideali principali può non valere. Il Capitolo 11 studia gli anelli per cui ogni sottomodulo di un modulo finitamente generato è finitamente generato, e l'@exr:modh-not-finitely-generated dà un anello per cui questo è falso.
 
 ::: check chk:snf-submodules
 1. Trova una base di $N = \{ (a, b, c) \in \mathbb{Z}^3 : a + 2b + 3c = 0 \}$ con il metodo della dimostrazione del @thm:snf-submodule-free. Qual è il suo rango?

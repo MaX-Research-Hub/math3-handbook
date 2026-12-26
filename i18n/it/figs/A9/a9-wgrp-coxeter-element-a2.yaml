@@ -1,0 +1,4 @@
+'$\text{mirror of }\alpha_1$': '$\text{specchio di }\alpha_1$'
+'$\text{mirror of }\alpha_2$': '$\text{specchio di }\alpha_2$'
+alt:
+  a9-wgrp-coxeter-element-a2: 'I tre specchi di A_2 sono tratteggiati. Gli specchi di alpha_1 (verticale) e alpha_2 (30 gradi) sono più scuri e portano il loro nome. Un vettore v a 45 gradi va, per s_2, a una freccia sottile a 15 gradi, e da lì, per s_1, a cv a 165 gradi. Le frecce curve nel colore in evidenza mostrano le rotazioni di 120 gradi da v a cv, da cv a c al quadrato v a 285 gradi e di nuovo a v.'

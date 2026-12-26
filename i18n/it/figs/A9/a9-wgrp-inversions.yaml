@@ -1,0 +1,4 @@
+'(a)~positive roots': '(a)~radici positive'
+'(b)~their images under $w = s_1s_2$': '(b)~le immagini secondo $w = s_1s_2$'
+alt:
+  a9-wgrp-inversions: 'Due riquadri con una linea tratteggiata che separa le radici positive da quelle negative di A_2. Il riquadro (a) ha le tre radici positive alpha_1, alpha_1 + alpha_2 e alpha_2 sopra la linea. Le radici alpha_2 e alpha_1 + alpha_2 sono spesse e nel colore in evidenza. Il riquadro (b) ha le loro immagini secondo w = s_1 s_2, una rotazione di 120 gradi. L''immagine di alpha_1 è alpha_2, sopra la linea. Le immagini di alpha_2 e alpha_1 + alpha_2 sono -alpha_1 - alpha_2 e -alpha_1, spesse e sotto la linea.'

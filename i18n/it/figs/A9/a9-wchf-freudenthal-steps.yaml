@@ -1,0 +1,2 @@
+alt:
+  a9-wchf-freudenthal-steps: 'Quattro riquadri con i pesi di L(2, 2) su una griglia triangolare. Il primo ha i sei vertici con molteplicità 1. Il secondo aggiunge sei pesi con molteplicità 1 sui lati. Il terzo aggiunge un esagono interno con molteplicità 2. L''ultimo aggiunge il centro con molteplicità 3. Delle linee colorate collegano un peso dominante nuovo ai pesi di grado superiore che entrano nella sua somma: uno, tre e sei pesi negli ultimi tre riquadri. Sotto ciascun riquadro sono riportati i suoi pesi dominanti nuovi.'

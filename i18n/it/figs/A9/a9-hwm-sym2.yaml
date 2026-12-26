@@ -1,0 +1,2 @@
+alt:
+  a9-hwm-sym2: 'Un triangolo con vertici 2 epsilon_1 in alto a destra, 2 epsilon_2 in alto a sinistra e 2 epsilon_3 in basso, con i vettori e_1^2, e_2^2, e_3^2. I punti medi dei lati sono -epsilon_3 in cima con e_1 e_2, -epsilon_2 a destra con e_1 e_3 e -epsilon_1 a sinistra con e_2 e_3. Un triangolino piccolo unisce i punti medi. Un anello contrassegna 2 epsilon_1.'

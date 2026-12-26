@@ -1,0 +1,3 @@
+'$\text{for all } x \text{, so } \delta = 0$': '$\text{per ogni } x \text{, quindi } \delta = 0$'
+alt:
+  a9-kill-derivations: 'Una grande casella chiamata Der L contiene due caselle affiancate. Quella di sinistra, colorata, è chiamata ad L ed è isomorfa a L. Quella di destra, con bordo tratteggiato, è chiamata (ad L) perp e contiene un punto delta. Tra le due sta il segno di somma diretta. Una freccia conduce dalla casella di destra al testo: ad(delta x) = [delta, ad x] = 0, quindi delta = 0.'

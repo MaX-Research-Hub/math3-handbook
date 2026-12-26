@@ -1,0 +1,3 @@
+'since $-2 = 1$ modulo $3$; so $[y, x] = x$': 'perché $-2 = 1$ modulo $3$; quindi $[y, x] = x$'
+alt:
+  a9-nsol-char-p: 'A sinistra: tre punti e_0, e_1, e_2 su una circonferenza, con frecce curve con la scritta x da e_0 a e_1, da e_1 a e_2 e da e_2 di nuovo a e_0. Accanto ai punti: y e_0 = 0, y e_1 = e_1, y e_2 = 2 e_2. A destra: tre righe, [y, x] e_0 = e_1, [y, x] e_1 = e_2 e [y, x] e_2 = (0 - 2) e_0 modulo 3.'

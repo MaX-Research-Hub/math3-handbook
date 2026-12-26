@@ -1,0 +1,3 @@
+'middle line': 'retta centrale'
+alt:
+  a9-hwm-verma-sl3: 'Punti di un reticolo triangolare sotto e a sinistra del punto lambda, in un cono con angolo di 120 gradi in lambda. Un lato si estende verso sinistra nella direzione -alpha_1, l''altro verso il basso a destra nella direzione -alpha_2. Ogni punto ha la sua molteplicità indicata in un cerchio. Su entrambi i lati vale 1. Lungo la retta centrale vale 1, 2, 3, 4 a partire da lambda, e da ciascuno di questi punti resta costante verso sinistra e verso il basso a destra.'

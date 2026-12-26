@@ -1,0 +1,2 @@
+alt:
+  a9-kill-constants: 'Punti per n = 2, 3, 4, 5, 6 su tre rette. Per sp_2n le costanti sono 6, 8, 10, 12, 14. Per sl_n sono 4, 6, 8, 10, 12. Per so_n sono 0, 1, 2, 3, 4. Ogni costante è scritta accanto al proprio punto.'

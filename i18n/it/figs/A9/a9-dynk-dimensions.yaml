@@ -1,0 +1,4 @@
+'rank': 'rango'
+'dimension': 'dimensione'
+alt:
+  a9-dynk-dimensions: 'La dimensione in funzione del rango, da 1 a 8. I punti di A_n salgono da 3 a 80, quelli di B_n e C_n da 10 al rango 2 a 136, e quelli di D_n da 28 al rango 4 a 120. Ogni serie è unita da una linea sottile. Cinque quadrati colorati sono G_2 con 14, F_4 con 52, E_6 con 78, E_7 con 133 ed E_8 con 248. E_6 si trova sulla curva di B_n e C_n, ed E_8 è ben al di sopra di tutti gli altri.'

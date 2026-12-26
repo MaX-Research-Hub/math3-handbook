@@ -1,0 +1,5 @@
+'x, then y': 'prima x, poi y'
+'y, then x': 'prima y, poi x'
+'both, from above': 'entrambi, dall''alto'
+alt:
+  a9-lalg-opening: 'Tre riquadri. A sinistra: un cubo ruotato di 0,5 radianti attorno all''asse x e poi attorno all''asse y, disegnato sopra il contorno tratteggiato del cubo a riposo. Al centro: lo stesso cubo ruotato nell''altro ordine. A destra: entrambi i cubi ruotati visti dall''alto; i loro contorni differiscono di una piccola rotazione di circa 14 gradi attorno all''asse verticale.'

@@ -1,0 +1,2 @@
+alt:
+  a9-pbw-staircase: 'Quattro riquadri per b = 0, 1, 2, 3. In ogni riquadro i punti (a, c) con a + b + c al più 3 formano un triangolo. I triangoli hanno rispettivamente 10, 6, 3 e 1 punti. Gli angoli sono chiamati: 1, f³ ed e³ nel primo riquadro, h, h² e h³ nelle origini degli altri.'

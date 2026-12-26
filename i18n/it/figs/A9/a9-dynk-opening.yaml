@@ -1,0 +1,2 @@
+alt:
+  a9-dynk-opening: 'Nove diagrammi in due colonne. A sinistra ci sono le serie A_n per n almeno 1, B_n per n almeno 2, C_n per n almeno 3 e D_n per n almeno 4. Ciascuna è una catena con vertici 1, 2, punti, n. In B_n una linea doppia con una freccia va da n − 1 a n, in C_n da n a n − 1. In D_n il vertice n − 2 è unito a n − 1 e a n. A destra E_6, E_7 ed E_8 sono le catene 1, 3, 4, e così via, con il vertice 2 sotto 4. F_4 è la catena 1, 2, 3, 4 con una linea doppia e una freccia da 2 a 3. G_2 ha una linea tripla con una freccia da 2 a 1.'

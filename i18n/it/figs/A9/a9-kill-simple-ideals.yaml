@@ -1,0 +1,2 @@
+alt:
+  a9-kill-simple-ideals: 'Una matrice 6 per 6 con righe e colonne X_1, X_2, X_3, Y_1, Y_2, Y_3. Gli elementi diagonali sono -2 e gli altri sono vuoti. Il blocco in alto a sinistra è colorato e chiamato I, il blocco in basso a destra è colorato e chiamato I perp. A destra si trovano le due matrici 4 per 4 di 2X_1, con righe (0, 0, 0, -1), (0, 0, -1, 0), (0, 1, 0, 0), (1, 0, 0, 0), e di 2Y_1, con righe (0, 0, 0, 1), (0, 0, -1, 0), (0, 1, 0, 0), (-1, 0, 0, 0).'

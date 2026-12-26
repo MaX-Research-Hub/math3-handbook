@@ -1,0 +1,6 @@
+'degree 1': 'grado 1'
+'degree 2': 'grado 2'
+'degree 3': 'grado 3'
+'degree 4': 'grado 4'
+alt:
+  a9-pbw-brackets: 'Otto alberi binari in quattro gruppi. Grado 1: le foglie x e y. Grado 2: [x, y]. Grado 3: [x, [x, y]] e [y, [x, y]]. Grado 4: [x, [x, [x, y]]], [y, [x, [x, y]]] e [y, [y, [x, y]]].'

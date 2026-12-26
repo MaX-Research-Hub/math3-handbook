@@ -1,0 +1,6 @@
+'6 cells': '6 caselle'
+'3 cells': '3 caselle'
+'1 cell': '1 casella'
+'0 cells': '0 caselle'
+alt:
+  a9-nsol-lower-central-n4: 'Quattro griglie 4 per 4 in fila, chiamate L^0, L^1, L^2 e L^3. Nella prima sono colorate le sei caselle sopra la diagonale; nella seconda le tre caselle di livello almeno 2; nella terza solo l''angolo in alto a destra; nella quarta nessuna. Una linea tratteggiata segna la diagonale.'

@@ -1,0 +1,9 @@
+'$\text{all } 0$': '$\text{tutte } 0$'
+'abelian': 'abeliana'
+'$1,\ \text{central}$': '$1,\ \text{centrale}$'
+'Heisenberg': 'Heisenberg'
+'$1,\ \text{not central}$': '$1,\ \text{non centrale}$'
+'$[x, y] = y$, plus $\mathbb{C}z$': '$[x, y] = y$, più $\mathbb{C}z$'
+'Jordan block': 'blocco di Jordan'
+alt:
+  a9-nsol-dim-three: 'Cinque colonne intestate dim [L, L] = 0, 1 centrale, 1 non centrale, 2 e 3. Colonna 0: l''algebra abeliana, tutte le parentesi nulle. Colonna 1 centrale: l''algebra di Heisenberg, [x, y] = z. Colonna 1 non centrale: [x, y] = y, più la retta centrale Cz. Colonna 2: due riquadri, L_mu con [x, y] = y e [x, z] = mu z, dove L_mu è isomorfa a L_{1/mu}, e l''algebra di Jordan con [x, y] = y e [x, z] = y + z. Colonna 3: sl_2, con [x, y] = 2y, [x, z] = -2z e [y, z] = x.'

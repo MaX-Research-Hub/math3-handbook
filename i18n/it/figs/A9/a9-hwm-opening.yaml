@@ -1,0 +1,3 @@
+'the dual of $\mathbb{C}^3$': 'il duale di $\mathbb{C}^3$'
+alt:
+  a9-hwm-opening: 'Due triangoli affiancati, ciascuno con il centro segnato 0. Il triangolo di sinistra ha i vertici eps_1 in alto a destra, eps_2 in alto a sinistra ed eps_3 in basso, con i vettori e_1, e_2, e_3. Il triangolo di destra è opposto, con i vertici -eps_3 in alto, -eps_2 in basso a destra e -eps_1 in basso a sinistra, e con i vettori della base duale. Un anello contrassegna eps_1 a sinistra e -eps_3 a destra.'

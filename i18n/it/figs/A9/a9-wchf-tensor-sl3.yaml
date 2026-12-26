@@ -1,0 +1,2 @@
+alt:
+  a9-wchf-tensor-sl3: 'Tre triangoli di pesi, con un segno di uguaglianza e un segno di addizione tra loro. Il primo ha molteplicità 1 nei vertici e 2 nei punti medi dei lati. Il secondo ha sei pesi di molteplicità 1, tre nei vertici e tre nei punti medi. Il terzo ha solo i tre punti medi, con molteplicità 1. Sono C^3 tensore C^3, L(2, 0) e L(0, 1).'

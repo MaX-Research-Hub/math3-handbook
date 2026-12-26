@@ -1,0 +1,2 @@
+alt:
+  a9-sltw-tensor-grid: 'Una griglia con quattro righe da v_0 a v_3 e tre colonne da w_0 a w_2. Le righe dei pesi sono 5, 3, 1; poi 3, 1, -1; poi 1, -1, -3; poi -1, -3, -5. Delle linee oblique uniscono i pesi uguali. A destra, i punti sopra -5, -3, -1, 1, 3, 5 sono impilati alle altezze 1, 2, 3, 3, 2, 1.'

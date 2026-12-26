@@ -1,0 +1,13 @@
+'$\operatorname{tr}(xy) = 0$ for $x \in [L, L]$, $y \in L$': '$\operatorname{tr}(xy) = 0$ per $x \in [L, L]$, $y \in L$'
+'$\operatorname{tr}(xz) = 0$ for $x \in [L, L]$, $z \in M$': '$\operatorname{tr}(xz) = 0$ per $x \in [L, L]$, $z \in M$'
+'every $x \in [L, L]$ is nilpotent': 'ogni $x \in [L, L]$ è nilpotente'
+'$[L, L]$ is a nilpotent Lie algebra': '$[L, L]$ è un''algebra di Lie nilpotente'
+'$L$ is solvable': '$L$ è risolubile'
+'the trace form is invariant': 'la forma di traccia è invariante'
+'the trace lemma, with Jordan-Chevalley': 'lemma sulla traccia, con Jordan-Chevalley'
+'Engel''s theorem': 'teorema di Engel'
+'$L/[L, L]$ is abelian': '$L/[L, L]$ è abeliana'
+'the converse,': 'il viceversa,'
+'by Lie''s theorem': 'per il teorema di Lie'
+alt:
+  a9-kill-proof-chain: 'Cinque riquadri da sopra in basso, uniti da frecce. tr(xy) = 0 per x in [L, L] e y in L. Allora tr(xz) = 0 per x in [L, L] e z in M, perché la forma di traccia è invariante. Allora ogni x in [L, L] è nilpotente, per il lemma sulla traccia con la decomposizione di Jordan-Chevalley. Allora [L, L] è un''algebra di Lie nilpotente, per il teorema di Engel. Allora L è risolubile, poiché L/[L, L] è abeliana. Un riquadro con bordo tratteggiato a sinistra, il viceversa per il teorema di Lie, ha una freccia tratteggiata dall''ultimo riquadro e una verso il primo riquadro.'

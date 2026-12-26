@@ -1,0 +1,2 @@
+alt:
+  a9-rtsp-matrix-positions: 'Una griglia quadrata di tre per tre caselle. La casella nella riga i e colonna j fuori dalla diagonale contiene la funzione eps_i - eps_j. Le coppie di caselle (i, j) e (j, i) hanno ciascuna una tinta, in tre tinte. Le tre caselle della diagonale contengono la lettera H.'

@@ -1,0 +1,6 @@
+'$\mathfrak{b}_n \text{, derived}$': '$\mathfrak{b}_n \text{, derivata}$'
+'$\mathfrak{b}_n \text{, lower central}$': '$\mathfrak{b}_n \text{, centrale discendente}$'
+'$\mathfrak{n}_n \text{, derived}$': '$\mathfrak{n}_n \text{, derivata}$'
+'$\mathfrak{n}_n \text{, lower central}$': '$\mathfrak{n}_n \text{, centrale discendente}$'
+alt:
+  a9-nsol-series-table: 'Una tabella delle dimensioni. Per n = 3: b_n derivata [6, 3, 1, 0], b_n centrale discendente [6, 3, 3], n_n derivato [3, 1, 0], n_n centrale discendente [3, 1, 0]. Per n = 4: b_n derivato [10, 6, 3, 0], b_n centrale discendente [10, 6, 6], n_n derivato [6, 3, 0], n_n centrale discendente [6, 3, 1, 0]. Per n = 5: b_n derivato [15, 10, 6, 1, 0], b_n centrale discendente [15, 10, 10], n_n derivato [10, 6, 1, 0], n_n centrale discendente [10, 6, 3, 1, 0]. Per n = 6: b_n derivato [21, 15, 10, 3, 0], b_n centrale discendente [21, 15, 15], n_n derivato [15, 10, 3, 0], n_n centrale discendente [15, 10, 6, 3, 1, 0]. Le caselle che terminano con 0 sono colorate.'

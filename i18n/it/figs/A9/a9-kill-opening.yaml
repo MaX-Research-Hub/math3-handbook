@@ -1,0 +1,2 @@
+alt:
+  a9-kill-opening: 'Una matrice 3 per 3 con righe e colonne chiamate e, h e f. Gli elementi in (e, f) e (f, e) valgono 4 e l''elemento in (h, h) vale 8, tutti evidenziati. Gli altri sei elementi valgono 0. A destra si trovano kappa(e, f) = 4 e kappa(h, h) = 8.'

@@ -1,0 +1,2 @@
+alt:
+  a9-rtsp-weight-spaces: 'Sei colonne di caselle sopra una retta. Tre colonne con una casella ciascuna, 11, 22 e 33, stanno sopra 2 eps_1, 2 eps_2 e 2 eps_3. Tre colonne con due caselle ciascuna, 12 e 21, 13 e 31, 23 e 32, stanno sopra eps_1 + eps_2, eps_1 + eps_3 ed eps_2 + eps_3.'

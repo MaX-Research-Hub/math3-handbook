@@ -1,0 +1,6 @@
+'$\text{finite group } G$': '$\text{gruppo finito } G$'
+'$\text{a projection } \pi : V \to W$': '$\text{una proiezione } \pi : V \to W$'
+'$\text{semisimple algebra } L$': '$\text{algebra semisemplice } L$'
+'$\mathcal{W} \subset \mathcal{V} \text{ of codimension } 1$': '$\mathcal{W} \subset \mathcal{V} \text{ di codimensione } 1$'
+alt:
+  a9-ssla-averaging: 'Due colonne di tre riquadri collegate da frecce verso il basso. A sinistra, per un gruppo finito G: una proiezione pi da V a W, la media pi-bar di g pi g^{-1} su G, e V = W più ker pi-bar. A destra, per un''algebra di Lie semisemplice L: W in V di codimensione 1, l''elemento di Casimir c con c psi = 0, e V = W più ker psi.'

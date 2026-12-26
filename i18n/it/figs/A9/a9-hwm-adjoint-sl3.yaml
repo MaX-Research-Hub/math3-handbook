@@ -1,0 +1,2 @@
+alt:
+  a9-hwm-adjoint-sl3: 'Un esagono regolare. Ogni vertice è una radice con molteplicità 1 in un cerchio: alpha_1, alpha_1 + alpha_2, alpha_2, -alpha_1, -alpha_1 - alpha_2 e -alpha_2, in senso antiorario a partire da destra. Il centro è il peso 0 con molteplicità 2. Le frecce con la scritta -alpha_1 e -alpha_2 conducono da ciascun peso a quelli inferiori.'

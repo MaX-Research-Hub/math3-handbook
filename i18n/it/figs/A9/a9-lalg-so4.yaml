@@ -1,0 +1,2 @@
+alt:
+  a9-lalg-so4: 'Sei griglie 4 per 4 disposte su due righe. Riga superiore: P_1, P_2, P_3, ognuna con un 1 e un -1 nell''angolo in alto a sinistra 3 per 3, collocati in modo simmetrico rispetto alla diagonale. Riga inferiore: Q_1, Q_2, Q_3, ognuna con un -1 nell''ultima colonna e un 1 nell''ultima riga. Tutte le altre caselle sono vuote.'

@@ -1,0 +1,2 @@
+alt:
+  a9-wchf-torus: 'Un quadrato con coordinate u e v comprese tra -pi e pi e una griglia di punti la cui dimensione cresce con il valore del carattere. I punti sono più grandi attorno a tre punti sulla diagonale u = v, in -2 pi/3, 0 e 2 pi/3, ciascuno segnato con 8. Sei cerchi segnati con -1 si trovano nei punti con u e v diversi, entrambi in -2 pi/3, 0, 2 pi/3. Il punto u = 0, v = pi è segnato con 0.'

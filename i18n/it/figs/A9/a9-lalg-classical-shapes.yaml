@@ -1,0 +1,4 @@
+'orthogonal, 15 free entries': 'ortogonale, 15 elementi liberi'
+'symplectic, 21 free entries': 'simplettica, 21 elementi liberi'
+alt:
+  a9-lalg-classical-shapes: 'Due griglie 6 per 6 divise in quattro blocchi 3 per 3. A sinistra, l''algebra ortogonale di S: il blocco in alto a sinistra è colorato, nei due blocchi agli angoli le caselle sopra la diagonale sono colorate, sulla diagonale ci sono degli zeri e sotto le caselle sono bianche, e il blocco in basso a destra è bianco. A destra, sp_6: lo stesso, ma nei blocchi agli angoli anche la diagonale è colorata.'

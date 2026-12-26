@@ -1,0 +1,2 @@
+alt:
+  a9-lalg-heisenberg: 'Una griglia 3 per 3. La diagonale e le caselle sotto di essa sono grigie. Sopra la diagonale, la casella in riga 1, colonna 2 contiene x, la casella in riga 2, colonna 3 contiene y, e la casella in riga 1, colonna 3 contiene z. Frecce curve partono da x e da y verso z, con la scritta [x, y] = z.'

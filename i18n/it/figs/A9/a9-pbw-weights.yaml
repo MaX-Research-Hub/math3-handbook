@@ -1,0 +1,3 @@
+'weight $2(c - a)$': 'peso $2(c - a)$'
+alt:
+  a9-pbw-weights: 'Sette colonne per i pesi -6, -4, -2, 0, 2, 4, 6. Contengono rispettivamente 1, 2, 4, 6, 4, 2 e 1 monomi. La colonna colorata di peso 0 contiene 1, h, h^2, fe, h^3 e fhe.'

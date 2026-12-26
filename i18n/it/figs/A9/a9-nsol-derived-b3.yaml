@@ -1,0 +1,6 @@
+'dimension 6': 'dimensione 6'
+'dimension 3': 'dimensione 3'
+'dimension 1': 'dimensione 1'
+'dimension 0': 'dimensione 0'
+alt:
+  a9-nsol-derived-b3: 'Quattro righe. La riga L^(0) contiene sei caselle E11, E22, E33, E12, E23, E13, di dimensione 6. La riga L^(1) contiene E12, E23, E13, di dimensione 3. La riga L^(2) contiene E13, di dimensione 1. La riga L^(3) contiene 0. Le frecce tra le righe riportano le parentesi [E11, E12] = E12, [E22, E23] = E23 e [E12, E23] = E13, poi [E12, E23] = E13.'

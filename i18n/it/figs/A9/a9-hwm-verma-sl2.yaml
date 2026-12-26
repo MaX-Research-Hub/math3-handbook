@@ -1,0 +1,4 @@
+'quotient $V(3)$': 'quoziente $V(3)$'
+'submodule $M(-5)$': 'sottomodulo $M(-5)$'
+alt:
+  a9-hwm-verma-sl2: 'I vettori della base da v_0 a v_6 di M(3) in una riga, seguiti dai punti di sospensione, con i pesi 3, 1, -1, -3, -5, -7, -9 sotto. Le frecce di f puntano a destra con i coefficienti da 1 a 6. Le frecce di e puntano a sinistra con i coefficienti 3, 2, 1 fino a v_3 e -1, -2 da v_5 in poi. Non c''è una freccia di e da v_4 a v_3. La parte da v_4 in poi è colorata e porta la scritta M(-5), e i primi quattro vettori portano la scritta V(3).'

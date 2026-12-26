@@ -1,0 +1,4 @@
+'size': 'numero'
+'weight': 'peso'
+alt:
+  a9-sltw-gaussian: 'Le venti partizioni con al massimo 3 parti, ciascuna al massimo 3, disegnate come caselle colorate in una griglia 3 per 3. Le colonne corrispondono ai valori da 0 a 9, con 1, 1, 2, 3, 3, 3, 3, 2, 1, 1 partizioni. I pesi sotto vanno da 9 a -9 a passi di 2.'

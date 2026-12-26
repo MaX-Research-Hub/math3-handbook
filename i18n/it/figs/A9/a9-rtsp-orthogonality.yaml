@@ -1,0 +1,2 @@
+alt:
+  a9-rtsp-orthogonality: 'Una matrice otto per otto con righe e colonne H_1, H_2, E_12, E_21, E_23, E_32, E_13, E_31. Quattro blocchi di dimensione due lungo la diagonale sono colorati. Il primo contiene 12, -6, -6, 12. Ciascuno degli altri tre contiene 0, 6, 6, 0. Tutte le caselle fuori dai blocchi sono vuote, con valore 0.'

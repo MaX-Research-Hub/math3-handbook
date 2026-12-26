@@ -1,0 +1,4 @@
+'swap': 'scambio'
+'bracket': 'parentesi'
+alt:
+  a9-pbw-reordering: 'Un albero binario. La radice eff ha come figli fef e hf. La parola fef ha come figli ffe e fh. La parola hf ha come figli fh e -2f. Le coppie sbagliate ef in eff, ef in fef e hf in hf sono sottolineate. Le quattro foglie sono evidenziate.'

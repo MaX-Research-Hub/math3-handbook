@@ -1,0 +1,4 @@
+'$s \text{, diagonalizable}$': '$s \text{, diagonalizzabile}$'
+'$n \text{, nilpotent}$': '$n \text{, nilpotente}$'
+alt:
+  a9-ssla-jordan: 'Tre matrici 3 per 3. x ha le righe (1, 1, 1), (0, 1, 0), (0, 0, -2). È la somma di s, che ha le righe (1, 0, 1), (0, 1, 0), (0, 0, -2), più n, che ha un unico 1 nella prima riga e seconda colonna. Gli elementi non nulli sono evidenziati.'

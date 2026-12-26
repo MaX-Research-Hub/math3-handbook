@@ -139,7 +139,7 @@ La componente di grado $n$, $S_n$, è un $A$-modulo finitamente generato, genera
 ::: lean prop:flt-hilbert
 :::
 
-Per l'enunciato geometrico serve meno. La famiglia proiettiva $X$ di $S$ è piatta su $A$ quando, per ogni $i$, gli elementi di grado $0$ nella localizzazione $S_{x_i}$ formano un $A$-modulo piatto. Il teorema seguente è [@hartshorne1977, Theorem III.9.9]. Lo enunciamo senza dimostrazione, perché servirà in G13.
+Per l'enunciato geometrico serve meno. La famiglia proiettiva $X$ di $S$ è piatta su $A$ quando, per ogni $i$, gli elementi di grado $0$ nella localizzazione $S_{x_i}$ formano un $A$-modulo piatto. Il teorema seguente è [@hartshorne1977, Teorema III.9.9]. Lo enunciamo senza dimostrazione, perché servirà in G13.
 
 ::: theorem thm:flt-hilbert-polynomial (Polinomi di Hilbert nelle famiglie piatte)
 Sia $A$ un dominio noetheriano e $S = A[x_0, \dots, x_m]/J$ con $J$ omogeneo. La famiglia proiettiva di $S$ è piatta su $A$ se e solo se i polinomi di Hilbert $P_{\mathfrak{p}}$ delle fibre sono gli stessi per tutti i primi $\mathfrak{p}$ di $A$.

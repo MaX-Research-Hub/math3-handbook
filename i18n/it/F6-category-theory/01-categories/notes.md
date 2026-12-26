@@ -24,4 +24,4 @@ Il pacchetto `fincat` è usato dai programmi dei capitoli successivi, che aggiun
 
 ## Altri libri
 
-[@maclane1998, Chapter I] è il testo classico per questo capitolo. È breve, presuppone un lettore che conosca gruppi, anelli e spazi e contiene molti esempi. [@riehl2016, Chapter 1] tratta gli stessi argomenti con più esempi di topologia e discute la grandezza in dettaglio. [@leinster2014, Chapter 1] è scritto per un lettore che incontra le categorie per la prima volta e ha un buon insieme di esercizi. Tutti e tre contengono i fatti sugli epimorfismi di anelli e gruppi che gli esercizi di questo capitolo richiedono.
+[@maclane1998, Capitolo I] è il testo classico per questo capitolo. È breve, presuppone un lettore che conosca gruppi, anelli e spazi e contiene molti esempi. [@riehl2016, Capitolo 1] tratta gli stessi argomenti con più esempi di topologia e discute la grandezza in dettaglio. [@leinster2014, Capitolo 1] è scritto per un lettore che incontra le categorie per la prima volta e ha un buon insieme di esercizi. Tutti e tre contengono i fatti sugli epimorfismi di anelli e gruppi che gli esercizi di questo capitolo richiedono.

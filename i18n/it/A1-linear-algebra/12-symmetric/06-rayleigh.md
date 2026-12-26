@@ -126,7 +126,7 @@ La @fig:jacobi-sweeps segue $\operatorname{off}(A)$ per due matrici casuali. Le 
 $\log_{10}$ di $\operatorname{off}(A)/\operatorname{off}(A_0)$ dopo ogni passata del metodo di Jacobi ciclico, per matrici simmetriche casuali di ordine 10 (tratteggiata) e 50 (continua). Dopo l'ultimo punto il valore calcolato è esattamente 0, indicato dalle frecce tratteggiate: gli elementi rimasti fuori dalla diagonale sono annullati dall'arrotondamento.
 :::
 
-Una passata comprende circa $n^2/2$ rotazioni e richiede circa $6n^3$ moltiplicazioni, e per una matrice servono da 6 a 10 passate. Programmi per matrici di grandi dimensioni usano un metodo più rapido: riducono prima $A$ a una matrice tridiagonale con passi ortogonali e poi applicano l'algoritmo QR [@trefethenbau1997, Lectures 26-29]. Il metodo di Jacobi resta in uso perché è breve da programmare e funziona bene in parallelo: rotazioni su coppie di coordinate disgiunte possono essere eseguite simultaneamente.
+Una passata comprende circa $n^2/2$ rotazioni e richiede circa $6n^3$ moltiplicazioni, e per una matrice servono da 6 a 10 passate. Programmi per matrici di grandi dimensioni usano un metodo più rapido: riducono prima $A$ a una matrice tridiagonale con passi ortogonali e poi applicano l'algoritmo QR [@trefethenbau1997, Lezioni 26-29]. Il metodo di Jacobi resta in uso perché è breve da programmare e funziona bene in parallelo: rotazioni su coppie di coordinate disgiunte possono essere eseguite simultaneamente.
 
 ::: check chk:sym-rayleigh
 1. Calcola $R(\mathbf{x})$ per $A = \begin{bmatrix} 2 & 1 \\ 1 & 2 \end{bmatrix}$ in $\mathbf{x} = (1, 0)$, $(1, 1)$ e $(1, -1)$. Quali valori sono autovalori?

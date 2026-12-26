@@ -14,7 +14,7 @@ L'uso più noto arrivò presto. Giuseppe Piazzi scoprì il pianeta nano Cerere i
 
 Le serie di Fourier derivano dal lavoro di Joseph Fourier sul calore nei primi decenni dell'Ottocento. La forma discreta della @sec:approximation, con somme su campioni al posto di integrali, è la forma che usano i computer. La trasformata rapida di Fourier calcola tutti i coefficienti di $N$ campioni con circa $N\log_2 N$ operazioni invece di $N^2$.
 
-Il lato numerico arrivò molto più tardi. Peter Läuchli diede la sua matrice nel 1961 per mostrare la perdita di accuratezza nelle equazioni normali. Gene Golub mostrò nel 1965 come risolvere i problemi ai minimi quadrati con riflessioni di Householder, e quel metodo, con la sua analisi degli errori, divenne quello standard [@bjorck1996]. La stima della @prop:lsq-sensitivity con una variazione solo di $\mathbf{b}$ è la parte semplice della teoria. La teoria completa, con variazioni di $A$ e il termine $\kappa(A)^2\tan\theta$, si trova in [@higham2002, Chapter 20].
+Il lato numerico arrivò molto più tardi. Peter Läuchli diede la sua matrice nel 1961 per mostrare la perdita di accuratezza nelle equazioni normali. Gene Golub mostrò nel 1965 come risolvere i problemi ai minimi quadrati con riflessioni di Householder, e quel metodo, con la sua analisi degli errori, divenne quello standard [@bjorck1996]. La stima della @prop:lsq-sensitivity con una variazione solo di $\mathbf{b}$ è la parte semplice della teoria. La teoria completa, con variazioni di $A$ e il termine $\kappa(A)^2\tan\theta$, si trova in [@higham2002, Capitolo 20].
 
 ## Dove porta questo capitolo
 
@@ -24,4 +24,4 @@ In statistica, la retta di regressione e l'adattamento polinomiale sono regressi
 
 ## Altri libri
 
-[@strang2023, Chapter 4] tratta i minimi quadrati come una proiezione, con la retta di regressione e molte figure. [@trefethenbau1997, Lectures 11 and 18] risolve problemi ai minimi quadrati con QR e con la decomposizione ai valori singolari e ne analizza il condizionamento con l'angolo $\theta$ della @sec:conditioning. [@bjorck1996] è il testo di riferimento sui metodi numerici per i minimi quadrati, con problemi pesati, vincolati e sparsi. [@huber1981] studia stime meno sensibili ai valori anomali dei minimi quadrati, come i minimi valori assoluti dell'@ex:lsq-other-measures.
+[@strang2023, Capitolo 4] tratta i minimi quadrati come una proiezione, con la retta di regressione e molte figure. [@trefethenbau1997, Lezioni 11 e 18] risolve problemi ai minimi quadrati con QR e con la decomposizione ai valori singolari e ne analizza il condizionamento con l'angolo $\theta$ della @sec:conditioning. [@bjorck1996] è il testo di riferimento sui metodi numerici per i minimi quadrati, con problemi pesati, vincolati e sparsi. [@huber1981] studia stime meno sensibili ai valori anomali dei minimi quadrati, come i minimi valori assoluti dell'@ex:lsq-other-measures.

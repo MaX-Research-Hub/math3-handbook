@@ -24,4 +24,4 @@ In Mathlib [@mathlib2026] una monade è `CategoryTheory.Monad`, con i campi `η`
 
 ## Altri libri
 
-[@maclane1998, Chapter VI] tratta le monadi, le algebre, il funtore di confronto e il teorema di Beck, e dimostra che gli spazi compatti di Hausdorff sono monadici sugli insiemi. [@riehl2016, Chapter 5] dà molti esempi e una dimostrazione del teorema di monadicità con gli stessi passi del @thm:mnd-beck.
+[@maclane1998, Capitolo VI] tratta le monadi, le algebre, il funtore di confronto e il teorema di Beck, e dimostra che gli spazi compatti di Hausdorff sono monadici sugli insiemi. [@riehl2016, Capitolo 5] dà molti esempi e una dimostrazione del teorema di monadicità con gli stessi passi del @thm:mnd-beck.

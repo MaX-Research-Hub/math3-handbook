@@ -26,4 +26,4 @@ In Mathlib [@mathlib2026] un'aggiunzione `F ⊣ G` è la struttura `CategoryTheo
 
 ## Altri libri
 
-[@maclane1998, Chapter IV] definisce le aggiunzioni tramite insiemi Hom, tramite unità e counità e tramite frecce universali, e dimostra il @thm:adj-adjoint-equivalence e il @thm:adj-preserves-limits. [@riehl2016, Chapter 4] contiene molti esempi e dimostra l'unicità degli aggiunti mediante il lemma di Yoneda, come nel @thm:adj-unique. [@leinster2014, Chapter 2] è un'introduzione elementare, con i funtori liberi e le connessioni di Galois di questo capitolo.
+[@maclane1998, Capitolo IV] definisce le aggiunzioni tramite insiemi Hom, tramite unità e counità e tramite frecce universali, e dimostra il @thm:adj-adjoint-equivalence e il @thm:adj-preserves-limits. [@riehl2016, Capitolo 4] contiene molti esempi e dimostra l'unicità degli aggiunti mediante il lemma di Yoneda, come nel @thm:adj-unique. [@leinster2014, Capitolo 2] è un'introduzione elementare, con i funtori liberi e le connessioni di Galois di questo capitolo.

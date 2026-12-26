@@ -13,7 +13,7 @@ Gli scribi di Babilonia lavoravano con quadrati e radici quadrate quasi 4000 ann
 Il libro cinese *Nove capitoli sull'arte matematica* fu scritto tra circa il 200 a.C. e il 50 d.C. Il suo quarto capitolo, «Ampiezze brevi», contiene problemi che trovano il lato di un campo quadrato dall'area, e lo spigolo di un cubo dal volume. I problemi dal 12 al 18 estraggono radici quadrate, e gli ultimi problemi estraggono radici cubiche [@oconnor2003nc]. Il metodo trova una cifra dopo l'altra, in modo simile al procedimento della @sec:sqr-between.
 
 ::: note {for=history}
-Una vecchia storia greca racconta che gli abitanti dell'isola di Delo chiesero a un oracolo come fermare una pestilenza. La risposta fu di raddoppiare l'altare cubico di Apollo. Gli operai raddoppiarono ogni spigolo e così fecero l'altare 8 volte più grande, non due volte tanto [@heath1921v1, Chapter VII]. Per raddoppiare un cubo serve uno spigolo $\sqrt[3]{2}$, come nell'@ex:sqr-double-cube.
+Una vecchia storia greca racconta che gli abitanti dell'isola di Delo chiesero a un oracolo come fermare una pestilenza. La risposta fu di raddoppiare l'altare cubico di Apollo. Gli operai raddoppiarono ogni spigolo e così fecero l'altare 8 volte più grande, non due volte tanto [@heath1921v1, Capitolo VII]. Per raddoppiare un cubo serve uno spigolo $\sqrt[3]{2}$, come nell'@ex:sqr-double-cube.
 :::
 
 I geometri greci volevano costruire lo spigolo $\sqrt[3]{2}$ con riga e compasso, e non ci riuscirono. Menaecmo, che visse nel IV secolo a.C., trovò un modo con nuove curve: la parabola e l'iperbole. Scoprì queste curve mentre lavorava al problema della duplicazione del cubo [@oconnor1999m].

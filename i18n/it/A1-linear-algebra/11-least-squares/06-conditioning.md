@@ -30,11 +30,11 @@ La seconda disuguaglianza mostra che $\hat{\mathbf{x}} \neq \mathbf{0}$. Dividia
 
 La stima ha due parti. Il fattore $\kappa(A)$ appartiene alla matrice: è grande quando le colonne sono quasi dipendenti, così che un $\mathbf{x}$ lungo dà un $A\mathbf{x}$ corto. Il rapporto $\lVert \delta\mathbf{b} \rVert / \lVert \mathbf{p} \rVert$ appartiene ai dati. Se $\mathbf{b}$ forma un angolo $\theta$ con $C(A)$, allora $\lVert \mathbf{p} \rVert = \lVert \mathbf{b} \rVert \cos\theta$, quindi un'approssimazione cattiva, con un residuo grande, peggiora la stima. Nell'esempio qui sopra vale l'uguaglianza: $\hat{\mathbf{x}} = (1, 0)$ per $\mathbf{b} = (1, 0, 0)$, e $\delta\mathbf{b} = (0, \delta, 0)$ dà $\lVert \delta\hat{\mathbf{x}} \rVert = \delta/\varepsilon = \kappa(A)\,\lVert \delta\mathbf{b} \rVert / \lVert \mathbf{p} \rVert$.
 
-Anche gli errori in $A$ contano. La stima per una variazione di $A$ ha un termine $\kappa(A)$ e un termine di ordine $\kappa(A)^2\tan\theta$ [@trefethenbau1997, Lecture 18]. Quando il residuo è piccolo, $\tan\theta$ è piccolo e prevale il primo termine.
+Anche gli errori in $A$ contano. La stima per una variazione di $A$ ha un termine $\kappa(A)$ e un termine di ordine $\kappa(A)^2\tan\theta$ [@trefethenbau1997, Lezione 18]. Quando il residuo è piccolo, $\tan\theta$ è piccolo e prevale il primo termine.
 
 ## Perché le equazioni normali perdono cifre
 
-Un computer lavora con circa 16 cifre decimali. Un buon metodo, come la QR di Householder, calcola la soluzione esatta di un problema i cui dati differiscono dai tuoi nelle ultime cifre [@higham2002, Chapter 20]. Per l'@eq:lsq-sensitivity, una variazione relativa di circa $10^{-16}$ nei dati può spostare la soluzione di $\kappa(A) \cdot 10^{-16}$, quando il residuo è piccolo. Quindi la QR perde circa $\log_{10}\kappa(A)$ cifre.
+Un computer lavora con circa 16 cifre decimali. Un buon metodo, come la QR di Householder, calcola la soluzione esatta di un problema i cui dati differiscono dai tuoi nelle ultime cifre [@higham2002, Capitolo 20]. Per l'@eq:lsq-sensitivity, una variazione relativa di circa $10^{-16}$ nei dati può spostare la soluzione di $\kappa(A) \cdot 10^{-16}$, quando il residuo è piccolo. Quindi la QR perde circa $\log_{10}\kappa(A)$ cifre.
 
 Le equazioni normali risolvono un sistema con matrice $A^{\mathsf T}A$, e l'arrotondamento nel formare e risolvere tale sistema agisce come una variazione di $A^{\mathsf T}A$. Il suo numero di condizionamento è il quadrato:
 $$ \kappa(A^{\mathsf T}A) = \kappa(A)^2 . $$

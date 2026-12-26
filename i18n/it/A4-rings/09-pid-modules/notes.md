@@ -20,4 +20,4 @@ Il Capitolo 10 applica il teorema di struttura a $R = F[x]$ e al modulo $V_A$, p
 
 ## Altri libri
 
-[@dummitfoote2004, Chapter 12] dimostra gli stessi teoremi. La Sezione 12.1 dà il teorema di struttura con la forma dei fattori invarianti e dei divisori elementari, tramite basi adattate. La Sezione 12.2 tratta la forma canonica razionale e la Sezione 12.3 la forma di Jordan, che sono l'oggetto del Capitolo 10.
+[@dummitfoote2004, Capitolo 12] dimostra gli stessi teoremi. La Sezione 12.1 dà il teorema di struttura con la forma dei fattori invarianti e dei divisori elementari, tramite basi adattate. La Sezione 12.2 tratta la forma canonica razionale e la Sezione 12.3 la forma di Jordan, che sono l'oggetto del Capitolo 10.

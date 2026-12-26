@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Storia
 
-L'articolo di Serre del 1956 definisce i moduli piatti, per confrontare gli anelli locali di una varietà algebrica su $\mathbb{C}$ con anelli di serie di potenze convergenti [@serre1956]. Verificò la piattezza sugli ideali. In un'appendice dimostrò che un anello locale noetheriano e il suo completamento formano quello che chiamò una coppia piatta, cioè la nostra applicazione fedelmente piatta. Gli *Éléments de géométrie algébrique* di Grothendieck trattano la piattezza per i moduli e per le applicazioni tra schemi. Il criterio locale dell'@exr:flt-local-criterion si trova nel capitolo preliminare della terza parte [@grothendieck1961, Chapter 0, Section 10.2]. La quarta parte contiene il going down per le applicazioni piatte e la formula della dimensione [@grothendieck1965, Section 2.3 e Section 6.1]. L'articolo di Lazard del 1969 dimostra che i moduli piatti sono i limiti diretti di moduli liberi finitamente generati [@lazard1969].
+L'articolo di Serre del 1956 definisce i moduli piatti, per confrontare gli anelli locali di una varietà algebrica su $\mathbb{C}$ con anelli di serie di potenze convergenti [@serre1956]. Verificò la piattezza sugli ideali. In un'appendice dimostrò che un anello locale noetheriano e il suo completamento formano quello che chiamò una coppia piatta, cioè la nostra applicazione fedelmente piatta. Gli *Éléments de géométrie algébrique* di Grothendieck trattano la piattezza per i moduli e per le applicazioni tra schemi. Il criterio locale dell'@exr:flt-local-criterion si trova nel capitolo preliminare della terza parte [@grothendieck1961, Capitolo 0, Sezione 10.2]. La quarta parte contiene il going down per le applicazioni piatte e la formula della dimensione [@grothendieck1965, Sezione 2.3 e Sezione 6.1]. L'articolo di Lazard del 1969 dimostra che i moduli piatti sono i limiti diretti di moduli liberi finitamente generati [@lazard1969].
 
 ## Dove porta questo capitolo
 
@@ -20,4 +20,4 @@ Un modulo fedelmente piatto è `Module.FaithfullyFlat`, con i criteri `Module.Fa
 
 ## Altri libri
 
-Il secondo capitolo di [@matsumura1980] tratta la piattezza. [@matsumura1986] contiene un capitolo «Flatness revisited». Il criterio locale si trova anche nel capitolo «Flat Families» di [@eisenbud1995]. Per la geometria, [@mumford1999, Section III.10] tratta le applicazioni piatte e lisce, e [@hartshorne1977, Section III.9] le applicazioni piatte, con il @thm:flt-hilbert-polynomial.
+Il secondo capitolo di [@matsumura1980] tratta la piattezza. [@matsumura1986] contiene un capitolo «Flatness revisited». Il criterio locale si trova anche nel capitolo «Flat Families» di [@eisenbud1995]. Per la geometria, [@mumford1999, Sezione III.10] tratta le applicazioni piatte e lisce, e [@hartshorne1977, Sezione III.9] le applicazioni piatte, con il @thm:flt-hilbert-polynomial.

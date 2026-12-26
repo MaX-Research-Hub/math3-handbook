@@ -137,10 +137,10 @@ Per $A = \begin{bmatrix} 4 & 1 \\ 2 & 3 \end{bmatrix}$ prendiamo $\sigma = 1.5$.
 I vettori tendono a $(0.5, -1)$, un multiplo dell'autovettore $(1, -2)$.
 :::
 
-Uno spostamento più vicino a $\lambda$ dà un rapporto più piccolo e un metodo più veloce. Il miglior spostamento a ogni passo è la stima corrente $R(\mathbf{x}_k)$ stessa. Questa scelta è l'[iterazione con quoziente di Rayleigh]{.idx} e, per matrici simmetriche, a ogni passo triplica circa il numero di cifre esatte [@trefethenbau1997, Lecture 27].
+Uno spostamento più vicino a $\lambda$ dà un rapporto più piccolo e un metodo più veloce. Il miglior spostamento a ogni passo è la stima corrente $R(\mathbf{x}_k)$ stessa. Questa scelta è l'[iterazione con quoziente di Rayleigh]{.idx} e, per matrici simmetriche, a ogni passo triplica circa il numero di cifre esatte [@trefethenbau1997, Lezione 27].
 
 ::: remark rem:eig-power-practice (Dove si usa il metodo delle potenze)
-Il Capitolo 9 usa il metodo delle potenze per ordinare le pagine web: lì la matrice ha milioni di righe ma pochi elementi non nulli, quindi ogni prodotto $A\mathbf{x}$ costa poco. Per matrici dense di dimensione moderata, i programmi usano l'algoritmo QR, che applica una forma del metodo delle potenze a tutti gli autovettori insieme [@trefethenbau1997, Lecture 28].
+Il Capitolo 9 usa il metodo delle potenze per ordinare le pagine web: lì la matrice ha milioni di righe ma pochi elementi non nulli, quindi ogni prodotto $A\mathbf{x}$ costa poco. Per matrici dense di dimensione moderata, i programmi usano l'algoritmo QR, che applica una forma del metodo delle potenze a tutti gli autovettori insieme [@trefethenbau1997, Lezione 28].
 :::
 
 ::: pitfall pit:eig-power-start

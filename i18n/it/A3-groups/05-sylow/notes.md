@@ -20,4 +20,4 @@ Il Capitolo 6 dimostra che $A_5$ è semplice, il caso che la @prop:syl-not-simpl
 
 ## Altri libri
 
-[@dummitfoote2004, Chapter 4] dimostra i teoremi di Sylow tramite le azioni e li applica a gruppi di ordine piccolo. [@rotman1995, Chapter 4] tratta i teoremi di Sylow e le loro prime applicazioni.
+[@dummitfoote2004, Capitolo 4] dimostra i teoremi di Sylow tramite le azioni e li applica a gruppi di ordine piccolo. [@rotman1995, Capitolo 4] tratta i teoremi di Sylow e le loro prime applicazioni.

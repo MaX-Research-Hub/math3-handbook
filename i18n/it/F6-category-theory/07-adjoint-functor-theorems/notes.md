@@ -24,4 +24,4 @@ In Mathlib [@mathlib2026] la condizione dell'insieme delle soluzioni della @def:
 
 ## Altri libri
 
-[@maclane1998, Chapter V] dimostra il teorema generale e il teorema speciale del funtore aggiunto, con gli stessi passi del @thm:aft-general e del @thm:aft-special, e tratta il teorema di rappresentabilità. [@riehl2016, Chapter 4] enuncia i teoremi con molti esempi. [@leinster2014, Chapter 6] tratta l'interazione tra funtori aggiunti, funtori rappresentabili e limiti, ed enuncia il teorema generale.
+[@maclane1998, Capitolo V] dimostra il teorema generale e il teorema speciale del funtore aggiunto, con gli stessi passi del @thm:aft-general e del @thm:aft-special, e tratta il teorema di rappresentabilità. [@riehl2016, Capitolo 4] enuncia i teoremi con molti esempi. [@leinster2014, Capitolo 6] tratta l'interazione tra funtori aggiunti, funtori rappresentabili e limiti, ed enuncia il teorema generale.

@@ -135,7 +135,7 @@ perché $\det P^{-1} \det P = \det I = 1$. Gli autovalori sono le radici (@thm:e
 Il viceversa non vale, come nel @pit:similar-invariants. L'identità $I$ e lo scorrimento $S$ hanno entrambi il polinomio $(\lambda - 1)^2$, ma $P^{-1}IP = I$ per ogni $P$, quindi nessun cambio di base trasforma $I$ in $S$.
 
 ::: remark rem:eig-no-formula (Come i programmi trovano gli autovalori)
-Per $n \le 4$ esistono formule per le radici di un polinomio, e per $n \ge 5$ in generale non esistono. Il guaio comincia prima. Una piccola variazione di un coefficiente di un polinomio può spostare le sue radici di molto, quindi un programma che calcola $p_A$ e poi le sue radici perde precisione. I programmi trovano gli autovalori con iterazioni che lavorano direttamente sulla matrice, come il metodo delle potenze della @sec:power-method e l'algoritmo QR che il Capitolo 10 prepara [@trefethenbau1997, Lecture 25]. Il polinomio caratteristico è uno strumento per le dimostrazioni e per le matrici piccole, lavorate a mano.
+Per $n \le 4$ esistono formule per le radici di un polinomio, e per $n \ge 5$ in generale non esistono. Il guaio comincia prima. Una piccola variazione di un coefficiente di un polinomio può spostare le sue radici di molto, quindi un programma che calcola $p_A$ e poi le sue radici perde precisione. I programmi trovano gli autovalori con iterazioni che lavorano direttamente sulla matrice, come il metodo delle potenze della @sec:power-method e l'algoritmo QR che il Capitolo 10 prepara [@trefethenbau1997, Lezione 25]. Il polinomio caratteristico è uno strumento per le dimostrazioni e per le matrici piccole, lavorate a mano.
 :::
 
 ::: pitfall pit:eig-lambda-diagonal

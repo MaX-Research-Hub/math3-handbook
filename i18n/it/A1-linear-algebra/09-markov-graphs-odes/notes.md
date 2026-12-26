@@ -26,4 +26,4 @@ Le catene di Markov sono una parte importante della teoria delle probabilità. S
 
 ## Altri libri
 
-[@strang2023, Chapter 6] tratta le equazioni differenziali e l'esponenziale di una matrice allo stesso livello di questo capitolo, insieme agli autovalori da cui derivano, con molti esempi. [@hirsch2013, Chapters 2 to 6] sviluppa i sistemi lineari di equazioni differenziali con i loro ritratti di fase, e l'esponenziale di una matrice, con molte figure. Per le catene di Markov, qualsiasi introduzione alle probabilità contiene un capitolo su di esse. Per PageRank, l'articolo [@brin1998] è breve e leggibile.
+[@strang2023, Capitolo 6] tratta le equazioni differenziali e l'esponenziale di una matrice allo stesso livello di questo capitolo, insieme agli autovalori da cui derivano, con molti esempi. [@hirsch2013, Capitoli 2-6] sviluppa i sistemi lineari di equazioni differenziali con i loro ritratti di fase, e l'esponenziale di una matrice, con molte figure. Per le catene di Markov, qualsiasi introduzione alle probabilità contiene un capitolo su di esse. Per PageRank, l'articolo [@brin1998] è breve e leggibile.

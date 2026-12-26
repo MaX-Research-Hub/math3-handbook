@@ -1,0 +1,4 @@
+'$\Delta > 0$: three real roots': '$\Delta > 0$: tre radici reali'
+'$\Delta < 0$: one real root': '$\Delta < 0$: una radice reale'
+alt:
+  a5-cgal-discriminant: 'Il piano p q con p da meno 8 a 2 e q da meno 8 a 8. Una curva con una cuspide nell''origine si apre verso sinistra: q è uguale a più o meno 2 per meno p terzi elevato a 3 mezzi. La regione interna è ombreggiata e porta la scritta «discriminante positivo, tre radici reali»; fuori si legge «discriminante negativo, una radice reale». Sono segnati quattro punti: x cubo meno 3 x più 1 in (meno 3, 1) e x cubo meno 7 x più 7 in (meno 7, 7), entrambi all''interno; x cubo meno 2 in (0, meno 2) e x cubo più x più 1 in (1, 1), all''esterno.'

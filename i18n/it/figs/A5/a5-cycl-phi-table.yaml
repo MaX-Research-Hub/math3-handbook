@@ -1,0 +1,2 @@
+alt:
+  a5-cycl-phi-table: 'Una griglia di caselle piccole con 30 righe, la riga n relativa al n-esimo polinomio ciclotomico, con i suoi coefficienti dal termine noto a sinistra. Le caselle scure valgono 1, quelle chiare valgono meno 1, quelle vuote valgono 0. La riga 29 è la più lunga, con 29 caselle scure. Sotto la griglia una riga separata mostra i primi 13 coefficienti di Phi 105: 1, 1, 1, 0, 0, meno 1, meno 1, meno 2, meno 1, meno 1, 0, 0, 1, con la casella del meno 2, il coefficiente di x alla settima, in rosso.'

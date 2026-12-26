@@ -1,0 +1,3 @@
+'new number': 'nuovo numero'
+alt:
+  a5-aclo-diagonal: 'Una tabella di otto righe. Ogni riga riporta il nome di un numero algebrico compreso tra 0 e 1, da (radice di 3 meno 1)/2 fino alla radice dell''equazione 3x al cubo più 3x al quadrato più 3x uguale 1, e ne scrive le prime otto cifre decimali: 0,36602540, 0,41421356, 0,50000000, 0,61803398, 0,70710678, 0,73205080, 0,78077640 e 0,25307658. Le cifre sulla diagonale, 3, 1, 0, 0, 0, 0, 4, 8, sono racchiuse in un riquadro. Sotto una riga di separazione, il nuovo numero 0,42111151 differisce dalla riga k nella cifra k.'

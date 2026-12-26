@@ -1,0 +1,4 @@
+'(a) splitting field of a separable $f \in K[x]$': '(a) campo di spezzamento di $f \in K[x]$ separabile'
+'(b) $L/K$ normal and separable': '(b) $L/K$ normale e separabile'
+alt:
+  a5-ftgt-galois-diamond: 'Quattro caselle ai vertici di un rombo. In alto: (a) L è il campo di spezzamento di un polinomio separabile su K. A destra: (c) il gruppo degli automorfismi ha ordine [L:K]. In basso: (d) il campo fisso di Aut(L/K) è K. A sinistra: (b) L/K è normale e separabile. Le frecce vanno da (a) a (c), da (c) a (d), da (d) a (b) e da (b) di nuovo a (a), quindi tutte e quattro le condizioni sono equivalenti.'

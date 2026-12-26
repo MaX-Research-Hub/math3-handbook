@@ -1,0 +1,4 @@
+'$\text{dependent}$': '$\text{dipendenti}$'
+'$\text{independent}$': '$\text{indipendenti}$'
+alt:
+  a5-aclo-exchange: 'Tre riquadri arrotondati. Il riquadro centrale contiene l''insieme x, y. Una freccia verso destra, con la scritta «sostituisci x con t», porta a un riquadro con t, y, dove t è x al quadrato più y al quadrato, con l''annotazione che x è radice di X al quadrato meno (t meno y al quadrato). Una freccia verso sinistra, con la scritta «sostituisci y con x più 1», porta a un riquadro barrato con x, x più 1, e l''annotazione che x più 1 è algebrico su Q di x.'

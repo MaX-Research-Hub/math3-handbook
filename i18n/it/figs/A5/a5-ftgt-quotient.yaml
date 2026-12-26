@@ -1,0 +1,4 @@
+'restrict to $\mathbb{Q}(\omega)$': 'restrizione a $\mathbb{Q}(\omega)$'
+'kernel $A_3 = \mathrm{Gal}(L/\mathbb{Q}(\omega))$, so $\mathrm{Gal}(\mathbb{Q}(\omega)/\mathbb{Q}) \cong S_3/A_3$': 'kernel $A_3 = \mathrm{Gal}(L/\mathbb{Q}(\omega))$, quindi $\mathrm{Gal}(\mathbb{Q}(\omega)/\mathbb{Q}) \cong S_3/A_3$'
+alt:
+  a5-ftgt-quotient: 'A sinistra, una colonna di sei elementi di S_3: 1, rho, rho al quadrato a colori d''accento, la classe laterale A_3, e kappa, rho kappa, rho al quadrato kappa, l''altra classe laterale. Delle frecce con la scritta «restrizione a Q di omega» mandano i primi tre all''identità di Gal(Q(omega)/Q) e gli altri tre al coniugio omega ↦ omega al quadrato. In basso: il kernel A_3 è uguale a Gal(L/Q(omega)), e Gal(Q(omega)/Q) è S_3 su A_3.'

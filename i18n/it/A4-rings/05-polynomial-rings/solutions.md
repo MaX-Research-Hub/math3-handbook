@@ -150,6 +150,6 @@ con $a_k = 0$ per $k < 0$. Moltiplica per $a_n^r$. Per induzione ogni termine $a
 
 ::: solution exr:pring-content-compute-go
 1. Costruisci le coppie con `New` e coefficienti casuali, moltiplica con `Mul` e confronta `Content` del prodotto con il prodotto dei due contenuti. Il test `TestGaussLemma` del pacchetto fa questo, e la verifica regge in ogni caso.
-2. In un esperimento con 200000 polinomi per ogni $N$, le frazioni di polinomi primitivi erano circa $0{,}958$ per $N = 10$, $0{,}963$ per $N = 100$ e $0{,}964$ per $N = 1000$. Per $N$ piccolo i coefficienti sono più spesso piccoli e condividono un fattore, e la frazione tende al limite al crescere di $N$.
+2. In un esperimento con 200000 polinomi per ogni $N$, le frazioni di polinomi primitivi erano circa $0.958$ per $N = 10$, $0.963$ per $N = 100$ e $0.964$ per $N = 1000$. Per $N$ piccolo i coefficienti sono più spesso piccoli e condividono un fattore, e la frazione tende al limite al crescere di $N$.
 3. Le radici sono $\tfrac{k + 1}{k}$ per $k = 1, \dots, 8$, cioè $\tfrac98, \tfrac87, \dots, \tfrac32, 2$. Qui $a_0 = 9!$ ha $160$ divisori positivi e $a_8 = 8!$ ne ha $96$, quindi la ricerca verifica al più $2 \cdot 160 \cdot 96 = 30720$ frazioni, e meno di queste dopo il criterio del massimo comune divisore.
 :::

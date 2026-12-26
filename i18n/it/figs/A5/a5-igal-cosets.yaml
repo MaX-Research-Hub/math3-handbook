@@ -1,0 +1,2 @@
+alt:
+  a5-igal-cosets: 'Cinque file di barre. La fila superiore è una sola barra, tutto Z 2. Ogni fila inferiore divide in due ogni barra della fila sopra, così le file hanno 1, 2, 4, 8 e 16 barre, con la scritta secondo i resti modulo 1, 2, 4, 8 e 16, con Z modulo 2 alla k scritto a sinistra di ogni fila. In ogni fila una barra è colorata: 0, poi 1, 3, 3 e 11, ciascuna dentro quella sovrastante, che si restringe verso l''intero 2-adico un terzo.'

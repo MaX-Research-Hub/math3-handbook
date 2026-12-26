@@ -1,0 +1,2 @@
+alt:
+  a5-ffld-cyclic: 'Quindici punti su una circonferenza, numerati da 0 a 14 in senso orario a partire dal punto più alto: sono le potenze alpha a k di un generatore del gruppo moltiplicativo di F 16. All''esterno di ogni punto sono riportati i suoi quattro coefficienti, per esempio 1000 per 1, 0100 per alpha, 1100 per alpha alla quarta, che è 1 più alpha. Un triangolo ombreggiato unisce i punti 0, 5 e 10, il sottogruppo di ordine 3, che è il gruppo moltiplicativo di F 4.'

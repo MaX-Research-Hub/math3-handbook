@@ -59,7 +59,7 @@ Che 2 implica 3 è l'@exr:modh-splitting-lemma, che costruisce $h^{-1}(m) = (r(m
 Quindi una successione esatta breve si spezza esattamente quando il modulo centrale è la somma diretta dei due estremi, in un modo compatibile con le applicazioni. Allora $f(N)$ è un addendo diretto di $M$, con complemento $s(P)$.
 
 ::: example ex:modh-split (Successioni che si spezzano e successioni che non si spezzano)
-1. Su un campo ogni successione esatta breve si spezza (A2, @prop:quo-split): una base di $P$ si solleva a $M$, e il sollevamento definisce $s$.
+1. Su un campo ogni successione esatta breve si spezza (@prop:quo-split): una base di $P$ si solleva a $M$, e il sollevamento definisce $s$.
 2. La successione $0 \to \mathbb{Z} \xrightarrow{n} \mathbb{Z} \to \mathbb{Z}/n \to 0$ non si spezza per $n \geq 2$. Un'applicazione $s: \mathbb{Z}/n \to \mathbb{Z}$ è nulla, poiché $\mathbb{Z}$ non ha elementi non nulli annullati da $n$. Quindi $gs = 0 \neq \mathrm{id}$.
 3. La successione $0 \to \mathbb{Z}/2 \to \mathbb{Z}/4 \to \mathbb{Z}/2 \to 0$ dell'@ex:modh-exact non si spezza. Un'applicazione $s$ con $gs = \mathrm{id}$ manderebbe $1$ in un elemento $y$ di ordine $2$ con $g(y) = 1$. Ma $2$ è l'unico elemento di ordine $2$ in $\mathbb{Z}/4$, e $g(2) = 0$. La successione vicina $0 \to \mathbb{Z}/2 \to \mathbb{Z}/2 \oplus \mathbb{Z}/2 \to \mathbb{Z}/2 \to 0$ si spezza. La @fig:modh-split le disegna affiancate.
 :::

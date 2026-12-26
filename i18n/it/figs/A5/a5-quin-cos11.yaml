@@ -1,0 +1,4 @@
+'(a)~roots $c_k = 2\cos(2\pi k/11)$': '(a)~radici $c_k = 2\cos(2\pi k/11)$'
+'(b)~$\zeta \mapsto \zeta^2$ on the pairs': '(b)~$\zeta \mapsto \zeta^2$ sulle coppie'
+alt:
+  a5-quin-cos11: 'Due pannelli. A sinistra: il grafico del polinomio di grado cinque, che interseca l''asse x cinque volte, in circa −1,92, −1,31, −0,28, 0,83 e 1,68, con la scritta c 5, c 4, c 3, c 2 e c 1. A destra: undici punti sulla circonferenza unitaria, le undicesime radici dell''unità, con 1 sull''asse reale positivo. Linee verticali tratteggiate collegano zeta alla k e zeta alla −k per k da 1 a 5, con la scritta k. Sotto la circonferenza: 1, 2, 4, 3, 5, 1.'

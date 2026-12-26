@@ -1,0 +1,4 @@
+'(a)~$y = x^5 - 4x + 2$, scaled by $1/4$': '(a)~$y = x^5 - 4x + 2$, in scala $1/4$'
+'(b)~conjugation swaps $\alpha_4, \alpha_5$': '(b)~il coniugio scambia $\alpha_4, \alpha_5$'
+alt:
+  a5-quin-x5-roots: 'Due pannelli. A sinistra: il grafico di x alla quinta meno 4x più 2. Cresce dal basso, attraversa l''asse x vicino a meno 1,52, raggiunge un massimo di circa 5 in meno 0,95, scende attraverso l''asse vicino a 0,51 fino a un minimo di circa meno 1 in 0,95, e risale attraverso l''asse vicino a 1,24. Il grafico è disegnato a un quarto della sua altezza. Due punti vuoti contrassegnano il massimo e il minimo. A destra: il piano complesso con alpha 1, alpha 2, alpha 3 sull''asse reale e alpha 4, alpha 5 sopra e sotto di esso vicino a meno 0,12 più o meno 1,44 i. Una doppia freccia alla loro sinistra unisce alpha 4 e alpha 5.'

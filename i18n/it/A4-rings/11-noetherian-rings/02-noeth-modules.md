@@ -75,7 +75,7 @@ Gli ideali di $R/I$ sono gli $R$-sottomoduli di $R/I$, quindi la proposizione è
 Un anello che è un modulo finitamente generato su un sottoanello noetheriano è noetheriano. Infatti, siano $R \subseteq S$ anelli, con $R$ noetheriano e $S$ finitamente generato come $R$-modulo. Ogni ideale di $S$ è un $R$-sottomodulo di $S$. Per la @prop:noeth-fg-module è finitamente generato come $R$-modulo, quindi è finitamente generato come ideale di $S$.
 
 ::: example ex:noeth-quadratic (Anelli di interi quadratici)
-L'anello $\mathbb{Z}[\sqrt{-5}] = \{ a + b\sqrt{-5} : a, b \in \mathbb{Z} \}$ è generato come $\mathbb{Z}$-modulo da $1$ e $\sqrt{-5}$. Quindi è noetheriano, e ogni ideale è generato da al più due elementi: un ideale è un sottogruppo di $\mathbb{Z}^2$, e un sottogruppo di questo tipo è libero di rango al più $2$ (A3, @thm:fab-subgroup-free). Lo stesso ragionamento funziona per ogni anello di interi quadratici del Capitolo 3. Per esempio, l'ideale $(2, 1 + \sqrt{-5})$ non è principale, ma ha due generatori.
+L'anello $\mathbb{Z}[\sqrt{-5}] = \{ a + b\sqrt{-5} : a, b \in \mathbb{Z} \}$ è generato come $\mathbb{Z}$-modulo da $1$ e $\sqrt{-5}$. Quindi è noetheriano, e ogni ideale è generato da al più due elementi: un ideale è un sottogruppo di $\mathbb{Z}^2$, e un sottogruppo di questo tipo è libero di rango al più $2$ (@thm:fab-subgroup-free). Lo stesso ragionamento funziona per ogni anello di interi quadratici del Capitolo 3. Per esempio, l'ideale $(2, 1 + \sqrt{-5})$ non è principale, ma ha due generatori.
 :::
 
 ::: check chk:noeth-modules

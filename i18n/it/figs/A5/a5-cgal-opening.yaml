@@ -1,0 +1,4 @@
+'199 primes': '199 primi'
+'cycle types of $S_5$': 'tipi di ciclo di $S_5$'
+alt:
+  a5-cgal-opening: 'Un grafico a barre con sette coppie di barre, una coppia per ciascun modo in cui x alla quinta meno 4 x più 2 si può scomporre modulo un primo: cinque fattori lineari, tre lineari e uno di secondo grado, uno lineare e due di secondo grado, due lineari e uno di terzo grado, uno di secondo e uno di terzo grado, uno lineare e uno di quarto grado, e irriducibile. Le barre piene danno le quote tra i 199 primi: 1, 10, 29, 31, 35, 52 e 41. Le barre accostate, contornate e tratteggiate, danno le quote dei tipi di ciclo in S 5: 1, 10, 15, 20, 20, 30 e 24 su 120. I due insiemi di barre sono vicini.'

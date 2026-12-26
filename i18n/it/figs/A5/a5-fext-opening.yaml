@@ -1,0 +1,4 @@
+'(a)~pairs $(a, b)$': '(a)~le coppie $(a, b)$'
+'(b)~the numbers $a + b\sqrt{2}$': '(b)~i numeri $a + b\sqrt{2}$'
+alt:
+  a5-fext-opening: 'A sinistra: una griglia di punti sette per sette, le coppie di interi a e b da meno 3 a 3, con tre punti colorati. A destra: la retta reale da circa meno 7 a 7 con 49 punti, i numeri a più b per radice di 2, nessuno due nello stesso punto; i tre punti colorati sono 1 più radice di 2, meno 1 più radice di 2 e 3 meno 2 volte radice di 2.'

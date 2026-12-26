@@ -1,0 +1,4 @@
+'(a)~multiplication by $\theta$': '(a)~moltiplicazione per $\theta$'
+'(b)~the companion matrix': '(b)~la matrice compagna'
+alt:
+  a5-fext-companion: 'A sinistra: tre punti in fila segnati 1, theta e theta al quadrato, con frecce curve da 1 a theta e da theta a theta al quadrato, e una freccia lunga da theta al quadrato che torna sotto la fila fino al punto 1, con la scritta 2. A destra: mu theta è uguale alla matrice tre per tre con righe 0 0 2, 1 0 0, 0 1 0.'

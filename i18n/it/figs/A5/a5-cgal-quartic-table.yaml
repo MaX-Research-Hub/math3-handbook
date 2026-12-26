@@ -1,0 +1,10 @@
+'$f\text{ irreducible};\ R,\ \Delta$': '$f\text{ irriducibile};\ R,\ \Delta$'
+'$\text{no rational root of }R$': '$R\text{: 0 radici razionali}$'
+'$\text{3 rational roots of }R$': '$R\text{: 3 radici razionali}$'
+'$\text{1 rational root of }R$': '$R\text{: 1 radice razionale}$'
+'$\Delta\text{ not a square}$': '$\Delta\text{ non quadrato}$'
+'$\Delta\text{ a square}$': '$\Delta\text{ quadrato}$'
+'$f\text{ factors over }\mathbb{Q}(\sqrt{\Delta})$': '$f\text{ si scompone su }\mathbb{Q}(\sqrt{\Delta})$'
+'$\text{otherwise}$': '$\text{altrimenti}$'
+alt:
+  a5-cgal-quartic-table: 'Un albero decisionale. In cima: f un polinomio di quarto grado irriducibile con risolvente cubica R e discriminante Delta. Tre rami in base al numero di radici razionali di R. Nessuna radice razionale: se Delta è un quadrato il gruppo è A_4, di ordine 12, per esempio x alla quarta più 8x più 12; altrimenti S_4, di ordine 24, per esempio x alla quarta meno x meno 1. Tre radici: V_4, di ordine 4, per esempio x alla quarta più 1. Una radice: se f si scompone su Q della radice quadrata di Delta il gruppo è C_4, di ordine 4, per esempio x alla quarta meno 4x al quadrato più 2; altrimenti D_4, di ordine 8, per esempio x alla quarta meno 2.'

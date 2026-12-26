@@ -40,7 +40,7 @@ Sia $\varphi: M \to N$ un omomorfismo di moduli. Il suo nucleo $\ker \varphi = \
 :::
 
 ::: proof
-Se $\varphi(m) = \varphi(m') = 0$, allora $\varphi(rm + m') = r\varphi(m) + \varphi(m') = 0$. Quindi il nucleo soddisfa il criterio di sottomodulo e contiene $0$. L'immagine lo soddisfa, poiché $r\varphi(m) + \varphi(m') = \varphi(rm + m')$. L'ultima affermazione vale per ogni omomorfismo di gruppi abeliani (A3, @prop:hom-injective-kernel).
+Se $\varphi(m) = \varphi(m') = 0$, allora $\varphi(rm + m') = r\varphi(m) + \varphi(m') = 0$. Quindi il nucleo soddisfa il criterio di sottomodulo e contiene $0$. L'immagine lo soddisfa, poiché $r\varphi(m) + \varphi(m') = \varphi(rm + m')$. L'ultima affermazione vale per ogni omomorfismo di gruppi abeliani (@prop:hom-injective-kernel).
 :::
 
 ::: lean prop:modh-kernel-image
@@ -69,7 +69,7 @@ Il sottomodulo $N$ di $\mathbb{Z}^2$ generato da $(2, 0)$ e $(1, 3)$, rappresent
 
 ## Moduli quoziente
 
-Sia $N$ un sottomodulo di $M$. Poiché $(M, +)$ è abeliano, $N$ è un sottogruppo normale, e il gruppo quoziente $M/N$ delle classi laterali $m + N$ è un gruppo abeliano (A3, @def:hom-quotient-group). Due classi laterali sono uguali, $m + N = m' + N$, esattamente quando $m - m' \in N$.
+Sia $N$ un sottomodulo di $M$. Poiché $(M, +)$ è abeliano, $N$ è un sottogruppo normale, e il gruppo quoziente $M/N$ delle classi laterali $m + N$ è un gruppo abeliano (@def:hom-quotient-group). Due classi laterali sono uguali, $m + N = m' + N$, esattamente quando $m - m' \in N$.
 
 ::: definition def:modh-quotient (Modulo quoziente)
 Sia $N$ un sottomodulo di un $R$-modulo $M$. Il **modulo quoziente** $M/N$ è il gruppo quoziente delle classi laterali $m + N$, con il prodotto $r(m + N) = rm + N$. L'applicazione $\pi: M \to M/N$, $\pi(m) = m + N$, è l'applicazione quoziente.
@@ -106,10 +106,10 @@ Sia $M$ un $R$-modulo.
 :::
 
 ::: proof
-1. Il primo teorema di isomorfismo per i gruppi (A3, @thm:hom-first-isomorphism) afferma che $\bar\varphi$ è un isomorfismo di gruppi ben definito su $\operatorname{im}\varphi$. È $R$-lineare: $\bar\varphi(r(m + \ker\varphi)) = \bar\varphi(rm + \ker\varphi) = \varphi(rm) = r\varphi(m)$.
+1. Il primo teorema di isomorfismo per i gruppi (@thm:hom-first-isomorphism) afferma che $\bar\varphi$ è un isomorfismo di gruppi ben definito su $\operatorname{im}\varphi$. È $R$-lineare: $\bar\varphi(r(m + \ker\varphi)) = \bar\varphi(rm + \ker\varphi) = \varphi(rm) = r\varphi(m)$.
 2. L'applicazione $\psi: A \to (A + B)/B$, $\psi(a) = a + B$, è un omomorfismo. È suriettiva, poiché $(a + b) + B = a + B$. Il suo nucleo è $A \cap B$. Applichiamo il punto 1 a $\psi$.
 3. L'applicazione $\psi: M/N \to M/L$, $\psi(m + N) = m + L$, è ben definita, poiché $N \subseteq L$. È un omomorfismo suriettivo, e il suo nucleo è l'insieme delle classi laterali $m + N$ con $m \in L$, cioè $L/N$. Applichiamo il punto 1 a $\psi$.
-4. Il teorema di corrispondenza per i gruppi (A3, @thm:hom-correspondence) dà la biiezione tra i sottogruppi, e conserva le inclusioni. Se $L$ è un sottomodulo, allora $\pi(L)$ è un sottomodulo, poiché è un'immagine. Se $L'$ è un sottomodulo di $M/N$, allora $\pi^{-1}(L')$ è un sottomodulo: $\pi(rm + m') = r\pi(m) + \pi(m') \in L'$ per $m, m' \in \pi^{-1}(L')$. Quindi la biiezione associa sottomoduli a sottomoduli.
+4. Il teorema di corrispondenza per i gruppi (@thm:hom-correspondence) dà la biiezione tra i sottogruppi, e conserva le inclusioni. Se $L$ è un sottomodulo, allora $\pi(L)$ è un sottomodulo, poiché è un'immagine. Se $L'$ è un sottomodulo di $M/N$, allora $\pi^{-1}(L')$ è un sottomodulo: $\pi(rm + m') = r\pi(m) + \pi(m') \in L'$ per $m, m' \in \pi^{-1}(L')$. Quindi la biiezione associa sottomoduli a sottomoduli.
 :::
 
 ::: lean thm:modh-isomorphism-theorems

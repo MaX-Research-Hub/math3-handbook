@@ -1,0 +1,4 @@
+'$R = \mathbb{Q}[\,x_f : f \text{ monic}\,]$': '$R = \mathbb{Q}[\,x_f : f \text{ monico}\,]$'
+'with $f = x^3 - x - 1$ in the last row': 'con $f = x^3 - x - 1$ nell''ultima riga'
+alt:
+  a5-aclo-artin: 'Due riquadri arrotondati uniti da una freccia con la scritta quoziente per un ideale massimale m contenente I. Il riquadro di sinistra mostra l''anello dei polinomi R su Q con una variabile x con indice f per ogni polinomio monico f, e tre generatori di I: per f uguale a x al quadrato meno 2, la variabile al quadrato meno 2; per x al quadrato più 1, la variabile al quadrato più 1; per x al cubo meno x meno 1, la variabile al cubo meno la variabile meno 1. Il riquadro di destra mostra il campo E1 con le classi delle stesse variabili come radici: il quadrato della prima è 2, il quadrato della seconda è meno 1, e la terza soddisfa la sua equazione di terzo grado.'

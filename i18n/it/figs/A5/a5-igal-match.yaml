@@ -1,0 +1,2 @@
+alt:
+  a5-igal-match: 'Una retta numerica da 0 a 80 con tre file di punti sopra di essa. La fila superiore ha un punto per ogni multiplo di 4, quella centrale per ogni k che è 1 più di un multiplo di 3, e quella inferiore per ogni k che è 1 più di un multiplo di 5. Due colonne evidenziate, in 16 e in 76, hanno un punto in tutte e tre le file.'

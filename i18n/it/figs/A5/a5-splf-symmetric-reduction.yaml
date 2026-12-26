@@ -1,0 +1,5 @@
+'$\text{lead } (3,0,0)$': '$\text{direttore } (3,0,0)$'
+'$\text{lead } (2,1,0)$': '$\text{direttore } (2,1,0)$'
+'$\text{lead } (1,1,1)$': '$\text{direttore } (1,1,1)$'
+alt:
+  a5-splf-symmetric-reduction: 'Quattro caselle in fila, collegate da frecce. Prima casella: x al cubo più y al cubo più z al cubo, esponente direttore 3, 0, 0. Freccia: sottrai e 1 al cubo. Seconda casella: meno 3 volte la somma di x al quadrato per y su sei termini, meno 6 xyz, esponente direttore 2, 1, 0. Freccia: sottrai meno 3 e 1 e 2. Terza casella: 3xyz, esponente direttore 1, 1, 1. Freccia: sottrai 3 e 3. Ultima casella: 0.'

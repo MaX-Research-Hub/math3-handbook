@@ -1,0 +1,2 @@
+alt:
+  a5-igal-tree: 'Un albero binario su quattro righe. La riga superiore contiene i resti 0 e 1 modulo 2, la riga successiva i resti modulo 4, poi modulo 8, e la riga inferiore i sedici resti modulo 16. Ciascun resto è unito ai suoi due sollevamenti sottostanti. Un percorso colorato segue 1, 3, 7, 15, l''intero 2-adico meno 1, e un percorso colorato tratteggiato segue 1, 3, 3, 11, l''intero 2-adico un terzo.'

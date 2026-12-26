@@ -147,6 +147,6 @@ quindi $F = G\varphi^t + H\varphi^s + pGH$. Modulo $p$, $\overline{F} = \overlin
 
 ::: solution exr:irrt-count-compute
 1. Le due funzioni coincidono in ogni caso. Per $p = 2$ i valori continuano con $N_2(13) = 630$, $N_2(14) = 1161$, $N_2(15) = 2182$ e $N_2(16) = 4080$. Per $p = 3$ i valori sono $3, 3, 8, 18, 48, 116, 312, 810, 2184$.
-2. Il rapporto $n N_p(n)/p^n$ tende a 1 e per $p = 2$, $n = 16$ vale $4080 \cdot 16/65536 \approx 0{,}996$. Si trova tra $1 - p^{\lfloor n/2 \rfloor + 1 - n}$ e $1$, come afferma il @cor:irrt-exists.
+2. Il rapporto $n N_p(n)/p^n$ tende a 1 e per $p = 2$, $n = 16$ vale $4080 \cdot 16/65536 \approx 0.996$. Si trova tra $1 - p^{\lfloor n/2 \rfloor + 1 - n}$ e $1$, come afferma il @cor:irrt-exists.
 3. La funzione controlla tutti i $p^n$ polinomi monici di grado $n$. Un polinomio riducibile di solito ha un fattore piccolo e si interrompe presto. Ciascuno dei circa $p^n/n$ polinomi irriducibili viene diviso per tutti i polinomi monici di grado al più $n/2$, che sono circa $2p^{n/2}$ per $p = 2$. Quindi il tempo cresce approssimativamente come $p^{3n/2}/n$. Da $n = 16$ a $n = 24$ per $p = 2$, il tempo cresce di un fattore di qualche migliaio e l'elenco dei $2^{24}$ polinomi richiede inoltre molta memoria.
 :::

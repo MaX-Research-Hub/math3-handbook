@@ -1,0 +1,4 @@
+'(a)~the square wave and $S_1$, $S_3$, $S_5$': '(a)~l''onda quadra e $S_1$, $S_3$, $S_5$'
+'(b)~the sawtooth and $S_5$': '(b)~il dente di sega e $S_5$'
+alt:
+  n8-fser-opening: 'Due riquadri sull''intervallo da -pi a pi. A sinistra: l''onda quadra, -1 nella metà sinistra e 1 nella metà destra, con le somme parziali S_1, S_3 e S_5 della sua serie di Fourier: onde lisce che si avvicinano ai gradini al crescere di N e passano per 0 nel punto di salto. A destra: il dente di sega y = theta con la somma parziale S_5, una curva ondulata che segue la retta e ricade a 0 a entrambe le estremità.'

@@ -1,0 +1,2 @@
+alt:
+  n8-fwrk-heat: 'Sull''intervallo da -pi a pi: l''onda quadra, -1 nella metà sinistra e 1 nella metà destra, a tratto sottile, e la temperatura agli istanti t = 0,01, 0,1 e 1. Per t = 0,01 la curva è un''onda quadra con angoli arrotondati, per t = 0,1 gli angoli sono più arrotondati, e per t = 1 è vicina a una sinusoide di altezza 0,47. Tutte le curve restano comprese tra -1 e 1.'

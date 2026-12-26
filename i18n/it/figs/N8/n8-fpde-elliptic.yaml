@@ -1,0 +1,2 @@
+alt:
+  n8-fpde-elliptic: 'Due riquadri. A sinistra, x da -4 a 4: la funzione rettangolo di altezza 1 su [-1, 1], a tratto sottile, e un colle liscio con valore 0,632 in 0 e 0,432 in -1 e 1, con code esponenziali. A destra, xi da -2,5 a 2,5: la trasformata oscillante del rettangolo, di altezza 2, a tratto sottile, e la trasformata di u, una gobba della stessa altezza in 0 che è vicina a 0 oltre 1/2.'

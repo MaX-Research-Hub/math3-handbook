@@ -1,0 +1,4 @@
+'(a)~$S_N w$ against $\theta$': '(a)~$S_N w$ in funzione di $\theta$'
+'(b)~$S_N w$ against $u = (N + 1) \theta / \pi$': '(b)~$S_N w$ in funzione di $u = (N + 1) \theta / \pi$'
+alt:
+  n8-fejr-gibbs: 'Due riquadri. A sinistra: sull''intervallo da 0 a 0,8 le somme parziali S_9, S_99 e S_999 dell''onda quadra salgono da 0, superano 1 e hanno massimi segnati con punti alle altezze 1,18233, 1,17901 e 1,17898, ciascuno più vicino a 0 del precedente. A destra: le stesse somme in funzione di u = (N + 1) theta / pi, dove i tre massimi si trovano tutti in u = 1 e le curve seguono da vicino una curva limite tratteggiata (2/pi) Si(pi u).'

@@ -1,0 +1,4 @@
+'(a)~$T_5$, $F_5$ and $D_5$': '(a)~$T_5$, $F_5$ e $D_5$'
+'(b)~$\hat T_5(n)$, $\hat F_5(n)$ and $\hat D_5(n)$': '(b)~$\hat T_5(n)$, $\hat F_5(n)$ e $\hat D_5(n)$'
+alt:
+  n8-fwrk-vallee-poussin: 'Due riquadri. A sinistra: sull''intervallo da -pi a pi, tre nuclei con il picco in 0: T_5 con picco 18, che scende sotto 0 vicino al picco e poi si appiattisce; il positivo F_5 con picco 6; e D_5 con picco 11, che oscilla. A destra: i loro coefficienti per n da -13 a 13: quelli di T_5 formano un tetto piatto di altezza 1 per |n| fino a 6, con lati dritti che scendono a 0 per |n| = 12; quelli di F_5 una tenda che scende a 0 per |n| = 6; quelli di D_5 un rettangolo di altezza 1 per |n| fino a 5.'

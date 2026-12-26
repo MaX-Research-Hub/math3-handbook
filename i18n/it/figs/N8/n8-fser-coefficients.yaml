@@ -1,0 +1,2 @@
+alt:
+  n8-fser-coefficients: 'Entrambi gli assi sono logaritmici: n da 1 a 100 in orizzontale e il modulo dell''n-esimo coefficiente di Fourier da 10^-5 a 1 in verticale. I coefficienti dell''onda quadra si dispongono lungo una retta di pendenza -1, quelli dell''onda triangolare lungo una retta più ripida di pendenza -2. I coefficienti della funzione liscia e^(cos theta) scendono al di sotto di entrambe le rette ed escono dal grafico dopo n = 6.'

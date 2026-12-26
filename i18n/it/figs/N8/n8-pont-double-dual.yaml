@@ -1,0 +1,2 @@
+alt:
+  n8-pont-double-dual: 'Una tabella di otto righe, k da 0 a 7, e otto colonne, j da 0 a 7. Ogni cella ha una freccia dal suo centro. Tutte le frecce della riga 0 e della colonna 0 puntano a destra. Nella riga 3, in evidenza, la freccia ruota di 135 gradi da cella a cella. Nella colonna 2, in evidenza, ruota di 90 gradi.'

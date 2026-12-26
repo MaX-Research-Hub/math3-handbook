@@ -1,0 +1,2 @@
+alt:
+  n8-fagr-product: 'Una tabella con otto righe e otto colonne. Le righe sono i caratteri con le coppie da (0,0) a (1,3), le colonne gli elementi da (0,0) a (1,3). Ogni cella contiene uno dei valori 1, i, -1 e -i, con un colore distinto per ciascun valore. La prima riga è 1 ovunque. Metà sinistra e metà destra di una riga coincidono quando il primo numero della coppia è 0 e sono opposte quando è 1.'

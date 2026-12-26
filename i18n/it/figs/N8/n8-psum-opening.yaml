@@ -1,0 +1,2 @@
+alt:
+  n8-psum-opening: 'Due riquadri di barre verticali con punti in cima. A sinistra: i termini 1/(1 + n²) per n da -10 a 10, 1 in n = 0, 1/2 in n = 1 e n = -1, e un calo lento su entrambi i lati. A destra: i termini π·e^(-2π|k|) per k da -3 a 3, una barra di altezza π in k = 0 e punti che non si distinguono dall''asse negli altri interi.'

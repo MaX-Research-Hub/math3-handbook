@@ -1,0 +1,4 @@
+'(a)~the hat $h$, $\delta = 0.5$': '(a)~la tenda $h$, $\delta = 0.5$'
+'(b)~the step $f$ and $f * h$': '(b)~il gradino $f$ e $f * h$'
+alt:
+  n8-fser-convolution: 'Due riquadri. A sinistra: la funzione a tenda h, un triangolo stretto di altezza circa 12,6 sull''intervallo da -0,5 a 0,5. A destra: sull''intervallo da -pi a pi, la funzione a gradini che vale 1 tra -pi/2 e pi/2 e 0 fuori, e la sua convoluzione con la tenda: lo stesso altopiano, con i due salti sostituiti da rampe lisce di larghezza 1 che passano per 1/2 in più e meno pi/2.'

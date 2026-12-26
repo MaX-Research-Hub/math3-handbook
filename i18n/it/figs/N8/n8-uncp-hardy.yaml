@@ -1,0 +1,2 @@
+alt:
+  n8-uncp-hardy: 'Tre riquadri, ciascuno con la curva continua exp(-pi x^2) e la curva tratteggiata exp(-pi x^2/b). Per b = 1/2 la curva tratteggiata sta sotto quella continua e la regione tra loro è in ombra. Per b = 1 le curve coincidono. Per b = 2 la curva tratteggiata sta sopra quella continua e non c''è ombra.'

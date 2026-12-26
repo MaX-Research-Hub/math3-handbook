@@ -1,0 +1,2 @@
+alt:
+  n8-ftr-smoothness: 'Due riquadri. A sinistra: il picco e^-|x| con uno spigolo in 0 e la gaussiana liscia e^(-pi x^2). A destra, su scala logaritmica da 10^-4 a 10, con xi da 0 a 3: la trasformata di e^-|x| decresce lentamente, fino a circa 0,0056 per xi = 3, mentre la trasformata della gaussiana decresce come una parabola ed esce dal riquadro per xi = 1,712.'

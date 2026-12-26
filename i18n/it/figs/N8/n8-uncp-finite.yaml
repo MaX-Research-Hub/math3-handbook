@@ -1,0 +1,2 @@
+alt:
+  n8-uncp-finite: 'Tre riquadri, ciascuno con due file di dodici punti per gli elementi da 0 a 11 di Z/12Z. File superiori: i punti pieni sono 0, 3, 6, 9; poi 0, 1; poi 0, 1, 2. File inferiori, per le trasformate: i punti pieni sono 0, 4, 8; poi tutti tranne 6; poi tutti tranne 4 e 8. I prodotti del numero di punti pieni sono 12, 22 e 30.'

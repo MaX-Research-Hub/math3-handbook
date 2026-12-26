@@ -1,0 +1,4 @@
+'(a)~$f$ on $[-\pi, \pi]$': '(a)~$f$ su $[-\pi, \pi]$'
+'(b)~$f$ on the circle': '(b)~$f$ sulla circonferenza'
+alt:
+  n8-fser-circle: 'Due riquadri. A sinistra: il grafico di una funzione f sull''intervallo da -pi a pi; i suoi valori ai due estremi sono uguali. A destra: la circonferenza unitaria, con la stessa funzione disegnata come una curva chiusa tracciata al suo esterno: il punto di angolo theta ha il valore f(theta). I due estremi -pi e pi dell''intervallo vanno entrambi al punto -1 della circonferenza, dove la curva si chiude.'

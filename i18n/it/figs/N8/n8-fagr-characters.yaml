@@ -1,0 +1,2 @@
+alt:
+  n8-fagr-characters: 'Quattro riquadri con 16 aste ciascuno, per j da 0 a 15, con le cime su una curva a coseno. Per k = 1 la curva ha un periodo, per k = 3 tre periodi, per k = 8 le aste si alternano tra 1 e -1, e per k = 13 la curva ha tredici periodi ma le aste sono le stesse di k = 3.'

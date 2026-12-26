@@ -1,0 +1,2 @@
+alt:
+  n8-psum-gauss-sum: 'Due riquadri nel piano complesso, ciascuno con un cammino di passi di lunghezza 1 che parte da 0. A sinistra, per p = 5: cinque passi, uno lungo l''asse reale, uno verso l''alto, due verso il basso attraverso l''asse reale e uno di nuovo verso l''alto, terminando sull''asse reale nella radice quadrata di 5. A destra, per p = 13: tredici passi che vanno sopra e sotto l''asse reale e terminano sull''asse nella radice quadrata di 13. Il primo passo è lungo l''asse reale e il resto di ciascun cammino non cambia con una rotazione di mezzo giro.'

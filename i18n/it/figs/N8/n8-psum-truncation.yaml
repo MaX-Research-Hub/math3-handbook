@@ -1,0 +1,2 @@
+alt:
+  n8-psum-truncation: 'Un grafico con scale logaritmiche, con N da 1 a 243 in orizzontale ed errori da 1 fino a 0,000001 in verticale. La retta più alta decresce lentamente, con pendenza -1/2, e i punti degli errori di sinc(x - 1/2) stanno sotto questa retta. La retta più bassa decresce tre volte più rapidamente, con pendenza -3/2, e i punti degli errori dell''altra funzione stanno sotto questa.'

@@ -1,0 +1,2 @@
+alt:
+  n8-ftr-schwartz: 'Tre riquadri su [-3, 3], ciascuno con una funzione a tratto continuo e la sua trasformata tratteggiata. (a) La gaussiana e^(-pi x^2), che coincide con la propria trasformata. (b) La funzione dispari x e^(-pi x^2) e la curva dispari -xi e^(-pi xi^2). (c) Un impulso di altezza 0,368 che si annulla fuori da (-1, 1), e la sua trasformata, di altezza 0,444 in 0, con un primo zero vicino a 0,80 e piccole oscillazioni che non finiscono mai.'

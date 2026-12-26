@@ -1,0 +1,4 @@
+'(a)~$n \log_{10} 2$ modulo $1$': '(a)~$n \log_{10} 2$ modulo $1$'
+'(b)~the share of the $2^n$ that begin with $1$': '(b)~la quota dei $2^n$ che iniziano con $1$'
+alt:
+  n8-fwrk-digits: 'Due riquadri. A sinistra: sessanta punti, una riga per ciascun n da 1 a 60, nelle parti frazionarie di n log10 2 nell''intervallo da 0 a 1, con linee verticali in log10 2, ..., log10 9 che dividono l''intervallo in parti che corrispondono alle cifre da 1 a 9, la più larga per 1. A destra: la quota degli n fino a N per cui 2^n comincia con 1, per N da 10 a 1000 su scala logaritmica, una curva che oscilla per N piccoli e si assesta appena sotto la linea tratteggiata a 0,30103.'

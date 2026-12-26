@@ -1,0 +1,2 @@
+alt:
+  n8-psum-theta: 'Due curve sull''intervallo da 0 a 4. Quella continua, theta(t), scende da valori grandi vicino a 0 ed è vicina a 1 da t = 2 in poi. Quella tratteggiata, theta(1/t), vale circa 1 vicino a 0 e cresce lentamente fino a 2 per t = 4. Si incontrano nel punto con t = 1 e altezza 1,0864, che è segnato.'

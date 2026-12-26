@@ -1,0 +1,4 @@
+'(a)~$w$, $g$, $S_{20} w$ and $S_{20} g$': '(a)~$w$, $g$, $S_{20} w$ e $S_{20} g$'
+'(b)~$S_N w - S_N g$ for $N = 20$ and $80$': '(b)~$S_N w - S_N g$ per $N = 20$ e $80$'
+alt:
+  n8-fejr-localization: 'Due riquadri. A sinistra: l''onda quadra w e la funzione g, che vale 1 tra pi/4 e 3pi/4, con le loro somme parziali S_20; vicino a pi/2 le due somme parziali coincidono quasi. A destra: la differenza S_N w - S_N g per N = 20 e 80; tra pi/4 e 3pi/4 è vicina a 0, lontano dai salti segue w - g, e con N più grande resta più vicina a 0.'

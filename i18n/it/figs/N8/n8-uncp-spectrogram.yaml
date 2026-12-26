@@ -1,0 +1,2 @@
+alt:
+  n8-uncp-spectrogram: 'Due riquadri. A sinistra: cos(2 pi t^2) per t da -2 a 2. È piatta vicino a 0 e oscilla sempre più rapidamente allontanandosi da 0. A destra: il piano di x e xi. Quattro strisce una dentro l''altra attorno alla retta xi = 2x, più scure man mano che ci si avvicina alla retta, mostrano dove lo spettrogramma vale almeno 3/4, 1/2, 1/4 e 1/16 del suo valore massimo 0,6325.'

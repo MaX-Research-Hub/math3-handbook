@@ -1,0 +1,3 @@
+'$\text{all } j$': '$\text{ogni } j$'
+alt:
+  n8-fagr-opening: 'Otto piccole circonferenze per k da 0 a 7, ciascuna con le otto radici ottave dell''unità segnate. Per k = 0 tutte le classi stanno nel punto 1. Per k = 1 le classi da 0 a 7 percorrono un giro completo e formano un ottagono regolare. Per k = 2 percorrono due giri su un quadrato, per k = 3 formano una stella a otto punte, e per k = 4 si alternano tra 1 e -1. Per k = 5, 6 e 7 le figure sono quelle di k = 3, 2 e 1 percorse in verso opposto.'

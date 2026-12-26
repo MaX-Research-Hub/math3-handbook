@@ -1,0 +1,4 @@
+'(a)~$f$ and a translate': '(a)~$f$ e una traslata'
+'(b)~sizes of the coefficients': '(b)~moduli dei coefficienti'
+alt:
+  n8-fser-modulation: 'Due riquadri. A sinistra: sull''intervallo da -pi a pi, un impulso f con il suo picco 4 in 0, e la sua traslata, lo stesso impulso spostato a destra di pi/2. A destra: i moduli dei coefficienti di Fourier per n da -8 a 8. La funzione e la sua traslata hanno gli stessi punti, a forma di tenda, con il picco in n = 0; la funzione modulata con e^(4 i theta) dà la stessa tenda spostata di 4 posizioni a destra, con picco in n = 4.'

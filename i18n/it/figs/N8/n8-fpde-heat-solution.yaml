@@ -1,0 +1,2 @@
+alt:
+  n8-fpde-heat-solution: 'Sull''intervallo da -3 a 3, la funzione rettangolo uguale a 1 su [-1, 1] a tratto sottile e tre curve lisce. Per t = 0,01 la curva è vicina al rettangolo, con i gradini arrotondati che passano per 1/2 in -1 e in 1. Per t = 0,1 è un colle di altezza 0,975, e per t = 1 un colle basso e largo di altezza 0,520. Tutte le aree valgono 2.'

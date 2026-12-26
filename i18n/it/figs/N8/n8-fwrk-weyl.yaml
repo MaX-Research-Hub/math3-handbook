@@ -1,0 +1,2 @@
+alt:
+  n8-fwrk-weyl: 'Tre grafici a barre di dieci barre ciascuno, sull''intervallo da 0 a 1, per N = 100, 1000 e 10000. Ogni barra è il numero delle parti frazionarie di n per radice di 2 che cadono in un intervallo di ampiezza 0,1, diviso per N/10, e una linea tratteggiata sta ad altezza 1. Per N = 100 le barre variano tra 0,9 e 1,1; per i valori maggiori di N stanno all''altezza della linea.'

@@ -1,0 +1,5 @@
+'(a)~$n = 1$, mean $-0.2930$': '(a)~$n = 1$, media $-0.2930$'
+'(b)~$n = 5$, mean $-0.01451$': '(b)~$n = 5$, media $-0.01451$'
+'(c)~$n = 20$, mean $0.000915$': '(c)~$n = 20$, media $0.000915$'
+alt:
+  n8-fser-riemann-lebesgue: 'Tre riquadri sull''intervallo da -pi a pi, per n = 1, 5 e 20. Ciascuno mostra la curva e^(theta/2) cos(n theta) tra le curve tratteggiate e^(theta/2) e -e^(theta/2). Per n = 1 la curva compie una sola oscillazione lenta e la sua media vale -0,2930; per n = 5 e n = 20 oscilla più in fretta, le parti sopra e sotto si compensano, e le medie valgono -0,01451 e 0,000915.'

@@ -1,0 +1,2 @@
+alt:
+  n8-plch-truncation: 'Le trasformate dei troncamenti di sin(pi x)/(pi x) a [-R, R], per R = 2 e R = 8, sull''intervallo da -1,2 a 1,2, con la funzione rettangolo tratteggiata. Entrambe le curve sono vicine a 1 nella parte centrale e a 0 fuori, oscillano attorno a questi valori e li superano vicino ai salti in -1/2 e 1/2; per R = 8 il picco vale 1,0962 in 0,4375.'

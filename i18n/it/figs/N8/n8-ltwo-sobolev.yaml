@@ -1,0 +1,2 @@
+alt:
+  n8-ltwo-sobolev: 'Due riquadri. A sinistra: sull''intervallo da -pi a pi, l''onda quadra (-1 e poi 1), l''onda triangolare |theta| (una V che scende da pi fino a 0 e risale) e il nucleo di Poisson P_1/2, una gobba di altezza 3 in 0 che cala a 1/3 agli estremi. A destra: entrambi gli assi in scala logaritmica, n da 1 a 41; i coefficienti dell''onda quadra stanno su una retta di pendenza -1, quelli dell''onda triangolare su una retta di pendenza -2, e quelli di P_1/2, 2^-n, cadono sotto gli altri ed escono dalla figura dopo n = 13.'

@@ -1,0 +1,4 @@
+'(a)~$\sigma_9 w$ and $\sigma_{99} w$': '(a)~$\sigma_9 w$ e $\sigma_{99} w$'
+'(b)~near the jump': '(b)~vicino al salto'
+alt:
+  n8-fejr-fejer-means: 'Due riquadri. A sinistra: sull''intervallo da -pi a pi, le medie di Fejér sigma_9 e sigma_99 dell''onda quadra, curve lisce che passano per 0 nel punto di salto e si avvicinano a -1 e 1 senza superarli. A destra: vicino al salto, sull''intervallo da 0 a 0,4, la somma parziale S_99 supera 1 e raggiunge il massimo 1,17901, mentre sigma_99 sale fino a 1 senza superarlo.'

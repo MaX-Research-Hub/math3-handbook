@@ -1,0 +1,2 @@
+alt:
+  n8-ftr-pairs: 'Quattro riquadri su [-3, 3], ciascuno con una funzione a tratto continuo e la sua trasformata tratteggiata. (a) La funzione rettangolo di altezza 1 su [-1/2, 1/2] e la curva sinc, che vale 1 in 0 e si annulla negli interi non nulli. (b) Il picco e^-|x| e la campana 2/(1 + 4 pi^2 xi^2) di altezza 2. (c) La gaussiana e^(-pi x^2), che coincide con la propria trasformata: una sola curva. (d) La densità di Cauchy di altezza 1/pi e il picco e^(-2 pi |xi|) di altezza 1.'

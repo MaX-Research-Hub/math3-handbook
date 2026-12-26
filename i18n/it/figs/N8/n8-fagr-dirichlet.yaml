@@ -1,0 +1,2 @@
+alt:
+  n8-fagr-dirichlet: 'Una tabella con quattro righe e dieci colonne. Le colonne sono i numeri da 0 a 9. Tutte le righe valgono 0 in 0 e in 5 e i valori si ripetono dopo cinque colonne. In 1, 2, 3, 4 la riga di chi_0 ha 1, 1, 1, 1; la riga di chi_1 ha 1, i, -i, -1; la riga di chi_2 ha 1, -1, -1, 1; la riga di chi_3 ha 1, -i, i, -1.'

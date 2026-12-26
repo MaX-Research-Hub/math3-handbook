@@ -1,0 +1,3 @@
+'(b)~$\sqrt N$ times the errors': '(b)~$\sqrt N$ per gli errori'
+alt:
+  n8-ltwo-fejer: 'Due riquadri. A sinistra: per N da 1 a 40, i punti sono l''errore della somma parziale e i cerchietti l''errore della media di Fejér dell''onda quadra; entrambi decrescono da circa 0,44 e 0,63 per N = 1 tendendo a 0, con i cerchietti sopra i punti. A destra: gli stessi errori moltiplicati per la radice quadrata di N, per N fino a 400, due curve che si stabilizzano vicino alle linee tratteggiate in 2/pi, circa 0,64, e 2 radice di 2/pi, circa 0,90.'

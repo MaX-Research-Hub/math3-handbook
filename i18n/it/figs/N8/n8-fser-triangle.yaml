@@ -1,0 +1,4 @@
+'(a)~$|\theta|$ and $S_1$, $S_5$, $S_{10}$': '(a)~$|\theta|$ e $S_1$, $S_5$, $S_{10}$'
+'(b)~the errors $|\theta| - S_N$': '(b)~gli errori $|\theta| - S_N$'
+alt:
+  n8-fser-triangle: 'Due riquadri sull''intervallo da -pi a pi. A sinistra: l''onda triangolare y = |theta| con le somme parziali S_1, S_5 e S_10 della sua serie di Fourier; S_1 è una singola onda a coseno, mentre S_5 e S_10 sono difficili da distinguere dall''onda triangolare tranne agli angoli. A destra: gli errori |theta| - S_N, che oscillano e sono più grandi in 0 e in più o meno pi, con norma del sup 0,2976, 0,1052 e 0,0635.'

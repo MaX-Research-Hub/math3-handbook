@@ -1,0 +1,2 @@
+alt:
+  n8-uncp-heisenberg: 'Due riquadri con gli assi x e xi. A sinistra: un quadrato colorato di semilato 0,2821 per exp(-pi x^2), e un rettangolo tratteggiato con semilati 0,5642 e 0,1410 per exp(-pi x^2/4); entrambi hanno area 0,3183. A destra: un rettangolo colorato con semilati 0,7071 e 0,1592 per exp(-|x|), di area 0,4502. Un suo vertice sta oltre la curva x xi = 1/(4 pi), sulla quale si trovano i vertici dei due rettangoli a sinistra.'

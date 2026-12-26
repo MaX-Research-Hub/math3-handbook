@@ -1,0 +1,2 @@
+alt:
+  n8-plch-autocorrelation: 'Tre riquadri. A sinistra: f, nulla per x negativo, che salta a 1 in 0 e decade come e^-x. Al centro: l''autocorrelazione, una curva pari a punta (1/2) e^-|x| con uno spigolo in 0, dove vale 1/2. A destra: |f^(xi)|^2 = 1/(1 + 4 pi^2 xi^2), una curva a campana pari di altezza 1, il cui integrale su tutta la retta reale vale 1/2.'

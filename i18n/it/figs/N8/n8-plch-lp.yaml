@@ -1,0 +1,4 @@
+'holds': 'vale'
+'fails': 'non vale'
+alt:
+  n8-plch-lp: 'Il quadrato unitario con gli assi 1/p e 1/q. La diagonale da (0, 1) a (1, 0) è la retta 1/p + 1/q = 1. La sua metà inferiore destra, da (1/2, 1/2), con la scritta L² in L², a (1, 0), con la scritta L¹ in L-infinito, è a tratto continuo e porta la scritta vale; passa per il punto di p = 4/3. La sua metà superiore sinistra è tratteggiata e porta la scritta non vale.'

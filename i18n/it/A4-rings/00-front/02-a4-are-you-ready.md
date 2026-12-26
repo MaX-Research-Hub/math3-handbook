@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Questo test verifica le competenze che questo libro usa e che vengono da A3 Gruppi, A2 Algebra lineare avanzata e F1 Dimostrazioni. Ha 15 domande. Rispondile con una matita e senza computer. La maggior parte delle persone ha bisogno di circa 40 minuti. Le risposte si trovano nella parte finale del libro, nella @sec:a4-answers, e ogni risposta indica la sezione di A3, A2 o F1 che insegna la competenza.
+Questo test verifica le competenze che questo libro usa e che vengono da A3 Gruppi, A2 Algebra lineare avanzata e F1 Dimostrazioni. Ha 15 domande. Rispondi con una matita e senza computer. La maggior parte delle persone ha bisogno di circa 40 minuti. Le risposte si trovano nella parte finale del libro, nella @sec:a4-answers, e ogni risposta indica la sezione di A3, A2 o F1 che insegna la competenza.
 
 Se ne ottieni 12 o più, inizia dal Capitolo 1. Se sbagli una domanda, leggi la sezione indicata nella relativa risposta prima di arrivare al capitolo di questo libro che ne ha bisogno. Le domande da 1 a 4, 7 e da 12 a 15 servono a partire dal Capitolo 1. Le domande 8 e 9 servono per i Capitoli 2, 4 e 5. Le domande 5 e 6 servono per il Capitolo 9, e le domande 10 e 11 per il Capitolo 10.
 

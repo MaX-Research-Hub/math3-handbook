@@ -1,0 +1,5 @@
+'step 1: $B \in \mathcal{P}$ gives $A \cap B \in d(\mathcal{P})$ for $A \in d(\mathcal{P})$': 'passo 1: $B \in \mathcal{P}$ dà $A \cap B \in d(\mathcal{P})$ per $A \in d(\mathcal{P})$'
+'step 2: $A \cap B \in d(\mathcal{P})$ for $A, B \in d(\mathcal{P})$': 'passo 2: $A \cap B \in d(\mathcal{P})$ per $A, B \in d(\mathcal{P})$'
+'so $d(\mathcal{P})$ is a $\sigma$-algebra': 'quindi $d(\mathcal{P})$ è una $\sigma$-algebra'
+alt:
+  n6-salg-pi-lambda: 'Tre riquadri arrotondati uno dentro l''altro. Il più piccolo è il sistema π P, dentro il riquadro d(P) = σ(P), dentro un grande riquadro D, un qualsiasi sistema di Dynkin che contiene P. Due annotazioni a destra descrivono i due passi che mostrano che d(P) è chiuso per intersezioni.'

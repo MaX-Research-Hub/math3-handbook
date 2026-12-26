@@ -1,0 +1,3 @@
+'(a)~stems of height $\propto 1/n$ at $k/n$': '(a)~aste di altezza $\propto 1/n$ in $k/n$'
+alt:
+  n6-rmk-weak: 'Due riquadri. A sinistra: tre file di aste nei punti k/n dell''intervallo da 0 a 1, per n uguale a 4, 8 e 16; le aste sono più corte e più vicine tra loro al crescere di n. A destra: su assi logaritmici, l''errore delle somme rispetto a n decresce lungo una retta di pendenza -1 per x² e -2 per sen πx.'

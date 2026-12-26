@@ -1,0 +1,3 @@
+'(a)~$F$ and $\frac{x}{2}$': '(a)~$F$ e $\frac{x}{2}$'
+alt:
+  n6-ldiff-monotone: 'Due riquadri. A sinistra: una funzione crescente su [0, 1] che sale lungo la retta di pendenza un mezzo e compie salti verso l''alto nei punti 1/2, 1/3, 1/4 e così via, di altezze via via minori che tendono a 0, da 0 a 1; la retta x/2 passa sotto di essa. A destra: i suoi quozienti differenziali con passo 0,01, che valgono un mezzo tranne che su brevi intervalli a sinistra dei punti di salto, dove sono maggiori; in 1/2, 1/3 e 1/4 schizzano oltre l''alto del grafico.'

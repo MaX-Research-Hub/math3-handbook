@@ -1,0 +1,3 @@
+'(b)~near the end $a$ of a gap': '(b)~vicino all''estremo $a$ di una lacuna'
+alt:
+  n6-riem-volterra: 'Due riquadri. A sinistra: sei file di intervalli; la fila superiore è [0, 1], e ogni fila successiva ha una lacuna tagliata nel mezzo di ogni pezzo della fila superiore, con lacune sempre più piccole. A destra: due grafici su un intervallo breve che inizia in a; un''onda piccola che si appiattisce a 0 in a, e una curva che oscilla tra -1 e 1 sempre più velocemente avvicinandosi ad a.'

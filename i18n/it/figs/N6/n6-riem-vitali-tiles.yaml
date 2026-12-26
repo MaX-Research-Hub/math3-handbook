@@ -1,0 +1,2 @@
+alt:
+  n6-riem-vitali-tiles: 'Sei file di punti sopra una retta dei numeri da -1 a 2. Ciascuna riga è lo stesso schema di punti, traslato di -1, -1/2, 0, 1/3, 1/2 e 1. Una fascia colorata segna l''intervallo [0, 1) e una graffa sotto la retta segna l''intervallo [-1, 2).'

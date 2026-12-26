@@ -1,0 +1,3 @@
+'(a)~$f$ and $A_r f$': '(a)~$f$ e $A_r f$'
+alt:
+  n6-ldiff-opening: 'Due grafici. A sinistra: una funzione a gradini di valore 1 su [0, 1), 2 su [1, 1,5] e 0 altrove, insieme a due versioni smussate, le sue medie su finestre di semiampiezza 0,3 e 0,05; quella più stretta segue da vicino i gradini. A destra: la funzione massimale, che vale 2 vicino al gradino superiore e decresce lentamente su entrambi i lati come 1 su |x|.'

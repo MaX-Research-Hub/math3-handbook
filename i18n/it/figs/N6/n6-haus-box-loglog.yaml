@@ -1,0 +1,5 @@
+'$\text{Cantor: }0.63$': '$\text{Cantor: }0.63$'
+'$\text{Sierpi\''nski: }1.60$': '$\text{Sierpi\''nski: }1.60$'
+'$\text{Koch: }1.29$': '$\text{Koch: }1.29$'
+alt:
+  n6-haus-box-loglog: 'Su assi con log N in funzione di log(1/δ), tre file di punti in tre colori, ciascuna vicina alla retta che la approssima. La retta relativa al triangolo di Sierpinski è la più ripida, poi viene la curva di Koch e infine l''insieme di Cantor; un''etichetta all''estremità destra di ogni retta indica l''insieme e la sua pendenza.'

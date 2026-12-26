@@ -1,0 +1,4 @@
+'(a)~uniform points': '(a)~punti uniformi'
+'(b)~their images': '(b)~le loro immagini'
+alt:
+  n6-cvar-box-muller: 'Due riquadri. A sinistra: 300 punti distribuiti uniformemente nel quadrato unitario, con una retta verticale in u1 = 1/2 e una retta orizzontale in u2 = 1/8. A destra: le loro immagini, una nube tondeggiante di punti fitta al centro e rada all''esterno, con una circonferenza di raggio circa 1,18 e la semiretta y = x, x > 0.'

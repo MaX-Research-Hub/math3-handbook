@@ -1,0 +1,3 @@
+'$\text{spikes } t_n$': '$\text{picchi } t_n$'
+alt:
+  n6-mct-tails: 'Una linea tratteggiata orizzontale all''altezza 1 per i picchi, e una scala decrescente per la successione u_n: altezza 1 fino a M = 2, poi un mezzo, un terzo e così via, fino a un ottavo a M = 8.'

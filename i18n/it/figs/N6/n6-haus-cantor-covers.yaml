@@ -1,0 +1,6 @@
+'$C_1:\ 2\ \text{intervals of length }3^{-1}$': '$C_1:\ 2\ \text{intervalli lunghi }3^{-1}$'
+'$C_2:\ 4\ \text{intervals of length }3^{-2}$': '$C_2:\ 4\ \text{intervalli lunghi }3^{-2}$'
+'$C_3:\ 8\ \text{intervals of length }3^{-3}$': '$C_3:\ 8\ \text{intervalli lunghi }3^{-3}$'
+'$C_4:\ 16\ \text{intervals of length }3^{-4}$': '$C_4:\ 16\ \text{intervalli lunghi }3^{-4}$'
+alt:
+  n6-haus-cantor-covers: 'Cinque righe di intervalli, gli stadi da 0 a 4 dell''insieme di Cantor, ogni riga con un''etichetta che indica il numero di intervalli. Una sottile striscia verticale colorata attraversa tutte le righe vicino a 0,65; nella terza riga interseca un solo intervallo.'

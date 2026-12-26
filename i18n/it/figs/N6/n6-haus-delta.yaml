@@ -1,0 +1,5 @@
+'(a)~7 pieces of diameter at most $0.5$': '(a)~7 pezzi di diametro al più $0.5$'
+'$\text{length}$': '$\text{lunghezza}$'
+'(b)~sum of the diameters': '(b)~somma dei diametri'
+alt:
+  n6-haus-delta: 'Due riquadri. A sinistra: una curva ondulata tagliata in pochi pezzi di due colori alternati, con un punto dove si toccano due pezzi. A destra: i punti che rappresentano la somma dei diametri dei pezzi in funzione della soglia δ. L''asse di δ è logaritmico e va da 1 a sinistra a 0,01 a destra. I punti in gran parte crescono avvicinandosi a una linea orizzontale tratteggiata pari alla lunghezza della curva.'

@@ -1,0 +1,4 @@
+'(a)~$N$ and $8$ squares': '(a)~$N$ e $8$ quadrati'
+'(b)~$\psi(N)$ and the larger squares': '(b)~$\psi(N)$ e i quadrati più grandi'
+alt:
+  n6-cvar-lipschitz: 'Due riquadri. A sinistra: un segmento orizzontale ricoperto da una fila di 8 quadratini piccoli. A destra: la sua immagine, un periodo di una sinusoide, con le immagini degli 8 quadratini, deformate da un taglio, e 8 quadratini più grandi che le contengono.'

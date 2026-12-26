@@ -1,0 +1,4 @@
+'(a)~lengths $1/n^2$': '(a)~lunghezze $1/n^2$'
+'(b)~lengths $1/n$': '(b)~lunghezze $1/n$'
+alt:
+  n6-mct-borel-cantelli: 'Due riquadri di funzioni a gradini sull''intervallo da 0 a 1, ciascuno per K = 5, 20 e 60. A sinistra: ogni conteggio vale 2 su un intervallo che parte da 0, e 1 dopo; per K = 60 il gradino sta intorno a 0,63. A destra: i conteggi crescono con K: 3 e 2 per K = 5, 4 e 3 per K = 20, 5 e 4 per K = 60.'

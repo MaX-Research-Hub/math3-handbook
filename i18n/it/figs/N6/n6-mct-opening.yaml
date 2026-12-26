@@ -1,0 +1,5 @@
+'(a)~sliding bumps': '(a)~gradini che scorrono'
+'(b)~spikes': '(b)~picchi'
+'(c)~spreading plateaus': '(c)~altopiani che si allargano'
+alt:
+  n6-mct-opening: 'Tre riquadri. A sinistra: rettangoli di altezza 1 sugli intervalli da 1 a 2, da 2 a 3 e da 4 a 5, che scorrono verso destra. Al centro: rettangoli sugli intervalli da 0 a 1, da 0 a un mezzo e da 0 a un quarto, di altezze 1, 2 e 4, che diventano sempre più alti e più stretti. A destra: rettangoli sugli intervalli da 0 a 1, da 0 a 2 e da 0 a 4, di altezze 1, un mezzo e un quarto, che diventano sempre più larghi e più bassi.'

@@ -1,0 +1,4 @@
+'(a)~the Cantor function $c$': '(a)~la funzione di Cantor $c$'
+'(b)~largest $\mu_c([x, x + h])$': '(b)~massimo di $\mu_c([x, x + h])$'
+alt:
+  n6-haus-mass: 'Due riquadri. A sinistra: la funzione di Cantor, una scala che sale da 0 a 1 con gradini piatti. Un intervallo U è segnato sull''asse delle x, e la sua misura è indicata da una barra sull''asse delle y. A destra: su assi logaritmici, dei punti mostrano la misura massima di un intervallo di lunghezza h. Stanno sotto una linea continua corrispondente a h alla s e sotto una linea tratteggiata corrispondente al doppio di tale valore. Punti più grandi, per h uguale a una potenza di 1/3, stanno sulla linea continua.'

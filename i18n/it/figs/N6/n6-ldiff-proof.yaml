@@ -1,0 +1,4 @@
+'(a)~$f$ and $g$': '(a)~$f$ e $g$'
+'(b)~$|h|$ and $Mh$': '(b)~$|h|$ e $Mh$'
+alt:
+  n6-ldiff-proof: 'Due grafici. A sinistra: una funzione a gradini su [0, 1] con otto gradini tra 0,5 e 1,2, e una funzione continua che la segue e che presenta tratti rettilinei ripidi nei salti. A destra: la differenza, una fila di tende sottili nei punti di salto, e la sua funzione massimale, che ha un picco in ogni salto ed è piccola tra un salto e l''altro. Una linea tratteggiata sta all''altezza 0,2; vicino ai salti maggiori la funzione massimale sta sopra di essa, su brevi segmenti spessi dell''asse.'

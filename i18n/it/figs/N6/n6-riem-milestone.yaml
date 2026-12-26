@@ -1,0 +1,4 @@
+'(a)~$f = 1_{[0,1]}$, windows of half width $h$': '(a)~$f = 1_{[0,1]}$, finestre di semilarghezza $h$'
+'(b)~$A_h f(x)$ as $h \to 0$': '(b)~$A_h f(x)$ per $h \to 0$'
+alt:
+  n6-riem-milestone: 'Due riquadri. A sinistra: il grafico di una funzione che vale 1 su [0, 1] e 0 altrove, con tre finestre brevi disegnate sotto l''asse attorno a -1/4, 0 e 1/2. A destra: tre curve della media sulla finestra in funzione della semilarghezza h, per h fino a 0,9. Al diminuire di h le curve tendono a 0, 1/2 e 1, valori indicati con punti vuoti sull''asse verticale.'

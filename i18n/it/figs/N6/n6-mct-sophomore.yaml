@@ -1,0 +1,4 @@
+'(a)~$x^{-x}$, area $1.29129$': '(a)~$x^{-x}$, area $1.29129$'
+'(b)~partial sums $S_N$': '(b)~somme parziali $S_N$'
+alt:
+  n6-mct-sophomore: 'Due riquadri. A sinistra: una curva a gobba sull''intervallo da 0 a 1, che parte dall''altezza 1, sale fino a circa 1,44 in x = 1/e e torna a 1 in x = 1, con l''area sottostante colorata. A destra: otto punti che rappresentano le somme parziali da N = 1 a 8, in crescita da 1 fino a 1,25 e poi allineati su una linea tratteggiata all''altezza 1,29129.'

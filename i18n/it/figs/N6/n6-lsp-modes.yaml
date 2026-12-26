@@ -1,0 +1,12 @@
+'$\text{uniformly}$': '$\text{uniformemente}$'
+'$\text{a.e.}$': '$\text{q.o.}$'
+'$\text{in } L^p$': '$\text{in } L^p$'
+'$\text{in measure}$': '$\text{in misura}$'
+'$\text{plateaus}$': '$\text{altopiani}$'
+'$\text{dominated}$': '$\text{dominata}$'
+'$\text{spikes}$': '$\text{picchi}$'
+'$\text{typewriter}$': '$\text{macchina da scrivere}$'
+'$\text{bumps}$': '$\text{gradini}$'
+'$\text{subsequence}$': '$\text{sottosuccessione}$'
+alt:
+  n6-lsp-modes: 'Un rombo di quattro caselle: in alto «uniformemente», a sinistra «quasi ovunque», a destra «in L^p», in basso «in misura». Frecce piene: da uniformemente a quasi ovunque; da uniformemente a in L^p se la misura è finita; da quasi ovunque a in L^p se c''è una funzione dominante; da in L^p a in misura; da quasi ovunque a in misura se la misura è finita; da in misura a quasi ovunque per una sottosuccessione. Frecce barrate con i controesempi: da uniformemente a in L^p, gli altopiani; da quasi ovunque a in L^p, i picchi; da in L^p a quasi ovunque, la macchina da scrivere; da quasi ovunque a in misura, i gradini.'

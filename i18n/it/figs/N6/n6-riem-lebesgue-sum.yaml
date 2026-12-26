@@ -1,0 +1,4 @@
+'(a)~bars $y_{k-1} |E_k|$': '(a)~barre $y_{k-1} |E_k|$'
+'(b)~slabs $(y_j - y_{j-1}) |\{f \ge y_j\}|$': '(b)~strisce $(y_j - y_{j-1}) |\{f \ge y_j\}|$'
+alt:
+  n6-riem-lebesgue-sum: 'Due riquadri con lo stesso grafico ondulato sopra [0, 1]. A sinistra: barre grigie di molte ampiezze diverse, ciascuna alta quanto il livello immediatamente inferiore al grafico; le barre comprese tra i livelli 0,6 e 0,7 sono scure e le loro basi sono segnate sull''asse. A destra: la stessa area come strisce orizzontali di altezza 0,1 impilate sotto il grafico; una striscia all''altezza tra 0,6 e 0,7 è scura.'

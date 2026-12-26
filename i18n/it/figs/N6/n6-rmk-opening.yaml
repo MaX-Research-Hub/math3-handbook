@@ -1,0 +1,4 @@
+'(a)~tents $T_h \ge \mathbf{1}_{[1, 2]}$ and $t_h \le \mathbf{1}_{(1, 2)}$': '(a)~tende $T_h \ge \mathbf{1}_{[1, 2]}$ e $t_h \le \mathbf{1}_{(1, 2)}$'
+'(b)~values for $h = 2^{-k}$': '(b)~valori per $h = 2^{-k}$'
+alt:
+  n6-rmk-opening: 'Due riquadri. A sinistra: sull''intervallo da 0 a 3, tre tende a tratto continuo che valgono 1 sull''intervallo da 1 a 2 e si stringono attorno a questo intervallo, e due tende tratteggiate contenute nell''intervallo. In 2 c''è un''asta di altezza 1/2. A destra: i valori del funzionale sulle tende continue scendono verso 3/2, mentre su quelle tratteggiate crescono verso 1.'

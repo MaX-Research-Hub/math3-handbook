@@ -1,0 +1,3 @@
+'removed': 'tolto'
+alt:
+  n6-omeas-cantor: 'Cinque righe. La riga superiore è l''intervallo da 0 a 1. Ciascuna riga successiva conserva le parti esterne di ogni pezzo della riga precedente, così le righe contengono 1, 2, 4, 8 e 16 pezzi. I terzi centrali rimossi sono tratteggiati, e i numeri 1/3, 2/9, 4/27 e 8/81 a destra danno la lunghezza totale di ciascuna riga; la serie completa 1/3 + 2/9 + 4/27 e così via ha somma 1.'

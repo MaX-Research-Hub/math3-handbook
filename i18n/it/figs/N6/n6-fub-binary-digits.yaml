@@ -1,0 +1,2 @@
+alt:
+  n6-fub-binary-digits: 'Tre riquadri, ciascuno una funzione a gradini su [0, 1) con valori 0 e 1. Il primo vale 0 nella metà sinistra e 1 nella metà destra. Il secondo alterna sui quarti: 0, 1, 0, 1. Il terzo alterna sugli ottavi.'

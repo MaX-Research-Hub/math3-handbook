@@ -1,0 +1,4 @@
+'(a)~$f(x, 0)$ and the height $t = 0.5$': '(a)~$f(x, 0)$ e l''altezza $t = 0.5$'
+'(b)~the set $\{f > 0.5\}$': '(b)~l''insieme $\{f > 0.5\}$'
+alt:
+  n6-mfn-preimage: 'Due riquadri. A sinistra: una curva con una gobba alta in 0 e una gobba più bassa vicino a 1,8, tagliata da una retta orizzontale tratteggiata all''altezza 0,5; i due intervalli dell''asse sotto le parti della curva sopra la retta sono disegnati più spessi. A destra: il piano con due regioni colorate sull''asse x, un ovale attorno all''origine e un ovale più piccolo attorno a 1,8; insieme formano l''insieme dove f è maggiore di 0,5.'

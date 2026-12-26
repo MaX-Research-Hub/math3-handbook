@@ -1,0 +1,4 @@
+'(a)~the densities': '(a)~le densità'
+'(b)~$h$ and $g = h / (1 - h)$': '(b)~$h$ e $g = h / (1 - h)$'
+alt:
+  n6-radn-von-neumann: 'Due grafici su [0, 1]. A sinistra: tre rette, la costante 1, la retta 2x e la retta 1 + 2x, che è la loro somma. A destra: la curva h = 2x/(1 + 2x), che cresce da 0 fino a 2/3 e resta sotto la retta tratteggiata y = 1, e la retta g = 2x.'

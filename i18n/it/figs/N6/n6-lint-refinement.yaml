@@ -1,0 +1,2 @@
+alt:
+  n6-lint-refinement: 'Due riquadri. A sinistra: un blocco di altezza 1 sull''intervallo da 0 a 2, e un secondo blocco di altezza 2 sull''intervallo da 1 a 3, che poggia sul primo blocco dove i due si sovrappongono. A destra: tre colonne di altezze 1, 3 e 2 sugli intervalli da 0 a 1, da 1 a 2 e da 2 a 3.'

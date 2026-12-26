@@ -1,0 +1,5 @@
+'(a)~swap, $|\det| = 1$': '(a)~scambio, $|\det| = 1$'
+'(b)~scaling, $|\det| = 2$': '(b)~dilatazione, $|\det| = 2$'
+'(c)~shear, $|\det| = 1$': '(c)~taglio, $|\det| = 1$'
+alt:
+  n6-cvar-elementary: 'Tre riquadri, ciascuno con un quadrato unitario tratteggiato e la sua immagine colorata, con una freccia per l''immagine del lato inferiore. (a) Lo scambio tra x e y: il quadrato viene riflesso rispetto alla diagonale e la freccia punta verso l''alto. (b) La dilatazione di x per 2: un rettangolo largo 2. (c) Il taglio che aggiunge x a y: un parallelogramma inclinato verso l''alto.'

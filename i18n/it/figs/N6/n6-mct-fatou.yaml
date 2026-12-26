@@ -1,0 +1,4 @@
+'$f_n,\ n \text{ odd}$': '$f_n,\ n \text{ dispari}$'
+'$f_n,\ n \text{ even}$': '$f_n,\ n \text{ pari}$'
+alt:
+  n6-mct-fatou: 'Due quadrati unitari affiancati sull''asse x, quello sinistro sull''intervallo da 0 a 1 e quello destro sull''intervallo da 1 a 2, di due colori con le scritte n dispari e n pari. Un punto segna dove si toccano, all''altezza 1, e un tratto spesso sull''asse x indica l''estremo inferiore, che è 0.'

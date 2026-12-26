@@ -1,0 +1,3 @@
+'(a)~half-lines $(-\infty, x]$': '(a)~semirette $(-\infty, x]$'
+alt:
+  n6-salg-uniqueness: '(a) Tre frecce rivolte a sinistra che partono dai punti x1, x2, x3, ciascuna più lunga della precedente. (b) Il grafico di F: cresce in modo regolare da 0, salta da un cerchietto vuoto a un punto pieno appena a destra dell''asse verticale, poi si appiattisce vicino a 1. Una graffa tra le sue altezze in a e b riporta μ((a, b]) = F(b) meno F(a).'

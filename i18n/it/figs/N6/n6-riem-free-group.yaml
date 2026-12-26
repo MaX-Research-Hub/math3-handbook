@@ -1,0 +1,4 @@
+'(a)~four pieces': '(a)~quattro pezzi'
+'(b)~$W(a) \cup aW(a^{-1})$ is everything': '(b)~$W(a) \cup aW(a^{-1})$ è tutto'
+alt:
+  n6-riem-free-group: 'Due copie di un albero disegnato a croce, con quattro rami che si dimezzano a ogni livello. A sinistra: i quattro rami sono in quattro colori, i pezzi W(a), W(a inverso), W(b), W(b inverso), attorno al centro e. A destra: il ramo destro W(a) mantiene il suo colore, mentre tutto il resto, cioè il centro e gli altri tre rami, cioè il pezzo a·W(a inverso), è in un secondo colore.'

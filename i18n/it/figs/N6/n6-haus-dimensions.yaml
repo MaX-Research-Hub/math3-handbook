@@ -1,0 +1,8 @@
+'$\text{a finite set}$': '$\text{un insieme finito}$'
+'$\text{Cantor set}$': '$\text{insieme di Cantor}$'
+'$\text{Koch curve}$': '$\text{curva di Koch}$'
+'$\text{Sierpi\''nski triangle}$': '$\text{triangolo di Sierpi\''nski}$'
+'$\text{Sierpi\''nski carpet}$': '$\text{tappeto di Sierpi\''nski}$'
+'$\text{unit square}$': '$\text{quadrato unitario}$'
+alt:
+  n6-haus-dimensions: 'Grafico a barre orizzontale con otto righe: un insieme finito, l''insieme dei reciproci 1 su n, i razionali di [0, 1], l''insieme di Cantor, la curva di Koch, il triangolo di Sierpiński, il tappeto di Sierpiński e il quadrato unitario. Le barre crescono da 0 a 2 dall''alto in basso. Le prime tre righe non hanno barra ma un punto pieno in 0. La seconda e la terza riga presentano anche cerchietti vuoti in 1/2 e in 1 per la dimensione di box-counting.'

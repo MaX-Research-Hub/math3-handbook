@@ -1,0 +1,5 @@
+'$\text{area } 1.25$': '$\text{area } 1.25$'
+'$\text{area } \tfrac74$': '$\text{area } \tfrac74$'
+'$\text{height } 2$': '$\text{altezza } 2$'
+alt:
+  n6-lsp-opening: 'Tre riquadri con una funzione a gradini sull''intervallo da 0 a 1, di altezza 2 nel primo quarto e di altezza 1 dopo. A sinistra: la regione sottostante è colorata, con area 1,25. Al centro: la regione sotto il suo quadrato, di altezza 4 nel primo quarto e di altezza 1 dopo, è colorata, con area 7/4. A destra: il grafico con una linea tratteggiata all''altezza 2.'

@@ -1,0 +1,6 @@
+'$\text{area } 1$': '$\text{area } 1$'
+'(a)~shear $S$, $\det S = 1$': '(a)~taglio $S$, $\det S = 1$'
+'$\text{area } 3$': '$\text{area } 3$'
+'(b)~scaling $D$, $\det D = 3$': '(b)~dilatazione $D$, $\det D = 3$'
+alt:
+  n6-cvar-linear: 'Due riquadri, ciascuno con il quadrato unitario disegnato in contorno. A sinistra: la sua immagine mediante un taglio, un parallelogramma inclinato verso destra con vertici (0, 0), (1, 0), (2, 1) e (1, 1), area 1. A destra: la sua immagine mediante un ingrandimento, un rettangolo largo 2 e alto 1,5, area 3.'

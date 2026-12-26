@@ -1,0 +1,4 @@
+'(a)~cells in the $(r, \theta)$ plane': '(a)~celle nel piano $(r, \theta)$'
+'(b)~their images, sectors of rings': '(b)~immagini: pezzi di corona'
+alt:
+  n6-cvar-polar: 'Due riquadri. A sinistra: un rettangolo nel piano delle coordinate r e theta, suddiviso in una griglia, con una cella colorata. A destra: un quarto di disco suddiviso da circonferenze e raggi in celle curve, e l''immagine della cella è colorata: un pezzo di corona circolare.'

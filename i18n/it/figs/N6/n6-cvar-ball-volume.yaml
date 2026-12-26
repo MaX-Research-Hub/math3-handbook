@@ -1,0 +1,2 @@
+alt:
+  n6-cvar-ball-volume: 'Un grafico rispetto alla dimensione n da 1 a 20 con due file di punti. La fila inferiore, il volume della palla unitaria, cresce da 2 fino a un massimo di circa 5,26 per n = 5 e poi decresce verso 0. La fila superiore, l''area della sfera unitaria, cresce fino a circa 33 per n = 7 e poi decresce.'

@@ -1,0 +1,6 @@
+'(a)~stage $0$': '(a)~stadio $0$'
+'(b)~stage $1$': '(b)~stadio $1$'
+'(c)~stage $2$': '(c)~stadio $2$'
+'(d)~stage $4$': '(d)~stadio $4$'
+alt:
+  n6-haus-koch: 'Quattro riquadri affiancati. Primo: un segmento sotto un triangolo colorato e piatto. Secondo: il primo stadio, quattro segmenti con un picco in mezzo, sopra lo stesso triangolo con quattro triangoli più piccoli e più scuri dentro. Terzo e quarto: gli stadi 2 e 4, una curva con sempre più punte piccole.'

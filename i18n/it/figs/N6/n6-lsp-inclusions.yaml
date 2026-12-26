@@ -1,0 +1,4 @@
+'(a)~near $0$': '(a)~vicino a $0$'
+'(b)~near $\infty$': '(b)~vicino a $\infty$'
+alt:
+  n6-lsp-inclusions: 'Due riquadri. A sinistra: sull''intervallo da 0 a 1, due curve decrescenti che crescono senza limite vicino a 0; quella tratteggiata, 1 su x, cresce più rapidamente di quella continua, 1 per la radice quadrata di x. A destra: sull''intervallo da 1 a 8, due curve decrescenti che partono dall''altezza 1; quella tratteggiata, 1 su x al quadrato, scende a 0 molto più rapidamente di quella continua, 1 su x.'

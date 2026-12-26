@@ -1,0 +1,4 @@
+'(a)~$c$ and $C_3$': '(a)~$c$ e $C_3$'
+'(b)~$(2/3)^j$ and $1$': '(b)~$(2/3)^j$ e $1$'
+alt:
+  n6-ldiff-cantor: 'Due riquadri. A sinistra: la funzione di Cantor, una scala che sale da 0 a 1 su [0, 1] con tratti piatti sui terzi centrali rimossi; otto brevi segmenti spessi sull''asse x segnano gli intervalli del terzo stadio dell''insieme di Cantor. A destra: per j da 0 a 8, punti all''altezza della lunghezza totale (2/3) alla j, che tende a 0, e punti all''altezza 1 per la crescita totale della funzione sugli stessi intervalli.'

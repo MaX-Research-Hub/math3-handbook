@@ -1,0 +1,8 @@
+'Borel sets': 'insiemi di Borel'
+'also $G_{\delta\sigma}$, $F_{\sigma\delta}$, \dots': 'anche $G_{\delta\sigma}$, $F_{\sigma\delta}$, \dots'
+'$G_\delta \text{ sets}$': '$\text{insiemi }G_\delta$'
+'$F_\sigma \text{ sets}$': '$\text{insiemi }F_\sigma$'
+'open sets': 'insiemi aperti'
+'closed sets': 'insiemi chiusi'
+alt:
+  n6-salg-generated: 'Un grande riquadro arrotondato con la scritta «insiemi di Borel». Dentro, due riquadri sovrapposti, gli insiemi G-delta a sinistra e gli insiemi F-sigma a destra. Nella sovrapposizione un piccolo riquadro contiene gli insiemi aperti, come (0, 1), e gli insiemi chiusi, come [0, 1]. Gli irrazionali stanno solo nel riquadro dei G-delta, i razionali solo in quella degli F-sigma, e il riquadro esterno indica le unioni numerabili di insiemi G-delta e le intersezioni numerabili di insiemi F-sigma.'

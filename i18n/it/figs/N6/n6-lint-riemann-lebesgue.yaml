@@ -1,0 +1,4 @@
+'(a)~Riemann: columns': '(a)~Riemann: colonne'
+'(b)~Lebesgue: slabs': '(b)~Lebesgue: strisce'
+alt:
+  n6-lint-riemann-lebesgue: 'Due riquadri con lo stesso grafico ondulato sull''intervallo da 0 a 3. A sinistra: dodici colonne verticali sottili sotto il grafico, ciascuna alta quanto il punto più basso del grafico sopra di essa. A destra: strisce orizzontali di altezza 1/4 impilate sotto il grafico. Ciascuna striscia copre le parti dell''asse in cui il grafico sta sopra la striscia, quindi le strisce superiori si spezzano in più pezzi.'

@@ -1,0 +1,2 @@
+alt:
+  n9-pfo-upwind: 'Due riquadri con un salto esatto da 1 a 0 in x = 8h, disegnato come una linea, e i valori calcolati come punti. (a) I punti dello schema upwind scendono da 1 a 0 un po'' alla volta, in poche celle intorno al salto. (b) I punti dello schema centrato, uniti da linee sottili, oscillano tra -1,18 e 3,16 dietro il salto.'

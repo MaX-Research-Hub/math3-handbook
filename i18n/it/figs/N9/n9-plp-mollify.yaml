@@ -1,0 +1,4 @@
+'(a)~$e^{x_1} \cos x_2$, harmonic': '(a)~$e^{x_1} \cos x_2$, armonica'
+'(b)~$|x_1|$, not harmonic': '(b)~$|x_1|$, non armonica'
+alt:
+  n9-plp-mollify: 'Due riquadri. A sinistra: il grafico di e^{x_1} cresce verso destra e otto punti della sua versione mollificata ci stanno sopra. A destra: il grafico di |x_1| ha un punto angoloso in 0 e una curva tratteggiata, la sua versione mollificata, arrotonda il punto angoloso da sopra tra -0,4 e 0,4.'

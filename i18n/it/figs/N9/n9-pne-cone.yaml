@@ -1,0 +1,4 @@
+'(a)~the slices $|x| < 1 - t$': '(a)~le fette $|x| < 1 - t$'
+'(b)~the energy in two intervals': '(b)~l''energia in due intervalli'
+alt:
+  n9-pne-cone: 'Due riquadri. A sinistra: un triangolo in ombra con la base da -1 a 1 e il vertice in (0, 1), con tre fette orizzontali e frecce che puntano verso l''esterno attraverso i due lati obliqui. A destra: due curve che partono da 1. L''energia nelle fette è scesa a metà vicino a t = 0,5 ed è 0 per t = 1. L''energia nell''intervallo fisso resta vicina a 1 più a lungo e finisce a metà.'

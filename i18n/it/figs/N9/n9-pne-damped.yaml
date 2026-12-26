@@ -1,0 +1,4 @@
+'first mode': 'primo modo'
+'second mode': 'secondo modo'
+alt:
+  n9-pne-damped: 'Grafico dello smorzamento a da 0 a 20. La curva del primo modo cresce come una retta fino al picco 2 pi in a = 2 pi, scende rapidamente ed è vicina a 1 in a = 20. Una curva sottile per il secondo modo segue la stessa retta, prosegue fino al picco 4 pi in a = 4 pi e poi scende, restando sempre sopra la prima curva.'

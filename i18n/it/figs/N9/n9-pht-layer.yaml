@@ -1,0 +1,2 @@
+alt:
+  n9-pht-layer: 'La funzione iniziale vale 1 per x compreso tra -1 e 1 e 0 altrove. Per t = 0,1 i salti sono arrotondati e il centro è a 0,97. Per t = 1 la curva è una campana di altezza 0,52, mentre per t = 10 è bassa e larga, con altezza 0,18.'

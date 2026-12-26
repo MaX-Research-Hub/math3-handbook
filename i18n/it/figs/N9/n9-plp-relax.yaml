@@ -1,0 +1,3 @@
+'$\text{sweeps}$': '$\text{passate}$'
+alt:
+  n9-plp-relax: 'Grafico dell''errore massimo su scala logaritmica, da 1 fino a 10^-10, in funzione del numero di passate, da 0 a 300. La curva per il fattore 1 scende pochissimo. La curva per 1,5 decresce lungo una retta fino a circa 10^-5. La curva per 1,82 scende rapidamente e raggiunge 10^-10 intorno a 150 passate.'

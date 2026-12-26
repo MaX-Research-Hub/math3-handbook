@@ -1,0 +1,2 @@
+alt:
+  n9-pcl-radius: 'Un settore di sei circonferenze centrate in 0 con raggi a distanza uguale, da R - delta a R. L''arco più esterno porta la scritta u_0, i successivi L u_0, L^2 u_0, fino a L^5 u_0 sull''arco più interno. Una graffa indica la perdita totale delta, e una piccola graffa indica un singolo passo delta/5.'

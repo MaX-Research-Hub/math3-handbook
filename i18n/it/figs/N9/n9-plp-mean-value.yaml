@@ -1,0 +1,4 @@
+'(a)~curves of equal value': '(a)~curve di livello'
+'(b)~values along the circle': '(b)~valori lungo la circonferenza'
+alt:
+  n9-plp-mean-value: 'Due riquadri. A sinistra: cinque curve di livello della funzione e^x cos y, aperte verso destra, con i valori 0,4, 0,8, 1,2433, 2 e 3, e una circonferenza con il centro segnato sulla curva di valore 1,2433. A destra: i valori lungo la circonferenza in funzione dell''angolo da 0 a 2 pi, un''onda con un massimo superiore a 3 vicino all''angolo 0 e una parte minima vicino a 0,2, con una linea orizzontale tratteggiata alla media 1,2433.'

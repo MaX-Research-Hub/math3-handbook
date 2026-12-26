@@ -1,0 +1,5 @@
+'kinetic': 'cinetica'
+'potential': 'potenziale'
+'sum': 'somma'
+alt:
+  n9-pne-string: 'Tre grafici al variare del tempo da 0 a 2. La somma è una retta orizzontale a 8/3. L''energia cinetica parte da 0, cresce linearmente fino a 16/9 in t = 1/4, resta costante fino a t = 3/4 e poi scende a 0 in t = 1; poi si ripete lo stesso schema. L''energia potenziale è la sua immagine speculare: 8/3 all''inizio e 8/9 nelle parti piatte.'

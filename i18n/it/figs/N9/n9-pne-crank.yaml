@@ -1,0 +1,4 @@
+'(a)~explicit': '(a)~esplicito'
+'(b)~Crank-Nicolson': '(b)~Crank-Nicolson'
+alt:
+  n9-pne-crank: 'Due riquadri con punti nei 21 nodi della griglia. A sinistra, lo schema esplicito: i valori saltano tra -280 e 281 intorno a x = 0,5. A destra, lo schema di Crank-Nicolson: due picchi di 0,42 in x = 0,45 e 0,55, con valori fino a -0,12 lì accanto, mentre la sottile curva esatta è una gobba positiva e liscia alta 0,18.'

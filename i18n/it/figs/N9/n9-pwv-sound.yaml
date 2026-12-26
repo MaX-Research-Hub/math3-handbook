@@ -1,0 +1,2 @@
+alt:
+  n9-pwv-sound: 'Due curve in funzione del tempo da 0 a 16. La curva per il piano vale 0 fino al tempo 4, sale a 0,215 intorno al tempo 5,6 e poi decresce lentamente, fino a 0,03 al tempo 16. La curva per lo spazio è un arco basso tra i tempi 4 e 6, con il vertice a 0,05 al tempo 5, e vale 0 a tutti gli altri tempi.'

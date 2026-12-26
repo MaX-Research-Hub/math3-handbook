@@ -1,0 +1,3 @@
+'mixture': 'miscela'
+alt:
+  n9-pne-log-convex: 'Tre grafici che partono da (0, 0). Una retta con pendenza -pi^2, una retta molto più ripida con pendenza -9 pi^2 e una curva convessa tra le due. La curva segue dapprima la retta ripida, si incurva vicino a t = 0,03 e poi procede parallela alla retta del primo modo.'

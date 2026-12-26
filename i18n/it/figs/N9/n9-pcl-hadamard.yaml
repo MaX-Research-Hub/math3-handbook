@@ -1,0 +1,4 @@
+'solution': 'soluzione'
+'data': 'dati'
+alt:
+  n9-pcl-hadamard: 'Grafico logaritmico in funzione di n da 1 a 110. L''ampiezza dei dati diminuisce lentamente, fino a 4,5 volte 10 alla meno 5 per n = 100. L''ampiezza della soluzione cresce quasi lungo una retta, fino a 6,1 volte 10 alla 36 per n = 100.'

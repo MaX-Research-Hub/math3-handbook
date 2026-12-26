@@ -53,7 +53,7 @@ Sia $A$ una matrice $n \times n$ su un campo $F$, e sia $V_A$ il $F[x]$-modulo $
 :::
 
 ::: proof
-È il @lem:rcf-presentation di A2. L'applicazione $F[x]^n \to V_A$ con $e_i \mapsto e_i$ è suriettiva, e il suo nucleo è generato dalle colonne di $xI - A$.
+È il @lem:rcf-presentation. L'applicazione $F[x]^n \to V_A$ con $e_i \mapsto e_i$ è suriettiva, e il suo nucleo è generato dalle colonne di $xI - A$.
 :::
 
 Quindi la forma razionale di A2 è la forma di Smith della matrice di presentazione $xI - A$ su $F[x]$, letta come modulo. Il Capitolo 10 riprende tutto questo con la teoria del Capitolo 9.

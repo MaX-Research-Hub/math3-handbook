@@ -111,7 +111,7 @@ Scriviamo $f_1 = (1, 2)$ e $f_2 = (0, 1)$. Formano una base di $\mathbb{Z}^2$, p
 
 ::: solution exr:modh-invariant-subspaces
 1. Un sottomodulo $W$ di $V_T$ è chiuso rispetto alle somme e rispetto agli scalari costanti, quindi è un sottospazio. È chiuso rispetto a $x$, quindi $T(W) \subseteq W$. Viceversa, un sottospazio invariante è chiuso rispetto a ogni potenza $T^i$, e quindi rispetto a ogni $f(T) = \sum c_i T^i$.
-2. Per $\operatorname{diag}(1, 2)$: $0$, $\mathbb{R}e_1$, $\mathbb{R}e_2$ e $\mathbb{R}^2$, come nell'@chk:modh-submodules. Per $T(a, b) = (b, 0)$: una retta invariante è generata da un autovettore. Da $(b, 0) = \lambda(a, b)$ si ottiene $\lambda b = 0$ e $b = \lambda a$, quindi $b = 0$. I sottomoduli sono $0$, $\mathbb{R}e_1$ e $\mathbb{R}^2$.
+2. Per $\operatorname{diag}(1, 2)$: $0$, $\mathbb{R}e_1$, $\mathbb{R}e_2$ e $\mathbb{R}^2$, come nel @chk:modh-submodules. Per $T(a, b) = (b, 0)$: una retta invariante è generata da un autovettore. Da $(b, 0) = \lambda(a, b)$ si ottiene $\lambda b = 0$ e $b = \lambda a$, quindi $b = 0$. I sottomoduli sono $0$, $\mathbb{R}e_1$ e $\mathbb{R}^2$.
 3. Per $v \neq 0$, i vettori $v$ e $Tv$ sono indipendenti, poiché $Tv$ è $v$ ruotato di un angolo retto. Quindi $\mathbb{R}[x]v \supseteq \mathbb{R}v + \mathbb{R}Tv = \mathbb{R}^2$, e $v$ genera. L'annullatore di $v$ contiene $x^2 + 1$. Nessun polinomio non nullo di grado al più $1$ annulla $v$, poiché $c_0 v + c_1 Tv = 0$ impone $c_0 = c_1 = 0$. Quindi $\operatorname{Ann}(v) = (x^2 + 1)$: è $(g)$ per il polinomio monico $g$ di grado minimo in esso, e $g = x^2 + 1$. Per la @prop:modh-cyclic, $V_T \cong \mathbb{R}[x]/(x^2 + 1)$.
 :::
 

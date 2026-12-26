@@ -47,7 +47,7 @@ Dai divisori elementari ai fattori invarianti, per il gruppo abeliano con diviso
 :::
 
 ::: example ex:snf-order-720 (I gruppi abeliani di ordine 720)
-Poiché $720 = 2^4 \cdot 3^2 \cdot 5$, un gruppo abeliano di ordine $720$ ha tra i divisori elementari potenze di $2$ con esponenti di somma $4$, potenze di $3$ con esponenti di somma $2$, e il numero $5$. Esistono $5$ partizioni di $4$ e $2$ di $2$, quindi esistono $10$ gruppi di questo tipo, come conta la @prop:fab-count-p-power di A3. La tabella dà entrambe le forme per ciascuno.
+Poiché $720 = 2^4 \cdot 3^2 \cdot 5$, un gruppo abeliano di ordine $720$ ha tra i divisori elementari potenze di $2$ con esponenti di somma $4$, potenze di $3$ con esponenti di somma $2$, e il numero $5$. Esistono $5$ partizioni di $4$ e $2$ di $2$, quindi esistono $10$ gruppi di questo tipo, come conta la @prop:fab-count-p-power. La tabella dà entrambe le forme per ciascuno.
 
 | divisori elementari | fattori invarianti |
 | --- | --- |

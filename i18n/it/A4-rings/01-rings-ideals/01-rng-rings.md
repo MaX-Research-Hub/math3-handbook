@@ -36,7 +36,7 @@ Un anello $R$ è **commutativo** se $ab = ba$ per ogni $a, b$ in $R$.
 ::: example ex:rng-number-rings (Anelli di numeri)
 1. Gli interi $\mathbb{Z}$, i razionali $\mathbb{Q}$, i reali $\mathbb{R}$ e i numeri complessi $\mathbb{C}$ sono anelli commutativi con le operazioni abituali. Gli assiomi sono le regole dell'aritmetica.
 2. Ogni [[field|campo]] di A1 (@def:field) è un anello commutativo. Un campo richiede di più: ogni elemento non nullo ha un inverso.
-3. L'anello $\mathbb{Z}/n$ per $n \geq 1$ è l'insieme $\{0, 1, \dots, n - 1\}$ delle [[residue-class|classi di resto]] modulo $n$, con addizione e moltiplicazione modulo $n$. Queste operazioni sono ben definite per la @prop:pc-congruence-arithmetic di F1. Gli assiomi valgono in $\mathbb{Z}/n$ perché valgono in $\mathbb{Z}$.
+3. L'anello $\mathbb{Z}/n$ per $n \geq 1$ è l'insieme $\{0, 1, \dots, n - 1\}$ delle [[residue-class|classi di resto]] modulo $n$, con addizione e moltiplicazione modulo $n$. Queste operazioni sono ben definite per la @prop:pc-congruence-arithmetic. Gli assiomi valgono in $\mathbb{Z}/n$ perché valgono in $\mathbb{Z}$.
 :::
 
 La @fig:rng-two-tables scrive le due tabelle di $\mathbb{Z}/6$. La tabella dell'addizione è quella di un gruppo ciclico: ogni riga è la riga precedente spostata di una posizione. La tabella della moltiplicazione non ha uno schema del genere. La sua riga di $0$ è tutta $0$, la riga di $1$ riproduce le intestazioni, e le righe di $2$, $3$ e $4$ ripetono alcuni valori e ne omettono altri.

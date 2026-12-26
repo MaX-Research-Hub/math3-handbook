@@ -66,7 +66,7 @@ Gli ideali $m_i \mathbb{Z}$ sono a due a due coprimi per l'@ex:rcrt-coprime-z, e
 ::: lean cor:rcrt-f1
 :::
 
-Il corollario contiene il @thm:chinese-remainder e il @cor:pc-crt-many di F1. Contiene anche l'isomorfismo di gruppi $\mathbb{Z}/mn \cong \mathbb{Z}/m \times \mathbb{Z}/n$ di A3 (@thm:sdp-crt), poiché un isomorfismo di anelli rispetta l'addizione. La dimostrazione fornisce un metodo. Poiché $M_i = M / m_i$ è coprimo con $m_i$, ammette un inverso $u_i$ modulo $m_i$, e $e_i = u_i M_i$ appartiene a $M_i \mathbb{Z}$, il prodotto degli altri ideali.
+Il corollario contiene il @thm:chinese-remainder e il @cor:pc-crt-many. Contiene anche l'isomorfismo di gruppi $\mathbb{Z}/mn \cong \mathbb{Z}/m \times \mathbb{Z}/n$ di A3 (@thm:sdp-crt), poiché un isomorfismo di anelli rispetta l'addizione. La dimostrazione fornisce un metodo. Poiché $M_i = M / m_i$ è coprimo con $m_i$, ammette un inverso $u_i$ modulo $m_i$, e $e_i = u_i M_i$ appartiene a $M_i \mathbb{Z}$, il prodotto degli altri ideali.
 
 ::: algorithm alg:rcrt-integers (Ricostruire un intero dai suoi resti)
 1. $M \gets m_1 m_2 \cdots m_k$, $x \gets 0$

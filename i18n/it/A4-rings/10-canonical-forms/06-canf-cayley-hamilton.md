@@ -50,7 +50,7 @@ Sia $A$ simile a $\operatorname{diag}(\lambda_1, \dots, \lambda_n)$. Allora $V_A
 Viceversa, sia $m_A = (x - \lambda_1) \cdots (x - \lambda_k)$ con i $\lambda_j$ distinti. Ciascun divisore elementare è una potenza di un fattore irriducibile di un certo $d_i$, e $d_i \mid m_A$. Quindi ogni divisore elementare è uno degli $x - \lambda_j$, elevato alla potenza $1$. Per il @thm:snf-elementary, $V_A$ è una somma diretta di moduli $F[x]/(x - \lambda_j)$, ciascuno di dimensione $1$ con $x$ che agisce come $\lambda_j$. Un vettore della base da ogni addendo fornisce una base di autovettori.
 :::
 
-Questo è il @thm:minp-diagonalizable di A2, ora visto attraverso i divisori elementari. Nel linguaggio della forma di Jordan, $A$ è diagonalizzabile esattamente quando $\chi_A$ si spezza e ogni blocco di Jordan ha dimensione $1$.
+Questo è il @thm:minp-diagonalizable, ora visto attraverso i divisori elementari. Nel linguaggio della forma di Jordan, $A$ è diagonalizzabile esattamente quando $\chi_A$ si spezza e ogni blocco di Jordan ha dimensione $1$.
 
 ::: example ex:canf-cayley-hamilton (Leggere i polinomi)
 1. La matrice $B$ dell'@ex:canf-rational ha i fattori invarianti $x - 1$ e $(x - 1)(x^2 + 1)$. Quindi $\chi_B = (x - 1)^2 (x^2 + 1)$ e $m_B = (x - 1)(x^2 + 1)$. Su $\mathbb{Q}$ e $\mathbb{R}$, $m_B$ ha il fattore irriducibile $x^2 + 1$, quindi $B$ non è diagonalizzabile. Su $\mathbb{C}$, $m_B = (x - 1)(x - i)(x + i)$ ha radici distinte, quindi $B$ è diagonalizzabile su quel campo.

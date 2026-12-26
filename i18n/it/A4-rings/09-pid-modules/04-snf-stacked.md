@@ -47,7 +47,7 @@ $$ \varphi(a_1 e_1 + \dots + a_n e_n) = (a_1 + (d_1), \dots, a_r + (d_r), a_{r+1
 è ben definita, poiché gli $e_i$ formano una base, ed è un omomorfismo suriettivo. Il suo nucleo è formato dagli $\sum a_i e_i$ con $d_i \mid a_i$ per $i \leq r$ e $a_i = 0$ per $i > r$. Questi sono le combinazioni di $d_1 e_1, \dots, d_r e_r$, cioè $N$. Il primo teorema di isomorfismo (@thm:modh-isomorphism-theorems) dà il risultato.
 :::
 
-Su $\mathbb{Z}$ con $r = n$, il quoziente ha $|d_1 d_2 \cdots d_n|$ elementi, e questo è $|\det A|$ per ogni matrice $A$ le cui colonne formano una base di $N$, per la @prop:snf-minors. È la @prop:fab-index-det di A3.
+Su $\mathbb{Z}$ con $r = n$, il quoziente ha $|d_1 d_2 \cdots d_n|$ elementi, e questo è $|\det A|$ per ogni matrice $A$ le cui colonne formano una base di $N$, per la @prop:snf-minors. È la @prop:fab-index-det.
 
 ::: check chk:snf-stacked
 1. Sia $N \subseteq \mathbb{Z}^2$ generato da $(2, 0)$ e $(0, 3)$. Dimostra che $e_1 = (2, 3)$, $e_2 = (1, 1)$ con $d_1 = 1$, $d_2 = 6$ sono basi adattate per $N$.

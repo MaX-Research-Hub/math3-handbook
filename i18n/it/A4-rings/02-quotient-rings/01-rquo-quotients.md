@@ -31,7 +31,7 @@ Viceversa, supponiamo che la regola sia ben definita, e siano $x \in I$ e $r \in
 ::: lean prop:rquo-well-defined
 :::
 
-La dimostrazione è quella della @prop:hom-quotient-group in A3, con un prodotto al posto della legge di gruppo. Lì la normalità rendeva ben definito il prodotto delle classi laterali. Qui lo stesso lavoro lo fa la proprietà di assorbimento della @def:rng-ideal.
+La dimostrazione è quella della @prop:hom-quotient-group, con un prodotto al posto della legge di gruppo. Lì la normalità rendeva ben definito il prodotto delle classi laterali. Qui lo stesso lavoro lo fa la proprietà di assorbimento della @def:rng-ideal.
 
 ::: definition def:rquo-quotient-ring (Anello quoziente)
 Sia $I$ un ideale di $R$. L'insieme $R/I$ delle classi laterali $a + I$, con la somma $(a + I) + (b + I) = (a + b) + I$ e il prodotto dell'@eq:rquo-product, è l'**anello quoziente** di $R$ per $I$, che si legge «$R$ modulo $I$». L'applicazione $\pi : R \to R/I$, $\pi(a) = a + I$, è l'applicazione quoziente.

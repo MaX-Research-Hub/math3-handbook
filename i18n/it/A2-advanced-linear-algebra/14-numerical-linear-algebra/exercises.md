@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ::: exercise exr:nla-epsilon {level=1}
 1. Il formato `float32` conserva 24 cifre binarie e `bfloat16` ne conserva 8. Trova $\varepsilon_{\mathrm{mach}}$ e $u$ per ciascuno, e il numero di cifre decimali corrette che promettono.
-2. In `float64`, quanto vale $\operatorname{fl}(1 + u)$? Usa la regola del @rem:num-ieee per un caso di parità.
+2. In `float64`, quanto vale $\operatorname{fl}(1 + u)$? Usa la regola dell'@rem:num-ieee per un caso di parità.
 3. Il numero $\varepsilon_{\mathrm{mach}}$ è il più piccolo $x > 0$ tale che $\operatorname{fl}(1 + x) > 1$?
 :::
 

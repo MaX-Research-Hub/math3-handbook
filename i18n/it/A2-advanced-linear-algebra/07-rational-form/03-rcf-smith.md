@@ -16,7 +16,7 @@ Sia $M$ una matrice $m \times k$ a elementi in $F[x]$. Le operazioni elementari 
 2. moltiplicare una riga per una costante non nulla $c$ in $F$;
 3. aggiungere $q$ volte una riga a un'altra riga, dove $q$ è un polinomio in $F[x]$.
 
-Le operazioni sulle colonne sono le stesse con le colonne. Ogni operazione ha un'inversa dello stesso tipo: la terza si annulla con $-q$. Ogni operazione è il prodotto per una matrice elementare su $F[x]$, a sinistra per le righe e a destra per le colonne. Due matrici sono [equivalenti su F[x]]{.idx}(e si scrive $M \approx N$) quando una successione finita di operazioni elementari trasforma $M$ in $N$. Allora $N = PMQ$ con $P$ e $Q$ prodotti di matrici elementari, e $\det P$ e $\det Q$ sono costanti non nulle.
+Le operazioni sulle colonne sono le stesse con le colonne. Ogni operazione ha un'inversa dello stesso tipo: la terza si annulla con $-q$. Ogni operazione è il prodotto per una matrice elementare su $F[x]$, a sinistra per le righe e a destra per le colonne. Due matrici sono [equivalenti su F[x]]{.idx} (e si scrive $M \approx N$) quando una successione finita di operazioni elementari trasforma $M$ in $N$. Allora $N = PMQ$ con $P$ e $Q$ prodotti di matrici elementari, e $\det P$ e $\det Q$ sono costanti non nulle.
 
 Moltiplicare una riga per $x$ non è permesso. La sua inversa moltiplicherebbe per $1/x$, che non è un polinomio.
 

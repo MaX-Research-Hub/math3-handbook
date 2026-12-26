@@ -17,7 +17,7 @@ Un **campo finito** è un campo con un numero finito di elementi. Un campo finit
 ::: lean def:ffld-finite-field
 :::
 
-Un campo finito $F$ non può contenere $\mathbb{Q}$, quindi la sua caratteristica è un numero primo $p$, e il suo campo primo è $\mathbb{F}_p$. Allora $F$ è uno spazio vettoriale su $\mathbb{F}_p$ di qualche dimensione finita $n$, e ha $p^n$ elementi. Questo è l'enunciato della @prop:fld-finite-field-size di A2. Nel linguaggio del Capitolo 1, $F/\mathbb{F}_p$ è un'estensione finita di grado $n$.
+Un campo finito $F$ non può contenere $\mathbb{Q}$, quindi la sua caratteristica è un numero primo $p$, e il suo campo primo è $\mathbb{F}_p$. Allora $F$ è uno spazio vettoriale su $\mathbb{F}_p$ di qualche dimensione finita $n$, e ha $p^n$ elementi. Questo è l'enunciato della @prop:fld-finite-field-size. Nel linguaggio del Capitolo 1, $F/\mathbb{F}_p$ è un'estensione finita di grado $n$.
 
 Quindi nessun campo ha 6, 10 o 12 elementi. Resta la domanda inversa: per quali potenze di primi $q = p^n$ esiste un campo con $q$ elementi, e quanti sono? La @sec:ffld-exist risponde: esattamente uno per ogni $q$, a meno di isomorfismo.
 

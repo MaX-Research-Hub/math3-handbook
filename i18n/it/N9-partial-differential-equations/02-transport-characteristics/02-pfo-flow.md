@@ -63,10 +63,10 @@ $$ u(x, t) = \begin{cases} \big( t + \tfrac1x \big)^2 & \text{se } x < 0 \text{ 
 L'@alg:pfo-characteristics trasforma l'@eq:pfo-flow-solution in un calcolo. Segue la particella a ritroso da $(x, t)$ fino al tempo $0$, con il metodo classico di Runge-Kutta di ordine 4 (@prop:dep-rk4-order), e legge $g$ in quel punto.
 
 ::: algorithm alg:pfo-characteristics (La soluzione in un punto)
-1. in ingresso il campo $b$, il valore iniziale $g$, un punto $x$, un tempo $t > 0$ e un numero $N$ di passi
-2. poni $s = -t/N$ e $y = x$
-3. ripeti $N$ volte: calcola $k_1 = b(y)$, $k_2 = b(y + \frac s2 k_1)$, $k_3 = b(y + \frac s2 k_2)$ e $k_4 = b(y + sk_3)$, e poni $y = y + \frac s6 (k_1 + 2k_2 + 2k_3 + k_4)$
-4. restituisci $g(y)$
+1. In ingresso: il campo $b$, il valore iniziale $g$, un punto $x$, un tempo $t > 0$ e un numero $N$ di passi
+2. Poni $s = -t/N$ e $y = x$
+3. Ripeti $N$ volte: calcola $k_1 = b(y)$, $k_2 = b(y + \frac s2 k_1)$, $k_3 = b(y + \frac s2 k_2)$ e $k_4 = b(y + sk_3)$, e poni $y = y + \frac s6 (k_1 + 2k_2 + 2k_3 + k_4)$
+4. Restituisci $g(y)$
 :::
 
 ```go file=examples/N9/transport/transport.go region=characteristics

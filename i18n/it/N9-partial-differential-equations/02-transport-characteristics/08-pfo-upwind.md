@@ -76,9 +76,9 @@ Un gradino si sposta a destra, con numero di Courant $0.8$, dopo $10$ passi di t
 :::
 
 ::: algorithm alg:pfo-upwind (Lo schema upwind su una griglia finita)
-1. in ingresso un elenco $U_0, \dots, U_m$ di valori iniziali, dove $U_0$ è il valore costante che entra da sinistra, il numero di Courant $\lambda \in [0, 1]$ e un numero $K$ di passi
-2. ripeti $K$ volte: per $j = m, m - 1, \dots, 1$ poni $U_j = (1 - \lambda) U_j + \lambda U_{j-1}$
-3. restituisci $U_0, \dots, U_m$
+1. In ingresso: un elenco $U_0, \dots, U_m$ di valori iniziali, dove $U_0$ è il valore costante che entra da sinistra, il numero di Courant $\lambda \in [0, 1]$ e un numero $K$ di passi
+2. Ripeti $K$ volte: per $j = m, m - 1, \dots, 1$ poni $U_j = (1 - \lambda) U_j + \lambda U_{j-1}$
+3. Restituisci $U_0, \dots, U_m$
 :::
 
 Il ciclo scorre da destra a sinistra. Così $U_{j-1}$ è ancora il valore vecchio quando si calcola $U_j$, e basta un solo elenco.

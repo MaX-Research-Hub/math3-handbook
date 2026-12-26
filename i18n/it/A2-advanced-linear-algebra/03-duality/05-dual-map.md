@@ -26,7 +26,7 @@ L'applicazione duale. Un funzionale $\psi$ su $W$ e l'applicazione $T$ si combin
 
 L'applicazione duale è chiamata anche trasposta di $T$. Molti libri scrivono $T^{*}$ o $T^{t}$ per essa. Questo volume riserva $T^{*}$ all'aggiunta del Capitolo 8, un'applicazione che richiede un prodotto scalare.
 
-::: example ex:dual-map-matrix-example (L'applicazione duale di un'applicazione da R^2 a R^3)
+::: example ex:dual-map-matrix-example (L'applicazione duale di un'applicazione da $\mathbb{R}^2$ a $\mathbb{R}^3$)
 Sia $T \colon \mathbb{R}^2 \to \mathbb{R}^3$ definita da $T(x, y) = (x + y, 2y, x)$, e sia $\psi(u, v, w) = u - w$ su $\mathbb{R}^3$. Allora
 $$ T'(\psi)(x, y) = \psi(x + y, 2y, x) = (x + y) - x = y . $$
 Nelle righe: $\psi$ è la riga $(1, 0, -1)$, e $T'(\psi)$ è la riga $(0, 1)$. Questa è la riga di $\psi$ moltiplicata per la matrice di $T$:

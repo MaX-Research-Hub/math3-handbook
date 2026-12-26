@@ -28,7 +28,7 @@ Lo **spazio duale** di $V$ è lo spazio $V^{*} = \operatorname{Hom}(V, F)$ dei f
 
 Per la @def:fld-hom-space, $V^{*}$ è uno spazio vettoriale: $(\varphi + \psi)(v) = \varphi(v) + \psi(v)$ e $(c\varphi)(v) = c\,\varphi(v)$. Il suo elemento nullo è il funzionale che manda ogni vettore in 0. Un funzionale è detto anche covettore o forma lineare.
 
-::: example ex:dual-rows (I funzionali su F^n sono righe)
+::: example ex:dual-rows (I funzionali su $F^n$ sono righe)
 Su $F^n$, fissa gli scalari $a_1, \dots, a_n$ e poni
 $$ \varphi(x) = a_1 x_1 + a_2 x_2 + \dots + a_n x_n . $$ {#eq:dual-row}
 Questa applicazione è lineare, quindi è un funzionale. Ogni funzionale su $F^n$ ha questa forma. Sia $e_1, \dots, e_n$ la [[standard-basis|base canonica]] e poniamo $a_j = \varphi(e_j)$. Allora $\varphi(x) = \varphi(\sum_j x_j e_j) = \sum_j a_j x_j$. Quindi un funzionale su $F^n$ è una riga $(a_1, \dots, a_n)$, e $\varphi(x)$ è il prodotto della riga per la colonna $x$. In particolare, le funzioni coordinate $x \mapsto x_j$ sono funzionali.

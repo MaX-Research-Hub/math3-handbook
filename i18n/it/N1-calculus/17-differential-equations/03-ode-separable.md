@@ -27,7 +27,7 @@ La funzione $G$ è continua con $G(x_0) = 0$, e $H(J_0)$ è un intervallo aperto
 ::: lean prop:ode-separable
 :::
 
-::: example ex:ode-separable-blowup (L'equazione y' = y^2)
+::: example ex:ode-separable-blowup (L'equazione $y' = y^2$)
 Risolvi $y' = y^2$, $y(0) = 1$. Con $g = 1$ e $h(y) = y^2$, otteniamo $\int_1^y dt/t^2 = 1 - 1/y$ e $G(x) = x$. Quindi $1 - 1/y = x$, e
 $$ y(x) = \frac{1}{1 - x} \qquad (x < 1) . $$
 La soluzione esiste su $(-\infty, 1)$ e tende a $\infty$ per $x \to 1$. Per $y(0) = y_0 > 0$ gli stessi passi danno $y = y_0/(1 - y_0 x)$, che si interrompe in $x = 1/y_0$: più grande è il valore iniziale, prima arriva la fine.

@@ -1,5 +1,5 @@
 ---
-title: La copia di sl_2 di una radice
+title: La copia di $\mathfrak{sl}_2$ di una radice
 source: content/A9-lie-algebras/06-root-space-decomposition/06-rtsp-sl2.md
 source_hash: "84fbbccc"
 translator: agent

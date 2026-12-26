@@ -1,5 +1,5 @@
 ---
-title: Le rappresentazioni di sl_2
+title: Le rappresentazioni di $\mathfrak{sl}_2$
 source: content/A9-lie-algebras/02-sl2-representations/index.md
 source_hash: "16f3673e"
 translator: agent

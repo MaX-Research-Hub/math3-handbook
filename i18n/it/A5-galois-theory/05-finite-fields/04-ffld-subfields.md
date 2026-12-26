@@ -50,7 +50,7 @@ Il Capitolo 6 disegnerà un secondo diagramma accanto ai sottocampi: i sottogrup
 
 Il sottocampo $\mathbb{F}_{p^m}$ è l'insieme dei punti fissi dell'applicazione $a \mapsto a^{p^m}$. L'insieme dei punti fissi ha senso per ogni $m$, non solo per i divisori di $n$.
 
-::: example ex:ffld-fixed-points (Punti fissi di a ↦ a^(2^m) nel campo con 4096 elementi)
+::: example ex:ffld-fixed-points (Punti fissi di $a \mapsto a^{2^m}$ nel campo con 4096 elementi)
 In $\mathbb{F}_{2^{12}}$, le soluzioni di $a^{2^5} = a$ sono le radici di $x^{32} - x$ che giacciono nel campo. Sono i punti fissi dell'omomorfismo $\operatorname{Fr}^5$, quindi formano un sottocampo $E$. Sia $\operatorname{Fr}^5$ sia $\operatorname{Fr}^{12}$ sono l'identità su $E$, e $1 = 5 \cdot 5 - 2 \cdot 12$. Quindi $\operatorname{Fr} = (\operatorname{Fr}^5)^5 \circ (\operatorname{Fr}^{12})^{-2}$ è l'identità anche su $E$. Perciò $E = \mathbb{F}_2$, e solo $0$ e $1$ soddisfano $a^{32} = a$. In generale le soluzioni di $a^{2^m} = a$ in $\mathbb{F}_{2^{12}}$ formano $\mathbb{F}_{2^{\gcd(m, 12)}}$. Il pacchetto `gf` le conta per $m = 1, 2, 3, 4, 5, 6, 8$ e $12$.
 :::
 

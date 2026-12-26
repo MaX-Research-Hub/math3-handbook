@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-## Copie di sl_2 in un'algebra di Lie
+## Copie di $\mathfrak{sl}_2$ in un'algebra di Lie
 
 ::: definition def:sltw-triple (Terna sl2)
 Sia $L$ un'algebra di Lie su $\mathbb{C}$. Una **terna sl2** in $L$ è una terna $(x, t, y)$ di elementi di $L$, non tutti nulli, tale che
@@ -20,7 +20,7 @@ Questi sono i commutatori dell'@eq:lalg-sl2-table con $x, t, y$ al posto di $e, 
 
 Se $V$ è un modulo su $L$, allora $\mathfrak{sl}_2$ agisce su $V$ tramite $zv = \varphi(z)v$. Perciò per la @prop:sltw-symmetric, $t$ ha autovalori interi su ogni modulo di $L$ di dimensione finita. Se $\dim L$ è finita, ciò include $\operatorname{ad} t$ su $L$.
 
-## Due terne in sl_3
+## Due terne in $\mathfrak{sl}_3$
 
 ::: example ex:sltw-triples-sl3 (Una terna su una coppia di indici, e la terna principale)
 Per $i \ne j$ le unità matriciali danno la terna $(E_{ij}, E_{ii} - E_{jj}, E_{ji})$ in $\mathfrak{sl}_n$. Per $i = 1$ e $j = 2$ in $\mathfrak{sl}_3$ questa è

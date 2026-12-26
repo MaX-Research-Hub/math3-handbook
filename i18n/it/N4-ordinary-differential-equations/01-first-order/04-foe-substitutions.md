@@ -54,7 +54,7 @@ $$ y' + p(t) \, y = q(t) \, y^n $$ {#eq:foe-bernoulli}
 
 Per $n = 0$ o $n = 1$ l'equazione è lineare. Per altri valori di $n$ non lo è, ma la potenza $y^{1 - n}$ soddisfa un'equazione lineare.
 
-::: proposition prop:foe-bernoulli (La sostituzione w = y^{1-n})
+::: proposition prop:foe-bernoulli (La sostituzione $w = y^{1-n}$)
 Sia $y$ una funzione positiva e derivabile su un intervallo $J$, e sia $w = y^{1 - n}$. Allora $y$ risolve l'@eq:foe-bernoulli su $J$ se e solo se $w$ risolve l'equazione lineare
 $$ w' + (1 - n) \, p(t) \, w = (1 - n) \, q(t) . $$ {#eq:foe-bernoulli-linear}
 :::

@@ -8,9 +8,9 @@ reviewed_by: ""
 
 I campi della @sec:ffld-order dipendono da una scelta di polinomio irriducibile. Questa sezione mostra che la scelta non conta. Ogni campo con $q$ elementi è il campo di spezzamento dell'unico polinomio $x^q - x$ su $\mathbb{F}_p$.
 
-## Ogni elemento è radice di x^q − x
+## Ogni elemento è radice di $x^q - x$
 
-::: proposition prop:ffld-roots-xq (Gli elementi di un campo finito sono le radici di x^q − x)
+::: proposition prop:ffld-roots-xq (Gli elementi di un campo finito sono le radici di $x^q - x$)
 Sia $F$ un campo finito con $q$ elementi. Allora $a^q = a$ per ogni $a \in F$, e
 $$ x^q - x = \prod_{a \in F} (x - a) \quad \text{in } F[x] . $$
 :::
@@ -26,7 +26,7 @@ Per $F = \mathbb{F}_p$ la proposizione è il piccolo teorema di Fermat, $a^p = a
 
 ## Esistenza
 
-::: theorem thm:ffld-existence (Esiste un campo con p^n elementi)
+::: theorem thm:ffld-existence (Esiste un campo con $p^n$ elementi)
 Sia $p$ un primo, $n \geq 1$ e $q = p^n$. Sia $L$ un campo di spezzamento di $x^q - x$ su $\mathbb{F}_p$. Allora le radici di $x^q - x$ in $L$ sono distinte e formano un sottocampo, e questo sottocampo è $L$. Quindi $L$ è un campo con esattamente $q$ elementi.
 :::
 

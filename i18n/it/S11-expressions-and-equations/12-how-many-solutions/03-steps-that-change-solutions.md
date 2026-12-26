@@ -32,7 +32,7 @@ Tabelle dei valori dei due membri di $x^2 = 3x$ e di $x = 3$. L'equazione inizia
 
 Dividere per $x$ è dividere per $0$ quando $x = 0$. Il teorema del Capitolo 5 ammette solo un numero diverso da $0$, quindi non copre questo passo. Il modo sicuro è distinguere due casi.
 
-::: example ex:how-two-cases (Risolvere x^2 = 3x con due casi)
+::: example ex:how-two-cases (Risolvere $x^2 = 3x$ con due casi)
 Passo 1: il caso $x = 0$. Sostituisci $0$ in entrambi i membri: $0^2 = 0$ e $3 \cdot 0 = 0$. I membri coincidono, quindi $0$ è una soluzione.
 
 Passo 2: il caso $x \ne 0$. Ora $x$ è un numero diverso da $0$, quindi puoi dividere entrambi i membri per esso. Ottieni $x = 3$, e $3$ non è $0$, quindi appartiene a questo caso. Verifica: $3^2 = 9$ e $3 \cdot 3 = 9$.

@@ -20,7 +20,7 @@ $$ W^0 = \{ \varphi \in V^{*} : \varphi(w) = 0 \text{ per ogni } w \in W \} . $$
 
 $W^0$ è un sottospazio di $V^{*}$: se $\varphi$ e $\psi$ sono nulli su $W$, lo sono anche $\varphi + \psi$ e $c\varphi$. Due casi sono ovvi: $\{0\}^0 = V^{*}$ e $V^0 = \{0\}$. Più grande è il sottospazio, più condizioni deve soddisfare un funzionale, quindi più piccolo è l'annullatore: se $W_1 \subseteq W_2$, allora $W_2^0 \subseteq W_1^0$.
 
-::: example ex:dual-annihilator-line (L'annullatore di una retta in R^3)
+::: example ex:dual-annihilator-line (L'annullatore di una retta in $\mathbb{R}^3$)
 Sia $L$ la retta generata da $w = (1, 1, 1)$ in $\mathbb{R}^3$. Un funzionale $\varphi(x, y, z) = ax + by + cz$ si annulla su $L$ esattamente quando $\varphi(w) = a + b + c = 0$. Quindi $L^0$ è il piano $a + b + c = 0$ nello spazio delle righe $(a, b, c)$. Ha dimensione 2, con base $\varphi_1 = x - y$ e $\varphi_2 = y - z$. I nuclei di $\varphi_1$ e $\varphi_2$ sono due piani per $L$, e $L$ è la loro intersezione.
 :::
 

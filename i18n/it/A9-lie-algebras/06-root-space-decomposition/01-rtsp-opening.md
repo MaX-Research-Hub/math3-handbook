@@ -1,5 +1,5 @@
 ---
-title: La diagonale di sl_3
+title: La diagonale di $\mathfrak{sl}_3$
 source: content/A9-lie-algebras/06-root-space-decomposition/01-rtsp-opening.md
 source_hash: "2e7aaadd"
 translator: agent

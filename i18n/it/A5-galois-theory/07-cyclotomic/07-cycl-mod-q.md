@@ -32,7 +32,7 @@ Il punto 1 è il caso $e = 1$. Il punto 2 è il caso $e = \varphi(n)$, quando le
 
 La dimostrazione è la corrispondenza di Galois in piccolo. L'automorfismo di Frobenius di $F$ agisce sulle radici primitive come $\beta \mapsto \beta^q$, l'azione di $q \in (\mathbb{Z}/n\mathbb{Z})^\times$. I fattori di $\bar\Phi_n$ corrispondono alle classi laterali del sottogruppo generato da $q$.
 
-::: example ex:cycl-phi7-mod-q (Il polinomio Φ_7 modulo primi piccoli)
+::: example ex:cycl-phi7-mod-q (Il polinomio $\Phi_7$ modulo primi piccoli)
 Le potenze di 2 modulo 7 sono $2, 4, 1$, quindi $e = 3$, e $\Phi_7$ è un prodotto di due polinomi di terzo grado modulo 2:
 $$ x^6 + x^5 + \dots + 1 \equiv (x^3 + x + 1)(x^3 + x^2 + 1) \pmod 2 . $$
 Per $q = 3$ l'ordine è 6, e $\Phi_7$ è irriducibile modulo 3. Per $q = 13$ l'ordine è 2, e si hanno tre fattori di secondo grado. Per $q = 29 = 4 \cdot 7 + 1$ l'ordine è 1, e $\Phi_7$ ha sei radici in $\mathbb{F}_{29}$, gli elementi di ordine 7. La @fig:cycl-mod-q mostra lo schema per i primi minori di 50.

@@ -42,7 +42,7 @@ Nel primo caso $g$ coincide con $r^k$ in $p_1$ e $p_2$. Coincide anche in $p_3$:
 Quindi ogni simmetria è nell'elenco. I $2n$ elementi dell'elenco sono distinti, poiché mandano la coppia $(p_1, p_2)$ in $2n$ coppie diverse. Ciascuna $r^k s$ inverte l'ordine dei vertici attorno al centro, quindi non è una rotazione. Le matrici in fondo a questa sezione mostrano che è una riflessione.
 :::
 
-## Calcoli in D_n
+## Calcoli in $D_n$
 
 Un prodotto in $D_n$ si calcola con tre regole.
 

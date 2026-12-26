@@ -1,5 +1,5 @@
 ---
-title: Gli stadi V_α
+title: Gli stadi $V_\alpha$
 source: content/F3-set-theory/10-cumulative-hierarchy/01-cum-stages.md
 source_hash: "110bd7ae"
 translator: agent

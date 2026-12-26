@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Per $p = 5$, $7$, $13$ e $17$ i periodi di lunghezza $(p - 1)/2$ hanno dato le radici quadrate di $5$, $-7$, $13$ e $17$. Questa sezione dimostra lo schema per ogni primo dispari e poi colloca ogni campo quadratico dentro un campo ciclotomico. Il teorema di Kronecker e Weber, enunciato alla fine, dice lo stesso per ogni estensione abeliana di $\mathbb{Q}$.
 
-## Il sottocampo quadratico di Q(ζ_p)
+## Il sottocampo quadratico di $\mathbb{Q}(\zeta_p)$
 
 Sia $p$ un primo dispari. Il gruppo $(\mathbb{Z}/p\mathbb{Z})^\times$ è ciclico di ordine pari $p - 1$. Ha quindi esattamente un sottogruppo di indice 2, l'insieme $S$ dei quadrati, e $\mathbb{Q}(\zeta_p)$ ha esattamente un sottocampo quadratico. Definiamo $\chi(a) = 1$ per $a \in S$ e $\chi(a) = -1$ altrimenti. Allora $\chi$ è un omomorfismo su $\{\pm 1\}$ con kernel $S$, e $\chi(-1) = (-1)^{(p-1)/2}$. L'ultimo fatto vale perché $-1 = g^{(p-1)/2}$ per un generatore $g$, e un elemento $g^k$ appartiene a $S$ esattamente quando $k$ è pari.
 
@@ -30,7 +30,7 @@ Quindi $\eta_0 = (-1 \pm \sqrt{p^*})/2$, radice di $x^2 + x + (1 - p^*)/4$. Per 
 Le dodici radici $\zeta^a$, $\zeta = e^{2\pi i/13}$. I quadrati $a = 1, 3, 4, 9, 10, 12$ sono scuri e gli altri chiari. Le somme dei due insiemi sono reali, poiché $-1$ è un quadrato modulo 13, e sono i punti $(-1 \pm \sqrt{13})/2$ sull'asse reale.
 :::
 
-::: pitfall pit:cycl-sqrt-p (La radice quadrata di p può non appartenere a Q(ζ_p))
+::: pitfall pit:cycl-sqrt-p (La radice quadrata di p può non appartenere a $\mathbb{Q}(\zeta_p)$)
 $\mathbb{Q}(\zeta_7)$ contiene $\sqrt{-7}$ ma non $\sqrt 7$. Il suo unico sottocampo quadratico è $\mathbb{Q}(\sqrt{-7})$, e $\sqrt 7 \notin \mathbb{Q}(\sqrt{-7})$. Il campo $\mathbb{Q}(\sqrt 7)$ sta in $\mathbb{Q}(\zeta_{28})$, poiché $\sqrt 7 = -i\sqrt{-7}$ a meno di segno e $i = \zeta_{28}^7$.
 :::
 

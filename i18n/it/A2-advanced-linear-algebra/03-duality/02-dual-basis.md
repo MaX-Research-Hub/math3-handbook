@@ -37,11 +37,11 @@ La seconda formula dice che $\varphi_i(v)$ è la $i$-esima coordinata di $v$, co
 
 La prima formula dell'@eq:dual-expansions dice che le coordinate di un funzionale nella base duale sono i suoi valori sulla base. Le due formule sono l'una lo specchio dell'altra.
 
-## La base duale di F^n
+## La base duale di $F^n$
 
 Sia $b_1, \dots, b_n$ una base di $F^n$, e sia $B$ la matrice con colonne $b_1, \dots, b_n$. È invertibile. Per l'@ex:dual-rows ogni funzionale $\varphi_i$ è una riga. Le condizioni dell'@eq:dual-delta dicono che la riga $i$ per la colonna $j$ di $B$ è $\delta_{ij}$. Metti le righe $\varphi_1, \dots, \varphi_n$ in una matrice $\Phi$. Allora le condizioni dicono $\Phi B = I$, cioè $\Phi = B^{-1}$.
 
-::: algorithm alg:dual-basis (Base duale di una base di F^n)
+::: algorithm alg:dual-basis (Base duale di una base di $F^n$)
 1. forma la matrice $n \times 2n$ $[B \mid I]$, dove le colonne di $B$ sono $b_1, \dots, b_n$
 2. portala in forma a scala ridotta con l'@alg:fld-rref
 3. se il blocco sinistro non è $I$, fermati: i $b_j$ non formano una base

@@ -8,7 +8,7 @@ reviewed_by: ""
 
 I gruppi lineari generali su campi finiti danno sottogruppi di Sylow che si possono scrivere esplicitamente. Per un primo $p$, sia $\mathbb{F}_p$ l'insieme $\mathbb{Z}/p$ con la somma e il prodotto delle classi. È un campo: le regole dell'aritmetica valgono per le classi perché valgono per gli interi, e ogni classe non nulla ha un inverso, poiché ogni classe non nulla appartiene a $U(p)$ (@def:grp-units-mod-n). Il campo $\mathbb{F}_2$ di A1 è il caso $p = 2$. L'algebra lineare su $\mathbb{F}_p$ funziona come su $\mathbb{R}$: una matrice è invertibile esattamente quando le sue colonne sono linearmente indipendenti (@thm:invertible-matrix, con la stessa dimostrazione), e $\mathbb{F}_p^n$ ha $p^n$ vettori.
 
-## L'ordine di GL_n(F_p)
+## L'ordine di $\mathrm{GL}_n(\mathbb{F}_p)$
 
 ::: proposition prop:syl-gl-order (L'ordine del gruppo lineare generale)
 Per un primo $p$ e $n \geq 1$,

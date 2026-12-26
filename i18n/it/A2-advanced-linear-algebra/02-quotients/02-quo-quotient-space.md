@@ -65,7 +65,7 @@ L'estensione esiste per il @thm:fld-basis-exists. Le classi laterali generano: o
 
 Per un piano $W$ in $\mathbb{R}^3$, estendi una base $w_1$, $w_2$ di $W$ con un vettore $v_1$ fuori dal piano. Allora $\mathbb{R}^3/W$ è una retta con base $v_1 + W$, e ogni piano parallelo è $t v_1 + W$ per un unico valore di $t$.
 
-## Calcolare in F^n / W
+## Calcolare in $F^n / W$
 
 Per calcolare in $F^n/W$ abbiamo bisogno di un nome per ogni classe laterale. Sia $W$ lo spazio delle righe di una matrice, e porta la matrice alla sua forma a scala ridotta (@alg:fld-rref). Le sue righe non nulle $r_1, \dots, r_k$ formano una base di $W$, la riga $r_i$ ha l'elemento 1 nella sua colonna pivot $p_i$, e le altre righe hanno 0 in quella colonna. Sottraendo $v_{p_i} r_i$ da $v$ si annulla l'elemento $p_i$ e gli altri elementi pivot restano invariati.
 

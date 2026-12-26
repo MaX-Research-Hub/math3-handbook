@@ -8,9 +8,9 @@ reviewed_by: ""
 
 A4 ha dimostrato che $x^{p^n} - x$ è il prodotto dei polinomi irriducibili monici su $\mathbb{F}_p$ il cui grado divide $n$ (@prop:irrt-frobenius-product), e li ha contati. Ora che abbiamo il campo $\mathbb{F}_{p^n}$, per la formula del prodotto bastano poche righe. La stessa idea fornisce un criterio rapido di irriducibilità.
 
-## I fattori di x^(p^n) − x
+## I fattori di $x^{p^n} - x$
 
-::: theorem thm:ffld-factor-xq (Scomposizione di x^(p^n) − x)
+::: theorem thm:ffld-factor-xq (Scomposizione di $x^{p^n} - x$)
 Sia $p$ un primo e $n \geq 1$. In $\mathbb{F}_p[x]$,
 $$ x^{p^n} - x = \prod g , $$
 dove $g$ varia tra i polinomi irriducibili monici su $\mathbb{F}_p$ il cui grado divide $n$, ciascuno preso una volta.
@@ -39,7 +39,7 @@ Circa un polinomio monico di grado $n$ su $n$ è irriducibile. Quindi una ricerc
 
 Il teorema vale con qualsiasi campo finito al posto di $\mathbb{F}_p$, con la stessa dimostrazione. Su $\mathbb{F}_{p^m}$, il polinomio $x^{p^{mk}} - x$ è il prodotto dei polinomi irriducibili monici su $\mathbb{F}_{p^m}$ il cui grado divide $k$.
 
-::: example ex:ffld-x16-over-f4 (I fattori di x^16 − x sul campo con quattro elementi)
+::: example ex:ffld-x16-over-f4 (I fattori di $x^{16} - x$ sul campo con quattro elementi)
 Su $\mathbb{F}_2$, $x^{16} - x$ ha i sei fattori della @fig:ffld-xq-factor. Su $\mathbb{F}_4$ è il prodotto dei polinomi irriducibili monici di grado 1 e 2 su $\mathbb{F}_4$. Ce ne sono 4 di grado 1 e $(16 - 4)/2 = 6$ di grado 2, con $4 + 12 = 16$. Ogni fattore di quarto grado su $\mathbb{F}_2$ si scompone in due polinomi di secondo grado su $\mathbb{F}_4$. Per esempio $x^4 + x + 1 = (x^2 + x + \alpha)(x^2 + x + \alpha + 1)$, dove $\alpha^2 = \alpha + 1$ in $\mathbb{F}_4$.
 :::
 

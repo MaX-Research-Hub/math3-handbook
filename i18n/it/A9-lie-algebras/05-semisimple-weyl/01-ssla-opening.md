@@ -30,7 +30,7 @@ Sia
 $$ x = \begin{bmatrix} 1 & 1 & 1 \\ 0 & 1 & 0 \\ 0 & 0 & -2 \end{bmatrix} \in \mathfrak{sl}_3(\mathbb{C}) . $$
 Il suo polinomio caratteristico è $(t - 1)^2(t + 2)$. La [[jordan-chevalley-decomposition|scomposizione di Jordan-Chevalley]] (@thm:minp-jordan-chevalley) scrive $x = s + n$ con $s$ diagonalizzabile, $n$ nilpotente e $sn = ns$. La parte $s$ è un polinomio in $x$. Serve un polinomio $p$ tale che $p(t) - 1$ sia divisibile per $(t - 1)^2$ e $p(-2) = -2$. La scelta $p(t) = 1 - \tfrac13(t - 1)^2$ funziona, poiché $1 - \tfrac13 \cdot 9 = -2$. Quindi
 $$ s = I - \tfrac13(x - I)^2 = \begin{bmatrix} 1 & 0 & 1 \\ 0 & 1 & 0 \\ 0 & 0 & -2 \end{bmatrix}, \qquad n = x - s = \begin{bmatrix} 0 & 1 & 0 \\ 0 & 0 & 0 \\ 0 & 0 & 0 \end{bmatrix} . $$
-Verifichiamo le affermazioni. Il prodotto $(s - I)(s + 2I)$ è $0$, quindi $s$ è diagonalizzabile con autovalori $1, 1, -2$. Inoltre $n^2 = 0$ e $sn = E_{12} = ns$. La matrice $s$ non è la diagonale di $x$: prenderla per la diagonale è l'errore descritto in @pit:minp-diagonal-part.
+Verifichiamo le affermazioni. Il prodotto $(s - I)(s + 2I)$ è $0$, quindi $s$ è diagonalizzabile con autovalori $1, 1, -2$. Inoltre $n^2 = 0$ e $sn = E_{12} = ns$. La matrice $s$ non è la diagonale di $x$: prenderla per la diagonale è l'errore descritto nel @pit:minp-diagonal-part.
 :::
 
 Entrambe le parti hanno traccia $0$, quindi entrambe appartengono a $\mathfrak{sl}_3$ (@fig:ssla-jordan). Ciò vale per ogni $x \in \mathfrak{sl}_n(\mathbb{C})$: $n$ è nilpotente, quindi $\operatorname{tr} n = 0$, e allora $\operatorname{tr} s = \operatorname{tr} x = 0$.

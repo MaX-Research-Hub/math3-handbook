@@ -53,7 +53,7 @@ Queste operazioni per righe non cambiano il determinante (A1, il @thm:det-elimin
 
 Quindi $T$ è ciclico esattamente quando $V$ ammette una base in cui la matrice di $T$ è una matrice compagna. In tal caso $m_T = \chi_T$, per la parte 3. Vale anche il viceversa: se $m_T = \chi_T$, allora $T$ è ciclico (@cor:rcf-cyclic-test, nella Sezione 7.5).
 
-::: example ex:rcf-cyclic-three (Un vettore ciclico in R^3)
+::: example ex:rcf-cyclic-three (Un vettore ciclico in $\mathbb{R}^3$)
 Sia $A = \begin{bmatrix} 2 & 1 & 0 \\ 0 & 2 & 0 \\ 0 & 0 & 3 \end{bmatrix}$, la matrice della @fig:minp-krylov nel Capitolo 5. Lì, $v = (1, 1, 0)$ dava $m_{A,v} = (x - 2)^2$, quindi $Z(v)$ è un piano. Ora prendiamo $v = (1, 1, 1)$:
 $$ v = (1, 1, 1), \quad Av = (3, 2, 3), \quad A^2 v = (8, 4, 9), \quad A^3 v = (20, 8, 27). $$
 I primi tre sono linearmente indipendenti: il loro determinante è $-1$. Quindi $Z(v) = \mathbb{R}^3$ e $v$ è un vettore ciclico. Il quarto è $A^3 v = 7A^2 v - 16 Av + 12 v$. Quindi $m_{A,v} = x^3 - 7x^2 + 16x - 12 = (x - 2)^2 (x - 3)$. Con la base $v, Av, A^2 v$ come colonne di $S$,

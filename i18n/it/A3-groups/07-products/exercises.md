@@ -62,7 +62,7 @@ Usa il pacchetto `products` per costruire $G = \mathbb{Z}/3 \rtimes \mathbb{Z}/4
 
 ::: exercise exr:sdp-aut-v4 {level=2}
 1. Dimostra che ogni automorfismo di $V_4 = \{e, a, b, c\}$ permuta $a$, $b$ e $c$, e che ogni permutazione di $a$, $b$ e $c$ determina un automorfismo. Concludi che $\operatorname{Aut}(V_4) \cong S_3$.
-2. Usa la @chk:sdp-extensions per dimostrare che $S_4 \cong V_4 \rtimes_\varphi S_3$, dove $\varphi$ è questo isomorfismo.
+2. Usa il @chk:sdp-extensions per dimostrare che $S_4 \cong V_4 \rtimes_\varphi S_3$, dove $\varphi$ è questo isomorfismo.
 :::
 
 ::: exercise exr:sdp-wreath-action {level=2}

@@ -92,7 +92,7 @@ reviewed_by: ""
 
 ::: solution exr:sdp-aut-v4
 1. Un automorfismo conserva gli ordini, quindi manda i tre elementi di ordine 2 in elementi di ordine 2. È determinato da queste immagini, dunque $\operatorname{Aut}(V_4)$ si immerge in $S_3$. Viceversa, il prodotto di due elementi distinti di $\{a, b, c\}$ è il terzo. Una permutazione $\pi$ di $\{a, b, c\}$ con $\pi(e) = e$ conserva questa regola, quindi è un omomorfismo. Perciò $\operatorname{Aut}(V_4) \cong S_3$.
-2. Per la @chk:sdp-extensions, $S_4 \cong V \rtimes_\varphi H$ con $H$ lo stabilizzatore di 4, che agisce per coniugio. Se $h \in H$ commuta con $(1\ 2)(3\ 4)$, allora $(h(1)\ h(2))(h(3)\ 4) = (1\ 2)(3\ 4)$, quindi $h(3) = 3$. Allo stesso modo $h$ fissa 2 e 1, dunque $h = e$. Perciò $H \to \operatorname{Aut}(V)$ è iniettiva ed è suriettiva poiché entrambi i gruppi hanno ordine 6.
+2. Per il @chk:sdp-extensions, $S_4 \cong V \rtimes_\varphi H$ con $H$ lo stabilizzatore di 4, che agisce per coniugio. Se $h \in H$ commuta con $(1\ 2)(3\ 4)$, allora $(h(1)\ h(2))(h(3)\ 4) = (1\ 2)(3\ 4)$, quindi $h(3) = 3$. Allo stesso modo $h$ fissa 2 e 1, dunque $h = e$. Perciò $H \to \operatorname{Aut}(V)$ è iniettiva ed è suriettiva poiché entrambi i gruppi hanno ordine 6.
 :::
 
 ::: solution exr:sdp-wreath-action

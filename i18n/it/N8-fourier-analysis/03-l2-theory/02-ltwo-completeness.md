@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Sia $\mathcal{T}_N$ lo spazio dei polinomi trigonometrici di grado al più $N$, generato dai vettori ortonormali $e_{-N}, \dots, e_N$. Per $f \in L^2(\mathbb{T})$, la somma parziale $S_N f = \sum_{|n| \le N} \langle e_n, f \rangle e_n$ è la proiezione ortogonale di $f$ su $\mathcal{T}_N$. Quindi $f - S_N f$ è ortogonale a $\mathcal{T}_N$ e per ogni $P \in \mathcal{T}_N$ il teorema di Pitagora dà
 $$ \lVert f - P \rVert_2^2 = \lVert f - S_N f \rVert_2^2 + \lVert S_N f - P \rVert_2^2 , \qquad \lVert f \rVert_2^2 = \sum_{|n| \le N} |\hat f(n)|^2 + \lVert f - S_N f \rVert_2^2 . $$ {#eq:ltwo-projection}
-La prima identità dice che $S_N f$ è la migliore approssimazione di $f$ in $\mathcal{T}_N$. La seconda dà la disuguaglianza di Bessel $\sum_n |\hat f(n)|^2 \le \lVert f \rVert_2^2$ (@prop:hilb-bessel, e @prop:cip-bessel in A2). L'uguaglianza vale esattamente per $\lVert f - S_N f \rVert_2 \to 0$.
+La prima identità dice che $S_N f$ è la migliore approssimazione di $f$ in $\mathcal{T}_N$. La seconda dà la disuguaglianza di Bessel $\sum_n |\hat f(n)|^2 \le \lVert f \rVert_2^2$ (@prop:hilb-bessel, e @prop:cip-bessel). L'uguaglianza vale esattamente per $\lVert f - S_N f \rVert_2 \to 0$.
 
 N7 ha ottenuto questo limite dalla densità dei polinomi trigonometrici, che viene dal teorema di Stone-Weierstrass. Il Capitolo 2 dà direttamente un polinomio trigonometrico vicino a $f$: la media di Fejér $\sigma_N f$ della @def:fejr-cesaro-mean appartiene a $\mathcal{T}_N$, per l'@eq:fejr-fejer-mean.
 

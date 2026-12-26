@@ -63,7 +63,7 @@ La pendenza tende a $\pi = 2\pi M$. La funzione $\frac{\sin 2\pi x}{2\pi x}$ ha 
 A sinistra: $\frac{\sin \pi x}{\pi x}$ e $\frac{\sin 2\pi x}{2\pi x}$ (linea tratteggiata), con le frequenze massime $M = \frac12$ e $M = 1$. A destra: $\ln F(iy)$ per entrambe, con rette tratteggiate di pendenza $2\pi M$ per l'origine. Per $y = 2$ i valori sono $3.752$ e $9.342$, sotto $2\pi$ e $4\pi$.
 :::
 
-Esiste una versione per le distribuzioni, dovuta a Schwartz. Sia $R \ge 0$. Una distribuzione temperata $T$ su $\mathbb{R}$ ha supporto (@sec:lcvx-distributions) in $[-R, R]$ se e solo se $\hat T$ si estende a una funzione intera $F$ con $|F(z)| \le K (1 + |z|)^N e^{2\pi R |\operatorname{Im} z|}$ per qualche $K$ e $N$. Qui non lo dimostriamo; vedi [@hormander1983, Theorem 7.3.1].
+Esiste una versione per le distribuzioni, dovuta a Schwartz. Sia $R \ge 0$. Una distribuzione temperata $T$ su $\mathbb{R}$ ha supporto (@sec:lcvx-distributions) in $[-R, R]$ se e solo se $\hat T$ si estende a una funzione intera $F$ con $|F(z)| \le K (1 + |z|)^N e^{2\pi R |\operatorname{Im} z|}$ per qualche $K$ e $N$. Qui non lo dimostriamo; vedi [@hormander1983, Teorema 7.3.1].
 
 ::: check chk:uncp-paley-wiener
 1. Trova il tipo minimo di $\cos^2 \pi z$.

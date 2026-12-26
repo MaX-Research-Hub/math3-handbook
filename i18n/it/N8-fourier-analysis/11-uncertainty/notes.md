@@ -18,6 +18,6 @@ Il Capitolo 12 chiude il volume. C6, *Elaborazione dei segnali*, tratta le fines
 
 ## Altri libri
 
-[@steinshakarchi2003a, Chapter 5] dimostra la disuguaglianza di Heisenberg per le funzioni di Schwartz, e [@steinshakarchi2003, Chapter 4] dimostra un teorema di Paley-Wiener per funzioni a decadimento moderato. [@hormander1983, Chapter VII] dimostra il teorema di Paley-Wiener-Schwartz.
+[@steinshakarchi2003a, Capitolo 5] dimostra la disuguaglianza di Heisenberg per le funzioni di Schwartz, e [@steinshakarchi2003, Capitolo 4] dimostra un teorema di Paley-Wiener per funzioni a decadimento moderato. [@hormander1983, Capitolo VII] dimostra il teorema di Paley-Wiener-Schwartz.
 
 Mathlib contiene la trasformata della gaussiana complessa come `fourier_gaussian_pi` [@mathlib2026].

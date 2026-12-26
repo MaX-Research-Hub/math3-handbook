@@ -34,7 +34,7 @@ reviewed_by: ""
 
 ::: answer chk:fser-riemann-lebesgue
 1. $\hat f(0) = \frac14$, e per $n \ne 0$, $\hat f(n) = \frac{1}{2\pi} \int_0^{\pi/2} e^{-i n \theta} \, d\theta = \frac{1 - e^{-i n \pi/2}}{2\pi i n}$. Il suo modulo è al più $1/(\pi |n|)$, che tende a $0$.
-2. Sì: $\int_{-\pi}^{\pi} |\theta|^{-1/2} \, d\theta = 4\sqrt\pi$, quindi $\lVert f \rVert_1 = 2/\sqrt\pi$. Il lemma dà $\hat f(n) \to 0$, anche se $f$ non è limitata e la @eq:fser-decay non si applica.
+2. Sì: $\int_{-\pi}^{\pi} |\theta|^{-1/2} \, d\theta = 4\sqrt\pi$, quindi $\lVert f \rVert_1 = 2/\sqrt\pi$. Il lemma dà $\hat f(n) \to 0$, anche se $f$ non è limitata e l'@eq:fser-decay non si applica.
 3. No. Il lemma dà $\hat f(n) \to 0$ per ogni $f \in L^1(\mathbb{T})$.
 :::
 

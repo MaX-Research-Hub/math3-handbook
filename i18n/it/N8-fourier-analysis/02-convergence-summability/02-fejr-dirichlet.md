@@ -14,7 +14,7 @@ $$ D_N(t) = \sum_{n=-N}^{N} e^{int} = 1 + 2 \sum_{k=1}^{N} \cos kt . $$
 ::: lean def:fejr-dirichlet-kernel
 :::
 
-È il nucleo dell'@eq:baire-dirichlet-kernel in N3, e il Capitolo 1 ha scritto $S_N f = D_N * f$.
+È il nucleo dell'@eq:baire-dirichlet-kernel, e il Capitolo 1 ha scritto $S_N f = D_N * f$.
 
 ::: proposition prop:fejr-dirichlet-formula (Le somme parziali come convoluzione) {lean="none: Mathlib has no Dirichlet kernel and no partial sums as a convolution"}
 Sia $f$ integrabile sulla circonferenza e $N \ge 0$.
@@ -82,7 +82,7 @@ $$ L_N = \frac{1}{\pi} \int_0^\pi \frac{|\sin (N + \frac12) t|}{\sin \frac{t}{2}
 Sia $a = 1/(N + \frac12)$. Su $[0, a]$ la funzione integranda è al più $N + \frac12$, quindi questo pezzo è al più $1$. Su $[a, \pi]$ è al più $\frac1t$, con integrale $\log(\pi / a)$.
 :::
 
-L'@alg:omap-lebesgue di N7, ripetuto nel pacchetto, dà $L_{10} = 2.2234$ e $L_{100} = 3.1388$. La differenza $L_N - \frac{4}{\pi^2} \log N$ è vicina a $1.27$ per $N = 100$ e $N = 1000$, quindi $\frac{4}{\pi^2}$ è la costante giusta (@fig:fejr-lebesgue).
+L'@alg:omap-lebesgue, ripetuto nel pacchetto, dà $L_{10} = 2.2234$ e $L_{100} = 3.1388$. La differenza $L_N - \frac{4}{\pi^2} \log N$ è vicina a $1.27$ per $N = 100$ e $N = 1000$, quindi $\frac{4}{\pi^2}$ è la costante giusta (@fig:fejr-lebesgue).
 
 ::: figure fig:fejr-lebesgue {fig=n8-fejr-lebesgue width=0.95}
 Le costanti di Lebesgue $L_N$ per $N = 1, \dots, 100$ (punti) rispetto a $\frac{4}{\pi^2} \log N$ e $\frac{4}{\pi^2} \log N + 1.27$ (curve).

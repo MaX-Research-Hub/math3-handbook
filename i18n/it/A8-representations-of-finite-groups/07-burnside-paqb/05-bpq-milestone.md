@@ -58,7 +58,7 @@ La @fig:bpq-proof mostra come i risultati del capitolo confluiscono nella dimost
 I risultati del capitolo che conducono al teorema di Burnside. Una freccia va da un risultato a uno che lo usa. Per mantenere chiara la figura, la maggior parte degli utilizzi successivi del @thm:bpq-ring e della @prop:bpq-rational non è rappresentata. Le caselle a sinistra riguardano gli interi algebrici, le caselle al centro riguardano i caratteri, e le caselle a destra sono i fatti di A3 sui centri e sui sottogruppi di Sylow.
 :::
 
-Con il @lem:solv-simple, il teorema afferma che un gruppo semplice non abeliano ha ordine con almeno tre fattori primi. Questo è l'enunciato della @fig:bpq-orders. L'ordine $60 = 2^2 \cdot 3 \cdot 5$ di $A_5$ ne ha tre, e il @thm:alt-a5-simple di A3 mostra che tre bastano.
+Con il @lem:solv-simple, il teorema afferma che un gruppo semplice non abeliano ha ordine con almeno tre fattori primi. Questo è l'enunciato della @fig:bpq-orders. L'ordine $60 = 2^2 \cdot 3 \cdot 5$ di $A_5$ ne ha tre, e il @thm:alt-a5-simple mostra che tre bastano.
 
 ::: check chk:bpq-milestone
 1. Quali tra gli ordini $72$, $100$, $120$, $200$ e $360$ sono coperti dal @thm:bpq-burnside?

@@ -46,7 +46,7 @@ Sia $\operatorname{char} k = p$.
 
 Per $S_4$ e $p = 2$, il punto 3 si applica al sottogruppo normale $V_4$ di ordine $4$. Quindi gli $\mathbb{F}_2[S_4]$-moduli semplici sono i moduli semplici di $S_4/V_4 \cong S_3$: il modulo banale e il piano $V_0$.
 
-Quanti moduli semplici ci sono? Poiché $k[G]/J$ è semisemplice, il @cor:artw-closed di A6 dà $k[G]/J \cong M_{n_1}(k) \times \dots \times M_{n_l}(k)$ quando $k$ è algebricamente chiuso, con $l$ moduli semplici di dimensioni $n_1, \dots, n_l$. La sezione successiva mostra che $l$ è il numero delle classi $p$-regolari, quindi $l$ è al più il numero delle classi.
+Quanti moduli semplici ci sono? Poiché $k[G]/J$ è semisemplice, il @cor:artw-closed dà $k[G]/J \cong M_{n_1}(k) \times \dots \times M_{n_l}(k)$ quando $k$ è algebricamente chiuso, con $l$ moduli semplici di dimensioni $n_1, \dots, n_l$. La sezione successiva mostra che $l$ è il numero delle classi $p$-regolari, quindi $l$ è al più il numero delle classi.
 
 ::: check chk:modr-indecomposable
 1. Trova la dimensione di $J(\mathbb{F}_2[C_2 \times C_2])$ e una sua base.

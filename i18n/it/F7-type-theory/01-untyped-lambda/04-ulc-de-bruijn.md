@@ -38,7 +38,7 @@ K = λx.λy.x           λ.λ.1
 ```
 
 ::: figure fig:ulc-de-bruijn {fig=f7-ulc-de-bruijn width=1.0}
-A sinistra e a destra, gli alberi di $\lambda x.x(\lambda y.y x)z$ e $\lambda u.u(\lambda v.v u)z$, con le loro legami. Al centro, l'albero di entrambi con indici di De Bruijn: ogni occorrenza legata contiene il numero di nodi $\lambda$ tra essa e il suo legatore, e la $z$ libera mantiene il suo nome. Entrambi i termini si traducono in $\lambda.0\,(\lambda.0\,1)\,z$.
+A sinistra e a destra, gli alberi di $\lambda x.x(\lambda y.y x)z$ e $\lambda u.u(\lambda v.v u)z$, con i loro legami. Al centro, l'albero di entrambi con indici di De Bruijn: ogni occorrenza legata contiene il numero di nodi $\lambda$ tra essa e il suo legatore, e la $z$ libera mantiene il suo nome. Entrambi i termini si traducono in $\lambda.0\,(\lambda.0\,1)\,z$.
 :::
 
 ## Spostamento e sostituzione sugli indici

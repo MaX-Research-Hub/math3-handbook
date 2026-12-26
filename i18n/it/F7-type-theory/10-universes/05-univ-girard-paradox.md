@@ -105,7 +105,7 @@ step 2000: size 26083
 e termina con `step 20000: size 79239` e `no normal form within 20000 steps`. In λU⁻ il programma scrive `Type0`, `Type1` e `Type2` per $*$, $\square$ e $\triangle$. Il calcolo delle costruzioni rifiuta il termine dove $\sigma$ applica $s : U$ a $U$ stesso: lì $X$ percorre i tipi in $*$, e $U$ è un genere. La @fig:univ-loop disegna l'esecuzione. Per il @thm:univ-girard nessun limite basta.
 
 ::: figure fig:univ-loop {fig=f7-univ-loop width=1.0}
-L'esecuzione del verificatore con `* : *` sul termine di Hurkens. Gli assiomi danno i passi β e il numero di nodi del termine, ogni 1000 passi. La dimensione parte da 2553 e raggiunge 79239 al limite, con piccoli cali lungo il percorso. Un riquadro in basso a destra ricorda che il termine ha un tipo in λ\* e in λU⁻, ma non nel calcolo delle costruzioni.
+L'esecuzione del verificatore con `* : *` sul termine di Hurkens. Gli assi danno i passi β e il numero di nodi del termine, ogni 1000 passi. La dimensione parte da 2553 e raggiunge 79239 al limite, con piccoli cali lungo il percorso. Un riquadro in basso a destra ricorda che il termine ha un tipo in λ\* e in λU⁻, ma non nel calcolo delle costruzioni.
 :::
 
 ## Una forma dentro Lean

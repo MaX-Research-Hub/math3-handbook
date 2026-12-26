@@ -208,7 +208,7 @@ n  cuts  rules  cut-free  G4ip
 La @fig:cutel-growth disegna le tre colonne. La proposizione riguarda l'uscita di un algoritmo. Non dice che ogni derivazione senza tagli di $\Gamma_n \Rightarrow q_n$ sia grande, e qui non lo dimostriamo. Da $n = 3$ in poi, le derivazioni che G4ip trova sono ancora più grandi, e il rapporto con la colonna senza tagli cresce con $n$ (@exr:cutel-growth-g4ip), perché il dimostratore distingue i casi delle disgiunzioni senza usare lemmi. Ogni taglio in $D_n$ ha un atomo come formula di taglio, quindi la crescita viene dalle copie e non dal caso principale. Con formule di taglio composte, e in logica del primo ordine, la crescita può essere molto maggiore; [@troelstra2000] dà i limiti.
 
 ::: figure fig:cutel-growth {fig=f7-cutel-growth width=0.8}
-Le dimensioni di tre derivazioni di $\Gamma_n \Rightarrow q_n$, su scala logaritmica, per $n = 0, \ldots, 10$. Sono la derivazione $D_n$ con $n$ taglio ($12n + 1$ regole), la derivazione senza tagli ricavata da questa con l'@alg:cutel-eliminate ($10 \cdot 2^n - 9$ regole), e la derivazione trovata dal dimostratore G4ip. I valori sono quelli stampati da `seq -growth 10`.
+Le dimensioni di tre derivazioni di $\Gamma_n \Rightarrow q_n$, su scala logaritmica, per $n = 0, \ldots, 10$. Sono la derivazione $D_n$ con $n$ tagli ($12n + 1$ regole), la derivazione senza tagli ricavata da questa con l'@alg:cutel-eliminate ($10 \cdot 2^n - 9$ regole), e la derivazione trovata dal dimostratore G4ip. I valori sono quelli stampati da `seq -growth 10`.
 :::
 
 ::: check chk:cutel-hauptsatz

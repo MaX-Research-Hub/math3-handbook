@@ -1,5 +1,5 @@
 'Part I The λ-calculus and simple types': 'Parte I Il λ-calcolo e i tipi semplici'
-'1 The untyped λ-calculus': '1 Il λ-calcolo senza tipi'
+'1 The untyped λ-calculus': '1 Il λ-calcolo non tipato'
 '2 Simple types and normalization': '2 Tipi semplici e normalizzazione'
 '3 The Curry-Howard correspondence': '3 La corrispondenza di Curry-Howard'
 '4 Sequents and cut elimination': '4 Sequenti ed eliminazione del taglio'

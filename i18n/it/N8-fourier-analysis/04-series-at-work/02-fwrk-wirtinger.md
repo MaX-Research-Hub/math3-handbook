@@ -27,7 +27,7 @@ $$ \lVert f \rVert_2^2 = \frac{1}{2\pi} \int_{-\pi}^{\pi} \Big( |\theta| - \frac
 quindi $\lVert f \rVert_2 = \pi/\sqrt{12} = 0.90690$. I coefficienti sono $\hat f(n) = -\frac{2}{\pi n^2}$ per $n$ dispari e $0$ negli altri casi. Le due onde con $n = \pm 1$ portano la parte $8/\pi^2 = 0.81057$ di $\lVert f' \rVert_2^2$, e per questo le due norme sono vicine. La @fig:fwrk-wirtinger mostra $f$ e $f'$.
 
 ::: figure fig:fwrk-wirtinger {fig=n8-fwrk-wirtinger width=0.95}
-La funzione $f(\theta) = |\theta| - \frac{\pi}{2}$ su $[-\pi, \pi]$, di media $0$ (linea continua), e la sua derivata $f' = \pm 1$ (linea tratteggiata). Le rette orizzontali indicano le norme $\lVert f \rVert_2 = 0.90690$ e $\lVert f' \rVert_2 = 1$. La curva tratteggiata è $-\frac{4}{\pi} \cos\theta$, la parte di $f$ con $n = \pm 1$, per la quale vale l'uguaglianza.
+La funzione $f(\theta) = |\theta| - \frac{\pi}{2}$ su $[-\pi, \pi]$, di media $0$ (linea continua), e la sua derivata $f' = \pm 1$ (linea tratteggiata). Le rette orizzontali indicano le norme $\lVert f \rVert_2 = 0.90690$ e $\lVert f' \rVert_2 = 1$. La curva punteggiata è $-\frac{4}{\pi} \cos\theta$, la parte di $f$ con $n = \pm 1$, per la quale vale l'uguaglianza.
 :::
 
 ## Altri periodi e un intervallo

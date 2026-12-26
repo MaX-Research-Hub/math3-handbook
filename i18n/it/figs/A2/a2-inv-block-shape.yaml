@@ -1,0 +1,4 @@
+'(a)~the matrix $[T]_{\mathcal{B}}$': '(a)~la matrice $[T]_{\mathcal{B}}$'
+'(b)~$U$ invariant in the plane': '(b)~$U$ invariante nel piano'
+alt:
+  a2-inv-block-shape: 'Due pannelli. A sinistra: una matrice quadrata suddivisa in quattro blocchi, A in alto a sinistra, B in alto a destra, uno 0 in basso a sinistra e D in basso a destra, con le prime m colonne evidenziate. A destra: una retta orizzontale U con u e Tu su di essa, un vettore verticale w, e Tw, che è la somma di b u lungo U e di d w lungo w.'

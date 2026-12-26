@@ -1,0 +1,4 @@
+'(a)~the bars $|c_k|^2$': '(a)~le barre $|c_k|^2$'
+'(b)~the sums $\sum_{|k| \le N} |c_k|^2$': '(b)~le somme $\sum_{|k| \le N} |c_k|^2$'
+alt:
+  a2-cip-bessel-bars: 'A sinistra: un grafico a barre con k da -8 a 8, senza barra in 0 e con barre che si accorciano rapidamente su entrambi i lati; le barre in 1 e -1 sono le più alte. A destra: venti punti che crescono verso una retta orizzontale tratteggiata all''altezza di pi al quadrato su 12, circa 0,82, restando sempre al di sotto di essa.'

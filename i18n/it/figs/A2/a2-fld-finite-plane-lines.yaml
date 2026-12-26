@@ -1,0 +1,6 @@
+'(a)~direction $(1, 0)$': '(a)~direzione $(1, 0)$'
+'(b)~direction $(0, 1)$': '(b)~direzione $(0, 1)$'
+'(c)~direction $(1, 1)$': '(c)~direzione $(1, 1)$'
+'(d)~direction $(1, 2)$': '(d)~direzione $(1, 2)$'
+alt:
+  a2-fld-finite-plane-lines: 'Quattro piccole griglie di punti tre per tre. In ogni griglia sono disegnate tre rette parallele in tre colori, e ogni punto appartiene esattamente a una di esse. Le direzioni sono quella orizzontale, quella verticale, la diagonale di pendenza 1 e la direzione di pendenza 2, le cui rette si avvolgono attorno al quadrato.'

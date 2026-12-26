@@ -1,0 +1,8 @@
+'time (s)': 'tempo (s)'
+'school': 'scolastico'
+'Strassen': 'Strassen'
+'(a)~time of one product': '(a)~tempo di un prodotto'
+'school time / Strassen time': 'tempo scolastico / tempo di Strassen'
+'(b)~the ratio; above 1 Strassen wins': '(b)~il rapporto; sopra 1 vince Strassen'
+alt:
+  a2-tp-strassen-speed: 'Due grafici in funzione della dimensione n, da 128 a 2048. A sinistra: il tempo in secondi su scala logaritmica, da circa 0,003 s a 37 s, per il prodotto scolastico (grigio) e per il prodotto di Strassen (a colori); la curva colorata sta sopra quella grigia fino a n = 1024 e sotto da n = 1536 in poi. A destra: il rapporto tra i due tempi, inferiore a 1 per n piccolo e crescente fino a 1,5 per n = 2048.'

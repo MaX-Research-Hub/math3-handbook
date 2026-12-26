@@ -1,0 +1,4 @@
+'(a)~$A$, rows $\{1,2\}$, columns $\{1,3\}$': '(a)~$A$, righe $\{1,2\}$, colonne $\{1,3\}$'
+'(b)~$\Lambda^2 A$ in the basis $e_{12}, e_{13}, e_{23}$': '(b)~$\Lambda^2 A$ nella base $e_{12}, e_{13}, e_{23}$'
+alt:
+  a2-wedge-compound: 'A sinistra: la matrice 3 per 3 A con righe 1 2 0, 3 1 2, 0 1 1; i quattro elementi nelle righe 1 e 2 e nelle colonne 1 e 3 sono evidenziati. A destra: la tabella 3 per 3 dei minori 2 per 2 con righe e colonne con la scritta 12, 13, 23, con righe -5 2 4, 1 1 2, 3 3 -1; l''elemento nella riga 12 e nella colonna 13, uguale a 2, è evidenziato.'

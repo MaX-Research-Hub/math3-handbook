@@ -1,0 +1,5 @@
+'(b)~clear row and column 1': '(b)~annulla riga e colonna 1'
+'(c)~swap $v_2$ and $v_3$': '(c)~scambia $v_2$ e $v_3$'
+'(d)~clear row and column 2': '(d)~annulla riga e colonna 2'
+alt:
+  a2-form-elimination: 'Quattro matrici 3 per 3 in fila. La prima è A, con l''elemento in alto a sinistra 1 colorato. La seconda ha zeri (grigi) nella prima riga e nella prima colonna tranne l''1. La terza ha -3 colorato al centro. L''ultima è diagonale con elementi 1, -3 e un terzo, con zeri grigi dove prima c''era -1.'

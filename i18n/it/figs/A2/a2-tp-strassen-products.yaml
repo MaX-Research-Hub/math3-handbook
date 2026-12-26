@@ -1,0 +1,2 @@
+alt:
+  a2-tp-strassen-products: 'Sette righe, da M1 a M7. Ogni riga ha tre piccole griglie due per due per A, B e C. Le caselle ombreggiate contengono un segno più o meno. Per esempio la riga M1 ha il più nelle due caselle diagonali di A, nelle due caselle diagonali di B e nelle due caselle diagonali di C, perché M1 = (A11 + A22)(B11 + B22) viene aggiunto a C11 e a C22.'

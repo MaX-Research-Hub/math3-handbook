@@ -1,0 +1,5 @@
+'(a)~on the plane $xy$: area 1': '(a)~sul piano $xy$: area 1'
+'(b)~on the plane $xz$: area 3': '(b)~sul piano $xz$: area 3'
+'(c)~on the plane $yz$: area 6': '(c)~sul piano $yz$: area 6'
+alt:
+  a2-wedge-projections: 'Tre pannelli, ciascuno con gli assi coordinati nello spazio e il parallelogramma inclinato generato da u = (1, 2, 0) e v = (0, 1, 3) disegnato solo nel contorno. In ogni pannello l''ombra del parallelogramma su un piano coordinato è ombreggiata e porta scritta la sua area: 1 sul piano xy, 3 sul piano xz, 6 sul piano yz.'

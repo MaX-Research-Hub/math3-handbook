@@ -1,0 +1,4 @@
+'(a)~the matrix $A$': '(a)~la matrice $A$'
+'(b)~its Schur form $T = Q^*AQ$': '(b)~la sua forma di Schur $T = Q^*AQ$'
+alt:
+  a2-spec-schur: 'Due griglie 6 per 6 di quadrati ombreggiati. A sinistra: tutti i quadrati sono ombreggiati, alcuni scuri e alcuni chiari. A destra: i quadrati sotto la diagonale sono bianchi, e i quadrati sulla diagonale sono contornati in nero.'

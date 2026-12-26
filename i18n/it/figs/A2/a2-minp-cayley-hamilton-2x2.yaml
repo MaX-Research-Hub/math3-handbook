@@ -1,0 +1,3 @@
+'$\text{sum}$': '$\text{somma}$'
+alt:
+  a2-minp-cayley-hamilton-2x2: 'Tre righe di termini e una riga di somma. Riga x^0 per I: meno A B_0 uguale meno 2I. Riga x^1 per A: A B_0 meno A al quadrato B_1 uguale meno 5A. Riga x^2 per A al quadrato: A al quadrato B_1 uguale A al quadrato. Linee tratteggiate uniscono i termini che si cancellano. Sotto una linea, la somma: 0 uguale A al quadrato meno 5A meno 2I.'

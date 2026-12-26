@@ -1,0 +1,4 @@
+'(a)~$N = \begin{pmatrix} 2 & 1 \\ 1 & 2 \end{pmatrix}$, normal': '(a)~$N = \begin{pmatrix} 2 & 1 \\ 1 & 2 \end{pmatrix}$, normale'
+'(b)~$M = \begin{pmatrix} 1 & 2 \\ 0 & 3 \end{pmatrix}$, not normal': '(b)~$M = \begin{pmatrix} 1 & 2 \\ 0 & 3 \end{pmatrix}$, non normale'
+alt:
+  a2-spec-opening: 'Due pannelli. Ognuno mostra una circonferenza unitaria grigia, un''ellisse colorata che ne è l''immagine, e due rette tratteggiate per l''origine, le rette di autovettori. A sinistra: le rette sono perpendicolari e sono gli assi dell''ellisse. A destra: le rette si incontrano a 45 gradi e l''ellisse è inclinata rispetto a entrambe.'

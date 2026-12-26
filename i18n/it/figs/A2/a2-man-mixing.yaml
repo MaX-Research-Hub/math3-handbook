@@ -1,0 +1,2 @@
+alt:
+  a2-man-mixing: 'Un grafico con il passo k da 0 a 160 in orizzontale e potenze di dieci da 10^-12 a 1 in verticale. Due file di punti iniziano vicino a 2 e decrescono lungo linee tratteggiate rette: i punti relativi a 8 stati scendono ripidamente fino a circa 10^-11 per k = 160, mentre quelli relativi a 16 stati scendono lentamente fino a circa 2,5 volte 10^-3.'

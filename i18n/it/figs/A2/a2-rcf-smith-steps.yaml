@@ -1,0 +1,5 @@
+'$\text{cols}$': '$\text{col.}$'
+'$\text{rows}$': '$\text{righe}$'
+'$\text{clear}$': '$\text{annulla}$'
+alt:
+  a2-rcf-smith-steps: 'Sei piccole griglie 2 per 2 di gradi, disposte in fila e collegate da frecce. Le griglie contengono: 2, 1, 1, 2; poi 1, 2, 2, 1; poi 1, 2, 0, 3; poi 1, 0, 0, 3; poi 0, 3, 1, 0; poi 0, trattino, trattino, 4. In ogni griglia dopo la prima la casella in alto a sinistra è incorniciata. Le frecce riportano: scambia colonne, riga 2 meno x meno 1 per riga 1, colonna 2 meno x meno 1 per colonna 1, scambia righe, azzera.'

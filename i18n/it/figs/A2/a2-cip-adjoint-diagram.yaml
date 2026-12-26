@@ -1,0 +1,4 @@
+'(a)~the space $V$': '(a)~lo spazio $V$'
+'(b)~the space $W$': '(b)~lo spazio $W$'
+alt:
+  a2-cip-adjoint-diagram: 'Due piani affiancati. A sinistra, il piano V: due rette perpendicolari per 0, ker T e range T*, e un vettore colorato v con tratti tratteggiati verso le sue componenti sulle due rette. A destra, il piano W: due rette perpendicolari per 0, range T e ker T*, e un vettore colorato Tv sulla retta range T.'

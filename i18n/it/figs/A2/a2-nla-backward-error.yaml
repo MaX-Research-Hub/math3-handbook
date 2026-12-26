@@ -1,0 +1,7 @@
+'inputs': 'dati'
+'outputs': 'risultati'
+'$\text{algorithm}$': '$\text{algoritmo}$'
+'backward error': 'errore all''indietro'
+'forward error': 'errore in avanti'
+alt:
+  a2-nla-backward-error: 'Due dischi ombreggiati affiancati, i dati a sinistra e i risultati a destra. Nel disco sinistro due punti vicini x e x̂; nel disco destro due punti y e ŷ un po'' più distanti. Una freccia piena f va da x a y, una freccia tratteggiata, l''algoritmo, va da x a ŷ, e una freccia piena f va da x̂ a ŷ. Una graffa fra x e x̂ porta la scritta errore all''indietro, e una graffa fra y e ŷ errore in avanti.'

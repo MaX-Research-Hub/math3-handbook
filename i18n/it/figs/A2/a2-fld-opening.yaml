@@ -1,0 +1,4 @@
+'(a)~lines through 0': '(a)~rette per 0'
+'(b)~the line of (1, 2)': '(b)~la retta di (1, 2)'
+alt:
+  a2-fld-opening: 'Due pannelli. A sinistra: una griglia di punti tre per tre, il piano sul campo con tre elementi, con l''origine in basso a sinistra. Quattro rette colorate passano per l''origine: la riga inferiore, la colonna sinistra, la diagonale principale e una retta di pendenza 2 che esce dal lato superiore del quadrato e rientra in basso. A destra: la retta reale y = 2x su una griglia più grande passa per (0, 0), (1, 2) e (2, 4); il punto (2, 4) viene spostato verso il basso di 3 in (2, 1), il terzo punto della retta nel pannello di sinistra.'

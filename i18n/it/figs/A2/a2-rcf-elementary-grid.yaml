@@ -1,0 +1,2 @@
+alt:
+  a2-rcf-elementary-grid: 'Una tabella con righe d1, d2, d3 e colonne x meno 1 e x al quadrato più 1. Gli esponenti sono 1 e 0 nella riga d1, 1 e 1 nella riga d2, 2 e 1 nella riga d3. Ogni casella non nulla è colorata e indica il proprio divisore elementare: x meno 1, x meno 1, x meno 1 al quadrato, x al quadrato più 1, x al quadrato più 1. La casella nulla contiene 0 e non è colorata.'

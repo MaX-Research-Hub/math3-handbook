@@ -1,0 +1,4 @@
+'shear': 'scorrimento'
+'random': 'casuale'
+alt:
+  a2-spec-newton: 'Un grafico del logaritmo dell''errore rispetto al passo, da 0 a 20 passi. Tre spezzate partono vicino al bordo superiore, restano quasi orizzontali o calano lentamente per qualche passo, poi scendono ripidamente sotto 10 alla meno 14.'

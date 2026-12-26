@@ -1,0 +1,4 @@
+'Wilkinson''s $W_n$: $2^{n-1}$': '$W_n$ di Wilkinson: $2^{n-1}$'
+'random matrices, mean of 25': 'matrici casuali, media di 25'
+alt:
+  a2-nla-growth-factor: 'Un grafico con n da 2 a 40 in orizzontale e il fattore di crescita in verticale su una scala di potenze di due da 1 a 2^40. Una fila rettilinea di punti pieni relativa alla matrice di Wilkinson sale da 2 a n = 2 fino a 2^39 a n = 40. Una seconda fila di cerchi vuoti relativa alle matrici casuali resta bassa, sotto 10, per tutto il grafico.'

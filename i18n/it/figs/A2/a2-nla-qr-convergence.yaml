@@ -1,0 +1,4 @@
+'no shift': 'senza shift'
+'Wilkinson shift': 'shift di Wilkinson'
+alt:
+  a2-nla-qr-convergence: 'Un grafico con il passo k da 0 a 30 in orizzontale e il logaritmo in base 10 dell''ultimo elemento della sottodiagonale in verticale, da 0 fino a -16. I punti senza shift scendono lungo una retta di circa 0,3 per passo e raggiungono circa -9 per k = 30. I punti con lo shift di Rayleigh e con lo shift di Wilkinson decrescono sempre più rapidamente e superano -15 entro sei passi.'

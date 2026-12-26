@@ -1,0 +1,2 @@
+alt:
+  a2-nla-ritz-values: 'Un grafico con il passo k da 1 a 20 in orizzontale e il valore da 0 a 3 in verticale. Sopra ogni k stanno k punti, i valori di Ritz. Sul bordo destro dei trattini corti segnano gli autovalori: una banda fitta da 0 a 2 e due trattini singoli a 2,5 e 3. I punti in alto si stabilizzano su 3 dopo circa otto passi e i punti successivi su 2,5 poco dopo, mentre i punti dentro la banda continuano a muoversi.'

@@ -1,0 +1,3 @@
+'(a)~$\lVert A^k \rVert_2$ and $\rho(A)^k$': '(a)~$\lVert A^k \rVert_2$ e $\rho(A)^k$'
+alt:
+  a2-man-gelfand: 'Due grafici in funzione di k. A sinistra: la norma di A alla k cresce da 1 fino a un picco di circa 5,4 per k = 6 e poi scende verso 0 per k = 60, mentre la curva tratteggiata 0,9 alla k scende fin dall''inizio. A destra: la radice k-esima della norma parte da 2,3 per k = 1 e cala lentamente verso la retta tratteggiata a quota 0,9.'

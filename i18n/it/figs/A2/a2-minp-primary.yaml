@@ -1,0 +1,3 @@
+'$\text{eigenline}$': '$\text{retta di autovettori}$'
+alt:
+  a2-minp-primary: 'Due pannelli. A sinistra, V_1: quattro frecce dall''origine, v verso destra, Av verso l''alto, A²v = -v verso sinistra e A³v = -Av verso il basso, collegate da una circonferenza tratteggiata. A destra, V_2: una retta orizzontale di autovettori con u e Au = 2u su di esso, il vettore w verso l''alto, e Aw = 2w + u inclinato verso destra.'

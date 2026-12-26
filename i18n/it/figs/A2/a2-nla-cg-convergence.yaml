@@ -1,0 +1,2 @@
+alt:
+  a2-nla-cg-convergence: 'Un grafico con il passo k sull''asse orizzontale da 0 a 80 e l''errore relativo nella norma A sull''asse verticale, da 1 fino a 10^-12. Per kappa = 10 i punti scendono ripidamente e superano 10^-10 prima del passo 40, appena sotto una retta tratteggiata che è la maggiorazione. Per kappa = 1000 i punti scendono lentamente, sotto una seconda retta tratteggiata molto più piatta, e raggiungono circa 10^-5 al passo 80, ben al di sotto della loro retta nella seconda metà.'

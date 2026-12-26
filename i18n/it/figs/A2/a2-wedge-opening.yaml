@@ -1,0 +1,4 @@
+'(a)~from $u$ to $v$: positive': '(a)~da $u$ a $v$: positiva'
+'(b)~from $v$ to $u$: negative': '(b)~da $v$ a $u$: negativa'
+alt:
+  a2-wedge-opening: 'Due copie del parallelogramma generato da u = (2; 0,5) e v = (0,7; 1,6). Nella prima una freccia curva vicino all''origine gira in senso antiorario da u a v, e l''area porta la scritta u ∧ v = 2,85 e1 ∧ e2. Nella seconda la freccia curva gira in senso orario da v a u, e la scritta è v ∧ u = -2,85 e1 ∧ e2.'

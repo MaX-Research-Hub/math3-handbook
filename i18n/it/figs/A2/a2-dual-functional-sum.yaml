@@ -1,0 +1,2 @@
+alt:
+  a2-dual-functional-sum: 'Una griglia quadrata: le linee verticali sono le rette di livello di phi = x e quelle orizzontali le rette di livello di psi = y. Le linee diagonali di pendenza meno uno, che passano per gli incroci della griglia, sono le rette di livello di phi + psi. La diagonale phi + psi = 1 porta la scritta e passa per gli incroci (0, 1), (1, 0) e (2, -1).'

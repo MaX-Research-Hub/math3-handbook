@@ -1,0 +1,4 @@
+'(a)~matrix $\begin{pmatrix} 2 & 1 \\ 1 & 1 \end{pmatrix}$': '(a)~matrice $\begin{pmatrix} 2 & 1 \\ 1 & 1 \end{pmatrix}$'
+'(b)~matrix $\operatorname{diag}(2, \frac12)$': '(b)~matrice $\operatorname{diag}(2, \frac12)$'
+alt:
+  a2-form-congruence: 'Due pannelli con la stessa ellisse colorata inclinata. A sinistra: le frecce e1 ed e2 lungo gli assi. A destra: le frecce w1 lungo l''asse x e w2 verso l''alto e a sinistra, due diametri grigi lungo tali direzioni, e un parallelogramma tratteggiato che tocca l''ellisse nei quattro estremi dei diametri.'

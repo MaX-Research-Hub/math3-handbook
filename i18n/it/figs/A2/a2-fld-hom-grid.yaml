@@ -1,0 +1,2 @@
+alt:
+  a2-fld-hom-grid: 'Sei griglie piccole di due righe e tre colonne. In ogni griglia una casella è colorata e contiene un 1, mentre le altre caselle contengono 0. La casella colorata percorre tutte e sei le posizioni, e ogni griglia porta la scritta E_ij con la sua riga i e la sua colonna j.'

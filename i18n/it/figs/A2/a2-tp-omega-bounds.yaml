@@ -1,0 +1,8 @@
+'$\text{year}$': '$\text{anno}$'
+'bound on the exponent': 'maggiorazione dell''esponente'
+'school method, $n^3$': 'metodo scolastico, $n^3$'
+'lower bound $\omega \geq 2$': 'minorazione $\omega \geq 2$'
+'Strassen, 2.8074': 'Strassen, 2.8074'
+'Coppersmith, Winograd, 2.3755': 'Coppersmith, Winograd, 2.3755'
+alt:
+  a2-tp-omega-bounds: 'Un grafico con gli anni dal 1965 al 2026 in orizzontale e la maggiorazione di omega da 2 a 3 in verticale. Un punto nel 1969 si trova a 2,807, la maggiorazione di Strassen. I punti calano rapidamente a circa 2,5 nel 1981 e a 2,376 nel 1990, e poi restano intorno a 2,37, scendendo a piccoli passi fino a 2,3713 nel 2025. Il bordo in basso, a 2, è la minorazione, e una linea tratteggiata a 3 indica il metodo scolastico.'

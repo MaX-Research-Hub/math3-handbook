@@ -1,0 +1,4 @@
+'(a)~the columns stacked': '(a)~le colonne impilate'
+'(b)~sizes for $3 \times 3$ $A$, $2 \times 2$ $B$': '(b)~dimensioni per $A$ $3 \times 3$, $B$ $2 \times 2$'
+alt:
+  a2-tp-vec-trick: 'A sinistra: una matrice X con tre righe e due colonne, con elementi da x11 a x32; la prima colonna è scura e la seconda chiara. Una freccia con la scritta vec porta a una singola colonna di sei caselle: x11, x21, x31 in tonalità scura, poi x12, x22, x32 in tonalità chiara. A destra: un quadrato sei per sei con la scritta Bᵀ ⊗ A, per la colonna vec X è uguale alla colonna vec di AXB.'

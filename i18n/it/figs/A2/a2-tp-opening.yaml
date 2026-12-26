@@ -1,0 +1,4 @@
+'(a)~the basis $e_i \otimes f_j$': '(a)~la base $e_i \otimes f_j$'
+'(b)~$v \otimes w$, with entries $v_i w_j$': '(b)~$v \otimes w$, con elementi $v_i w_j$'
+alt:
+  a2-tp-opening: 'Due tabelle di tre righe e tre colonne. Nella prima, la casella nella riga i e nella colonna j contiene il tensore della base e_i ⊗ f_j. Nella seconda, le righe portano le componenti 1, 2, -1 di v e le colonne le componenti 2, 0, 3 di w, e ogni casella contiene il prodotto: 2 0 3, 4 0 6, -2 0 -3.'

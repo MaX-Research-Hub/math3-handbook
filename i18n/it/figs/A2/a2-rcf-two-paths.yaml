@@ -1,0 +1,11 @@
+'$A$, with $\chi_A$ split': '$A$, dove $\chi_A$ si spezza'
+'Jordan form': 'forma di Jordan'
+'generalized eigenspaces': 'autospazi generalizzati'
+'ranks of $(A - \lambda I)^k$': 'ranghi di $(A - \lambda I)^k$'
+'Smith form of $xI - A$': 'forma di Smith di $xI - A$'
+'invariant factors': 'fattori invarianti'
+'elementary divisors': 'divisori elementari'
+'Chapter 6': 'Capitolo 6'
+'Chapter 7': 'Capitolo 7'
+alt:
+  a2-rcf-two-paths: 'Schema a caselle. In alto una casella: A, con chi A che si spezza. Due cammini scendono verso un''unica casella in basso: la forma di Jordan. Il cammino a sinistra, con la scritta Capitolo 6, passa per le caselle degli autospazi generalizzati e dei ranghi di A meno lambda I elevato a k. Il cammino a destra, con la scritta Capitolo 7, passa per le caselle della forma di Smith di xI meno A, dei fattori invarianti e dei divisori elementari.'

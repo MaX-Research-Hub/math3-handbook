@@ -1,0 +1,4 @@
+'(b)~$ST$: the $W$ slots joined': '(b)~$ST$: i fili $W$ uniti'
+'(c)~the trace: no free string': '(c)~la traccia: nessun filo libero'
+alt:
+  a2-tp-contraction: 'Tre diagrammi con fili e scatole. Nel primo, una scatola T con un filo V che entra dal basso e un filo W che esce in alto. Nel secondo, due scatole una sopra l''altra, T sotto e S sopra: V entra in T, un filo W unisce T a S, e U esce da S in alto. Nel terzo, una scatola T il cui filo in alto si piega verso destra e rientra dal basso, in un anello chiuso con la scritta V: nessun filo è libero, e il diagramma vale tr T.'

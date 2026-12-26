@@ -1,0 +1,2 @@
+alt:
+  a2-tp-kronecker-pattern: 'Tre tabelle. A è la tabella due per due 1 2, 3 4. B è la tabella due per due 0 1, 1 0. Il loro prodotto di Kronecker è la tabella quattro per quattro con righe 0 1 0 2, 1 0 2 0, 0 3 0 4, 3 0 4 0. Delle linee spesse la dividono in quattro blocchi di dimensione due per due, e il blocco in posizione (i, j) è l''elemento a_ij di A moltiplicato per B.'

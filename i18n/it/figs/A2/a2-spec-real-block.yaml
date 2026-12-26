@@ -1,0 +1,4 @@
+'(a)~$N = \begin{pmatrix} 1 & -1 \\ 1 & 1 \end{pmatrix}$, normal': '(a)~$N = \begin{pmatrix} 1 & -1 \\ 1 & 1 \end{pmatrix}$, normale'
+'(b)~$M = \begin{pmatrix} 1 & -2 \\ 0.5 & 1 \end{pmatrix}$, not normal': '(b)~$M = \begin{pmatrix} 1 & -2 \\ 0.5 & 1 \end{pmatrix}$, non normale'
+alt:
+  a2-spec-real-block: 'Due pannelli con una circonferenza unitaria grigia e otto punti neri su di essa. A sinistra: ogni punto è unito a un punto colorato su una circonferenza colorata più grande, ruotata di 45 gradi. A destra: i punti colorati giacciono invece su un''ellisse lunga e inclinata.'

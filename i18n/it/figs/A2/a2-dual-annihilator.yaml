@@ -1,0 +1,4 @@
+'(a)~$V$ with the line $L$': '(a)~$V$ con la retta $L$'
+'(b)~$V^{*}$ with the plane $L^0$': '(b)~$V^{*}$ con il piano $L^0$'
+alt:
+  a2-dual-annihilator: 'Due pannelli nello spazio. Pannello (a), lo spazio V: una retta L per l''origine nella direzione (1, 1, 1), e due piani per L, i nuclei di phi 1 = x - y e phi 2 = y - z. Pannello (b), lo spazio duale V* con coordinate a, b, c: il piano L zero dei funzionali che si annullano su L, a + b + c = 0, con i due punti phi 1 = (1, -1, 0) e phi 2 = (0, 1, -1).'

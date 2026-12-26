@@ -1,0 +1,4 @@
+'$v \mapsto \mathrm{ev}_v$': '$v \mapsto \mathrm{ev}_v$'
+'$\text{needs a basis}$': '$\text{serve una base}$'
+alt:
+  a2-dual-double-dual: 'Un triangolo di tre spazi: V a sinistra, V* in alto e V** a destra. Una freccia piena lungo la base, da V a V**, porta la scritta «v va nella valutazione in v»: non serve una base. Due frecce tratteggiate, da V a V* e da V* a V**, portano la scritta «serve una base».'

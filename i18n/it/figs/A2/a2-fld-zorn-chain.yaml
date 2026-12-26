@@ -1,0 +1,3 @@
+'union': 'unione'
+alt:
+  a2-fld-zorn-chain: 'Cinque riquadri arrotondati annidati, S_1 dentro S_2 dentro S_3 dentro S_4 dentro S_5, e un riquadro più grande attorno a tutti, l''unione. S_1 contiene 1, e ogni riquadro successivo aggiunge una potenza di x. Tre degli elementi, 1, x^2 e x^3, sono cerchiati; tutti appartengono a S_4.'

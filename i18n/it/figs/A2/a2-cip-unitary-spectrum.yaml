@@ -1,0 +1,4 @@
+'(a)~a random unitary matrix of order 10': '(a)~matrice unitaria casuale di ordine 10'
+'(b)~the Fourier matrix of order 8': '(b)~matrice di Fourier di ordine 8'
+alt:
+  a2-cip-unitary-spectrum: 'Due circonferenze unitarie nel piano complesso. A sinistra: dieci punti colorati distribuiti attorno alla circonferenza. A destra: punti in 1, i, -1 e -i soltanto, con le molteplicità 3, 2, 2 e 1 scritti accanto a ciascuno.'

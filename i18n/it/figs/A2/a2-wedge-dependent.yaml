@@ -1,0 +1,5 @@
+'(a)~volume $2.184$': '(a)~volume $2.184$'
+'(b)~volume $1.092$': '(b)~volume $1.092$'
+'(c)~volume $0$': '(c)~volume $0$'
+alt:
+  a2-wedge-dependent: 'Tre parallelepipedi nello spazio sulla stessa base, il parallelogramma costruito su u e v nel piano orizzontale. Il terzo spigolo w sale sempre meno: i parallelepipedi hanno volume 2,184, poi 1,092, e l''ultimo è appiattito sul piano orizzontale, con volume 0.'

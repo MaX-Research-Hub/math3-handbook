@@ -1,0 +1,2 @@
+alt:
+  a2-rcf-smith-diagonal: 'Una griglia 3 per 4. La diagonale contiene 1, x e x al quadrato per x più 1, evidenziati; tutti gli altri elementi sono 0. Delle frecce collegano 1 a x, con l''etichetta d1 divide d2, e x a x al quadrato per x più 1, con l''etichetta d2 divide d3. A destra delle righe: D1 = 1, D2 = x, D3 = x al cubo per x più 1.'

@@ -1,0 +1,3 @@
+'bound': 'maggiorazione'
+alt:
+  a2-nla-rsvd-error: 'Un grafico con il sovracampionamento p da 0 a 15 in orizzontale e l''errore diviso per sigma_{k+1} in verticale, su scala logaritmica da 0,05 a 20. Una curva tratteggiata, la maggiorazione, scende da circa 13 a p = 2 a circa 3,6 a p = 15. I punti pieni, senza passo di potenziamento, scendono da circa 2 a circa 0,3, e i cerchi vuoti, con un passo di potenziamento, stanno sotto di essi. Una linea continua in basso, l''errore minimo possibile, scende da 1 a circa 0,09.'

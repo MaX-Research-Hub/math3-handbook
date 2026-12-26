@@ -1,0 +1,4 @@
+'(a)~coordinates $(3, 2)$': '(a)~coordinate $(3, 2)$'
+'(b)~multiplication by $1 + i$': '(b)~moltiplicazione per $1 + i$'
+alt:
+  a2-fld-c-over-r: 'Due pannelli del piano complesso. A sinistra: le frecce 1 e i dall''origine, e il punto z = 3 + 2i raggiunto con tre passi di 1 e due passi di i. A destra: il quadrato unitario con vertici 0, 1, 1 + i e i, e la sua immagine per moltiplicazione per 1 + i, un quadrato con vertici 0, 1 + i, 2i e -1 + i.'

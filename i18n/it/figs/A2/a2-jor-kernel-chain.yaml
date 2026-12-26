@@ -1,0 +1,2 @@
+alt:
+  a2-jor-kernel-chain: 'Un grafico con k da 0 a 4 in orizzontale e la dimensione da 0 a 4 in verticale. La prima spezzata, relativa alla matrice 4 per 4, passa per 0, 2, 3, 4, 4. La seconda, relativa alla matrice 3 per 3, passa per 0, 1, 2, 2. Entrambe crescono con passi che non aumentano e poi restano piatte.'

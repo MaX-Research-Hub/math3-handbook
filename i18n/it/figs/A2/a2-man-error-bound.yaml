@@ -1,0 +1,4 @@
+'error': 'errore'
+'residual': 'residuo'
+alt:
+  a2-man-error-bound: 'Un grafico con il log10 di kappa da 0 a 12 in orizzontale e potenze di dieci da 10^-17 a 10^-4 in verticale. Una retta sale con pendenza 1 da 10^-16 a sinistra fino a 10^-4 a destra e porta la scritta u kappa. I punti pieni, gli errori, si trovano poco sotto questa retta e salgono insieme a essa. I cerchi vuoti, i residui, restano in una fascia piatta intorno a 10^-16 per tutto il grafico.'

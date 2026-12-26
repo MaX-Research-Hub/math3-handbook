@@ -1,0 +1,4 @@
+'(a)~basis of $\Lambda(F^3)$': '(a)~base di $\Lambda(F^3)$'
+'(b)~$\dim \Lambda^k(F^n) = \binom{n}{k}$, sums $2^n$': '(b)~$\dim \Lambda^k(F^n) = \binom{n}{k}$, somme $2^n$'
+alt:
+  a2-wedge-subsets: 'A sinistra: uno schema degli otto elementi della base disposti in quattro righe. La riga più bassa è 1; sopra ci sono e1, e2, e3; sopra ancora e1 ∧ e2, e1 ∧ e3, e2 ∧ e3; in cima e1 ∧ e2 ∧ e3. Dei segmenti uniscono ogni elemento a quelli della riga successiva che contengono un vettore in più. A destra: il triangolo di Pascal con le righe 1; 1 1; 1 2 1; fino a 1 6 15 20 15 6 1, e le somme delle righe 1, 2, 4, ..., 64 sulla destra.'

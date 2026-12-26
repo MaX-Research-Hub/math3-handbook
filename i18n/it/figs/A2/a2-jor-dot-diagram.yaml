@@ -1,0 +1,6 @@
+'$\text{row }1\colon\ r_0 - r_1 = 7 - 4 = 3$': '$\text{riga }1\colon\ r_0 - r_1 = 7 - 4 = 3$'
+'$\text{row }2\colon\ r_1 - r_2 = 4 - 2 = 2$': '$\text{riga }2\colon\ r_1 - r_2 = 4 - 2 = 2$'
+'$\text{row }3\colon\ r_2 - r_3 = 2 - 1 = 1$': '$\text{riga }3\colon\ r_2 - r_3 = 2 - 1 = 1$'
+'$\text{row }4\colon\ r_3 - r_4 = 1 - 0 = 1$': '$\text{riga }4\colon\ r_3 - r_4 = 1 - 0 = 1$'
+alt:
+  a2-jor-dot-diagram: 'Un diagramma a punti con tre colonne di 4, 2 e 1 punti, allineate in alto. Le righe contengono 3, 2, 1 e 1 punti. A destra di ogni riga k c''è il numero r con indice k meno 1, meno r con indice k, e sopra le colonne ci sono le lunghezze delle catene: 4, 2 e 1. Una freccia a sinistra mostra che N sposta ogni punto di una riga verso l''alto.'

@@ -20,7 +20,7 @@ $$ T.\mathrm{rec}\,\vec{f}\,(c_j\,\vec{a}) \to f_j\,\vec{a}\,h_{l_1} \cdots h_{l
 ::: lean def:indt-recursor
 :::
 
-Questi passi sono le regole ι di $T$ e insieme costituiscono la **riduzione ι**, il calcolo dell'eliminatore. Per $r = 0$ il termine $h_l$ è $T.\mathrm{rec}\,\vec{f}\,a_l$. Nel sistema T, $R_A\,a\,g\,n$ è `Nat.rec (motive := fun _ => A) a g n`, e i suoi due passi nella @def:indt-system-t sono le regole ι di `Nat`. Per `Nat` con un motivo qualsiasi, la definizione dà la @def:typ-recursor di F4, e le regole ι danno le due equazioni del @thm:typ-nat-rec. La @fig:indt-recursor illustra la ricetta.
+Questi passi sono le regole ι di $T$ e insieme costituiscono la **riduzione ι**, il calcolo dell'eliminatore. Per $r = 0$ il termine $h_l$ è $T.\mathrm{rec}\,\vec{f}\,a_l$. Nel sistema T, $R_A\,a\,g\,n$ è `Nat.rec (motive := fun _ => A) a g n`, e i suoi due passi nella @def:indt-system-t sono le regole ι di `Nat`. Per `Nat` con un motivo qualsiasi, la definizione dà la @def:typ-recursor, e le regole ι danno le due equazioni del @thm:typ-nat-rec. La @fig:indt-recursor illustra la ricetta.
 
 ::: figure fig:indt-recursor {fig=f7-indt-recursor width=1.0}
 La ricetta per il tipo di un ricursore. I parametri diventano argomenti impliciti, poi vengono il motivo e una premessa secondaria per ogni costruttore, e infine la premessa principale $t$. Una premessa secondaria copia gli argomenti del suo costruttore, aggiunge un'ipotesi per ogni argomento ricorsivo e termina con il motivo applicato al costruttore.

@@ -198,7 +198,7 @@ Se $\nvdash_{\mathrm{i}} A$, allora qualche modello di Kripke finito ha un mondo
 ::: lean thm:cuho-kripke-complete
 :::
 
-La dimostrazione costruisce un modello dalle formule di $S = \operatorname{Sub}(A)$. Usa l'indebolimento e il taglio per le derivazioni intuizionistiche: se $\Gamma \vdash_{\mathrm{i}} B$ e $\Gamma \subseteq \Delta$ allora $\Delta \vdash_{\mathrm{i}} B$, e se $\Gamma \vdash_{\mathrm{i}} B$ e $\Gamma \cup \{B\} \vdash_{\mathrm{i}} C$ allora $\Gamma \vdash_{\mathrm{i}} C$. Le dimostrazioni della @prop:pnd-weakening e della @prop:pnd-cut in F2 non usano la RAA, quindi valgono anche per $\vdash_{\mathrm{i}}$.
+La dimostrazione costruisce un modello dalle formule di $S = \operatorname{Sub}(A)$. Usa l'indebolimento e il taglio per le derivazioni intuizionistiche: se $\Gamma \vdash_{\mathrm{i}} B$ e $\Gamma \subseteq \Delta$ allora $\Delta \vdash_{\mathrm{i}} B$, e se $\Gamma \vdash_{\mathrm{i}} B$ e $\Gamma \cup \{B\} \vdash_{\mathrm{i}} C$ allora $\Gamma \vdash_{\mathrm{i}} C$. Le dimostrazioni della @prop:pnd-weakening e della @prop:pnd-cut non usano la RAA, quindi valgono anche per $\vdash_{\mathrm{i}}$.
 
 Chiamiamo *teoria prima* di $S$ un insieme $w \subseteq S$ che sia chiuso (se $B \in S$ e $w \vdash_{\mathrm{i}} B$, allora $B \in w$), coerente ($w \nvdash_{\mathrm{i}} \bot$) e primo (se $B \vee C \in w$, allora $B \in w$ oppure $C \in w$). Il *modello canonico* di $A$ ha come mondi le teorie prime di $S$, come ordine l'inclusione e come $V(w)$ le variabili di $w$.
 

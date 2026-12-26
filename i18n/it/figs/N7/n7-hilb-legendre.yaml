@@ -1,0 +1,4 @@
+'(b)~$|x|$ and $p_2$, $p_4$, $p_{10}$': '(b)~$|x|$ e $p_2$, $p_4$, $p_{10}$'
+'(c)~the error $\lVert |x| - p_n \rVert_2$': '(c)~l''errore $\lVert |x| - p_n \rVert_2$'
+alt:
+  n7-hilb-legendre: 'Tre riquadri. A sinistra: i polinomi di Legendre di grado da 0 a 5 sull''intervallo da -1 a 1. Il polinomio di grado n ha n radici dentro l''intervallo, e ciascuno di essi vale 1 all''estremo destro. Al centro: il grafico a V di |x| e tre polinomi pari e regolari vicini a questo, di grado 2, 4 e 10. Più alto è il grado, più il polinomio segue da vicino il punto angoloso in 0. A destra: i punti che danno l''errore della proiezione di grado n, per n = 0, 2, 4, 6, 8 e 10, che calano da circa 0,41 a circa 0,017.'

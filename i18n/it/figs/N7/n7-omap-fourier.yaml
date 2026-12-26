@@ -1,0 +1,2 @@
+alt:
+  n7-omap-fourier: 'Su scala logaritmica, i punti che danno i moduli dei coefficienti di Fourier di tre funzioni, per k da 1 a 40. I coefficienti di |t| decrescono più rapidamente, come 1/k^2, e quelli dell''indicatrice di [0, pi] decrescono come 1/k; entrambi si annullano per k pari. I coefficienti di |t|^(-1/2) decrescono lentamente, come 1/sqrt(k). Una curva grigia mostra la successione 1/log(k + 1), che tende a 0 più lentamente di tutte e tre.'

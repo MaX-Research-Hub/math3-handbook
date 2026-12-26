@@ -1,0 +1,4 @@
+'(a)~9 points: Newton-Cotes (solid) and Gauss (dashed)': '(a)~9 punti: Newton-Cotes (linea continua) e Gauss (tratteggiata)'
+'(b)~11 points': '(b)~11 punti'
+alt:
+  n7-omap-quadrature: 'Due riquadri con aste verticali. A sinistra: i nove pesi della regola chiusa di Newton-Cotes nei nodi equidistanti dell''intervallo da 0 a 1, tre dei quali negativi, quello centrale circa -0,16, accanto ai nove pesi positivi di Gauss nei nodi di Gauss, tutti inferiori a 0,17. A destra: lo stesso per undici punti. I pesi di Newton-Cotes variano da circa -0,44 a circa 0,71, mentre i pesi di Gauss restano piccoli e positivi.'

@@ -1,0 +1,3 @@
+'(a)~$\lVert e_n \rVert = 1$, and $e_n \rightharpoonup 0$': '(a)~$\lVert e_n \rVert = 1$, e $e_n \rightharpoonup 0$'
+alt:
+  n7-fred-weak-norm: 'Due riquadri relativi ai posti k = 1 a 12. A sinistra: tre barre di altezza 1 nei posti 2, 5 e 10, per i vettori unitari e_2, e_5 ed e_10. A destra: le immagini tramite D, barre negli stessi posti con altezze 1/2, 1/5 e 1/10, negli stessi colori, e punti grigi alle altezze 1/n per n = 1 a 12, che sono le norme di D e_n e decrescono fino a 0.'

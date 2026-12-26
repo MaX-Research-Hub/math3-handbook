@@ -1,0 +1,2 @@
+alt:
+  n7-bop-volterra-powers: 'Sull''intervallo da 0 a 1, sei curve che partono da 0, tranne la prima. La costante 1, la retta x e le curve x al quadrato su 2, x al cubo su 6, x alla quarta su 24 e x alla quinta su 120. In x = 1 terminano in 1, 1, 1/2, 1/6, 1/24 e 1/120, e le ultime due sono vicine all''asse per la maggior parte dell''intervallo.'

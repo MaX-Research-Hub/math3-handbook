@@ -1,0 +1,4 @@
+'(a)~$u$, $u_1$ and $u_4$': '(a)~$u$, $u_1$ e $u_4$'
+'(b)~the error $\lVert u - u_n \rVert$ against $h$': '(b)~l''errore $\lVert u - u_n \rVert$ in funzione di $h$'
+alt:
+  n7-hilb-galerkin: 'Due riquadri. A sinistra: sull''intervallo da 0 a 1, la soluzione u, un arco di altezza circa 0,113, la spezzata u_1 con un vertice in x = 1/2 leggermente sopra l''arco, e la spezzata u_4 con vertici nei quinti, vicina all''arco. A destra: cinque punti che rappresentano l''errore in funzione del passo h, per h da 0,05 a 0,5, vicini a una retta tratteggiata passante per l''origine con pendenza 0,267.'

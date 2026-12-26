@@ -1,0 +1,3 @@
+'(a)~$\sin(n x)$ for $n = 1, 4, 16$': '(a)~$\sin(n x)$ per $n = 1, 4, 16$'
+alt:
+  n7-wtop-sin: 'Due riquadri. A sinistra: i grafici di sin(x), sin(4x) e sin(16x) sull''intervallo da 0 a 2 pi; più la funzione oscilla, più le sue parti positiva e negativa si cancellano. A destra: per n da 1 a 20, punti all''altezza -2 pi/n per l''integrale di x sin(nx) sull''intervallo. I punti salgono verso 0.'

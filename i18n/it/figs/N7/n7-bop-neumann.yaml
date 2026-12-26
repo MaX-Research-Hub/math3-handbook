@@ -1,0 +1,2 @@
+alt:
+  n7-bop-neumann: 'Sull''intervallo da 0 a 1, la curva e^x sale da 1 a circa 2,72, e sotto questa curva ci sono quattro somme parziali: la costante 1, la retta 1 + x che termina in 2, la parabola 1 + x + x al quadrato diviso 2 che termina in 2,5 e la cubica che termina in circa 2,67. Tutte partono da 1 in x = 0 e ciascuna è più vicina a e^x della precedente.'

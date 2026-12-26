@@ -1,0 +1,3 @@
+'(a)~injective and onto': '(a)~iniettivo e suriettivo'
+alt:
+  n7-fred-alternative: 'Due diagrammi. In ciascuno, due riquadri arrotondati rappresentano lo spazio X e una freccia con la scritta z − T va dal riquadro sinistro a quello destro. Diagramma di sinistra: nel riquadro sinistro è indicato solo il punto 0 come nucleo, mentre il riquadro destro è in ombra, poiché l''immagine è tutto X. Diagramma di destra: nel riquadro sinistro c''è una retta per 0, il nucleo di dimensione n; nel riquadro destro c''è una retta per 0, l''immagine chiusa, e una freccia che ne esce con la scritta codim n. Sotto si legge dim ker(z − T) = dim ker(z − T'') = n.'

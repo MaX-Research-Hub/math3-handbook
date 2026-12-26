@@ -1,0 +1,4 @@
+'(a)~$f$ and $f_\varepsilon$': '(a)~$f$ e $f_\varepsilon$'
+'(b)~$f''$ and $f_\varepsilon''$': '(b)~$f''$ e $f_\varepsilon''$'
+alt:
+  n7-lcvx-opening: 'Tre riquadri. A sinistra: il grafico a V di |x|/2 con un punto angoloso in 0, e una curva liscia vicina che lo arrotonda, passando poco sopra. Al centro: le derivate. La derivata di |x|/2 è un gradino che salta da -1/2 a 1/2 in 0; quella arrotondata è una rampa a S tra gli stessi due livelli. A destra: le seconde derivate delle funzioni arrotondate per due valori di epsilon, due gobbe centrate in 0; la gobba corrispondente all''epsilon più piccolo è più stretta e alta circa il triplo.'

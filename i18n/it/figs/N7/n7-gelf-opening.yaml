@@ -1,0 +1,3 @@
+'(b)~$|c_n|$ for $1 / (2 + \cos t)$': '(b)~$|c_n|$ per $1 / (2 + \cos t)$'
+alt:
+  n7-gelf-opening: 'Due riquadri. A sinistra: il grafico di 2 + cos t per t da -pi a pi, un''onda che parte da 1, sale a 3 in t = 0 e torna a 1; non tocca mai l''asse t. A destra: i moduli dei coefficienti di Fourier di 1/(2 + cos t) per n da -8 a 8, su una scala logaritmica che va da 1 fino a 10^-5. I punti stanno su due rette che si incontrano in un picco in n = 0, con una forma a tenda, quindi i moduli si moltiplicano per lo stesso fattore 2 - radice di 3, circa 0,27, a ogni passo che allontana da 0.'

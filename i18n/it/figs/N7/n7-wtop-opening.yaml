@@ -1,0 +1,4 @@
+'(a)~$e_1$, $e_4$ and $e_{16}$ in $\ell^2$': '(a)~$e_1$, $e_4$ ed $e_{16}$ in $\ell^2$'
+'(b)~$\langle e_n, y \rangle$ for $y_k = 1/k$': '(b)~$\langle e_n, y \rangle$ per $y_k = 1/k$'
+alt:
+  n7-wtop-opening: 'Due riquadri. A sinistra: sulle posizioni da 1 a 20, tre barre singole di altezza 1, nelle posizioni 1, 4 e 16, per i vettori unitari e_1, e_4 ed e_16. A destra: per n da 1 a 20, punti all''altezza 1/n per gli accoppiamenti di e_n con il vettore y di coordinate 1/k. I punti decrescono verso 0, mentre una linea tratteggiata ad altezza 1 dà la norma di ciascun e_n.'

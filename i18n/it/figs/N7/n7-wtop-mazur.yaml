@@ -1,0 +1,4 @@
+'(a)~the triangle of convex combinations': '(a)~il triangolo delle combinazioni convesse'
+'(b)~norms of $e_n$ and of the averages $y_n$': '(b)~norme di $e_n$ e delle medie $y_n$'
+alt:
+  n7-wtop-mazur: 'Due riquadri. A sinistra: tre assi coordinati in prospettiva obliqua, i vettori unitari e_1, e_2, e_3 a distanza 1 su di essi, il triangolo in ombra formato dalle loro combinazioni convesse e il suo centro segnato con un punto e unito all''origine. A destra: per n da 1 a 30, punti in altezza 1 che danno le norme di e_n, e punti che calano come 1 diviso la radice quadrata di n che danno le norme delle medie.'

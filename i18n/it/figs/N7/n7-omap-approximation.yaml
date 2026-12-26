@@ -1,0 +1,4 @@
+'(a)~in $X$: $s_k = x_1 + \dots + x_k$, $\lVert x_k \rVert < 2^{1-k}$': '(a)~in $X$: $s_k = x_1 + \dots + x_k$, $\lVert x_k \rVert < 2^{1-k}$'
+'(b)~in $Y$: $\lVert y - T s_k \rVert < \delta 2^{-k}$': '(b)~in $Y$: $\lVert y - T s_k \rVert < \delta 2^{-k}$'
+alt:
+  n7-omap-approximation: 'Due riquadri. A sinistra, lo spazio X: una spezzata dall''origine attraverso le somme parziali s_1, s_2, s_3 e così via, con passi che si dimezzano ogni volta, che termina vicino a un punto x. A destra, lo spazio Y: le immagini delle somme parziali si avvicinano al punto y lungo una spirale. Circonferenze tratteggiate centrate in y di raggi 0,4, 0,2 e 0,1 mostrano che la k-esima immagine dista da y meno di 0,8 volte 2 alla potenza meno k.'

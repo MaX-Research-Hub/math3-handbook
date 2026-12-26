@@ -1,0 +1,2 @@
+alt:
+  n7-bop-shift: 'Tre grafici a barre affiancati, per k da 1 a 8. A sinistra, la successione x con le barre 1, 1/2, 1/4 e così via, ciascuna metà della precedente. Al centro, lo shift a destra Sx: la barra in k = 1 è 0, e seguono le barre di x, spostate di una posizione verso destra. A destra, lo shift a sinistra: le barre 1/2, 1/4 e così via, cioè le barre di x spostate di una posizione verso sinistra, ciascuna alta la metà della barra di x nella stessa posizione.'

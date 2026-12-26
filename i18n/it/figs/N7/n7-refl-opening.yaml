@@ -1,0 +1,4 @@
+'(a)~$f$, $g$ and $\operatorname{sgn} f$': '(a)~$f$, $g$ e $\operatorname{sgn} f$'
+'(b)~$f g$ and $|f|$': '(b)~$f g$ e $|f|$'
+alt:
+  n7-refl-opening: 'Due riquadri sull''intervallo da 0 a 1. A sinistra: la retta f che scende da 1 a −1, la curva g che scende da circa 2,5 a circa −2,5 restando piatta in mezzo, e il segno di f, tratteggiato, pari a 1 nella metà sinistra e a −1 nella metà destra. A destra: il prodotto fg, che è una curva cubica che scende da circa 2,5 fino a 0 in mezzo e risale, e la forma a V del valore assoluto di f, da 1 a 0 e di nuovo a 1.'

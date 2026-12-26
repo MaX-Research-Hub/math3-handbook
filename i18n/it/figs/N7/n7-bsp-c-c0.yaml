@@ -1,0 +1,2 @@
+alt:
+  n7-bsp-c-c0: 'Due grafici a barre. A sinistra, la successione x con x_n = 1 - 2/n per n da 1 a 12. Ha una barra di altezza -1 in n = 1 e nessuna barra in n = 2, poi barre di altezza 1/3, 1/2 e così via, che crescono verso una linea tratteggiata ad altezza 1, il limite L. A destra, la successione T x per le posizioni k da 1 a 13. Ha una barra di altezza 1 in posizione 1, cioè L, poi barre di altezza -2, -1, -2/3, -1/2 e così via, che diminuiscono verso 0.'

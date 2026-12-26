@@ -1,0 +1,4 @@
+'(a)~$s_1$, $s_4$, $s_{12}$ and $\mathbf{1}$': '(a)~$s_1$, $s_4$, $s_{12}$ e $\mathbf{1}$'
+'(b)~the pairings of $s_n$ with $a_k = 2^{-k}$': '(b)~gli accoppiamenti di $s_n$ con $a_k = 2^{-k}$'
+alt:
+  n7-wtop-goldstine: 'Due riquadri. A sinistra: sulle posizioni da 1 a 16, barre sottili di altezza 1 affiancate: una barra per s_1, quattro per s_4 e dodici per s_12, e una linea tratteggiata ad altezza 1 su tutte le posizioni per la successione costante. A destra: per n da 1 a 12, punti per gli accoppiamenti 1 - 2^(-n), che salgono verso la linea tratteggiata ad altezza 1.'

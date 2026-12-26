@@ -1,0 +1,4 @@
+'(a)~the kernels': '(a)~i nuclei'
+'(b)~the ranges': '(b)~le immagini'
+alt:
+  n7-fred-chains: 'Due grafici con k da 0 a 6, con punti uniti da segmenti. A sinistra: la dimensione del nucleo N_k della k-esima potenza di I − T, con valori 0, 1, 2, 3 e poi 3 per tutti i k maggiori. A destra: la codimensione dell''immagine R_k, con gli stessi valori. In entrambi i casi la crescita si ferma a k = 3.'

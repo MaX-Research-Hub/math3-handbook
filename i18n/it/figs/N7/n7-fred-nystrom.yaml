@@ -1,0 +1,4 @@
+'(a)~solutions for $\lambda = 2$': '(a)~soluzioni per $\lambda = 2$'
+'(b)~error at $x = 1$': '(b)~errore in $x = 1$'
+alt:
+  n7-fred-nystrom: 'Due riquadri. A sinistra: al variare di x da 0 a 1, la soluzione esatta 1 + 3x come linea grigia da 1 a 4, e le soluzioni di Nystrom con 4, 8 e 16 nodi come linee colorate che partono da 1 e terminano in 4,375, 4,0625 e 4,0134, con punti nei nodi. A destra: su scale logaritmiche, l''errore in x = 1 in funzione del numero di nodi, da 4 a 1024. I punti stanno su una retta di pendenza -2, quindi l''errore decresce come il quadrato del passo.'

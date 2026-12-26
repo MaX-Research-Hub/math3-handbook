@@ -1,0 +1,4 @@
+'(a)~$\sqrt{x}$ and its secants over $[0, 1/k]$, $k = 1, 4, 16$': '(a)~$\sqrt{x}$ e le secanti su $[0, 1/k]$, $k = 1, 4, 16$'
+'(b)~$T_k \sqrt{x}$ and $T_k p$ for $p(x) = x - x^2$': '(b)~$T_k \sqrt{x}$ e $T_k p$ per $p(x) = x - x^2$'
+alt:
+  n7-omap-opening: 'Due riquadri. A sinistra: il grafico della radice quadrata sull''intervallo da 0 a 1, con tre segmenti dall''origine ai punti del grafico sopra 1, 1/4 e 1/16, di pendenze 1, 2 e 4. A destra: per k da 1 a 20, i punti relativi a T_k della radice quadrata, che crescono come la radice quadrata di k, e i punti relativi a T_k(p) con p(x) = x - x^2, che salgono fino alla linea tratteggiata ad altezza 1.'

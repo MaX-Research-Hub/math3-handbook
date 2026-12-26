@@ -1,0 +1,4 @@
+'(a)~$D_8$, with $\frac{1}{2\pi} \int |D_8| = L_8 \approx 2.1$': '(a)~$D_8$, con $\frac{1}{2\pi} \int |D_8| = L_8 \approx 2.1$'
+'(b)~$K_8 \ge 0$, with $\frac{1}{2\pi} \int K_8 = 1$': '(b)~$K_8 \ge 0$, con $\frac{1}{2\pi} \int K_8 = 1$'
+alt:
+  n7-omap-kernels: 'Due riquadri sull''intervallo da -pi a pi, con la stessa scala verticale. A sinistra: il nucleo di Dirichlet D_8, un picco alto 17 in 0 con onde laterali che scendono sotto 0. A destra: il nucleo di Fejér K_8, un picco alto 9 in 0 con piccole gobbe laterali che restano sopra 0.'

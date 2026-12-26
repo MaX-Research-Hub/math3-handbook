@@ -1,0 +1,2 @@
+alt:
+  n7-hahn-one-step: 'Due riquadri con l''asse t in orizzontale. In ciascuno, una curva decrescente in alto, la maggiorazione p(t, 1) - t, e una curva crescente in basso, la minorazione t - p(t, -1). A sinistra, per la norma con indice 1, la curva superiore scende fino al livello 1 e vi resta per t > 0, la curva inferiore sale fino a -1 per t > 0, e una striscia in ombra tra -1 e 1 indica i valori ammessi. A destra, per la norma euclidea, entrambe le curve tendono a 0 al crescere di t, ed è ammesso solo il valore 0, segnato con una linea.'

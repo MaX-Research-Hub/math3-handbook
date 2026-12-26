@@ -1,0 +1,3 @@
+'(b)~the vectors $G_a$ of $f \mapsto f(a)$': '(b)~i vettori $G_a$ di $f \mapsto f(a)$'
+alt:
+  n7-hilb-riesz-vector: 'Due riquadri. A sinistra: nel piano, la freccia y = (3, 4) dall''origine, il nucleo di f, una retta per l''origine perpendicolare a y, e due rette di livello parallele f = 5 e f = 10 alle distanze 1 e 2 dall''origine. A destra: sull''intervallo da 0 a 1, tre funzioni a tenda G_a per a = 1/4, 1/2 e 3/4, ciascuna nulla agli estremi con il vertice in x = a, di altezze 3/16, 1/4 e 3/16.'

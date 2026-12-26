@@ -1,0 +1,3 @@
+'(a)~$u_1 = x/2$ and the solution $u$': '(a)~$u_1 = x/2$ e la soluzione $u$'
+alt:
+  n7-omap-newton: 'Due riquadri. A sinistra: sull''intervallo da 0 a 1, la retta u_1 = x/2 e la soluzione u, una curva che piega sotto la retta e termina circa a 0,43. A destra: il logaritmo in base 10 dell''errore di u_k per k = 0, 1, 2, 3. I punti scendono da circa -0,37 a -1,16, -3,18 e -7,51, con un calo sempre più ripido a ogni passo.'

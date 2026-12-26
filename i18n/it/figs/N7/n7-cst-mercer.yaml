@@ -1,0 +1,2 @@
+alt:
+  n7-cst-mercer: 'Sull''intervallo da 0 a 1, una parabola spessa x(1 - x) che sale fino a 1/4 in corrispondenza del punto medio, e quattro curve sottili al di sotto, tutte nulle agli estremi. La più bassa è 2 sin^2(pi x)/pi^2, una gobba liscia di altezza circa 0,20. Le altre, per N = 2, 4 e 8, si avvicinano sempre più alla parabola, con piccole oscillazioni.'

@@ -1,0 +1,3 @@
+'(b)~the average $A_n x$ of the first $n$ terms': '(b)~la media $A_n x$ dei primi $n$ termini'
+alt:
+  n7-hahn-banach-limit: 'Due riquadri. A sinistra: punti in altezza 1 sopra i k dispari e in altezza 0 sopra i k pari, per k fino a 20. A destra: per n da 1 a 40, punti che danno la media dei primi n termini della successione. I punti a n pari stanno sulla linea tratteggiata in altezza 1/2, mentre quelli a n dispari stanno sopra di essa e si avvicinano man mano che n cresce.'

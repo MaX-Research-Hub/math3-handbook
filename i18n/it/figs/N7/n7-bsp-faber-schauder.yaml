@@ -1,0 +1,5 @@
+'(a)~level $0$': '(a)~livello $0$'
+'(b)~level $1$': '(b)~livello $1$'
+'(c)~level $2$': '(c)~livello $2$'
+alt:
+  n7-bsp-faber-schauder: 'Tre riquadri affiancati, ciascuno sull''intervallo da 0 a 1. Il primo mostra una tenda di altezza 1 con il vertice in 1/2. Il secondo mostra due tende di altezza 1, sulle due metà dell''intervallo. Il terzo mostra quattro tende di altezza 1, sui quattro quarti.'

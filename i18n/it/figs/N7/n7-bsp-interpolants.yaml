@@ -1,0 +1,4 @@
+'(a)~the interpolants': '(a)~le spezzate'
+'(b)~the gaps $L_n f - f$, $n = 1, \dots, 4$': '(b)~gli scarti $L_n f - f$, $n = 1, \dots, 4$'
+alt:
+  n7-bsp-interpolants: 'Due riquadri. A sinistra: sull''intervallo da 0 a 1, la parabola y = x al quadrato, la spezzata L_1 con vertici in x = 0, 1/2 e 1, e la spezzata L_2 con vertici nei punti che dividono l''intervallo in quarti; entrambe stanno sopra la parabola e la toccano nei loro vertici. A destra: gli scarti tra le spezzate da L_1 a L_4 e la parabola, disegnati sugli stessi assi. La curva di L_1 ha 2 archi di altezza 1/16, e ogni curva successiva ha il doppio degli archi, alti un quarto.'

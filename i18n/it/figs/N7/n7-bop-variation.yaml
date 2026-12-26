@@ -1,0 +1,4 @@
+'$\text{slope } 1$': '$\text{pendenza } 1$'
+'$\text{jump } {-1}$': '$\text{salto } {-1}$'
+alt:
+  n7-bop-variation: 'Sull''intervallo da 0 a 1, una funzione che cresce con pendenza 1 da (0, 0) verso il punto (1/2, 1/2), indicato con un cerchio vuoto, salta al punto pieno (1/2, -1/2) e poi cresce di nuovo con pendenza 1 fino a (1, 0). Un segmento verticale tratteggiato di lunghezza 1 mostra il salto.'

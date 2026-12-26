@@ -1,0 +1,4 @@
+'(a)~the two best quadratics': '(a)~le due parabole migliori'
+'(b)~the errors': '(b)~gli errori'
+alt:
+  n7-hilb-opening: 'Due riquadri. A sinistra: sull''intervallo da -1 a 1, il grafico a V di |x|, la parabola q(x) = x al quadrato più 1/8, la migliore nella norma del sup, e la parabola più piatta p(x) = 3/16 più 15/16 x al quadrato, la migliore in media quadratica. A destra: i due errori. L''errore di q oscilla cinque volte tra -1/8 e 1/8, in -1, -1/2, 0, 1/2 e 1, tra due linee tratteggiate. L''errore di p scende a -3/16 in 0 ed è più piccolo altrove.'

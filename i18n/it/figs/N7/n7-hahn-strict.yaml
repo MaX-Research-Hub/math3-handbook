@@ -1,0 +1,4 @@
+'(a)~closed and compact': '(a)~chiuso e compatto'
+'(b)~closed and closed': '(b)~chiuso e chiuso'
+alt:
+  n7-hahn-strict: 'Due riquadri. A sinistra: una regione al di sopra di una parabola aperta verso l''alto, il convesso chiuso A, e un disco B più in basso a destra. Due rette parallele inclinate delimitano una striscia fra loro: A sta al di sopra della striscia e B al di sotto. A destra: la regione al di sopra della curva y = 1/x per x > 0, e il semipiano al di sotto dell''asse orizzontale. La curva si avvicina sempre più all''asse, quindi l''unica retta fra loro è l''asse stesso, e nessuna striscia ci sta.'

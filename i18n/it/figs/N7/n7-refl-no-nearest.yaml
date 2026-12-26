@@ -1,0 +1,2 @@
+alt:
+  n7-refl-no-nearest: 'Un grafico sull''intervallo da 0 a 1. Una striscia in ombra di semiampiezza 1 circonda la retta decrescente x_0 da 2 a -2. Tre spezzate n_2, n_4 e n_8 vanno da poco sotto 1 a t = 0 fino a 0 a t = 1/2 e fino a poco sopra -1 a t = 1, con un tratto crescente in mezzo. I due tratti esterni di ciascuna stanno appena fuori dalla striscia, paralleli ai suoi bordi, e si avvicinano alla striscia al crescere di k.'

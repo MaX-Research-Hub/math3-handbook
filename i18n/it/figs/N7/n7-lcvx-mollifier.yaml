@@ -1,0 +1,2 @@
+alt:
+  n7-lcvx-mollifier: 'Un singolo riquadro sull''intervallo da -2 a 2. Una funzione a gradini, disegnata in grigio, vale 0, poi 1 su [-1, 0), poi 2 su [0, 1), poi di nuovo 0. Tre curve lisce la seguono. La curva con epsilon = 0,5 è un''ampia curva liscia che arrotonda tutti i gradini; la curva con 0,2 segue i gradini più da vicino; la curva con 0,05 è quasi la funzione a gradini stessa, con lati lisci e ripidi in -1, 0 e 1.'

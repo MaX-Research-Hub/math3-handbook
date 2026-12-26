@@ -1,0 +1,4 @@
+'(a)~the unit ball': '(a)~la palla unitaria'
+'(b)~its image under $\operatorname{diag}(1, \frac12, \frac14)$': '(b)~l''immagine con $\operatorname{diag}(1, \frac12, \frac14)$'
+alt:
+  n7-fred-ellipsoid: 'Due riquadri disegnati nello spazio alla stessa scala. A sinistra: la palla unitaria di R^3, una sfera con le tre circonferenze massime nei piani coordinati, le metà nascoste tratteggiate. A destra: l''immagine della palla tramite l''applicazione diagonale con gli elementi 1, 1/2 e 1/4, un ellissoide schiacciato lungo il secondo asse e ancora di più lungo il terzo, con le immagini delle tre circonferenze. I suoi semiassi sono indicati come 1, 1/2 e 1/4.'

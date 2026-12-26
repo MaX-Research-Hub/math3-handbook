@@ -1,0 +1,4 @@
+'(a)~a map of the disc into itself': '(a)~$f$ manda il disco in sé'
+'(b)~an $\varepsilon$-net and $P_\varepsilon(x)$': '(b)~una $\varepsilon$-rete e $P_\varepsilon(x)$'
+alt:
+  n7-fred-schauder: 'Due riquadri. A sinistra: un disco chiuso con brevi frecce che partono da punti di due circonferenze interne e arrivano alle loro immagini tramite una funzione f che ruota e comprime il disco; le frecce ruotano attorno a un punto fisso segnato vicino al centro. A destra: un''ellisse in ombra, l''insieme C, con una griglia di punti al suo interno, i punti x_i di una epsilon-rete. Un punto x ha attorno una circonferenza tratteggiata di raggio epsilon; i cinque punti della rete interni alla circonferenza generano un poligono in ombra, il loro inviluppo convesso, e il punto P_eps(x), vicino a x, appartiene a quel poligono.'

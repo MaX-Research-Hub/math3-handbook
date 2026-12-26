@@ -1,0 +1,2 @@
+alt:
+  n7-sptr-gelfand: 'Un grafico rispetto a n da 1 a 20. Una fila di cerchi vuoti all’altezza 1 per lo shift a destra. Sotto, una linea che dà la maggiorazione (1/n!) elevato alla potenza 1/n, che scende da 1 a circa 0,12, e dei punti per le stime dell’operatore di Volterra appena sotto la linea, che scendono da circa 0,64 a circa 0,12.'

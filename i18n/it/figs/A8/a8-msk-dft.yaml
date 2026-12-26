@@ -1,0 +1,2 @@
+alt:
+  a8-msk-dft: 'Una griglia 8 per 8. Nella riga j e nella colonna k, con j e k da 0 a 7, un piccolo cerchio contiene una freccia che punta all''angolo 2 pi j k su 8, la fase di omega elevato a j k. La riga 0 e la colonna 0 puntano a destra ovunque; la riga 4 alterna destra e sinistra; la riga 1 ruota di un ottavo in più a ogni passo. Accanto: U j k = omega elevato a jk diviso la radice di 8, e U star U = I.'

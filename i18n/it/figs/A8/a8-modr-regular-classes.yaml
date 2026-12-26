@@ -1,0 +1,5 @@
+'class': 'classe'
+'size, order': 'dimensione, ordine'
+'regular': 'regolare'
+alt:
+  a8-modr-regular-classes: 'Una tabella con cinque colonne, una per ciascuna classe di S_4: 1, (1 2), (1 2)(3 4), (1 2 3) e (1 2 3 4), con le dimensioni 1, 6, 3, 8, 6 e gli ordini 1, 2, 2, 3, 4 sottostanti. Seguono due righe, per p = 2 e p = 3. Per p = 2 le caselle di 1 e (1 2 3) sono ombreggiate. Per p = 3 sono ombreggiate tutte le caselle tranne (1 2 3).'

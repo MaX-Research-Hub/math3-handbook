@@ -1,0 +1,4 @@
+'$\text{and its image under } r$': '$\text{e la sua immagine per } r$'
+'$\text{kept by all six}$': '$\text{conservata da tutte e sei}$'
+alt:
+  a8-msk-ellipse: 'Due riquadri del piano con i punti v1 = (1, 0), v2 = (0, 1) e v3 = (-1, -1) e il loro triangolo. A sinistra: la circonferenza unitaria e, tratteggiata, la sua immagine tramite la matrice di rotazione di r, che è un''ellisse diversa, inclinata, per (-1, -1). A destra: l''ellisse invariante per i sei punti più o meno v1, v2, v3, che ciascuna delle sei matrici manda in se stessa.'

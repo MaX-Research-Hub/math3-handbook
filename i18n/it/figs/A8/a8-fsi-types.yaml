@@ -1,0 +1,10 @@
+'real': 'reale'
+'$\psi \text{ of } D_4$': '$\psi \text{ di } D_4$'
+'complex': 'complesso'
+'no invariant form': 'nessuna forma invariante'
+'$\chi_1 \text{ of } C_3$': '$\chi_1 \text{ di } C_3$'
+'quaternionic': 'quaternionico'
+'an action of $\mathbb{H}$': 'un''azione di $\mathbb{H}$'
+'$\psi \text{ of } Q_8$': '$\psi \text{ di } Q_8$'
+alt:
+  a8-fsi-types: 'Tre riquadri. Reale: nu = 1, una forma invariante simmetrica, B(u, v) = B(v, u); esempio: psi di D4. Complesso: nu = 0, nessuna forma invariante; esempio: chi1 di C3. Quaternionico: nu = meno 1, una forma invariante alternante, B(u, v) = meno B(v, u), e un''azione dei quaternioni H; esempio: psi di Q8.'

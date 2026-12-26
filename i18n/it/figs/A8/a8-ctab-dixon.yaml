@@ -1,0 +1,5 @@
+'eigenvalue': 'autovalore'
+'eigenvector $w$': 'autovettore $w$'
+'row $\chi = \chi(1)\,w_k/|C_k|$': 'riga $\chi = \chi(1)\,w_k/|C_k|$'
+alt:
+  a8-ctab-dixon: 'A sinistra: la matrice 5 per 5 della classe delle trasposizioni di S 4, con righe 0, 1, 0, 0, 0; 6, 0, 2, 3, 0; 0, 1, 0, 0, 2; 0, 4, 0, 0, 4; 0, 0, 4, 3, 0. Una freccia conduce a una tabella con una riga per ogni autovalore: autovalore 6, autovettore 1, 6, 3, 8, 6, carattere 1, 1, 1, 1, 1; autovalore meno 6, autovettore 1, meno 6, 3, 8, meno 6, carattere sgn; autovalore 0, autovettore 1, 0, 3, meno 4, 0, carattere 2, 0, 2, meno 1, 0; autovalore 2, autovettore 1, 2, meno 1, 0, meno 2, carattere 3, 1, meno 1, 0, meno 1; autovalore meno 2, autovettore 1, meno 2, meno 1, 0, 2, carattere 3, meno 1, meno 1, 0, 1.'

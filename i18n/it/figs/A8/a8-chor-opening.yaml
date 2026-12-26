@@ -1,0 +1,4 @@
+'standard': 'standard'
+'vertex': 'vertici'
+alt:
+  a8-chor-opening: 'Due righe di sei matrici due per due, una colonna per ciascun elemento 1, r, r al quadrato, s 1, s 2, s 3 di S 3. In alto: le matrici nella base standard, scritte come un mezzo volte una matrice con elementi 0, 1, meno 1 e più o meno radice di 3 quando non sono interi. In basso: le matrici a elementi interi nella base di due vettori vertici. Sotto ogni colonna è indicata la traccia comune: 2, meno 1, meno 1, 0, 0, 0.'

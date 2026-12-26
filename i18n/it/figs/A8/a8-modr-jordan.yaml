@@ -1,0 +1,3 @@
+'submodules': 'sottomoduli'
+alt:
+  a8-modr-jordan: 'Cinque colonne di punti, di altezze da 1 a 5, con i nomi da J_1 a J_5. In ogni colonna i punti sono i vettori 1, x meno 1 e così via fino alla potenza più bassa, uniti da brevi frecce verso il basso che rappresentano l''azione di x meno 1. Accanto a J_5 delle graffe indicano i suoi cinque segmenti inferiori, cioè i sottomoduli non nulli.'

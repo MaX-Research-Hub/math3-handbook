@@ -1,0 +1,2 @@
+alt:
+  a8-mck-lines: 'Sei punti su una circonferenza. Il punto in alto è la retta L_0 generata da (1, 0). Gli altri cinque punti, in senso orario, sono le rette generate da (x, 1) per x da 0 a 4. Le frecce collegano x a x + 1 attorno a questi cinque punti, mostrando l''azione della matrice con b = 1 in U. Il punto in alto non ha freccia, poiché B lo fissa.'

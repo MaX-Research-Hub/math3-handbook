@@ -1,0 +1,2 @@
+alt:
+  a8-msk-regular: 'Tre griglie 4 per 4. Ognuna ha un blocco 1 per 1, un altro blocco 1 per 1 e un blocco 2 per 2 sulla diagonale, e zeri altrove. La prima griglia è l''immagine di r, con elementi 1, 1 e la matrice con righe 0 -1 e 1 -1. La seconda è l''immagine di s 3, con elementi 1, -1 e la matrice con righe 0 1 e 1 0. La terza mostra un elemento generico, con i blocchi C, C e M 2 di C, e il conteggio 6 = 1 + 1 + 4.'

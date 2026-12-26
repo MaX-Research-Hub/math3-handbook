@@ -1,0 +1,2 @@
+alt:
+  a8-chor-decompose: 'Tre disegni di un tetraedro con vertici da 1 a 4 e un numero su ciascuno dei suoi sei spigoli. A sinistra: ogni spigolo porta 1. Al centro: gli spigoli 12 e 34 portano 1, gli spigoli 13 e 24 portano meno 1, gli spigoli 14 e 23 portano 0. A destra: lo spigolo 12 porta 2, lo spigolo 34 porta meno 2 e gli altri quattro spigoli portano 0. Gli spigoli con valore 0 sono tratteggiati.'

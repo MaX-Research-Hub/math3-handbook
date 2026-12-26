@@ -1,0 +1,2 @@
+alt:
+  a8-rgal-opening: 'Sei riquadri disposti su due righe. Ognuno mostra il triangolo con i numeri dei vertici spostati secondo una simmetria, e la sua matrice due per due. Riga superiore: l''identità, r con i numeri 3, 1, 2 nei posti di 1, 2, 3, e r al quadrato. Riga inferiore: le riflessioni s 1, s 2 e s 3, ciascuna con il proprio asse di riflessione tratteggiato che passa per il vertice fissato.'

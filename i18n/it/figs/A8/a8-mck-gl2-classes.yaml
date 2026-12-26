@@ -1,0 +1,6 @@
+'scalar': 'scalari'
+'one block': 'un blocco'
+'split': 'spezzati'
+'elliptic': 'ellittici'
+alt:
+  a8-mck-gl2-classes: 'Una barra orizzontale di 480 elementi suddivisa in quattro fasce. Una fascia sottile di 4 elementi scalari, una fascia di 96 elementi in un unico blocco con 4 classi, una fascia di 180 elementi spezzati con 6 classi e una fascia di 200 elementi ellittici con 10 classi. I tratti all''interno di ogni fascia separano le classi. Le scritte sotto le fasce sono 4 volte 1, 4 volte 24, 6 volte 30 e 10 volte 20.'

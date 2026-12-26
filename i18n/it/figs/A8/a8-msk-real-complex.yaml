@@ -1,0 +1,6 @@
+'real plane: no invariant line': 'piano reale: nessuna retta invariante'
+'$\omega \text{ on } (1, -i)$': '$\omega \text{ su } (1, -i)$'
+'$\omega^2 \text{ on } (1, i)$': '$\omega^2 \text{ su } (1, i)$'
+'$\text{eigenvalues in } \mathbb{C}$': '$\text{autovalori in } \mathbb{C}$'
+alt:
+  a8-msk-real-complex: 'Due riquadri. A sinistra: il piano reale con un vettore v e le sue immagini r v e r al quadrato v a passi di 120 gradi, e le tre rette distinte per essi, quindi nessuna retta è invariante. A destra: il piano complesso con la circonferenza unitaria e i due autovalori omega e omega al quadrato di r, con accanto gli autovettori (1, -i) e (1, i).'

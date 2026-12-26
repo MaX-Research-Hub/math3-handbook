@@ -1,0 +1,7 @@
+'$k[S_3] \text{ semisimple}$': '$k[S_3] \text{ semisemplice}$'
+'$\text{plane irreducible}$': '$\text{piano irriducibile}$'
+'$\text{sign} \ne \text{trivial}$': '$\text{segno} \ne \text{banale}$'
+'no': 'no'
+'yes': 'sì'
+alt:
+  a8-msk-fields: 'Una tabella con cinque righe, per le caratteristiche 0, 2, 3, 5 e 7, e quattro colonne: p divide 6; kS3 è semisemplice; il piano del triangolo è irriducibile; il segno differisce dalla rappresentazione banale. Riga 0: no, sì, sì, sì. Riga 2: sì, no, sì, no. Riga 3: sì, no, no, sì. Righe 5 e 7: no, sì, sì, sì.'

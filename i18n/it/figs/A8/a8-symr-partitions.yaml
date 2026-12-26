@@ -1,0 +1,2 @@
+alt:
+  a8-symr-partitions: 'Un grafico di log p(n) in funzione di n per n da 1 a 30, con sull''asse verticale 1, 10, 100, 1000 e 10000. I punti salgono da p(1) = 1 lungo una curva che si piega leggermente verso il basso, fino a p(30) = 5604. I punti p(10) = 42 e p(30) = 5604 hanno la scritta con il valore.'

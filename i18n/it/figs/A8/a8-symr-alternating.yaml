@@ -1,0 +1,5 @@
+'degrees 1 and 1': 'gradi 1 e 1'
+'degrees 3 and 3': 'gradi 3 e 3'
+'degrees 8 and 8': 'gradi 8 e 8'
+alt:
+  a8-symr-alternating: 'Quattro diagrammi di Young in fila: (2, 1), (2, 2), (3, 1, 1) e (3, 2, 1). In ciascuno, il primo uncino diagonale, la prima riga e la prima colonna, hanno una tinta, e il secondo uncino, se esiste, ne ha un''altra. Sotto di essi: A_3, (1 2 3), gradi 1 e 1; A_4, (1 2 3), gradi 1 e 1; A_5, (1 2 3 4 5), gradi 3 e 3; A_6, (1 2 3 4 5), gradi 8 e 8.'

@@ -1,0 +1,3 @@
+'$\text{trivial: } 1 \cdot 1$': '$\text{banale: } 1 \cdot 1$'
+alt:
+  a8-msk-isotypic: 'Una griglia quadrata 24 per 24, la matrice della rappresentazione regolare di S 4 in una base adattata alle sue componenti isotipiche. Lungo la diagonale ci sono cinque blocchi colorati di dimensioni 1, 1, 4, 9 e 9. Il blocco di dimensione 4 è formato da due quadrati 2 per 2, e ogni blocco di dimensione 9 è formato da tre quadrati 3 per 3. Una legenda indica ciascuna componente: la componente banale e quella per il segno una volta, W due volte, V 0 tre volte e V 0 per il segno tre volte.'

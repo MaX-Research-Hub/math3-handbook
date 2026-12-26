@@ -1,0 +1,4 @@
+'$\text{start}$': '$\text{inizio}$'
+'$\text{corner}$': '$\text{angolo}$'
+alt:
+  a8-ytab-hook-walk: 'Il diagramma di (4, 3, 2, 1). L''uncino della prima casella è colorato leggermente. Una freccia va dalla prima casella della prima riga alla terza casella di quella riga, e una seconda freccia scende da lì alla terza casella della seconda riga, che è un angolo ed è colorata più scura.'

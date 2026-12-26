@@ -1,0 +1,5 @@
+'one prime (60)': 'un primo (60)'
+'two primes (108)': 'due primi (108)'
+'three or more (31)': 'tre o più (31)'
+alt:
+  a8-bpq-opening: 'Una griglia di 8 righe di 25 caselle contenente i numeri da 1 a 200, riga per riga dall''alto. Ogni casella è colorata con uno tra tre colori: 60 caselle per i numeri con un fattore primo, 108 per due fattori primi distinti e 31 per tre o più. La casella dell''1 è bianca. Le caselle del 60 e del 168 hanno un contorno spesso e una scritta. Una legenda sotto indica i tre colori e i conteggi.'

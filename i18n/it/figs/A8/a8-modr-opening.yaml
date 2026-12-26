@@ -1,0 +1,4 @@
+'over $\mathbb{F}_2$': 'su $\mathbb{F}_2$'
+'over $\mathbb{F}_3$': 'su $\mathbb{F}_3$'
+alt:
+  a8-modr-opening: 'Due diagrammi di sottomoduli. A sinistra, su F_2: un rombo con 0 in basso, L e V_0 in mezzo e k al cubo in cima. A destra, su F_3: una catena verticale 0, L, V_0, k al cubo, con i fattori 1, sgn e 1 scritti accanto ai tre gradini.'

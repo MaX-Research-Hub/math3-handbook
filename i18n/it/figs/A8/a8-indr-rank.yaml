@@ -1,0 +1,7 @@
+'equal: 4': 'uguali: 4'
+'different: 12': 'diversi: 12'
+'equal: 6': 'uguali: 6'
+'common vertex: 24': 'un vertice comune: 24'
+'opposite: 6': 'opposti: 6'
+alt:
+  a8-indr-rank: 'A sinistra: una griglia 4 per 4 di caselle per le coppie ordinate di punti da 1 a 4; le caselle sulla diagonale hanno un colore e le altre un secondo colore, con i conteggi 4 e 12. A destra: una griglia 6 per 6 per le coppie ordinate di spigoli 12, 13, 14, 23, 24, 34; la diagonale ha il primo colore, le coppie con un vertice comune un secondo colore e gli spigoli opposti un terzo colore, con i conteggi 6, 24 e 6.'

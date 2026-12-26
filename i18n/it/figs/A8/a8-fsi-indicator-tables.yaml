@@ -1,0 +1,2 @@
+alt:
+  a8-fsi-indicator-tables: 'Cinque tabelle dei caratteri, ciascuna con una riga g al quadrato sotto le intestazioni delle classi che indica la classe dei quadrati e una colonna nu a destra. S 3, D 4: ogni nu vale 1. Q 8: nu vale 1, 1, 1, 1 e meno 1 per il carattere di grado 2. A 4: nu vale 1, 0, 0, 1; i due caratteri con omega hanno nu uguale a 0. A 5: ogni nu vale 1, con gli elementi phi e phi primo nei due caratteri di grado 3.'

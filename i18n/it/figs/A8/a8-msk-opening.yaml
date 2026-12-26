@@ -1,0 +1,4 @@
+'invariant': 'invariante'
+'no invariant complement': 'nessun complemento invariante'
+alt:
+  a8-msk-opening: 'Due riquadri. A sinistra: i quattro punti 00, 10, 01, 11 del piano su F 2. La retta per 00 e 10 è segnalata come invariante. Una doppia freccia con la scritta A unisce 01 e 11, quindi A scambia le altre due rette, e c''è scritto che non esiste un complemento invariante. A destra: il piano reale con la retta diagonale y = x e la retta y = -x. Lo scambio s riflette rispetto alla diagonale. Un punto v, la sua immagine speculare s v, e la media delle due proiezioni, che manda v nel punto (1, 1) sulla diagonale lungo la retta y = -x.'

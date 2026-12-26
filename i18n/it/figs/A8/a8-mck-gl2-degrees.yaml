@@ -1,0 +1,6 @@
+'linear': 'lineari'
+'twisted Steinberg': 'tipo Steinberg'
+'principal series': 'serie principale'
+'cuspidal': 'cuspidali'
+alt:
+  a8-mck-gl2-degrees: 'Tre barre orizzontali della stessa larghezza, per q = 3, 5 e 7, con lunghezze totali 48, 480 e 2016. Ciascuna barra è suddivisa in quattro parti: caratteri lineari, caratteri di Steinberg moltiplicati per un carattere lineare, serie principale e caratteri cuspidali. Per q = 3 le parti sono 2, 18, 16 e 12; per q = 5 sono 4, 100, 216 e 160; per q = 7 sono 6, 294, 960 e 756. Una legenda indica i nomi delle quattro parti.'

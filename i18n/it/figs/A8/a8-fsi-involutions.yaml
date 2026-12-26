@@ -1,0 +1,2 @@
+alt:
+  a8-fsi-involutions: 'Grafico a barre in scala logaritmica, n da 1 a 10 in orizzontale, da 1 a 10 alla quarta in verticale. Le barre rappresentano il numero di permutazioni con quadrato 1, e un punto sopra ogni barra è la somma dei gradi di lambda; coincidono: 1, 2, 4, 10, 26, 76, 232, 764, 2620, 9496.'

@@ -1,0 +1,2 @@
+alt:
+  a8-indr-blocks: 'Sei matrici 2 per 2 in fila, con i nomi 1, r, r al quadrato, s, s r e s r al quadrato. Le prime tre sono diagonali: l''identità, diag(omega, omega al quadrato) e diag(omega al quadrato, omega), con le caselle diagonali colorate. Le ultime tre hanno zeri sulla diagonale: (0, 1; 1, 0), (0, omega al quadrato; omega, 0) e (0, omega; omega al quadrato, 0). Sotto di esse sono riportate le tracce 2, meno 1, meno 1, 0, 0, 0.'

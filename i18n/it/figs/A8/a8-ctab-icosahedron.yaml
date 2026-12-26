@@ -1,0 +1,9 @@
+'axis': 'asse'
+'number': 'numero'
+'angle': 'angolo'
+'rotations': 'rotazioni'
+'vertex': 'vertici'
+'face': 'faccia'
+'edge': 'spigolo'
+alt:
+  a8-ctab-icosahedron: 'A sinistra: un icosaedro disegnato in prospettiva, con gli spigoli nascosti tratteggiati, e tre assi per il suo centro: uno per due vertici opposti (blu), uno per i centri di due facce opposte (marrone) e uno per i punti medi di due spigoli opposti (verde). A destra: una tabella delle rotazioni: attorno ai 6 assi per i vertici di 2 pi quinti, 12 rotazioni con traccia phi, e di 4 pi quinti, 12 rotazioni con traccia 1 meno phi; attorno ai 10 assi per le facce di 2 pi terzi, 20 rotazioni con traccia 0; attorno ai 15 assi per gli spigoli di pi, 15 rotazioni con traccia meno 1.'

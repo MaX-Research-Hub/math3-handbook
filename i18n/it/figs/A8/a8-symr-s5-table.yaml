@@ -1,0 +1,2 @@
+alt:
+  a8-symr-s5-table: 'La tabella dei caratteri di S_5, con colonne per le classi di 1, (1 2), (1 2)(3 4), (1 2 3), (1 2 3)(4 5), (1 2 3 4) e (1 2 3 4 5). Righe: (5): 1 1 1 1 1 1 1. (4, 1): 4 2 0 1 -1 0 -1. (3, 2): 5 1 1 -1 1 -1 0. (3, 1, 1): 6 0 -2 0 0 0 1. (2, 2, 1): 5 -1 1 -1 -1 1 0. (2, 1^3): 4 -2 0 1 1 0 -1. (1^5): 1 -1 1 1 -1 -1 1. Le caselle positive hanno una tinta azzurra e quelle negative una tinta arancione, più scura al crescere dei valori.'

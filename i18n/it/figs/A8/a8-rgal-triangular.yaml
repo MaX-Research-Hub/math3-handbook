@@ -1,0 +1,4 @@
+'invariant': 'invariante'
+'$A^2 = I \text{ over } \mathbb{F}_2$': '$A^2 = I \text{ su } \mathbb{F}_2$'
+alt:
+  a8-rgal-triangular: 'I quattro punti 00, 10, 01 e 11 del piano su F 2 ai vertici di un quadrato. La retta da 00 a 10 è colorata, con la scritta «invariante». Le rette da 00 a 01 e da 00 a 11 sono disegnate in altri due colori. Una freccia curva a due punte unisce 01 e 11, con la scritta A. A destra c''è la matrice A con righe 1 1 e 0 1, e A al quadrato è uguale a I.'

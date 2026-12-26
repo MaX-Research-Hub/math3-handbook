@@ -1,0 +1,3 @@
+'translations fix no point; each other element fixes one': 'le traslazioni non hanno punti fissi; ogni altro elemento ne ha uno'
+alt:
+  a8-bpq-frobenius: 'A sinistra: cinque punti da 0 a 4 ai vertici di un pentagono regolare, ciascuno di un colore diverso. Le frecce mostrano l''applicazione x a 2x, che fissa 0 e manda 1 in 2, 2 in 4, 4 in 3 e 3 in 1. A destra: una fila di 20 caselle. La prima è l''identità, le quattro successive sono grigie e rappresentano le traslazioni, poi vengono cinque blocchi di 3 caselle, uno del colore di ciascun punto, per gli elementi diversi da 1 che fissano quel punto. Una graffa sopra l''identità e le traslazioni porta la scritta N, di ordine 5.'

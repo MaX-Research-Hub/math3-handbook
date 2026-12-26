@@ -1,0 +1,2 @@
+alt:
+  a6-pidm-groups-360: 'Sei blocchi in fila, uno per ogni gruppo abeliano di ordine 360. Ogni blocco è formato da colonne di caselle; una casella contiene una potenza di 2 nella riga superiore, una potenza di 3 nella riga centrale, oppure 5 nella riga inferiore della prima colonna. I prodotti delle colonne sono scritti sotto le colonne: 360; poi 120 e 3; poi 180 e 2; poi 60 e 6; poi 90, 2 e 2; poi 30, 6 e 2. Sotto ogni blocco sono indicati il numero di elementi di ordine 2 e di ordine 3: 1 e 2; 1 e 8; 3 e 2; 3 e 8; 7 e 2; 7 e 8.'

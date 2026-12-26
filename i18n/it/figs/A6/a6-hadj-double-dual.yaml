@@ -1,0 +1,4 @@
+'$\mathrm{ev}(k, t) = k$': '$\mathrm{ev}(k, t) = k$'
+'$\ker \mathrm{ev} = \{(0, 0), (0, 1)\}$': '$\ker \mathrm{ev} = \{(0, 0), (0, 1)\}$'
+alt:
+  a6-hadj-double-dual: 'Due file di cinque punti in alto, gli elementi (k, 0) e (k, 1) di Z più Z modulo 2 per k da meno 2 a 2. Sotto, una fila di cinque punti, gli interi da meno 2 a 2, con la scritta A due stelle uguale Z. Delle frecce vanno da (k, 0) e da (k, 1) a k. I due punti (0, 0) e (0, 1) e le loro frecce verso 0 sono nel colore in evidenza e segnati nucleo uguale torsione.'

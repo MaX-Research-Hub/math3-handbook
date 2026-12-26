@@ -1,0 +1,2 @@
+alt:
+  a6-lmod-no-ibn: 'Tre file di punti. La fila centrale ha otto punti v0–v7. La fila superiore ha quattro punti v0–v3, ciascuno sopra lo spazio fra due punti vicini della fila centrale; da ogni punto superiore v_i una freccia piena con la scritta s1 scende a v_2i e una freccia tratteggiata con la scritta s2 scende a v_2i+1. La fila inferiore ripete quella superiore, con frecce piene t1 dai punti pari e frecce tratteggate t2 dai punti dispari della fila centrale, che scendono a v_i.'

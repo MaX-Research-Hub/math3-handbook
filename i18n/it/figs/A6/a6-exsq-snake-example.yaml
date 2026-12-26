@@ -1,0 +1,2 @@
+alt:
+  a6-exsq-snake-example: 'Lo schema del lemma del serpente con i numeri. Entrambe le righe centrali riportano 0, Z, Z, Z/4, 0, con le applicazioni di moltiplicazione per 4 e di riduzione modulo 4, e le tre frecce verso il basso portano le scritte 2. La riga superiore dei nuclei è 0, 0 e {0, 2}. La riga inferiore dei conucleo è Z/2, Z/2, Z/2, con la freccia dal primo al secondo con la scritta 0 e la freccia dal secondo al terzo con la scritta isomorfismo. La freccia del serpente delta, con la scritta 2 va in 1, parte da {0, 2} e arriva al primo Z/2.'

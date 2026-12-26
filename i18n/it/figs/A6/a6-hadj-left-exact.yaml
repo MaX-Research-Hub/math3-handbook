@@ -1,0 +1,4 @@
+'not onto': 'non suriettiva'
+'misses the odd numbers': 'salta i dispari'
+alt:
+  a6-hadj-left-exact: 'Due file di gruppi collegate da frecce. In alto, con la scritta Hom di (Z modulo 2, –): 0, 0, 0, Z modulo 2, 0. La freccia da 0 a Z modulo 2 è nel colore in evidenza ed è segnata come non suriettiva. In basso, con la scritta Hom di (–, Z): 0, 0, Z, Z, 0. La freccia da Z a Z porta la scritta per 2 è nel colore in evidenza e non è suriettiva, perché non raggiunge i numeri dispari.'

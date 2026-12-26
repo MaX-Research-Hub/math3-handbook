@@ -1,0 +1,3 @@
+'$\text{column } b:\ \beta(-, b) \in \operatorname{Hom}(\mathbb{Z}/4, \mathbb{Q}/\mathbb{Z})$': '$\text{colonna } b:\ \beta(-, b) \in \operatorname{Hom}(\mathbb{Z}/4, \mathbb{Q}/\mathbb{Z})$'
+alt:
+  a6-hadj-currying: 'Una griglia di 4 righe e 6 colonne. Le righe portano le scritte con a da 0 a 3 in Z modulo 4, e le colonne con b da 0 a 5 in Z modulo 6. Ogni casella contiene ab su 2 in Q modulo Z, che vale 0 oppure un mezzo. Le colonne con b pari a 1, 3 e 5 sono nel colore in evidenza, e i loro valori sono 0, un mezzo, 0, un mezzo. Sotto la griglia, le colonne pari portano le scritte 0 e le colonne dispari a su a per 2.'

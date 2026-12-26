@@ -1,0 +1,2 @@
+alt:
+  a6-pidm-xy: 'Una griglia di punti 5 per 5, i monomi x^i y^j con i in orizzontale e j in verticale, entrambi da 0 a 4. Il punto nell''origine, il monomio 1, è cavo. Le colonne con i almeno 1 sono colorate con un colore (i multipli di x), le righe con j almeno 1 con un altro colore (i multipli di y) e il quadrato in cui si sovrappongono, i multipli di xy, con un terzo. I punti di x, y e xy portano il loro nome.'

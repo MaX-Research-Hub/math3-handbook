@@ -1,0 +1,2 @@
+alt:
+  a6-proj-idempotent: 'Un piano con due rette per l''origine. La retta orizzontale è l''immagine di e, disegnata con un colore; la retta di pendenza meno 1 è il nucleo di e, disegnata con un secondo colore. Il vettore v = (1, 2) punta in alto e a destra. Un segmento tratteggiato parallelo al nucleo va dalla punta di v fino a e v = (3, 0) sulla retta immagine, e il vettore v meno e v = (-2, 2) giace sulla retta nucleo, quindi v è la somma di e v e v meno e v. In un angolo, la matrice e con righe 1, 1 e 0, 0.'

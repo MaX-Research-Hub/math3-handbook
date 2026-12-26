@@ -1,0 +1,2 @@
+alt:
+  a6-talg-opening: 'Quattro righe di parole. La riga 0 contiene 1, la riga 1 contiene x e y, la riga 2 contiene xx, xy, yx e yy, e la riga 3 contiene le otto parole di lunghezza 3, da xxx a yyy. A sinistra le righe portano le scritte T 0, T 1, T 2 e T 3, con i ranghi 1, 2, 4 e 8. Le parole x, yx e xyx sono nel colore in evidenza, con frecce da x e da yx verso xyx e la scritta x per yx è uguale a xyx.'

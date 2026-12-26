@@ -1,0 +1,3 @@
+'$\text{both groups of maps are } \mathbb{Z}/2$': '$\text{entrambi i gruppi sono } \mathbb{Z}/2$'
+alt:
+  a6-hadj-opening: 'Due riquadri, ciascuno con due righe di applicazioni. A sinistra: la riga superiore è f da M tensore N su R a P, e la riga inferiore è Phi di f da N a Hom su S di M e P. Una freccia a due punte nel colore in evidenza unisce le due righe, con la regola che Phi di f di n è l''applicazione che manda m in f di m tensore n. A destra: il caso Z modulo 4, Z modulo 6 e Q modulo Z. La riga superiore manda a tensore b in ab su 2, e la riga inferiore manda b nell''applicazione che porta a in ab su 2. Sotto ogni riga: entrambi i gruppi di applicazioni sono Z modulo 2.'

@@ -1,0 +1,2 @@
+alt:
+  a6-csa-splitting: 'Quattro colonne. Ognuna ha in alto un elemento di base di H, una freccia verso il basso e la sua immagine, una matrice complessa 2 per 2. 1 va nella matrice identità. i va nella matrice diagonale con elementi i e meno i. j va nella matrice con righe 0, 1 e meno 1, 0. ij va nella matrice con righe 0, i e i, 0. Sotto ogni matrice è scritto il suo quadrato: più 1 per la prima, meno 1 per le altre tre.'

@@ -1,0 +1,4 @@
+'$\text{move } n$': '$\text{sposta } n$'
+'$\text{if } nt = 0:$': '$\text{se } nt = 0:$'
+alt:
+  a6-tnsm-torsion: 'Due righe di tensori collegate da segni di uguaglianza. Nella riga superiore, in Q tensore Z modulo 3: un mezzo tensore 1 uguale (3 volte un sesto) tensore 1, uguale un sesto tensore 3, uguale un sesto tensore 0, uguale 0. L''ultimo 0 è nel colore in evidenza. Nella riga inferiore, in grigio, il caso generale: q tensore t uguale (n volte q su n) tensore t, uguale q su n tensore nt, uguale q su n tensore 0, uguale 0. Sotto ogni segno di uguaglianza della riga inferiore c''è la relativa motivazione: q uguale n volte q su n; sposta n; nt uguale 0; un tensore con 0 è 0.'

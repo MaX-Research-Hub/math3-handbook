@@ -1,0 +1,15 @@
+---
+title: Riepilogo
+source: content/A6-modules/03-projective-modules/summary.md
+source_hash: "836a9079"
+translator: agent
+reviewed_by: ""
+---
+
+- Le applicazioni uscenti da un modulo libero si sollevano attraverso ogni applicazione suriettiva (@lem:proj-free-lift), e ogni modulo è un quoziente di un modulo libero, con una presentazione $R^{(I)} \to R^{(J)} \to M \to 0$ (@eq:proj-presentation).
+- Un modulo è proiettivo quando le applicazioni uscenti da esso si sollevano attraverso applicazioni suriettive (@def:proj-projective). Ciò vale esattamente quando ogni applicazione suriettiva verso di esso si spezza, quando è un addendo diretto di un modulo libero, e quando è l'immagine di un idempotente su un modulo libero (@thm:proj-equivalent). Gli addendi diretti e le somme dirette di moduli proiettivi sono proiettivi (@prop:proj-direct-sum), mentre i sottomoduli e i quozienti non necessariamente lo sono (@pit:proj-sub-quotient).
+- Un idempotente $e$ di $R$ dà $R = Re \oplus R(1 - e)$ (@eq:proj-ring-split). Quindi $\mathbb{Z}/2$ e $\mathbb{Z}/3$ sono proiettivi e non liberi su $\mathbb{Z}/6$ (@prop:proj-crt-summands), e le colonne $k^n$ sono proiettive e non libere su $M_n(k)$ (@prop:proj-columns). Su un dominio a ideali principali ogni modulo proiettivo finitamente generato è libero (@thm:proj-pid-free).
+- L'ideale $I = (2, 1 + \sqrt{-5})$ di $\mathbb{Z}[\sqrt{-5}]$ è proiettivo e non libero, e $I \oplus I \cong R^2$ attraverso una matrice esplicita $2 \times 2$ idempotente (@thm:proj-ideal-not-free, @eq:proj-ideal-idempotent). Il teorema di Steinitz descrive tutti questi moduli sull'anello degli interi di un campo numerico (@thm:proj-steinitz).
+- I moduli proiettivi finitamente generati sono i moduli $R^n e$ con $e^2 = e$ in $M_n(R)$ (@thm:proj-idempotent). Su un campo un idempotente è coniugato a $\operatorname{diag}(1, \dots, 1, 0, \dots, 0)$, e la sua traccia è $r \cdot 1$, dove $r$ è il suo rango (@prop:proj-trace-rank). L'@alg:proj-idempotent verifica gli idempotenti su $\mathbb{Z}$, $\mathbb{Q}$ e $\mathbb{Z}[\sqrt{-5}]$.
+- Un modulo $P$ con $P \oplus R^m \cong R^n$ è stabilmente libero (@def:proj-stably-free). Il nucleo di una riga unimodulare è stabilmente libero (@eq:proj-unimodular), e sulla sfera il nucleo di $(x, y, z)$ è stabilmente libero e non libero, per il teorema della palla pelosa (@prop:proj-sphere). Su $k[x_1, \dots, x_n]$ ogni modulo proiettivo finitamente generato è libero (@thm:proj-quillen-suslin).
+- Una risoluzione proiettiva sostituisce un modulo con un complesso di moduli proiettivi (@def:proj-resolution). Su un dominio a ideali principali la forma normale di Smith ne fornisce una di lunghezza al più $1$, poiché un sottomodulo di un modulo libero è libero (@thm:snf-submodule-free, @alg:proj-resolution). Il complesso di Koszul risolve $k$ su $k[x, y]$ in lunghezza $2$ (@thm:proj-koszul), il teorema di Hilbert limita la lunghezza a $n$ su $k[x_1, \dots, x_n]$ (@thm:proj-syzygy), e su $k[x]/(x^2)$ la risoluzione di $k$ non termina mai (@prop:proj-periodic).

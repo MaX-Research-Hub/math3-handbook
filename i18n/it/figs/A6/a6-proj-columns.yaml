@@ -1,0 +1,2 @@
+alt:
+  a6-proj-columns: 'Tre matrici 2 per 2 in fila. La prima ha elementi a, b, c, d, con la prima colonna a, c colorata in un colore e la seconda colonna b, d colorata in un secondo colore. Un segno di uguale, poi la matrice con prima colonna a, c e zeri nella seconda colonna, poi un segno più, poi la matrice con zeri nella prima colonna e b, d nella seconda. Sotto le tre matrici: M 2 di k, M 2 di k per e 1 1, e M 2 di k per e 2 2. Una seconda riga riporta: ogni addendo è isomorfo a k al quadrato, i vettori colonna.'

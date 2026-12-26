@@ -1,0 +1,2 @@
+alt:
+  a6-pidm-recurrence: 'Un piano con n da 0 a 8 in orizzontale e a_n diviso 2^n in verticale. Due file di punti: a partire da (1, 4) i punti sono alle altezze 1, 2, ..., 9, sulla retta 1 + n; a partire da (0, 2) sono alle altezze 0, 1, ..., 8, sulla retta n. Ogni fila di punti sta su una retta tratteggiata.'

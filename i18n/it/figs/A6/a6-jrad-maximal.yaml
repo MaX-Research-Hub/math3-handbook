@@ -1,0 +1,2 @@
+alt:
+  a6-jrad-maximal: 'Una griglia di 72 punti disposta su 6 righe e 12 colonne, numerate da 0 a 11 in alto; l''elemento n si trova nella colonna n modulo 12. Sotto la griglia, dei segni indicano le colonne dell''ideale (2), cioè le colonne pari, e dell''ideale (3), cioè le colonne 0, 3, 6 e 9. I punti delle colonne 0 e 6, il radicale (6) con 12 elementi, sono nel colore in evidenza. I punti appartenenti a uno dei due ideali sono pieni, gli altri sono vuoti.'

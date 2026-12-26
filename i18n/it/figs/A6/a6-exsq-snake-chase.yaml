@@ -1,0 +1,2 @@
+alt:
+  a6-exsq-snake-chase: 'Due righe: A, B, C, 0 in alto e 0, A primo, B primo, C primo in basso, con frecce verso il basso a, b, c. Sopra C c''è ker c e sotto A primo c''è coker a. Gli elementi colorati e i cerchi numerati mostrano l''inseguimento: 1, z in ker c, entra in C; 2, una freccia tratteggiata riporta z a y in B; 3, y scende in b(y) in B primo, che va a 0 in C primo, e una freccia tratteggiata torna da b(y) a x in A primo; 4, x scende alla sua classe delta di z in coker a.'

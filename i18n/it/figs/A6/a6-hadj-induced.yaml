@@ -1,0 +1,3 @@
+'$(1\,3) \text{ acts as } (1\,2) \in H$': '$(1\,3) \text{ agisce come } (1\,2) \in H$'
+alt:
+  a6-hadj-induced: 'Tre riquadri arrotondati in fila, con la scritta H ⊗ V, (1 3) H ⊗ V e (2 3) H ⊗ V, le copie di V relative alle tre classi laterali. Una freccia a due punte nel colore in evidenza, con la scritta (1 3), unisce i primi due riquadri. Un cappio sul terzo riquadro porta la scritta: (1 3) agisce come (1 2) in H. Sotto: (1 3)(2 3) è uguale a (2 3)(1 2).'

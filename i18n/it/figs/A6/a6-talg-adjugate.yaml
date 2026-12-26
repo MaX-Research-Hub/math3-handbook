@@ -1,0 +1,2 @@
+alt:
+  a6-talg-adjugate: 'Tre matrici 3 per 3 in riga: A, con righe t 1 0, 0 t 1 e 1 0 t; moltiplicata per la sua aggiunta, con righe t al quadrato meno t, 1; poi 1, t al quadrato meno t; poi meno t, 1, t al quadrato; uguale alla matrice con t al cubo più 1 sulla diagonale e 0 altrove. La prima riga di A, la seconda colonna dell''aggiunta e l''elemento in prima riga, seconda colonna del prodotto sono nel colore in evidenza. Sotto: t per meno t più 1 per t al quadrato più 0 per 1 uguale 0.'

@@ -1,0 +1,4 @@
+'$4 \text{ free entries}$': '$4 \text{ elementi liberi}$'
+'$\text{blocks } 2,\ 1$': '$\text{blocchi } 2,\ 1$'
+alt:
+  a6-hadj-commuting: 'Due riquadri di matrici disegnati come griglie di caselle. A sinistra: una griglia 4 per 4. Le caselle sulla diagonale principale contengono c 0, le caselle sulla diagonale successiva sopra contengono c 1, poi c 2, e la casella in alto a destra contiene c 3. Le diagonali sono nel colore in evidenza, più scuro per quella principale, e le caselle sotto la diagonale principale contengono 0. A destra: una griglia 3 per 3 con righe a, b, c; 0, a, 0; 0, d, e. Le caselle con le lettere sono evidenziate e una linea separa il blocco di dimensione 2 dal blocco di dimensione 1.'

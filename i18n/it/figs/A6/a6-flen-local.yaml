@@ -1,0 +1,2 @@
+alt:
+  a6-flen-local: 'Una griglia di punti nelle posizioni (a, b), con a da meno 6 a 6 e b uguale a 1, 3, 5 e 7. Ogni punto rappresenta la frazione a su b. Le colonne con a pari sono nel colore in evidenza: sono gli elementi non invertibili, l''ideale 2 Z localizzato in 2. Le colonne con a dispari sono gli elementi invertibili.'

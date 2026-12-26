@@ -1,0 +1,2 @@
+alt:
+  a6-csa-quaternion-table: 'Una tabella 4 per 4 con righe e colonne 1, i, j, ij. Riga 1: 1, i, j, ij. Riga i: i, a, ij, aj. Riga j: j, meno ij, b, meno b i. Riga ij: ij, meno a j, b i, meno a b. Le caselle diagonali a, b e meno a b sono nel colore in evidenza.'

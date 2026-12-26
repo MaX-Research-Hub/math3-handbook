@@ -1,0 +1,2 @@
+alt:
+  a6-lmod-opposite: 'Due tavole di moltiplicazione affiancate, ciascuna con righe e colonne intestate e11, e12, e22. A sinistra, per T2(k): la riga e11 riporta e11, e12, 0; la riga e12 riporta 0, 0, e12; la riga e22 riporta 0, 0, e22. A destra, per l''anello opposto: la riga e11 riporta e11, 0, 0; la riga e12 riporta e12, 0, 0; la riga e22 riporta 0, e12, e22. Le elementi non nulle sono ombreggiate.'

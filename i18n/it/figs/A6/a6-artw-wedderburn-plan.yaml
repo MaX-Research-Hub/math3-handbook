@@ -1,0 +1,3 @@
+'$L \subseteq R \text{ minimal}$': '$L \subseteq R \text{ minimale}$'
+alt:
+  a6-artw-wedderburn-plan: 'Cinque caselle in fila, collegate da frecce. Contengono: L è un ideale sinistro minimale di R; R è isomorfo a L^n; End_R di R è isomorfo a R^op; End_R di L^n è isomorfo a M_n di E; R è isomorfo a M_n di E^op. L''ultima casella è nel colore in evidenza.'

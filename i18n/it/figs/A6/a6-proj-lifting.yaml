@@ -1,0 +1,2 @@
+alt:
+  a6-proj-lifting: 'Un triangolo di moduli liberi. P uguale a Z al quadrato in alto a destra, Z al cubo in basso a sinistra e Z al quadrato in basso a destra. La freccia orizzontale p ha la matrice con righe 1, 0, 1 e 0, 1, 1. La freccia verticale f ha la matrice con righe 2, 1 e 1, 1. Il sollevamento tratteggiato g, nel colore in evidenza, ha la matrice con righe 1, 0; 0, 0; 1, 1. A destra, le due scelte: e1 va in (1, 0, 1), che p manda in (2, 1), l''immagine f(e1); e2 va in (0, 0, 1), che p manda in (1, 1), l''immagine f(e2).'

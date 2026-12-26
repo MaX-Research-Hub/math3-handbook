@@ -1,0 +1,2 @@
+alt:
+  a6-talg-words: 'Un albero binario con quattro livelli. La radice è 1. I suoi figli sono x e y, i loro figli sono xx, xy, yx e yy, e il livello inferiore contiene le otto parole da xxx a yyy. Ogni ramo a sinistra porta la scritta x e ogni ramo a destra la scritta y. Il percorso da 1 a x a xy a xyx è disegnato nel colore in evidenza.'

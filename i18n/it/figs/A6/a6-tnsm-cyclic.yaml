@@ -1,0 +1,2 @@
+alt:
+  a6-tnsm-cyclic: 'Una griglia di 4 righe e 6 colonne. Le righe portano le scritte a uguale 0, 1, 2, 3 e le colonne b uguale da 0 a 5. Ogni casella è il tensore puro a tensore b in Z modulo 4 tensore Z modulo 6. Le sei caselle con a e b entrambi dispari, con a uguale 1 o 3 e b uguale 1, 3 o 5, sono nel colore in evidenza, con la scritta 1 tensore 1. Le altre 18 caselle sono bianche, con la scritta 0. A destra: a tensore b uguale ab volte 1 tensore 1, e 2 volte 1 tensore 1 uguale 6 volte 1 tensore 1 meno 4 volte 1 tensore 1, che è 0.'

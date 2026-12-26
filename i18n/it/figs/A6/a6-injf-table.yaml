@@ -1,0 +1,6 @@
+'free': 'libero'
+'projective': 'proiettivo'
+'flat': 'piatto'
+'injective': 'iniettivo'
+alt:
+  a6-injf-table: 'Una tabella con otto righe e cinque colonne. Le righe sono Z, Z mod n, la somma diretta di una quantità numerabile di copie di Z, il prodotto Z alla N, Z localizzato in p, Q, Q mod Z e il gruppo di Prüfer. Le colonne sono finitamente generato, libero, proiettivo, piatto e iniettivo. Pallini pieni indicano sì e pallini vuoti indicano no. Z: sì, sì, sì, sì, no. Z mod n: sì, poi no quattro volte. La somma diretta: no, sì, sì, sì, no. Z alla N e Z localizzato in p: solo piatto. Q: piatto e iniettivo. Q mod Z e il gruppo di Prüfer: solo iniettivo.'

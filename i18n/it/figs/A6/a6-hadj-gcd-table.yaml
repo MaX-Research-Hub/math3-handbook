@@ -1,0 +1,2 @@
+alt:
+  a6-hadj-gcd-table: 'Una tabella con due righe e due colonne. Le righe sono d 1 uguale a x meno 1 e d 2 uguale a (x meno 1) al quadrato per (x meno 2). Le colonne sono e 1 uguale a x meno 2 e e 2 uguale a (x meno 1) per (x meno 2) al quadrato. Le caselle contengono i massimo comune divisore 1, x meno 1, x meno 2 e (x meno 1) per (x meno 2), con gradi 0, 1, 1 e 2. Le caselle di grado positivo sono nel colore in evidenza. Accanto alla tabella: la somma è 4.'

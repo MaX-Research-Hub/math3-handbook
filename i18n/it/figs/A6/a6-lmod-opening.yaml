@@ -1,0 +1,6 @@
+'(a)~$\mathbb{Z}$ on $\mathbb{Z}/12$': '(a)~$\mathbb{Z}$ su $\mathbb{Z}/12$'
+'(b)~$\mathbb{Q}[x]$ on $\mathbb{Q}^2$': '(b)~$\mathbb{Q}[x]$ su $\mathbb{Q}^2$'
+'(c)~$M_2(k)$ on $k^2$': '(c)~$M_2(k)$ su $k^2$'
+'(d)~$\mathbb{H}$ on $\mathbb{R}^4$': '(d)~$\mathbb{H}$ su $\mathbb{R}^4$'
+alt:
+  a6-lmod-opening: 'Quattro riquadri piccoli. (a) Dodici punti su una circonferenza numerati da 0 a 11, con una freccia curva lungo la circonferenza da 0 a 5 con la scritta 5. (b) Due assi disegnati in grassetto, con frecce corte lungo ciascun asse che mostrano che diag(1, 2) li conserva, e una freccia da (1, 1) a (1, 2). (c) I vettori e1 ed e2 con una freccia dalla punta di e2 alla punta di e1 e da e1 all''origine, segnata E12. (d) Due righe: 1, i, -1 collegati da frecce con la scritta i, e j, k, -j collegati da frecce con la scritta i.'

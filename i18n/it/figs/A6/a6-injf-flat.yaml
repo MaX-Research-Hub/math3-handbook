@@ -1,0 +1,4 @@
+'$\cdot 2 \text{ is injective}$': '$\cdot 2 \text{ è iniettiva}$'
+'$\cdot 2 \text{ is zero}$': '$\cdot 2 \text{ è nulla}$'
+alt:
+  a6-injf-flat: 'Due immagini, una sopra l''altra. In alto: due rette numeriche, entrambe con la scritta Q. Delle frecce partono da 0, un mezzo, 1 e tre mezzi sulla retta superiore e arrivano a 0, 1, 2 e 3 sulla retta inferiore, con la scritta per 2: nessuna coppia di frecce si incrocia. In basso: due copie di Z modulo 2 con i punti 0 e 1. Entrambe le frecce arrivano a 0, quella da 1, con la scritta 1 tensore 1, è nel colore in evidenza, quindi l''applicazione è nulla e non iniettiva.'

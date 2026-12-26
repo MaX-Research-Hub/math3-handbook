@@ -1,0 +1,2 @@
+alt:
+  a6-tnsm-inseparable: 'Tre file di punti collegate da frecce, per p = 2, 3 e 5. Ogni fila parte da 1 e attraversa le potenze di ε fino a ε^(p - 1), e la freccia finale arriva a un punto vuoto 0. Ogni freccia è la moltiplicazione per ε, quindi ε^p = 0 mentre le potenze che la precedono non sono 0.'

@@ -1,0 +1,2 @@
+alt:
+  a6-exsq-triangle: 'A sinistra: un triangolo con vertici v0 in basso a sinistra, v1 in basso a destra e v2 in alto, con l''interno colorato, la faccia f e una freccia curva all''interno. Frecce lungo i lati: e01 da v0 a v1, e02 da v0 a v2, e12 da v1 a v2. A destra: affiancate, la matrice d1 con righe v0, v1, v2 e colonne e01, e02, e12, con elementi meno 1, meno 1, 0; 1, 0, meno 1; 0, 1, 1. Poi la matrice d2 con righe e01, e02, e12 ed elementi 1, meno 1, 1.'

@@ -1,0 +1,2 @@
+alt:
+  a6-pidm-chip-firing: 'Sei copie del ciclo a cinque vertici da 0 a 4 disposti in fila, uniti da frecce. Ogni vertice mostra il numero di gettoni che contiene. Le configurazioni sono (4, 0, 0, 0, 0), (2, 1, 0, 0, 1), (0, 2, 0, 0, 2), (1, 0, 1, 0, 2), (2, 0, 1, 1, 0) e (0, 1, 1, 1, 1). In ciascuna delle prime cinque copie il vertice che scatta dopo è colorato: 0, 0, 1, 4, 0. I numeri dei vertici sono scritti all''esterno della prima copia.'

@@ -1,0 +1,5 @@
+'$1 \text{, the cokernel } k$': '$1 \text{, il conucleo } k$'
+'$x\,R \text{, not in } y\,R$': '$x\,R \text{, non in } y\,R$'
+'$y\,R \text{, not in } x\,R$': '$y\,R \text{, non in } x\,R$'
+alt:
+  a6-proj-koszul: 'A sinistra: una griglia 4 per 4 dei monomi x alla i per y alla j, con 1 in basso a sinistra, le potenze di x verso destra e le potenze di y verso l''alto. La casella di 1 è colorata con un colore, il resto della riga inferiore (x, x al quadrato, x al cubo) con un secondo, il resto della colonna sinistra (y, y al quadrato, y al cubo) con un terzo, e il blocco dei monomi divisibili per xy con un quarto. A destra: il complesso 0, R, R al quadrato, R, k, 0 con le applicazioni (-y, x) trasposta, (xy) e l''applicazione quoziente, e sotto di esso le regole e12 va in -y e1 + x e2, e1 va in x e e2 va in y. Una legenda associa i colori: il monomio 1, che è il conucleo k; xR ma non yR; yR ma non xR; e l''intersezione xyR, isomorfa al nucleo di (xy).'

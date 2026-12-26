@@ -1,0 +1,2 @@
+alt:
+  a6-exsq-opening: 'Una griglia di quattro righe e tre colonne. Le righe centrali sono 0, A, B, C, 0 e 0, A'', B'', C'', 0, collegate dalle frecce f, g e f'', g'', con frecce verso il basso a, b e c fra loro. La riga superiore è ker a, ker b, ker c con frecce verso il basso verso A, B, C. La riga inferiore è coker a, coker b, coker c con frecce verso il basso che partono da A'', B'', C''. Una freccia curva delta, disegnata come un serpente, parte da ker c, va verso destra, attraversa il centro del diagramma da destra a sinistra e termina in coker a.'

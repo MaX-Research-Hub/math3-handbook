@@ -1,0 +1,2 @@
+alt:
+  a6-hadj-cyclic: 'Due riquadri. A sinistra: due cerchi di punti, l''orologio Z mod 4 con i punti da 0 a 3 e l''orologio Z mod 6 con i punti da 0 a 5. Le frecce nel colore in evidenza mandano 0 e 2 in 0, e 1 e 3 in 3, l''applicazione x va in 3x. A destra: una colonna dei sei elementi y di Z mod 6, ciascuno con il valore di 4y mod 6: 0, 4, 2, 0, 4, 2. Le righe con y uguale a 0 e y uguale a 3, dove 4y vale 0, sono nel colore in evidenza.'

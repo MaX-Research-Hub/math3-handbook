@@ -1,0 +1,2 @@
+alt:
+  a6-tnsm-kronecker: 'Una griglia di 4 per 4 caselle, divisa da linee spesse in quattro blocchi 2 per 2, ognuno colorato con un proprio colore. Il blocco in posizione (i, j) contiene le quattro caselle E_ij ⊗ E_kl, con k che indica la riga e l la colonna all''interno del blocco. Ogni casella porta la scritta con la sua coppia di matrici elementari, così i 16 tensori di matrici elementari occupano, uno per posto, i 16 posti di una matrice 4 per 4.'

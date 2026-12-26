@@ -1,0 +1,2 @@
+alt:
+  a6-injf-localization: 'Due riquadri. A sinistra: i numeri da 0 a 11 in quattro colonne riquadrate, 0 4 8, 1 5 9, 2 6 10 e 3 7 11. Da ogni colonna una freccia scende verso 0, 1, 2 o 3 in Z mod 4, la localizzazione in 2. La colonna 0 4 8 e la sua freccia sono nel colore in evidenza, con l''etichetta nucleo. A destra: tre colonne riquadrate, 0 3 6 9, 1 4 7 10 e 2 5 8 11, con frecce verso 0, 1 e 2 in Z mod 3, la localizzazione in 3. La colonna 0 3 6 9 è nel colore in evidenza.'

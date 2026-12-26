@@ -1,0 +1,6 @@
+'$A,\ \text{then } B:\ BAv$': '$A,\ \text{poi } B:\ BAv$'
+'(a)~columns: a left module': '(a)~colonne: modulo sinistro'
+'$A,\ \text{then } B:\ uAB$': '$A,\ \text{poi } B:\ uAB$'
+'(b)~rows: a right module': '(b)~righe: modulo destro'
+alt:
+  a6-lmod-rows-columns: 'Due riquadri. A sinistra: una griglia tre per tre A, una colonna v di tre caselle, un segno di uguale e una colonna Av; la riga superiore di A e la casella superiore di Av sono colorate. Sotto: prima A, poi B dà B A v. A destra: una riga u di tre caselle, la griglia A, un segno di uguale e una riga uA; la colonna sinistra di A e la casella sinistra di uA sono colorate. Sotto: prima A, poi B dà u A B.'

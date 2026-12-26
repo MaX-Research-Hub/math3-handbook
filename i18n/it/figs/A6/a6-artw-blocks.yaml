@@ -1,0 +1,5 @@
+'$e_1 = \text{identity of block } 1$': '$e_1 = \text{identità del blocco } 1$'
+'$e_2 = \text{identity of block } 2$': '$e_2 = \text{identità del blocco } 2$'
+'$e_3 = \text{identity of block } 3$': '$e_3 = \text{identità del blocco } 3$'
+alt:
+  a6-artw-blocks: 'Una griglia 6 per 6. Tre blocchi quadrati sulla diagonale sono colorati: un blocco 2 per 2 con la scritta M 2 di D 1, un blocco 1 per 1 con la scritta D 2 e un blocco 3 per 3 con la scritta M 3 di D 3. Le altre caselle sono vuote e rappresentano 0. A destra, l''identità di ogni blocco è indicata con e 1, e 2, e 3.'

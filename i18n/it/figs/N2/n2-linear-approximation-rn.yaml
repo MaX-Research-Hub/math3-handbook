@@ -1,0 +1,3 @@
+'$\text{relative error}$': '$\text{errore relativo}$'
+alt:
+  n2-linear-approximation-rn: 'Un grafico con r da 0 a 0,5 sull''asse orizzontale e l''errore relativo sull''asse verticale. Dodici curve sottili partono da 0 nell''origine e crescono con r, alcune più rapidamente di altre. Una curva spessa al di sopra di tutte rappresenta l''errore massimo su tutte le direzioni; anche questa parte da 0 e cresce approssimativamente come r/2, fino a circa 0,3 per r = 0,5.'

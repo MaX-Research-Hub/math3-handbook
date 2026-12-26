@@ -1,0 +1,2 @@
+alt:
+  n2-box-partition: 'Un rettangolo che va da 0 a 3 lungo x e da 0 a 2 lungo y, suddiviso da tre rette verticali e due rette orizzontali in dodici rettangolini di dimensioni diverse. I punti di taglio x_0, ..., x_4 e y_0, ..., y_3 sono indicati sugli assi, ed è colorato il rettangolo R nella seconda colonna e nella terza riga.'

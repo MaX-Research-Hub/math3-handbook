@@ -1,0 +1,2 @@
+alt:
+  n2-distance-point-plane: 'Assi x e y. Una retta H scende dall''alto a sinistra verso il basso a destra passando per i punti (0, 3) e (4, 0). Al di sopra di essa si trova il punto q = (4, 3). Un segmento scende da q sulla retta formando un angolo retto e la incontra nel piede f; ha lunghezza 2,4. Un segmento tratteggiato unisce q a un altro punto x della retta ed è più lungo. Una freccia breve nella direzione di a = (3, 4) è appoggiata alla retta in x.'

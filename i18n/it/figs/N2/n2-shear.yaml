@@ -1,0 +1,4 @@
+'(a)~a rectangle': '(a)~un rettangolo'
+'(b)~its image under the shear': '(b)~la sua immagine secondo il taglio'
+alt:
+  n2-shear: 'Due riquadri alla stessa scala. A sinistra: un rettangolo di larghezza 2 e altezza 1,5, tagliato da rette orizzontali in sei strisce sottili, colorate con due tonalità alternate. A destra: la sua immagine secondo il taglio, un parallelogramma inclinato verso destra; ogni striscia si è spostata verso destra di una quantità che cresce con la sua altezza, e mantiene lunghezza 2.'

@@ -1,0 +1,2 @@
+alt:
+  n2-limit-along-lines: 'Assi per t e per il valore, con t da -2 a 2. Tre curve passano per l''origine, una per ciascuna retta y = m x con m = 1/2, 1 e 2; ognuna è dispari, sale fino a 1/2 e poi scende, e ognuna vale 0 in t = 0. Una linea tratteggiata orizzontale all''altezza 1/2, con un punto vuoto in t = 0, dà i valori lungo la parabola x = y^2.'

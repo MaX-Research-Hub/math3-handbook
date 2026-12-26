@@ -1,0 +1,4 @@
+'(a)~level curves of $f$': '(a)~curve di livello di $f$'
+'(b)~the inner integrals': '(b)~gli integrali interni'
+alt:
+  n2-fubini-failure: 'A sinistra: il quadrato unitario con la sua diagonale. Sotto la diagonale, dei lacci uno dentro l''altro, che passano per l''origine, sono le curve di livello f = 1, 2, 4, 8, e sopra i lacci simmetrici sono f = -1, -2, -4, -8; f è positiva sotto la diagonale e negativa sopra. A destra: il grafico di 1/(1 + x^2) sopra l''asse e di -1/(1 + y^2) sotto, per valori da 0 a 1.'

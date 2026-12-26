@@ -1,0 +1,4 @@
+'(a)~graphs near most points': '(a)~grafici vicino a quasi tutti i punti'
+'(b)~the proof: one crossing on each vertical line': '(b)~un solo incrocio su ogni verticale'
+alt:
+  n2-implicit-curve: 'A sinistra: la circonferenza unitaria con tre piccoli riquadri. Nei riquadri in alto a destra e in basso a destra l''arco è il grafico di una funzione di x; il riquadro attorno al punto (1, 0) contiene un arco che torna indietro, quindi nessuna funzione di x lo descrive. A destra: una vista ravvicinata di un riquadro, con segni meno lungo il bordo inferiore e segni più lungo il bordo superiore, una freccia rivolta verso l''alto, e l''arco che interseca ogni retta verticale del riquadro una sola volta.'

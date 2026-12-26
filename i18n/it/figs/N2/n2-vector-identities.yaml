@@ -1,0 +1,10 @@
+'functions': 'funzioni'
+'vector fields': 'campi vettoriali'
+'gradient theorem': 'teorema del gradiente'
+'curves': 'curve'
+'Stokes': 'Stokes'
+'surfaces': 'superfici'
+'Gauss': 'Gauss'
+'solids': 'solidi'
+alt:
+  n2-vector-identities: 'Quattro riquadri in fila: funzioni, campi vettoriali, campi vettoriali, funzioni. Le frecce fra loro portano gli operatori nabla, rotore e divergenza. Sopra le tre frecce: teorema del gradiente per le curve, teorema di Stokes per le superfici, teorema di Gauss per i solidi. Sotto, una freccia curva dal primo al terzo riquadro dice che il rotore del nabla è 0, e una freccia curva dal secondo al quarto dice che la divergenza del rotore è 0.'

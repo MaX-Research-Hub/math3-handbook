@@ -1,0 +1,5 @@
+'(a)~a bowl': '(a)~una scodella'
+'(b)~a cap': '(b)~una calotta'
+'(c)~a saddle': '(c)~una sella'
+alt:
+  n2-hessian-shapes: 'Tre superfici affiancate sullo stesso quadrato. La prima è una coppa che si apre verso l''alto, con il punto più basso al centro. La seconda è una calotta che si apre verso il basso, con il punto più alto al centro. La terza è una sella: cresce nella direzione dell''asse x e decresce nella direzione dell''asse y.'

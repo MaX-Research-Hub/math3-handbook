@@ -1,0 +1,4 @@
+'(a)~$x$ fixed, $x \le y \le 1$': '(a)~$x$ fissato, $x \le y \le 1$'
+'(b)~$y$ fixed, $0 \le x \le y$': '(b)~$y$ fissato, $0 \le x \le y$'
+alt:
+  n2-order-swap: 'Due copie del triangolo con vertici (0, 0), (1, 1) e (0, 1), sopra la diagonale del quadrato unitario. A sinistra: un segmento verticale in un dato valore di x va dalla diagonale y = x fino a y = 1. A destra: un segmento orizzontale in un dato valore di y va dall''asse y alla diagonale x = y.'

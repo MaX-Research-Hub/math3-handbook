@@ -1,0 +1,4 @@
+'(a)~the volume $\omega_n$': '(a)~il volume $\omega_n$'
+'(b)~the share $\omega_n / 2^n$ of the cube': '(b)~la parte $\omega_n / 2^n$ del cubo'
+alt:
+  n2-ball-volumes: 'Due grafici rispetto alla dimensione n da 1 a 20. A sinistra: i punti che danno il volume della palla unitaria, 2, 3,14, 4,19, 4,93, 5,26, che poi cala fino a circa 0,03 per n = 20, con il massimo in n = 5 segnato. A destra: i punti che danno la frazione del cubo riempita dalla palla, su scala logaritmica da 1 fino a 10 alla meno 8; i punti decrescono lungo una curva che si incurva verso il basso, passando per circa 0,0025 in n = 10.'

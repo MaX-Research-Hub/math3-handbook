@@ -1,0 +1,2 @@
+alt:
+  n2-chain-tree: 'Un albero. Il nodo in alto, z, ha due rami verso x e y. Sia x sia y hanno due rami verso s e t. Ogni ramo porta la scritta con una derivata parziale, come dz/dx oppure dx/ds. I due cammini da z a s, uno attraverso x e uno attraverso y, sono disegnati a colori.'

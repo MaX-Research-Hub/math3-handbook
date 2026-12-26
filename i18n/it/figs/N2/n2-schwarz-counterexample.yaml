@@ -1,0 +1,4 @@
+'(a)~the graph of $f$': '(a)~il grafico di $f$'
+'(b)~slopes $-1$ and $1$': '(b)~pendenze $-1$ e $1$'
+alt:
+  n2-schwarz-counterexample: 'A sinistra: una superficie leggermente ritorta su un quadrato, piana al centro, che si innalza in due quadranti opposti e si abbassa negli altri due. A destra: gli assi con due rette per l''origine. La retta di f_x(0, y) = -y decresce con pendenza -1, e la retta di f_y(x, 0) = x cresce con pendenza 1.'

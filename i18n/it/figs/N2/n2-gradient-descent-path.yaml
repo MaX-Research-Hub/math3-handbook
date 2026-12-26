@@ -1,0 +1,4 @@
+'(a)~a fixed step on a valley': '(a)~passo fisso in una valle'
+'(b)~backtracking on Rosenbrock''s function': '(b)~passo ridotto, funzione di Rosenbrock'
+alt:
+  n2-gradient-descent-path: 'A sinistra: ellissi lunghe e sottili attorno all''origine come curve di livello, e un percorso a zigzag dal punto (4, 1) all''origine, che attraversa l''asse maggiore a ogni passo. A destra: curve di livello della funzione di Rosenbrock attorno a una parabola tratteggiata, e un percorso da (-1,2; 1) che scende sulla parabola e la segue in molti piccoli passi fino al punto (1, 1).'

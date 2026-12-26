@@ -1,0 +1,7 @@
+'(a)~the graph, scaled by $1/4$ in height': '(a)~il grafico, altezze ridotte a $1/4$'
+'min': 'min'
+'max': 'max'
+'saddle': 'sella'
+'(b)~level curves and critical points': '(b)~curve di livello e punti critici'
+alt:
+  n2-critical-points: 'A sinistra: una superficie su un quadrato, con un picco vicino a un angolo, una buca vicino all''angolo opposto e due punti di sella in mezzo. A destra: le sue curve di livello. Piccole curve chiuse circondano il massimo in (-1, -1) e il minimo in (1, 1); nei due punti di sella (1, -1) e (-1, 1) la curva di livello di valore 0 incrocia se stessa.'

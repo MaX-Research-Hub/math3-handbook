@@ -1,0 +1,4 @@
+'(a)~the $(r, \theta)$ plane': '(a)~il piano $(r, \theta)$'
+'(b)~the image under $\mathbf{P}$': '(b)~l''immagine secondo $\mathbf{P}$'
+alt:
+  n2-jacobian-grid: 'Due riquadri. A sinistra, una griglia di piccoli quadrati uguali nel piano con assi r e theta, da r = 0,4 a 1,6 e theta = 0 a 1,35, con il quadrato in r = 1, theta = 0,6 colorato. A destra, l''immagine nel piano x, y: archi di cerchio e raggi dall''origine, che dividono una parte di una corona circolare in celle curve. Il quadrato colorato diventa una cella curva colorata, e un parallelogramma tratteggiato sullo stesso angolo la ricopre quasi del tutto.'

@@ -1,0 +1,10 @@
+'0-forms': '0-forme'
+'1-forms': '1-forme'
+'2-forms': '2-forme'
+'3-forms': '3-forme'
+'functions': 'funzioni'
+'vector fields': 'campi vettoriali'
+'work form': 'forma di lavoro'
+'flux form': 'forma di flusso'
+alt:
+  n2-forms-table: 'Due file di quattro riquadri. Riga superiore: forme di grado 0, forme di grado 1, forme di grado 2, forme di grado 3, collegate da frecce con la scritta d. Riga inferiore: funzioni, campi vettoriali, campi vettoriali, funzioni, collegate da frecce con la scritta grad, rotore e divergenza. Linee verticali uniscono ogni riquadro superiore a quello sottostante e riportano la corrispondenza: f; la forma di lavoro F1 dx più gli altri termini; la forma di flusso F1 dy e dz più gli altri termini; g dx dy dz.'

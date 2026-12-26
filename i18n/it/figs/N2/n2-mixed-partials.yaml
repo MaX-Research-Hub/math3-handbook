@@ -1,0 +1,2 @@
+alt:
+  n2-mixed-partials: 'Un rettangolo con un punto in ciascun vertice. Il vertice in basso a sinistra è (a, b) e quello in alto a destra è (a + h, b + k); entrambi portano un segno più. Gli altri due vertici, (a + h, b) e (a, b + k), portano un segno meno. Una graffa sotto il rettangolo ne indica la larghezza h e una graffa sul lato destro ne indica l''altezza k.'

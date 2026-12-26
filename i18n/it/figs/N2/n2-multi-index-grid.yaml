@@ -1,0 +1,2 @@
+alt:
+  n2-multi-index-grid: 'Una griglia in un quarto di piano, con l''asse alpha 1 verso destra e l''asse alpha 2 verso l''alto. Dieci punti si trovano nei punti a coordinate intere la cui somma è al più 3, ciascuno con la scritta con il proprio monomio: 1 nell''origine, poi x e y, poi x^2, xy, y^2 e infine x^3, x^2 y, x y^2, y^3. Tre rette diagonali parallele uniscono i punti dello stesso ordine 1, 2 e 3.'

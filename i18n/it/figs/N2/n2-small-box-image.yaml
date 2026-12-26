@@ -1,0 +1,4 @@
+'(a)~the square $C$': '(a)~il quadrato $C$'
+'(b)~the image $\boldsymbol{\Phi}(C)$': '(b)~l''immagine $\boldsymbol{\Phi}(C)$'
+alt:
+  n2-small-box-image: 'Due riquadri. A sinistra: un piccolo quadrato nel piano u, v, con vertici (1; 0,4) e (1,4; 0,8), suddiviso in 16 quadratini, con segnato il suo centro c. A destra: la sua immagine nel piano x, y, una regione a quattro lati curvi delimitata da archi di parabole e suddivisa in 16 celle curve, con segnata l''immagine di c. Un parallelogramma tratteggiato, l''immagine secondo la derivata in c, si sovrappone quasi completamente alla regione curva.'

@@ -1,0 +1,4 @@
+'(a)~circles $\lVert \mathbf{u} \rVert = 0.5, 1, 1.5$': '(a)~$\lVert \mathbf{u} \rVert = 0.5, \ 1, \ 1.5$'
+'(b)~their images under $B$': '(b)~le immagini secondo $B$'
+alt:
+  n2-ellipse-area: 'Due riquadri alla stessa scala. A sinistra: tre circonferenze centrate nell''origine di raggio 0,5, 1 e 1,5, quella centrale colorata all''interno, con due frecce perpendicolari di lunghezza 1. A destra: le loro immagini, tre ellissi centrate nell''origine, lunghe lungo la retta y = -x e corte lungo la retta y = x; l''ellisse centrale è colorata e le due frecce puntano verso i suoi semiassi.'

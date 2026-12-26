@@ -1,0 +1,5 @@
+'(a)~$(x, y, 0)$, div $2$': '(a)~$(x, y, 0)$, div $2$'
+'(b)~$(-x, -y, 0)$, div $-2$': '(b)~$(-x, -y, 0)$, div $-2$'
+'(c)~$(-y, x, 0)$, div $0$': '(c)~$(-y, x, 0)$, div $0$'
+alt:
+  n2-divergence-source: 'Tre riquadri quadrati di frecce, ciascuno con un quadratino disegnato vicino all''angolo in alto a destra. A sinistra: le frecce puntano verso l''esterno dal centro, e le frecce sul quadratino puntano verso l''esterno. Al centro: le frecce puntano verso il centro, e le frecce sul quadratino puntano verso l''interno. A destra: le frecce girano attorno al centro; sul quadratino due frecce puntano verso l''interno e due verso l''esterno.'

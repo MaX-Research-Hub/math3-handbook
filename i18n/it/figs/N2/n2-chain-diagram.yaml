@@ -1,0 +1,2 @@
+alt:
+  n2-chain-diagram: 'Tre riquadri arrotondati affiancati, con la scritta R^n, R^m e R^p, con un punto a nel primo, b = f(a) nel secondo e g(b) nel terzo. Una freccia f dal primo riquadro al secondo porta la scritta Df(a), e una freccia g dal secondo al terzo porta la scritta Dg(b). Una freccia curva in basso dal primo riquadro al terzo porta la scritta g composta con f, con derivata D(g composta con f)(a) = Dg(b) composta con Df(a).'

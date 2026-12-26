@@ -1,0 +1,4 @@
+'(a)~the graph, scaled by $1/2$ in height': '(a)~il grafico, altezze ridotte a $1/2$'
+'(b)~level curves in the disc': '(b)~curve di livello nel disco'
+alt:
+  n2-compact-extrema: 'A sinistra: una superficie curva su un disco, minima in un punto interno al disco a destra del centro e massima in due punti del bordo a sinistra. A destra: il disco con archi di ellissi centrate in (1/2, 0) come curve di livello, il punto di minimo in (1/2, 0), e un''ellisse più grande tratteggiata esterna al disco che tocca la circonferenza nei due punti di massimo (-1/2; 0,87) e (-1/2; -0,87).'

@@ -1,0 +1,4 @@
+'(a)~level curves and the segment': '(a)~curve di livello e segmento'
+'(b)~$\varphi$ and its Taylor polynomial': '(b)~$\varphi$ e il suo polinomio di Taylor'
+alt:
+  n2-taylor-segment: 'A sinistra: le curve di livello di e^x cos y, che si aprono verso destra come archi uno dentro l''altro, simmetrici rispetto all''asse x, e un segmento rettilineo dall''origine al punto a + h = (1; 0,8). A destra: nell''intervallo da 0 a 1, il grafico di phi cresce da 1 a circa 1,89, mentre la parabola tratteggiata 1 + t + 0,18 t^2 parte dallo stesso punto e sta sopra, fino a 2,18 per t = 1.'

@@ -1,0 +1,2 @@
+alt:
+  n2-cylindrical-coordinates: 'Tre assi x, y, z. Un punto p nello spazio è unito tramite un segmento verticale tratteggiato di lunghezza z alla sua proiezione sul piano x, y. Un segmento di lunghezza r va dall''origine alla proiezione, e un piccolo arco vicino all''origine indica l''angolo theta dall''asse x a questo segmento. Una circonferenza sottile di raggio r centrata sull''asse z, alla quota di p, mostra il cilindro.'

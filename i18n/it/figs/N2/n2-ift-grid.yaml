@@ -1,0 +1,4 @@
+'(a)~a grid near $\mathbf{a}$': '(a)~una griglia vicino ad $\mathbf{a}$'
+'(b)~its image under $\mathbf{f}$ and under $D\mathbf{f}(\mathbf{a})$': '(b)~immagini secondo $\mathbf{f}$ e $D\mathbf{f}(\mathbf{a})$'
+alt:
+  n2-ift-grid: 'A sinistra: una griglia quadrata di sei per sei celle attorno al punto a. A destra: la sua immagine, una griglia di celle curve attorno a f(a), e una griglia tratteggiata di parallelogrammi, l''immagine tramite l''approssimazione lineare, che quasi coincide con la prima vicino al centro e se ne stacca vicino ai bordi.'

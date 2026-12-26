@@ -1,0 +1,4 @@
+'(a)~vertical strips': '(a)~strisce verticali'
+'(b)~horizontal strips': '(b)~strisce orizzontali'
+alt:
+  n2-green-elementary: 'Due riquadri con la stessa regione D compresa tra la parabola y = x^2 in basso e la retta y = x in alto, per x da 0 a 1. A sinistra, segmenti verticali sottili sezionano la regione, ciascuno dalla parabola fino alla retta, e le curve portano le scritte phi_1(x) = x^2 e phi_2(x) = x. A destra, segmenti orizzontali sottili sezionano la regione, ciascuno dalla retta a sinistra alla parabola a destra, e le curve portano le scritte psi_1(y) = y e psi_2(y) = radice quadrata di y. In entrambi i riquadri delle frecce mostrano il bordo che procede verso destra lungo la parabola e ritorna verso il basso lungo la retta.'

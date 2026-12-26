@@ -1,0 +1,4 @@
+'(a)~Newton steps': '(a)~passi di Newton'
+'(b)~the error from $(2, 1)$': '(b)~l''errore partendo da $(2, 1)$'
+alt:
+  n2-newton-rn-steps: 'A sinistra: una circonferenza di raggio 2 e i due rami dell''iperbole xy = 1, che si intersecano in quattro punti. Due spezzate dei passi di Newton partono da (1, 0) e da (0,2; 1,2) e dopo pochi passi terminano in due dei punti d''intersezione. A destra: un grafico del logaritmo dell''errore in funzione del numero del passo; i punti decrescono sempre più rapidamente, passando da circa 0,5 a circa 1e-12 in quattro passi.'

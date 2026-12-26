@@ -1,0 +1,2 @@
+alt:
+  n2-sphere-parametrization: 'Una sfera disegnata con il suo contorno, con tre assi x, y, z che partono dal centro. Un segmento di lunghezza a va dal centro a un punto segnato sulla sfera. Un arco tra l''asse z e questo segmento indica l''angolo phi, e un arco nel piano x, y a partire dall''asse x indica l''angolo theta. Una circonferenza orizzontale di latitudine e un semicerchio verticale, il meridiano, passano per il punto segnato; le loro parti nascoste sono tratteggiate.'

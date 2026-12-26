@@ -1,0 +1,2 @@
+alt:
+  n2-steepest-ascent: 'Un''ellisse, la curva di livello di x al quadrato più 2 y al quadrato passante per il punto a = (1; 0,5). Da a partono quindici frecce a ventaglio verso l''alto e verso destra, sul lato esterno dell''ellisse. La freccia centrale e più lunga è il gradiente (2; 2). Le frecce si accorciano man mano che la loro direzione si allontana dal gradiente, e le loro punte stanno su una circonferenza tratteggiata passante per a che ha come diametro il gradiente.'

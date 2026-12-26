@@ -1,0 +1,4 @@
+'(a)~$R$ and $\partial R$': '(a)~$R$ e $\partial R$'
+'(b)~the patch $\mathbf{r}(R)$': '(b)~il pezzo $\mathbf{r}(R)$'
+alt:
+  n2-stokes-patch: 'Due riquadri. A sinistra: un quadrato unitario nel piano uv con una freccia su ciascun lato; le frecce percorrono il quadrato in senso antiorario. A destra: una superficie lievemente ondulata sopra un quadrato tratteggiato, vista dall''alto con un''inclinazione; lungo il suo bordo corrono quattro frecce che seguono le frecce del quadrato di sinistra, e una freccia N si alza dal centro della superficie.'

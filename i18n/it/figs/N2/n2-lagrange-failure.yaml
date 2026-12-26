@@ -1,0 +1,2 @@
+alt:
+  n2-lagrange-failure: 'Assi x e y. Una curva con una cuspide nell''origine: il suo ramo superiore cresce verso destra passando per (1, 1) e il ramo inferiore decresce verso destra passando per (1, -1). Le rette verticali tratteggiate x = 0, x = 1/2 e x = 1 sono curve di livello di f. Nell''origine una freccia con la scritta grad f punta verso destra e la scritta dice grad g = 0. In (1, 1) la freccia grad f punta verso destra e una seconda freccia grad g punta verso l''alto e a sinistra.'

@@ -1,0 +1,5 @@
+'(a)~the unit square': '(a)~il quadrato unitario'
+'$\text{area } 2.5$': '$\text{area } 2.5$'
+'(b)~its image under $A$': '(b)~la sua immagine secondo $A$'
+alt:
+  n2-det-volume: 'Due riquadri alla stessa scala. A sinistra: il quadrato unitario, colorato, suddiviso da una griglia in 16 quadratini di lato un quarto, uno dei quali più scuro. A destra: la sua immagine tramite la matrice, un parallelogramma con vertici nell''origine, (2; 0,5), (3; 2) e (1; 1,5), suddiviso in 16 piccoli parallelogrammi uguali, con l''immagine del quadrato scuro più scura. Le colonne della matrice sono disegnate come frecce lungo due lati.'

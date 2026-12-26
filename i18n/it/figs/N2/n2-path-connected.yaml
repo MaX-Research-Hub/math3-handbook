@@ -1,0 +1,4 @@
+'(a)~path-connected': '(a)~connesso per cammini'
+'(b)~not path-connected': '(b)~non connesso per cammini'
+alt:
+  n2-path-connected: 'Due riquadri. Il primo mostra una corona circolare colorata tra due circonferenze di raggio 1 e 2, entrambe tratteggiate. Un cammino parte da un punto p nella parte in basso a sinistra della corona, si allontana leggermente verso l''esterno, segue una circonferenza di raggio 1,5 attorno al buco passando dal basso, e poi si allontana verso l''esterno fino a un punto q nella parte in alto a destra. Il secondo mostra due semipiani colorati, a sinistra di x = -1 e a destra di x = 1, con bordi pieni e una striscia vuota tra i due. Una curva tratteggiata da un punto p a sinistra a un punto q a destra attraversa la striscia vuota.'

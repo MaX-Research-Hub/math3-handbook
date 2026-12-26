@@ -1,0 +1,5 @@
+'(a)~positive definite': '(a)~definita positiva'
+'(b)~indefinite': '(b)~indefinita'
+'(c)~semidefinite': '(c)~semidefinita'
+alt:
+  n2-contour-classification: 'Tre riquadri quadrati con curve di livello attorno all''origine. A sinistra: ellissi una dentro l''altra inclinate lungo la retta y = -x. Al centro: iperboli in quattro famiglie, separate da due rette che si incrociano nell''origine. A destra: rette parallele nella direzione y = -x, con quella centrale che passa per l''origine.'

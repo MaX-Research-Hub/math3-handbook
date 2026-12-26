@@ -1,0 +1,4 @@
+'(a)~the $(r, \theta)$ plane': '(a)~il piano $(r, \theta)$'
+'(b)~the image under $\mathbf{P}$': '(b)~l''immagine secondo $\mathbf{P}$'
+alt:
+  n2-polar-grid: 'Due riquadri. A sinistra, un rettangolo nel piano con assi r e theta, da r = 0,5 a 2 e theta = 0 a pi/2, suddiviso da una griglia in piccoli rettangoli uguali, uno dei quali colorato. A destra, l''immagine nel piano x, y: raggi rettilinei dall''origine e quarti di cerchio, che dividono un quarto di corona circolare in celle curve. L''immagine della cella colorata è una cella curva, più grande delle celle vicine all''origine.'

@@ -1,0 +1,4 @@
+'(a)~a slice at fixed $x$': '(a)~una fetta a $x$ fissato'
+'(b)~the areas $A(x)$': '(b)~le aree $A(x)$'
+alt:
+  n2-fubini-slices: 'A sinistra: un solido sopra un rettangolo nel piano xy, con una superficie superiore curva che decresce al crescere di y. Una fetta verticale colorata in x = 1,2 lo seziona; la fetta è la regione sotto una curva, di area A(1,2). A destra: il grafico dell''area A(x) = 1 + 0,4x per x da 0 a 2, una retta, con il punto in x = 1,2 segnato. Il volume è l''area sotto questa retta.'

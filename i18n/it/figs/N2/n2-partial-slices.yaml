@@ -1,0 +1,2 @@
+alt:
+  n2-partial-slices: 'Una vista nello spazio di una superficie a cupola sopra il quadrato da -1 a 1 in x e y, disegnata come una rete di curve sottili. Due curve sulla superficie sono più spesse: una nel piano y = 0,5, che va nella direzione x, e una nel piano x = 0,6, che va nella direzione y. Si intersecano in un punto evidenziato. In questo punto una breve retta è tangente a ciascuna curva; la retta lungo x decresce con pendenza -0,6 e la retta lungo y decresce con pendenza -0,4.'

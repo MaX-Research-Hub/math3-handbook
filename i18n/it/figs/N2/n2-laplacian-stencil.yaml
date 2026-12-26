@@ -1,0 +1,2 @@
+alt:
+  n2-laplacian-stencil: 'Una griglia quadrata di linee leggere. Al centro un punto porta il peso -4. I quattro punti vicini della griglia, a sinistra, a destra, sopra e sotto, portano il peso 1 e sono uniti al centro da brevi segmenti, così che i cinque punti formano un segno più. Una graffa indica la distanza h tra il centro e il suo vicino a destra.'

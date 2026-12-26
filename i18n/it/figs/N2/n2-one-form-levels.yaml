@@ -1,0 +1,4 @@
+'(a)~$2 \, dx + dy$ and $\mathbf{v} = (1, 1)$': '(a)~$2 \, dx + dy$ e $\mathbf{v} = (1, 1)$'
+'(b)~$df$ for $f = x^2 + y^2$': '(b)~$df$ per $f = x^2 + y^2$'
+alt:
+  n2-one-form-levels: 'A sinistra: sei rette parallele inclinate, le linee di livello di 2 v1 + v2 nei valori da -2 a 3, con la scritta con i rispettivi valori. Una freccia v dall''origine a (1, 1) attraversa le rette di valore 1, 2 e 3. A destra: otto circonferenze centrate nell''origine, le circonferenze di livello di x al quadrato più y al quadrato nei valori da 1 a 8. Una curva parte dalla circonferenza più interna in basso a sinistra e si avvolge verso l''esterno fino alla circonferenza più esterna in alto a destra, attraversando sette circonferenze.'

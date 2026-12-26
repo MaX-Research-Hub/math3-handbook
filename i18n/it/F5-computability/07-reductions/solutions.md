@@ -99,7 +99,7 @@ Sia $\kappa$ la funzione che sostituisce ogni $c_i$ con $0 1^i$. Ogni parola cod
 ::: solution exr:rice-compute
 1. La corrispondenza $1, 2, 3, 1, 4$ con la parola $abcaaabc$; nessuna corrispondenza con al massimo $30$ tessere tra le prime tre.
 2. I blocchi sono $A \sqcup$, $1 B \sqcup$, $A 1 1$, $B \sqcup 1 1$, $A \sqcup 1 1 1$, $1 B 1 1 1$, $1 1 H 1 1$, poi $1 1 H 1$, $1 1 H$, $1 H$ e $H$. I primi sette sono l'esecuzione di $6$ passi, con simboli vuoti aggiunti.
-3. $36$ tessere e $102$ lettere: le $50$ lettere con una stella ciascuna, e $\star \$$. La ricerca visita $14 133$ stati.
+3. $36$ tessere e $102$ lettere: le $50$ lettere con una stella ciascuna, e $\star \$$. La ricerca visita $14\,133$ stati.
 4. $12$ passi, attraverso le $13$ parole della @fig:rice-thue.
 :::
 

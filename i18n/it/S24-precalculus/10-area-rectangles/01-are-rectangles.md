@@ -61,7 +61,7 @@ Per $x^2$ su $[0, 1]$ l'esempio dà $0.21875 \le A \le 0.46875$. Non è ancora m
 | 4 | 0.21875 | 0.46875 | 0.25 |
 | 10 | 0.285 | 0.385 | 0.1 |
 | 100 | 0.32835 | 0.33835 | 0.01 |
-| 1000 | 0.332\,833\,5 | 0.333\,833\,5 | 0.001 |
+| 1000 | 0.3328335 | 0.3338335 | 0.001 |
 
 Le somme si avvicinano da entrambe le parti a un numero vicino a $0.333$. Lo scarto nell'ultima colonna è $\frac1n$, e la prossima proposizione spiega perché.
 

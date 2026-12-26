@@ -14,7 +14,7 @@ Mercer dimostrò nel 1909 che un nucleo continuo di tipo positivo è la somma un
 
 ## Dove porta
 
-Il Capitolo 11 definisce le funzioni di un elemento normale di una C*-algebra, e così estende l'@eq:cst-function dagli autovalori di un operatore compatto a tutto lo spettro. N12 dimostra il teorema spettrale per operatori autoaggiunti non compatti, e per quelli non limitati come $-d^2/dx^2$, con un integrale sullo spettro al posto della somma.
+Il Capitolo 11 definisce le funzioni di un elemento normale di una C\*-algebra, e così estende l'@eq:cst-function dagli autovalori di un operatore compatto a tutto lo spettro. N12 dimostra il teorema spettrale per operatori autoaggiunti non compatti, e per quelli non limitati come $-d^2/dx^2$, con un integrale sullo spettro al posto della somma.
 
 ## Altri libri
 

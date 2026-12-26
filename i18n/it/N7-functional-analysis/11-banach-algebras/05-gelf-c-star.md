@@ -8,10 +8,10 @@ reviewed_by: ""
 
 La trasformata di Gelfand di $\ell^1(\mathbb{Z})$ non è suriettiva su $C(\mathbb{T})$, poiché una funzione continua può non avere una serie di Fourier assolutamente convergente. Inoltre la norma della trasformata è minore della norma di $\ell^1(\mathbb{Z})$ per la maggior parte degli elementi. Questa sezione aggiunge un'involuzione e trova le algebre per cui la trasformata è un'isometria su tutto $C(\Delta(A))$.
 
-::: definition def:gelf-c-star (C*-algebra)
+::: definition def:gelf-c-star (C\*-algebra)
 Un'involuzione su un'algebra di Banach $A$ con unità è un'applicazione $a \mapsto a^*$ da $A$ a se stessa tale che
 $$ (a + b)^* = a^* + b^* , \quad (z a)^* = \overline{z} \, a^* , \quad (a b)^* = b^* a^* , \quad a^{**} = a $$
-per ogni $a, b \in A$ e $z \in \mathbb{C}$. Un'**algebra di Banach con involuzione** è un'algebra di Banach con unità e un'involuzione tale che $\lVert a^* \rVert = \lVert a \rVert$ per ogni $a$. Una **C*-algebra** è un'algebra di Banach con involuzione in cui
+per ogni $a, b \in A$ e $z \in \mathbb{C}$. Un'**algebra di Banach con involuzione** è un'algebra di Banach con unità e un'involuzione tale che $\lVert a^* \rVert = \lVert a \rVert$ per ogni $a$. Una **C\*-algebra** è un'algebra di Banach con involuzione in cui
 $$ \lVert a^* a \rVert = \lVert a \rVert^2 \qquad (a \in A) . $$ {#eq:gelf-c-star}
 :::
 
@@ -24,19 +24,19 @@ Se $a$ è invertibile, allora $a^*$ è invertibile, con $(a^*)^{-1} = (a^{-1})^*
 
 ## Esempi
 
-1. Per uno spazio di Hilbert $H \ne \{0\}$, $B(H)$ con l'aggiunto di Hilbert $T \mapsto T^*$ del Capitolo 8 è una C*-algebra. Le identità dell'involuzione valgono per il @thm:sptr-adjoint, che dà anche $\lVert T^* \rVert = \lVert T \rVert$ e $\lVert T^* T \rVert = \lVert T \rVert^2$.
-2. Una sottoalgebra chiusa di $B(H)$ che contiene $I$ e contiene $T^*$ per ogni $T$ è una C*-algebra, con la stessa norma e la stessa involuzione. Per esempio, per $T \in B(H)$ sia $C^*(T)$ la più piccola sottoalgebra chiusa di $B(H)$ che contiene $I$, $T$ e $T^*$. È la chiusura dell'insieme dei polinomi in $T$ e $T^*$.
-3. Per uno spazio compatto di Hausdorff $K$, $C(K)$ con $f^* = \overline{f}$ è una C*-algebra commutativa (@exr:gelf-c-star-ck).
-4. Su $\ell^1(\mathbb{Z})$, $(x^*)_n = \overline{x_{-n}}$ definisce un'involuzione con $\lVert x^* \rVert_1 = \lVert x \rVert_1$. In termini di $W$, manda $f$ in $\overline{f}$. Quindi $\ell^1(\mathbb{Z})$ è un'algebra di Banach con involuzione. Non è una C*-algebra (@exr:gelf-c-star-ck).
+1. Per uno spazio di Hilbert $H \ne \{0\}$, $B(H)$ con l'aggiunto di Hilbert $T \mapsto T^*$ del Capitolo 8 è una C\*-algebra. Le identità dell'involuzione valgono per il @thm:sptr-adjoint, che dà anche $\lVert T^* \rVert = \lVert T \rVert$ e $\lVert T^* T \rVert = \lVert T \rVert^2$.
+2. Una sottoalgebra chiusa di $B(H)$ che contiene $I$ e contiene $T^*$ per ogni $T$ è una C\*-algebra, con la stessa norma e la stessa involuzione. Per esempio, per $T \in B(H)$ sia $C^*(T)$ la più piccola sottoalgebra chiusa di $B(H)$ che contiene $I$, $T$ e $T^*$. È la chiusura dell'insieme dei polinomi in $T$ e $T^*$.
+3. Per uno spazio compatto di Hausdorff $K$, $C(K)$ con $f^* = \overline{f}$ è una C\*-algebra commutativa (@exr:gelf-c-star-ck).
+4. Su $\ell^1(\mathbb{Z})$, $(x^*)_n = \overline{x_{-n}}$ definisce un'involuzione con $\lVert x^* \rVert_1 = \lVert x \rVert_1$. In termini di $W$, manda $f$ in $\overline{f}$. Quindi $\ell^1(\mathbb{Z})$ è un'algebra di Banach con involuzione. Non è una C\*-algebra (@exr:gelf-c-star-ck).
 
 Nell'esempio 2, se $T$ è normale, allora ogni polinomio in $T$ e $T^*$ commuta con ogni altro, quindi $C^*(T)$ è commutativa. Gli elementi autoaggiunti, normali e unitari di $B(H)$ sono gli operatori [[self-adjoint-operator|autoaggiunti]], [[normal-operator|normali]] e [[unitary-operator|unitari]].
 
 ## Lo spettro in una $C^*$-algebra
 
-Per gli operatori autoaggiunti, il @thm:sptr-self-adjoint ha mostrato che lo spettro è reale, e il @thm:sptr-normal-radius che $r(T) = \lVert T \rVert$ per un $T$ normale. I due fatti valgono in ogni C*-algebra. Le dimostrazioni usano solo l'@eq:gelf-c-star.
+Per gli operatori autoaggiunti, il @thm:sptr-self-adjoint ha mostrato che lo spettro è reale, e il @thm:sptr-normal-radius che $r(T) = \lVert T \rVert$ per un $T$ normale. I due fatti valgono in ogni C\*-algebra. Le dimostrazioni usano solo l'@eq:gelf-c-star.
 
 ::: proposition prop:gelf-self-adjoint-real (Elementi autoaggiunti e normali)
-Sia $A$ una C*-algebra.
+Sia $A$ una C\*-algebra.
 
 1. Se $h \in A$ è autoaggiunto, allora $\sigma(h) \subseteq \mathbb{R}$.
 2. Se $a \in A$ è normale, allora $r(a) = \lVert a \rVert$.
@@ -55,7 +55,7 @@ Per $n = 2^k$, la @prop:gelf-radius dà $r(a) = \lVert a \rVert$.
 ::: lean prop:gelf-self-adjoint-real
 :::
 
-La parte 2 mostra che la norma di una C*-algebra è determinata dalla sua struttura algebrica: $\lVert a \rVert^2 = \lVert a^* a \rVert = r(a^* a)$, e il raggio spettrale usa solo prodotti e inversi.
+La parte 2 mostra che la norma di una C\*-algebra è determinata dalla sua struttura algebrica: $\lVert a \rVert^2 = \lVert a^* a \rVert = r(a^* a)$, e il raggio spettrale usa solo prodotti e inversi.
 
 ## Stone-Weierstrass per funzioni complesse
 
@@ -76,10 +76,10 @@ Il lemma è falso se la sottoalgebra non è autoaggiunta. L'algebra del disco co
 
 ## Il teorema commutativo di Gelfand-Naimark
 
-Il **teorema commutativo di Gelfand-Naimark** dice che le C*-algebre commutative con unità sono esattamente le algebre $C(K)$.
+Il **teorema commutativo di Gelfand-Naimark** dice che le C\*-algebre commutative con unità sono esattamente le algebre $C(K)$.
 
 ::: theorem thm:gelf-naimark (Gelfand-Naimark commutativo)
-Sia $A$ una C*-algebra commutativa con unità. Allora la trasformata di Gelfand $a \mapsto \hat{a}$ è una biiezione di $A$ su $C(\Delta(A))$ che conserva la norma, manda prodotti in prodotti, e soddisfa $\widehat{a^*} = \overline{\hat{a}}$.
+Sia $A$ una C\*-algebra commutativa con unità. Allora la trasformata di Gelfand $a \mapsto \hat{a}$ è una biiezione di $A$ su $C(\Delta(A))$ che conserva la norma, manda prodotti in prodotti, e soddisfa $\widehat{a^*} = \overline{\hat{a}}$.
 :::
 
 ::: proof
@@ -91,10 +91,10 @@ Ogni elemento di $A$ è normale, poiché $A$ è commutativa. Per la parte 3 del 
 ::: lean thm:gelf-naimark
 :::
 
-Il teorema dà il viceversa dell'esempio 3. Ogni C*-algebra commutativa con unità è $C(K)$ per uno spazio compatto di Hausdorff $K$, e $K = \Delta(A)$ è determinato dall'algebra, per la @prop:gelf-ck-characters.
+Il teorema dà il viceversa dell'esempio 3. Ogni C\*-algebra commutativa con unità è $C(K)$ per uno spazio compatto di Hausdorff $K$, e $K = \Delta(A)$ è determinato dall'algebra, per la @prop:gelf-ck-characters.
 
 ::: check chk:gelf-c-star
-1. Sia $u$ un elemento unitario di una C*-algebra. Dimostra che $\lVert u \rVert = 1$ e che $\sigma(u) \subseteq \mathbb{T}$.
+1. Sia $u$ un elemento unitario di una C\*-algebra. Dimostra che $\lVert u \rVert = 1$ e che $\sigma(u) \subseteq \mathbb{T}$.
 2. Dimostra che $\lVert a^* \rVert = \lVert a \rVert$ segue dall'@eq:gelf-c-star, per $a \ne 0$.
 3. In $B(\mathbb{C}^2)$, sia $h$ la matrice autoaggiunta con righe $(0, 1)$ e $(1, 0)$. Trova $\sigma(h)$ e verifica la parte 2 della @prop:gelf-self-adjoint-real.
 :::

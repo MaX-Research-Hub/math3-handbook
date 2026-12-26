@@ -17,7 +17,7 @@ Sia $B$ una sottoalgebra chiusa di $B(H)$ che contiene $I$ e contiene $T^*$ per 
 :::
 
 ::: proof
-Supponi prima che $b$ sia autoaggiunto. $B$ è una C*-algebra, quindi lo spettro di $b$ in $B$ è reale, per la @prop:gelf-self-adjoint-real. Dunque i punti $z_n = i / n$ hanno inversi $(z_n - b)^{-1}$ in $B$. Per $n \to \infty$ questi tendono a $(-b)^{-1}$ in $B(H)$, per la parte 3 della @prop:gelf-units-open. $B$ è chiusa, quindi $(-b)^{-1} \in B$ e $b^{-1} \in B$. Per un $b$ generico, l'operatore $b^* b$ è autoaggiunto e ha un inverso in $B(H)$, dunque $(b^* b)^{-1} \in B$. Allora $b^{-1} = (b^* b)^{-1} b^* \in B$.
+Supponi prima che $b$ sia autoaggiunto. $B$ è una C\*-algebra, quindi lo spettro di $b$ in $B$ è reale, per la @prop:gelf-self-adjoint-real. Dunque i punti $z_n = i / n$ hanno inversi $(z_n - b)^{-1}$ in $B$. Per $n \to \infty$ questi tendono a $(-b)^{-1}$ in $B(H)$, per la parte 3 della @prop:gelf-units-open. $B$ è chiusa, quindi $(-b)^{-1} \in B$ e $b^{-1} \in B$. Per un $b$ generico, l'operatore $b^* b$ è autoaggiunto e ha un inverso in $B(H)$, dunque $(b^* b)^{-1} \in B$. Allora $b^{-1} = (b^* b)^{-1} b^* \in B$.
 :::
 
 ::: lean lem:gelf-permanence

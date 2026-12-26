@@ -34,8 +34,8 @@ La stima $e - a_n < \frac3n$ dice la verità sulla velocità: l'errore di $a_n$ 
 
 | $n$ | 1 | 10 | 100 | 1000 |
 |---|---|---|---|---|
-| $a_n$ | 2 | 2.593\,742 | 2.704\,814 | 2.716\,924 |
-| $e - a_n$ | 0.718 | 0.124\,5 | 0.013\,47 | 0.001\,358 |
+| $a_n$ | 2 | 2.593742 | 2.704814 | 2.716924 |
+| $e - a_n$ | 0.718 | 0.1245 | 0.01347 | 0.001358 |
 | $n(e - a_n)$ | 0.718 | 1.245 | 1.347 | 1.358 |
 
 L'ultima riga sembra tendere a $1.359 = \frac{e}{2}$, quindi $e - a_n$ è circa $\frac{e}{2n}$. Ogni nuova cifra decimale corretta richiede dieci volte più capitalizzazioni. Le somme di S18 vanno molto meglio. Poni $s_n = 1 + 1 + \frac{1}{2!} + \dots + \frac{1}{n!}$. Per il @thm:enum-series,

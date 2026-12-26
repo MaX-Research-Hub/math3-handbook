@@ -17,7 +17,7 @@ Ogni $p_n$ è una seminorma e la famiglia è separante. Per la @def:cif-locally-
 ::: proposition prop:lcvx-holomorphic-frechet (Le funzioni olomorfe formano uno spazio di Fréchet) {lean="none: Mathlib has no theorem of Montel for holomorphic functions and no metric on their space"}
 Sia $U \subseteq \mathbb{C}$ un insieme aperto non vuoto, con $H(U)$ e $p_n$ come prima.
 
-1. $H(U)$ con le seminorme $p_n$ è uno spazio di Fréchet. La sua metrica @eq:lcvx-metric è la metrica @eq:rmt-metric di N5.
+1. $H(U)$ con le seminorme $p_n$ è uno spazio di Fréchet. La sua metrica @eq:lcvx-metric è la metrica @eq:rmt-metric.
 2. Sia $B \subseteq H(U)$ chiuso e limitato nel senso che ogni $p_n$ è limitata su $B$. Allora $B$ è compatto.
 3. Nessuna norma su $H(U)$ induce la sua topologia.
 :::

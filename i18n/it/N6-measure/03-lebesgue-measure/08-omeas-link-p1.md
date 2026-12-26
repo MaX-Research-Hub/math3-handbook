@@ -30,7 +30,7 @@ Sia $F : \mathbb{R} \to [0, 1]$ crescente e continua a destra, con $F(x) \to 0$ 
 Per il @thm:omeas-stieltjes esiste un'unica misura di Borel $\mu_F$ con $\mu_F((a, b]) = F(b) - F(a)$. Fai tendere $a$ a $-\infty$: per la continuità dal basso $\mu_F((-\infty, b]) = F(b) - 0 = F(b)$. Fai tendere $b$ a $\infty$: $\mu_F(\mathbb{R}) = 1$. Una probabilità con $\mu((-\infty, x]) = F(x)$ ha $\mu((a, b]) = F(b) - F(a)$, quindi coincide con $\mu_F$ per l'unicità nel @thm:omeas-stieltjes.
 :::
 
-Con il @thm:cdf-determines-distribution di P1, una legge sulla retta e la sua funzione di ripartizione portano la stessa informazione.
+Con il @thm:cdf-determines-distribution, una legge sulla retta e la sua funzione di ripartizione portano la stessa informazione.
 
 ## La trasformazione con i quantili
 

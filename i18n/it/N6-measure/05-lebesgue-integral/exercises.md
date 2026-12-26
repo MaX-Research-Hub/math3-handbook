@@ -30,7 +30,7 @@ Sia $f(x) = x^2$ su $[0, 2]$ con la misura di Lebesgue.
 :::
 
 ::: exercise exr:lint-inverse-sqrt {level=2}
-Siano $s_n$ le funzioni a gradini dell'@ex:leb-unbounded in N3, che crescono verso $f(x) = x^{-1/2}$ su $(0, 1]$. Dimostra che le $s_n$ sono semplici, e usa il @thm:lint-simple-increasing e le stime $2\sqrt{N + 1} - 2 \le \sum_{k=1}^N k^{-1/2} \le 2\sqrt{N} - 1$ per dimostrare che $\int_{(0, 1]} f \, dm = 2$.
+Siano $s_n$ le funzioni a gradini dell'@ex:leb-unbounded, che crescono verso $f(x) = x^{-1/2}$ su $(0, 1]$. Dimostra che le $s_n$ sono semplici, e usa il @thm:lint-simple-increasing e le stime $2\sqrt{N + 1} - 2 \le \sum_{k=1}^N k^{-1/2} \le 2\sqrt{N} - 1$ per dimostrare che $\int_{(0, 1]} f \, dm = 2$.
 :::
 
 ::: exercise exr:lint-dirichlet {level=2}

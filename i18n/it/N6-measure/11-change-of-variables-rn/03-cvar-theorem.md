@@ -34,7 +34,7 @@ $$ \int_U (f \circ \varphi) |\det D\varphi| \, dm \le \int_V (h \circ \psi) |\de
 Quindi l'@eq:cvar-cov vale per $f \ge 0$, e il punto 1 è il caso $f = \mathbf{1}_{\varphi(E)}$. Per il punto 3, applica il punto 2 a $|f|$, $f^+$ e $f^-$.
 :::
 
-Per $f$ continua su un compatto misurabile secondo Jordan $D$, entrambi i membri sono integrali di Riemann. L'integrale di Riemann su $D$ è l'integrale di $f \mathbf{1}_D$ su una scatola. La dimostrazione del @thm:lint-riemann vale anche per le scatole in $\mathbb{R}^n$ e, con la @prop:omeas-jordan, mostra che questi integrali di Riemann coincidono con gli integrali di Lebesgue. Dunque il @thm:cvar-change-of-variables contiene il @thm:change-of-variables di N2. La densità $g$ nella dimostrazione è la derivata di Radon-Nikodym $\frac{d\nu}{dm}$, e la dimostrazione mostra che $\frac{d\nu}{dm} = |\det D\varphi|$.
+Per $f$ continua su un compatto misurabile secondo Jordan $D$, entrambi i membri sono integrali di Riemann. L'integrale di Riemann su $D$ è l'integrale di $f \mathbf{1}_D$ su una scatola. La dimostrazione del @thm:lint-riemann vale anche per le scatole in $\mathbb{R}^n$ e, con la @prop:omeas-jordan, mostra che questi integrali di Riemann coincidono con gli integrali di Lebesgue. Dunque il @thm:cvar-change-of-variables contiene il @thm:change-of-variables. La densità $g$ nella dimostrazione è la derivata di Radon-Nikodym $\frac{d\nu}{dm}$, e la dimostrazione mostra che $\frac{d\nu}{dm} = |\det D\varphi|$.
 
 ::: example ex:cvar-square-map
 Per l'applicazione $\varphi(x, y) = (x^2 - y^2, 2xy)$ si ha $\det D\varphi(x, y) = 4(x^2 + y^2)$. È iniettiva su $\{ x > 0 \}$. Dunque per $Q = [0.5, 1.5] \times [0, 1]$,

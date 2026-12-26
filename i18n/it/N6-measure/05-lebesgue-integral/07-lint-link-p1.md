@@ -18,7 +18,7 @@ P1 dice che $X$ è una [[integrable-random-variable|variabile casuale integrabil
 
 ### Il passo lasciato aperto in P1
 
-La parte 1 del @thm:exp-general-agrees dice che $\mathbb{E}[Y_n] \to \mathbb{E}[X]$ quando le $Y_n \ge 0$ assumono un numero finito di valori e crescono verso $X$. Ciascuna $Y_n$ è una funzione semplice, e $\mathbb{E}[Y_n] = \int Y_n \, d\mathbb{P}$. Quindi la parte 1 è il @thm:lint-simple-increasing con $\mu = \mathbb{P}$, e il valore atteso non dipende dalla scelta delle scale. La dimostrazione del @thm:linearity-expectation in P1 usava questa parte, quindi la linearità del valore atteso per tutte le variabili casuali integrabili è ora dimostrata. È anche il @thm:lint-linear.
+La parte 1 del @thm:exp-general-agrees dice che $\mathbb{E}[Y_n] \to \mathbb{E}[X]$ quando le $Y_n \ge 0$ assumono un numero finito di valori e crescono verso $X$. Ciascuna $Y_n$ è una funzione semplice, e $\mathbb{E}[Y_n] = \int Y_n \, d\mathbb{P}$. Quindi la parte 1 è il @thm:lint-simple-increasing con $\mu = \mathbb{P}$, e il valore atteso non dipende dalla scelta delle scale. La dimostrazione del @thm:linearity-expectation usava questa parte, quindi la linearità del valore atteso per tutte le variabili casuali integrabili è ora dimostrata. È anche il @thm:lint-linear.
 
 ### Leggi e disuguaglianze
 

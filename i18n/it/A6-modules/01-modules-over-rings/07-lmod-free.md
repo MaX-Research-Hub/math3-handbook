@@ -58,7 +58,7 @@ Sia $\mathfrak{m}$ un ideale massimale di $R$, che esiste per la @prop:rquo-maxi
 ::: lean cor:lmod-ibn-commutative
 :::
 
-Questa è la dimostrazione del @thm:modh-rank in A4, con le matrici della @prop:lmod-iso-matrices al posto del quoziente $R^n/\mathfrak{m}R^n$, e in questa forma non richiede più la commutatività. Il teorema vale anche per gli anelli a divisione e le algebre di gruppo $k[G]$ (manda ogni $g$ a $1$ in $k$). Vale per l'anello triangolare $T_2(k)$ (manda una matrice al suo elemento $a_{11}$) e ogni algebra di cammini (manda ogni freccia a $0$, $e_1$ a $1$ e ogni altro $e_i$ a $0$). Gli anelli di matrici $M_d(D)$ non hanno omomorfismi in un anello a divisione quando $d \geq 2$, poiché hanno divisori dello zero e nessun ideale bilatero diverso da $0$ e dall'anello intero. Hanno comunque numero di base invariante, per il conteggio delle dimensioni in fondo a questa sezione.
+Questa è la dimostrazione del @thm:modh-rank, con le matrici della @prop:lmod-iso-matrices al posto del quoziente $R^n/\mathfrak{m}R^n$, e in questa forma non richiede più la commutatività. Il teorema vale anche per gli anelli a divisione e le algebre di gruppo $k[G]$ (manda ogni $g$ a $1$ in $k$). Vale per l'anello triangolare $T_2(k)$ (manda una matrice al suo elemento $a_{11}$) e ogni algebra di cammini (manda ogni freccia a $0$, $e_1$ a $1$ e ogni altro $e_i$ a $0$). Gli anelli di matrici $M_d(D)$ non hanno omomorfismi in un anello a divisione quando $d \geq 2$, poiché hanno divisori dello zero e nessun ideale bilatero diverso da $0$ e dall'anello intero. Hanno comunque numero di base invariante, per il conteggio delle dimensioni in fondo a questa sezione.
 
 ## Un anello senza numero di base invariante
 

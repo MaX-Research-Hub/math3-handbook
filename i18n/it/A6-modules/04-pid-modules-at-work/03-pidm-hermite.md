@@ -121,7 +121,7 @@ quindi formano $x_0 + Rq_{r+1} + \dots + Rq_n$, dove $x_0 = Q(c_1/d_1, \dots, c_
 Poiché $Q$ è invertibile su $R$, l'applicazione $y \mapsto Qy$ è una biiezione di $R^n$ su se stessa. Poiché $P$ è invertibile, $Ax = b$ vale esattamente quando $PAx = Pb$. Quindi $x = Qy$ risolve $Ax = b$ esattamente quando $Dy = c$. La riga $i$ di $Dy = c$ dice $d_i y_i = c_i$ per $i \leq r$ e $0 = c_i$ per $i > r$. Queste equazioni hanno una soluzione esattamente nelle condizioni del punto 1, poiché $R$ è un dominio d'integrità, e allora $y_i = c_i / d_i$ per $i \leq r$, mentre $y_{r+1}, \dots, y_n$ sono liberi. Questo è il punto 2. Per il punto 3 prendiamo $b = 0$, quindi $c = 0$: le soluzioni sono i vettori $Qy$ con $y = (0, \dots, 0, t_{r+1}, \dots, t_n)$, cioè le combinazioni $\sum t_k q_k$. I $q_k$ sono linearmente indipendenti, poiché sono colonne della matrice invertibile $Q$.
 :::
 
-Per una matrice quadrata $A$ con $\det A \neq 0$ il teorema fornisce il criterio dell'@exr:fab-smith-1861 in A3.
+Per una matrice quadrata $A$ con $\det A \neq 0$ il teorema fornisce il criterio dell'@exr:fab-smith-1861.
 
 ::: example ex:pidm-system (Un sistema di due equazioni in tre incognite)
 Risolviamo negli interi $2x_1 + 4x_2 + 6x_3 = b_1$, $4x_1 + 6x_2 + 8x_3 = b_2$. Le mosse $C_2 - 2C_1$, $C_3 - 3C_1$, $R_2 - 2R_1$, $C_3 - 2C_2$ e $-R_2$ danno

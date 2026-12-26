@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Prendiamo due successioni esatte brevi di moduli, una sopra l'altra, e tre applicazioni dalla prima alla seconda. Ogni applicazione ha un nucleo e un conucleo, sei moduli in tutto. Il lemma del serpente li unisce in un'unica successione esatta, e l'anello di congiunzione al centro è un'applicazione da un nucleo a destra a un conucleo a sinistra. La @fig:exsq-opening traccia il percorso di questa applicazione nel diagramma, che al lemma dà il nome.
+Prendiamo due successioni esatte brevi di moduli, una sopra l'altra, e tre applicazioni dalla prima alla seconda. Ogni applicazione ha un nucleo e un conucleo, sei moduli in tutto. Il lemma del serpente li unisce in un'unica successione esatta, e il collegamento al centro è un'applicazione da un nucleo a destra a un conucleo a sinistra. La @fig:exsq-opening traccia il percorso di questa applicazione nel diagramma, che al lemma dà il nome.
 
 ::: figure fig:exsq-opening {fig=a6-exsq-opening width=0.95}
 Il lemma del serpente. Due successioni esatte brevi $0 \to A \to B \to C \to 0$ e $0 \to A' \to B' \to C' \to 0$ sono collegate dalle applicazioni $a$, $b$ e $c$. Al di sopra di esse si trovano i nuclei di tali applicazioni e al di sotto i conuclei. L'applicazione di connessione $\delta$ parte da $\ker c$ e attraversa il diagramma fino a $\operatorname{coker} a$.

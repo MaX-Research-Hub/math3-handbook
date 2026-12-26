@@ -37,7 +37,7 @@ A sinistra: $D = \operatorname{diag}(2, 3)$ trasforma ogni punto del quadrato un
 
 La dimostrazione dà un criterio che non richiede alcuna scomposizione. Lavoriamo su $\mathbb{Q}$. Un polinomio non costante $p$ ha una derivata $p' \neq 0$ di grado minore, quindi un polinomio irriducibile $p$ soddisfa $\gcd(p, p') = 1$. Scriviamo $m = p_1^{e_1} \cdots p_r^{e_r}$ con $p_i$ irriducibili monici distinti. La regola del prodotto dà
 $$ m' = \sum_{i=1}^r e_i p_i' \, p_i^{e_i - 1} \prod_{j \neq i} p_j^{e_j} . $$ {#eq:ssm-derivative}
-Qui $p_i^{e_i - 1}$ divide ogni termine. L'$i$-esimo termine non è divisibile per $p_i^{e_i}$, poiché $e_i \neq 0$ in $\mathbb{Q}$ e $p_i \nmid p_i'$, mentre tutti gli altri termini lo sono. Quindi $\gcd(m, m') = p_1^{e_1 - 1} \cdots p_r^{e_r - 1}$, e $m / \gcd(m, m') = p_1 \cdots p_r$ è la parte priva di quadrati di $m$. Questa è la @prop:minp-squarefree di A2, con la parte priva di quadrati come risultato aggiuntivo.
+Qui $p_i^{e_i - 1}$ divide ogni termine. L'$i$-esimo termine non è divisibile per $p_i^{e_i}$, poiché $e_i \neq 0$ in $\mathbb{Q}$ e $p_i \nmid p_i'$, mentre tutti gli altri termini lo sono. Quindi $\gcd(m, m') = p_1^{e_1 - 1} \cdots p_r^{e_r - 1}$, e $m / \gcd(m, m') = p_1 \cdots p_r$ è la parte priva di quadrati di $m$. Questa è la @prop:minp-squarefree, con la parte priva di quadrati come risultato aggiuntivo.
 
 ::: algorithm alg:ssm-test (Stabilire se un operatore è semisemplice)
 Ingressi: una matrice $A$ di tipo $n \times n$ su $\mathbb{Q}$, $n \geq 1$. Uscita: $m_A$, la sua parte priva di quadrati $r$, e se $V_A$ è semisemplice.

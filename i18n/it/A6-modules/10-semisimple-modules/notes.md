@@ -20,4 +20,4 @@ In Mathlib [@mathlib2026], `IsSimpleModule` è la @def:ssm-simple-module, e `IsS
 
 ## Altri libri
 
-[@lam2001] tratta i moduli e gli anelli semisemplici con il lemma di Schur, e dimostra il teorema di Maschke come (6.1) nella Sezione 6. [@andersonfuller1992] tratta i moduli semisemplici, il soccolo e le componenti isotipiche.
+[@lam2001] tratta i moduli e gli anelli semisemplici con il lemma di Schur, e dimostra il teorema di Maschke come Teorema 6.1 nella Sezione 6. [@andersonfuller1992] tratta i moduli semisemplici, il soccolo e le componenti isotipiche.

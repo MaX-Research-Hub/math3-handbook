@@ -37,7 +37,7 @@ $$ |A_1| \, |A_2|^{-1} \, |A_3| \cdots |A_k|^{(-1)^{k+1}} = 1. $$ {#eq:exsq-alte
 Per una successione esatta breve $0 \to A \to B \to C \to 0$ il modulo $C$ è isomorfo a $B / A$, quindi $|B| = |A| \, |C|$ per il teorema di Lagrange, e l'enunciato vale. Per una successione più lunga, sia $K_j$ l'immagine di $A_{j-1} \to A_j$, che è il nucleo di $A_j \to A_{j+1}$, con $K_1 = 0$ e $K_{k+1} = 0$. Le successioni $0 \to K_j \to A_j \to K_{j+1} \to 0$ sono esatte, quindi $|A_j| = |K_j| \, |K_{j+1}|$. Nel prodotto alternato ogni $|K_j|$ con $2 \le j \le k$ compare una volta con esponente $1$ e una volta con esponente $-1$, quindi il prodotto è $|K_1|^{\pm 1} |K_{k+1}|^{\pm 1} = 1$.
 :::
 
-La stessa dimostrazione, con somme di dimensioni al posto di prodotti di ordini, dà il @cor:quo-alternating-sum di A2.
+La stessa dimostrazione, con somme di dimensioni al posto di prodotti di ordini, dà il @cor:quo-alternating-sum.
 
 ## L'indice di una composizione
 

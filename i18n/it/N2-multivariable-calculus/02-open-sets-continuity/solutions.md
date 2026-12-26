@@ -129,7 +129,7 @@ Uno spazio metrico è proprio quando ogni palla chiusa è compatta, quindi il pr
 
 ::: hint exr:top-distance-closed-set
 1. Per ogni $\mathbf{y} \in F$, $d_F(\mathbf{x}) \le \lVert \mathbf{x} - \mathbf{y} \rVert \le \lVert \mathbf{x} - \mathbf{z} \rVert + \lVert \mathbf{z} - \mathbf{y} \rVert$. Prendi l'estremo inferiore rispetto a $\mathbf{y}$, poi scambia $\mathbf{x}$ e $\mathbf{z}$.
-2. Fissa $\mathbf{y}_0 \in F$. L'estremo inferiore su $F$ coincide con l'estremo inferiore sull'insieme compatto $F \cap \overline{B}(\mathbf{x}, \lVert \mathbf{x} - \mathbf{y}_0 \rVert)$, quindi si applica la @thm:extreme-value-rn.
+2. Fissa $\mathbf{y}_0 \in F$. L'estremo inferiore su $F$ coincide con l'estremo inferiore sull'insieme compatto $F \cap \overline{B}(\mathbf{x}, \lVert \mathbf{x} - \mathbf{y}_0 \rVert)$, quindi si applica il @thm:extreme-value-rn.
 3. Usa la parte 2.
 4. La funzione $d_F$ è continua e positiva su $K$ per la parte 3, quindi ammette un minimo positivo $\delta$ su $K$. Per due insiemi chiusi, prendi l'asse $x$ e l'iperbole $xy = 1$.
 :::

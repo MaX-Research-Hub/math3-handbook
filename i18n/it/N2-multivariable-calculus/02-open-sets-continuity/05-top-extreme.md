@@ -48,7 +48,7 @@ Supponiamo il contrario. Allora esiste un $\varepsilon > 0$ tale che per ogni $k
 ::: lean thm:uniform-continuity-rn
 :::
 
-Questa è la stessa dimostrazione del @thm:heine-cantor in N1. Il teorema viene usato nel Capitolo 10 per dimostrare che le funzioni continue su una scatola chiusa sono integrabili.
+Questa è la stessa dimostrazione del @thm:heine-cantor. Il teorema viene usato nel Capitolo 10 per dimostrare che le funzioni continue su una scatola chiusa sono integrabili.
 
 ::: example ex:top-xy-not-uniform (Una funzione continua che non è uniformemente continua)
 Sia $f(x, y) = xy$ su $\mathbb{R}^2$. È continua, essendo un polinomio. Prendiamoamo $\mathbf{x}_k = (k, 0)$ e $\mathbf{y}_k = (k, 1/k)$. Allora $\lVert \mathbf{x}_k - \mathbf{y}_k \rVert = 1/k \to 0$, ma $f(\mathbf{y}_k) - f(\mathbf{x}_k) = 1$ per ogni $k$. Quindi nessun $\delta$ funziona per $\varepsilon = 1$, e $f$ non è uniformemente continua su $\mathbb{R}^2$. Su ogni palla chiusa $\overline{B}(\mathbf{0}, R)$ è uniformemente continua, per il @thm:uniform-continuity-rn.

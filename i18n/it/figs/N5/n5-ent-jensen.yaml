@@ -1,0 +1,4 @@
+'(a)~Two zeros inside $|z| = 1$': '(a)~Due zeri dentro $|z| = 1$'
+'(b)~$\log |p(e^{it})|$ and its mean': '(b)~$\log |p(e^{it})|$ e la sua media'
+alt:
+  n5-ent-jensen: 'Due riquadri. A sinistra, la circonferenza unitaria con due punti interni, in 1/2 e -0,3i, e un punto esterno in 2. A destra, un grafico in t da 0 a 2π di una curva che parte vicino a -0,7, sale fino a circa 1,6 vicino a t = π e poi ricade, con una linea orizzontale tratteggiata a log 2.'

@@ -1,0 +1,4 @@
+'(a)~$\wp(x)$ on the real axis': '(a)~$\wp(x)$ sull''asse reale'
+'(b)~$\wp(x + i/2)$ on the line through $i/2$': '(b)~$\wp(x + i/2)$ sulla retta per $i/2$'
+alt:
+  n5-ell-wp-real: 'Due riquadri. A sinistra, un grafico a U sull''intervallo da 0 a 1 che scende dall''alto vicino a 0, ha il punto più basso, 6,88, in x = 1/2 e risale vicino a 1. A destra, un grafico sull''intervallo da 0 a 1 che parte da -6,88, sale a 0 in x = 1/2 e ricade a -6,88 in x = 1.'

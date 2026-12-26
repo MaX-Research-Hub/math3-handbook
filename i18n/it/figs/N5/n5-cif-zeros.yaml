@@ -1,0 +1,4 @@
+'(a)~The zeros $1/(k\pi)$': '(a)~Gli zeri $1/(k\pi)$'
+'(b)~The graph of $\sin(1/x)$': '(b)~Il grafico di $\sin(1/x)$'
+alt:
+  n5-cif-zeros: 'Due riquadri. A sinistra, l''asse reale vicino a 0 con un punto vuoto in 0 e molti punti su entrambi i lati che si addensano verso 0, i più esterni in ±1/π. A destra, il grafico di sen(1/x), che oscilla sempre più rapidamente al diminuire di x verso 0.'

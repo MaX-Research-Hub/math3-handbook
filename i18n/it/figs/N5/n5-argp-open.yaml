@@ -1,0 +1,4 @@
+'(a)~The disc $D(a, 0.25)$': '(a)~Il disco $D(a, 0.25)$'
+'(b)~The disc $D(f(a), \delta)$ inside $f(D(a, 0.25))$': '(b)~Il disco $D(f(a), \delta)$ dentro $f(D(a, 0.25))$'
+alt:
+  n5-argp-open: 'Due riquadri. A sinistra, il disco unitario con un punto a nel primo quadrante e un piccolo disco attorno al punto. A destra, una curva chiusa che si interseca in -1 e ha un piccolo cappio interno a sinistra, immagine della circonferenza unitaria, e al suo interno una piccola curva chiusa attorno al punto f(a), con un disco colorato centrato in f(a) e contenuto nella piccola curva.'

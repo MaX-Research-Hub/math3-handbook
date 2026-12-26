@@ -1,0 +1,4 @@
+'(a)~$p(iy)$, all zeros in the left half plane': '(a)~$p(iy)$, zeri tutti nel semipiano sinistro'
+'(b)~$q(iy)$, two zeros in the right half plane': '(b)~$q(iy)$, due zeri nel semipiano destro'
+alt:
+  n5-argp-nyquist: 'Due riquadri. A sinistra, una curva che parte dall''alto a sinistra, passa alla destra dell''origine per 1 sull''asse reale ed esce in basso a sinistra, girando attorno all''origine in senso antiorario. A destra, una curva che proviene dall''alto a sinistra, compie un piccolo giro vicino a 2 sull''asse reale ed esce in basso a sinistra, girando attorno all''origine in senso orario.'

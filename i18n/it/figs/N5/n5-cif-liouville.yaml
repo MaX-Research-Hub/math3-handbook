@@ -1,0 +1,4 @@
+'(a)~Circles about $a$': '(a)~Circonferenze attorno ad $a$'
+'(b)~The bound $M/R$ for $M = 1$': '(b)~La stima $M/R$ per $M = 1$'
+alt:
+  n5-cif-liouville: 'Due riquadri. A sinistra, tre circonferenze concentriche di raggio 1, 2 e 3 attorno a un punto a, con un raggio disegnato in ciascuna. A destra, il grafico di 1/R al variare di R da 0,3 a 6, decrescente verso 0, con tre punti segnati per R = 1, 2 e 3.'

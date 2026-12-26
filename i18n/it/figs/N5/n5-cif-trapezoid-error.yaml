@@ -1,0 +1,2 @@
+alt:
+  n5-cif-trapezoid-error: 'Un grafico con N da 0 a 64 in orizzontale e il logaritmo dell''errore da -16 a 0 in verticale. Due file di punti decrescono da sinistra a destra: i punti per r = 0,5 calano ripidamente e si stabilizzano intorno a -16 a partire da N = 48; i punti per r = 0,8 calano più lentamente e raggiungono circa -6,5 a N = 64. Lungo ciascuna passa una linea tratteggiata di pendenza log r.'

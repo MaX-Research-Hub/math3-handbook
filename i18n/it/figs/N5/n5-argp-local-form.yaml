@@ -1,0 +1,4 @@
+'(a)~Three sectors of the disc of $z$': '(a)~Tre settori del disco di $z$'
+'(b)~Each sector covers the disc of $w = z^3$': '(b)~Ogni settore ricopre il disco di $w = z^3$'
+alt:
+  n5-argp-local-form: 'Due riquadri. A sinistra, il disco unitario diviso in tre settori uguali di tre colori, con un punto in ogni settore alla stessa distanza dal centro. A destra, il disco unitario con un solo punto. Ciascun settore a sinistra viene mandato sull''intero disco a destra.'

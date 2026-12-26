@@ -1,0 +1,4 @@
+'(a)~A region $U$ that misses $0$': '(a)~Una regione $U$ che non contiene $0$'
+'(b)~$V = \sqrt{U}$ misses the disc about $-1$': '(b)~$V = \sqrt{U}$ non incontra il disco attorno a $-1$'
+alt:
+  n5-rmt-square-root: 'Due riquadri. A sinistra, una corona colorata attorno all''origine con un''apertura sull''asse reale negativo, così da avere la forma di una lettera C rovesciata, e il punto 1. A destra, una regione curva più piccola a destra dell''origine, la sua immagine riflessa a sinistra, più chiara, e una circonferenza tratteggiata attorno a -1 dentro l''immagine riflessa.'

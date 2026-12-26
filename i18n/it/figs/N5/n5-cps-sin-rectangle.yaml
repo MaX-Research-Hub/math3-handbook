@@ -1,0 +1,4 @@
+'(a)~the rectangle': '(a)~il rettangolo'
+'(b)~the image under $\sin z$': '(b)~l''immagine mediante $\sin z$'
+alt:
+  n5-cps-sin-rectangle: 'A sinistra: un rettangolo largo da -π/2 a π/2 e alto da 0 a 1, con quattro linee orizzontali e nove verticali della griglia. A destra: la sua immagine, la metà superiore di un''ellisse che va da -1,54 a 1,54 e sale fino a 1,18, riempita di semiellissi e archi di iperboli passanti per i punti dell''intervallo da -1 a 1.'

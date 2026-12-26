@@ -1,0 +1,2 @@
+alt:
+  n5-ent-elementary: 'Grafico con ascissa x da -1 a 1 e scala verticale logaritmica da 0,0001 a 1. Tre curve continue scendono verso 0 in x = 0, con pendenza più ripida al crescere di p, e tutte raggiungono 1 in x = 1. Due curve tratteggiate, le potenze |x|² e |x|³, stanno sopra le curve continue per p = 1 e p = 2; per p = 0 la curva continua è |x| stessa.'

@@ -1,0 +1,4 @@
+'(a)~the strip and the rectangle': '(a)~la striscia e il rettangolo'
+'(b)~the ring $e^{-1} < |w| < e$': '(b)~la corona $e^{-1} < |w| < e$'
+alt:
+  n5-cps-exp-strip: 'A sinistra: una striscia orizzontale compresa tra le rette di altezza -π (tratteggiata, non inclusa) e π (tratteggiata, inclusa), con un rettangolo colorato da -1 a 1. A destra: il piano, con una corona colorata tra le circonferenze di raggi 0,37 e 2,72 centrate in 0, e l''asse reale negativo disegnato come immagine del bordo superiore.'

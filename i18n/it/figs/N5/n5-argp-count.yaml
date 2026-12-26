@@ -1,0 +1,4 @@
+'(a)~Two zeros inside $|z| = 1$': '(a)~Due zeri dentro $|z| = 1$'
+'(b)~Two crossings of the ray from $0$': '(b)~Due incroci con la semiretta da $0$'
+alt:
+  n5-argp-count: 'Due riquadri. A sinistra, la circonferenza unitaria con due punti al suo interno e un punto all''esterno sull''asse reale positivo. A destra, una curva chiusa che gira due volte attorno all''origine, con un giro piccolo e uno grande, e una semiretta lungo l''asse reale positivo. Due punti segnano dove la curva attraversa la semiretta, entrambe le volte verso l''alto.'

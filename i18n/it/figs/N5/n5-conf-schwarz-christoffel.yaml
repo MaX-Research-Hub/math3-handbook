@@ -1,0 +1,4 @@
+'(a)~the half plane $\mathbb{H}$': '(a)~il semipiano $\mathbb{H}$'
+'(b)~the rectangle': '(b)~il rettangolo'
+alt:
+  n5-conf-schwarz-christoffel: 'A sinistra: il semipiano superiore con i punti -2, -1, 1, 2 segnati sull''asse reale, tre semicirconferenze attorno a 0 e cinque semirette uscenti da 0. A destra: un rettangolo con vertici in -K, K, K + iK'' e -K + iK'', con le immagini delle curve al suo interno: un arco attorno a 0, un arco attorno al punto medio del lato superiore, un segmento orizzontale a metà altezza e curve da 0 al punto medio del lato superiore.'

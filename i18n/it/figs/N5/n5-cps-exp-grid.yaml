@@ -1,0 +1,4 @@
+'(a)~the grid in the $z$-plane': '(a)~la griglia nel piano $z$'
+'(b)~the images under $e^z$': '(b)~le immagini mediante $e^z$'
+alt:
+  n5-cps-exp-grid: 'A sinistra: una griglia di otto linee orizzontali nei multipli di π/4 e cinque linee verticali da -1 a 1. A destra: le loro immagini mediante la funzione esponenziale, otto semirette uscenti da 0 nei multipli di 45 gradi e cinque circonferenze centrate in 0 con raggi da 0,37 a 2,72.'

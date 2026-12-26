@@ -1,0 +1,4 @@
+'$n = -1, \text{ to } 2\pi i$': '$n = -1, \text{ fino a } 2\pi i$'
+'(b)~$\int_0^t z^n \, dz$ along the arc': '(b)~$\int_0^t z^n \, dz$ lungo l''arco'
+alt:
+  n5-cint-circle-powers: 'Due riquadri. A sinistra: un grafico a bastoncini, per n da -3 a 3, della parte immaginaria dell''integrale di z^n lungo la circonferenza unitaria; tutti i bastoncini hanno altezza 0 tranne quello in n = -1, la cui altezza è 2π. A destra: nel piano complesso, tre circonferenze passanti per 0 di raggi 1, 1/2 e 1/3, descritte dagli integrali parziali per n = 0, 1, 2, e una semiretta verso l''alto lungo l''asse immaginario per n = -1, che esce dalla figura andando verso 2π i.'

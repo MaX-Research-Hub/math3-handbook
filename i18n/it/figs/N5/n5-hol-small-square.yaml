@@ -1,0 +1,4 @@
+'(a)~a square of side $0.3$': '(a)~un quadrato di lato $0.3$'
+'(b)~its image under $z^2$': '(b)~la sua immagine mediante $z^2$'
+alt:
+  n5-hol-small-square: 'Due riquadri. A sinistra: un quadratino vicino al punto 1 + 0,5i. A destra: la sua immagine mediante z al quadrato, un quadrilatero leggermente curvo, e un quadratino tratteggiato ruotato di circa 27 gradi e dilatato di circa 2,2, che quasi si sovrappone.'

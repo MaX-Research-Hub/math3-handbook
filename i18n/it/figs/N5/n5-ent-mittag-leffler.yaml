@@ -1,0 +1,4 @@
+'(a)~The function $f$ with poles at $1, 2, 3, 4$': '(a)~La funzione $f$ con i poli in $1, 2, 3, 4$'
+'(b)~Partial sums at $x = 0.3$': '(b)~Somme parziali in $x = 0.3$'
+alt:
+  n5-ent-mittag-leffler: 'Due riquadri. A sinistra, un grafico con ascissa da -1 a 4,6 e rette verticali tratteggiate in 1, 2, 3 e 4. La curva passa per l''origine, scende a meno infinito in 1 e ricomincia da più infinito dopo ciascun polo. A destra, due file di punti per N da 1 a 40: i punti vuoti decrescono regolarmente fino a circa -5, mentre i punti pieni restano vicino a una retta orizzontale tratteggiata in -0,643.'

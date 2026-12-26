@@ -1,0 +1,5 @@
+'(a)~$W$ misses $c$': '(a)~$W$ non contiene $c$'
+'(b)~After $\varphi_c$ and the root': '(b)~Dopo $\varphi_c$ e la radice'
+'(c)~After $\varphi_w$': '(c)~Dopo $\varphi_w$'
+alt:
+  n5-rmt-koebe-step: 'Tre riquadri. A sinistra, il disco unitario con una fessura che va da un punto dell''asse reale positivo fino alla circonferenza, e due piccole circonferenze attorno al centro. Al centro, il semidisco superiore con due curve chiuse attorno al punto w sull''asse immaginario. A destra, il disco unitario con una lente tagliata in basso, e due curve chiuse attorno al centro, un po'' più grandi delle circonferenze a sinistra.'

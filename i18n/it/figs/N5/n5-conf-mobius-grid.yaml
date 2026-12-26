@@ -1,0 +1,4 @@
+'(a)~a square grid': '(a)~una griglia quadrata'
+'(b)~its image under $T$': '(b)~la sua immagine mediante $T$'
+alt:
+  n5-conf-mobius-grid: 'A sinistra: una griglia quadrata di 9 linee verticali e 9 orizzontali nel quadrato da -1 a 1. A destra: la sua immagine mediante (z + 1)/(z - 2), una griglia curva di archi di circonferenza che si curvano tutti verso il punto 1, con angoli retti negli incroci.'

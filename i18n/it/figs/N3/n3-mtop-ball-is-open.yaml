@@ -1,0 +1,2 @@
+alt:
+  n3-mtop-ball-is-open: 'Una grande circonferenza tratteggiata centrata in un punto x, la palla di raggio r. Un punto y al suo interno è unito a x da un segmento con la scritta d(x, y). Una piccola circonferenza piena centrata in y, di raggio s = r - d(x, y), è contenuta nella circonferenza grande e la tocca in un punto, quello in cui la semiretta da x che passa per y incontra la circonferenza grande.'

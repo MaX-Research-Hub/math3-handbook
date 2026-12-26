@@ -1,0 +1,4 @@
+'(a)~$B(a, r)$ and $U = B(a, r) \cap f^{-1}(V)$': '(a)~$B(a, r)$ e $U = B(a, r) \cap f^{-1}(V)$'
+'(b)~$f(B(a, r))$ and $V$': '(b)~$f(B(a, r))$ e $V$'
+alt:
+  n3-bder-inverse-balls: 'Due riquadri. A sinistra: un disco attorno al punto a = (1; 0,5) con dentro un''ellisse colorata più piccola: i punti che l''applicazione manda nella palla V. A destra: l''immagine del disco, una forma arrotondata attorno a f(a) = (0,75; 1), con un disco tratteggiato V al suo interno.'

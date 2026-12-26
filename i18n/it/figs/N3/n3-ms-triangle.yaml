@@ -1,0 +1,4 @@
+'(a)~a detour through y': '(a)~una deviazione per y'
+'(b)~y on the segment': '(b)~y sul segmento'
+alt:
+  n3-ms-triangle: 'Due riquadri. Nel primo, tre punti x, y e z formano un triangolo; il lato da x a z è continuo, con la scritta d(x, z), mentre gli altri due lati sono disegnati tratteggiati, con la scritta d(x, y) e d(y, z), come una deviazione per y. Nel secondo, il punto y appartiene al segmento da x a z, e le due parti del segmento danno il totale.'

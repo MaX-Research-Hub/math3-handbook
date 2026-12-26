@@ -1,0 +1,2 @@
+alt:
+  n3-cmpl-nested-empty: 'Una retta numerica da 0 a 7. Sopra di essa, cinque semirette hanno origine in 1, 2, 3, 4 e 5 e si estendono verso destra con frecce, ognuna più in alto della precedente. Un punto x sulla retta non è coperto dalle semirette che hanno origine alla sua destra.'

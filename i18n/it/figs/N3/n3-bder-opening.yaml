@@ -1,0 +1,4 @@
+'(a)~a square about $a$': '(a)~un quadrato attorno ad $a$'
+'(b)~its image and $f(a) + Df(a)h$': '(b)~la sua immagine e $f(a) + Df(a)h$'
+alt:
+  n3-bder-opening: 'Due riquadri. A sinistra: un piccolo quadrato con una griglia attorno al punto a = (1; 0,5). A destra: l''immagine del quadrato tramite l''applicazione che manda z in z², una figura curva a quattro lati attorno a f(a) = (0,75; 1), con un parallelogramma tratteggiato, cioè l''immagine tramite la derivata, che la ricopre quasi completamente.'

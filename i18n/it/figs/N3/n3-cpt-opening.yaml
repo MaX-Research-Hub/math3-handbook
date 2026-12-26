@@ -1,0 +1,4 @@
+'subcover': 'sottoricoprimento'
+'cover': 'ricoprimento'
+alt:
+  n3-cpt-opening: 'Una retta numerica da 0 a 1. Sopra di essa sono disegnati molti intervalli aperti brevi, rappresentati come barre grigie a diverse altezze, ciascuno centrato in un punto della retta e più largo verso destra. Alcuni di essi, disegnati come barre colorate, si sovrappongono a vicenda e nel loro insieme raggiungono da un punto a sinistra di 0 fino a un punto a destra di 1. Formano un sottoricoprimento finito.'

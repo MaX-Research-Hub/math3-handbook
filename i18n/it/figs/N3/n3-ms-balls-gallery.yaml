@@ -1,0 +1,5 @@
+'(a)~discrete metric': '(a)~metrica discreta'
+'(b)~French railway metric': '(b)~metrica ferroviaria francese'
+'(c)~3-adic metric on $\mathbb{Z}$': '(c)~metrica 3-adica su $\mathbb{Z}$'
+alt:
+  n3-ms-balls-gallery: 'Tre riquadri. Il primo mostra un rettangolo appena colorato, il piano intero, con un punto x segnato: la palla di raggio 1 attorno a x è il solo punto x, mentre la palla di raggio 2 è tutto il piano. Il secondo mostra il vertice P nell''origine, un punto x alla distanza 1 da esso, un disco colorato di raggio 1 attorno a P e un segmento spesso lungo la retta per P e x, che va dalla distanza 1 dietro P alla distanza 3 oltre di esso; insieme formano la palla di raggio 2 attorno a x. Il terzo mostra una retta numerica da -6 a 9, con i multipli di 3 pieni e gli altri interi vuoti: i punti pieni formano la palla 3-adica di raggio 1 attorno a 0.'

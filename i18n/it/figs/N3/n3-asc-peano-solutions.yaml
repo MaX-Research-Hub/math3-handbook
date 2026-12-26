@@ -1,0 +1,4 @@
+'(a)~solutions through $(0, 0)$': '(a)~soluzioni per $(0, 0)$'
+'(b)~Euler polygons, $h = 1/16$': '(b)~poligoni di Eulero, $h = 1/16$'
+alt:
+  n3-asc-peano-solutions: 'Due riquadri. A sinistra: gli assi con t da -3 a 3. Rami di parabola grigi lasciano l''asse t verso l''alto e a destra in t = 0, 1 e 2, e verso il basso e a sinistra in t = 0, -1 e -2. Una soluzione colorata sale dal basso fino all''asse t in -1, segue l''asse fino a 2 e poi cresce. A destra: cinque spezzate in t da 0 a 3; una resta sull''asse, le altre lo lasciano un po'' più tardi e crescono al di sotto di una parabola tratteggiata.'

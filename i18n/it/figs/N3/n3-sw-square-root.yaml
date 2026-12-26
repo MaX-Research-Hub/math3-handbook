@@ -1,0 +1,2 @@
+alt:
+  n3-sw-square-root: 'Cinque curve di errore su [0, 1], disegnate in funzione della radice quadrata di t, che partono tutte da 0. La più alta sale fino a 0,5 per t = 1. Le altre quattro sono gobbe che salgono rapidamente, raggiungono il massimo vicino all''estremo sinistro e poi decrescono lentamente; ciascuna è più bassa della precedente e ha il massimo più vicino a 0. Linee orizzontali tratteggiate degli stessi colori segnano i limiti 2/(n+1).'

@@ -1,0 +1,3 @@
+'(a)~$f(x) = x^3 + x$ near $a = 1$': '(a)~$f(x) = x^3 + x$ vicino ad $a = 1$'
+alt:
+  n3-bder-contraction-inverse: 'Due riquadri. A sinistra: un grafico cubico crescente da 0,4 a 1,6, un rettangolo colorato attorno al punto (1, 2) e una retta orizzontale all''altezza 2,3 che incontra il grafico dentro il rettangolo. A destra: un quadrato con la diagonale e il grafico di un''applicazione che resta dentro il quadrato, con la scala delle iterate che parte da 0,6 e si avvicina al punto d''incontro in 1,071.'

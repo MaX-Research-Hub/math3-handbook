@@ -1,0 +1,2 @@
+alt:
+  n3-ms-hamming-cube: 'Un cubo disegnato in prospettiva: gli otto vertici portano le stringhe da 000 a 111; ogni vertice ha come coordinate le lettere della stringa corrispondente. I dodici spigoli uniscono stringhe che differiscono per una sola lettera. Il vertice 000 e i suoi tre vicini 100, 010 e 001 sono colorati, e un percorso spesso 000, 100, 110, 111 formato da tre spigoli porta al vertice opposto.'

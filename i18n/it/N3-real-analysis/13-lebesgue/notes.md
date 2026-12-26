@@ -1,0 +1,27 @@
+---
+title: Note
+source: content/N3-real-analysis/13-lebesgue/notes.md
+source_hash: "c8a8f050"
+translator: agent
+reviewed_by: ""
+---
+
+## Storia
+
+Bernhard Riemann definì il suo integrale nel 1854, nella tesi sulle serie trigonometriche che scrisse per ottenere l'abilitazione a insegnare a Gottinga. Apparve solo nel 1867, dopo la sua morte [@riemann1867]. Riemann diede due condizioni di integrabilità. La seconda è quella della @prop:leb-bad-length: per ogni $\sigma > 0$, la lunghezza totale dei pezzi in cui l'oscillazione supera $\sigma$ deve diventare piccola al diminuire della lunghezza dei pezzi. Diede anche una funzione integrabile che è discontinua in ogni punto razionale con denominatore pari, costruita mediante una serie di funzioni a dente di sega.
+
+La condizione di Riemann portò allo studio della grandezza degli insiemi. Hermann Hankel scrisse nel 1870 su funzioni che oscillano infinite volte; l'articolo fu ripubblicato nelle Mathematische Annalen nel 1882 [@hankel1882]. Hankel affermò che una funzione è integrabile quando i suoi punti di grande oscillazione formano un insieme di prima categoria. Henry Smith dimostrò nel 1875 che ciò è falso [@smith1875]. Tolse da un intervallo alcune parti in infiniti stadi, con parti che diventano piccole abbastanza in fretta. Il risultato è un insieme chiuso di prima categoria che non si può coprire con intervalli di lunghezza totale piccola. Si tratta degli insiemi di Cantor grassi della @sec:leb-consequences, otto anni prima dell'insieme di Cantor. Vito Volterra, allora studente a Pisa, usò un insieme di questo tipo nel 1881 per una funzione con derivata limitata non integrabile secondo Riemann [@volterra1881]. Si tratta della funzione dell'@rem:leb-volterra e dell'@exr:leb-volterra.
+
+Camille Jordan definì il contenuto interno e il contenuto esterno di un insieme con un numero finito di intervalli nel 1892 [@jordan1892]. Un insieme ha contenuto nullo quando il suo contenuto esterno è $0$, e il contenuto di una regione è l'area. Émile Borel ammise una quantità numerabile di intervalli nel 1895 [@borel1895]. Dimostrò che un intervallo non è coperto da una quantità numerabile di intervalli aperti di lunghezza totale minore della sua, cioè il @thm:leb-interval-not-null.
+
+Henri Lebesgue costruì la sua misura e il suo integrale nella tesi del 1902 [@lebesgue1902], che contiene anche il criterio del @thm:leb-criterion. Le sue lezioni al Collège de France, pubblicate nel 1904, presentano l'integrale affettando l'immagine, come nella @fig:leb-slicing [@lebesgue1904]. Trattano anche il problema della funzione di Volterra: con il nuovo integrale, una derivata limitata è sempre integrabile e il suo integrale restituisce la funzione.
+
+La costruzione della @sec:leb-riesz-integral, senza misura, nasce da due direzioni. Percy John Daniell partì nel 1918 da un integrale elementare su uno spazio di funzioni semplici e lo estese mediante limiti monotoni [@daniell1918]. Frigyes Riesz diede nel 1920 la costruzione mediante funzioni a gradini con i due lemmi del @thm:leb-monotone-lemmas [@riesz1920]. Riesz e Béla Szőkefalvi-Nagy ne fecero il primo capitolo sull'integrazione del loro libro di analisi funzionale [@riesznagy1955]. Thomas Hawkins scrisse la storia dell'integrale da Riemann a Lebesgue [@hawkins1970]. David Bressoud segue la stessa storia in forma di corso, con i problemi che resero necessario ogni passo [@bressoud2008].
+
+## Dove porta
+
+N6 costruisce la misura di Lebesgue su $\mathbb{R}^n$ e l'integrale rispetto a una misura generale. Dimostra i teoremi di convergenza della @sec:leb-next, il teorema di Fubini per integrali multipli e il teorema di Lebesgue secondo cui una funzione monotona ha una derivata quasi ovunque. N7 studia gli spazi $L^p$, la cui completezza estende il @thm:leb-l1-complete. In probabilità, P1 calcola valori attesi con densità e con funzioni di distribuzione, e i teoremi sui limiti dei valori attesi sono i teoremi di convergenza. I volumi di analisi di Fourier usano $L^1$ e $L^2$ per i coefficienti di una serie di Fourier.
+
+## Altri libri
+
+[@apostol1974, Capitolo 7] dimostra il criterio di Lebesgue con l'oscillazione, come in questo capitolo, e [@apostol1974, Capitolo 10] costruisce l'integrale di Lebesgue a partire da funzioni a gradini e funzioni superiori alla maniera di Riesz. [@rudin1976, Capitolo 11] costruisce prima la misura, poi confronta i due integrali e dimostra il criterio con funzioni maggioranti e minoranti. [@riesznagy1955, Capitolo 2] è la fonte del metodo della @sec:leb-riesz-integral. In Mathlib, la lunghezza su $\mathbb{R}$ è la misura `volume`, e `Real.volume_Icc` dà la lunghezza di un intervallo. Un insieme numerabile ha misura nulla per `Set.Countable.measure_zero`. Le proprietà quasi ovunque usano il filtro `MeasureTheory.ae`, con `MeasureTheory.ae_iff`. L'integrale è `MeasureTheory.integral` per funzioni che soddisfano `MeasureTheory.Integrable`, e `intervalIntegral` è l'integrale su un intervallo. I teoremi di convergenza sono `MeasureTheory.integral_tendsto_of_tendsto_of_monotone` e `MeasureTheory.tendsto_integral_of_dominated_convergence`, e lo spazio $L^1$ è `MeasureTheory.Lp`, completo per `MeasureTheory.Lp.instCompleteSpace`. Mathlib non ha l'integrale di Riemann nella forma di N1, quindi non ha una forma del @thm:leb-criterion. Il suo integrale sulle scatole, con `MeasureTheory.IntegrableOn.hasBoxIntegral`, è la forma più vicina del @thm:leb-riemann-agree [@mathlib2026].

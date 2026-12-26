@@ -1,0 +1,4 @@
+'(a)~curves $y = s x^3$ with $f = s/(1 + s^2)$': '(a)~curve $y = s x^3$ con $f = s/(1 + s^2)$'
+'(b)~$f$ along $y = x$ and along $y = x^3$': '(b)~$f$ lungo $y = x$ e lungo $y = x^3$'
+alt:
+  n3-bder-gateaux-fail: 'Due riquadri. A sinistra: nel piano, sei curve cubiche, multiple di y = x³, che passano per l''origine, sulle quali la funzione è costante, con valore 1/2 su y = x³ e -1/2 su y = -x³, e la retta tratteggiata y = x. A destra: i valori della funzione lungo la retta y = x, una curva che tende a 0 in 0, e lungo la curva y = x³, il valore costante 1/2.'

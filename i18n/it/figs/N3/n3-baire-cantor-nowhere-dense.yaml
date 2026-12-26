@@ -1,0 +1,3 @@
+'$\text{gap}$': '$\text{buco}$'
+alt:
+  n3-baire-cantor-nowhere-dense: 'Due file di brevi barre nere. La fila superiore mostra l''insieme di Cantor nell''intervallo da 0 a 1 al quinto stadio, con una palla colorata attorno al punto 1/4. Delle linee tratteggiate collegano gli estremi di una finestra attorno alla palla con la fila inferiore, che ingrandisce la finestra. Nella fila inferiore la palla è una fascia colorata e al suo interno si trova un buco dell''insieme di Cantor, di colore più intenso.'

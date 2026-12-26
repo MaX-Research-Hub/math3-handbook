@@ -1,0 +1,16 @@
+---
+title: Riepilogo
+source: content/N3-real-analysis/13-lebesgue/summary.md
+source_hash: "605dd40e"
+translator: agent
+reviewed_by: ""
+---
+
+- Un insieme ha misura nulla quando si può coprire con una quantità numerabile di intervalli aperti di lunghezza totale arbitrariamente piccola (@def:leb-measure-zero). Le unioni numerabili di insiemi di questo tipo hanno misura nulla (@prop:leb-countable-union), quindi gli insiemi numerabili hanno misura nulla, e lo stesso vale per l'insieme di Cantor (@ex:leb-cantor-null). Per compattezza, un intervallo $[a, b]$ non ha misura nulla (@thm:leb-interval-not-null).
+- L'oscillazione $\omega_f(x)$ è il limite delle oscillazioni di $f$ su intervalli piccoli attorno a $x$ (@def:leb-oscillation). È $0$ esattamente nei punti di continuità (@prop:leb-oscillation-continuity), e gli insiemi $D_\varepsilon$ in cui è almeno $\varepsilon$ sono chiusi (@prop:leb-oscillation-closed).
+- Criterio di Lebesgue: una funzione limitata su $[a, b]$ è integrabile secondo Riemann se e solo se il suo insieme di discontinuità ha misura nulla (@thm:leb-criterion). Equivalentemente, la lunghezza totale delle celle dove l'oscillazione è almeno $\varepsilon$ tende a $0$ (@prop:leb-bad-length, @alg:leb-bad-intervals).
+- Somme, prodotti, valori assoluti e funzioni continue di funzioni integrabili sono integrabili (@prop:leb-compositions). Le funzioni monotone e la funzione di Thomae sono integrabili. L'insieme di Cantor grasso è chiuso, non contiene alcun intervallo e non ha misura nulla, quindi la sua funzione indicatrice non è integrabile (@prop:leb-fat-cantor). La funzione di Volterra ha una derivata limitata che non è integrabile (@rem:leb-volterra).
+- Una proprietà vale quasi ovunque quando non vale solo su un insieme di misura nulla (@def:leb-almost-everywhere). Una funzione integrabile che è $0$ quasi ovunque ha integrale $0$ (@prop:leb-ae-zero-integral). Le funzioni a gradini su un intervallo (@def:leb-step-function) e le funzioni integrabili secondo Riemann non formano spazi completi rispetto alla distanza $d_1(f, g) = \int |f - g|$ (@prop:leb-l1-not-complete).
+- Le successioni decrescenti di funzioni a gradini con limite $0$ quasi ovunque hanno integrali che tendono a $0$, e le successioni crescenti con integrali limitati convergono quasi ovunque (@thm:leb-monotone-lemmas). I loro limiti sono le funzioni superiori (@def:leb-upper-function), il cui integrale è ben definito (@thm:leb-well-defined). Le differenze di funzioni superiori sono le funzioni integrabili secondo Lebesgue, con l'integrale di Lebesgue (@def:leb-integrable, @def:leb-integral).
+- Ogni funzione integrabile secondo Riemann è integrabile secondo Lebesgue, con lo stesso integrale (@thm:leb-riemann-agree). Il nuovo integrale si applica anche a $x^{-1/2}$ su $[0, 1]$, con integrale $2$ (@ex:leb-unbounded), e all'indicatrice dell'insieme di Cantor grasso, con integrale $\frac12$.
+- Enunciati per N6: i teoremi di convergenza monotona e dominata (@thm:leb-monotone-convergence, @thm:leb-dominated-convergence), e la completezza di $L^1$, che è il completamento delle funzioni a gradini (@thm:leb-l1-complete). La misura di Lebesgue di un insieme è l'integrale della sua funzione indicatrice.

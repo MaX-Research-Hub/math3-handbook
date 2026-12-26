@@ -1,0 +1,4 @@
+'(a)~$\sin nx$ for $n = 1, 2, 4, 8$': '(a)~$\sin nx$ per $n = 1, 2, 4, 8$'
+'(b)~$\sin(x + n)$ for $n = 6, 19, 25, 44$': '(b)~$\sin(x + n)$ per $n = 6, 19, 25, 44$'
+alt:
+  n3-asc-opening: 'Due riquadri di grafici a onda tra -1 e 1. A sinistra: quattro onde sinusoidali da 0 a π con frequenze 1, 2, 4 e 8, tanto più ripide quanto più la frequenza è alta. A destra: quattro sinusoidi da 0 a 2π, spostate di poco, che quasi si sovrappongono al grafico tratteggiato di sin x.'

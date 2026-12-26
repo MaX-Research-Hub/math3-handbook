@@ -1,0 +1,2 @@
+alt:
+  n3-bv-distribution: 'Un grafico su [-1, 2]: nullo fino a x = 0, un salto a 1/2 in 0 con un punto pieno in alto e un punto vuoto in basso, poi una crescita lineare fino a 1 in x = 1, e poi costante uguale a 1.'

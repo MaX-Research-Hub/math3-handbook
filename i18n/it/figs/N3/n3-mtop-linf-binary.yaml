@@ -1,0 +1,2 @@
+alt:
+  n3-mtop-linf-binary: 'Dodici colonne, da k = 1 a 12. In ogni colonna un punto pieno indica il termine s_k, 0 oppure 1, con una barra colorata che va da s_k meno 1/2 a s_k più 1/2, e un punto vuoto indica t_k con una barra di un secondo colore. Nella maggior parte delle colonne i due punti coincidono e le barre si sovrappongono. Nelle colonne 3, 6 e 10 un punto è in 0 e l''altro in 1, e le due barre si toccano soltanto all''altezza 1/2.'

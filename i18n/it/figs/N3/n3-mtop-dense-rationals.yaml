@@ -1,0 +1,4 @@
+'(a)~$p/q$ in $[0, 1]$, $q \le 8$': '(a)~$p/q$ in $[0, 1]$, $q \le 8$'
+'(b)~$(i/6, j/6)$ in the square': '(b)~$(i/6, j/6)$ nel quadrato'
+alt:
+  n3-mtop-dense-rationals: 'Due riquadri. A sinistra: l''intervallo da 0 a 1 con tacche nelle frazioni con denominatore fino a 8; la tacca a 1/2 è lunga e le tacche agli ottavi sono corte. A destra: il quadrato unitario con una griglia 7 per 7 di punti nei multipli di 1/6, e un piccolo disco colorato che contiene alcuni punti.'

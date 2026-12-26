@@ -1,0 +1,4 @@
+'(a)~the two solutions': '(a)~le due soluzioni'
+'(b)~Newton iterates from $12x(1 - x)$': '(b)~iterate di Newton da $12x(1 - x)$'
+alt:
+  n3-bder-newton-bvp: 'Due riquadri con x da 0 a 1. A sinistra: due soluzioni a forma di gobba che si annullano a entrambi gli estremi, una bassa di altezza 0,14 e una alta di altezza 4,09. A destra: tre iterate di Newton che partono da una parabola di altezza 3; l''iterata successiva va troppo in alto, fino a 5,8 e la terza scende verso la soluzione alta, disegnata in nero.'

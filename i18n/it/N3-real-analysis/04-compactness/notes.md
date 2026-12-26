@@ -1,0 +1,25 @@
+---
+title: Note
+source: content/N3-real-analysis/04-compactness/notes.md
+source_hash: "222cf2d2"
+translator: agent
+reviewed_by: ""
+---
+
+## Storia
+
+La compattezza nacque da un teorema sulle funzioni. Una funzione continua su un intervallo chiuso e limitato vi è uniformemente continua. Peter Gustav Lejeune Dirichlet dimostrò questo risultato nelle sue lezioni del 1862, pubblicate molto più tardi [@oconnor2006h]. Eduard Heine pubblicò una dimostrazione nel 1872, in un articolo che costruisce i numeri reali a partire dalle successioni fondamentali di Cantor [@heine1872]. La sua dimostrazione sceglie un intervallo piccolo attorno a ogni punto e mostra che un numero finito di tali intervalli basta. Autori successivi riconobbero in questo ragionamento il teorema di ricoprimento, che così prende il nome di Heine.
+
+Émile Borel enunciò il teorema di ricoprimento stesso nella sua tesi del 1895 [@borel1895]. Lì compare come strumento per il suo studio delle funzioni definite mediante serie. Lo dimostrò per una famiglia numerabile di intervalli aperti che ricopre un intervallo chiuso e limitato, con il metodo dell'@exr:cpt-borel-countable. Henri Lebesgue lo dimostrò nel 1904 per una famiglia qualsiasi di intervalli aperti, nelle sue lezioni sull'integrale [@lebesgue1904]. Una breve dimostrazione di questa forma prende l'estremo superiore dei punti $x$ per cui $[a, x]$ ammette un sottoricoprimento finito, e mostra che tale estremo è $b$.
+
+La parola compatto è dovuta a Maurice Fréchet. Nella sua tesi del 1906 [@frechet1906], che avviò la teoria degli spazi metrici, chiamò compatto un insieme in cui ogni sottoinsieme infinito ha un punto di accumulazione. Questa è una forma vicina alla compattezza sequenziale, quella della @def:cpt-sequentially-compact. Felix Hausdorff introdusse gli insiemi totalmente limitati nel suo libro del 1914 [@hausdorff1914], e vi dimostrò che uno spazio metrico è compatto esattamente quando è completo e totalmente limitato. La definizione di compattezza tramite ricoprimenti aperti divenne quella standard negli anni Venti, quando la topologia superò gli spazi metrici e le forme tramite successioni e tramite ricoprimenti non coincidevano più.
+
+Georg Cantor descrisse nel 1883 [@cantor1883] l'insieme dei numeri con cifre ternarie 0 e 2, come esempio di insieme perfetto che non contiene alcun intervallo. L'anno successivo costruì la funzione che è costante su ogni terzo medio eliminato [@cantor1884], che il Capitolo 12 studia come funzione di Cantor. Il teorema secondo cui ogni spazio metrico compatto è immagine continua dell'insieme di Cantor è dovuto a Pavel Alexandroff e Felix Hausdorff negli anni Venti, e [@kechris1995] ne dà una dimostrazione moderna.
+
+## Dove porta
+
+Il Capitolo 5 dimostra che un'applicazione continua manda insiemi compatti in insiemi compatti. Così una funzione reale continua su uno spazio compatto ha un valore massimo e un valore minimo, ed è uniformemente continua, grazie al numero di Lebesgue del @thm:cpt-lebesgue-number. Il Capitolo 6 mostra che l'insieme di Cantor è totalmente disconnesso. Il Capitolo 7 dimostra che la palla unitaria chiusa di uno spazio normato è compatta esattamente quando lo spazio ha dimensione finita, il che spiega la @prop:cpt-l2-ball. Il Capitolo 10 dimostra il teorema di Arzelà-Ascoli, che individua gli insiemi compatti di $C[a, b]$ nello stesso modo in cui l'@exr:cpt-l2-tails individua quelli di $\ell^2$. Ritorna anche agli insiemi compatti di $\ell^p$. Il Capitolo 12 costruisce la funzione di Cantor a partire dalla @sec:cpt-cantor-set, e il Capitolo 13 mostra che l'insieme di Cantor ha misura nulla. G1 dimostra il teorema di Tychonoff per ogni prodotto di spazi compatti.
+
+## Altri libri
+
+[@rudin1976, Capitolo 2] definisce gli insiemi compatti tramite ricoprimenti aperti e dimostra il teorema di Heine-Borel in $\mathbb{R}^k$, con l'insieme di Cantor alla fine del capitolo. [@pugh2015, Capitolo 2] tratta le tre forme di compattezza negli spazi metrici, con molte figure, e dedica una lunga sezione all'insieme di Cantor. [@tao2016b, Capitolo 1] dimostra l'equivalenza delle forme di compattezza con cura. [@searcoid2006] ha capitoli separati sulla totale limitatezza e sulla compattezza, con molti esempi negli spazi di successioni. [@munkres2000, Capitolo 3] dà la prospettiva della topologia generale, con la proprietà dell'intersezione finita, e dimostra il teorema di Tychonoff in un capitolo successivo. [@kechris1995, Capitolo 1] dimostra i risultati sull'insieme di Cantor dell'ultima sezione, e molto altro sul ruolo dell'insieme di Cantor tra gli spazi metrici compatti. Mathlib enuncia la compattezza come `IsCompact`, con `IsSeqCompact` e `TotallyBounded` per le altre forme. Contiene `isCompact_iff_totallyBounded_isComplete` e `lebesgue_number_lemma_of_metric` per i risultati principali, `Metric.isCompact_iff_isClosed_bounded` per il teorema di Heine-Borel negli spazi propri, `isCompact_univ_pi` per i prodotti, e `cantorSet` per l'insieme di Cantor [@mathlib2026].

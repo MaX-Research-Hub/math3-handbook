@@ -1,0 +1,8 @@
+'continuous': 'continue'
+'Riemann integrable': 'integrabili (Riemann)'
+'Thomae': 'Thomae'
+'step functions': 'funzioni a gradini'
+'Lebesgue integrable': 'integrabili (Lebesgue)'
+'Dirichlet': 'Dirichlet'
+alt:
+  n3-leb-integrable-classes: 'Tre riquadri arrotondati, uno dentro l''altro. Il riquadro interno, con la scritta «continue», contiene sin x e x al quadrato. Il riquadro centrale, «integrabili secondo Riemann», aggiunge la funzione di Thomae e le funzioni a gradini. Il riquadro esterno, «integrabili secondo Lebesgue», aggiunge l''indicatrice dell''insieme di Cantor grasso, la funzione di Dirichlet e x elevato a -1/2. La funzione 1/x sta fuori da tutti e tre i riquadri.'

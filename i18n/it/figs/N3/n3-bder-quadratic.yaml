@@ -1,0 +1,4 @@
+'$\text{Newton}$': '$\text{Newton}$'
+'$\text{fixed point}$': '$\text{punto fisso}$'
+alt:
+  n3-bder-quadratic: 'Assi con il passo k da 0 a 14 e l''errore su scala logaritmica da 1 fino a 10 alla meno 16. Una fila di quadrati segue una retta, circa una potenza di dieci a ogni passo. Quattro punti scendono sempre più in fretta, da 0,14 a 10 alla meno 3, poi 10 alla meno 8, infine il livello dell''arrotondamento.'

@@ -1,0 +1,2 @@
+alt:
+  n3-cpt-cantor-steps: 'Cinque file di segmenti spessi, una sotto l''altra. La fila in alto, C0, è un solo segmento da 0 a 1. La fila C1 tiene il terzo di sinistra e quello di destra. Ogni fila successiva tiene i due terzi esterni di ciascun segmento della fila sopra, così C4 ha 16 segmenti corti, raggruppati a coppie.'

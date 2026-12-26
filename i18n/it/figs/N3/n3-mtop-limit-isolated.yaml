@@ -1,0 +1,3 @@
+'limit points': 'punti di accumulazione'
+alt:
+  n3-mtop-limit-isolated: 'Due rette numeriche da 0 a 4. Sulla retta superiore, con la scritta A, un segmento spesso va da un punto pieno in 0 a un punto vuoto in 1; c''è un punto pieno in 2, e punti pieni in 3, 3,5, 3,67 e così via si affollano verso un punto vuoto in 4. Sulla retta inferiore, con la scritta punti di accumulazione di A, un segmento spesso va da 0 a 1 con entrambe le estremità piene, e c''è un punto pieno in 4.'

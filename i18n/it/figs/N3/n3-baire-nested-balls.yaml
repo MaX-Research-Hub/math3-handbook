@@ -1,0 +1,4 @@
+'(a)~$B_1$ and $B_2$': '(a)~$B_1$ e $B_2$'
+'(b)~$B_2$, $B_3$ and $B_4$': '(b)~$B_2$, $B_3$ e $B_4$'
+alt:
+  n3-baire-nested-balls: 'Due riquadri quadrati. Nel primo, due curve ondulate attraversano il quadrato e tra loro c''è un disco grande, senza toccare né la prima curva né il bordo del quadrato; un disco più piccolo è contenuto nel grande da un lato della seconda curva. Il secondo riquadro ingrandisce il quadrato attorno al disco più piccolo: altre due curve ondulate lo attraversano e altri due dischi, ciascuno contenuto nel precedente, li evitano a loro volta.'

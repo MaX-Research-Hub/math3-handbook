@@ -1,0 +1,2 @@
+alt:
+  n3-leb-criterion-proof: 'Un grafico ondulato su [0, 1] che fa un salto verso l''alto in 0,3 e uno verso il basso in 0,7. Su ogni pezzo di una partizione una striscia va dal valore minimo al valore massimo che la funzione assume su quel pezzo. I due pezzi stretti attorno ai salti portano strisce alte, di un secondo colore; tutte le altre strisce sono sottili.'

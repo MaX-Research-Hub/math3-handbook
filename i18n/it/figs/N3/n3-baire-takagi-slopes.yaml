@@ -1,0 +1,4 @@
+'(a)~$T$ and four chords': '(a)~$T$ e quattro corde'
+'(b)~the slopes $D_n$ at $x_0 = 3/10$': '(b)~le pendenze $D_n$ in $x_0 = 3/10$'
+alt:
+  n3-baire-takagi-slopes: 'Due riquadri. Il primo mostra una curva frastagliata sull''intervallo da 0,2 a 0,52, con un punto evidenziato in x = 0,3 e quattro corde con le estremità una da una parte e una dall''altra di esso: una piatta, una di pendenza 1, una di pendenza 2 e di nuovo una di pendenza 1. Il secondo riquadro mostra le pendenze D_n in funzione di n, da 1 a 24, come punti uniti da segmenti; esse salgono e scendono tra 0 e 2 e non si stabilizzano mai.'

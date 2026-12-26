@@ -1,0 +1,5 @@
+'converges at': 'converge in'
+'diagonal': 'diagonale'
+'$\text{converges at each } d_k$': '$\text{converge in ogni } d_k$'
+alt:
+  n3-asc-diagonal: 'Una tabella di cinque righe e sei colonne di indici. La riga S_1 contiene 1, 3, 5, 7, 9, 11; la riga S_2 contiene 3, 7, 11, 15, 19, 23; e così via, fino alla riga S_5, che contiene 31, 63, 95, 127, 159, 191. I numeri 1, 7, 23, 63 e 159 sulla diagonale sono cerchiate, e una riga sotto la tabella li elenca come la sottosuccessione diagonale.'

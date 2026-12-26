@@ -1,0 +1,23 @@
+---
+title: Note
+source: content/N3-real-analysis/09-baire/notes.md
+source_hash: "06293365"
+translator: agent
+reviewed_by: ""
+---
+
+## Storia
+
+Karl Weierstrass presentò la sua funzione continua senza derivata all'Accademia di Berlino il 18 luglio 1872. Non la pubblicò personalmente. Paul du Bois-Reymond stampò la funzione e la dimostrazione nel 1875 [@duboisreymond1875]. La dimostrazione della @prop:baire-weierstrass-function è quella di Weierstrass, con la sua condizione $ab > 1 + \tfrac{3\pi}{2}$ per un intero dispari $b$. Teiji Takagi diede l'esempio più semplice delle onde a dente di sega in una nota di due pagine nel 1903 [@takagi1903]. Pieter Allaart e Kiko Kawamura esaminano i lavori successivi su questa funzione [@allaart2012]. Godfrey Harold Hardy eliminò la condizione aggiuntiva nel 1916. Dimostrò che $W$ non ha derivata finita ogni volta che $ab \ge 1$, e che soddisfa la stima dell'@exr:baire-holder [@hardy1916].
+
+Il teorema del capitolo ha due fonti. William Fogg Osgood dimostrò nel 1897 che una successione di funzioni continue convergente in ogni punto di un intervallo è limitata su qualche sottointervallo. La sua dimostrazione usava una forma del teorema per la retta reale [@osgood1897]. René Baire dimostrò il teorema in $\mathbb{R}^n$ nella sua tesi del 1899. Diede il nome agli insiemi di prima e di seconda categoria, studiò i limiti delle funzioni continue e dimostrò il @thm:baire-class-one e il viceversa dell'@exr:baire-class-one-closed [@baire1899]. Vito Volterra aveva mostrato nel 1881, da studente a Pisa, che nessuna funzione sulla retta è continua esattamente nei razionali (@cor:baire-no-rational-continuity) [@oconnor2013v].
+
+La scuola polacca portò il teorema negli spazi di funzioni. Stefan Banach e Hugo Steinhaus dimostrarono il principio di limitatezza uniforme nel 1927, in un articolo sulla condensazione delle singolarità del punto 2 del @thm:baire-uniform-boundedness [@banachsteinhaus1927]. Nel 1931 Banach e Stefan Mazurkiewicz dimostrarono, in due articoli dello stesso volume, che le funzioni con una derivata in qualche punto formano un insieme magro di $C[0, 1]$ [@banach1931; @mazurkiewicz1931]. Il libro di John Oxtoby confronta gli insiemi piccoli nel senso della categoria con quelli di misura nulla, e mostra fino a che punto si somigliano le due nozioni di insieme piccolo [@oxtoby1980].
+
+## Dove porta
+
+Il Capitolo 10 dimostra che una famiglia equicontinua su uno spazio compatto e limitata in ogni punto è limitata uniformemente. Lì l'equicontinuità sostituisce il teorema di Baire nel risultato di Osgood. Il Capitolo 13 definisce gli insiemi di misura nulla, una seconda nozione di insieme piccolo. Le due nozioni differiscono: $\mathbb{R}$ è l'unione di un insieme magro e di un insieme di misura nulla [@oxtoby1980]. N7, Capitolo 5, usa il teorema di Baire per il teorema dell'applicazione aperta e il teorema del grafico chiuso, e dimostra il principio di limitatezza uniforme per famiglie di operatori in piena generalità. G1 studia gli spazi di Baire nella topologia generale. Il volume di Fourier dello scaffale N studia la convergenza delle serie di Fourier, e costruisce funzioni continue la cui serie di Fourier diverge.
+
+## Altri libri
+
+[@rudin1976, Capitolo 7] dà una funzione continua non derivabile in alcun punto fatta di onde a dente di sega, simile alla funzione di Takagi, e [@rudin1976, Capitolo 3] enuncia il teorema di Baire come esercizio. [@pugh2015, Capitolo 4] dimostra il teorema di Baire e lo usa per mostrare che la funzione continua tipica non è derivabile in alcun punto. [@tao2016b] dà una funzione del tipo di Weierstrass nei suoi esercizi sulla convergenza uniforme. [@searcoid2006] dimostra il teorema di Baire per gli spazi metrici completi, con le sue applicazioni. [@oxtoby1980] tratta insieme categoria e misura, e [@kechris1995] colloca il teorema nella teoria degli insiemi descrittivi, con le classi di Baire di ogni ordine. Mathlib chiama uno spazio di Baire `BaireSpace`, e uno spazio metrico completo lo è per l'istanza `BaireSpace.of_completelyPseudoMetrizable`. Il teorema di Baire è `dense_iInter_of_isOpen` e `dense_iInter_of_isOpen_nat`, e il punto 3 del @cor:baire-category è `dense_iUnion_interior_of_closed` e `nonempty_interior_of_iUnion_of_closed`. Gli insiemi rari, gli insiemi magri e gli insiemi $G_\delta$ sono `IsNowhereDense`, `IsMeagre` e `IsGδ`. Gli insiemi residuali formano il filtro `residual`, e `dense_of_mem_residual` è il punto 1 del @cor:baire-category. Gli insiemi del @thm:baire-continuity-points e dell'@ex:baire-g-delta sono `IsGδ.setOfPred_continuousAt` e `IsGδ.setOfPred_irrational`. Il principio di limitatezza uniforme è `banach_steinhaus` [@mathlib2026].

@@ -1,0 +1,27 @@
+---
+title: Note
+source: content/N3-real-analysis/05-continuous-maps/notes.md
+source_hash: "e861d28d"
+translator: agent
+reviewed_by: ""
+---
+
+## Storia
+
+La continuità con $\varepsilon$ e $\delta$ nacque prima per le funzioni reali, nel lavoro di Cauchy, Bolzano e Weierstrass, e N1 racconta questa storia. Il passo verso le applicazioni tra spazi metrici avvenne con la nascita di quegli spazi. Nella sua tesi del 1906 [@frechet1906], Maurice Fréchet definì le funzioni continue sui suoi spazi astratti tramite successioni, nella forma della @prop:mcont-sequential. Lì dimostrò che una funzione reale continua su un insieme compatto è limitata e assume i suoi estremi, il risultato del @thm:mcont-extreme-value. Felix Hausdorff trattò le applicazioni continue tra spazi topologici nel suo libro del 1914 [@hausdorff1914], insieme alle applicazioni continue in entrambe le direzioni, gli omeomorfismi. La forma tramite insiemi aperti del @thm:mcont-open-preimage divenne la definizione quando la topologia andò oltre gli spazi metrici.
+
+La continuità uniforme ha la stessa origine della compattezza. Peter Gustav Lejeune Dirichlet dimostrò nelle sue lezioni del 1862 che una funzione continua su un intervallo chiuso e limitato è uniformemente continua [@oconnor2006h], ed Eduard Heine pubblicò una dimostrazione nel 1872 [@heine1872]. Il nome di Georg Cantor è legato anche al @thm:mcont-heine-cantor.
+
+Rudolf Lipschitz usò la limitazione $|f(x + h) - f(x)| \le B h^\alpha$ nel 1864, in un articolo in latino sulla convergenza delle serie di Fourier [@lipschitz1864]. Sotto questa limitazione la serie di Fourier di $f$ converge a $f$. Il caso $\alpha = 1$ porta ora il suo nome. Otto Hölder usò la limitazione con $0 < \alpha < 1$ nella sua tesi del 1882 sul potenziale di una massa con densità [@holder1882]. Mostrò che il potenziale ha derivate seconde continue quando la densità soddisfa una limitazione di questo tipo, il che non vale per densità che sono solo continue.
+
+Georg Cantor mostrò nel 1878 che un segmento e un quadrato hanno lo stesso numero di punti [@cantor1878]. La sua biiezione non è continua, e il @thm:mcont-compact-bijection mostra che una biiezione continua non esiste, con il ragionamento dell'@exr:mcont-hilbert-curve. Eppure, Giuseppe Peano trovò nel 1890 un'applicazione continua dall'intervallo al quadrato [@peano1890b], definita tramite le cifre ternarie del parametro. David Hilbert diede la costruzione dell'@exr:mcont-hilbert-curve un anno dopo, con un disegno dei quadrati uno dentro l'altro [@hilbert1891].
+
+Heinrich Tietze dimostrò nel 1915 che una funzione reale continua su un insieme chiuso di uno spazio metrico si estende a tutto lo spazio [@tietze1915]. Brouwer e Lebesgue avevano dimostrato casi particolari nello spazio euclideo. Pavel Urysohn estese successivamente sia la funzione separante della @prop:mcont-urysohn sia il teorema di Tietze agli spazi topologici in cui insiemi chiusi disgiunti hanno intorni aperti disgiunti. G. H. Hardy dimostrò nel 1916 che le somme della forma della funzione $W$ dell'@exr:mcont-modulus-compute, con infiniti termini, non hanno derivata in nessun punto [@hardy1916].
+
+## Dove porta
+
+Il Capitolo 6 dimostra che un'applicazione continua manda insiemi connessi in insiemi connessi, il che dà il teorema dei valori intermedi negli spazi metrici. Il Capitolo 7 mostra che un'applicazione lineare tra spazi normati è continua esattamente quando è un'applicazione lipschitziana. Il Capitolo 8 studia le applicazioni lipschitziane con costante minore di $1$, le contrazioni, e dimostra che ciascuna di esse su uno spazio completo non vuoto ha esattamente un punto fisso. Il Capitolo 9 usa il teorema di Baire per mostrare che la maggior parte delle funzioni continue su $[0, 1]$ non ha derivata in nessun punto. Il Capitolo 10 richiede un unico modulo di continuità per un'intera famiglia di funzioni, e questa equicontinuità è la condizione del teorema di Arzelà-Ascoli. Il Capitolo 14 approssima le funzioni continue su uno spazio compatto con polinomi. Il volume G1 prende la forma tramite insiemi aperti come definizione, e dimostra il lemma di Urysohn e il teorema di Tietze per gli spazi normali.
+
+## Altri libri
+
+[@rudin1976, Capitolo 4] tratta la continuità negli spazi metrici, con compattezza, continuità uniforme e connessione in un unico capitolo. [@pugh2015, Capitolo 2] ha lo stesso materiale con molte figure. [@tao2016b, Capitolo 2] dimostra i risultati sulle applicazioni continue tra spazi metrici con cura, al livello di questo libro. [@searcoid2006] dedica capitoli separati alla continuità e alla continuità uniforme, con molti esempi. [@munkres2000, Capitolo 2] definisce la continuità tramite insiemi aperti negli spazi topologici, e dimostra il lemma di Urysohn e il teorema di Tietze per gli spazi normali nel Capitolo 4. Mathlib enuncia la continuità come `Continuous`, con `Metric.continuous_iff` per la forma con $\varepsilon$ e $\delta$ e `continuous_iff_seqContinuous` per la forma tramite successioni. Ha `Homeomorph` per gli omeomorfismi, `IsCompact.image` e `IsCompact.exists_isMaxOn` per le immagini compatte e i massimi, e `Continuous.homeoOfEquivCompactToT2` per il @thm:mcont-compact-bijection. La continuità uniforme è `UniformContinuous`, con `CompactSpace.uniformContinuous_of_continuous` per il @thm:mcont-heine-cantor, e le applicazioni di Lipschitz e di Hölder sono `LipschitzWith` e `HolderWith` [@mathlib2026].

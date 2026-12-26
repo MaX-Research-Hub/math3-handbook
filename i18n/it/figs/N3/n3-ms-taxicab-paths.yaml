@@ -1,0 +1,2 @@
+alt:
+  n3-ms-taxicab-paths: 'Una griglia di strade larga cinque isolati e alta quattro. Sono segnati i punti p in (0, 0) e q in (4, 3). Quattro percorsi a gradini da p a q sono disegnati in quattro colori, e si muovono lungo le strade solo a destra e verso l''alto; ciascuno è lungo 7. Un segmento rettilineo tratteggiato da p a q, di lunghezza 5, attraversa gli isolati.'

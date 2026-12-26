@@ -1,0 +1,3 @@
+'(a)~discrete metric': '(a)~metrica discreta'
+alt:
+  n3-mtop-discrete-closure: 'Due riquadri. A sinistra: cinque punti, uno al centro con la scritta x e quattro attorno. Un piccolo cerchio pieno attorno a x porta la scritta B(x, 1) = chiusura = {x}, e un grande cerchio tratteggiato attorno a tutti e cinque i punti porta la scritta palla chiusa. A destra: una retta numerica da 0 a 2. Un segmento spesso va da un punto vuoto in 0 a un punto pieno in 1, la palla B(1, 1). Sotto, una parentesi indica [0, 1], la chiusura. Un punto pieno in 2 è isolato. Una parentesi sopra la retta, da 0 a 2, indica la palla chiusa [0, 1] insieme al punto 2.'

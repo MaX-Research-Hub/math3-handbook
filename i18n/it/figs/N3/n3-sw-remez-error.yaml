@@ -1,0 +1,2 @@
+alt:
+  n3-sw-remez-error: 'Una curva di errore su [-1, 1] che oscilla tra due linee tratteggiate alle altezze più e meno 0,0055. La curva le tocca cinque volte con segni alterni: in -1, vicino a -0,68, vicino a 0,05, vicino a 0,73 e in 1.'

@@ -1,0 +1,16 @@
+---
+title: Riepilogo
+source: content/N3-real-analysis/12-bounded-variation/summary.md
+source_hash: "a9bf9e5f"
+translator: agent
+reviewed_by: ""
+---
+
+- La variazione totale $V_a^b(f)$ è l'estremo superiore delle somme $\sum |f(x_i) - f(x_{i-1})|$ su tutte le partizioni (@def:bv-variation), e $f$ ha variazione limitata quando questo estremo è finito (@def:bv-bounded-variation). Le funzioni monotone e lipschitziane hanno variazione limitata, e $V_a^b(f) = \int_a^b |f'|$ per le $f$ con derivata continua (@prop:bv-lipschitz). La funzione $x \sin(1/x)$ è continua su $[0, 1]$ ma ha variazione infinita (@ex:bv-xsin). La variazione è additiva rispetto agli intervalli (@prop:bv-additive), ed è il limite delle somme al tendere della maglia a $0$ quando $f$ è continua (@prop:bv-mesh-limit, @alg:bv-variation).
+- La funzione variazione $v(x) = V_a^x(f)$ (@def:bv-variation-function) dà la decomposizione di Jordan: una funzione ha variazione limitata esattamente quando è differenza di due funzioni crescenti, $p = \frac12 (v + f - f(a))$ e $n = \frac12 (v - f + f(a))$ (@thm:bv-jordan). La funzione $v$ è continua dove lo è $f$ (@prop:bv-variation-continuous).
+- Una funzione crescente ha al più una quantità numerabile di salti, la cui somma è contenuta nel suo incremento (@lem:bv-jump-sum). È la somma della sua funzione dei salti e di una funzione crescente continua (@def:bv-jump-function, @thm:bv-jumps).
+- La funzione di Cantor è il punto fisso di una contrazione di $C[0, 1]$ (@eq:bv-cantor-equation). È continua e crescente da $0$ a $1$, ma costante su ogni intervallo rimosso nella costruzione dell'insieme di Cantor (@prop:bv-cantor-function).
+- L'integrale di Riemann-Stieltjes $\int_a^b f \, d\alpha$ è il limite delle somme $\sum f(t_i)(\alpha(x_i) - \alpha(x_{i-1}))$ al tendere della maglia a $0$ (@def:bv-rs-sum, @def:bv-rs-integral). Un integratore a gradini dà una somma finita (@prop:bv-step-integrator), e un integratore con derivata continua dà $\int f \alpha' \, dx$ (@prop:bv-smooth-integrator). Per $\alpha$ crescente le somme superiore e inferiore decidono l'esistenza (@prop:bv-darboux-criterion).
+- L'integrale esiste per $f$ continua e $\alpha$ a variazione limitata (@thm:bv-rs-exists), con $|\int f \, d\alpha| \le \lVert f \rVert_\infty V_a^b(\alpha)$ (@prop:bv-rs-bound). È additivo rispetto agli intervalli (@prop:bv-rs-additive), soddisfa $\int f \, d\alpha + \int \alpha \, df = f(b)\alpha(b) - f(a)\alpha(a)$ (@thm:bv-parts), e ammette il cambio di variabile (@prop:bv-change-variables).
+- La media di una grandezza casuale con funzione di distribuzione $F$ è $\int g \, dF$, per distribuzioni discrete, continue e miste (@eq:bv-mean, @ex:bv-mixed-distribution). La formula di somma per parti di Abel è un'integrazione per parti con un integratore a gradini (@prop:bv-abel-summation), e dà $0 \le H_N - \ln N - \gamma \le 1/N$ (@ex:bv-harmonic). Il secondo teorema del valor medio dà $\big| \int_a^b \sin(x)/x \, dx \big| \le 4/a$ (@prop:bv-second-mean-value).
+- Un funzionale lineare positivo $\Lambda$ su $C[a, b]$ è l'integrale rispetto a una funzione crescente con variazione $\Lambda(1)$ (@prop:bv-riesz-positive). Teorema di rappresentazione di Riesz: ogni funzionale lineare limitato su $C[a, b]$ è l'integrale rispetto a una funzione a variazione limitata, con la variazione uguale alla norma (@thm:bv-riesz).

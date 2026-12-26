@@ -1,0 +1,2 @@
+alt:
+  n3-leb-opening: 'Una retta numerica da 0 a 1 con dieci punti nei primi dieci razionali dell''elenco. Sopra di essa, dieci righe: la riga k contiene una breve barra orizzontale centrata sul k-esimo razionale, e le barre dimezzano la lunghezza da una riga all''altra, da 1/4 nella riga 1 a circa 1/2000 nella riga 10.'

@@ -1,0 +1,3 @@
+'radius': 'raggio'
+alt:
+  n3-ms-p-adic-tree: 'Un albero binario con quattro livelli. La radice è Z, la palla di raggio 1. I suoi due figli sono 2Z e 1 + 2Z, le palle di raggio 1/2. I loro figli sono 4Z, 2 + 4Z, 1 + 4Z e 3 + 4Z, di raggio 1/4. Le otto foglie sono le classi modulo 8, di raggio 1/8, nell''ordine 0, 4, 2, 6, 1, 5, 3, 7. Una colonna a sinistra dà il raggio di ciascun livello.'

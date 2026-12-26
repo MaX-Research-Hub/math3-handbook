@@ -120,7 +120,7 @@ Nell'articolo 43 delle *Disquisitiones Arithmeticae*, Gauss dimostra che una con
 Usa il pacchetto `zpoly` dell'@alg:pring-content e dell'@alg:pring-rational-roots.
 
 1. Prendi 1000 coppie casuali di polinomi di grado al più $6$ con coefficienti compresi tra $-20$ e $20$. Per ogni coppia, verifica che $\operatorname{cont}(fg) = \operatorname{cont}(f) \operatorname{cont}(g)$.
-2. Conta quante volte un polinomio casuale di grado $4$ con coefficienti compresi tra $-N$ e $N$ è primitivo, per $N = 10$, $100$ e $1000$. Confronta i conteggi con $0{,}964$, che è vicino alla probabilità che cinque interi casuali non abbiano un fattore primo comune.
+2. Conta quante volte un polinomio casuale di grado $4$ con coefficienti compresi tra $-N$ e $N$ è primitivo, per $N = 10$, $100$ e $1000$. Confronta i conteggi con $0.964$, che è vicino alla probabilità che cinque interi casuali non abbiano un fattore primo comune.
 3. Trova tutte le radici razionali di $\prod_{k=1}^{8} (kx - (k + 1))$ e misura il tempo della ricerca.
 :::
 

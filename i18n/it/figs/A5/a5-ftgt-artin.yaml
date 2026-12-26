@@ -1,0 +1,3 @@
+'3 equations, 4 unknowns: a solution $x \neq 0$': '3 equazioni, 4 incognite: una soluzione $x \neq 0$'
+alt:
+  a5-ftgt-artin: 'Una griglia di 3 righe e 4 colonne. Le righe portano le scritte sigma 1, sigma 2, sigma 3 e le colonne w 1 fino a w 4; la casella nella riga i e colonna j contiene sigma i di w j. Alla sua destra una colonna di quattro incognite x 1 fino a x 4, poi un segno di uguale e una colonna di tre zeri. Sotto: 3 equazioni, 4 incognite, quindi esiste una soluzione non nulla.'

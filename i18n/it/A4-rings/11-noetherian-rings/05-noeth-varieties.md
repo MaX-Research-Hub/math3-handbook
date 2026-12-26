@@ -37,7 +37,7 @@ L'ideale $IJ$ è generato dai prodotti $fg$ con $f \in I$ e $g \in J$. Se $a \in
 ::: lean prop:noeth-variety-operations
 :::
 
-L'intersezione della circonferenza con la parabola è $V(x^2 + y^2 - 1, y - x^2)$, e la @fig:noeth-varieties la mostra. Sostituendo $x^2 = y$ nella prima equazione si ottiene $y^2 + y - 1 = 0$, quindi $y = (-1 \pm \sqrt5)/2$. Solo la radice $y = (\sqrt5 - 1)/2 \approx 0{,}618$ è il quadrato di un numero reale, e $x = \pm \sqrt{y} \approx \pm 0{,}786$. L'intersezione ha due punti.
+L'intersezione della circonferenza con la parabola è $V(x^2 + y^2 - 1, y - x^2)$, e la @fig:noeth-varieties la mostra. Sostituendo $x^2 = y$ nella prima equazione si ottiene $y^2 + y - 1 = 0$, quindi $y = (-1 \pm \sqrt5)/2$. Solo la radice $y = (\sqrt5 - 1)/2 \approx 0.618$ è il quadrato di un numero reale, e $x = \pm \sqrt{y} \approx \pm 0.786$. L'intersezione ha due punti.
 
 ::: figure fig:noeth-varieties {fig=a4-noeth-varieties width=0.9}
 Tre varietà affini in $\mathbb{R}^2$. A sinistra, la circonferenza $V(x^2 + y^2 - 1)$. Al centro, la parabola $V(y - x^2)$. A destra, entrambe le curve e la loro intersezione $V(x^2 + y^2 - 1, \, y - x^2)$, i due punti con $y = (\sqrt5 - 1)/2$ e $x = \pm \sqrt{y}$.

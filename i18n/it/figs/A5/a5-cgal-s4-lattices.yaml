@@ -1,0 +1,4 @@
+'order': 'ordine'
+'degree': 'grado'
+alt:
+  a5-cgal-s4-lattices: 'Due reticoli affiancati, disegnati con altezze proporzionali al logaritmo dell''indice. A sinistra, le undici classi di sottogruppi di S_4: il gruppo banale in cima; i sottogruppi generati da (34), da (12)(34) e da (234); il gruppo di Klein non normale V primo, generato da (12) e (34), il gruppo di Klein normale V_4 e il gruppo ciclico C_4 generato da (1324); S_3, lo stabilizzatore di alpha_1; D_4; A_4; e S_4 in fondo. A destra, i campi corrispondenti di x alla quarta meno x meno 1: L; Q di alpha_1 e alpha_2; il campo fisso di (12)(34); Q di alpha_1 e la radice quadrata di meno 283; Q di alpha_1 più alpha_2; Q di theta_1 e theta_2, il campo di spezzamento della risolvente cubica; il campo fisso di C_4; Q di alpha_1; Q di theta_1; Q della radice quadrata di meno 283; e Q. I sottogruppi transitivi V_4, C_4, D_4, A_4 e S_4 e i loro campi sono in evidenza.'

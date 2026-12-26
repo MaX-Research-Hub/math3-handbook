@@ -1,0 +1,2 @@
+alt:
+  a5-ffld-opening: 'Una tabella 8 per 8. Le righe e le colonne sono 0, 1, alfa, alfa al quadrato e così via fino ad alfa alla sesta. La prima riga e la prima colonna sono tutte 0. Ogni altra voce è alfa elevato a i più j modulo 7, e la sua casella è colorata secondo quell''esponente, dal chiaro per 1 allo scuro per alfa alla sesta. Le tonalità formano bande diagonali e ogni riga è quella sopra di lei spostata di una posizione verso sinistra.'

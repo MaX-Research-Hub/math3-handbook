@@ -1,0 +1,2 @@
+alt:
+  a5-ffld-lfsr: 'In alto: quattro caselle in fila con la scritta s 0, s 1, s 2, s 3, con frecce da ogni casella alla successiva. Una freccia esce da s 3, passa sotto la fila ed entra in s 0; un suo ramo porta a un segno più cerchiato tra s 0 e s 1, che vi somma il bit di s 0 sulla strada verso s 1. In basso: una tabella di 15 colonne, con gli stati dopo 0, 1, ..., 14 passi a partire da 1000, e le caselle con un 1 evidenziate. Ogni configurazione non nulla di quattro bit compare una volta, e lo stato successivo è di nuovo 1000.'

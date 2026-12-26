@@ -1,0 +1,5 @@
+'$m \text{ odd}$': '$m \text{ dispari}$'
+'no quadratic extension of $\mathbb{C}$': 'nessuna estensione di grado 2 di $\mathbb{C}$'
+'intermediate value theorem: $m = 1$': 'teorema dei valori intermedi: $m = 1$'
+alt:
+  a5-ftgt-fta: 'Una torre di campi disegnata verso l''alto a partire da R. A sinistra, R, poi C di grado 2 su R, poi E di grado 2 su C con una croce sul segmento da C, poi L in cima. A destra, R, poi L alla P, il campo fisso di un 2-sottogruppo di Sylow, di grado dispari m su R, poi L in cima, di grado 2 alla k su L alla P. Note: il grado dispari impone m = 1; non esiste un campo di grado 2 su C, quindi L = C.'

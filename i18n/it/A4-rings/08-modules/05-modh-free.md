@@ -105,7 +105,7 @@ Il **rango di un modulo libero** $M$ con una base finita è il numero degli elem
 ::: lean def:modh-rank
 :::
 
-Per $R = \mathbb{Z}$ il rango è il rango di un gruppo abeliano libero (A3, @thm:fab-rank-invariant). Lì la dimostrazione riduce modulo $2$: è la stessa dimostrazione con $\mathfrak{m} = 2\mathbb{Z}$.
+Per $R = \mathbb{Z}$ il rango è il rango di un gruppo abeliano libero (@thm:fab-rank-invariant). Lì la dimostrazione riduce modulo $2$: è la stessa dimostrazione con $\mathfrak{m} = 2\mathbb{Z}$.
 
 ## I razionali non sono liberi
 

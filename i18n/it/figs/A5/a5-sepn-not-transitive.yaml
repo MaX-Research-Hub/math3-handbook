@@ -1,0 +1,6 @@
+'$2,\ \text{normal}$': '$2,\ \text{normale}$'
+'$4,\ \text{not normal}$': '$4,\ \text{non normale}$'
+'$8,\ \text{normal}$': '$8,\ \text{normale}$'
+'$\text{normal closure}$': '$\text{chiusura normale}$'
+alt:
+  a5-sepn-not-transitive: 'Una torre verticale di quattro caselle: Q, Q della radice quadrata di 2, Q della radice quarta di 2 e in cima Q della radice quarta di 2 e i. I due scalini inferiori sono segnati con 2, normale, e lo scalino superiore è segnato con 2. A sinistra un segmento tratteggiato da Q a Q della radice quarta di 2 è segnato con 4, non normale. A destra un arco da Q alla casella superiore è segnato con 8, normale: la chiusura normale.'

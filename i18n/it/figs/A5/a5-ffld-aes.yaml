@@ -1,0 +1,3 @@
+'CA': 'CA'
+alt:
+  a5-ffld-aes: 'Griglia 16 per 16 di quadrati colorati, righe e colonne con la scritta da 0 a f. Il quadrato nella riga h e nella colonna l rappresenta il byte con cifre esadecimali h e l, colorato secondo il suo inverso nel campo AES: chiaro per valori piccoli, scuro per valori grandi. Le tonalità sembrano casuali. Il quadrato alla riga 5, colonna 3 è contornato e segnato con CA, l''inverso di 53.'

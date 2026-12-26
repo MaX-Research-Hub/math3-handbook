@@ -1,0 +1,4 @@
+'$\text{adjoin } \zeta_5,\ F_{20}/T \cong \mathbb{Z}/4$': '$\text{si aggiunge } \zeta_5,\ F_{20}/T \cong \mathbb{Z}/4$'
+'$\text{adjoin } \sqrt[5]{2},\ T \cong \mathbb{Z}/5$': '$\text{si aggiunge } \sqrt[5]{2},\ T \cong \mathbb{Z}/5$'
+alt:
+  a5-kumm-radical-tower: 'Due catene affiancate, collegate da una doppia freccia. A sinistra: i sottogruppi F 20 in basso, T in mezzo e 1 in alto, con indici 4 e 5. A destra: i campi Q in basso, Q di zeta5 in mezzo e Q di zeta5 e della radice quinta di 2 in alto, con gradi 4 e 5. Accanto al gradino inferiore: si aggiunge zeta5, gruppo Z modulo 4. Accanto al gradino superiore: si aggiunge la radice quinta di 2, gruppo Z modulo 5.'

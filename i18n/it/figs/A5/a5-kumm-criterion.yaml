@@ -1,0 +1,8 @@
+'$\text{roots of unity}$': '$\text{radici dell''unità}$'
+'$\text{abelian}$': '$\text{abeliano}$'
+'$\text{Kummer step}$': '$\text{passo di Kummer}$'
+'$\text{cyclic}$': '$\text{ciclico}$'
+'radicals give a solvable group': 'i radicali danno un gruppo risolubile'
+'a solvable group gives radicals': 'un gruppo risolubile dà i radicali'
+alt:
+  a5-kumm-criterion: 'Due colonne unite da frecce doppie a ciascun livello. A sinistra, i campi dal basso: K, K di zeta = F 0, F 1, puntini, F t = M; il primo passo è segnato come radici dell''unità, gli altri come passi di Kummer. A destra, i gruppi dal basso: G, H 0, H 1, puntini, H t = 1; il primo quoziente è segnato come abeliano, gli altri come ciclici. In alto, una freccia da sinistra a destra dice che i radicali danno un gruppo risolubile. In basso, una freccia da destra a sinistra dice che un gruppo risolubile dà radicali.'

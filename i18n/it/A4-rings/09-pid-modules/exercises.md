@@ -113,7 +113,7 @@ Usa il pacchetto `examples/A4/smith`.
 
 1. Trova la forma normale di Smith della matrice $G$, di dimensioni $6 \times 6$, con elementi $\gcd(i, j)$. Verifica che il prodotto dei fattori invarianti sia $\det G = \varphi(1)\varphi(2)\cdots\varphi(6) = 32$, dove $\varphi$ è la funzione di Eulero.
 2. Fai lo stesso per la matrice $8 \times 8$ e confronta.
-3. Scegli matrici $2 \times 2$ con elementi da $-10$ a $10$ in modo casuale e conserva quelle con $\det A \neq 0$. Stima la frazione di queste per cui $\mathbb{Z}^2 / A\mathbb{Z}^2$ è ciclico. Confrontala con $1/\zeta(4) = 90/\pi^4 \approx 0{,}924$, la densità delle quadruple di interi con massimo comune divisore $1$.
+3. Scegli matrici $2 \times 2$ con elementi da $-10$ a $10$ in modo casuale e conserva quelle con $\det A \neq 0$. Stima la frazione di queste per cui $\mathbb{Z}^2 / A\mathbb{Z}^2$ è ciclico. Confrontala con $1/\zeta(4) = 90/\pi^4 \approx 0.924$, la densità delle quadruple di interi con massimo comune divisore $1$.
 :::
 
 ## Parliamone

@@ -1,0 +1,6 @@
+'identity, 1+1+1': 'identità, 1+1+1'
+'a transposition, 1+2': 'una trasposizione, 1+2'
+'$\text{irreducible}$': '$\text{irriducibile}$'
+'a 3-cycle, 3': 'un 3-ciclo, 3'
+alt:
+  a5-cgal-frobenius: 'Tre pannelli. Ciascuno mostra le radici alpha_1, alpha_2, alpha_3 di x cubo meno 2 disposte in riga due volte, con frecce da ogni radice alla sua immagine tramite Frobenius. Modulo 31, dove x cubo meno 2 è (x meno 4)(x meno 7)(x meno 20), le frecce puntano direttamente verso il basso: l''identità, tipo di ciclo 1+1+1. Modulo 5, dove è (x meno 3)(x quadro più 3x più 4), alpha_1 va in se stesso mentre alpha_2 e alpha_3 si scambiano: una trasposizione, tipo di ciclo 1+2. Modulo 7, dove è irriducibile, alpha_1 va in alpha_2, alpha_2 in alpha_3 e alpha_3 in alpha_1: un 3-ciclo, tipo di ciclo 3.'

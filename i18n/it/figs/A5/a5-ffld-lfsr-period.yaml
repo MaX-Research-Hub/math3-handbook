@@ -1,0 +1,6 @@
+'$\text{irreducible}$': '$\text{irriducibile}$'
+'$\text{feedback } f$': '$\text{retroazione } f$'
+'$\text{factors}$': '$\text{fattori}$'
+'$\text{period}$': '$\text{periodo}$'
+alt:
+  a5-ffld-lfsr-period: 'Barre orizzontali per gli otto polinomi di retroazione x alla 4 più a x alla 3 più b x alla 2 più c x più 1 su F2, ciascuno con la propria scomposizione, e la lunghezza di ogni barra è il periodo del registro. x alla 4 più x più 1 e x alla 4 più x alla 3 più 1 raggiungono 15. Poi x alla 4 più x alla 2 più x più 1 e x alla 4 più x alla 3 più x alla 2 più 1, con periodo 7; x alla 4 più x alla 2 più 1 e x alla 4 più x alla 3 più x più 1, periodo 6; x alla 4 più x alla 3 più x alla 2 più x più 1, periodo 5; e x alla 4 più 1, periodo 4.'

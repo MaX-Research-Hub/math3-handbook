@@ -1,0 +1,2 @@
+alt:
+  a5-splf-kronecker: 'Una fila di caselle collegate da frecce: K, K 1 uguale a K di alpha 1, K 2, poi i puntini, poi K n meno 1 e K n. Le frecce portano le scritte al più n, al più n meno 1 e, nell''ultimo passo, al più 1. Sotto ogni freccia c''è la radice che si aggiunge. Una graffa sotto la fila dice che il grado di K n su K è al più n fattoriale.'

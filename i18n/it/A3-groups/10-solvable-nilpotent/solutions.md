@@ -22,7 +22,7 @@ reviewed_by: ""
 
 ::: answer chk:solv-galois
 1. Prendi $p = 3$. Divide $-6$ e $3$, non divide il coefficiente direttivo 1, e $9$ non divide $3$.
-2. La derivata $5x^4 - 6$ si annulla in $x = \pm (6/5)^{1/4} \approx \pm 1{,}0466$. I valori in quei punti sono circa $8{,}02 > 0$ e $-2{,}02 < 0$. Come $x^5 - 4x + 2$, il polinomio ha tre radici reali.
+2. La derivata $5x^4 - 6$ si annulla in $x = \pm (6/5)^{1/4} \approx \pm 1.0466$. I valori in quei punti sono circa $8{,}02 > 0$ e $-2{,}02 < 0$. Come $x^5 - 4x + 2$, il polinomio ha tre radici reali.
 3. Il gruppo di Galois è un sottogruppo di $S_4$. Poiché $S_4$ è risolubile, lo è anche ciascun suo sottogruppo (@thm:solv-closure).
 :::
 

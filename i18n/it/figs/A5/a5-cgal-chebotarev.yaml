@@ -1,0 +1,2 @@
+alt:
+  a5-cgal-chebotarev: 'Grafico a linee. L''asse orizzontale è il numero n di primi utilizzati, su scala logaritmica da 10 a 10000. L''asse verticale è una quota da 0 a 0,6. Tre curve danno la quota dei primi fra i primi n per cui x al cubo meno 2 si scompone come 1+1+1, come 1+2 e come 3. Le curve oscillano per n piccolo e poi si stabilizzano vicino alle linee tratteggiate a 1/6, 1/2 e 1/3, le quote dell''identità, delle trasposizioni e dei 3-cicli in S_3. Per n = 9998 le quote sono 0,163, 0,501 e 0,335.'

@@ -38,7 +38,7 @@ Sia $R$ un dominio d'integrità e $M$ un $R$-modulo. Un elemento $m \in M$ è un
 ::: lean def:modh-torsion
 :::
 
-Per $R = \mathbb{Z}$ questi sono gli elementi di torsione e il sottogruppo di torsione di un gruppo abeliano (A3, @def:fab-torsion).
+Per $R = \mathbb{Z}$ questi sono gli elementi di torsione e il sottogruppo di torsione di un gruppo abeliano (@def:fab-torsion).
 
 ::: proposition prop:modh-torsion-submodule (Il sottomodulo di torsione)
 Sia $R$ un dominio d'integrità e $M$ un $R$-modulo. Allora $M_{\mathrm{tors}}$ è un sottomodulo di $M$, e $M / M_{\mathrm{tors}}$ è privo di torsione.

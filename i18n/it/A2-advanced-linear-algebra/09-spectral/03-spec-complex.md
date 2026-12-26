@@ -54,7 +54,7 @@ I due autovalori non sono reali, quindi $T$ non è autoaggiunta. Non hanno modul
 
 Siano $\lambda_1, \dots, \lambda_m$ gli autovalori distinti di un operatore normale $T$, con autospazi $E_1, \dots, E_m$. Per la @prop:spec-normal-eigen questi autospazi sono ortogonali, e per il @thm:spec-complex la loro somma dà $V$. Sia $P_k$ la proiezione ortogonale su $E_k$. Allora
 $$ T = \lambda_1P_1 + \dots + \lambda_mP_m, \qquad P_1 + \dots + P_m = I, \qquad P_jP_k = 0 \text{ per } j \neq k . $$ {#eq:spec-decomposition}
-Questa è la [[spectral-decomposition|scomposizione spettrale]] di $T$. Essa agisce su un vettore in tre passi: si scompone $v$ nelle sue componenti $P_kv$ negli autospazi, si moltiplica ogni componente per il suo autovalore e si somma. La @fig:spec-projections mostra i tre passi.
+Questa è la [[spectral-decomposition|decomposizione spettrale]] di $T$. Essa agisce su un vettore in tre passi: si scompone $v$ nelle sue componenti $P_kv$ negli autospazi, si moltiplica ogni componente per il suo autovalore e si somma. La @fig:spec-projections mostra i tre passi.
 
 ::: figure fig:spec-projections {fig=a2-spec-projections width=0.7}
 La decomposizione spettrale $T = 3P_1 + P_2$ di $T = \begin{pmatrix} 2 & 1 \\ 1 & 2 \end{pmatrix}$. Il vettore $v = (1.6, 0.4)$ si scompone in $P_1v = (1, 1)$ sulla retta di autovettori relativa a 3 e $P_2v = (0.6, -0.6)$ sulla retta di autovettori relativa a 1. Il vettore colorato $Tv = 3P_1v + P_2v = (3.6, 2.4)$ somma le parti dilatate.

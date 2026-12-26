@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Un numero complesso $z$ è reale e maggiore o uguale di 0 esattamente quando $z = \overline{w}w$ per un certo $w$, e in tal caso ha esattamente una radice quadrata maggiore o uguale di 0. Gli operatori della forma $R^*R$ hanno il ruolo di questi numeri. A1 li ha incontrati come matrici [[positive-semidefinite|semidefinita positiva]].
+Un numero complesso $z$ è reale e maggiore o uguale di 0 esattamente quando $z = \overline{w}w$ per un certo $w$, e in tal caso ha esattamente una radice quadrata maggiore o uguale di 0. Gli operatori della forma $R^*R$ hanno il ruolo di questi numeri. A1 li ha incontrati come matrici [[positive-semidefinite|semidefinite positive]].
 
 ## Operatori positivi
 

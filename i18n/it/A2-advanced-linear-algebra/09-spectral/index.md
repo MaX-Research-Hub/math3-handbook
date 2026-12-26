@@ -30,4 +30,4 @@ Dopo questo capitolo saprai:
 
 ## Prerequisiti
 
-Da A1 servono il [[spectral-decomposition|teorema spettrale]] per matrici simmetriche, le matrici [[positive-semidefinite|semidefinita positiva]] e la [[svd|decomposizione ai valori singolari]]. Da questo libro servono il Capitolo 8 (aggiunte, operatori unitari e autoaggiunti, decomposizione cartesiana), la triangolarizzazione (@thm:inv-triangularization) e gli operatori che commutano (@thm:inv-simultaneous-diagonal) del Capitolo 4.
+Da A1 servono il [[spectral-decomposition|teorema spettrale]] per matrici simmetriche, le matrici [[positive-semidefinite|semidefinite positive]] e la [[svd|decomposizione ai valori singolari]]. Da questo libro servono il Capitolo 8 (aggiunte, operatori unitari e autoaggiunti, decomposizione cartesiana), la triangolarizzazione (@thm:inv-triangularization) e gli operatori che commutano (@thm:inv-simultaneous-diagonal) del Capitolo 4.

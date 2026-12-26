@@ -28,4 +28,4 @@ Dopo questo capitolo saprai:
 
 ## Prerequisiti
 
-Da A1 servono le [[quadratic-form|forme quadratiche]], le matrici [[positive-definite|definita positiva]] e il [[spectral-decomposition|teorema spettrale]] per le matrici simmetriche. Da questo libro servono i campi e la loro caratteristica (Capitolo 1), lo spazio duale (Capitolo 3) e il teorema spettrale del Capitolo 9 per il legame tra segnatura e autovalori.
+Da A1 servono le [[quadratic-form|forme quadratiche]], le matrici [[positive-definite|definite positive]] e il [[spectral-decomposition|teorema spettrale]] per le matrici simmetriche. Da questo libro servono i campi e la loro caratteristica (Capitolo 1), lo spazio duale (Capitolo 3) e il teorema spettrale del Capitolo 9 per il legame tra segnatura e autovalori.

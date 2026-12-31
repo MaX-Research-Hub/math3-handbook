@@ -1,0 +1,4 @@
+'order 1': 'ordine 1'
+'order $-3$': 'ordine $-3$'
+alt:
+  g13-lbd-divisor: 'Un quadrato del piano con un''iperbole a due rami e la retta x + y = 0 per l''origine. La funzione è positiva sopra il ramo superiore e tra la retta e il ramo inferiore, dove la regione è colorata, ed è negativa nelle altre due parti. L''iperbole ha ordine 1 e la retta ordine -3.'

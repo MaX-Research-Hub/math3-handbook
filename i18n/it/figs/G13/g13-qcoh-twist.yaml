@@ -1,0 +1,2 @@
+alt:
+  g13-qcoh-twist: 'Una tabella di segni con una riga per ogni d da -2 a 3 e una colonna per ogni a da -3 a 5. Una linea verticale sta a sinistra della colonna a = 0, e una linea obliqua ha alla sua sinistra i segni con a al più d. I segni tra le due linee sono pieni: nessuno per d = -2 e -1, poi 1, 2, 3 e 4. Nella riga d = -2 il segno in a = -1 è più sbiadito degli altri, perché sta dalla parte sbagliata di tutte e due le linee. Una colonna a destra contiene il numero di segni pieni.'

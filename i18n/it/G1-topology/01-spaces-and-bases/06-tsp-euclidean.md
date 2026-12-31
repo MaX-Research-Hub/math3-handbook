@@ -1,5 +1,5 @@
 ---
-title: "Collegamento: insieme aperti di $\\mathbb{R}^n$"
+title: "Collegamento: insiemi aperti di $\\mathbb{R}^n$"
 source: content/G1-topology/01-spaces-and-bases/06-tsp-euclidean.md
 source_hash: "a4c1a49e"
 translator: agent

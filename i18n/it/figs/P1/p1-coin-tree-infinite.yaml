@@ -1,0 +1,6 @@
+'$\text{toss } 1$': '$\text{lancio } 1$'
+'$\text{toss } 2$': '$\text{lancio } 2$'
+'$\text{toss } 3$': '$\text{lancio } 3$'
+'$\text{toss } 4$': '$\text{lancio } 4$'
+alt:
+  p1-coin-tree-infinite: 'Un albero binario disegnato dall''alto. La radice si divide in H e T, e ogni nodo si divide di nuovo, fino a 16 nodi in profondità 4. Brevi linee tratteggiate sotto ognuno di essi mostrano che l''albero continua all''infinito. Il percorso T, T, H, T è disegnato in evidenza e termina in un nodo contrassegnato con probabilità 1 su 16.'

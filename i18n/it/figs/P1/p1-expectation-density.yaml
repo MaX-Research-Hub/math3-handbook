@@ -1,0 +1,5 @@
+'(a)~the density $2x$': '(a)~la densità $2x$'
+'$\text{median } \ln 2$': '$\text{mediana } \ln 2$'
+'(b)~the density $e^{-x}$': '(b)~la densità $e^{-x}$'
+alt:
+  p1-expectation-density: 'Due riquadri. (a) La densità 2x nell''intervallo da 0 a 1, una retta che sale fino a 2, con l''area sotto colorata e un triangolo sotto l''asse a 2/3. (b) La densità e alla meno x, decrescente da 1, con l''area colorata, un triangolo sotto l''asse a 1 e una linea tratteggiata alla mediana ln 2.'

@@ -1,0 +1,7 @@
+'sunny': '\scriptsize sereno'
+'cloudy': '\scriptsize nuvoloso'
+'rainy': '\scriptsize piovoso'
+'(a)~the chain': '(a)~la catena'
+'(b)~60 days from a sunny day': '(b)~60 giorni da un giorno sereno'
+alt:
+  p1-weather-chain: 'Due riquadri. (a) Tre cerchi, sereno, nuvoloso e piovoso, uniti da coppie di frecce con probabilità, e un anello su ogni cerchio. (b) Una linea a gradini su 60 giorni che salta tra tre livelli denominati sereno, nuvoloso e piovoso, e resta più a lungo sul livello sereno.'

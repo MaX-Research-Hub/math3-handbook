@@ -1,0 +1,5 @@
+'toss $n$': 'lancio $n$'
+'(a)~$\mathbb{P}(\text{head}) = 1/n^2$': '(a)~$\mathbb{P}(\text{testa}) = 1/n^2$'
+'(b)~$\mathbb{P}(\text{head}) = 1/n$': '(b)~$\mathbb{P}(\text{testa}) = 1/n$'
+alt:
+  p1-borel-cantelli: 'Due riquadri, ognuno con 20 righe e i lanci da 1 a 200 in orizzontale. Nel riquadro di sinistra, con probabilità 1 su n al quadrato, ogni riga ha un punto al lancio 1 e al massimo qualche altro punto nelle prime posizioni. Nel riquadro di destra, con probabilità 1 su n, i punti si diradano verso destra ma compaiono in ogni riga anche lontano dall''inizio.'

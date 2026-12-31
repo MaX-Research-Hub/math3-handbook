@@ -1,0 +1,2 @@
+alt:
+  g5-exc-zigzag: 'Uno schema di sei caselle disposte su due righe e tre colonne. Le colonne sono A, B e C; la riga superiore ha grado n e quella inferiore grado n meno 1. Le frecce i e j puntano a destra lungo ogni riga, mentre le frecce di bordo puntano verso il basso lungo ogni colonna. Ci sono zeri alle due estremità di ogni riga. Un percorso colorato parte da c in C_n, va a sinistra fino a b in B_n, scende fino al bordo di b in B_(n-1) e poi va a sinistra fino ad a in A_(n-1).'

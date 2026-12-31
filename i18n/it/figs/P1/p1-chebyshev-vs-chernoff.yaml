@@ -1,0 +1,5 @@
+'$\text{Chebyshev}$': '$\text{Chebyshev}$'
+'$\text{Chernoff and Hoeffding}$': '$\text{Chernoff e Hoeffding}$'
+'$\text{exact}$': '$\text{esatta}$'
+alt:
+  p1-chebyshev-vs-chernoff: 'Quattro curve su scala logaritmica rispetto a n, da 10 a 1000. Una fila di punti, la probabilità esatta, scende lungo una retta fino a circa 10 alla meno 10. Una linea continua appena sopra è la maggiorazione di Chernoff, e una linea tratteggiata un po'' più in alto è la maggiorazione di Hoeffding. Una curva grigia, la maggiorazione di Chebyshev, cala lentamente e resta intorno a 0,03 all''estrema destra.'

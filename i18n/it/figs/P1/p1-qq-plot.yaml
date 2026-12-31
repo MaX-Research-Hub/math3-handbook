@@ -1,0 +1,4 @@
+'(a)~Box-Muller samples': '(a)~campioni di Box-Muller'
+'(b)~exponential samples, minus 1': '(b)~campioni esponenziali, meno 1'
+alt:
+  p1-qq-plot: 'Due riquadri quadrati con la retta tratteggiata y = x. (a) 200 punti che stanno vicini alla retta dall''inizio alla fine. (b) 200 punti che stanno sopra la retta all''estremità sinistra, vicino a -1, e sono ben al di sopra all''estremità destra.'

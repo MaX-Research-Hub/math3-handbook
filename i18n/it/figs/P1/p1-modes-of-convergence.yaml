@@ -1,0 +1,8 @@
+'almost surely': 'quasi certa'
+'in probability': 'in probabilità'
+'in distribution': 'in distribuzione'
+'typewriter': 'macchina da scrivere'
+'flip': 'scambio'
+'$\text{if } \textstyle\sum_n \mathbb{P}(|X_n - X| > \varepsilon) < \infty$': '$\text{se } \textstyle\sum_n \mathbb{P}(|X_n - X| > \varepsilon) < \infty$'
+alt:
+  p1-modes-of-convergence: 'Tre riquadri in fila: quasi certa, in probabilità, in distribuzione. Le frecce piene vanno da ogni riquadro al successivo a destra. Le frecce tratteggiate tornano da destra a sinistra, etichettate macchina da scrivere e scambio. Una freccia tratteggiata sopra va da in probabilità a quasi certa, etichettata: se la somma delle probabilità è finita.'

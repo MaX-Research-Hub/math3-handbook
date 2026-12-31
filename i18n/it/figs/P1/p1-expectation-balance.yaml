@@ -1,0 +1,4 @@
+'(a)~a fair die': '(a)~un dado equilibrato'
+'(b)~a loaded die': '(b)~un dado truccato'
+alt:
+  p1-expectation-balance: 'Due riquadri, ognuno una barra orizzontale con sei aste nelle posizioni da 1 a 6. Nel riquadro a sinistra le aste sono uguali e un triangolo sotto la barra sta in 3,5. Nel riquadro a destra le aste crescono verso destra, l''asta in 6 è la più grande, e il triangolo sta in 4,85.'

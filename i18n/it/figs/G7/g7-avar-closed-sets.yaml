@@ -1,0 +1,5 @@
+'(a)~closed': '(a)~chiuso'
+'(b)~closed': '(b)~chiuso'
+'(c)~not closed': '(c)~non chiuso'
+alt:
+  g7-avar-closed-sets: 'Tre pannelli. A sinistra: una retta orizzontale con quattro punti, un insieme chiuso della retta. Al centro: una parabola aperta verso l''alto, una retta obliqua che la taglia in due punti e due punti isolati, insieme un insieme chiuso del piano. A destra: un disco colorato con bordo tratteggiato nel piano, con la scritta: non chiuso.'

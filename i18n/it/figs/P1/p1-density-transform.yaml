@@ -1,0 +1,4 @@
+'(a)~density of $X$': '(a)~densità di $X$'
+'(c)~density of $Y = X^2$': '(c)~densità di $Y = X^2$'
+alt:
+  p1-density-transform: 'Tre riquadri. (a) Una densità uniforme pari a 1/2 sull''intervallo [-1, 1], con la parte su [-1/2, 1/2] colorata. (b) La parabola y = x^2 sull''intervallo [-1, 1]; una linea tratteggiata all''altezza 1/4 la interseca in -1/2 e 1/2, e l''intervallo [-1/2, 1/2] sull''asse x è evidenziato. (c) La densità 1/(2 radice di y) su (0, 1], alta vicino a 0 e decrescente fino a 1/2 in 1; la regione su [0, 1/4] è colorata.'

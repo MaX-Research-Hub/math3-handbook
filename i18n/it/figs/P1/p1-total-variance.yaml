@@ -1,0 +1,7 @@
+'$\text{mean } 6$': '$\text{media } 6$'
+'(a)~heights by soil': '(a)~altezze per terreno'
+'total': 'totale'
+'within + between': 'entro + tra'
+'(b)~variances': '(b)~varianze'
+alt:
+  p1-total-variance: 'Due riquadri. (a) Tre colonne di punti per i suoli A, B, C, che salgono da circa 3 a circa 9, ognuna con un breve segmento colorato alla propria media, 3, 6 e 9, e una linea tratteggiata orizzontale a 6. (b) Una barra chiara di altezza 26/3 etichettata totale, accanto a una barra della stessa altezza suddivisa in 8/3 in basso, etichettata interna, e 6 in alto, etichettata tra i gruppi.'

@@ -1,0 +1,3 @@
+'(b)~$10^4$ samples and $e^{-x}$': '(b)~$10^4$ campioni e $e^{-x}$'
+alt:
+  p1-inverse-transform: 'Due riquadri. (a) La curva crescente 1 - e^{-x} da 0 verso 1. Otto segmenti orizzontali corti partono da punti sull''asse verticale, incontrano la curva e scendono a punti sull''asse orizzontale; i punti sull''asse orizzontale si diradano verso destra. (b) Un istogramma che decresce da circa 0,9 vicino a 0, con la curva e^{-x} che passa per le cime delle barre.'

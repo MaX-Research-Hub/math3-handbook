@@ -1,0 +1,4 @@
+'$\text{coin}$': '$\text{moneta}$'
+'$\text{exponential}$': '$\text{esponenziale}$'
+alt:
+  p1-berry-esseen: 'Scale logaritmiche: la distanza rispetto a n da 1 a 1000. Tre curve continue decrescono come rette di pendenza meno un mezzo: la legge di Bernoulli con p = 0,1 in alto, la moneta in mezzo e la legge esponenziale in basso. Ognuna ha sopra una linea tratteggiata dello stesso colore, la sua maggiorazione di Berry-Esseen.'

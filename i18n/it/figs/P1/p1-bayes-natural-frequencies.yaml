@@ -1,0 +1,8 @@
+'1 sick, test negative': '1 malato, test negativo'
+'19 sick, test positive': '19 malati, test positivo'
+'49 healthy, test positive': '49 sani, test positivo'
+'931 healthy, test negative': '931 sani, test negativo'
+'positive: 19 + 49 = 68': 'positivi: 19 + 49 = 68'
+'sick among them: 19': 'tra loro, malati: 19'
+alt:
+  p1-bayes-natural-frequencies: 'Una griglia di 1000 quadratini piccoli, 40 in orizzontale e 25 in verticale. I primi 20 quadratini sono colorati in evidenza: i malati. Di questi, 19 hanno un contorno scuro, e lo hanno anche i 49 quadratini bianchi successivi: 68 test positivi in tutto. Gli altri 931 quadratini sono semplici. Una legenda a destra riporta i quattro conteggi.'

@@ -1,0 +1,6 @@
+'red die': 'dado rosso'
+'blue die': 'dado blu'
+'(a)~all 36 outcomes': '(a)~tutti i 36 esiti'
+'(b)~only $B$ is left': '(b)~resta solo $B$'
+alt:
+  p1-conditioning-zoom: 'Due riquadri. A sinistra una griglia di quadrati 6 per 6, il dado rosso in orizzontale e il dado blu in verticale. I sei quadrati nell''angolo in alto a destra con somma almeno 10 sono colorati, e la colonna del dado rosso 6 è contornata. A destra i sei quadrati colorati da soli, più grandi, ognuno contrassegnato un sesto; i tre nella colonna del rosso 6 sono in evidenza.'

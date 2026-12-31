@@ -1,0 +1,4 @@
+'constants': 'costanti'
+'functions of $X$': 'funzioni di $X$'
+alt:
+  p1-projection: 'Un piano orizzontale colorato, etichettato funzioni di X, con una retta al suo interno etichettata costanti. Un punto Y sopra il piano è unito con un segmento verticale alla sua proiezione E[Y | X] sul piano, con un angolo retto. Dalla proiezione, un segmento sul piano incontra perpendicolarmente la retta delle costanti in E[Y]. Un altro punto h(X) sul piano è unito a Y da un segmento più lungo.'

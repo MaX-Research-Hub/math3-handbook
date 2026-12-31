@@ -1,0 +1,4 @@
+'(a)~$e^{-t}$, and the part where $T > s$': '(a)~$e^{-t}$, e la parte con $T > s$'
+'(b)~moved by $s$, divided by $e^{-s}$': '(b)~spostata di $s$, divisa per $e^{-s}$'
+alt:
+  p1-memoryless-exponential: 'Due riquadri. (a) La densità decrescente e alla meno t, con la regione a destra di t = 1 colorata. (b) La regione colorata spostata a sinistra in modo che parta da 0 e stirata verso l''alto; riempie esattamente il contorno tratteggiato della densità originale.'

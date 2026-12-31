@@ -1,0 +1,6 @@
+'$\text{normal}$': '$\text{normale}$'
+'$\text{Cauchy}$': '$\text{Cauchy}$'
+'(a)~the densities': '(a)~le densità'
+'(b)~$\mathbb{P}(\lvert X \rvert > x)$, log scale': '(b)~$\mathbb{P}(\lvert X \rvert > x)$, scala logaritmica'
+alt:
+  p1-cauchy-normal: 'Due riquadri. (a) Una campana normale e una campana di Cauchy; la campana di Cauchy è più bassa al centro e più alta in lontananza. (b) Due code su scala logaritmica: la coda di Cauchy decresce lentamente fino a circa 0,1 in corrispondenza di 6, mentre la coda normale scende sotto un miliardesimo.'

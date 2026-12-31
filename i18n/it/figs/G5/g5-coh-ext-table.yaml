@@ -1,0 +1,2 @@
+alt:
+  g5-coh-ext-table: 'Due tabelle sei per sei con le righe m e le colonne n da 1 a 6. Ogni cella contiene l''ordine del gruppo, cioè il massimo comun divisore di m e n, e un ordine maggiore corrisponde a una cella più scura. Le due tabelle sono uguali: la diagonale contiene i numeri da 1 a 6, le celle con m e n pari contengono almeno 2, e la maggior parte delle altre celle contiene 1.'

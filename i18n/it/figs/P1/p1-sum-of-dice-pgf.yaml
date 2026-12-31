@@ -1,0 +1,5 @@
+'(a)~exponents of $s^i s^j$': '(a)~esponenti di $s^i s^j$'
+'(b)~two dice': '(b)~due dadi'
+'(c)~three dice': '(c)~tre dadi'
+alt:
+  p1-sum-of-dice-pgf: 'Tre riquadri. (a) Una griglia di celle sei per sei, ognuna con un numero da 2 a 12; le sei celle con il 7 stanno lungo una diagonale ed sono colorate. (b) Barre relative a 2 a 12 che salgono fino a un picco in 7 e poi calano, formando un triangolo. (c) Barre relative a 3 a 18 disposte a collina con due barre di uguale altezza massima in 10 e 11.'

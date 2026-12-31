@@ -1,0 +1,2 @@
+alt:
+  g5-coh-opening: 'Un triangolo grande con vertici 0, 1, 2 e, dentro, un triangolo piccolo 3, 4, 5 capovolto e lasciato vuoto. Sei lati uniscono i due triangoli e dividono la zona tra loro in sei triangoli colorati. Ognuno dei dodici lati ha una freccia dal numero minore al numero maggiore e un valore: 2, -1, 2 sul triangolo esterno, 2, -3, 0 su quello interno e 1, -1, 1, 2, -1, 1 sui lati in mezzo. Il triangolo interno è disegnato con un altro colore.'

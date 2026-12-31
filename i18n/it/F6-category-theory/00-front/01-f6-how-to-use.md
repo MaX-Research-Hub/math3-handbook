@@ -34,7 +34,7 @@ Quando hai finito il libro, puoi:
 
 ## A chi è destinato questo libro
 
-Il libro è per studenti del terzo anno universitario che hanno finito A4 Anelli e G1 Topologia. È anche per adulti che studiano da soli e vogliono il linguaggio con cui sono scritti i libri dopo il terzo anno. È il libro di teoria delle categorie della serie. A10 Algebra omologica, G13 Schemi, F10 Teoria dei topos, F14 Categorie monoidali e F15 Storia della matematica moderna partono da qui.
+Il libro è per studenti del terzo anno universitario che hanno finito A4 Anelli e G1 Topologia. È anche per adulti che studiano da soli e vogliono il linguaggio con cui sono scritti i libri dopo il terzo anno. È il libro di teoria delle categorie della serie. A10 Algebra omologica, G13 Teoria degli schemi, F10 Teoria dei topos, F14 Categorie monoidali e F15 Storia della matematica moderna partono da qui.
 
 Il libro non parte da zero. Molti dei suoi esempi sono teoremi che conosci già, e il libro li richiama con le loro etichette senza dimostrarli di nuovo. Ti servono quanto segue.
 

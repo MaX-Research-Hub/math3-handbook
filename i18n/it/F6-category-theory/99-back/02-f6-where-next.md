@@ -12,7 +12,7 @@ Ora puoi vedere una categoria, un funtore e una trasformazione naturale in algeb
 
 Il Capitolo 9 ha dimostrato il lemma dei cinque e il lemma del serpente in una categoria abeliana e ha verificato l'esattezza a sinistra e a destra dei funtori. A10 misura quanto una successione esatta smette di essere esatta quando si applica un funtore. Costruisce risoluzioni proiettive e iniettive, i funtori derivati Ext e Tor, la coomologia dei gruppi, le successioni spettrali e la categoria derivata. Il suo traguardo è la successione spettrale di Grothendieck per un composto di funtori derivati. Richiede A6 Moduli oltre a questo libro.
 
-## G13 Schemi
+## G13 Teoria degli schemi
 
 Il Capitolo 12 ha definito i fasci su uno spazio topologico, le loro spighe e la fascificazione di un prefascio. G13 parte dai fasci di anelli. Costruisce lo spettro di un anello come spazio localmente anellato e incolla gli spettri in schemi. La dualità tra anelli commutativi e schemi affini è un'equivalenza di categorie nel senso del Capitolo 3. I prodotti fibrati di schemi sono i limiti del Capitolo 5, e il funtore dei punti di uno schema è un'applicazione del lemma di Yoneda del Capitolo 4. Richiede G7 oltre a questo libro.
 

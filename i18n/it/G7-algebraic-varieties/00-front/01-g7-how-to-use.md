@@ -40,7 +40,7 @@ Alla fine del libro potrai:
 
 ## A chi è rivolto questo libro
 
-Il libro è per studenti del quarto anno universitario che hanno finito A7 Algebra commutativa e G1 Topologia. È anche per adulti che studiano da soli, con amici o in un gruppo di studio. Sette libri successivi partono da questo: G13 Schemi, A11 Gruppi algebrici, G29 Singolarità, A28 Rango tensoriale, A30 Algebre ammasso, C32 Programmazione semidefinita e somme di quadrati e F18 O-minimalità e geometria diofantea.
+Il libro è per studenti del quarto anno universitario che hanno finito A7 Algebra commutativa e G1 Topologia. È anche per adulti che studiano da soli, con amici o in un gruppo di studio. Sette libri successivi partono da questo: G13 Teoria degli schemi, A11 Gruppi algebrici, G29 Singolarità, A28 Rango tensoriale, A30 Algebre ammasso, C32 Programmazione semidefinita e somme di quadrati e F18 O-minimalità e geometria diofantea.
 
 Non ti servono varietà, fasci, categorie, analisi complessa o geometria proiettiva. Ti servono queste parti dei libri precedenti.
 
@@ -69,7 +69,7 @@ Ogni capitolo ha le stesse parti.
 9. Un riepilogo.
 10. Esercizi su una scala di quattro passi. Una stella (★) è un uso diretto di una sezione. Due stelle (★★) richiedono una scelta di metodo o due sezioni insieme. Tre stelle (★★★) richiedono un'idea, e alcune hanno un suggerimento. Quattro stelle (★★★★) sono problemi più difficili, alcuni tratti da articoli e libri classici. Ogni esercizio ha una soluzione o un suggerimento alla fine del suo capitolo.
 
-Qualche teorema è enunciato senza dimostrazione, perché la sua dimostrazione richiede gli strumenti dei libri successivi. Il teorema di Hironaka sulla risoluzione delle singolarità e il teorema di Lang e Weil sul numero di punti su un campo finito sono due esempi. Il testo contrassegna ognuno di essi e dice dove trovare la sua dimostrazione. Tre capitoli finiscono con una sezione il cui titolo inizia con «Collegamento». Mostra dove il capitolo incontra un libro fuori dalla chiusura. Questi libri sono G4 Varietà, G6 Superfici di Riemann e G13 Schemi. Nessuna sezione successiva di questo libro usa una sezione di questo tipo.
+Qualche teorema è enunciato senza dimostrazione, perché la sua dimostrazione richiede gli strumenti dei libri successivi. Il teorema di Hironaka sulla risoluzione delle singolarità e il teorema di Lang e Weil sul numero di punti su un campo finito sono due esempi. Il testo contrassegna ognuno di essi e dice dove trovare la sua dimostrazione. Tre capitoli finiscono con una sezione il cui titolo inizia con «Collegamento». Mostra dove il capitolo incontra un libro fuori dalla chiusura. Questi libri sono G4 Varietà, G6 Superfici di Riemann e G13 Teoria degli schemi. Nessuna sezione successiva di questo libro usa una sezione di questo tipo.
 
 ## Come leggere
 
@@ -111,7 +111,7 @@ La Parte IV, capitoli 10-12, riguarda le rette, le superfici e l'incollamento. I
 Puoi leggere il libro in ordine. I percorsi qui sotto sono più brevi. Ogni percorso contiene ogni sezione che le sue sezioni usano, e il programma della @fig:g7-chapter-graph lo controlla sezione per sezione.
 
 - Il risultato principale: i capitoli 1 e 2, le sezioni 3.1-3.7, 4.1-4.7 e 5.1-5.6. Dopo queste, leggi le sezioni 10.1-10.5 e 11.1-11.4.
-- Il percorso verso G13 Schemi: i capitoli 1-8, le sezioni 9.1-9.4 e il capitolo 12.
+- Il percorso verso G13 Teoria degli schemi: i capitoli 1-8, le sezioni 9.1-9.4 e il capitolo 12.
 - Il percorso verso A11 Gruppi algebrici: i capitoli 1-5 e le sezioni 8.1, 8.2, 10.1-10.4, 10.6 e 12.1-12.7. Nella sezione 8.2 lascia stare gli esempi sulle curve piane lisce. Usano le sezioni 6.4 e 7.5, e niente in questo percorso le richiede.
 - Il percorso verso G29 Singolarità: i capitoli 1-9.
 - Il percorso verso A28, A30 e C32: i capitoli 1-5 e 10, con le sezioni 6.1-6.4, 7.1-7.4 e 7.7.

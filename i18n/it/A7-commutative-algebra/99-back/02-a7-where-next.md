@@ -16,7 +16,7 @@ Il Capitolo 6 ha dimostrato che gli ideali radicali di $k[x_1, \dots, x_n]$ sono
 
 I Capitoli 5 e 10 hanno costruito la chiusura integrale, i domini di Dedekind, la scomposizione degli ideali e il gruppo delle classi, e nel Capitolo 5 abbiamo visto le fibre di $\mathbb{Z} \subset \mathbb{Z}[i]$. T2 li applica all'anello degli interi di un campo numerico. Dimostra che il gruppo delle classi è finito e trova gli elementi invertibili con il teorema di Dirichlet. Studia come un primo di $\mathbb{Z}$ si scompone in un anello più grande, con la ramificazione e il discriminante. Il suo traguardo è la formula analitica del numero di classi. Servono anche T1 Teoria elementare dei numeri e N5 Analisi complessa.
 
-## G13 Schemi
+## G13 Teoria degli schemi
 
 Il Capitolo 1 ha costruito lo spettro con la sua topologia di Zariski, il Capitolo 2 le localizzazioni rispetto a elementi, e il Capitolo 12 le applicazioni piatte e fedelmente piatte. G13 rende lo spettro uno spazio con un fascio di anelli, uno schema affine, e incolla schemi affini in schemi. Tratta morfismi di schemi, fasci quasi coerenti, fibrati in rette e morfismi piatti. Il suo traguardo è che i morfismi proiettivi sono propri, con il criterio valutativo, che usa gli anelli di valutazione del Capitolo 10. Si arriva a G13 da A7 passando per G7, e serve anche F6 Teoria delle categorie.
 

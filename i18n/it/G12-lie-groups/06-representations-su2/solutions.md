@@ -1,5 +1,5 @@
 ---
-title: Soluzioni
+title: Risposte e soluzioni
 source: content/G12-lie-groups/06-representations-su2/solutions.md
 source_hash: "7cf51e76"
 translator: agent

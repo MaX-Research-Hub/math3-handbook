@@ -1,5 +1,5 @@
 ---
-title: Soluzioni
+title: Risposte e soluzioni
 source: content/G12-lie-groups/10-compact-classification/solutions.md
 source_hash: "f85eeccd"
 translator: agent

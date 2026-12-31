@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: exercise exr:mtor-so4 {level=1}
-Da un toro massimale $T$ di $SO(4)$ e, per ogni elemento del suo gruppo di Weyl, una matrice in $N(T)$.
+Dai un toro massimale $T$ di $SO(4)$ e, per ogni elemento del suo gruppo di Weyl, una matrice in $N(T)$.
 :::
 
 ::: exercise exr:mtor-seven-cycle {level=1}
@@ -31,7 +31,7 @@ Sia $G$ un gruppo di Lie compatto e connesso e sia $k \ge 1$. Dimostra che ogni 
 :::
 
 ::: exercise exr:mtor-abelian-so3 {level=2}
-Trova tutti i sottogruppi abeliani massimali di $SO(3)$. Non devono essere connessi.
+Trova tutti i sottogruppi abeliani massimali di $SO(3)$. Possono non essere connessi.
 :::
 
 ::: exercise exr:mtor-weyl-even {level=2}
@@ -43,7 +43,7 @@ Sia $G$ un gruppo di Lie compatto con un toro massimale $T$ tale che $N(T) = T$.
 :::
 
 ::: exercise exr:mtor-fixed-points {level=2}
-Il gruppo $T$ agisce su $G/T$ con $s \cdot gT = sgT$. Dimostra che i punti fissi sono le classi laterali $nT$ con $n \in N(T)$. Quali sono essi per $SU(2)/T = S^2$?
+Il gruppo $T$ agisce su $G/T$ con $s \cdot gT = sgT$. Dimostra che i punti fissi sono le classi laterali $nT$ con $n \in N(T)$. Quali sono per $SU(2)/T = S^2$?
 :::
 
 ::: exercise exr:mtor-order-two {level=2}
@@ -70,7 +70,7 @@ Sia $G$ compatto e connesso e sia $f_x(gT) = xgT$ per $x \in G$.
 :::
 
 ::: exercise exr:mtor-commutator {level=4 source=goto1949}
-Sia $G$ un gruppo di Lie compatto e connesso con centro finito. Sia $w = s_{\alpha_1} \cdots s_{\alpha_\ell}$ il prodotto delle riflessioni di una base. Dimostra che $w$ non fissa alcun vettore di $i\mathfrak{t}$ tranne $0$. Concludi che ogni elemento di $G$ è un commutatore $aba^{-1}b^{-1}$.
+Sia $G$ un gruppo di Lie compatto e connesso con centro finito. Sia $w = s_{\alpha_1} \cdots s_{\alpha_\ell}$ il prodotto delle riflessioni di una base. Dimostra che $w$ non fissa nessun vettore di $i\mathfrak{t}$ tranne $0$. Concludi che ogni elemento di $G$ è un commutatore $aba^{-1}b^{-1}$.
 :::
 
 ::: exercise exr:mtor-maximal-rank {level=4 source=boreldesiebenthal1949}
@@ -78,7 +78,7 @@ Trova, a meno di coniugio, i sottogruppi chiusi e connessi dello stesso rango di
 :::
 
 ::: exercise exr:mtor-random-angles {level=2 compute=true}
-Calcola gli angoli $\pi \ge \theta_1 \ge \theta_2 \ge 0$ di $10{,}000$ elementi casuali di $SO(5)$ e rappresentali come punti del triangolo $T/W$. Presso quali lati si trovano pochi punti? Spiega ciò usando la @prop:mtor-singular-codimension.
+Calcola gli angoli $\pi \ge \theta_1 \ge \theta_2 \ge 0$ di $10{,}000$ elementi casuali di $SO(5)$ e disegnali come punti del triangolo $T/W$. Vicino a quali lati ci sono pochi punti? Spiegalo con la @prop:mtor-singular-codimension.
 :::
 
 ::: exercise exr:mtor-lean {level=2 lean=true}

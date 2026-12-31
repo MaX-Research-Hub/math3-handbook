@@ -1,5 +1,5 @@
 ---
-title: Soluzioni
+title: Risposte e soluzioni
 source: content/G12-lie-groups/09-weyl-formulas/solutions.md
 source_hash: "80519714"
 translator: agent

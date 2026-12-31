@@ -1,0 +1,4 @@
+'67 is not ±1: composite': '67 non è ±1: composto'
+'meets −1: passes': 'incontra −1: supera il test'
+alt:
+  t1-prt-opening: 'Due file di caselle collegate da frecce con la scritta «quadrato». La fila superiore, n = 561, contiene 263, 166, 67, 1, 1; la casella 67 è segnalata, poiché 67 elevato al quadrato dà 1 modulo 561 ma 67 non è più o meno 1. La fila inferiore, n = 577, contiene 512, 186, 553, 576, 1, 1, 1, e la casella 576, che è meno 1, è segnalata.'

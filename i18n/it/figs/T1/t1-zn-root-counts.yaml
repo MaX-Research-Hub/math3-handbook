@@ -1,0 +1,2 @@
+alt:
+  t1-zn-root-counts: 'Grafico a barre con n da 1 a 100. Le barre hanno altezza 1, 2, 4 oppure 8, pari al numero di soluzioni di x al quadrato congruente a 1 modulo n. La maggior parte delle barre ha altezza 2 o 4; le barre di altezza 8 stanno in 24, 40, 48, 56, 60, 72, 80, 84, 88 e 96.'

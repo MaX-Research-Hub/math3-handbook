@@ -1,0 +1,5 @@
+'sum 15': 'somma 15'
+'sum 45': 'somma 45'
+'sum 135': 'somma 135'
+alt:
+  t1-arf-divisor-lattice: 'Una griglia di dodici numeri su tre righe e quattro colonne. La riga inferiore è 1, 2, 4, 8, quella centrale 3, 6, 12, 24, quella superiore 9, 18, 36, 72. Le frecce orizzontali portano la scritta per due e quelle verticali per tre. A destra di ogni riga c''è la sua somma: 15, 45, 135.'

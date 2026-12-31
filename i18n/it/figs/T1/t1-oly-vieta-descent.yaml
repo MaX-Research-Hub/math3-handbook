@@ -1,0 +1,2 @@
+alt:
+  t1-oly-vieta-descent: 'Assi logaritmici da 1 a 100000 con la diagonale x = y. Due scale discendono dall''angolo in alto a destra verso quello in basso a sinistra, e attraversano la diagonale a ogni passo: per k = 4 da (21728, 5822) fino a (8, 2), e per k = 9 da (18957, 2133) passando per (240, 2133) e (240, 27) fino a (3, 27). Ciascuna scala alterna salti orizzontali e verticali.'

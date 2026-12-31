@@ -1,0 +1,4 @@
+'column $q$': 'colonna $q$'
+'row $p$': 'riga $p$'
+alt:
+  t1-rcp-table: 'Griglia 14 per 14 con i primi dispari da 3 a 47 lungo le righe e le colonne. La cella nella riga p e colonna q è blu scuro quando p è un quadrato modulo q ed è chiara quando non lo è; la diagonale è vuota. Le celle in cui tutti e due i primi sono congrui a 3 modulo 4 sono contornate in arancione. Lontano dalle celle contornate la griglia è simmetrica rispetto alla diagonale; nelle celle contornate una cella scura corrisponde a una chiara.'

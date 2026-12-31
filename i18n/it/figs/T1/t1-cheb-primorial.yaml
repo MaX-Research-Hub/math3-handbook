@@ -1,0 +1,2 @@
+alt:
+  t1-cheb-primorial: 'Per n da 0 a 1000, il grafico a gradini di theta(n), cioè il logaritmo del prodotto dei primi fino a n, sale fino a circa 956. La linea tratteggiata y = n sta appena sopra, mentre la linea y = n log 4 sta ben sopra tutte e due.'

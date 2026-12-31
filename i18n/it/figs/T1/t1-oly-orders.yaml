@@ -1,0 +1,2 @@
+alt:
+  t1-oly-orders: 'Grafico a punti dell''ordine di 2 modulo p, per i primi dispari p minori di 200. Molti punti stanno sulla retta ordine = p - 1, disegnata continua; altri stanno sulle rette tratteggiate (p - 1)/2, (p - 1)/3 e più in basso. Il punto per p = 127, con ordine 7, sta in basso.'

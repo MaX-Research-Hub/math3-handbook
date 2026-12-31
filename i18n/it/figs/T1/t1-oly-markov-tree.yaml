@@ -1,0 +1,2 @@
+alt:
+  t1-oly-markov-tree: 'Un albero disegnato da sinistra a destra. La radice (1, 1, 1) porta a (1, 1, 2) e poi a (1, 2, 5). Da lì l''albero si divide in due a ogni passo: (1, 5, 13) e (2, 5, 29); poi (1, 13, 34), (5, 13, 194), (2, 29, 169) e (5, 29, 433); poi otto terne che terminano con (29, 433, 37666).'

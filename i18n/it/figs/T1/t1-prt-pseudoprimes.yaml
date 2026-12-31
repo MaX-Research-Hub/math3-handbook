@@ -1,0 +1,6 @@
+'$\log_{10} \text{count}$': '$\log_{10} \text{quanti}$'
+'$\text{primes}, 78498$': '$\text{primi}, 78498$'
+'$\text{base-2 pseudoprimes}, 245$': '$\text{pseudoprimi in base 2}, 245$'
+'$\text{Carmichael}, 43$': '$\text{Carmichael}, 43$'
+alt:
+  t1-prt-pseudoprimes: 'Tre grafici a gradini su assi logaritmici, per x da 10 a 10^6. Il numero di primi sale a 78498. Ben più in basso, il numero di pseudoprimi in base 2 parte da 341 e arriva a 245, e appena sotto la quantità di numeri di Carmichael parte da 561 e arriva a 43.'

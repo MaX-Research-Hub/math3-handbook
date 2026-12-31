@@ -1,0 +1,4 @@
+'modulo $7$': 'modulo $7$'
+'modulo $9$': 'modulo $9$'
+alt:
+  t1-oly-cubes-mod-9: 'Due riquadri. A sinistra, modulo 7: una riga superiore con i valori da 0 a 6 e una riga inferiore con i valori da 0 a 6, con una freccia da ogni x al suo cubo modulo 7; le frecce arrivano solo a 0, 1 e 6. A destra, modulo 9: righe con i valori da 0 a 8, frecce da x al cubo modulo 9, che arrivano solo a 0, 1 e 8.'

@@ -1,0 +1,4 @@
+'modulo $7$': 'modulo $7$'
+'modulo $8$': 'modulo $8$'
+alt:
+  t1-zn-squares-mod-8: 'Due riquadri. A sinistra, modulo 7: una riga superiore con 0–6 e una riga inferiore con 0–6, con una freccia da ogni x al suo x al quadrato modulo 7; le frecce da 1 e da 6 a 1 sono blu. A destra, modulo 8: righe con 0–7, frecce da x al suo x al quadrato modulo 8; le quattro frecce da 1, 3, 5 e 7 a 1 sono blu.'

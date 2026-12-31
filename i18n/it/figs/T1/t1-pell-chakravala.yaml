@@ -1,0 +1,4 @@
+'continued fraction steps': 'passi della frazione continua'
+'chakravala steps': 'passi del chakravala'
+alt:
+  t1-pell-chakravala: 'Grafico a punti dei valori non quadrati di d da 2 a 200. L''asse orizzontale è il numero di passi della frazione continua fino alla soluzione minima di x^2 - d y^2 = 1, fino a un massimo di 42; l''asse verticale è il numero di passi del metodo chakravala, fino a un massimo di 29. Tutti i punti stanno sulla diagonale tratteggiata o sotto; d = 61 sta a 22 e 13.'

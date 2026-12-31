@@ -1,0 +1,2 @@
+alt:
+  t1-cfr-error: 'Grafico con n da 0 a 12. I punti arancioni mostrano il logaritmo in base 10 dell''errore |pi - p_n/q_n|, che scende da circa -0,8 a circa -16; i punti blu mostrano il logaritmo di 1 fratto q_n al quadrato, sempre al di sopra dei punti arancioni. Lo scarto è massimo per n = 3, la convergente 355/113, dove il quoziente parziale successivo è 292.'

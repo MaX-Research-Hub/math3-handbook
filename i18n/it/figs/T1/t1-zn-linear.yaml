@@ -1,0 +1,2 @@
+alt:
+  t1-zn-linear: 'Due file di dieci punti numerati da 0 a 9. Da ogni punto superiore x parte una freccia verso il punto inferiore 6x mod 10. I punti inferiori 0, 2, 4, 6 e 8 ricevono ognuno due frecce; quelli dispari non ne ricevono nessuna e sono cavi. Le frecce da 4 e da 9 verso 4 sono blu.'

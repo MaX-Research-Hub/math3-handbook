@@ -1,0 +1,7 @@
+'digit': 'cifra'
+'step': 'passo'
+'exponent': 'esponente'
+'power mod $101$': 'potenza mod $101$'
+'start': 'inizio'
+alt:
+  t1-zn-square-multiply: 'Sei caselle contengono le cifre binarie 1, 0, 1, 1, 0, 1 di 45. Sotto ci sono i passi inizio, S, S M, S M, S, S M; gli esponenti 1, 2, 5, 11, 22, 45; e le potenze di 3 modulo 101: 3, 9, 41, 94, 49, 32.'

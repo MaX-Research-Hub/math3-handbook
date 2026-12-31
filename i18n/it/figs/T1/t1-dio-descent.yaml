@@ -1,0 +1,4 @@
+'no smaller': 'nessuno $z$ positivo'
+'positive z': 'più piccolo'
+alt:
+  t1-dio-descent: 'Una scala a gradini che scende da sinistra a destra. I gradini portano le scritte z_0, z_1, z_2 e così via, ognuno più basso del precedente. Un pavimento tratteggiato ad altezza 1 indica il più piccolo intero positivo; l''ultimo gradino poggia sul pavimento, e accanto è scritto che non c''è nessuno z positivo più piccolo.'

@@ -1,0 +1,2 @@
+alt:
+  t1-qres-euler: 'Grafico ad aste con l''asse orizzontale da 1 a 10. L''asta in corrispondenza di un valore sale fino a più 1 quando la quinta potenza di quel valore dà resto 1 modulo 11 e scende fino a meno 1 quando dà resto 10. Le aste in 1, 3, 4, 5 e 9 salgono: sono i quadrati modulo 11. Le aste in 2, 6, 7, 8 e 10 scendono.'

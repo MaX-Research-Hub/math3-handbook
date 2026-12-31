@@ -1,0 +1,2 @@
+alt:
+  g5-svk-cayley-tree: 'Un albero disegnato sul piano. Da un punto centrale con il numero 1 partono quattro lati verso destra, in alto, a sinistra e in basso. Da ogni estremo partono tre lati più corti nelle tre direzioni rimanenti, e così via per quattro passaggi, ogni volta lunghi la metà del precedente. I lati orizzontali portano il nome a e quelli verticali con b.'

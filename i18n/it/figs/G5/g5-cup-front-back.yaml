@@ -1,0 +1,4 @@
+'$\text{front } [v_0, v_1] \to \alpha$': '$\text{anteriore } [v_0, v_1] \to \alpha$'
+'$\text{back } [v_1, v_2] \to \beta$': '$\text{posteriore } [v_1, v_2] \to \beta$'
+alt:
+  g5-cup-front-back: 'Un triangolo con vertici v zero in basso a sinistra, v uno in alto e v due in basso a destra. Il lato sinistro da v zero a v uno è colorato e porta il nome alfa, il lato destro da v uno a v due ha un secondo colore e porta il nome beta, mentre il lato inferiore è grigio tratteggiato. Sotto, la formula: alfa cup beta di sigma è uguale ad alfa del lato anteriore per beta del lato posteriore.'

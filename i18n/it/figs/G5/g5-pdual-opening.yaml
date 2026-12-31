@@ -1,0 +1,2 @@
+alt:
+  g5-pdual-opening: 'Una parte di una griglia triangolare di quattro righe. Ogni punto della griglia porta un numero da 0 a 6, e i punti con lo stesso numero sono lo stesso punto del toro. Ogni vertice ha sei vicini con sei numeri diversi. Un secondo grafo, di un altro colore, ha un punto in ogni triangolo e unisce i punti di due triangoli con un lato in comune, e divide il piano in esagoni. L''esagono attorno a un vertice 0 è colorato.'

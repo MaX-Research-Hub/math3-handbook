@@ -75,7 +75,7 @@ Sia $h$ il gradino liscio dell'@eq:pou-step, con $h(t) = 0$ per $t \le 0$, $h(t)
 
 La dimostrazione fornisce una primitiva esplicita, $\omega = d(KH^*\omega)$. Per una $1$-forma chiusa $\omega = \sum_i a_i \, dx^i$ si ha $H^*\omega = \sum_i a_i(h(t)x) \big( h(t) \, dx^i + h'(t) \, x^i \, dt \big)$, e la sostituzione $s = h(t)$ dà
 $$ KH^*\omega = \int_0^1 \sum_{i=1}^n a_i(h(t) x) \, x^i \, h'(t) \, dt = \int_0^1 \sum_{i=1}^n a_i(s x) \, x^i \, ds . $$ {#eq:drc-ray-primitive}
-Questo è l'integrale di linea di $\omega$ lungo il segmento da $0$ a $x$. La stessa sostituzione in ogni grado $k$ trasforma $KH^*\omega$ nell'operatore cono di N2. Quindi il @thm:drc-poincare-lemma dimostra il @thm:poincare-lemma-forms di N2, che N2 enuncia senza dimostrazione. Ogni punto di una varietà ammette una carta su una palla, quindi ogni forma chiusa di grado positivo è esatta in un intorno di ogni punto. I gruppi di de Rham misurano l'ostacolo a incollare le primitive locali.
+Questo è l'integrale di linea di $\omega$ lungo il segmento da $0$ a $x$. La stessa sostituzione in ogni grado $k$ trasforma $KH^*\omega$ nell'operatore cono di N2. Quindi il @thm:drc-poincare-lemma dimostra il @thm:poincare-lemma-forms, che N2 enuncia senza dimostrazione. Ogni punto di una varietà ammette una carta su una palla, quindi ogni forma chiusa di grado positivo è esatta in un intorno di ogni punto. I gruppi di de Rham misurano l'ostacolo a incollare le primitive locali.
 
 ::: check chk:drc-homotopy
 1. Calcola $H^k(\mathbb{R}^n)$ per ogni $k$ e $H^k$ di una palla aperta.

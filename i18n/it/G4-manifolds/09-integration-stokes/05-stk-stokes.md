@@ -36,7 +36,7 @@ La dimostrazione richiede solo il teorema fondamentale del calcolo integrale e i
 
 ## Angoli
 
-Il cubo $[0, 1]^3$ e il cilindro pieno non sono sottovarietà lisce con bordo di $\mathbb{R}^3$: vicino a uno spigolo non sono l'immagine di un insieme aperto di $\mathbb{H}^3$ con un diffeomorfismo di $\mathbb{R}^3$. Sono varietà con angoli, con carte su insiemi aperti del quadrante $\{x^{n-1} \ge 0, \ x^n \ge 0\}$ o quadranti simili. Il teorema di Stokes vale per loro, con $\partial M$ l'unione delle facce lisce, ognuna con l'orientamento del bordo. Gli spigoli formano un insieme di misura nulla in $\partial M$ e non contano. Non diamo la dimostrazione, che è quella qui sopra con un quadrante nella parte 1 [@lee2013, Teorema 16.25]. L'@exr:stk-square-corners tratta il caso del quadrato. Il teorema per i cubi, il @thm:stokes-cube di N2, è un caso particolare.
+Il cubo $[0, 1]^3$ e il cilindro pieno non sono sottovarietà lisce con bordo di $\mathbb{R}^3$: vicino a uno spigolo non sono l'immagine di un insieme aperto di $\mathbb{H}^3$ con un diffeomorfismo di $\mathbb{R}^3$. Sono varietà con angoli, con carte su insiemi aperti del quadrante $\{x^{n-1} \ge 0, \ x^n \ge 0\}$ o quadranti simili. Il teorema di Stokes vale per loro, con $\partial M$ l'unione delle facce lisce, ognuna con l'orientamento del bordo. Gli spigoli formano un insieme di misura nulla in $\partial M$ e non contano. Non diamo la dimostrazione, che è quella qui sopra con un quadrante nella parte 1 [@lee2013, Teorema 16.25]. L'@exr:stk-square-corners tratta il caso del quadrato. Il teorema per i cubi, il @thm:stokes-cube, è un caso particolare.
 
 ## Prime conseguenze
 

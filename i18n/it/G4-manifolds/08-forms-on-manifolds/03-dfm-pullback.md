@@ -59,7 +59,7 @@ $$ F^*\big( g \, dy^1 \wedge \dots \wedge dy^n \big) = (g \circ F) \, \det\Big( 
 Per la regola 1 basta prendere $g = 1$. Per la @prop:dfm-wedge-basis la forma di grado massimo $F^*(dy^1 \wedge \dots \wedge dy^n)$ è $h \, dx^1 \wedge \dots \wedge dx^n$, dove $h$ è il suo valore su $(\partial_1, \dots, \partial_n)$. Per l'@eq:dfm-pullback e l'@eq:dfm-wedge-det questo valore è $\det\big( dy^i(dF(\partial_j)) \big) = \det\big( \partial F^i / \partial x^j \big)$.
 :::
 
-Questa è l'@eq:df-pullback-det di N2, ora tra carte di varietà. Con $F$ l'identità di $M$ e due carte, si ottiene la trasformazione della base delle forme di grado massimo,
+Questa è l'@eq:df-pullback-det, ora tra carte di varietà. Con $F$ l'identità di $M$ e due carte, si ottiene la trasformazione della base delle forme di grado massimo,
 $$ d\tilde{x}^1 \wedge \dots \wedge d\tilde{x}^n = \det\Big( \frac{\partial \tilde{x}^i}{\partial x^j} \Big) \, dx^1 \wedge \dots \wedge dx^n , $$ {#eq:dfm-top-change}
 il caso $k = n$ dell'@eq:dfm-basis-change. Un cambio di variabili in un integrale moltiplica la funzione integranda per il valore assoluto di questo determinante. Questo è il motivo per cui il Capitolo 9 ha bisogno degli orientamenti per integrare forme.
 

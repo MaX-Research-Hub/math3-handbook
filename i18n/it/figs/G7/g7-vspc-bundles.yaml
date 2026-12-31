@@ -1,0 +1,2 @@
+alt:
+  g7-vspc-bundles: 'Quattro grafici disposti su due righe. La colonna di sinistra è il piano con coordinata t, quella di destra è il piano con coordinata s. In alto, per O(1), le rette 1 - t e s - 1 hanno il loro zero in 1. In basso, per O(2), la parabola t - t^2 ha gli zeri 0 e 1, e la retta s - 1 ha zero 1.'

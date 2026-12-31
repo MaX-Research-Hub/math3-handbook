@@ -1,0 +1,3 @@
+'the point $(3, 6)$': 'il punto $(3, 6)$'
+alt:
+  g7-avar-dictionary: 'Tre righe, collegate da frecce a doppia punta. In alto: un rettangolo colorato, il piano, accanto all''ideale (0). Al centro: la curva y^2 = x^3 + x^2, con un laccio, accanto all''ideale generato da y^2 - x^3 - x^2. In basso: il punto (3, 6), accanto all''ideale (x - 3, y - 6). Tra le righe, simboli di inclusione ruotati: ogni insieme a sinistra contiene quello successivo, e ogni ideale a destra è contenuto in quello successivo.'

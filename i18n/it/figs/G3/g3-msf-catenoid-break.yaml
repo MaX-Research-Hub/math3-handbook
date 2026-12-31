@@ -1,0 +1,5 @@
+'$\text{wide}$': '$\text{largo}$'
+'$\text{narrow}$': '$\text{stretto}$'
+'$\text{two discs}$': '$\text{due dischi}$'
+alt:
+  g3-msf-catenoid-break: 'Grafico dell''area in funzione della semidistanza c da 0 a 0,7. L''area del catenoide largo cresce da 0 e attraversa la retta orizzontale dei due dischi, ad altezza 2 pi, vicino a c = 0,53. L''area del catenoide stretto parte da circa 2 pi e sale sopra la retta. Le due curve si incontrano in c* = 0,66, dove finiscono tutte e due.'

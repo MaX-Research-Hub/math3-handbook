@@ -1,0 +1,2 @@
+alt:
+  g3-ggb-seven-vertex: 'Una lunga striscia di 14 triangoli equilateri, uno con la punta in alto e uno con la punta in basso, tra due rette parallele. A ogni vertice c''è un numero da 0 a 6: in basso 0, 1, 2 e così via fino a 6, poi 0; in alto 3, 4, 5, 6, 0, 1, 2, 3. Sei triangoli sono colorati: quelli con un vertice 0, ai due estremi della striscia e in mezzo.'

@@ -1,0 +1,4 @@
+'$\text{sweeps}$': '$\text{passate}$'
+'$\text{error, change}$': '$\text{errore, variazione}$'
+alt:
+  g3-msf-relaxation: 'Grafico con scala verticale logaritmica da 1 a 10 alla -11, in funzione del numero di passate, fino a 2000, per tre griglie. Ogni curva dell''errore, continua, scende e poi resta piatta a un livello più basso quando la griglia è più fine: circa 4 per 10 alla -3, 10 alla -3 e 3 per 10 alla -4. Ogni curva della variazione, tratteggiata, continua a scendere lungo una retta, più lentamente per le griglie più fini.'

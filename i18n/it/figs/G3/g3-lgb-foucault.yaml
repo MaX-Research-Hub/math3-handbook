@@ -1,0 +1,5 @@
+'$\text{degrees a day}$': '$\text{gradi al giorno}$'
+'$\text{Paris}$': '$\text{Parigi}$'
+'$\text{hours}$': '$\text{ore}$'
+alt:
+  g3-lgb-foucault: 'Due grafici. A sinistra: la rotazione in un giorno in funzione della latitudine, una sinusoide da -360 gradi al polo sud, con 0 all''equatore, fino a 360 gradi al polo nord, e un punto per Parigi vicino a 271. A destra: le ore per un giro completo in funzione della latitudine nord, tantissime vicino all''equatore e circa 24 al polo, con un punto per Parigi vicino a 32.'

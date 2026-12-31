@@ -1,0 +1,2 @@
+alt:
+  g3-ggb-indices: 'Quattro quadrati di piccole frecce attorno a un punto centrale, ognuno con una circonferenza tratteggiata e otto frecce più scure sulla circonferenza. Primo: le frecce escono dal centro, indice 1. Secondo: girano attorno al centro in senso antiorario, indice 1. Terzo: una sella, le frecce entrano in verticale ed escono in orizzontale, indice -1. Quarto: le frecce girano due volte mentre il punto fa un giro, indice 2.'

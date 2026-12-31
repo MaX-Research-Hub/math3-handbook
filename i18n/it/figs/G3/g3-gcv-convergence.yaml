@@ -1,0 +1,3 @@
+'$\text{error}$': '$\text{errore}$'
+alt:
+  g3-gcv-convergence: 'Grafico con scale logaritmiche dell''errore in funzione del numero di passi della griglia, da 8 a 128. Due linee, una continua e una tratteggiata, scendono di circa un fattore 4 a ogni raddoppio, fino a circa un millesimo. Altre due linee, una continua e una tratteggiata, restano piatte vicino a un mezzo.'

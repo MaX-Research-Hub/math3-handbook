@@ -1,0 +1,3 @@
+'$\text{slope } -2$': '$\text{pendenza } -2$'
+alt:
+  g3-rsf-mesh: 'Due riquadri. A sinistra: una sfera coperta da una griglia di 16 per 8 celle in longitudine e latitudine, ogni cella divisa in due triangoli. A destra: quattro punti su assi logaritmici, l''errore dell''area della maglia, che scende da circa 4 per 10 alla -2 per n = 25 a circa 6 per 10 alla -4 per n = 200, lungo una retta tratteggiata di pendenza -2.'

@@ -1,0 +1,4 @@
+'$\text{net}$': '$\text{rete}$'
+'$\text{disc}$': '$\text{disco}$'
+alt:
+  g3-ccs-net-area: 'Grafico con due curve in funzione di una lunghezza da 0 a 4. L''area del quadrato della rete cresce da 0 e si appiattisce sotto la retta orizzontale di altezza pi. L''area del disco iperbolico cresce sempre più in fretta e attraversa la retta orizzontale di altezza 2 pi vicino alla lunghezza 1,32.'

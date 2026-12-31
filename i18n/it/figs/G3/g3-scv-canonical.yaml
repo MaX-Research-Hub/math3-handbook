@@ -1,0 +1,5 @@
+'(a)~osculating plane': '(a)~piano osculatore'
+'(b)~rectifying plane': '(b)~piano rettificatore'
+'(c)~normal plane': '(c)~piano normale'
+alt:
+  g3-scv-canonical: 'Tre piccoli grafici. A sinistra: una curva che si apre verso l''alto, vicina a una parabola tratteggiata. Al centro: una curva a S vicina a una cubica tratteggiata. A destra: una curva con una cuspide nell''origine, vicina a una cuspide tratteggiata. In ogni grafico la curva continua e quella tratteggiata coincidono vicino all''origine e si separano piano allontanandosi.'

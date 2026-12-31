@@ -1,0 +1,6 @@
+'$\text{index } {0}$': '$\text{indice } {0}$'
+'$\text{index } {1}$': '$\text{indice } {1}$'
+'$\text{index } {2}$': '$\text{indice } {2}$'
+'$\text{index } {-1}$': '$\text{indice } {-1}$'
+alt:
+  g3-gpc-rotation: 'Quattro curve chiuse in fila, ognuna con piccole frecce e il suo indice: una figura a otto con indice 0, un triangolo arrotondato con tre incavi con indice 1, una limaçon con un laccio interno con indice 2, e un triangolo con i lati curvi verso l''interno e i vertici arrotondati, percorso in senso orario, con indice -1.'

@@ -1,0 +1,7 @@
+'\textbf{intrinsic}': '\textbf{intrinseco}'
+'\textbf{extrinsic}': '\textbf{estrinseco}'
+'lengths, angles, areas': 'lunghezze, angoli, aree'
+'$\kappa_n$, special curves': '$\kappa_n$, curve speciali'
+'$\text{Gauss equation}$': '$\text{equazione di Gauss}$'
+alt:
+  g3-egr-intrinsic: 'Uno schema diviso da una linea verticale tratteggiata. A sinistra, sotto la parola intrinseco, un riquadro E, F, G ha frecce verso un riquadro con lunghezze, angoli e aree e verso il riquadro dei simboli di Christoffel, che ha una freccia verso K. A destra, sotto la parola estrinseco, un riquadro con la normale ed e, f, g ha una freccia verso l''operatore di forma, che ha frecce verso le curvature principali e media, verso la curvatura normale e le curve speciali e, attraverso la linea, verso K. Una freccia va anche da E, F, G all''operatore di forma.'

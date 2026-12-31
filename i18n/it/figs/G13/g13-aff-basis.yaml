@@ -1,0 +1,4 @@
+'sum': 'somma'
+'prime': 'primo'
+alt:
+  g13-aff-basis: 'Tre copie della retta Spec Z con i primi 2, 3, 5, 7, 11 e 13. Nella prima copia, D(6), i punti 2 e 3 mancano e sono disegnati vuoti. Nella seconda, D(10), mancano 2 e 5, e nella terza, D(15), mancano 3 e 5. Sopra ogni punto sta il valore lì del termine 6, 10 o -15: 0 nei punti mancanti, e diverso da 0 negli altri. Un''ultima riga dice che i tre valori in ogni primo hanno somma 1.'

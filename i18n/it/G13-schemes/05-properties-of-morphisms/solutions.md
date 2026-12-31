@@ -171,7 +171,6 @@ theorem isFinite_iff_isIntegralHom {X Y : Scheme} (f : X ⟶ Y) :
       ⟨f.isIntegral_app U hU, ?_⟩⟩
     simpa [Scheme.Hom.app_eq_appLE] using f.finiteType_appLE hU (hU.preimage f) le_rfl
 ```
-```
 :::
 
 ::: hint exr:mph-normal-not-geometric

@@ -204,5 +204,4 @@ example (X : Scheme) (U : X.Opens) (hU : IsAffineOpen U) (h : U = ⊤) :
   have : IsAffine (⊤ : X.Opens) := hU
   exact .of_isIso X.topIso.inv
 ```
-```
 :::

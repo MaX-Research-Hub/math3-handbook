@@ -91,5 +91,5 @@ Il supporto non è l'insieme dei punti dove una funzione prende valori non nulli
 ::: check chk:lrs-gluing
 1. Ricopri la circonferenza con tre archi in modo che due qualsiasi si intersechino in un arco e nessun punto appartenga a tutti e tre. Quante condizioni dà l'@eq:lrs-cocycle per tre indici distinti? Quando una scelta di tre segni dà un fascio isomorfo a $\underline{\mathbb{Z}}$?
 2. Nell'@ex:lrs-twisted sostituisci $\mathbb{Z}$ con un campo $k$ tale che $1 + 1 \ne 0$. Quali sono le sezioni globali del fascio attorto?
-3. Sia $\mathcal{F}$ il fascio a grattacielo nello punto $0$ di $\mathbb{R}$ con valore $\mathbb{Z}$, e sia $s \in \mathcal{F}(\mathbb{R})$ dato da $1$. Che cos'è $\operatorname{supp} s$?
+3. Sia $\mathcal{F}$ il fascio a grattacielo nel punto $0$ di $\mathbb{R}$ con valore $\mathbb{Z}$, e sia $s \in \mathcal{F}(\mathbb{R})$ dato da $1$. Che cos'è $\operatorname{supp} s$?
 :::

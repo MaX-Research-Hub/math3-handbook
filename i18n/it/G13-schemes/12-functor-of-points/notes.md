@@ -14,7 +14,7 @@ In una conferenza del 1962 Cartier definì un gruppo algebrico come un funtore r
 
 ## Dove porta
 
-Il lemma di Yoneda e gli elementi universali si trovano in F6, Capitolo 4. G7, Capitolo 10, tratta la grassmanniana su un campo con le sue equazioni. In questo volume la circonferenza è nata come insieme di soluzioni. Il capitolo ha usato i punti del Capitolo 3, i prodotti fibrati del Capitolo 4, il criterio valutativo del Capitolo 6 e la proprietà di sollevamento del Capitolo 10. Questa proprietà è un enunciato sui funtori: per uno schema liscio i punti si sollevano localmente lungo ispessimenti nilpotenti (@thm:smo-sollevamenti).
+Il lemma di Yoneda e gli elementi universali si trovano in F6, Capitolo 4. G7, Capitolo 10, tratta la grassmanniana su un campo con le sue equazioni. In questo volume la circonferenza è nata come insieme di soluzioni. Il capitolo ha usato i punti del Capitolo 3, i prodotti fibrati del Capitolo 4, il criterio valutativo del Capitolo 6 e la proprietà di sollevamento del Capitolo 10. Questa proprietà è un enunciato sui funtori: per uno schema liscio i punti si sollevano localmente lungo ispessimenti nilpotenti (@thm:smo-lifting).
 
 A10 contiene la coomologia dei fasci, e G14 la applica agli schemi. Con essa si può calcolare lo spazio tangente dello schema di Picard. A11 studia gli schemi in gruppi affini, G19 prende le applicazioni étale come ricoprimenti, G23 tratta gli stack e X6 tratta gli insiemi condensati.
 

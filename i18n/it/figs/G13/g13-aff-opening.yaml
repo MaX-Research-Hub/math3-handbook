@@ -1,0 +1,5 @@
+'prime': 'primo'
+'value': 'valore'
+'order': 'ordine'
+alt:
+  g13-aff-opening: 'Una retta orizzontale con sei punti segnati, i primi 2, 3, 5, 7, 11 e 13. Una curva, il grafico di 90, interseca la retta in 2 e in 5 e la tocca in 3, e resta al di sopra della retta in 7, 11 e 13. Sotto ogni primo è indicato il valore di 90 modulo quel primo, che è 0, 0, 0, 6, 2 e 12, e l''ordine dello zero, che è 1, 2, 1, 0, 0, 0.'

@@ -33,7 +33,7 @@ Sia $b/a \in K$ con $a, b \in A$ e $a \neq 0$, e supponi che $b/a \notin A$. All
 :::
 
 ::: example ex:lbd-not-normal (Senza normalità)
-Sia $A = k[x^2, x^3, y, xy]$, l'anello dei polinomi in cui il monomio $x$ ha coefficiente $0$. Non è integralmente chiuso, poiché $x = xy/y$ è radice di $T^2 - x^2$. Abbiamo $x = xy/y$ e $x = x^3/x^2$. Quindi $x \in A_{\mathfrak{p}}$ per ogni primo $\mathfrak{p}$ che non contiene insieme $y$ e $x^2$. Un primo che li contiene contiene anche $xy$ e $x^3$. Quindi è l'ideale massimale dell'origine, la cui altezza è $2$. Quindi $x$ sta nell'intersezione dell'@eq:lbd-intersection ma non in $A$.
+Sia $A = k[x^2, x^3, y, xy]$, l'anello dei polinomi in cui il monomio $x$ ha coefficiente $0$. Non è integralmente chiuso, poiché $x = xy/y$ è radice di $T^2 - x^2$. Abbiamo $x = xy/y$ e $x = x^3/x^2$. Quindi $x \in A_{\mathfrak{p}}$ per ogni primo $\mathfrak{p}$ che non contiene insieme $y$ e $x^2$. Un primo che li contiene anche $xy$ e $x^3$. Quindi è l'ideale massimale dell'origine, la cui altezza è $2$. Quindi $x$ sta nell'intersezione dell'@eq:lbd-intersection ma non in $A$.
 :::
 
 ## La stessa cosa per gli schemi

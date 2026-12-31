@@ -234,7 +234,6 @@ example (A B C M : Type*) [CommRing A] [CommRing B] [CommRing C] [Algebra A B] [
   have h : Module.Flat B (B ⊗[A] M) := Module.Flat.baseChange A B M
   exact Module.Flat.baseChange B C (B ⊗[A] M)
 ```
-```
 
 Su carta: per un $B$-modulo $N$ si ha $N \otimes_B (B \otimes_A M) = N \otimes_A M$. Un'applicazione iniettiva di $B$-moduli è un'applicazione iniettiva di $A$-moduli, quindi resta iniettiva. Questo è la @prop:flt-base-change.
 :::

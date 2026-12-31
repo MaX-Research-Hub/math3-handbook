@@ -30,4 +30,4 @@ Dopo questo capitolo potrai:
 
 ## Prerequisiti
 
-Ti servono i Capitoli 3 e 4 di questo libro: la comunicazione affine (@lem:schm-communication), il criterio per gli schemi affini (@thm:schm-affine-criterion), le fibre, il cambio di base e i sottoschemi chiusi. Da A7 ti servono le estensioni intere (Capitolo 5), la normalizzazione di Noether e la dimensione degli domini affini (Capitolo 6) e la formula di dimensione per le fibre (Capitolo 7). L'ultima sezione usa le basi di Gröbner del Capitolo 13. Da G7 il testo richiama gli [[constructible-set|insiemi costruibili]] del Capitolo 4.
+Ti servono i Capitoli 3 e 4 di questo libro: la comunicazione affine (@lem:schm-communication), il criterio per gli schemi affini (@thm:schm-affine-criterion), le fibre, il cambio di base e i sottoschemi chiusi. Da A7 ti servono le estensioni intere (Capitolo 5), la normalizzazione di Noether e la dimensione dei domini affini (Capitolo 6) e la formula di dimensione per le fibre (Capitolo 7). L'ultima sezione usa le basi di Gröbner del Capitolo 13. Da G7 il testo richiama gli [[constructible-set|insiemi costruibili]] del Capitolo 4.

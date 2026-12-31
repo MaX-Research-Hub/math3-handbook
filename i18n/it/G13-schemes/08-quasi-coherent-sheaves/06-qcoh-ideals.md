@@ -64,7 +64,7 @@ Sia $X$ uno schema e $\mathcal{A}$ una $\mathcal{O}_X$-algebra quasicoerente.
 3. Un morfismo affine è quasicompatto e quasiseparato, quindi $\mathcal{A} = f_\ast\mathcal{O}_Y$ è quasicoerente (@thm:qcoh-direct-image). Per la parte 2 l'identità di $\mathcal{A}$ fornisce un $X$-morfismo $Y \to \operatorname{Spec}_X\mathcal{A}$. Sopra un aperto affine $U$ è il morfismo canonico $f^{-1}(U) \to \operatorname{Spec}\Gamma(f^{-1}(U), \mathcal{O}_Y)$. Questo è un isomorfismo, perché $f^{-1}(U)$ è affine.
 :::
 
-Lo schema $\operatorname{Spec}_X \mathcal{A}$ è lo **spettro relativo** di $\mathcal{A}$. Per $X = \operatorname{Spec} A$ è $\operatorname{Spec}\Gamma(X, \mathcal{A})$.
+Lo schema $\operatorname{Spec}_X \mathcal{A}$ è lo *spettro relativo* di $\mathcal{A}$. Per $X = \operatorname{Spec} A$ è $\operatorname{Spec}\Gamma(X, \mathcal{A})$.
 
 ::: example ex:qcoh-relative-spec (Quattro fasci di algebre)
 - I polinomi $\mathcal{A} = \mathcal{O}_X[x_1, \dots, x_n]$ danno lo spazio affine $\mathbb{A}^n_X$. Per la parte 2 un morfismo $T \to \mathbb{A}^n_X$ su $X$ è una scelta di $n$ funzioni su $T$.

@@ -1,0 +1,2 @@
+alt:
+  g13-lbd-ample: 'Una griglia quadrata di punti (a, b) con a e b compresi tra -2 e 3. I punti con a e b positivi sono pieni e stanno in un quadrante colorato. I punti sui suoi due lati e all''angolo sono anelli. Gli altri sono puntini piccoli. I punti (1, 1), (1, 0) e (0, 1) hanno i nomi O(1, 1), O(1, 0) e O(0, 1).'

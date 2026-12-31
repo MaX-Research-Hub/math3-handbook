@@ -202,5 +202,4 @@ example (R : Type*) [CommRing R] (f g : R) :
   · rintro ⟨hf, hg⟩ h
     exact (x.isPrime.mem_or_mem h).elim hf hg
 ```
-```
 :::

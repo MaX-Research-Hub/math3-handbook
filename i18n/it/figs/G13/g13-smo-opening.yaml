@@ -1,0 +1,2 @@
+alt:
+  g13-smo-opening: 'Una griglia quadrata di 25 punti con coordinate da 0 a 4. I punti pieni mostrano il grafico di x al cubo più 2x più 1 sul campo con 5 elementi: (0,1), (1,4), (2,3), (3,4), (4,3). Le circonferenze mostrano i punti della retta tangente y = 4x: (0,0), (1,4), (2,3), (3,2), (4,1). Il punto (2,3) ha entrambi i segni, così come (1,4).'

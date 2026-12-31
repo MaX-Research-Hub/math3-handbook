@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## I valori richiedono un ideale massimale
 
-La spiga di un spazio anellato generale può avere diversi ideali massimali o nessuno. Chiediamo che ce ne sia esattamente uno, come in uno spazio con funzioni.
+La spiga di uno spazio anellato generale può avere diversi ideali massimali o nessuno. Chiediamo che ce ne sia esattamente uno, come in uno spazio con funzioni.
 
 Ricorda da A6 che un anello commutativo $A$ è un [[local-ring|anello locale]] quando $A \ne 0$ e la somma di due non unità è una non unità (@def:flen-local-ring). Allora le non unità formano un ideale $\mathfrak{m}_A$, ed è l'unico ideale massimale (@prop:flen-local-ideal). Viceversa, un anello con esattamente un ideale massimale $\mathfrak{m}$ è locale, poiché ogni non unità sta in un ideale massimale (@cor:rquo-nonunit-maximal) e quindi in $\mathfrak{m}$.
 

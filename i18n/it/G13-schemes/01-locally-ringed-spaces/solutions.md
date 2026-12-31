@@ -231,5 +231,4 @@ theorem field_to_local {K R : Type*} [Field K] [CommRing R] [IsLocalRing R] (f :
       exact absurd ha not_isUnit_zero
     · exact h.isUnit
 ```
-```
 :::

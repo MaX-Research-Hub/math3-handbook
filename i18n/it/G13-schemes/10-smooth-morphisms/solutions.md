@@ -168,7 +168,6 @@ example (R I : Type*) [CommRing R] :
     Module.Free (MvPolynomial I R) (Ω[MvPolynomial I R⁄R]) :=
   Module.Free.of_basis (KaehlerDifferential.mvPolynomialBasis R I)
 ```
-```
 
 Su carta: una derivazione $D$ di $B = R[x_i : i \in I]$ su $R$ a valori in un modulo $M$ è determinata dagli elementi $D(x_i)$, e ogni scelta di elementi $m_i \in M$ si realizza, con $D(f) = \sum_i (\partial f/\partial x_i)\,m_i$. Così il modulo libero con base $dx_i$ ha la proprietà universale di $\Omega_{B/R}$. Questa è la @prop:smo-jacobian senza equazioni, e $I$ può essere infinito.
 :::

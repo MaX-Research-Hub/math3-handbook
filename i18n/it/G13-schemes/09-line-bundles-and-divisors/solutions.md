@@ -153,7 +153,6 @@ example {R : Type*} [CommRing R] [IsDomain R] [IsDiscreteValuationRing R]
   rw [h, addVal_def' (u * v) hϖ, addVal_def' u hϖ, addVal_def' v hϖ]
   push_cast; rfl
 ```
-```
 
 La seconda dimostrazione è quella su carta: $a = u\varpi^m$ e $b = v\varpi^n$ danno $ab = uv\varpi^{m + n}$. Se $a$ o $b$ è $0$, entrambi i membri sono $\infty$.
 :::
@@ -192,7 +191,7 @@ I fasci $\mathcal{O}_C(P_a)$ hanno grado $1$. Quindi il grado è un omomorfismo 
 3. Sia $C$ dato da $f = f_m + f_{m + 1} + \cdots$ con forme $f_i$ di grado $i$ e $f_m \neq 0$, $m \geq 1$. Sul pezzo con $y = sx$ il pullback è $x^m(f_m(1, s) + xf_{m + 1}(1, s) + \cdots)$, e $f_m(1, s) \neq 0$. Quindi $b^{-1}(C) = mE + C'$, e $C'$ non contiene $E$. La condizione è $m = 1$: la parte lineare di $f$ non è $0$. Queste sono le curve che sono regolari nell'origine.
 :::
 
-::: hint exr:lbd-constant-maps (Suggerimento)
+::: hint exr:lbd-constant-maps
 Quali fasci $\mathcal{O}(d)$ sono possibili per $\varphi^\ast\mathcal{O}(1)$? Quante equazioni servono per descrivere l'insieme vuoto in $\mathbb{P}^n_k$?
 :::
 

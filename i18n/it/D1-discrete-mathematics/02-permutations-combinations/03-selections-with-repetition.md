@@ -25,10 +25,10 @@ in interi $x_i \ge 0$, con $x_i = m(i)$. Quindi un unico conteggio risponde a en
 
 Disegna la scatola $\{1, 1, 3, 4, 4, 4\}$ come una fila di 6 stelle, una per ogni ciambella, con 3 barre che separano i tipi:
 $$ \star \star \mid \; \mid \star \mid \star \star \star $$
-Le stelle prima della prima barra sono di tipo 1, quelle tra la prima e la seconda barra sono di tipo 2, e così via. Il tipo 2 non ha cioline, quindi due barre stanno una accanto all'altra. La @fig:stars-bars mostra altre scatole.
+Le stelle prima della prima barra sono di tipo 1, quelle tra la prima e la seconda barra sono di tipo 2, e così via. Il tipo 2 non ha ciambelle, quindi due barre stanno una accanto all'altra. La @fig:stars-bars mostra altre scatole.
 
 ::: figure fig:stars-bars {fig=d1-stars-bars width=0.9}
-Tre scatole di 6 cioline di 4 tipi, come file di 6 stelle e 3 barre. Le posizioni delle 3 barre tra le 9 posizioni determinano la scatola, quindi ci sono $\binom{9}{3} = 84$ scatole.
+Tre scatole di 6 ciambelle di 4 tipi, come file di 6 stelle e 3 barre. Le posizioni delle 3 barre tra le 9 posizioni determinano la scatola, quindi ci sono $\binom{9}{3} = 84$ scatole.
 :::
 
 ::: theorem thm:stars-and-bars (Stelle e barre)
@@ -43,7 +43,7 @@ Sia $(x_1, \dots, x_n)$ una soluzione dell'@eq:sel-solutions. Associamole la par
 ::: lean thm:stars-and-bars
 :::
 
-Per le cioline, $n = 4$ e $k = 6$, quindi ci sono $\binom{9}{3} = 84$ scatole. La dimostrazione è una dimostrazione biiettiva nel senso del Capitolo 1: l'insieme difficile (le scatole) e l'insieme facile (le parole con 3 barre) sono in biiezione.
+Per le ciambelle, $n = 4$ e $k = 6$, quindi ci sono $\binom{9}{3} = 84$ scatole. La dimostrazione è una dimostrazione biiettiva nel senso del Capitolo 1: l'insieme difficile (le scatole) e l'insieme facile (le parole con 3 barre) sono in biiezione.
 
 ::: example ex:sel-dice (Tre dadi)
 Lancia tre dadi dello stesso colore e registra il risultato come un multinsieme di facce, in modo che 1, 3, 3 e 3, 1, 3 siano lo stesso risultato. Allora ci sono $\binom{6 + 3 - 1}{3} = \binom{8}{3} = 56$ risultati. Con tre dadi di colori diversi ci sono $6^3 = 216$ risultati, poiché allora l'ordine conta.
@@ -77,5 +77,5 @@ Prima di contare, stabilisci quali oggetti sono identici e quali sono diversi. D
 ::: check chk:sel-repetition
 1. In quanti modi puoi scegliere 5 monete da un gran mucchio di monete da 1, 2, 5 e 10 centesimi?
 2. Quante soluzioni ha $x_1 + x_2 + x_3 = 7$ in interi positivi?
-3. Scrivi la scatola con 2 cioline di tipo 2 e 4 di tipo 3 (tra i tipi da 1 a 4) come stelle e barre.
+3. Scrivi la scatola con 2 ciambelle di tipo 2 e 4 di tipo 3 (tra i tipi da 1 a 4) come stelle e barre.
 :::

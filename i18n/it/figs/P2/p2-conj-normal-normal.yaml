@@ -1,0 +1,5 @@
+'prior': 'a priori'
+'likelihood': 'verosimiglianza'
+'posterior': 'a posteriori'
+alt:
+  p2-conj-normal-normal: 'Grammi da 990 a 1010 sull''asse orizzontale. Una campana tratteggiata bassa e larga con il centro in 1000, una campana punteggiata con il centro in 1004,2 e una campana continua più alta con il centro in 1003,5, la più stretta delle tre.'

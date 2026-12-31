@@ -1,0 +1,5 @@
+'Clopper-Pearson': 'Clopper-Pearson'
+'Wilson': 'Wilson'
+'Wald': 'Wald'
+alt:
+  p2-cint-coverage: 'Tre curve frastagliate della copertura in funzione di p da 0 a 1, con una linea tratteggiata a 0,95. La curva di Wald scende molto sotto 0,95 vicino ai due estremi, fino a circa 0,26. La curva di Wilson resta vicina a 0,95. La curva di Clopper-Pearson resta sempre sopra 0,95.'

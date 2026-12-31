@@ -1,0 +1,5 @@
+'$\text{fitted}$': '$\text{previsti}$'
+'(a)~equal variances': '(a)~varianze uguali'
+'(b)~variance grows with the mean': '(b)~varianza che cresce con la media'
+alt:
+  p2-anova-residuals: 'Due riquadri con i residui rispetto ai valori previsti, vicini a 2, 4, 6 e 8, con una linea a 0. A sinistra: quattro fasce verticali della stessa altezza, circa 4. A destra: le fasce si allargano da circa 2 a circa 8, come un imbuto.'

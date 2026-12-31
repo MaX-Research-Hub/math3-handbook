@@ -1,0 +1,4 @@
+'$\text{estimate}$': '$\text{stima}$'
+'$\text{probability}$': '$\text{probabilità}$'
+alt:
+  p2-pest-rao-blackwell: 'Grafico a bastoncini su un asse da 0 a 1. Due bastoncini grigi stanno in 0 e 1, con altezze 0,63 e 0,37: è la legge dello stimatore grezzo. Molti bastoncini colorati sottili stanno tra 0,1 e 0,8, con i più alti tra 0,35 e 0,4: è la legge dello stimatore migliorato. Una linea tratteggiata segna il valore da stimare, e alla meno 1, circa 0,37.'

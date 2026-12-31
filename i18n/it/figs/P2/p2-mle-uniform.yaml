@@ -1,0 +1,3 @@
+'$\text{data}$': '$\text{dati}$'
+alt:
+  p2-mle-uniform: 'La verosimiglianza di theta per cinque valori con massimo 4,7. La curva è 0 da theta 3 fino a 4,7, salta al suo valore massimo in 4,7, indicato da un punto, e poi decresce come theta elevato alla potenza meno 5. I cinque valori dei dati sono rappresentati come tacche sull''asse.'

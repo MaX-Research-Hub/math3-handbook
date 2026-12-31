@@ -1,0 +1,5 @@
+'(a)~normal': '(a)~normale'
+'(b)~waiting times': '(b)~tempi di attesa'
+'(c)~sleep': '(c)~sonno'
+alt:
+  p2-desc-qq: 'Tre diagrammi di dispersione con il quantile normale sull''asse orizzontale e i dati ordinati sull''asse verticale, ognuno con una retta. (a) 50 punti vicini alla retta. (b) 50 punti su una curva che si piega verso l''alto, sopra la retta ai due estremi. (c) Dieci punti, nove vicino alla retta e il più alto, 4,6, molto sopra.'

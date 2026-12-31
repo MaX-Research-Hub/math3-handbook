@@ -1,0 +1,5 @@
+'$\text{eighths of an inch}$': '$\text{ottavi di pollice}$'
+'$\text{differences}$': '$\text{differenze}$'
+'$\text{Walsh averages}$': '$\text{medie di Walsh}$'
+alt:
+  p2-perm-walsh: 'In alto: una fila di 15 punti su una scala da -70 a 80, due negativi in -67 e -48, gli altri tra 6 e 75. In basso: circa 30 pile di punti, le 120 medie di Walsh, fitte tra 0 e 50 e rade ai due estremi. Una linea verticale tratteggiata in 25 segna la loro mediana.'

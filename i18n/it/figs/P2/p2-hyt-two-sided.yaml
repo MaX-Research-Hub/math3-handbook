@@ -1,0 +1,5 @@
+'upper': 'superiore'
+'lower': 'inferiore'
+'two-sided': 'bilaterale'
+alt:
+  p2-hyt-two-sided: 'Tre curve di potenza in funzione di delta da -4 a 4. Quella del test superiore cresce da 0 a sinistra fino a 1 a destra; quella del test inferiore fa il contrario; quella del test bilaterale ha la forma di una U con minimo 0,05 in delta = 0. Tutte e tre passano per 0,05 in 0. Da ogni lato un test unilaterale sta sopra il test bilaterale.'

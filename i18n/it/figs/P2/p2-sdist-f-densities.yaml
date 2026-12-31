@@ -1,0 +1,2 @@
+alt:
+  p2-sdist-f-densities: 'Quattro curve di densità per x da 0 a 5. F(1, 10) sale ripida verso l''asse verticale. F(3, 20) e F(10, 10) sono gobbe con il massimo prima di 1 e lunghe code a destra. F(30, 60) è una gobba alta e stretta vicino a 1. I punti sull''asse orizzontale segnano i quantili superiori al 5 per cento: 4,965, 3,098, 2,978 e 1,649.'

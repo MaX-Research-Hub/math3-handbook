@@ -1,0 +1,2 @@
+alt:
+  p2-perm-mc-pvalue: 'Una curva irregolare del valore p Monte Carlo in funzione del numero B di suddivisioni aleatorie, su scala logaritmica da 10 a 20000. Parte con ampie oscillazioni, si stabilizza dopo qualche centinaio di suddivisioni e finisce vicino a 0,075. Una linea tratteggiata a 0,0746 segna il valore p esatto, e due curve grigie formano attorno un imbuto che si restringe come l''inverso della radice quadrata di B.'

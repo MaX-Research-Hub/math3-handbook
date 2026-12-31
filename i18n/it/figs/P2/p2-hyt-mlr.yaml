@@ -1,0 +1,2 @@
+alt:
+  p2-hyt-mlr: 'Il logaritmo in base 10 del rapporto di verosimiglianza in funzione del numero di successi x da 0 a 10, per theta = 0,6, 0,7 e 0,8. I punti di ogni gruppo stanno su una retta crescente che passa per l''altezza 0 vicino al centro. La retta per 0,8 è la più ripida, da circa -4 per x = 0 a circa 2 per x = 10.'

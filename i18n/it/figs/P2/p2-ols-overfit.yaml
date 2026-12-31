@@ -1,0 +1,9 @@
+'$\text{degree 9}$': '$\text{grado 9}$'
+'(a)~degrees 1, 3 and 9': '(a)~gradi 1, 3 e 9'
+'$\text{degree}$': '$\text{grado}$'
+'$\text{error}$': '$\text{errore}$'
+'$\text{CV}$': '$\text{CV}$'
+'$\text{RSS}/n$': '$\text{RSS}/n$'
+'(b)~training error and CV': '(b)~errore di addestramento e CV'
+alt:
+  p2-ols-overfit: 'Due riquadri. (a) Quindici punti che seguono un''onda per x da -0,7 a 0,9, con una retta che non segue le curve dell''onda, una cubica che le segue e una curva di grado 9 che si piega per passare vicino a ogni punto. (b) In funzione del grado da 0 a 9, l''errore di addestramento cala sempre, mentre l''errore di validazione incrociata scende al minimo 0,045 per il grado 3 e poi sale a 0,87 per il grado 9.'

@@ -1,0 +1,4 @@
+'$y_{(1)}, \dots, y_{(15)} \text{ (Minh)}$': '$y_{(1)}, \dots, y_{(15)} \text{ (Minh)}$'
+'$x_{(1)}, \dots, x_{(12)} \text{ (Lan)}$': '$x_{(1)}, \dots, x_{(12)} \text{ (Lan)}$'
+alt:
+  p2-perm-u-grid: 'Una griglia di 12 righe e 15 colonne. Le righe sono i tempi di attesa ordinati di Lan, dal più breve in basso; le colonne sono i tempi di attesa ordinati di Minh, dal più breve a sinistra. Le celle ombreggiate, dove l''attesa di Lan è più breve, riempiono la parte in basso a destra sotto una scala, 132 celle su 180. La parte in alto a sinistra resta bianca.'

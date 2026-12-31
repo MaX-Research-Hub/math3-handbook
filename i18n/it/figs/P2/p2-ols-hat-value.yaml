@@ -1,0 +1,4 @@
+'(a)~on the line: $D = 0$': '(a)~sulla retta: $D = 0$'
+'(b)~off the line: $D = 6.97$': '(b)~fuori dalla retta: $D = 6{,}97$'
+alt:
+  p2-ols-hat-value: 'Due diagrammi di dispersione degli stessi undici punti con una linea tratteggiata, più un dodicesimo punto molto a destra, in x = 24. (a) Il nuovo punto sta sulla linea tratteggiata e la retta adattata, continua, è la stessa. (b) Il nuovo punto sta molto sotto la linea tratteggiata e trascina verso il basso la retta adattata, che diventa quasi orizzontale e gli passa vicino.'

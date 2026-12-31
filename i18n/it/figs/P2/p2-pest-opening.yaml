@@ -1,0 +1,2 @@
+alt:
+  p2-pest-opening: 'Tre curve dell''errore quadratico medio in funzione di p da 0 a 1; l''asse verticale mostra 100 volte l''errore. La curva di X su n è un arco che sale da 0 fino a 0,025 per p = un mezzo. La curva dello stimatore di Laplace è un arco più piatto, più alto vicino agli estremi e più basso al centro. Una linea orizzontale a circa 0,0144 appartiene al terzo stimatore. Ogni coppia di curve si interseca.'

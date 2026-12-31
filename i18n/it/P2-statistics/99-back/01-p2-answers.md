@@ -1,0 +1,27 @@
+---
+title: Risposte al test
+source: content/P2-statistics/99-back/01-p2-answers.md
+source_hash: "b745f027"
+translator: agent
+reviewed_by: ""
+---
+
+## Sei pronto?
+
+Queste sono le risposte alla @sec:p2-are-you-ready all'inizio del libro. Dopo ogni risposta, le parentesi indicano la sezione di P1, A1, A2, N1 o N2 che insegna la competenza. Se hai sbagliato una domanda, leggi quella sezione e poi rifai la domanda.
+
+1. Il numero di teste ha legge binomiale con $n = 10$ e $p = \frac12$. Quindi $P(7 \text{ teste}) = \binom{10}{7} 2^{-10} = \frac{120}{1024} \approx 0.117$. Almeno 9 teste significa 9 o 10 teste, quindi la probabilità è $(10 + 1)/1024 = \frac{11}{1024} \approx 0.0107$. (P1, Sezione 5.1.)
+2. $\operatorname{Var}(X + Y) = 4 + 9 + 2(-1) = 11$. $\operatorname{Var}(2X - Y) = 4 \cdot 4 + 9 - 2 \cdot 2 \cdot (-1) = 29$. (P1, Sezione 7.5.)
+3. Dato $N$, $H$ ha legge binomiale con $N$ prove e $p = \frac12$, quindi $E(H \mid N) = N/2$ e $\operatorname{Var}(H \mid N) = N/4$. La regola della torre dà $E H = E N / 2 = 3.5/2 = 1.75$. La formula della varianza condizionata dà $\operatorname{Var} H = E(N/4) + \operatorname{Var}(N/2) = \frac{3.5}{4} + \frac14 \cdot \frac{35}{12} = \frac{77}{48} \approx 1.60$. (P1, Sezioni 8.3 e 8.4.)
+4. $Z = (X - 10)/2$ è normale standard. Quindi $P(X > 13) = P(Z > 1.5) = 1 - 0.9332 = 0.0668$. $P(X \le c) = \Phi((c - 10)/2) = 0.975$ dà $(c - 10)/2 = 1.96$, quindi $c = 13.92$. (P1, Sezione 6.3.)
+5. La densità ha la forma $\frac{\lambda^\alpha}{\Gamma(\alpha)} x^{\alpha - 1} e^{-\lambda x}$ con $\alpha = 3$ e $\lambda = 2$, poiché $2^3/\Gamma(3) = 8/2 = 4$. Quindi $X$ ha legge gamma con forma 3 e tasso 2. Allora $E X = \alpha/\lambda = \frac32$ e $\operatorname{Var} X = \alpha/\lambda^2 = \frac34$. (P1, Sezione 6.4.)
+6. Per $X$ e $Y$ indipendenti, la funzione generatrice dei momenti di $X + Y$ è il prodotto $\exp(\lambda(e^t - 1)) \exp(\mu(e^t - 1)) = \exp((\lambda + \mu)(e^t - 1))$. Questa è la funzione generatrice dei momenti della legge di Poisson con media $\lambda + \mu$. Una funzione generatrice dei momenti finita in un intorno di 0 determina la legge, quindi $X + Y$ ha questa legge. (P1, Sezioni 9.4 e 9.5.)
+7. Il numero di sei $S$ ha media $600 \cdot \frac16 = 100$ e varianza $600 \cdot \frac16 \cdot \frac56 = \frac{250}{3}$, quindi la sua deviazione standard è circa 9.13. Con la correzione di continuità, $P(S \ge 115) \approx P(Z \ge (114.5 - 100)/9.13) = P(Z \ge 1.59) = 1 - 0.9441 \approx 0.056$. (P1, Sezioni 11.3 e 11.7.)
+8. $P(X > x) = P(-2 \ln U > x) = P(U < e^{-x/2}) = e^{-x/2}$. Quindi $X$ ha legge esponenziale con media 2. Questa è anche la legge gamma con forma 1 e tasso $\frac12$, che il Capitolo 2 chiama legge chi-quadrato con 2 gradi di libertà. (P1, Sezioni 3.6 e 6.2.)
+9. Il polinomio caratteristico è $(2 - x)^2 - 1 = (x - 1)(x - 3)$, quindi gli autovalori sono 3 e 1. Gli autovettori di lunghezza 1 sono $\frac{1}{\sqrt 2}(1, 1)$ per 3 e $\frac{1}{\sqrt 2}(1, -1)$ per 1, e sono ortogonali. Tutti e due gli autovalori sono positivi, quindi $A$ è definita positiva. (A1, Sezioni 12.2 e 12.4.)
+10. $P^\top = (u u^\top)^\top = u u^\top = P$, e $P^2 = u (u^\top u) u^\top = P$ perché $u^\top u = 1$. $P$ è la matrice con ogni elemento $\frac13$. La sua traccia è 1 e il suo rango è 1, poiché le sue colonne sono uguali. $I - P$ ha traccia $3 - 1 = 2$ e rango 2. $Px$ sostituisce ogni elemento con la media 3, quindi $Px = (3, 3, 3)$ e $(I - P)x = (-2, -1, 3)$. (A1, Sezione 10.4.)
+11. Qui $n = 4$, $\sum x_i = 6$, $\sum x_i^2 = 14$, $\sum y_i = 12$ e $\sum x_i y_i = 23$. Le equazioni normali sono $4a + 6b = 12$ e $6a + 14b = 23$. La prima dà $a = 3 - 1.5b$, e poi la seconda dà $5b = 5$. Quindi $b = 1$, $a = 1.5$, e la retta è $y = 1.5 + x$. I residui sono $-0.5$, $0.5$, $0.5$ e $-0.5$, e la loro somma è 0. (A1, Sezioni 11.2 e 11.3.)
+12. $S$ ha autovalori 9 e 1, con autovettori di lunghezza 1 $\frac{1}{\sqrt 2}(1, 1)$ e $\frac{1}{\sqrt 2}(1, -1)$. La radice quadrata positiva mantiene gli autovettori e prende le radici quadrate positive 3 e 1 degli autovalori. Quindi $R = 3 \cdot \frac12 \begin{bmatrix} 1 & 1 \\ 1 & 1 \end{bmatrix} + 1 \cdot \frac12 \begin{bmatrix} 1 & -1 \\ -1 & 1 \end{bmatrix} = \begin{bmatrix} 2 & 1 \\ 1 & 2 \end{bmatrix}$. Verifica: $R^2 = \begin{bmatrix} 5 & 4 \\ 4 & 5 \end{bmatrix}$. (A2, Sezione 9.6.)
+13. Il gradiente è $(2x + y - 3, x + 2y)$. È nullo quando $x = -2y$ e $-4y + y = 3$, quindi l'unico punto critico è $(2, -1)$. L'hessiana è $\begin{bmatrix} 2 & 1 \\ 1 & 2 \end{bmatrix}$, che è definita positiva per la domanda 9. Quindi $(2, -1)$ è un punto di minimo, con $f(2, -1) = -3$. (N2, Sezioni 7.1 e 7.3.)
+14. In coordinate polari $dx \, dy = r \, dr \, d\theta$, quindi l'integrale è $\int_0^{2\pi} \int_0^\infty e^{-r^2/2} r \, dr \, d\theta = 2\pi \left[ -e^{-r^2/2} \right]_0^\infty = 2\pi$. Per il teorema di Fubini l'integrale sul piano è $\left( \int_{-\infty}^{\infty} e^{-x^2/2} \, dx \right)^2$. Quindi $\int_{-\infty}^{\infty} e^{-x^2/2} \, dx = \sqrt{2\pi}$. (N2, Sezioni 11.3 e 11.6.)
+15. $\ell'(p) = \frac{7}{p} - \frac{13}{1 - p}$, che è nullo quando $7(1 - p) = 13p$, cioè in $p = \frac{7}{20} = 0.35$. $\ell''(p) = -\frac{7}{p^2} - \frac{13}{(1 - p)^2} < 0$ per ogni $p$, quindi questo è il punto di massimo. Per $p = 0.35$, $\ell''(p) = -\frac{20}{0.35 \cdot 0.65} \approx -87.9$. Il Capitolo 4 chiama questa funzione log-verosimiglianza. (N1, Sezioni 8.4 e 9.4.)

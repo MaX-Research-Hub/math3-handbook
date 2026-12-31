@@ -1,0 +1,2 @@
+alt:
+  p2-pest-consistency: 'Tre curve frastagliate in funzione di n da 0 a 1000, le stime della varianza in tre simulazioni. Partono molto lontane, tra 0,1 e 1, e si stabilizzano verso la linea orizzontale a 1, la varianza vera. Due curve grigie, una sopra e una sotto 1, formano un imbuto che si stringe come 1 su radice di n.'

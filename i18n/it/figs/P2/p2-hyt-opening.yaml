@@ -1,0 +1,4 @@
+'$\text{alternative}$': '$\text{alternativa}$'
+'$\text{reject} \to$': '$\text{si rifiuta} \to$'
+alt:
+  p2-hyt-opening: 'Due curve a campana su un unico asse: quella di sinistra è centrata in 0 e corrisponde all''ipotesi nulla, quella di destra è centrata in 2,5 e corrisponde all''ipotesi alternativa. Una linea verticale in 1,645 divide l''asse. La coda destra della curva di sinistra è ombreggiata ed etichettata 0,05; la coda sinistra della curva di destra è ombreggiata più leggermente ed etichettata 0,196.'

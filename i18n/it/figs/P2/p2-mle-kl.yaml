@@ -1,0 +1,2 @@
+alt:
+  p2-mle-kl: 'Tre curve in funzione di lambda da 0,2 a 3. La curva spessa è la log-verosimiglianza attesa, con il massimo nel valore vero del parametro, 1. Una curva tratteggiata per un campione di dimensione 10 ha il massimo in 1,20, e una a tratti più corti per la dimensione 100 ha il massimo in 0,96, vicino a 1 e alla curva spessa.'

@@ -1,0 +1,3 @@
+'$\text{slope } A''(\ln 2) = 2 = E\,X$': '$\text{pendenza } A''(\ln 2) = 2 = E\,X$'
+alt:
+  p2-pest-expfam: 'Una curva convessa crescente, la funzione esponenziale A di eta, per eta da meno 2 a 1,6. In eta = log 2 la curva ha altezza 2 e una retta tangente in quel punto ha pendenza 2. Un''etichetta dice che la pendenza è la media della legge di Poisson con lambda = 2.'

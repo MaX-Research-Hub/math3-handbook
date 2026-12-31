@@ -1,0 +1,4 @@
+'$\text{accept}$': '$\text{si accetta}$'
+'$\text{reject}$': '$\text{si rifiuta}$'
+alt:
+  p2-hyt-np-region: 'Il piano delle due osservazioni x1 e x2 da -4 a 4. Le circonferenze con il centro nell''origine sono i livelli del rapporto di verosimiglianza. Il disco di raggio 2,45 è ombreggiato con la scritta si accetta; fuori c''è la scritta si rifiuta.'

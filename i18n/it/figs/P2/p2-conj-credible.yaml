@@ -1,0 +1,4 @@
+'(a)~equal-tailed, length 0.404': '(a)~code uguali, lunghezza 0,404'
+'(b)~HPD, length 0.389': '(b)~HPD, lunghezza 0,389'
+alt:
+  p2-conj-credible: 'Due copie di una densità asimmetrica in p da 0 a 0,7, con il massimo vicino a 0,17. A sinistra è ombreggiata la regione da 0,050 a 0,454. A destra è ombreggiata la regione da 0,032 a 0,421, e una linea orizzontale taglia la curva nei due estremi della regione.'

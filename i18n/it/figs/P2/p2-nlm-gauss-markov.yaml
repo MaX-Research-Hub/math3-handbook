@@ -1,0 +1,4 @@
+'$\text{end points}$': '$\text{estremi}$'
+'$\text{least squares}$': '$\text{minimi quadrati}$'
+alt:
+  p2-nlm-gauss-markov: 'Due nubi di 300 punti ognuna nel piano dell''intercetta e della pendenza, tutte e due con il centro in (1,3; 0,9) e inclinate verso il basso a destra. La nube della retta per gli estremi è più larga. La sua ellisse contiene l''ellisse dei minimi quadrati, e le due ellissi si toccano in due punti segnati.'

@@ -43,7 +43,7 @@ Sia $q$ il numero di elementi di un campo finito. Dimostra che $\mathbb{F}_q^n$ 
 :::
 
 ::: exercise exr:fop-sequences {level=3}
-Sia $k = \mathbb{F}_2$ e sia $F(A)$ l'insieme di tutte le successioni $(a_1, a_2, \dots)$ in un $k$-algebra $A$ con un numero finito di termini non nulli.
+Sia $k = \mathbb{F}_2$ e sia $F(A)$ l'insieme di tutte le successioni $(a_1, a_2, \dots)$ in una $k$-algebra $A$ con un numero finito di termini non nulli.
 
 1. Dimostra che $F$ è un fascio di Zariski sulle $k$-algebre e trova $T_0F$.
 2. Dimostra che nessuno schema su $k$ rappresenta $F$. Confronta la dimensione di $T_0F$ con la dimensione del duale di $\mathfrak{m}/\mathfrak{m}^2$.
@@ -57,7 +57,7 @@ Sia $G$ uno schema in gruppi su un campo $k$.
 :::
 
 ::: exercise exr:fop-orthogonal {level=3}
-Sia $k$ un campo e $\operatorname{O}_n$ lo schema in gruppi con $\operatorname{O}_n(A) = \{ M : M^{\mathsf{T}}M = 1 \}$. Trova il suo spazio tangente in $1$ e la dimensione di questo spazio. Tratta anche il caso $\operatorname{char} k = 2$. $\operatorname{O}_1$ è liscio?
+Sia $k$ un campo e $\operatorname{O}_n$ lo schema in gruppi con $\operatorname{O}_n(A) = \{ M : M^{\mathsf{T}}M = 1 \}$. Trova il suo spazio tangente in $1$ e la dimensione di questo spazio. Tratta anche il caso $\operatorname{char} k = 2$. Lo schema $\operatorname{O}_1$ è liscio?
 :::
 
 ::: exercise exr:fop-alpha-mu {level=3}
@@ -79,18 +79,18 @@ Sia $k$ un campo di caratteristica $p$ e sia $G$ uguale a $\mathbb{G}_a$ o $\mat
 ::: exercise exr:fop-hilbert-tangent {level=4 source=grothendieck1961b}
 Sia $k$ un campo, $B$ una $k$-algebra e $I \subseteq B$ un ideale. Una *deformazione* di $I$ è un ideale $J \subseteq B[\varepsilon] = B \otimes_k k[\varepsilon]$ con immagine $I$ in $B$ tale che $B[\varepsilon]/J$ sia piatto su $k[\varepsilon]$.
 
-1. Dimostra che un modulo $M$ su $k[\varepsilon]$ è piatto se e solo se ogni $m \in M$ con $\varepsilon m = 0$ appartiene a $\varepsilon M$.
+1. Dimostra che un modulo $M$ su $k[\varepsilon]$ è piatto esattamente quando ogni $m \in M$ con $\varepsilon m = 0$ appartiene a $\varepsilon M$.
 2. Costruisci una biiezione da $\operatorname{Hom}_B(I, B/I)$ all'insieme delle deformazioni di $I$.
 3. Trova la dimensione dello spazio tangente dello schema di Hilbert nell'ideale $I = (x, y)^2$ di $k[x, y]$.
 :::
 
 ::: exercise exr:fop-count-mod-m {level=2 compute=true}
-1. Conta con un calcolatore le somme dirette di rango $r$ di $(\mathbb{Z}/m)^n$, per piccoli $r$, $n$ e $m$. Usa matrici i cui minori generano l'ideale unitario.
+1. Conta con un calcolatore gli addendi diretti di rango $r$ di $(\mathbb{Z}/m)^n$, per piccoli $r$, $n$ e $m$. Usa matrici i cui minori generano l'ideale unità.
 2. Trova una formula prodotto e confronta. Per quali $m$ i numeri di $\operatorname{Gr}(1, 2)(\mathbb{Z}/m)$ e $m + 1$ coincidono?
 :::
 
 ::: exercise exr:fop-lean {level=2 lean=true}
-Dimostra in Lean che i polinomi di Laurent rappresentano il funtore delle unità: ogni unità $u$ di un anello $A$ è l'immagine di $T$ sotto esattamente un omomorfismo $\mathbb{Z}[T, T^{-1}] \to A$.
+Dimostra in Lean che i polinomi di Laurent rappresentano il funtore delle unità: ogni unità $u$ di un anello $A$ è l'immagine di $T$ con esattamente un omomorfismo $\mathbb{Z}[T, T^{-1}] \to A$.
 
 ```lean
 import Mathlib
@@ -106,10 +106,10 @@ example (A : Type*) [CommRing A] (u : Aˣ) :
 ::: lean exr:fop-lean
 :::
 
-## Approfondimenti
+## Approfondimento
 
-1. «Uno schema è ciò che fa agli anelli.» Che cosa guadagni con questa frase e che cosa vedi meglio nello spazio con il suo fascio?
+1. «Uno schema è quello che fa agli anelli.» Che cosa guadagni con questa frase, e che cosa vedi meglio nello spazio con il suo fascio?
 2. Un punto di uno spazio dei moduli è un oggetto. Spiega a un amico perché un oggetto con una simmetria crea un problema per lo spazio di tutti questi oggetti.
-3. Il lemma di Yoneda dice che un oggetto è noto per le sue applicazioni verso di esso. Trova esempi fuori dalla matematica in cui conosciamo una cosa per le sue relazioni e indica dove la comparazione fallisce.
+3. Il lemma di Yoneda dice che un oggetto è noto se conosci le applicazioni verso di esso. Trova esempi fuori dalla matematica in cui conosci una cosa per le sue relazioni, e di' dove il confronto non regge più.
 
 Progetto: scegli quattro rette nello spazio in posizione generale. Quali rette le incontrano tutte e quattro? Descrivi le rette che incontrano una retta data mediante un'equazione nelle coordinate di Plücker e conta le soluzioni su alcuni campi finiti con il programma della @sec:fop-computing. Quante volte ci sono $0$, $1$ o $2$ soluzioni su $\mathbb{F}_p$?

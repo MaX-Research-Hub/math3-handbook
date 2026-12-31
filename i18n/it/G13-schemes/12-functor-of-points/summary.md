@@ -6,12 +6,12 @@ translator: agent
 reviewed_by: ""
 ---
 
-- Uno schema $X$ è il funtore $T \mapsto X(T)$, e le applicazioni naturali tra questi funtori sono i morfismi. I punti a valori in anelli sono sufficienti (@thm:fop-rings), mentre i punti su campi non lo sono (@pit:fop-fields).
-- Il funtore di uno schema è un fascio di Zariski (@prop:fop-sheaf). Un fascio di Zariski con un ricoprimento per sottofuntori aperti rappresentabili deriva da uno schema (@thm:fop-representable).
-- Un punto $T$ di $\mathbb{P}^n$ è un quoziente di $\mathcal{O}_T^{n + 1}$ che è un fibrato in rette. Un punto $T$ di $\operatorname{Gr}(r, n)$ è un sottofascio di $\mathcal{O}_T^n$ che è localmente una somma diretta di rango $r$. Lo spazio di Grassmann è liscio e proprio su $\mathbb{Z}$, di dimensione relativa $r(n - r)$ (@thm:fop-grassmannian).
-- I vettori tangenti sono punti su $k[\varepsilon]$. Per uno schema formano il duale di $\mathfrak{m}/\mathfrak{m}^2$ (@prop:fop-tangent), e per lo spazio di Grassmann lo spazio $\operatorname{Hom}_k(W, V/W)$ (@prop:fop-tangent-grassmannian).
+- Uno schema $X$ è il funtore $T \mapsto X(T)$, e le applicazioni naturali tra questi funtori sono i morfismi. I punti a valori negli anelli bastano (@thm:fop-rings), mentre i punti nei campi non bastano (@pit:fop-fields).
+- Il funtore di uno schema è un fascio di Zariski (@prop:fop-sheaf). Un fascio di Zariski con un ricoprimento per sottofuntori aperti rappresentabili proviene da uno schema (@thm:fop-representable).
+- Un punto di $\mathbb{P}^n$ con valori in $T$ è un quoziente di $\mathcal{O}_T^{n + 1}$ che è un fibrato in rette. Un punto di $\operatorname{Gr}(r, n)$ con valori in $T$ è un sottofascio di $\mathcal{O}_T^n$ che è localmente un addendo diretto di rango $r$. La grassmanniana è liscia e propria su $\mathbb{Z}$, di dimensione relativa $r(n - r)$ (@thm:fop-grassmannian).
+- I vettori tangenti sono punti su $k[\varepsilon]$. Per uno schema formano il duale di $\mathfrak{m}/\mathfrak{m}^2$ (@prop:fop-tangent), e per la grassmanniana lo spazio $\operatorname{Hom}_k(W, V/W)$ (@prop:fop-tangent-grassmannian).
 - Uno schema in gruppi ha un gruppo $G(T)$ per ogni $T$ (@def:fop-group-scheme). In caratteristica $p$ gli schemi $\mu_p$ e $\alpha_p$ hanno un solo punto e non sono lisci. In caratteristica $0$ questo non accade (@thm:fop-cartier).
-- Le famiglie di $n$ punti su una retta sono i polinomi monici di grado $n$ (@prop:fop-points-on-line). Gli schemi chiusi di schemi proiettivi hanno uno schema di Hilbert (@thm:fop-hilbert). Il funtore $T \mapsto \operatorname{Pic}(X_T)$ non è un fascio (@prop:fop-pic).
+- Le famiglie di $n$ punti su una retta sono i polinomi monici di grado $n$ (@prop:fop-points-on-line). I sottoschemi chiusi degli schemi proiettivi hanno uno schema di Hilbert (@thm:fop-hilbert). Il funtore $T \mapsto \operatorname{Pic}(X_T)$ non è un fascio (@prop:fop-pic).
 - Uno spazio dei moduli fine porta una famiglia universale. Gli automorfismi degli oggetti possono impedirne l'esistenza (@ex:fop-no-moduli).
 
 ## Simboli
@@ -19,7 +19,7 @@ reviewed_by: ""
 | Simbolo | Significato | Sezione |
 | --- | --- | --- |
 | $h_X$ | il funtore $T \mapsto X(T)$ | @sec:fop-yoneda |
-| $\operatorname{Gr}(r, n)$ | lo schema di Grassmann su $\mathbb{Z}$ | @sec:fop-grassmannian |
+| $\operatorname{Gr}(r, n)$ | la grassmanniana su $\mathbb{Z}$ | @sec:fop-grassmannian |
 | $p_I$ | la coordinata di Plücker relativa all'indice $I$ | @sec:fop-grassmannian |
 | $\mathbb{P}(\mathcal{E})$ | il fibrato proiettivo dei quozienti invertibili di $\mathcal{E}$ | @sec:fop-grassmannian |
 | $T_xF$ | lo spazio tangente del funtore $F$ in $x \in F(k)$ | @sec:fop-tangent |

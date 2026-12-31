@@ -1,0 +1,2 @@
+alt:
+  g5-svk-maximal-tree: 'Un grafo con cinque punti. Il punto x zero è in basso, v uno e v due alla sua sinistra e destra in alto, e v tre e v quattro in cima. Segmenti spessi uniscono x zero a v uno e v due, v uno a v tre e v due a v quattro. Segmenti sottili con frecce, con i nomi e uno, e due ed e tre, uniscono v uno a v due, v tre a v quattro e v tre a v due.'

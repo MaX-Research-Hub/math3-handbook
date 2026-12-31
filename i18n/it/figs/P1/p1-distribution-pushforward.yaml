@@ -1,0 +1,4 @@
+'(a)~the outcomes $\omega$': '(a)~gli esiti $\omega$'
+'(b)~the distribution of $S$': '(b)~la distribuzione di $S$'
+alt:
+  p1-distribution-pushforward: 'Due riquadri. A sinistra una griglia 6 per 6 degli esiti di due dadi; i sei quadrati sulla diagonale con somma 7 sono in evidenza. A destra un istogramma sui numeri da 2 a 12, con altezze 1, 2, 3, 4, 5, 6, 5, 4, 3, 2, 1 su 36; la barra a 7, di altezza 6/36, è in evidenza.'

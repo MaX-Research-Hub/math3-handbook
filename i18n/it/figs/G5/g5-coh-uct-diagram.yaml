@@ -1,0 +1,4 @@
+'from the torsion of $H_{n-1}$': 'dalla torsione di $H_{n-1}$'
+'from $H_n$': 'da $H_n$'
+alt:
+  g5-coh-uct-diagram: 'Una fila di cinque termini uniti da frecce: 0, poi Ext di H n−1 di C e G, poi H n di C con coefficienti in G, poi Hom di H n di C e G, poi 0. La freccia che entra in Hom ha il nome h. Una freccia curva tratteggiata torna indietro sotto la fila da Hom al gruppo centrale. Note in grigio sotto i gruppi esterni dicono: dalla torsione di H n−1, e da H n.'

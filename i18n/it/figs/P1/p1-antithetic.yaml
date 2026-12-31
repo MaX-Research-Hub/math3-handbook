@@ -1,0 +1,6 @@
+'(a)~pairs $(e^U, e^{1-U})$': '(a)~coppie $(e^U, e^{1-U})$'
+'antithetic': 'antitetiche'
+'plain': 'semplici'
+'(b)~2000 estimates from 100 numbers each': '(b)~2000 stime da 100 numeri ognuna'
+alt:
+  p1-antithetic: 'Due riquadri. (a) 300 punti su una curva decrescente da (1, e) a (e, 1): quando una coordinata è grande, l''altra è piccola. (b) Due istogrammi centrati su una linea tratteggiata a 1,718: uno basso e largo, e uno alto e stretto per le stime antitetiche.'

@@ -1,0 +1,7 @@
+'sunny': 'sereno'
+'cloudy': 'nuvoloso'
+'rainy': 'piovoso'
+'(a)~two copies meet': '(a)~due copie si incontrano'
+'(b)~$P(T > n)$ and $d_n$': '(b)~$P(T > n)$ e $d_n$'
+alt:
+  p1-coupling: 'Due riquadri. (a) Due linee a gradini su 15 giorni, una che parte da sereno e una da piovoso, che passano tra tre livelli e si incontrano al giorno 6, dopo il quale coincidono in un''unica linea. (b) Su scala logaritmica, una fila di punti e una fila di cerchi, tutte e due in calo lungo rette che partono da 1; i cerchi calano più in fretta e restano sotto i punti.'

@@ -1,0 +1,6 @@
+'$\text{sum of } n$': '$\text{somma di } n$'
+'$\text{sum of } r$': '$\text{somma di } r$'
+'same trials': 'stesse prove'
+'sums': 'somme'
+alt:
+  p1-law-table: 'Schema di sei riquadri. Nella riga centrale, da sinistra a destra: Ber, Bin e Poisson; Hyp sopra Bin; Geom e NegBin nella riga inferiore. Frecce piene da Ber a Bin etichettate somma di n, da Geom a NegBin etichettate somma di r, e un anello su Poisson etichettato somme. Frecce tratteggiate da Hyp verso Bin etichettate N che tende a infinito e da Bin a Poisson etichettate np che tende a lambda. Una linea sottile unisce Bin e NegBin, etichettata stesse prove.'

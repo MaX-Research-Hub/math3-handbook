@@ -1,0 +1,4 @@
+'(a)~signs $\pm 1$': '(a)~segni $\pm 1$'
+'(b)~exponential': '(b)~esponenziale'
+alt:
+  p1-mgf-taylor: 'Due riquadri con una parabola tratteggiata. (a) Tre curve simmetriche sotto la parabola per t da -3 a 3, più piatte per n = 1 e più vicine alla parabola per n = 16. (b) Tre curve per t da -2 a 1,8 che salgono al di sopra della parabola a destra e scendono al di sotto a sinistra; quella per n = 64 è la più vicina alla parabola.'

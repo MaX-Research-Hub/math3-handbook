@@ -1,0 +1,2 @@
+alt:
+  g5-svk-homotopy-grid: 'Un rettangolo diviso in una griglia di sei colonne e cinque righe, dove la seconda e la quarta riga sono spostate un po'' verso destra come mattoni in un muro. L''ultima riga e le prime tre celle della seconda riga sono colorate. Un percorso spesso corre dal lato sinistro lungo il bordo superiore di quelle tre celle, scende di una riga e prosegue lungo il bordo superiore dell''ultima riga fino al lato destro. La cella successiva è segnata con R dieci e un percorso tratteggiato la attraversa.'

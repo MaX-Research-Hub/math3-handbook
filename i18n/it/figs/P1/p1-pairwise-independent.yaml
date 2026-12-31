@@ -1,0 +1,9 @@
+'HH': 'HH'
+'HT': 'HT'
+'TH': 'TH'
+'TT': 'TT'
+'(a)~$A$: first coin a head': '(a)~$A$: prima moneta testa'
+'(b)~$B$: second coin a head': '(b)~$B$: seconda moneta testa'
+'(c)~$C$: the coins agree': '(c)~$C$: monete uguali'
+alt:
+  p1-pairwise-independent: 'Tre riquadri, ognuno una griglia 2 per 2 degli esiti HH, HT, TH e TT. Nel primo, HH e HT sono colorati: la prima moneta è testa. Nel secondo, HH e TH: la seconda moneta è testa. Nel terzo, HH e TT: le monete sono uguali. In tutti e tre i riquadri HH ha un contorno scuro.'

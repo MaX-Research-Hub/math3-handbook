@@ -1,0 +1,4 @@
+'(a)~279 of 600 proposals accepted': '(a)~279 proposte accettate su 600'
+'(b)~4800 accepted values and $f$': '(b)~4800 valori accettati e $f$'
+alt:
+  p1-rejection: 'Due riquadri. (a) Un rettangolo di altezza circa 2,1 sull''intervallo [0, 1], con una curva a gobba all''interno che raggiunge il massimo in x = 1/4 e tocca il bordo superiore del rettangolo. I punti pieni riempiono l''area sotto la curva; i punti vuoti sono sopra. (b) Un istogramma dei valori accettati, che segue la stessa curva a gobba.'

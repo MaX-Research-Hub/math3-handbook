@@ -1,0 +1,2 @@
+alt:
+  p1-bayes-tree: 'Un albero disegnato da sinistra a destra. Dalla radice due rami: D con 0,02 e D complementare con 0,98. Da D due rami: T con 0,95, foglia 0,019, e T complementare con 0,05, foglia 0,001. Da D complementare due rami: T con 0,05, foglia 0,049, e T complementare con 0,95, foglia 0,931. Le due foglie con T sono evidenziate.'

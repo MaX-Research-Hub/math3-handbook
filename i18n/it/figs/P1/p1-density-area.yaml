@@ -1,0 +1,4 @@
+'(a)~area under the density': '(a)~area sotto la densità'
+'(b)~rise of $F$ from $a$ to $b$': '(b)~crescita di $F$ da $a$ a $b$'
+alt:
+  p1-density-area: 'Due riquadri. A sinistra il grafico di e^(-t), decrescente da 1 per t = 0; la regione sottostante fra t = 0,5 e t = 1,5 è colorata ed etichettata 0,383. A destra il grafico di 1 - e^(-t); linee tratteggiate segnano i suoi valori in 0,5 e 1,5, e una graffa fra i due punti è etichettata 0,383.'

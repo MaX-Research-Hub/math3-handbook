@@ -1,0 +1,6 @@
+'$\text{normal}$': '$\text{normale}$'
+'$\text{Cauchy}$': '$\text{Cauchy}$'
+'(a)~two densities': '(a)~due densità'
+'(b)~running means': '(b)~medie mobili'
+alt:
+  p1-cauchy-no-mean: 'Due riquadri. (a) Due densità a campana centrate in 0: la densità di Cauchy è più bassa al centro e molto più alta nelle code rispetto alla densità normale. (b) Due medie mobili in funzione del logaritmo di n da 10 a 10000. Quella normale si stabilizza su 0. Quella di Cauchy salta su e giù ed è lontana da 0 dopo 1000 campioni.'

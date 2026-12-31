@@ -1,0 +1,2 @@
+alt:
+  p1-clt-exponential: 'Un riquadro con quattro curve e una curva a campana tratteggiata, per z da -3 a 4. La curva per n = 1 salta a 1 in z = -1 e poi decade; le curve per n = 3, 10 e 50 sono gobbe asimmetriche con una lunga coda a destra che si avvicinano alla curva a campana al crescere di n.'

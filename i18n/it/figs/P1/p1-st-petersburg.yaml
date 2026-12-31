@@ -1,0 +1,5 @@
+'$\text{payoff}$': '$\text{premio}$'
+'(a)~probabilities and contributions': '(a)~probabilità e contributi'
+'(b)~the mean payoff of $n$ games': '(b)~il premio medio di $n$ partite'
+alt:
+  p1-st-petersburg: 'Due riquadri. (a) Sei barre la cui altezza si dimezza, da 1/2 al premio 2 fino a 1/64 al premio 64, con un punto in altezza 1 sopra ognuna. (b) Il premio medio di n partite rispetto al logaritmo in base 2 di n, da 4 a 16. Oscilla tra circa 4 e 24 con salti improvvisi e cresce con n, vicino alla linea grigia log2 n.'

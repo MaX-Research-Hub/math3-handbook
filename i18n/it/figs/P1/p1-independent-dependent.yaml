@@ -1,0 +1,4 @@
+'(a)~$(U, V)$, independent': '(a)~$(U, V)$, indipendenti'
+'(b)~$(\min, \max)$, dependent': '(b)~$(\min, \max)$, dipendenti'
+alt:
+  p1-independent-dependent: 'Due quadrati unitari con 300 punti ognuno e una striscia verticale chiara vicino a x = 0,8. (a) I punti riempiono il quadrato in modo uniforme e la striscia ha punti a tutte le altezze. (b) Tutti i punti stanno sopra la diagonale e i punti nella striscia sono vicini al bordo superiore.'

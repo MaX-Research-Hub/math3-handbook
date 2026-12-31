@@ -1,0 +1,5 @@
+'(a)~the tails for $k = 1.5$': '(a)~le code per $k = 1.5$'
+'$\text{normal}$': '$\text{normale}$'
+'$\text{uniform}$': '$\text{uniforme}$'
+alt:
+  p1-chebyshev-bound: 'Due riquadri. (a) La curva a campana della normale standard con le due code oltre meno 1,5 e più 1,5 colorate. (b) Tre curve in funzione di k da 0 a 4: in alto la maggiorazione 1 su k al quadrato, sotto la coda normale, e la coda uniforme, una linea tratteggiata che raggiunge 0 in corrispondenza della radice quadrata di 3.'

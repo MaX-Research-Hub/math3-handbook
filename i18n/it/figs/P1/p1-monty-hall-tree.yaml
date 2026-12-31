@@ -1,0 +1,7 @@
+'car 1': 'auto 1'
+'car 2': 'auto 2'
+'car 3': 'auto 3'
+'opens 2': 'apre 2'
+'opens 3': 'apre 3'
+alt:
+  p1-monty-hall-tree: 'Un albero, da sinistra a destra. Dalla radice tre rami, ognuno di peso un terzo: l''auto dietro la porta 1, la 2 o la 3. Dall''auto 1 due rami, ognuno di peso la metà: il conduttore apre la porta 2, foglia di peso un sesto, oppure la porta 3, foglia di peso un sesto. Dall''auto 2 un solo ramo, di probabilità 1: apre la 3, foglia di peso un terzo. Dall''auto 3 un solo ramo: apre la 2, foglia di peso un terzo. Le due foglie in cui viene aperta la porta 3 sono evidenziate.'

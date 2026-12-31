@@ -1,0 +1,2 @@
+alt:
+  g5-coh-rpn-table: 'Due tabelle con righe n da 1 a 6 e colonne k da 0 a 6, con le celle sopra la diagonale k > n lasciate vuote. Nella prima, per coefficienti interi, la colonna 0 contiene Z, le colonne pari da 2 in poi contengono Z/2 fino alla riga n, le colonne dispari contengono 0, e l''ultima cella di una riga dispari contiene Z. Nella seconda, per coefficienti in Z/2, ogni cella con k minore o uguale a n contiene Z/2.'

@@ -12,7 +12,7 @@ G1 ha costruito partizioni dell'unità a partire da funzioni continue, prima per
 
 Sia $(U_\alpha)_{\alpha \in A}$ un ricoprimento aperto di una varietà liscia $M$. L'insieme degli indici $A$ può essere infinito e non numerabile. Una famiglia di sottoinsiemi di $M$ è localmente finita quando ogni punto di $M$ ha un intorno che incontra solo un numero finito di membri della famiglia (@def:metz-locally-finite).
 
-::: definition def:pou-partition (Partizione dell\'unità liscia)
+::: definition def:pou-partition (Partizione dell'unità liscia)
 Sia $(U_\alpha)_{\alpha \in A}$ un ricoprimento aperto di una varietà liscia $M$. Una **partizione dell'unità liscia** subordinata a $(U_\alpha)$ è una famiglia $(\psi_\alpha)_{\alpha \in A}$ di funzioni lisce $\psi_\alpha \colon M \to [0, 1]$ tali che:
 
 1. $\operatorname{supp} \psi_\alpha \subseteq U_\alpha$ per ogni $\alpha$;
@@ -73,7 +73,7 @@ L'ultimo passaggio raggruppa una famiglia numerabile indicizzata da $k$ in una f
 
 Il teorema dimostra anche che una varietà liscia è paracompatta: dato un ricoprimento aperto, gli insiemi aperti $\{ \psi_\alpha > 0 \}$ formano un raffinamento aperto localmente finito. Questo è l'enunciato del Capitolo 1 secondo cui una varietà a base numerabile è paracompatta, e il @thm:metz-partition fornisce allora le partizioni dell'unità continue. La dimostrazione qui sopra non usa il @thm:metz-partition, poiché richiede funzioni lisce e le costruisce direttamente.
 
-## Partizioni dell\'unità sulla circonferenza e sulla sfera
+## Partizioni dell'unità sulla circonferenza e sulla sfera
 
 Su $S^1$ indichiamo i punti con il loro angolo $\theta$, e con $d(\theta, c) \in [0, \pi]$ l'angolo tra i punti con angoli $\theta$ e $c$. Sia $c_k = 2\pi (k - 1)/3$ per $k = 1, 2, 3$, e sia $U_k$ l'arco aperto dei punti con $d(\theta, c_k) < 1.4$. Poiché $1.4 > \pi/3$, i tre archi ricoprono la circonferenza, come nella @fig:pou-opening. Il calcolo della partizione dell'unità nella figura segue la dimostrazione qui sopra, con una gobba per ogni arco.
 

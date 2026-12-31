@@ -18,7 +18,7 @@ $$ H^k(M) = \frac{Z^k(M)}{B^k(M)} = \frac{\ker \big( d \colon \Omega^k(M) \to \O
 La classe laterale $[\omega] = \omega + B^k(M)$ di una forma chiusa $\omega$ è la sua **classe di coomologia**. Due forme chiuse sono coomologhe quando hanno la stessa classe, cioè quando la loro differenza è esatta.
 :::
 
-Alcuni libri scrivono $H^k_{\mathrm{dR}}(M)$. Il quoziente è quello della @def:quo-quotient-space in A2. Una forma chiusa è esatta se e solo se la sua classe è $0$. Per $k > n$ non esistono forme di grado $k$ diverse da $0$, poiché $\Lambda^k(T_p^*M) = 0$. Quindi $H^k(M) = 0$ per $k > n$, e anche per $k < 0$.
+Alcuni libri scrivono $H^k_{\mathrm{dR}}(M)$. Il quoziente è quello della @def:quo-quotient-space. Una forma chiusa è esatta se e solo se la sua classe è $0$. Per $k > n$ non esistono forme di grado $k$ diverse da $0$, poiché $\Lambda^k(T_p^*M) = 0$. Quindi $H^k(M) = 0$ per $k > n$, e anche per $k < 0$.
 
 ::: example ex:drc-line (La retta reale)
 Su $M = \mathbb{R}$ ogni $1$-forma è $g(t) \, dt$, e $d$ di essa è una $2$-forma su una varietà di dimensione $1$, quindi vale $0$. Così ogni $1$-forma è chiusa. Ognuna è anche esatta: $g \, dt = df$ con $f(t) = \int_0^t g(s) \, ds$. Quindi $H^1(\mathbb{R}) = 0$. Una $0$-forma chiusa è una funzione $f$ con $f' = 0$, cioè una costante. Quindi $H^0(\mathbb{R}) \cong \mathbb{R}$.

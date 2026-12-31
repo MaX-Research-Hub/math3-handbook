@@ -89,7 +89,7 @@ Quindi $d \circ d = 0$ dice che $\operatorname{curl} \nabla f = 0$ e $\operatorn
 :::
 
 ::: proof
-Le tre formule sono l'@eq:df-grad-curl-div di N2, ricavate dall'@eq:dfm-d-coordinates. Allora $\Phi_{\operatorname{curl} \nabla f} = d\omega_{\nabla f} = d(df) = 0$, e $(\operatorname{div} \operatorname{curl} \mathbf{F}) \, \mathrm{vol} = d\Phi_{\operatorname{curl} \mathbf{F}} = d(d\omega_{\mathbf{F}}) = 0$, per il @thm:dfm-dd-zero.
+Le tre formule sono l'@eq:df-grad-curl-div, ricavate dall'@eq:dfm-d-coordinates. Allora $\Phi_{\operatorname{curl} \nabla f} = d\omega_{\nabla f} = d(df) = 0$, e $(\operatorname{div} \operatorname{curl} \mathbf{F}) \, \mathrm{vol} = d\Phi_{\operatorname{curl} \mathbf{F}} = d(d\omega_{\mathbf{F}}) = 0$, per il @thm:dfm-dd-zero.
 :::
 
 La tabella della @fig:dfm-table è questa proposizione. N2 ha disegnato la stessa catena nella @fig:df-forms-table. Le forme hanno senso su ogni varietà, mentre i campi vettoriali richiedono $\mathbb{R}^3$, con la sua metrica e il suo orientamento.

@@ -39,7 +39,7 @@ $$ g_{ij} = \frac{\partial \psi}{\partial u^i} \cdot \frac{\partial \psi}{\parti
 Il campo tensoriale $F^*h$ è liscio e simmetrico, per l'@eq:tlie-pullback-tensor. Per $v \ne 0$ in $T_pM$, $dF_p(v) \ne 0$ poiché $dF_p$ è iniettiva, quindi $(F^*h)_p(v, v) = h(dF_p v, dF_p v) > 0$. Per l'inclusione $\iota$, $d\iota_p$ manda $v \in T_pM$ in se stesso come vettore di $\mathbb{R}^N$ (la @prop:sie-tangent-subspace). Nella carta, $\partial/\partial u^i$ va nella colonna $\partial\psi/\partial u^i$ di $D\psi$, e questo dà l'@eq:tlie-induced-components.
 :::
 
-La metrica $\iota^*\bar{g}$ è la **metrica indotta** della sottovarietà. La **metrica rotonda** della sfera $S^n$ è la metrica indotta da $\mathbb{R}^{n + 1}$. In longitudine e latitudine $(\theta, \varphi)$ è $\cos^2\varphi \, d\theta^2 + d\varphi^2$, per l'@eq:tlie-induced-components, che è l'@eq:ffm-sphere di G3. Nella carta stereografica ha una forma semplice.
+La metrica $\iota^*\bar{g}$ è la **metrica indotta** della sottovarietà. La **metrica rotonda** della sfera $S^n$ è la metrica indotta da $\mathbb{R}^{n + 1}$. In longitudine e latitudine $(\theta, \varphi)$ è $\cos^2\varphi \, d\theta^2 + d\varphi^2$, per l'@eq:tlie-induced-components, che è l'@eq:ffm-sphere. Nella carta stereografica ha una forma semplice.
 
 ::: proposition prop:tlie-round-metric (La metrica rotonda nella carta stereografica) {lean="none: this library has not stated it yet"}
 Nella carta stereografica $\varphi_N$ dell'@eq:smf-stereographic, con le coordinate $(u, v)$, la metrica rotonda di $S^2$ è
@@ -209,7 +209,7 @@ Per $q \ne p$ in $W$, $\varphi(q) \ne 0$, e per $q \notin W$ la prima limitazion
 Per l'@eq:tlie-distance-bounds, la palla $B_{d}(p, \varepsilon)$ della metrica $d_g$ è contenuta in $\varphi^{-1}(B_{\varepsilon/c})$ quando $\varepsilon \le cr$, e contiene $\varphi^{-1}(B_{\varepsilon/C})$ quando $\varepsilon \le Cr$. Sia $U$ aperto in $M$ e $p \in U$. Scegli la carta dentro $U$. Allora $B_d(p, \varepsilon) \subseteq U$ per $\varepsilon$ piccolo, quindi $U$ è aperto per $d_g$. Viceversa, sia $q \in B_d(p, \rho)$ e $\delta = \rho - d_g(p, q)$. Per la seconda inclusione in $q$, la palla $B_d(q, \delta)$ contiene una palla di una carta attorno a $q$, e $B_d(q, \delta) \subseteq B_d(p, \rho)$ per la disuguaglianza triangolare. Quindi ogni palla di $d_g$ è aperta in $M$, e così ogni insieme che è aperto per $d_g$.
 :::
 
-Ogni varietà ha una metrica per il @thm:tlie-metric-exists, e ogni sua componente è aperta e connessa. Su una componente, $d_g$ induce la topologia. Tra due punti di componenti diverse poni la distanza $1$, e sostituisci $d_g$ con $\min(d_g, 1)$. Il risultato è una metrica che induce la topologia di $M$. Quindi ogni varietà liscia è uno [[metrizable-space|spazio metrizzabile]], come chiedeva l'@exr:metz-manifold di G1. Per le varietà topologiche, G1 ottiene lo stesso risultato dal teorema di Urysohn senza alcuna metrica.
+Ogni varietà ha una metrica per il @thm:tlie-metric-exists, e ogni sua componente è aperta e connessa. Su una componente, $d_g$ induce la topologia. Tra due punti di componenti diverse poni la distanza $1$, e sostituisci $d_g$ con $\min(d_g, 1)$. Il risultato è una metrica che induce la topologia di $M$. Quindi ogni varietà liscia è uno [[metrizable-space|spazio metrizzabile]], come chiedeva l'@exr:metz-manifold. Per le varietà topologiche, G1 ottiene lo stesso risultato dal teorema di Urysohn senza alcuna metrica.
 
 ## Isometrie
 

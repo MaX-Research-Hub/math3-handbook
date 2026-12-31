@@ -37,7 +37,7 @@ La prima equazione dice che non esistono cariche magnetiche. La seconda è la le
 
 ## La stella di Hodge e le sorgenti
 
-Le altre due equazioni richiedono la metrica dello spazio e del tempo. La metrica di Minkowski $-dt^2 + dx^2 + dy^2 + dz^2$ ha la sua stella di Hodge, definita da $\alpha \wedge \star\beta = \langle \alpha, \beta \rangle \, \mathrm{vol}$ con $\mathrm{vol} = dt \wedge dx \wedge dy \wedge dz$ e $\langle dt, dt \rangle = -1$. La metrica non è definita positiva, quindi questa estende la @def:wedge-hodge-star di A2 a un prodotto scalare non definito positivo. Sulle $2$-forme di $\mathbb{R}^4$ è l'applicazione lineare definita da
+Le altre due equazioni richiedono la metrica dello spazio e del tempo. La metrica di Minkowski $-dt^2 + dx^2 + dy^2 + dz^2$ ha la sua stella di Hodge, definita da $\alpha \wedge \star\beta = \langle \alpha, \beta \rangle \, \mathrm{vol}$ con $\mathrm{vol} = dt \wedge dx \wedge dy \wedge dz$ e $\langle dt, dt \rangle = -1$. La metrica non è definita positiva, quindi questa estende la @def:wedge-hodge-star a un prodotto scalare non definito positivo. Sulle $2$-forme di $\mathbb{R}^4$ è l'applicazione lineare definita da
 $$ {\star}(dy \wedge dz) = -\, dx \wedge dt , \qquad {\star}(dx \wedge dt) = dy \wedge dz , $$ {#eq:dfm-minkowski-star}
 e vale lo stesso negli ordini ciclici. Quindi ${\star}F$ è $F$ con $E$ sostituito da $-B$ e $B$ sostituito da $E$, e ${\star}{\star}F = -F$. La carica e la corrente si combinano nella $3$-forma
 $$ j = \rho \, dx \wedge dy \wedge dz - (J_x \, dy \wedge dz + J_y \, dz \wedge dx + J_z \, dx \wedge dy) \wedge dt . $$

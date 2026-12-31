@@ -31,7 +31,7 @@ Sul cilindro, $\lambda = p \, dq$. La formula sembra una scelta di coordinate, m
 Una **forma simplettica** su una varietà $M$ è una $2$-forma chiusa $\omega$ non degenere in ogni punto: se $\omega_p(v, w) = 0$ per ogni $w \in T_pM$, allora $v = 0$. La coppia $(M, \omega)$ è una varietà simplettica.
 :::
 
-In ogni punto, $\omega_p$ è una forma alternata non degenere, quindi per il @thm:form-symplectic-basis di A2 la dimensione di $M$ è pari. Una $2$-forma su una superficie è non degenere esattamente dove non è $0$, e ogni $2$-forma su una superficie è chiusa. Quindi la forma d'area $\omega$ di $S^2$ e la forma $d\theta \wedge d\varphi$ di $T^2$ sono simplettiche. Gli esempi principali sono i fibrati cotangenti.
+In ogni punto, $\omega_p$ è una forma alternata non degenere, quindi per il @thm:form-symplectic-basis la dimensione di $M$ è pari. Una $2$-forma su una superficie è non degenere esattamente dove non è $0$, e ogni $2$-forma su una superficie è chiusa. Quindi la forma d'area $\omega$ di $S^2$ e la forma $d\theta \wedge d\varphi$ di $T^2$ sono simplettiche. Gli esempi principali sono i fibrati cotangenti.
 
 ::: theorem thm:dfm-symplectic-canonical (La forma simplettica canonica) {lean="none: the statement uses the exterior derivative on a manifold, which this library has not defined yet"}
 Sul fibrato cotangente $T^*M$ di una varietà di dimensione $n$, $\omega = -d\lambda$ è una forma simplettica. In ogni carta canonica

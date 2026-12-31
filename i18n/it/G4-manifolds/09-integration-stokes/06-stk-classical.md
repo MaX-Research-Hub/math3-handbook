@@ -40,7 +40,7 @@ dove $\partial D$ ha l'orientamento del bordo: ogni curva di bordo è percorsa c
 Applica il @thm:stk-stokes a $\omega = P \, dx + Q \, dy$, con $d\omega = (Q_x - P_y) \, dx \wedge dy$. In un punto del bordo con la normale esterna $N$, un vettore tangente $v$ è positivo se $(N, v)$ ruota in senso antiorario. Allora $v$ è $N$ ruotato di $\pi/2$ in senso antiorario, che punta lungo il bordo con $D$ a sinistra.
 :::
 
-Questo è il @thm:green-general di N2 per bordi lisci: la curva esterna è percorsa in senso antiorario e le curve interne in senso orario, come nella @fig:stk-boundary.
+Questo è il @thm:green-general per bordi lisci: la curva esterna è percorsa in senso antiorario e le curve interne in senso orario, come nella @fig:stk-boundary.
 
 ::: proposition prop:stk-gauss (Teorema della divergenza di Gauss) {lean="none: Mathlib has the divergence theorem only for rectangles and boxes"}
 Sia $D \subseteq \mathbb{R}^3$ un dominio compatto con bordo liscio, con la normale unitaria esterna $\mathbf{N}$, e sia $\mathbf{F}$ un campo vettoriale liscio vicino a $D$. Allora
@@ -51,7 +51,7 @@ $$ \iiint_D \operatorname{div} \mathbf{F} \, dV = \iint_{\partial D} \mathbf{F} 
 Applica il @thm:stk-stokes a $\Phi_{\mathbf{F}}$, con $d\Phi_{\mathbf{F}} = (\operatorname{div} \mathbf{F}) \, \mathrm{vol}$. L'orientamento del bordo mette la normale esterna per prima, quindi è l'orientamento di $\partial D$ dato da $\mathbf{N}$, e il @lem:stk-dictionary trasforma $\int_{\partial D} \Phi_{\mathbf{F}}$ nel flusso.
 :::
 
-Ritroviamo così il @thm:gauss-general di N2 per bordi lisci. I domini con spigoli, come il cubo, sono varietà con angoli, come nella @sec:stk-stokes.
+Ritroviamo così il @thm:gauss-general per bordi lisci. I domini con spigoli, come il cubo, sono varietà con angoli, come nella @sec:stk-stokes.
 
 ::: proposition prop:stk-classical-stokes (Teorema di Stokes per le superfici) {lean="none: the proof needs the Stokes theorem on manifolds, which Mathlib does not have"}
 Sia $S \subseteq \mathbb{R}^3$ una superficie compatta orientata con bordo, con la normale unitaria $\mathbf{N}$ del suo orientamento, e sia $\mathbf{F}$ un campo vettoriale liscio vicino a $S$. Allora
@@ -63,7 +63,7 @@ dove $\mathbf{T}$ è la tangente unitaria dell'orientamento del bordo: $\mathbf{
 Applica il @thm:stk-stokes a $\iota^*\omega_{\mathbf{F}}$ su $S$, con $d\omega_{\mathbf{F}} = \Phi_{\operatorname{curl} \mathbf{F}}$, e usa il @lem:stk-dictionary nei due membri. In $p \in \partial S$, sia $\mathbf{n}$ il vettore uscente di $S$, tangente a $S$. Allora $\mathbf{T}$ è positivo se $(\mathbf{n}, \mathbf{T})$ è positivo in $T_pS$, cioè $\det(\mathbf{N}, \mathbf{n}, \mathbf{T}) > 0$, quindi $\mathbf{T} = \mathbf{N} \times \mathbf{n}$. Allora $\mathbf{N} \times \mathbf{T} = -\mathbf{n}$ punta verso l'interno di $S$.
 :::
 
-Questo è il @thm:stokes-surface di N2, la regola della mano destra: cammina lungo $\partial S$ con la testa rivolta nel verso di $\mathbf{N}$, e $S$ sta alla tua sinistra. I teoremi di Green, di Gauss e di Stokes e il teorema fondamentale per gli integrali di linea dei gradienti sono un unico teorema sulle forme.
+Questo è il @thm:stokes-surface, la regola della mano destra: cammina lungo $\partial S$ con la testa rivolta nel verso di $\mathbf{N}$, e $S$ sta alla tua sinistra. I teoremi di Green, di Gauss e di Stokes e il teorema fondamentale per gli integrali di linea dei gradienti sono un unico teorema sulle forme.
 
 ## I due membri con il calcolatore
 

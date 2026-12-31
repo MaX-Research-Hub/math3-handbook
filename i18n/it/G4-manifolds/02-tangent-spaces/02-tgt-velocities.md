@@ -28,7 +28,7 @@ Quindi lo spazio tangente di $S^2$ in $\mathbf{p}$ è un piano per $\mathbf{0}$,
 Tre curve per un punto $\mathbf{p}$ di $S^2$: una circonferenza massima, un parallelo e una terza curva che serpeggia. Le loro velocità in $\mathbf{p}$ stanno nel piano $\mathbf{p}^\perp$, disegnato in $\mathbf{p}$. La circonferenza massima e la terza curva lasciano $\mathbf{p}$ con la stessa velocità.
 :::
 
-La stessa dimostrazione funziona per $S^n \subseteq \mathbb{R}^{n+1}$. È un caso della @prop:tangent-space-kernel di N2: $S^n$ è l'insieme di livello $g = 1$ di $g(\mathbf{x}) = \lVert \mathbf{x} \rVert^2$, e $\ker Dg(\mathbf{p}) = \ker (2\mathbf{p}^{\mathsf T}) = \mathbf{p}^\perp$.
+La stessa dimostrazione funziona per $S^n \subseteq \mathbb{R}^{n+1}$. È un caso della @prop:tangent-space-kernel: $S^n$ è l'insieme di livello $g = 1$ di $g(\mathbf{x}) = \lVert \mathbf{x} \rVert^2$, e $\ker Dg(\mathbf{p}) = \ker (2\mathbf{p}^{\mathsf T}) = \mathbf{p}^\perp$.
 
 ## Che cosa fa una velocità a una funzione
 

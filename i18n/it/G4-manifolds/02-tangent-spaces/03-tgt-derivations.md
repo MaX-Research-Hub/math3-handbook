@@ -65,7 +65,7 @@ Sia $W$ un intorno aperto di un punto $p$ di $M$. Esiste una $\beta \in C^\infty
 :::
 
 ::: proof
-Sia $g(t) = e^{-1/t}$ per $t > 0$ e $g(t) = 0$ per $t \le 0$. Questa funzione è liscia su $\mathbb{R}$, per l'argomento dell'@ex:tay-flat in N1. Lo è anche $H(t) = g(t)/\big( g(t) + g(1 - t) \big)$, poiché il denominatore è positivo. $H = 0$ per $t \le 0$, $H = 1$ per $t \ge 1$, e $0 \le H \le 1$.
+Sia $g(t) = e^{-1/t}$ per $t > 0$ e $g(t) = 0$ per $t \le 0$. Questa funzione è liscia su $\mathbb{R}$, per l'argomento dell'@ex:tay-flat. Lo è anche $H(t) = g(t)/\big( g(t) + g(1 - t) \big)$, poiché il denominatore è positivo. $H = 0$ per $t \le 0$, $H = 1$ per $t \ge 1$, e $0 \le H \le 1$.
 
 Scegli una carta liscia $(U, \varphi)$ in $p$ con $U \subseteq W$ e $\varphi(p) = \mathbf{0}$, e un $r > 0$ tale che la palla chiusa $\bar{B}_{2r}$ centrata in $\mathbf{0}$ sia contenuta in $\varphi(U)$. La funzione
 $$ b(\mathbf{x}) = H\Big( \frac{4r^2 - \lVert \mathbf{x} \rVert^2}{3r^2} \Big) $$
@@ -113,7 +113,7 @@ $$ f(\mathbf{x}) = f(\mathbf{a}) + \sum_{i=1}^n (x^i - a^i) \, g_i(\mathbf{x}) \
 ::: proof
 Per $\mathbf{x} \in U$ il segmento da $\mathbf{a}$ a $\mathbf{x}$ è contenuto in $U$. Per il teorema fondamentale del calcolo e la regola della catena,
 $$ f(\mathbf{x}) - f(\mathbf{a}) = \int_0^1 \frac{d}{dt} f\big( \mathbf{a} + t(\mathbf{x} - \mathbf{a}) \big) \, dt = \sum_{i=1}^n (x^i - a^i) \int_0^1 \frac{\partial f}{\partial x^i}\big( \mathbf{a} + t(\mathbf{x} - \mathbf{a}) \big) \, dt . $$
-Sia $g_i(\mathbf{x})$ l'ultimo integrale. In $\mathbf{x} = \mathbf{a}$ la funzione integranda è la costante $\partial_i f(\mathbf{a})$, quindi $g_i(\mathbf{a}) = \partial_i f(\mathbf{a})$. La funzione integranda è liscia in $(t, \mathbf{x})$, e le sue derivate in $\mathbf{x}$ di ogni ordine sono limitate su $[0, 1] \times \bar{B}$ per ogni palla chiusa $\bar{B} \subseteq U$. Quindi si può derivare sotto il segno di integrale, quante volte si vuole, per il @lem:tech-differentiate-under di N1 applicato a una variabile alla volta. Quindi $g_i$ è liscia.
+Sia $g_i(\mathbf{x})$ l'ultimo integrale. In $\mathbf{x} = \mathbf{a}$ la funzione integranda è la costante $\partial_i f(\mathbf{a})$, quindi $g_i(\mathbf{a}) = \partial_i f(\mathbf{a})$. La funzione integranda è liscia in $(t, \mathbf{x})$, e le sue derivate in $\mathbf{x}$ di ogni ordine sono limitate su $[0, 1] \times \bar{B}$ per ogni palla chiusa $\bar{B} \subseteq U$. Quindi si può derivare sotto il segno di integrale, quante volte si vuole, per il @lem:tech-differentiate-under applicato a una variabile alla volta. Quindi $g_i$ è liscia.
 :::
 
 Per $n = 1$ e $a = 0$, il lemma dice $f(x) = f(0) + x \, g(x)$ con $g(x) = \int_0^1 f'(tx) \, dt$, che è $(f(x) - f(0))/x$ per $x \ne 0$ e $f'(0)$ per $x = 0$. Per $f = \cos$ ottieni $g(x) = (\cos x - 1)/x$. Il lemma di Hadamard dice che questo quoziente, completato in $0$, è liscio.

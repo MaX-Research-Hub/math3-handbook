@@ -31,7 +31,7 @@ Infine, $M$ è compatta e $\mathbb{R}^N$ è di Hausdorff, quindi l'iniezione con
 ::: lean prop:pou-compact-embedding
 :::
 
-Questa è la dimostrazione del @thm:ury-manifold-embedding in G1, con funzioni a gobba lisce. Il valore $N = k(n + 1)$ dipende dal numero delle carte. Per $S^2$ con le sue due carte stereografiche dà $N = 6$, mentre $S^2$ sta in $\mathbb{R}^3$.
+Questa è la dimostrazione del @thm:ury-manifold-embedding, con funzioni a gobba lisce. Il valore $N = k(n + 1)$ dipende dal numero delle carte. Per $S^2$ con le sue due carte stereografiche dà $N = 6$, mentre $S^2$ sta in $\mathbb{R}^3$.
 
 ## Proiezioni che conservano un embedding
 

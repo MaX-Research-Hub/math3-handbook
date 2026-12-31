@@ -1,0 +1,5 @@
+'(a)~a disk around $0$': '(a)~un disco attorno a $0$'
+'(b)~a half disk': '(b)~un semidisco'
+'(c)~a disk without $0$': '(c)~un disco senza $0$'
+alt:
+  g12-mahl-count: 'Tre istogrammi. Per il disco attorno all''origine ci sono barre solo in 2, 4 e 6, e la più alta è in 2. Per il semidisco ci sono barre da 1 a 5, e per l''altro disco barre da 0 a 6. In tutti e due i casi la barra più alta è in 4. Una linea tratteggiata in 3,04 indica la media in ogni pannello.'

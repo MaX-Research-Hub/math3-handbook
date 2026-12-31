@@ -1,0 +1,5 @@
+'(a)~the path in $i\mathfrak{t}$': '(a)~il cammino in $i\mathfrak{t}$'
+'(b)~the circle in $SU(2)$': '(b)~la curva in $SU(2)$'
+'(c)~circles that shrink': '(c)~si restringe'
+alt:
+  g12-ccls-loop: 'Una freccia verso sinistra lungo una retta di punti, dal punto 0 al punto pieno successivo. Al centro una sfera con una circonferenza massima per il punto più alto I. A destra cinque circonferenze per I, sempre più piccole.'

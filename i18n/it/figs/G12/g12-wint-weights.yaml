@@ -1,0 +1,5 @@
+'(a)~$V(1, 1)$, dimension 8': '(a)~$V(1, 1)$, dimensione 8'
+'(b)~$V(3, 0)$, dimension 10': '(b)~$V(3, 0)$, dimensione 10'
+'(c)~$V(2, 2)$, dimension 27': '(c)~$V(2, 2)$, dimensione 27'
+alt:
+  g12-wint-weights: 'Tre schemi di punti con numeri. Il primo è un esagono con 1 ai vertici e 2 al centro. Il secondo è un triangolo di dieci punti con 1 ovunque. Il terzo è un esagono con 1 all''esterno, poi 2 e 3 al centro.'

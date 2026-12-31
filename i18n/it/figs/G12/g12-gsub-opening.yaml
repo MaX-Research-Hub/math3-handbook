@@ -1,0 +1,4 @@
+'(a)~slope $2/3$': '(a)~pendenza $2/3$'
+'(b)~slope $\sqrt 2$': '(b)~pendenza $\sqrt 2$'
+alt:
+  g12-gsub-opening: 'Due quadrati. Quello a sinistra ha quattro segmenti paralleli di pendenza 2/3. Quello a destra è pieno di molti segmenti paralleli ripidi. Tre punti sul suo lato sinistro sono contrassegnati: 29 e 5 vicino all''angolo inferiore, e 12 vicino all''angolo superiore.'

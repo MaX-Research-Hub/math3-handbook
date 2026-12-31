@@ -1,0 +1,3 @@
+'$1,\ 0^\circ \text{ and } 720^\circ$': '$1,\ 0^\circ \text{ e } 720^\circ$'
+alt:
+  g12-lcor-opening: 'A sinistra nove dischi su tre righe, per gli angoli da 0 a 720 gradi con passi di 90. Un segno sul disco ruota e punta in alto a 0, 360 e 720 gradi. A destra una circonferenza con una freccia. Parte da 1, passa per k a 180 gradi, per -1 a 360 gradi e per -k a 540 gradi, e torna a 1 a 720 gradi.'

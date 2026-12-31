@@ -1,0 +1,5 @@
+'symmetric': 'simmetrica'
+'Hermitian': 'hermitiana'
+'alternating': 'alternante'
+alt:
+  g12-gliea-classical: 'Una tabella con le righe R, C e H e le colonne simmetrica, hermitiana e alternante. Le caselle ombreggiate sono O(n), U(n) e Sp(n). Le altre caselle sono O(p, q), O(n, C), U(p, q), Sp(2n, R) e Sp(2n, C), ognuna con la sua dimensione.'

@@ -1,0 +1,6 @@
+'(a)~roots of $SO(5)$': '(a)~radici di $SO(5)$'
+'(b)~its coroots': '(b)~le sue coradici'
+'(c)~roots of $Sp(2)$': '(c)~radici di $Sp(2)$'
+'(d)~its coroots': '(d)~le sue coradici'
+alt:
+  g12-ccls-dual: 'Quattro gruppi di otto frecce su una griglia di punti. Nel primo e nel quarto gruppo le frecce lungo gli assi hanno lunghezza 1, nel secondo e nel terzo hanno lunghezza 2. Le frecce diagonali sono uguali in tutti e quattro i gruppi.'

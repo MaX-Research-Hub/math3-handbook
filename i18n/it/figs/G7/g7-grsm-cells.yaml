@@ -1,0 +1,2 @@
+alt:
+  g7-grsm-cells: 'Sei matrici piccole con due righe e quattro colonne, disposte su cinque livelli con i numeri 4, 3, 2, 1 e 0. I pivot stanno nelle colonne colorate. La matrice in alto ha i pivot nelle colonne 0 e 1 e quattro asterischi. La matrice in basso ha i pivot nelle colonne 2 e 3 e nessun asterisco. Al livello centrale ci sono due matrici, e dei segmenti collegano i livelli vicini.'

@@ -55,7 +55,7 @@ Sia $H$ un sottogruppo chiuso e connesso di un gruppo di Lie compatto e connesso
 :::
 
 ::: exercise exr:mtor-hunt {level=3}
-Siano $\mathfrak{t}$ e $\mathfrak{t}'$ subalgebre abeliane massimali dell'algebra di Lie di un gruppo di Lie compatto $G$.
+Siano $\mathfrak{t}$ e $\mathfrak{t}'$ sottoalgebre abeliane massimali dell'algebra di Lie di un gruppo di Lie compatto $G$.
 
 1. Dimostra che esiste un $H_0 \in \mathfrak{t}$ che commuta solo con gli elementi di $\mathfrak{t}$.
 2. Sia $X \in \mathfrak{g}$ e sia $X'$ un punto dell'orbita $\operatorname{Ad}(G)X$ più vicino a $H_0$. Dimostra che $X' \in \mathfrak{t}$.

@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Ogni algebra di Lie deriva da un gruppo di Lie? Per una subalgebra di $\mathfrak{gl}(n, \mathbb{R})$ la risposta è sì, per il @thm:lcor-subgroup. In generale abbiamo solo uno spazio vettoriale con una parentesi graffa. Questa sezione costruisce il gruppo per due classi ampie di algebre. Per le rimanenti usiamo un teorema che questo libro enuncia senza dimostrazione.
+Ogni algebra di Lie deriva da un gruppo di Lie? Per una sottoalgebra di $\mathfrak{gl}(n, \mathbb{R})$ la risposta è sì, per il @thm:lcor-subgroup. In generale abbiamo solo uno spazio vettoriale con una parentesi graffa. Questa sezione costruisce il gruppo per due classi ampie di algebre. Per le rimanenti usiamo un teorema che questo libro enuncia senza dimostrazione.
 
 ## Prodotti semidiretti di gruppi semplicemente connessi
 
@@ -17,7 +17,7 @@ Siano $N$ e $H$ gruppi di Lie semplicemente connessi, e sia $\delta \colon \math
 :::
 
 ::: proof
-*Passo 1: automorfismi di $\mathfrak{n}$.* Lo spazio $\operatorname{Der}(\mathfrak{n})$ è una subalgebra di $\mathfrak{gl}(\mathfrak{n})$. Per il @thm:lcor-integrate l'applicazione $\delta$ si integra in un omomorfismo $a \colon H \to GL(\mathfrak{n})$, $h \mapsto a_h$, con $a_{\exp A} = e^{\delta(A)}$. Se $D$ è una derivazione, allora $e^{tD}$ è un automorfismo di $\mathfrak{n}$: per $X, Y \in \mathfrak{n}$ le curve $e^{tD}[X, Y]$ e $[e^{tD}X, e^{tD}Y]$ soddisfano tutte e due $u' = Du$ con $u(0) = [X, Y]$. Il gruppo $H$ è generato da $\exp \mathfrak{h}$, quindi ogni $a_h$ è un automorfismo di $\mathfrak{n}$.
+*Passo 1: automorfismi di $\mathfrak{n}$.* Lo spazio $\operatorname{Der}(\mathfrak{n})$ è una sottoalgebra di $\mathfrak{gl}(\mathfrak{n})$. Per il @thm:lcor-integrate l'applicazione $\delta$ si integra in un omomorfismo $a \colon H \to GL(\mathfrak{n})$, $h \mapsto a_h$, con $a_{\exp A} = e^{\delta(A)}$. Se $D$ è una derivazione, allora $e^{tD}$ è un automorfismo di $\mathfrak{n}$: per $X, Y \in \mathfrak{n}$ le curve $e^{tD}[X, Y]$ e $[e^{tD}X, e^{tD}Y]$ soddisfano tutte e due $u' = Du$ con $u(0) = [X, Y]$. Il gruppo $H$ è generato da $\exp \mathfrak{h}$, quindi ogni $a_h$ è un automorfismo di $\mathfrak{n}$.
 
 *Passo 2: automorfismi di $N$.* Per il @cor:lcor-simply-connected-iso ogni $a_h$ si integra in un automorfismo $\alpha_h$ di $N$. Gli automorfismi $\alpha_{hh'}$ e $\alpha_h \circ \alpha_{h'}$ hanno lo stesso differenziale $a_ha_{h'}$, quindi sono uguali.
 
@@ -37,13 +37,13 @@ Sia $\mathfrak{g}$ un'algebra di Lie reale di dimensione finita. Esiste un grupp
 Questo è il **terzo teorema di Lie**. L'unicità è il @cor:lcor-simply-connected-iso. Dimostriamo l'esistenza completamente in due casi: se il centro di $\mathfrak{g}$ è $0$, e se $\mathfrak{g}$ è [[solvable-lie-algebra|risolvibile]]. Il primo caso contiene tutte le algebre semisemplici. Il caso generale usa il teorema di Ado, che A9 enuncia senza dimostrazione nella @sec:ssla-limits: ogni algebra di Lie di dimensione finita su un campo di caratteristica $0$ ha una rappresentazione fedele di dimensione finita.
 
 ::: proof
-*Caso 1: il centro è $0$.* Il nucleo di $\operatorname{ad} \colon \mathfrak{g} \to \mathfrak{gl}(\mathfrak{g})$ è il centro (@prop:lalg-adjoint). Quindi $\mathfrak{g}$ è isomorfa alla subalgebra $\operatorname{ad} \mathfrak{g}$ di $\mathfrak{gl}(\mathfrak{g})$, che è l'algebra di Lie di $GL(\mathfrak{g})$. Per il @thm:lcor-subgroup esiste un sottogruppo di Lie connesso $G_1$ di $GL(\mathfrak{g})$ con l'algebra $\operatorname{ad} \mathfrak{g}$. Il suo rivestimento universale è semplicemente connesso e ha la stessa algebra.
+*Caso 1: il centro è $0$.* Il nucleo di $\operatorname{ad} \colon \mathfrak{g} \to \mathfrak{gl}(\mathfrak{g})$ è il centro (@prop:lalg-adjoint). Quindi $\mathfrak{g}$ è isomorfa alla sottoalgebra $\operatorname{ad} \mathfrak{g}$ di $\mathfrak{gl}(\mathfrak{g})$, che è l'algebra di Lie di $GL(\mathfrak{g})$. Per il @thm:lcor-subgroup esiste un sottogruppo di Lie connesso $G_1$ di $GL(\mathfrak{g})$ con l'algebra $\operatorname{ad} \mathfrak{g}$. Il suo rivestimento universale è semplicemente connesso e ha la stessa algebra.
 
 *Caso 2: $\mathfrak{g}$ è risolvibile.* Usiamo induzione su $\dim \mathfrak{g}$. Per $\mathfrak{g} = 0$ prendiamo il gruppo con un elemento. Sia $\mathfrak{g} \ne 0$. Poiché $\mathfrak{g}$ è risolvibile, $[\mathfrak{g}, \mathfrak{g}] \ne \mathfrak{g}$. Sia $\mathfrak{n}$ un sottospazio di codimensione $1$ che contiene $[\mathfrak{g}, \mathfrak{g}]$, e sia $x \in \mathfrak{g}$ con $x \notin \mathfrak{n}$. Allora $[\mathfrak{g}, \mathfrak{n}] \subseteq [\mathfrak{g}, \mathfrak{g}] \subseteq \mathfrak{n}$, quindi $\mathfrak{n}$ è un ideale, ed è risolvibile (@prop:nsol-solvable-closed). Per induzione esiste un gruppo semplicemente connesso $N$ con l'algebra $\mathfrak{n}$. Sia $\delta \colon \mathbb{R} \to \operatorname{Der}(\mathfrak{n})$ dato da $\delta(s) = s \operatorname{ad} x$, ristretto a $\mathfrak{n}$. Per il @lem:lcor-semidirect esiste un gruppo semplicemente connesso $N \rtimes \mathbb{R}$ con l'algebra $\mathfrak{n} \oplus \mathbb{R}$ e la parentesi graffa
 $$ [(X, s), (Y, t)] = ([X, Y] + s[x, Y] - t[x, X], \, 0) . $$
 Questa è la parentesi graffa di $X + sx$ e $Y + tx$ in $\mathfrak{g}$. Quindi $(X, s) \mapsto X + sx$ è un isomorfismo da questa algebra a $\mathfrak{g}$.
 
-*Caso generale, dal teorema di Ado.* Una rappresentazione fedele di $\mathfrak{g}$ su uno spazio reale $V$ di dimensione finita rende $\mathfrak{g}$ isomorfa a una subalgebra di $\mathfrak{gl}(V)$. Si procede come nel caso 1 con $GL(V)$ al posto di $GL(\mathfrak{g})$.
+*Caso generale, dal teorema di Ado.* Una rappresentazione fedele di $\mathfrak{g}$ su uno spazio reale $V$ di dimensione finita rende $\mathfrak{g}$ isomorfa a una sottoalgebra di $\mathfrak{gl}(V)$. Si procede come nel caso 1 con $GL(V)$ al posto di $GL(\mathfrak{g})$.
 :::
 
 La dimostrazione del caso 2 mostra di più. A ogni passo la varietà è $N \times \mathbb{R}$. Quindi un gruppo di Lie semplicemente connesso con algebra di Lie risolvibile di dimensione $d$ è diffeomorfo a $\mathbb{R}^d$.

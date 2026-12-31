@@ -12,7 +12,7 @@ Sia $\mathbf{a} = (\frac{\pi}{2}, 0, 0)$ e $\mathbf{b} = (0, \frac{\pi}{2}, 0)$.
 
 ## I quaternioni unitari danno il vettore
 
-Esiste una formula chiusa per le rotazioni. Un quaternione unitario $q = \cos\frac{\theta}{2} + \sin\frac{\theta}{2} \, \mathbf{n}$ dà la rotazione di angolo $\theta$ attorno al vettore unitario $\mathbf{n}$, e i prodotti diventano prodotti (@thm:lgp-su2-so3). Per $\mathbf{a} = (\alpha, 0, 0)$ e $\mathbf{b} = (0, \beta, 0)$ il prodotto è
+Esiste una formula chiusa per le rotazioni. Un quaternione unitario $q = \cos\frac{\theta}{2} + \sin\frac{\theta}{2} \, \mathbf{n}$ dà la rotazione di angolo $\theta$ attorno al versore $\mathbf{n}$, e i prodotti diventano prodotti (@thm:lgp-su2-so3). Per $\mathbf{a} = (\alpha, 0, 0)$ e $\mathbf{b} = (0, \beta, 0)$ il prodotto è
 $$ \big( \cos\tfrac{\alpha}{2} + i \sin\tfrac{\alpha}{2} \big) \big( \cos\tfrac{\beta}{2} + j \sin\tfrac{\beta}{2} \big) = \cos\tfrac{\alpha}{2} \cos\tfrac{\beta}{2} + i \sin\tfrac{\alpha}{2} \cos\tfrac{\beta}{2} + j \cos\tfrac{\alpha}{2} \sin\tfrac{\beta}{2} + k \sin\tfrac{\alpha}{2} \sin\tfrac{\beta}{2} . $$ {#eq:gexp-quaternion}
 Quindi l'angolo $\theta$ del prodotto soddisfa $\cos\frac{\theta}{2} = \cos\frac{\alpha}{2} \cos\frac{\beta}{2}$, e l'asse è la direzione degli altri tre termini. Due rotazioni di $90^\circ$ danno $\cos\frac{\theta}{2} = \frac{1}{2}$, cioè di nuovo $\theta = 120^\circ$.
 
@@ -22,7 +22,7 @@ $$ \mathbf{c} = (0.29598, 0.39698, 0.06000) . $$
 La somma $(0.3, 0.4, 0)$ lo manca di $0.0602$. La parte principale dell'errore è la terza coordinata $0.06000$, che è metà di $\mathbf{a} \times \mathbf{b} = (0, 0, 0.12)$. Per la @prop:lgp-so3-cross il prodotto vettoriale è la parentesi di Lie di $\mathfrak{so}(3)$. La somma $\mathbf{a} + \mathbf{b} + \frac{1}{2} \, \mathbf{a} \times \mathbf{b}$ manca $\mathbf{c}$ solo di $0.00503$.
 :::
 
-Il resto dell'errore è ancora costituito da parentesi. Due parentesi di tre fattori sono $\frac{1}{12} \, \mathbf{a} \times (\mathbf{a} \times \mathbf{b}) = (0, -0.003, 0)$ e $\frac{1}{12} \, \mathbf{b} \times (\mathbf{b} \times \mathbf{a}) = (-0.004, 0, 0)$. Con queste la somma è $(0.296, 0.397, 0.06)$ e l'errore è $0.0000307$. Un quaternione sta nel le rotazioni, ma una parentesi esiste in ogni algebra di Lie. Quindi poni tre domande per un gruppo di Lie $G$ con algebra di Lie $\mathfrak{g}$.
+Il resto dell'errore è ancora costituito da parentesi. Due parentesi di tre fattori sono $\frac{1}{12} \, \mathbf{a} \times (\mathbf{a} \times \mathbf{b}) = (0, -0.003, 0)$ e $\frac{1}{12} \, \mathbf{b} \times (\mathbf{b} \times \mathbf{a}) = (-0.004, 0, 0)$. Con queste la somma è $(0.296, 0.397, 0.06)$ e l'errore è $0.0000307$. Un quaternione sta nelle rotazioni, ma una parentesi esiste in ogni algebra di Lie. Quindi poni tre domande per un gruppo di Lie $G$ con algebra di Lie $\mathfrak{g}$.
 
 1. Per quali $X$ e $Y$ vale $\exp X \exp Y = \exp(X + Y)$, e che cosa dice questo sui gruppi abeliani?
 2. Come varia $\exp X$ quando $X$ si allontana da $0$? G4 ha trovato la derivata solo in $X = 0$.

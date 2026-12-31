@@ -133,7 +133,7 @@ Sia $A = p_0^{1/2}$. Da $cp_0c^T = p_0$ si vede che $A^{-1}cA$ è ortogonale e i
 ::: solution exr:ncss-finite-field
 La dimostrazione del @thm:ncss-bruhat usa solo operazioni sulle colonne e ranghi, quindi il teorema vale per $SL(n, \mathbb{F})$ su ogni campo $\mathbb{F}$. Per la parte 3 l'applicazione $N_w \times B \to BwB$, $(u, b) \mapsto u\dot wb$, è biiettiva, e $|N_w| = q^{\ell(w)}$. Quindi $|BwB| = q^{\ell(w)}|B|$.
 
-Il gruppo $SL(n, \mathbb{F})$ agisce in modo transitivo sui flag: una base di $\mathbb{F}^n$ adattata a un flag diventa l'insieme delle colonne di una matrice di determinante $1$ se si scala un vettore. Lo stabilizzatore del flag standard è $B$. Quindi il numero di flag è $|G|/|B| = \sum_w q^{\ell(w)}$.
+Il gruppo $SL(n, \mathbb{F})$ agisce in modo transitivo sui flag: una base di $\mathbb{F}^n$ adattata a un flag diventa l'insieme delle colonne di una matrice di determinante $1$ se si scala un vettore. Lo stabilizzatore del flag standard è $B$. Quindi il numero di bandiere è $|G|/|B| = \sum_w q^{\ell(w)}$.
 
 D'altra parte scegli $V_1$, una retta in $\mathbb{F}^n$, in $\frac{q^n - 1}{q - 1}$ modi. Il resto della bandiera è una bandiera in $\mathbb{F}^n/V_1 \cong \mathbb{F}^{n - 1}$. Per induzione il numero di bandiere è il prodotto dell'@eq:ncss-flag-count.
 :::
@@ -196,7 +196,7 @@ Il secondo membro è $\sum c_jz_j$ per il punto $z = wH$ con $z_{\pi(j)} = t_j$.
 :::
 
 ::: solution exr:ncss-hexagon
-Una rotazione casuale è il fattore $k$ di una matrice con elementi normali indipendenti, perché la legge di una tale matrice non cambia rispetto alle rotazioni a sinistra. Se il suo determinante è negativo, scambia prima due righe. Poi applica il passo 1 dell'@alg:ncss-factor a $ak$ e prendi i logaritmi degli elementi diagonali.
+Una rotazione casuale è il fattore $k$ di una matrice con elementi normali indipendenti, perché la legge di una matrice di questo tipo non cambia rispetto alle rotazioni a sinistra. Se il suo determinante è negativo, scambia prima due righe. Poi applica il passo 1 dell'@alg:ncss-factor a $ak$ e prendi i logaritmi degli elementi diagonali.
 
 Tutti i $2000$ punti stanno nell'esagono i cui vertici sono le sei permutazioni di $(1, \frac14, -\frac54)$. Nel nostro caso la prima coordinata varia da $-1.2013$ a $0.9996$, quindi i punti si avvicinano agli estremi $-\frac54$ e $1$. Il test `TestConvexity` del pacchetto verifica le disuguaglianze nella soluzione dell'@exr:ncss-kostant per ogni punto.
 :::

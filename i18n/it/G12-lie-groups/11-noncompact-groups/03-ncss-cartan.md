@@ -62,7 +62,7 @@ Sia $C$ un sottogruppo compatto di $G$. Esiste un $g \in G$ tale che $g^{-1}Cg \
 $$ f(p_t) = \operatorname{tr}(S'e^{-t\operatorname{ad} Y}) = \sum_j S'_{jj}e^{-ty_j} , \qquad S'_{jj} > 0 . $$ {#eq:ncss-convex}
 La derivata seconda $\sum_j S'_{jj}y_j^2e^{-ty_j}$ è positiva, perché $\operatorname{ad} Y \ne 0$. Quindi $t \mapsto f(p_t)$ è strettamente convessa, e $f(p_{1/2}) < \max(f(p), f(q))$. Quindi $p$ e $q$ non possono essere tutti e due minimi.
 
-*Il punto fisso.* Sia $p_0 = AA^T$ il minimo, con $A = \operatorname{Ad}(g)$. Per $c \in C_1$ il punto $cp_0c^T$ è pure un minimo, quindi è $p_0$. Questo significa che $A^{-1}cA$ è ortogonale, quindi sta in $G_1 \cap \widehat K = K_1$. Quindi $\operatorname{Ad}(g^{-1}Cg) \subseteq K_1$, e $g^{-1}Cg \subseteq \operatorname{Ad}^{-1}(K_1) = K$.
+*Il punto fisso.* Sia $p_0 = AA^T$ il minimo, con $A = \operatorname{Ad}(g)$. Per $c \in C_1$ il punto $cp_0c^T$ è ancora un minimo, quindi è $p_0$. Questo significa che $A^{-1}cA$ è ortogonale, quindi sta in $G_1 \cap \widehat K = K_1$. Quindi $\operatorname{Ad}(g^{-1}Cg) \subseteq K_1$, e $g^{-1}Cg \subseteq \operatorname{Ad}^{-1}(K_1) = K$.
 
 *Sottogruppi massimali.* Sia $Z(G)$ finito, quindi $K$ è compatto. Se $C \supseteq K$ è compatto, allora $K \subseteq C \subseteq gKg^{-1}$ per qualche $g$. I gruppi connessi $K$ e $gKg^{-1}$ hanno la stessa dimensione, quindi sono uguali, e $C = K$. Quindi $K$ e le sue coniugate sono massimali. Viceversa, un sottogruppo compatto massimale $C$ sta in qualche $gKg^{-1}$, che è compatto, quindi gli è uguale.
 :::

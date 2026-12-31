@@ -71,7 +71,7 @@ Sia $H$ un sottogruppo chiuso unimodulare di $G$, tale che $G/H$ ammetta una mis
 Sia $c \colon [0, L] \to \mathbb{R}^2$ una curva di classe $C^1$ con $|c'| = 1$, e sia $n(p, \varphi)$ il numero di $s$ tali che $c(s) \in \ell(p, \varphi)$.
 
 1. Dimostra che $\int_0^\pi\int_{\mathbb{R}} n(p, \varphi) \, dp \, d\varphi = 2L$.
-2. Sia $B$ un compatto convesso con punti interni la cui bordo è una tale curva chiusa, senza punti doppi. Dimostra che le rette che incontrano $B$ hanno misura $L$.
+2. Sia $B$ un compatto convesso con punti interni la cui bordo è una curva di questo tipo chiusa, senza punti doppi. Dimostra che le rette che incontrano $B$ hanno misura $L$.
 3. Sia $B_1 \subseteq B_2$ due questi insiemi. Dimostra che $L_1 \le L_2$.
 :::
 

@@ -78,7 +78,7 @@ Calcola $\pi_1$ e il centro per ogni reticolo tra $\mathbb{Z}\Phi$ e $P$ per i t
 :::
 
 ::: exercise exr:ccls-lean {level=2 lean=true}
-Dimostra che la norma dei quaternioni è moltiplicativa. Concludi che un prodotto di due somme di quattro quadrati di interi è ancora una tale somma. Dimostra la prima affermazione in Lean.
+Dimostra che la norma dei quaternioni è moltiplicativa. Concludi che un prodotto di due somme di quattro quadrati di interi è ancora una somma di questo tipo. Dimostra la prima affermazione in Lean.
 
 ```lean
 import Mathlib.Algebra.Quaternion

@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Sia $\rho \colon SU(2) \to SO(3)$ il rivestimento del @thm:lgp-su2-so3. Scrivi gli elementi di $SU(2)$ come quaternioni unitari $q$, e $\rho(q)$ è la rotazione $v \mapsto qv\bar q$ dello spazio dei quaternioni immaginari. Il differenziale $d\rho_1 \colon \mathfrak{su}(2) \to \mathfrak{so}(3)$ è un isomorfismo. Quindi l'inversa
 $$ \varphi = (d\rho_1)^{-1} \colon \mathfrak{so}(3) \to \mathfrak{su}(2) $$
-è pure un omomorfismo di algebre di Lie. L'applicazione $d\rho_1$ viene da un omomorfismo di gruppi. E $\varphi$?
+è ancora un omomorfismo di algebre di Lie. L'applicazione $d\rho_1$ viene da un omomorfismo di gruppi. E $\varphi$?
 
 ::: example ex:lcor-no-inverse (Un isomorfismo che nessun omomorfismo induce)
 Supponi che $F \colon SO(3) \to SU(2)$ sia un omomorfismo di gruppi di Lie con $dF_I = \varphi$. Allora $F \circ \rho$ è un omomorfismo da $SU(2)$ in se stesso, e il suo differenziale in $1$ è $\varphi \circ d\rho_1$, l'identità. L'identità di $SU(2)$ ha lo stesso differenziale. Poiché $SU(2)$ è connesso, il @thm:lgp-homomorphism dà $F \circ \rho = \mathrm{id}$. Ma $\rho(-1) = I = \rho(1)$, quindi $F(\rho(-1)) = F(\rho(1))$. Questo significa che $-1 = 1$, il che è falso. Quindi non esiste un $F$ di questo tipo.
@@ -22,7 +22,7 @@ Dimostreremo che i lacci sono l'unico problema. La tabella riassume i risultati 
 
 | Algebra | Gruppo | Dove |
 | --- | --- | --- |
-| una subalgebra di $\mathfrak{g}$ | esattamente un sottogruppo di Lie connesso di $G$ | @thm:lcor-subgroup |
+| una sottoalgebra di $\mathfrak{g}$ | esattamente un sottogruppo di Lie connesso di $G$ | @thm:lcor-subgroup |
 | un omomorfismo $\mathfrak{g} \to \mathfrak{h}$ | esattamente un omomorfismo $G \to H$, se $G$ è semplicemente connesso | @thm:lcor-integrate |
 | un'algebra di Lie reale di dimensione finita | esattamente un gruppo di Lie semplicemente connesso, a meno di isomorfismo | @thm:lcor-lie-third |
 | la stessa algebra | i quozienti di questo gruppo per i suoi sottogruppi centrali discreti | @cor:lcor-equivalence |

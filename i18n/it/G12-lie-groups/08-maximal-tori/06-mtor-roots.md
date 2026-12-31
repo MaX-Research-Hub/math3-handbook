@@ -36,7 +36,7 @@ dove $\mathfrak{z}$ è il centro di $\mathfrak{g}$, e la forma di Killing dell'i
 ::: proposition prop:mtor-roots-a9 (Confronto con le radici di A9) {lean="none: the statement uses the roots of a compact Lie group, which this library has not defined yet"}
 Sia $G$ un gruppo di Lie compatto connesso con $\mathfrak{g} = \mathfrak{z} \oplus \mathfrak{s}$ come nell'@eq:mtor-split.
 
-1. $G$ è un toro esattamente quando $\mathfrak{s} = 0$, e esattamente quando $\Phi$ è vuoto.
+1. $G$ è un toro esattamente quando $\mathfrak{s} = 0$, ed esattamente quando $\Phi$ è vuoto.
 2. Sia $\mathfrak{s} \ne 0$. Allora $\mathfrak{s}_{\mathbb{C}}$ è semisemplice, $\mathfrak{t} = \mathfrak{z} \oplus \mathfrak{t}_{\mathfrak{s}}$ con $\mathfrak{t}_{\mathfrak{s}} = \mathfrak{t} \cap \mathfrak{s}$, e $(\mathfrak{t}_{\mathfrak{s}})_{\mathbb{C}}$ è una [[toral-subalgebra|sottoalgebra torale]] massimale di $\mathfrak{s}_{\mathbb{C}}$. Ognuna radice di $G$ è $0$ su $\mathfrak{z}$. La restrizione a $(\mathfrak{t}_{\mathfrak{s}})_{\mathbb{C}}$ è una biiezione da $\Phi$ alle radici di $\mathfrak{s}_{\mathbb{C}}$ nel senso della @def:rtsp-root, e gli spazi delle radici coincidono.
 3. Ognuno $\mathfrak{g}_\alpha$ ha dimensione $1$, i soli multipli di $\alpha$ in $\Phi$ sono $\pm\alpha$, e $\dim G = \dim T + |\Phi|$.
 :::

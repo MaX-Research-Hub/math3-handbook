@@ -56,7 +56,7 @@ reviewed_by: ""
 ::: answer chk:ccls-g2
 1. $(e_2e_5)e_3 = e_7e_3 = e_4$, per le righe $(2, 5, 7)$ e $(3, 4, 7)$. Inoltre $e_2(e_5e_3) = e_2e_6 = -e_4$, per $(3, 6, 5)$ e $(2, 4, 6)$.
 2. Un automorfismo di $\mathbb{H}$ è determinato dalle immagini $u, v$ di $i, j$, e $(u, v)$ può essere qualsiasi coppia di quaternioni immaginari ortonormali. La matrice con colonne $u, v, uv$ è una rotazione, e ogni rotazione si ottiene. Quindi il gruppo è $SO(3)$, che è connesso.
-3. Fissa $e_1$, quindi è un sottogruppo di $SU(3)$ che agisce su $\mathbb{C}^3$. È il sottogruppo che fissa un vettore unitario, quindi è $SU(2)$.
+3. Fissa $e_1$, quindi è un sottogruppo di $SU(3)$ che agisce su $\mathbb{C}^3$. È il sottogruppo che fissa un versore, quindi è $SU(2)$.
 4. Due. I vettori fissi di $T$ in $\mathbb{R}^7$ sono i multipli di $u$, quindi i punti fissi su $S^6$ sono $\pm u$.
 :::
 

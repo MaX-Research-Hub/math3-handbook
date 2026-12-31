@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: exercise exr:gsub-slopes {level=1}
-Trova le chiusure in $T^2 = \mathbb{R}^2/\mathbb{Z}^2$ delle rette per $(0, 0)$ di pendenza $1/2$ e di pendenza $\pi$. Quale di esse è una circonferenza, e quanto è lunga?
+Trova le chiusure in $T^2 = \mathbb{R}^2/\mathbb{Z}^2$ delle rette per $(0, 0)$ di pendenza $1/2$ e di pendenza $\pi$. Quale è una circonferenza, e quanto è lunga?
 :::
 
 ::: exercise exr:gsub-stiefel-dimensions {level=1}
@@ -19,7 +19,7 @@ Dimostra che $SU(3)/SO(3)$ è una varietà compatta di dimensione $5$. Qual è i
 :::
 
 ::: exercise exr:gsub-stabilizers-so3 {level=1}
-Sia $SO(3)$ che agisce su $\mathbb{R}^3$. Trova lo stabilizzatore del vettore $e_3$ e lo stabilizzatore della retta $\mathbb{R}e_3$. Quali varietà sono i due quozienti?
+$SO(3)$ agisce su $\mathbb{R}^3$. Trova lo stabilizzatore del vettore $e_3$ e lo stabilizzatore della retta $\mathbb{R}e_3$. Quali varietà sono i due quozienti?
 :::
 
 ::: exercise exr:gsub-hausdorff {level=2}
@@ -31,7 +31,7 @@ Sia $H$ un sottogruppo chiuso di $G$. Dimostra che $G$ è connesso se $H$ e $G/H
 :::
 
 ::: exercise exr:gsub-complex-structures {level=2}
-Una struttura complessa su $\mathbb{R}^4$ è un'applicazione lineare $J$ con $J^2 = -I$. Richiediamo che $J$ sia ortogonale. Per ogni $J$ di questo tipo esiste una base $v, Jv, w, Jw$ di $\mathbb{R}^4$, e fissa un'orientazione. Dimostra che lo spazio delle $J$ con l'orientazione di $\mathbb{R}^4$ è diffeomorfo a $S^2$. Qual è lo spazio di tutte le $J$ ortogonali? Suggerimento: considera $J \mapsto Je_1$.
+Una struttura complessa su $\mathbb{R}^4$ è un'applicazione lineare $J$ con $J^2 = -I$. Richiediamo che $J$ sia ortogonale. Per ogni $J$ di questo tipo esiste una base $v, Jv, w, Jw$ di $\mathbb{R}^4$, che fissa un'orientazione. Dimostra che lo spazio delle $J$ con l'orientazione di $\mathbb{R}^4$ è diffeomorfo a $S^2$. Qual è lo spazio di tutte le $J$ ortogonali? Suggerimento: considera $J \mapsto Je_1$.
 :::
 
 ::: exercise exr:gsub-opq-compact {level=2}
@@ -43,7 +43,7 @@ Trova il gruppo fondamentale della componente dell'identità di $GL(n, \mathbb{R
 :::
 
 ::: exercise exr:gsub-frames {level=2}
-Sia $T^1S^2$ l'insieme delle coppie $(p, v)$ con $p \in S^2$ e $v$ un vettore tangente unitario in $p$. Dimostra che è una varietà diffeomorfa a $SO(3)$, e che l'applicazione $(p, v) \mapsto p$ non ha una inversa destra continua. Cosa ci dice questo sui campi vettoriali su $S^2$?
+Sia $T^1S^2$ l'insieme delle coppie $(p, v)$ con $p \in S^2$ e $v$ un vettore tangente unitario in $p$. Dimostra che è una varietà diffeomorfa a $SO(3)$, e che l'applicazione $(p, v) \mapsto p$ non ha un'inversa destra continua. Che cosa dice questo sui campi vettoriali su $S^2$?
 :::
 
 ::: exercise exr:gsub-so12 {level=2}
@@ -59,19 +59,19 @@ Uno sottospazio lagrangiano di $\mathbb{R}^{2n} = \mathbb{C}^n$ è un sottospazi
 :::
 
 ::: exercise exr:gsub-transitive-subgroup {level=3}
-Siano $H$ e $L$ sottogruppi chiusi di un gruppo compatto $G$, tali che $L$ intersechi ogni classe laterale $gH$. Dimostra che $L/(L \cap H)$ è diffeomorfo a $G/H$. Da' tre esempi in cui $G/H$ è una sfera e $L \ne G$.
+Siano $H$ e $L$ sottogruppi chiusi di un gruppo compatto $G$, tali che $L$ incontri ogni classe laterale $gH$. Dimostra che $L/(L \cap H)$ è diffeomorfo a $G/H$. Da' tre esempi in cui $G/H$ è una sfera e $L \ne G$.
 :::
 
 ::: exercise exr:gsub-sphere-groups {level=4 source=montgomerysamelson1943}
 Quali tra i gruppi $SO(n)$, $SU(n)$ e $Sp(n)$ agiscono transitivamente su quali sfere?
 
-1. Consideriamoli che agiscono con matrici su $\mathbb{R}^n$, $\mathbb{C}^n$ e $\mathbb{H}^n$. Per quali $n \ge 1$ l'azione sulla sfera unitaria è transitiva, e quali sono gli stabilizzatori?
-2. Trova un'azione transitiva di $Sp(2)$ su $S^4$, e il suo stabilizzatore. Suggerimento: per un vettore unità $v \in \mathbb{H}^2$ considera la matrice $2vv^* - I$.
-3. Sia $G$ un gruppo di Lie compatto e connesso che agisce transitivamente su $S^m$ con $m \ge 3$, e sia $H$ uno stabilizzatore. Dimostra che $H$ è connesso e che $\pi_1(H) \cong \pi_1(G)$. Concludi che un toro non può agire transitivamente su una tale sfera.
+1. Falli agire con matrici su $\mathbb{R}^n$, $\mathbb{C}^n$ e $\mathbb{H}^n$. Per quali $n \ge 1$ l'azione sulla sfera unitaria è transitiva, e quali sono gli stabilizzatori?
+2. Trova un'azione transitiva di $Sp(2)$ su $S^4$, e il suo stabilizzatore. Suggerimento: per un versore $v \in \mathbb{H}^2$ considera la matrice $2vv^* - I$.
+3. Sia $G$ un gruppo di Lie compatto e connesso che agisce transitivamente su $S^m$ con $m \ge 3$, e sia $H$ uno stabilizzatore. Dimostra che $H$ è connesso e che $\pi_1(H) \cong \pi_1(G)$. Concludi che un toro non può agire transitivamente su una sfera di questo tipo.
 :::
 
 ::: exercise exr:gsub-arcwise {level=4 source=yamabe1950}
-Sia $H$ un sottogruppo di un gruppo di Lie $G$ tale che ogni $h \in H$ sia $c(1)$ per una curva liscia $c \colon [0, 1] \to G$ con $c(0) = e$ e valori in $H$. Dimostra che $H$ è un sottogruppo di Lie connesso di $G$. Suggerimento: sia $\mathfrak{h}$ l'insieme dei vettori $c'(0)$ di tutte queste curve. Dimostra che è una subalgebra, e usa la @prop:lgp-subalgebra.
+Sia $H$ un sottogruppo di un gruppo di Lie $G$ tale che ogni $h \in H$ sia $c(1)$ per una curva liscia $c \colon [0, 1] \to G$ con $c(0) = e$ e valori in $H$. Dimostra che $H$ è un sottogruppo di Lie connesso di $G$. Suggerimento: sia $\mathfrak{h}$ l'insieme dei vettori $c'(0)$ di tutte queste curve. Dimostra che è una sottoalgebra, e usa la @prop:lgp-subalgebra.
 :::
 
 ::: exercise exr:gsub-cubic-orbits {level=2 compute=true}

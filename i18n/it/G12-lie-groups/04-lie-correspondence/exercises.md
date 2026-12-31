@@ -50,7 +50,7 @@ Su $\Lambda^2\mathbb{C}^4$ sia $\omega \wedge \eta = B(\omega, \eta) \, e_1 \wed
 :::
 
 ::: exercise exr:lcor-un-characters {level=2}
-Sia $n \ge 1$. Trova tutti gli omomorfismi di algebre di Lie $\mathfrak{u}(n) \to \mathfrak{u}(1) = i\mathbb{R}$. Dimostra per essi, senza usare il gruppo di rivestimento universale, che una tale applicazione si integra a $U(n) \to U(1)$ esattamente quando lo fa sul laccio $t \mapsto \operatorname{diag}(e^{2\pi it}, 1, \dots, 1)$. Quali omomorfismi ottieni?
+Sia $n \ge 1$. Trova tutti gli omomorfismi di algebre di Lie $\mathfrak{u}(n) \to \mathfrak{u}(1) = i\mathbb{R}$. Dimostra per essi, senza usare il gruppo di rivestimento universale, che una applicazione di questo tipo si integra a $U(n) \to U(1)$ esattamente quando lo fa sul laccio $t \mapsto \operatorname{diag}(e^{2\pi it}, 1, \dots, 1)$. Quali omomorfismi ottieni?
 :::
 
 ::: exercise exr:lcor-su2-gl2r {level=2}

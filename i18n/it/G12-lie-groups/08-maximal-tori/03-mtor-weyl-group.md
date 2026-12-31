@@ -30,7 +30,7 @@ Possiamo prendere $H' = [X, H]$, che sta in $\mathfrak{t}$. Quindi $[X, H] = 0$ 
 Quindi $T$ è un sottogruppo connesso di $N(T)$ della stessa dimensione, quindi $T$ è aperto in $N(T)$. Le sue classi laterali sono aperte, disgiunte e coprono il gruppo compatto $N(T)$. Quindi sono in numero finito.
 :::
 
-C'è una seconda ragione. Per l'@eq:mtor-weyl-action ogni $w$ lascia invariante il reticolo $X_*(T)$. In una base del reticolo è una matrice a enteri, e una tale matrice non può cambiare in modo piccolo. Quindi un gruppo connesso non può spostare gli elementi di un toro con automorfismi.
+C'è una seconda ragione. Per l'@eq:mtor-weyl-action ogni $w$ lascia invariante il reticolo $X_*(T)$. In una base del reticolo è una matrice a enteri, e una matrice di questo tipo non può cambiare in modo piccolo. Quindi un gruppo connesso non può spostare gli elementi di un toro con automorfismi.
 
 ::: example ex:mtor-weyl-unitary (Permutazioni)
 Sia $G = U(n)$ e sia $T$ il toro diagonale. Prendi $t \in T$ con $n$ elementi distinti. Le rette $\mathbb{C}\mathbf{e}_j$ sono gli autospazi di $t$. Per $n_0 \in N(T)$ gli autospazi di $n_0tn_0^{-1}$ sono le rette $n_0\mathbb{C}\mathbf{e}_j$. Questa matrice è diagonale con elementi distinti, quindi i suoi autospazi sono le stesse $n$ rette in qualche ordine. Quindi $n_0$ permuta le rette $\mathbb{C}\mathbf{e}_j$. Viceversa ogni tale matrice unitaria sta in $N(T)$. Ha un elemento di valore assoluto $1$ in ogni riga e in ogni colonna. Quindi $W$ è isomorfo al gruppo simmetrico $S_n$. Permuta gli elementi diagonali degli elementi di $T$. Per $SU(n)$ il risultato è lo stesso: se una matrice di permutazione ha determinante $-1$, cambia il segno di una colonna.

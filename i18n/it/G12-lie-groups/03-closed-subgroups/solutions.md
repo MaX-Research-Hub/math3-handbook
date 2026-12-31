@@ -21,13 +21,13 @@ reviewed_by: ""
 :::
 
 ::: answer chk:gsub-lie-subgroups
-1. Per esempio $\{ (t, \sqrt 2 \, t) : |t| < 1/2 \}$. Contiene $(0, 0)$ e ogni intorno aperto di $T^2$ in $(0, 0)$ contiene punti di ritorno della retta con $|t| \ge 1$.
+1. Per esempio $\{ (t, \sqrt 2 \, t) : |t| < 1/2 \}$. Contiene $(0, 0)$ e ogni intorno aperto di $(0, 0)$ in $T^2$ contiene punti di ritorno della retta con $|t| \ge 1$.
 2. Sì. È numerabile, quindi come spazio discreto è una varietà di dimensione $0$ con base numerabile. L'inclusione è un'immersione e l'algebra di Lie è $0$.
-3. $F(K)$ è un sottogruppo di Lie, e $K$ ha una base numerabile perché un numero finito di carte la ricopre. $F(K)$ è compatta, quindi è chiusa. Per la @prop:gsub-embedded-closed è immersa.
+3. $F(K)$ è un sottogruppo di Lie, e $K$ ha una base numerabile perché un numero finito di carte lo ricopre. $F(K)$ è compatto, quindi è chiuso. Per la @prop:gsub-embedded-closed è una sottovarietà regolare.
 :::
 
 ::: answer chk:gsub-quotients
-1. Un laterale è formato da tutte le matrici con un dato determinante. La dimensione è $1$ e il gruppo è $\mathbb{R}^\times$, per il $\det$ e per la parte 2 del @cor:gsub-quotient-group.
+1. Una classe laterale è formata da tutte le matrici con un dato determinante. La dimensione è $1$ e il gruppo è $\mathbb{R}^\times$, con $\det$ e la parte 2 del @cor:gsub-quotient-group.
 2. $\mathfrak{h} = \mathfrak{g}$, quindi $G/H$ ha dimensione $0$. È un insieme discreto di punti.
 3. L'omomorfismo $z \mapsto |z|$ da $\mathbb{C}^*$ su $\mathbb{R}_{>0}$.
 :::
@@ -45,7 +45,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:gsub-pi1
-1. La sfera è $S^2$ e per il @lem:gsub-sphere-maps serve $m \ge 3$. Quindi $\pi_1(SO(2)) \to \pi_1(SO(3))$ è suriettiva ma non iniettiva.
+1. La sfera è $S^2$ e nel @lem:gsub-sphere-maps serve $m \ge 3$. Quindi $\pi_1(SO(2)) \to \pi_1(SO(3))$ è suriettiva ma non iniettiva.
 2. $\mathbb{Z} \times \mathbb{Z}/2$, per la @prop:fgrp-product.
 3. $V_2(\mathbb{C}^3) = SU(3)/SU(1) = SU(3)$.
 :::
@@ -85,17 +85,17 @@ Se $H$ è chiuso, usa il @thm:gsub-quotient. Se $G/H$ è uno spazio di Hausdorff
 :::
 
 ::: solution exr:gsub-connected-quotient
-Supponi che $H$ e $G/H$ siano connessi. Nella successione $\pi_0(H) \to \pi_0(G) \to \pi_0(G/H)$ del @thm:gsub-exact-sequence il primo e l'ultimo insieme hanno un solo elemento. Quindi ogni elemento di $\pi_0(G)$ va al punto base e viene da $\pi_0(H)$. Quindi $\pi_0(G)$ ha un solo elemento. La inversa è falsa per $H$: $\mathbb{Z} \subset \mathbb{R}$ non è connesso. Per $G/H$ è vera, poiché $G/H$ è l'immagine continua di $G$.
+Supponi che $H$ e $G/H$ siano connessi. Nella successione $\pi_0(H) \to \pi_0(G) \to \pi_0(G/H)$ del @thm:gsub-exact-sequence il primo e l'ultimo insieme hanno un solo elemento. Quindi ogni elemento di $\pi_0(G)$ va al punto base e viene da $\pi_0(H)$. Quindi $\pi_0(G)$ ha un solo elemento. Il viceversa è falso per $H$: $\mathbb{Z} \subset \mathbb{R}$ non è connesso. Per $G/H$ è vera, poiché $G/H$ è l'immagine continua di $G$.
 :::
 
 ::: solution exr:gsub-complex-structures
-Sia $J$ ortogonale con $J^2 = -I$. Allora $J^{\mathsf{T}} = J^{-1} = -J$. Quindi $u = Je_1$ è un vettore unitario con $u \cdot e_1 = 0$, un punto della sfera $S^2$ in $e_1^\perp = \mathbb{R}^3$. $J$ manda il piano $E$ generato da $e_1$ e $u$ in se stesso, e quindi $E^\perp$ in se stesso. Su $E^\perp$ è una rotazione di $90^\circ$ in una delle due direzioni. La base $e_1, u, w, Jw$ con $w \in E^\perp$ ha l'orientazione di $\mathbb{R}^4$ esattamente per una direzione. Quindi per ogni $u \in S^2$ esiste esattamente un $J$ con l'orientazione giusta.
+Sia $J$ ortogonale con $J^2 = -I$. Allora $J^{\mathsf{T}} = J^{-1} = -J$. Quindi $u = Je_1$ è un versore con $u \cdot e_1 = 0$, un punto della sfera $S^2$ in $e_1^\perp = \mathbb{R}^3$. $J$ manda il piano $E$ generato da $e_1$ e $u$ in se stesso, e quindi $E^\perp$ in se stesso. Su $E^\perp$ è una rotazione di $90^\circ$ in una delle due direzioni. La base $e_1, u, w, Jw$ con $w \in E^\perp$ ha l'orientazione di $\mathbb{R}^4$ esattamente per una direzione. Quindi per ogni $u \in S^2$ esiste esattamente un $J$ con l'orientazione giusta.
 
 Sia $\mathcal{J}$ l'insieme di queste matrici $J$. Il gruppo $SO(3)$ delle rotazioni di $\mathbb{R}^4$ che fissano $e_1$ agisce su $\mathcal{J}$ con $AJA^{-1}$, e l'applicazione $J \mapsto Je_1$ soddisfa $AJA^{-1}e_1 = A(Je_1)$. Poiché $SO(3)$ è transitiva su $S^2$ e l'applicazione è biiettiva, è transitiva su $\mathcal{J}$. Gli stabilizzatori di $J$ e di $Je_1$ sono uguali. Quindi per la @prop:gsub-orbit $\mathcal{J}$ è una sottovarietà regolare dello spazio delle matrici, come orbita compatta, e $\mathcal{J} \cong SO(3)/SO(2) \cong S^2$. Una riflessione di $\mathbb{R}^4$ trasforma $\mathcal{J}$ nell'insieme corrispondente all'altra orientazione. Lo spazio di tutte le matrici $J$ ortogonali è l'unione di due sfere disgiunte.
 :::
 
 ::: solution exr:gsub-opq-compact
-Il gruppo $K = O(p) \times O(q)$ delle matrici $\operatorname{diag}(B, C)$ è un sottogruppo compatto. Sia $L \supseteq K$ un sottogruppo compatto e $A \in L$. $R = \operatorname{diag}(-I_p, I_q) = -I_{p,q}$ sta in $K$. Da $A^{\mathsf{T}}I_{p,q}A = I_{p,q}$ si ricava $A^{-1} = I_{p,q}A^{\mathsf{T}}I_{p,q}$. Quindi $B = RA^{-1}RA = A^{\mathsf{T}}A$ sta in $L$. È definita positiva. Se avesse un autovalore $\lambda \ne 1$, le potenze $B^m \in L$ con $m \in \mathbb{Z}$ sarebbero non limitate. Quindi $A^{\mathsf{T}}A = I$. Allora $A$ commuta con $I_{p,q}$, e $A \in K$ come nella dimostrazione del @cor:gsub-components.
+Il gruppo $K = O(p) \times O(q)$ delle matrici $\operatorname{diag}(B, C)$ è un sottogruppo compatto. Sia $L \supseteq K$ un sottogruppo compatto e $A \in L$. $R = \operatorname{diag}(-I_p, I_q) = -I_{p,q}$ sta in $K$. Da $A^{\mathsf{T}}I_{p,q}A = I_{p,q}$ si ricava $A^{-1} = I_{p,q}A^{\mathsf{T}}I_{p,q}$. Quindi $B = RA^{-1}RA = A^{\mathsf{T}}A$ sta in $L$. È definita positiva. Se avesse un autovalore $\lambda \ne 1$, le potenze $B^m \in L$ con $m \in \mathbb{Z}$ sarebbero illimitate. Quindi $A^{\mathsf{T}}A = I$. Allora $A$ commuta con $I_{p,q}$, e $A \in K$ come nella dimostrazione del @cor:gsub-components.
 :::
 
 ::: solution exr:gsub-gl-pi1
@@ -105,11 +105,11 @@ Per il @thm:gsub-polar, $GL(n, \mathbb{R}) \cong O(n) \times \mathfrak{p}$, dove
 ::: solution exr:gsub-frames
 $T^1S^2$ è la varietà di Stiefel $V_2(\mathbb{R}^3)$, l'insieme delle coppie $(p, v)$ di vettori ortonormali. Il gruppo $SO(3)$ agisce transitivamente. Se $A$ fissa $p$ e $v$, allora fissa $p \times v$, e $A = I$. Quindi $A \mapsto (Ae_1, Ae_2)$ è un diffeomorfismo $SO(3) \to T^1S^2$ per la @prop:gsub-orbit.
 
-L'applicazione $(p, v) \mapsto p$ è $A \mapsto Ae_1$, un fibrato principale con gruppo $SO(2)$. Sia $s$ un inverso destro continuo. Allora $(p, h) \mapsto s(p)h$ è un omeomorfismo $S^2 \times SO(2) \to SO(3)$, con inverso $A \mapsto (Ae_1, s(Ae_1)^{-1}A)$. Ma $\pi_1(S^2 \times SO(2)) \cong \mathbb{Z}$ e $\pi_1(SO(3)) \cong \mathbb{Z}/2$, una contraddizione. Se un campo vettoriale continuo $X$ su $S^2$ non avesse zeri, allora $p \mapsto (p, X(p)/|X(p)|)$ sarebbe una tale applicazione. Quindi ogni campo vettoriale continuo su $S^2$ ha uno zero.
+L'applicazione $(p, v) \mapsto p$ è $A \mapsto Ae_1$, un fibrato principale con gruppo $SO(2)$. Sia $s$ un'inversa destra continua. Allora $(p, h) \mapsto s(p)h$ è un omeomorfismo $S^2 \times SO(2) \to SO(3)$, con inverso $A \mapsto (Ae_1, s(Ae_1)^{-1}A)$. Ma $\pi_1(S^2 \times SO(2)) \cong \mathbb{Z}$ e $\pi_1(SO(3)) \cong \mathbb{Z}/2$, e questa è una contraddizione. Se un campo vettoriale continuo $X$ su $S^2$ non avesse zeri, allora $p \mapsto (p, X(p)/|X(p)|)$ sarebbe un'inversa destra continua. Quindi ogni campo vettoriale continuo su $S^2$ ha uno zero.
 :::
 
 ::: solution exr:gsub-so12
-Il gruppo conserva $c = x_0^2 - x_1^2 - x_2^2$. Per il @thm:gsub-polar è generato da $K = S(O(1) \times O(2))$ e dagli boost $e^X$. La matrice $D = \operatorname{diag}(-1, 1, -1)$ sta in $SO(1, 2)$. Le rotazioni di $(x_1, x_2)$ e i boost portano ogni punto in un punto con $x_2 = 0$ e poi lungo un'iperbole o un semidritto del piano di $x_0, x_1$. Troviamo così queste orbite:
+Il gruppo conserva $c = x_0^2 - x_1^2 - x_2^2$. Per il @thm:gsub-polar è generato da $K = S(O(1) \times O(2))$ e dai boost $e^X$. La matrice $D = \operatorname{diag}(-1, 1, -1)$ sta in $SO(1, 2)$. Le rotazioni di $(x_1, x_2)$ e i boost portano ogni punto in un punto con $x_2 = 0$ e poi lungo un'iperbole o una semiretta del piano $x_0, x_1$. Troviamo così queste orbite:
 
 | orbita | punto | stabilizzatore |
 | --- | --- | --- |
@@ -118,9 +118,9 @@ Il gruppo conserva $c = x_0^2 - x_1^2 - x_2^2$. Per il @thm:gsub-polar è genera
 | $c = 0$, il cono privo di $0$ | $(1, 1, 0)$ | $\mathbb{R}$ |
 | $c < 0$, una falda | $(0, 0, \sqrt{-c})$ | $SO(1, 1)$ |
 
-La matrice $D$ scambia i due fogli e i due semi coni. Una matrice che fissa $(\sqrt c, 0, 0)$ manda il piano $x_0 = 0$ in se stessa, quindi è $\operatorname{diag}(1, B)$ con $B \in SO(2)$. Una matrice che fissa $(0, 0, \sqrt{-c})$ è $\operatorname{diag}(B, 1)$ con $B \in SO(1, 1)$. Sia $A$ una matrice che fissa $v = (1, 1, 0)$. Allora $A$ manda il piano $v^\perp$, generato da $v$ ed $e_2$, in se stesso, e $Ae_2 = \varepsilon e_2 + sv$ con $\varepsilon = \pm 1$. Sia $w = (1, -1, 0)$. I prodotti di $Aw$ con se stesso, con $v$ e con $Ae_2$ sono $0$, $2$ e $0$. Ponendo $Aw = \alpha v + \beta w + \gamma e_2$, il secondo dà $\beta = 1$, il terzo $\gamma = 2\varepsilon s$ e il primo $4\alpha = \gamma^2$. Quindi $\alpha = s^2$ e $\det A = \varepsilon$ dà $\varepsilon = 1$. Queste matrici formano un gruppo isomorfo a $\mathbb{R}$, parametrizzato da $s$.
+La matrice $D$ scambia le due falde e i due semiconi. Una matrice che fissa $(\sqrt c, 0, 0)$ manda il piano $x_0 = 0$ in se stesso, quindi è $\operatorname{diag}(1, B)$ con $B \in SO(2)$. Una matrice che fissa $(0, 0, \sqrt{-c})$ è $\operatorname{diag}(B, 1)$ con $B \in SO(1, 1)$. Sia $A$ una matrice che fissa $v = (1, 1, 0)$. Allora $A$ manda il piano $v^\perp$, generato da $v$ ed $e_2$, in se stesso, e $Ae_2 = \varepsilon e_2 + sv$ con $\varepsilon = \pm 1$. Sia $w = (1, -1, 0)$. I prodotti di $Aw$ con se stesso, con $v$ e con $Ae_2$ sono $0$, $2$ e $0$. Ponendo $Aw = \alpha v + \beta w + \gamma e_2$, il secondo dà $\beta = 1$, il terzo $\gamma = 2\varepsilon s$ e il primo $4\alpha = \gamma^2$. Quindi $\alpha = s^2$ e $\det A = \varepsilon$ dà $\varepsilon = 1$. Queste matrici formano un gruppo isomorfo a $\mathbb{R}$, parametrizzato da $s$.
 
-La componente dell'identità non scambia i fogli. Le sue orbite sono $\{0\}$, i singoli fogli per $c > 0$, i due semi coni e gli iperboloidi con $c < 0$. Per questi ultimi lo stabilizzatore è la componente dell'identità di $SO(1, 1)$, che è isomorfa a $\mathbb{R}$. Gli altri stabilizzatori nella tabella stanno nella componente dell'identità, tranne per $c = 0$ nel punto $0$.
+La componente dell'identità non scambia le falde. Le sue orbite sono $\{0\}$, le singole falde per $c > 0$, i due semiconi e gli iperboloidi con $c < 0$. Per questi ultimi lo stabilizzatore è la componente dell'identità di $SO(1, 1)$, che è isomorfa a $\mathbb{R}$. Gli altri stabilizzatori nella tabella stanno nella componente dell'identità, tranne per $c = 0$ nel punto $0$.
 :::
 
 ::: solution exr:gsub-sp-u
@@ -128,7 +128,7 @@ Sia $A \in Sp(2n, \mathbb{R}) \cap O(2n)$. Da $A^{\mathsf{T}}J_nA = J_n$ e $A^{\
 :::
 
 ::: solution exr:gsub-lagrangian
-Su un sottospazio lagrangiano $L$ la forma $v^*w$ è reale. Quindi una base ortonormale dello spazio reale $L$ è una base ortonormale di $\mathbb{C}^n$ su $\mathbb{C}$, e esiste un $g \in U(n)$ tale che $L = g\mathbb{R}^n$. Viceversa ogni $g\mathbb{R}^n$ è lagrangiano. Quindi $U(n)$ agisce transitivamente. Una matrice unitaria che manda $\mathbb{R}^n$ in se stessa è reale, quindi lo stabilizzatore di $\mathbb{R}^n$ è $O(n)$, e $\Lambda(n) = U(n)/O(n)$.
+Su un sottospazio lagrangiano $L$ la forma $v^*w$ è reale. Quindi una base ortonormale dello spazio reale $L$ è una base ortonormale di $\mathbb{C}^n$ su $\mathbb{C}$, ed esiste un $g \in U(n)$ tale che $L = g\mathbb{R}^n$. Viceversa ogni $g\mathbb{R}^n$ è lagrangiano. Quindi $U(n)$ agisce transitivamente. Una matrice unitaria che manda $\mathbb{R}^n$ in se stesso è reale, quindi lo stabilizzatore di $\mathbb{R}^n$ è $O(n)$, e $\Lambda(n) = U(n)/O(n)$.
 
 $SU(n)$ è semplicemente connesso e $SO(n)$ è connesso. Per la successione esatta $\pi_1(SU(n)) \to \pi_1(SU(n)/SO(n)) \to \pi_0(SO(n))$, lo spazio $SU(n)/SO(n)$ è semplicemente connesso.
 
@@ -150,27 +150,27 @@ Prendi le sfere dell'@eq:gsub-stiefel, con $H$ stabilizzatore di un versore $e$.
 ::: solution exr:gsub-sphere-groups
 1\. $SO(n)$ è transitiva su $S^{n-1}$ per $n \ge 2$, con stabilizzatore $SO(n - 1)$. $SO(1)$ è banale e $S^0$ ha due punti. $SU(n)$ è transitiva su $S^{2n-1}$ per $n \ge 2$, con stabilizzatore $SU(n - 1)$. $SU(1)$ è banale e $S^1$ non è un punto. $Sp(n)$ è transitiva su $S^{4n-1}$ per ogni $n \ge 1$, con stabilizzatore $Sp(n - 1)$. La dimostrazione che le azioni sono transitive si trova nella @sec:gsub-orbits: completa $v$ a una base ortonormale e cambia l'ultimo vettore se il determinante deve essere $1$.
 
-2\. Sia $E$ lo spazio reale delle matrici $M = \begin{pmatrix} x & y \\ \bar y & -x \end{pmatrix}$ con $x \in \mathbb{R}$ e $y \in \mathbb{H}$, di dimensione $5$. Allora $M^2 = (x^2 + |y|^2)I$. Per un vettore unitario $v = (a, b) \in \mathbb{H}^2$ la matrice
+2\. Sia $E$ lo spazio reale delle matrici $M = \begin{pmatrix} x & y \\ \bar y & -x \end{pmatrix}$ con $x \in \mathbb{R}$ e $y \in \mathbb{H}$, di dimensione $5$. Allora $M^2 = (x^2 + |y|^2)I$. Per un versore $v = (a, b) \in \mathbb{H}^2$ la matrice
 $$ 2vv^* - I = \begin{pmatrix} |a|^2 - |b|^2 & 2a\bar b \\ 2b\bar a & |b|^2 - |a|^2 \end{pmatrix} $$
-sta in $E$ con $x^2 + |y|^2 = (|a|^2 + |b|^2)^2 = 1$. Ogni vettore unitario $(x, y)$ di $E$ si ottiene così. Per $x \ne -1$ poni $a = \sqrt{(1 + x)/2}$ e $b = \bar y/(2a)$, e per $x = -1$ poni $a = 0$ e $b = 1$. Per $g \in Sp(2)$ si ha $g(2vv^* - I)g^* = 2(gv)(gv)^* - I$. Quindi $Sp(2)$ agisce sulla sfera unitaria $S^4$ di $E$, e transitivamente perché lo è sui vettori unitari $v$. Lo stabilizzatore di $2e_1e_1^* - I = \operatorname{diag}(1, -1)$ è formato dalle $g$ che commutano con questa matrice, le matrici diagonali. È $Sp(1) \times Sp(1)$, e $10 - 6 = 4$.
+sta in $E$ con $x^2 + |y|^2 = (|a|^2 + |b|^2)^2 = 1$. Ogni versore $(x, y)$ di $E$ si ottiene così. Per $x \ne -1$ poni $a = \sqrt{(1 + x)/2}$ e $b = \bar y/(2a)$, e per $x = -1$ poni $a = 0$ e $b = 1$. Per $g \in Sp(2)$ si ha $g(2vv^* - I)g^* = 2(gv)(gv)^* - I$. Quindi $Sp(2)$ agisce sulla sfera unitaria $S^4$ di $E$, e transitivamente perché lo è sui versori $v$. Lo stabilizzatore di $2e_1e_1^* - I = \operatorname{diag}(1, -1)$ è formato dalle $g$ che commutano con questa matrice, le matrici diagonali. È $Sp(1) \times Sp(1)$, e $10 - 6 = 4$.
 
-3\. $G/H \cong S^m$ per la @prop:gsub-orbit. Per $m \ge 3$ il gruppo $\pi_1(S^m)$ è banale e ogni applicazione $S^2 \to S^m$ è omotopica a un'applicazione costante (@lem:gsub-sphere-maps). Quindi il @thm:gsub-exact-sequence dà le successioni esatte
+3\. $G/H \cong S^m$ per la @prop:gsub-orbit. Per $m \ge 3$ il gruppo $\pi_1(S^m)$ è banale e ogni applicazione $S^2 \to S^m$ è omotopa a un'applicazione costante (@lem:gsub-sphere-maps). Quindi il @thm:gsub-exact-sequence dà le successioni esatte
 $$ 1 \to \pi_1(H) \to \pi_1(G) \to 1 , \qquad 1 \to \pi_0(H) \to \pi_0(G) = 1 . $$
 Quindi $H$ è connesso con $\pi_1(H) \cong \pi_1(G)$. Sia $G = T^n = \mathbb{R}^n/\mathbb{Z}^n$. Sia $\mathfrak{h} \subseteq \mathbb{R}^n$ l'algebra di Lie di $H$. L'applicazione $\exp \colon \mathfrak{h} \to H$ è un omomorfismo ed è suriettiva per il @thm:gexp-abelian. Quindi $H \cong \mathfrak{h}/\Lambda$ con $\Lambda = \mathfrak{h} \cap \mathbb{Z}^n$. Lo spazio $\mathfrak{h}$ è semplicemente connesso. Quindi la successione esatta di $\mathfrak{h} \to \mathfrak{h}/\Lambda$ dà $\Lambda \cong \pi_1(H) \cong \pi_1(T^n) \cong \mathbb{Z}^n$. Allora $\Lambda \subseteq \mathbb{Z}^n$ ha $n$ elementi che sono indipendenti su $\mathbb{Z}$. Sono anche indipendenti su $\mathbb{R}$, perché il loro determinante non è $0$. Quindi $\mathfrak{h} = \mathbb{R}^n$ e $H = G$, quindi $G/H$ è un punto e non $S^m$.
 :::
 
 ::: solution exr:gsub-arcwise
-Chiama $H-curva$ una curva $c$ come nell'esercizio, e sia $\mathfrak{h}$ l'insieme di tutti i $c'(0)$.
+Chiama $H$-curva una curva $c$ come nell'esercizio, e sia $\mathfrak{h}$ l'insieme di tutti i $c'(0)$.
 
-*$\mathfrak{h}$ è una sottoalgebra.* Se $c, d$ sono curve in $H$, allora anche $c(t)d(t)$ lo è, con derivata $c'(0) + d'(0)$ in $0$. La curva $c(t)^{-1}$ dà $-c'(0)$. Per $\lambda > 0$ sia $\varphi \colon [0, 1] \to [0, 1]$ liscia con $\varphi(t) = \lambda t$ vicino a $0$. Allora $c(\varphi(t))$ dà $\lambda c'(0)$. Quindi $\mathfrak{h}$ è uno spazio vettoriale. Per $h \in H$ la curva $hd(t)h^{-1}$ dà $\operatorname{Ad}(h)\mathfrak{h} \subseteq \mathfrak{h}$. Quindi $\operatorname{Ad}(c(s))d'(0)$ è una curva in $\mathfrak{h}$. La sua derivata in $s = 0$ è $[c'(0), d'(0)]$ per il @thm:gliea-ad, quindi questa sta in $\mathfrak{h}$.
+*$\mathfrak{h}$ è una sottoalgebra.* Se $c, d$ sono $H$-curve, allora anche $c(t)d(t)$ lo è, con derivata $c'(0) + d'(0)$ in $0$. La curva $c(t)^{-1}$ dà $-c'(0)$. Per $\lambda > 0$ sia $\varphi \colon [0, 1] \to [0, 1]$ liscia con $\varphi(t) = \lambda t$ vicino a $0$. Allora $c(\varphi(t))$ dà $\lambda c'(0)$. Quindi $\mathfrak{h}$ è uno spazio vettoriale. Per $h \in H$ la curva $hd(t)h^{-1}$ dà $\operatorname{Ad}(h)\mathfrak{h} \subseteq \mathfrak{h}$. Quindi $\operatorname{Ad}(c(s))d'(0)$ è una curva in $\mathfrak{h}$. La sua derivata in $s = 0$ è $[c'(0), d'(0)]$ per il @thm:gliea-ad, quindi questa sta in $\mathfrak{h}$.
 
 Per la @prop:lgp-subalgebra, che il Capitolo 4 dimostra completamente, esiste un sottogruppo di Lie connesso $H'$ di $G$ con algebra di Lie $\mathfrak{h}$. Mostriamo che $H = H'$.
 
 *$H \subseteq H'$.* Sia $c$ una $H$-curva. Per $t < 1$ la curva $s \mapsto c(t)^{-1}c(t + s)$ ha valori in $H$ e parte da $e$. Dopo un cambio di parametro come sopra, è una $H$-curva. Quindi il vettore $X(t) = d(L_{c(t)^{-1}})c'(t)$ sta in $\mathfrak{h}$. Per $t = 1$ questo vale per continuità. Considera l'equazione $u'(t) = d(L_{u(t)})X(t)$ con $u(0) = e$ nel gruppo di Lie $H'$. Le sue soluzioni esistono per tempi che non dipendono dal punto iniziale, perché le traslazioni a sinistra portano soluzioni in soluzioni, e $[0, 1]$ è compatto. Quindi $u$ esiste su $[0, 1]$. In $G$ le curve $u$ e $c$ soddisfano la stessa equazione con la stessa condizione iniziale, quindi $c = u$ per la parte 3 del @lem:gexp-left-velocity. Quindi $c(1) \in H'$, e $c$ è liscia come curva in $H'$.
 
-*$H' \subseteq H$.* Scegli le curve in $H$ $c_1, \dots, c_k$ tali che le $c_i'(0)$ formino una base di $\mathfrak{h}$. Per l'ultimo passo sono curve lisce in $H'$. Le estendiamo a curve lisce in $H'$ su un intervallo $(-\varepsilon, 1]$. L'applicazione $(t_1, \dots, t_k) \mapsto c_1(t_1) \cdots c_k(t_k)$ in $H'$ ha differenziale invertibile in $0$. Quindi in un intorno di $0$ è un diffeomorfismo su un insieme aperto di $H'$. L'immagine dei punti con tutte le $t_i > 0$ è un sottoinsieme aperto non vuoto di $H'$, e sta in $H$. Quindi $H$ è un sottogruppo di $H'$ con un punto interno. Per traslazione $H$ è aperto in $H'$. Poiché $H'$ è connesso, $H = H'$ per la @prop:gliea-components.
+*$H' \subseteq H$.* Scegli delle $H$-curve $c_1, \dots, c_k$ tali che le $c_i'(0)$ formino una base di $\mathfrak{h}$. Per il passo precedente sono curve lisce in $H'$. Le estendiamo a curve lisce in $H'$ su un intervallo $(-\varepsilon, 1]$. L'applicazione $(t_1, \dots, t_k) \mapsto c_1(t_1) \cdots c_k(t_k)$ in $H'$ ha differenziale invertibile in $0$. Quindi in un intorno di $0$ è un diffeomorfismo su un insieme aperto di $H'$. L'immagine dei punti con tutte le $t_i > 0$ è un sottoinsieme aperto non vuoto di $H'$, e sta in $H$. Quindi $H$ è un sottogruppo di $H'$ con un punto interno. Per traslazione $H$ è aperto in $H'$. Poiché $H'$ è connesso, $H = H'$ per la @prop:gliea-components.
 
-Se le curve sono solo continue, la dimostrazione è diversa. Le note la indicano.
+Se le curve sono solo continue, la dimostrazione è diversa. Le note dicono dove si trova.
 :::
 
 ::: solution exr:gsub-cubic-orbits
@@ -193,7 +193,7 @@ La dimensione di un'orbita è al più $\dim SL(3, \mathbb{R}) = 8$. Quindi nessu
 :::
 
 ::: solution exr:gsub-lean
-Ogni punto $g$ esterno a $H$ ha l'intorno $\{ x : g^{-1}x \in H \}$. Se un $x$ di questo tipo appartenesse a $H$, allora $g = x(g^{-1}x)^{-1}$ appartrebbe a $H$.
+Ogni punto $g$ esterno a $H$ ha l'intorno $\{ x : g^{-1}x \in H \}$. Se un $x$ di questo tipo stesse in $H$, allora $g = x(g^{-1}x)^{-1}$ starebbe in $H$.
 
 ```lean
 import Mathlib.Topology.Algebra.Group.Basic

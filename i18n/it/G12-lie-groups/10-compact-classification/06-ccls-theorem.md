@@ -102,7 +102,7 @@ $$ SU(2) \times U(1)^k , \qquad SO(3) \times U(1)^k , \qquad U(2) \times U(1)^{k
 :::
 
 ::: proof
-Classifichiamo le coppie $\alpha \in X$, $\alpha^\vee \in X^\vee$ con $\langle\alpha, \alpha^\vee\rangle = 2$. Scrivi $\alpha = a\alpha_0$ e $\alpha^\vee = b\beta_0$ con interi $a, b \ge 1$ e elementi $\alpha_0$, $\beta_0$ che non sono $m$ volte un elemento dei rispettivi reticoli per alcun intero $m \ge 2$. Allora $ab\langle\alpha_0, \beta_0\rangle = 2$. Quindi $(a, b)$ è $(2, 1)$, $(1, 2)$ oppure $(1, 1)$. Un isomorfismo conserva $a$ e $b$, quindi i tre casi si escludono a vicenda.
+Classifichiamo le coppie $\alpha \in X$, $\alpha^\vee \in X^\vee$ con $\langle\alpha, \alpha^\vee\rangle = 2$. Scrivi $\alpha = a\alpha_0$ e $\alpha^\vee = b\beta_0$ con interi $a, b \ge 1$ ed elementi $\alpha_0$, $\beta_0$ che non sono $m$ volte un elemento dei rispettivi reticoli per alcun intero $m \ge 2$. Allora $ab\langle\alpha_0, \beta_0\rangle = 2$. Quindi $(a, b)$ è $(2, 1)$, $(1, 2)$ oppure $(1, 1)$. Un isomorfismo conserva $a$ e $b$, quindi i tre casi si escludono a vicenda.
 
 Sia $K \subset X^\vee$ il nucleo di $\alpha_0$, di rango $k$. Nei primi due casi $\alpha_0(\beta_0) = 1$, quindi $X^\vee = \mathbb{Z}\beta_0 \oplus K$. Nella base $\beta_0$ e una base di $K$ si ha $\alpha = (2, 0)$ e $\alpha^\vee = (1, 0)$, oppure $\alpha = (1, 0)$ e $\alpha^\vee = (2, 0)$. Questi sono i dati di $SU(2) \times U(1)^k$ e di $SO(3) \times U(1)^k$.
 

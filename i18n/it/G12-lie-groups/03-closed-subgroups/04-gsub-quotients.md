@@ -1,15 +1,15 @@
 ---
-title: Spazi a classi laterali
+title: Spazi di classi laterali
 source: content/G12-lie-groups/03-closed-subgroups/04-gsub-quotients.md
 source_hash: "9081ac02"
 translator: agent
 reviewed_by: ""
 ---
 
-Sia $H$ un sottogruppo di un gruppo di Lie $G$ e sia $\pi \colon G \to G/H$, $\pi(g) = gH$, l'applicazione nell'insieme delle [[coset|classi laterali]]. Dotiamo $G/H$ della topologia quoziente: un insieme $V \subseteq G/H$ è aperto esattamente quando $\pi^{-1}(V)$ è aperto. Allora $\pi$ è un'applicazione aperta. Infatti se $U \subseteq G$ è aperto, allora $\pi^{-1}(\pi(U)) = UH$ è unione degli insiemi aperti $Uh$.
+Sia $H$ un sottogruppo di un gruppo di Lie $G$ e sia $\pi \colon G \to G/H$, $\pi(g) = gH$, l'applicazione nell'insieme delle [[coset|classi laterali]]. Dotiamo $G/H$ della topologia quoziente: un insieme $V \subseteq G/H$ è aperto esattamente quando $\pi^{-1}(V)$ è aperto. Allora $\pi$ è un'applicazione aperta: se $U \subseteq G$ è aperto, allora $\pi^{-1}(\pi(U)) = UH$ è unione degli insiemi aperti $Uh$.
 
 ::: example ex:gsub-rq (Un quoziente che non è uno spazio di Hausdorff)
-Sia $G = \mathbb{R}$ e $H = \mathbb{Q}$. Un aperto non vuoto $V$ di $\mathbb{R}/\mathbb{Q}$ ha un controimmagine che contiene un intervallo. Questa controimmagine è un'unione di classi laterali $x + \mathbb{Q}$, e ogni classe laterale incontra l'intervallo. Quindi $V$ è tutto lo spazio. Due punti distinti non hanno intorni disgiunti, e $\mathbb{R}/\mathbb{Q}$ non è uno spazio di Hausdorff. Ha tanti punti quanti $\mathbb{R}$.
+Sia $G = \mathbb{R}$ e $H = \mathbb{Q}$. Un aperto non vuoto $V$ di $\mathbb{R}/\mathbb{Q}$ ha una controimmagine che contiene un intervallo. Questa controimmagine è un'unione di classi laterali $x + \mathbb{Q}$, e ogni classe laterale incontra l'intervallo. Quindi $V$ è tutto lo spazio. Due punti distinti non hanno intorni disgiunti, e $\mathbb{R}/\mathbb{Q}$ non è uno spazio di Hausdorff. Ha tanti punti quanti $\mathbb{R}$.
 :::
 
 ## Il teorema
@@ -23,9 +23,9 @@ Sia $H$ un sottogruppo chiuso di un gruppo di Lie $G$.
 :::
 
 ::: proof
-*La topologia.* Le immagini di una base numerabile di $G$ formano una base numerabile di $G/H$, poiché $\pi$ è aperta. Sia $xH \ne yH$. L'insieme $\{ (a, b) \in G \times G : a^{-1}b \in H \}$ è chiuso perché $H$ è chiuso, e $(x, y)$ non vi appartiene. Quindi esistono aperti $A \ni x$ e $B \ni y$ tali che $a^{-1}b \notin H$ per $a \in A$, $b \in B$. Allora $\pi(A)$ e $\pi(B)$ sono aperti e disgiunti.
+*La topologia.* Le immagini di una base numerabile di $G$ formano una base numerabile di $G/H$, poiché $\pi$ è aperta. Sia $xH \ne yH$. L'insieme $\{ (a, b) \in G \times G : a^{-1}b \in H \}$ è chiuso perché $H$ è chiuso, e $(x, y)$ non sta in esso. Quindi esistono aperti $A \ni x$ e $B \ni y$ tali che $a^{-1}b \notin H$ per $a \in A$, $b \in B$. Allora $\pi(A)$ e $\pi(B)$ sono aperti e disgiunti.
 
-*Una fetta.* Prendi $\mathfrak{m}$, $\Phi$ e $W$ dalla dimostrazione del @thm:gsub-closed-subgroup. Quindi $\Phi(Y, X) = \exp Y\exp X$ è un diffeomorfismo di $U_{\mathfrak{m}} \times U_{\mathfrak{h}}$ su $W$, e $H \cap W = \exp U_{\mathfrak{h}}$. Sia $V \subseteq U_{\mathfrak{m}}$ una palla attorno a $0$ abbastanza piccola che $\exp(-Y')\exp Y \in W$ per $Y, Y' \in V$. Affermazione:
+*Una fetta.* Prendi $\mathfrak{m}$, $\Phi$ e $W$ dalla dimostrazione del @thm:gsub-closed-subgroup. Quindi $\Phi(Y, X) = \exp Y\exp X$ è un diffeomorfismo di $U_{\mathfrak{m}} \times U_{\mathfrak{h}}$ su $W$, e $H \cap W = \exp U_{\mathfrak{h}}$. Sia $V \subseteq U_{\mathfrak{m}}$ una palla attorno a $0$ così piccola che $\exp(-Y')\exp Y \in W$ per $Y, Y' \in V$. Affermazione:
 $$ \Psi \colon V \times H \to G , \qquad \Psi(Y, h) = (\exp Y)h $$ {#eq:gsub-tube}
 è un diffeomorfismo su un aperto di $G$.
 
@@ -40,7 +40,7 @@ Quindi il cambio di carte è $\varphi_{g'}^{-1}\varphi_g(Y) = \sigma_{g'}(g\exp 
 *Parti 2 e 3.* L'applicazione $\mathrm{id} \times \pi \colon G \times G \to G \times G/H$ è una submersione suriettiva. L'azione composta con essa è $(g, x) \mapsto \pi(gx)$, che è liscia. Quindi l'azione è liscia per il @cor:sie-characteristic. È transitiva, poiché $g(eH) = gH$. Infine, $d\pi_e$ è suriettiva ed è $0$ su $\mathfrak{h}$ perché $\pi$ è costante su $H$. Le dimensioni mostrano che il nucleo è $\mathfrak{h}$.
 :::
 
-La varietà $G/H$ è chiamata **spazio a classi laterali di un gruppo di Lie**. L'insieme $\exp V$ è una fetta trasversale alle classi laterali (@fig:gsub-slice). Deve essere piccola. Nella figura un segmento trasversale a $H$ più lungo di $1/\sqrt{13}$ incontra qualche classe laterale due volte. Un'applicazione $f$ da $G/H$ a una varietà è liscia esattamente quando $f \circ \pi$ è liscia su $G$, per il @cor:sie-characteristic.
+La varietà $G/H$ si chiama **spazio delle classi laterali di un gruppo di Lie**. L'insieme $\exp V$ è una fetta trasversale alle classi laterali (@fig:gsub-slice). Deve essere piccola. Nella figura un segmento trasversale a $H$ più lungo di $1/\sqrt{13}$ incontra qualche classe laterale due volte. Un'applicazione $f$ da $G/H$ a una varietà è liscia esattamente quando $f \circ \pi$ è liscia su $G$, per il @cor:sie-characteristic.
 
 ::: figure fig:gsub-slice {fig=g12-gsub-slice width=1.0}
 Una fetta per $G = T^2$ e $H = L_{2/3}$. (a) La fetta $\exp V$ è il segmento spesso. Attraversa ogni classe laterale una volta vicino a $H$, quindi $V \times H$ è una striscia sul toro. (b) In $G/H$, una circonferenza, ogni classe laterale è un punto, e la fetta è un arco. È una carta attorno al punto $eH$.
@@ -52,15 +52,15 @@ Una fetta per $G = T^2$ e $H = L_{2/3}$. (a) La fetta $\exp V$ è il segmento sp
 Sia $G$ un gruppo di Lie e $N$ un sottogruppo normale chiuso.
 
 1. $G/N$ è un gruppo di Lie. L'algebra di Lie $\mathfrak{n}$ di $N$ è un ideale di $\mathfrak{g}$, e l'algebra di Lie di $G/N$ è $\mathfrak{g}/\mathfrak{n}$.
-2. Sia $F \colon G \to G'$ un omomorfismo di gruppi di Lie. Allora $G/\ker F$ è isomorfo all'immagine $F(G)$, un sottogruppo di Lie di $G'$. Se $F$ è suriettiva e $G$ ha una base numerabile, allora $G/\ker F \cong G'$.
+2. Sia $F \colon G \to G'$ un omomorfismo di gruppi di Lie. Allora $G/\ker F$ è isomorfo all'immagine $F(G)$, un sottogruppo di Lie di $G'$. Se $F$ è suriettivo e $G$ ha una base numerabile, allora $G/\ker F \cong G'$.
 3. Sia $H$ un sottogruppo chiuso con base numerabile, tale che $HN$ sia chiuso. Allora $H/(H \cap N) \cong HN/N$.
 4. Sia $M \supseteq N$ un sottogruppo normale chiuso di $G$, dove $G$ ha una base numerabile. Allora $(G/N)/(M/N) \cong G/M$.
 :::
 
 ::: proof
-1\. Il prodotto di $G/N$ composto con la submersione suriettiva $\pi \times \pi$ è $(x, y) \mapsto \pi(xy)$, che è liscia. Quindi il prodotto è liscio per il @cor:sie-characteristic, e allo stesso modo l'inverso. Ora $\pi$ è un omomorfismo di gruppi di Lie, e $d\pi_e$ è un omomorfismo di algebre di Lie. È suriettivo con nucleo $\mathfrak{n}$, quindi $\mathfrak{n}$ è un ideale e $\mathfrak{g}/\mathfrak{n}$ è l'algebra di Lie di $G/N$.
+1\. Il prodotto di $G/N$ composto con la submersione suriettiva $\pi \times \pi$ è $(x, y) \mapsto \pi(xy)$, che è liscia. Quindi il prodotto è liscio per il @cor:sie-characteristic, e allo stesso modo l'inverso. Quindi $\pi$ è un omomorfismo di gruppi di Lie, e $d\pi_e$ è un omomorfismo di algebre di Lie. È suriettivo con nucleo $\mathfrak{n}$, quindi $\mathfrak{n}$ è un ideale e $\mathfrak{g}/\mathfrak{n}$ è l'algebra di Lie di $G/N$.
 
-2\. Sia $N = \ker F$, che è chiuso. L'applicazione $\bar F \colon G/N \to G'$, $gN \mapsto F(g)$, è ben definita e iniettiva, e $\bar F \circ \pi = F$ è liscio. Quindi $\bar F$ è un omomorfismo iniettivo di gruppi di Lie, e la sua immagine è un sottogruppo di Lie. Se $F$ è suriettiva, allora $\bar F$ è biiettiva, e si applica il @cor:gliea-bijective.
+2\. Sia $N = \ker F$, che è chiuso. L'applicazione $\bar F \colon G/N \to G'$, $gN \mapsto F(g)$, è ben definita e iniettiva, e $\bar F \circ \pi = F$ è liscio. Quindi $\bar F$ è un omomorfismo iniettivo di gruppi di Lie, e la sua immagine è un sottogruppo di Lie. Se $F$ è suriettivo, allora $\bar F$ è biiettiva, e si applica il @cor:gliea-bijective.
 
 3\. Il gruppo $HN$ è chiuso, quindi è un gruppo di Lie con il sottogruppo normale chiuso $N$. Ogni classe laterale in $HN/N$ ha la forma $hN$. Quindi l'omomorfismo $H \to HN/N$, $h \mapsto hN$, è suriettivo. Il suo nucleo è $H \cap N$. Usa la parte 2.
 
@@ -72,11 +72,11 @@ L'omomorfismo $t \mapsto e^{2\pi it}$ dà $\mathbb{R}/\mathbb{Z} \cong U(1)$. Il
 :::
 
 ::: pitfall pit:gsub-hn
-Attenzione: nella parte 3 l'insieme $HN$ non è per forza chiuso. In $\mathbb{R}$ sia $H = \mathbb{Z}$ e $N = \sqrt 2 \, \mathbb{Z}$. Tutti e due sono chiusi, ma $H + N$ è denso e numerabile. Se uno tra $H$ e $N$ è compatto, allora $HN$ è chiuso.
+Nella parte 3 l'insieme $HN$ non è per forza chiuso. In $\mathbb{R}$ sia $H = \mathbb{Z}$ e $N = \sqrt 2 \, \mathbb{Z}$. Tutti e due sono chiusi, ma $H + N$ è denso e numerabile. Se uno tra $H$ e $N$ è compatto, allora $HN$ è chiuso.
 :::
 
 ::: check chk:gsub-quotients
-1. Quali sono i punti e la dimensione di $GL(n, \mathbb{R})/SL(n, \mathbb{R})$? Nome il gruppo.
+1. Quali sono i punti e la dimensione di $GL(n, \mathbb{R})/SL(n, \mathbb{R})$? Di' che gruppo è.
 2. Sia $H$ aperto in $G$. Descrivi la varietà $G/H$.
 3. Quale omomorfismo mostra che $\mathbb{C}^*/\{ z : |z| = 1 \}$ è isomorfo a $\mathbb{R}_{>0}$?
 :::

@@ -9,7 +9,7 @@ reviewed_by: ""
 Sposta di una posizione le cinque coordinate di un vettore in $\mathbb{R}^5$, mettendo in prima l'ultima. Questa applicazione $Q$ conserva tutte le lunghezze e il suo determinante è $1$. Quindi è una rotazione. Ma ruota di quali angoli? La @fig:mtor-opening lo mostra: $\mathbb{R}^5$ è la somma di una retta fissata da $Q$ e di due piani perpendicolari. Nel primo piano $Q$ ruota di $72^\circ$, nel secondo di $144^\circ$.
 
 ::: figure fig:mtor-opening {fig=g12-mtor-opening width=1.0}
-La traslazione ciclica $Q$ delle coordinate di $\mathbb{R}^5$. I vettori unitari $\mathbf{e}_0, \dots, \mathbf{e}_4$ sono proiettati sui due piani fissati da $Q$, e ogni freccia va da $\mathbf{e}_j$ a $Q\mathbf{e}_j = \mathbf{e}_{j+1}$. A sinistra: una rotazione di $72^\circ$. A destra: una rotazione di $144^\circ$.
+La traslazione ciclica $Q$ delle coordinate di $\mathbb{R}^5$. I versori $\mathbf{e}_0, \dots, \mathbf{e}_4$ sono proiettati sui due piani fissati da $Q$, e ogni freccia va da $\mathbf{e}_j$ a $Q\mathbf{e}_j = \mathbf{e}_{j+1}$. A sinistra: una rotazione di $72^\circ$. A destra: una rotazione di $144^\circ$.
 :::
 
 Ogni rotazione di $\mathbb{R}^5$ ha questa forma. Bastano quindi due angoli per descriverla, a meno della scelta degli assi. Le rotazioni con piani fissi formano un toro $T$ di dimensione $2$ dentro il gruppo $SO(5)$ di dimensione $10$. Ogni elemento di $SO(5)$ è coniugato a un elemento di $T$. E due elementi di $T$ sono coniugati esattamente quando un gruppo finito di otto simmetrie manda uno nell'altro.

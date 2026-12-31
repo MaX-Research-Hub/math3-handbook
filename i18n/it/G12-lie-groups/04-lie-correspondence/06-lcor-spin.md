@@ -12,7 +12,7 @@ Per il @thm:gsub-pi1-classical il gruppo $\pi_1(SO(n))$ ha due elementi per $n \
 Sia $n \ge 3$. Il **gruppo di spin** $\mathrm{Spin}(n)$ è il gruppo rivestimento universale di $SO(n)$.
 :::
 
-È compatto, poiché $SO(n)$ è unione di un numero finito di insiemi coperti equamente compatti, e l'controimmagine di ognuno di essi è formato da due copie di esso. La sua dimensione è $n(n - 1)/2$ ed è unico a meno di isomorfismo su $SO(n)$. Il nucleo di $\mathrm{Spin}(n) \to SO(n)$ è un sottogruppo centrale con due elementi. Per $n \le 6$ il gruppo di spin è un gruppo classico del Capitolo 1, oppure per $n = 4$ è un prodotto di due.
+È compatto, poiché $SO(n)$ è unione di un numero finito di insiemi coperti equamente compatti, e la controimmagine di ognuno di essi è formato da due copie di esso. La sua dimensione è $n(n - 1)/2$ ed è unico a meno di isomorfismo su $SO(n)$. Il nucleo di $\mathrm{Spin}(n) \to SO(n)$ è un sottogruppo centrale con due elementi. Per $n \le 6$ il gruppo di spin è un gruppo classico del Capitolo 1, oppure per $n = 4$ è un prodotto di due.
 
 ::: theorem thm:lcor-low-rank (Rivestimenti in dimensione bassa) {lean="none: the proof is long and is left to a later pass"}
 Le seguenti applicazioni sono omomorfismi di gruppi di Lie suriettivi sul gruppo a destra, e ogni nucleo ha due elementi.

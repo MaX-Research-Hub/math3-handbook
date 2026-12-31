@@ -25,7 +25,7 @@ Dopo questo capitolo potrai:
 - calcolare le radici ristrette di un gruppo classico con le loro multiplicità;
 - fattorizzare una matrice come $kan$ e come $k_1ak_2$, e dire quali fattori sono unici;
 - integrare su un gruppo semisemplice in queste coordinate;
-- trovare la cella $BwB$ di una matrice e le dimensioni delle celle di una varietà di flag.
+- trovare la cella $BwB$ di una matrice e le dimensioni delle celle di una varietà di bandiere.
 
 ## Prerequisiti
 

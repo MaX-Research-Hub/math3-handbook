@@ -75,7 +75,7 @@ L'ultimo fattore non contiene $\mu$. La stessa formula vale con $\nu$ al posto d
 
 N6 enuncia lo stesso teorema per tutti i gruppi localmente compatti (@thm:rmk-haar). Per essi l'esistenza richiede un'altra costruzione, perché non ci sono forme.
 
-Perché non è comparso alcun segno? Le applicazioni $L_g$ conservano $\omega$ e l'orientazione che essa definisce. Una traslazione a destra può invertire questa orientazione, per esempio quella data da una riflessione in $O(2)$. Ma $|\omega|$ contiene solo valori assoluti, quindi una tale applicazione cambia la misura per un fattore positivo. La Sezione 5.3 trova tale fattore.
+Perché non è comparso alcun segno? Le applicazioni $L_g$ conservano $\omega$ e l'orientazione che essa definisce. Una traslazione a destra può invertire questa orientazione, per esempio quella data da una riflessione in $O(2)$. Ma $|\omega|$ contiene solo valori assoluti, quindi una applicazione di questo tipo cambia la misura per un fattore positivo. La Sezione 5.3 trova tale fattore.
 
 D'ora in poi $\mu_G$ è una misura di Haar a sinistra su $G$. Se $G$ è compatta, scegli quella con $\mu_G(G) = 1$. Se $G$ è discreta e infinita, prendiamo la misura di conteggio. In un integrale su $G$ scriviamo anche $dg$ per $d\mu_G(g)$.
 

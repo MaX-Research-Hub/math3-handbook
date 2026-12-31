@@ -1,0 +1,8 @@
+'(a)~$123$, dimension $0$': '(a)~$123$, dimensione $0$'
+'(b)~$213$, dimension $1$': '(b)~$213$, dimensione $1$'
+'(c)~$132$, dimension $1$': '(c)~$132$, dimensione $1$'
+'(d)~$231$, dimension $2$': '(d)~$231$, dimensione $2$'
+'(e)~$312$, dimension $2$': '(e)~$312$, dimensione $2$'
+'(f)~$321$, dimension $3$': '(f)~$321$, dimensione $3$'
+alt:
+  g12-ncss-bruhat: 'Sei immagini piccole, ognuna con un punto nero su una retta nera e un punto colorato su una retta colorata. Nella prima immagine coincidono sia i punti sia le rette. Nelle due successive coincidono solo le rette, oppure solo i punti. Nelle due immagini seguenti uno dei due punti sta sull''altra retta. Nell''ultima immagine nessuno dei due punti sta sull''altra retta.'

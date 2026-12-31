@@ -1,0 +1,6 @@
+'$\text{normal}$': '$\text{normale}$'
+'$\text{uniform}$': '$\text{uniforme}$'
+'(a)~mean 0, variance 1': '(a)~media 0, varianza 1'
+'(b)~$\operatorname{Exp}(1)$ and $\operatorname{Gamma}(2, 1)$': '(b)~$\operatorname{Exp}(1)$ e $\operatorname{Gamma}(2, 1)$'
+alt:
+  p1-mgf-curves: 'Due riquadri. (a) Tre curve a U passanti per il punto (0, 1) che lì si toccano e si allontanano per t grande; quella normale è la più alta. (b) Due curve crescenti per (0, 1) che crescono rapidamente vicino alla linea verticale tratteggiata t = 1.'

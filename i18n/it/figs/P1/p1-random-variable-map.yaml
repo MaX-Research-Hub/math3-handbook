@@ -1,0 +1,10 @@
+'\textsf{TTT}': '\textsf{TTT}'
+'\textsf{TTH}': '\textsf{TTH}'
+'\textsf{THT}': '\textsf{THT}'
+'\textsf{HTT}': '\textsf{HTT}'
+'\textsf{THH}': '\textsf{THH}'
+'\textsf{HTH}': '\textsf{HTH}'
+'\textsf{HHT}': '\textsf{HHT}'
+'\textsf{HHH}': '\textsf{HHH}'
+alt:
+  p1-random-variable-map: 'A sinistra un ovale Omega con gli otto esiti di tre lanci, da TTT in basso a HHH in alto. A destra una retta numerica verticale con i punti 0, 1, 2 e 3. Una freccia va da ogni esito al suo numero di teste. La parte della retta da 2 in su è spessa e in evidenza, marcata B; i quattro esiti con due o tre teste sono colorati e indicati come controimmagine di B.'

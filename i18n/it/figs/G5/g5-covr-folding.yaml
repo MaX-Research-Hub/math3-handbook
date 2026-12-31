@@ -1,0 +1,2 @@
+alt:
+  g5-covr-folding: 'Tre grafi, con frecce piene a e frecce tratteggate b. Primo: un vertice base 0 pieno con un laccio tratteggiato, due frecce piene tra 0 e un vertice 1 a sinistra, e un triangolo a destra: frecce piene da 0 ai vertici 2 e 3 e una freccia tratteggiata da 2 a 3. Secondo: il vertice 2 è incollato a 1, quindi la freccia tratteggiata va da 1 a 3. Terzo: il vertice 3 è incollato a 1; restano due vertici, uniti da due frecce piene, con un laccio tratteggiato su ognuno.'

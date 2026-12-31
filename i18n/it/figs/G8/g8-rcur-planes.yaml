@@ -1,0 +1,2 @@
+alt:
+  g8-rcur-planes: 'Due riquadri. A sinistra linee di livello in un quadrato, in funzione di due angoli da 0 a 90 gradi. Le linee si piegano attorno ai vertici. I valori sono 1 nei vertici in basso a sinistra e in alto a destra e 0 negli altri due. A destra due curve che si incontrano all''altezza 1/2 per 45 gradi. Una comincia e finisce in 1, l''altra in 0.'

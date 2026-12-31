@@ -1,0 +1,4 @@
+'(a)~one run': '(a)~un''esecuzione'
+'(b)~two bounds': '(b)~due maggiorazioni'
+alt:
+  p1-borel-cantelli-strong: 'Due riquadri. (a) Una curva irregolare tracciata rispetto al logaritmo di n da 1 a 10000, che si stabilisce in una banda sottile attorno a un mezzo. Piccoli tratti sotto l''asse indicano i momenti in cui la curva è fuori dalla banda: molti all''inizio e nessuno dopo circa 1500. (b) Due rette decrescenti su scala logaritmica rispetto a n da 300 a 10000: una retta grigia che decresce lentamente e una retta scura che decresce al doppio della velocità e la incrocia vicino a n = 1875.'

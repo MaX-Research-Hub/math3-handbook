@@ -1,0 +1,6 @@
+'(a)~the union, shaded': '(a)~l''unione, colorata'
+'$\text{sum}$': '$\text{somma}$'
+'$\text{union}$': '$\text{unione}$'
+'(b)~the sum bounds the union': '(b)~la somma maggiora l''unione'
+alt:
+  p1-union-bound: 'Due riquadri. (a) Il quadrato unitario con tre dischi sovrapposti A1, A2, A3; la loro unione è colorata. (b) Due barre: la barra sinistra impila le tre probabilità dei dischi e raggiunge circa 0,46; la barra destra è la probabilità dell''unione, circa 0,35.'

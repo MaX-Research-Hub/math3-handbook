@@ -1,0 +1,2 @@
+alt:
+  p1-ecdf: 'Una funzione a gradini che cresce di 1/20 in ognuno dei 20 punti tra 0 e circa 4, con la curva liscia 1 - e^(-x) accanto. Piccoli tratti sull''asse x indicano i 20 punti. Un breve segmento segna il punto in cui i gradini e la curva distano di più.'

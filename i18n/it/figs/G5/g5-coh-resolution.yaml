@@ -1,0 +1,2 @@
+alt:
+  g5-coh-resolution: 'Tre righe. La riga superiore è una retta numerica con gli interi da -2 a 2, distanziati in modo che ogni intero n stia sopra 3n sulla riga centrale; frecce verticali scendono da n a 3n. La riga centrale è una retta numerica da -7 a 7: i multipli di 3 sono punti neri, gli interi di classe 1 sono punti colorati pieni e quelli di classe 2 sono punti colorati vuoti. La riga inferiore ha tre punti per le classi 0, 1 e 2 di Z/3, con frecce sottili da -3 a 5 sulla riga centrale verso le loro classi.'

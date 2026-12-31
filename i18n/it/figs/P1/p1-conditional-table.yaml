@@ -1,0 +1,3 @@
+'mean': 'media'
+alt:
+  p1-conditional-table: 'Due riquadri. (a) Una tabella con righe x = 0, 1, 2 e colonne y = 0 a 4 contenente i conteggi su 16: 1 2 1 0 0, poi 0 2 4 2 0, poi 0 0 1 2 1. Le somme di riga 4, 8, 4 sono a destra e le somme di colonna 1, 4, 6, 4, 1 in basso. La riga centrale è colorata. (b) Barre in y = 1, 2, 3 con altezze 1/4, 1/2, 1/4, e un triangolo sulla media 2.'

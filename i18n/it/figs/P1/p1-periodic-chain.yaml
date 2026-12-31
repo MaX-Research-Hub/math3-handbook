@@ -1,0 +1,4 @@
+'even states shaded': 'colorati gli stati pari'
+'(a)~the chain': '(a)~la catena'
+alt:
+  p1-periodic-chain: 'Due riquadri. (a) Quattro cerchi 0, 1, 2, 3 in fila, con frecce bidirezionali tra i vicini; i cerchi 0 e 2 sono colorati. (b) Istogramma per n da 0 a 20: per n dispari sono nulli, per n pari calano da 1 verso una linea tratteggiata a 1/4.'

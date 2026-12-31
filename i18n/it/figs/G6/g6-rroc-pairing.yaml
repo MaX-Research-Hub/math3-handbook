@@ -1,0 +1,4 @@
+'function': 'funzione'
+'none': 'nessuna'
+alt:
+  g6-rroc-pairing: 'Una tabella. Le colonne sono v alla meno 1, v alla meno 2, v alla meno 3, v alla meno 4, v alla meno 5. La riga di dx/y ha meno 2 nella colonna v alla meno 3 e 0 nelle altre. La riga di x dx/y ha meno 2 nella colonna v alla meno 1 e 0 nelle altre. L''ultima riga ha le funzioni x, x al quadrato e y nelle colonne 2, 4 e 5, e la parola nessuna nelle colonne 1 e 3.'

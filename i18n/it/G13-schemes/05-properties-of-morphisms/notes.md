@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Storia
 
-Chevalley dimostrò il teorema sulle immagini nel seminario di geometria algebrica del 1955 e 1956 [@chevalley1955, Exposé 7]. Lo stesso exposé contiene la normalizzazione di uno schema nel suo senso, e l'osservazione che un insieme costruibile è chiuso quando è stabile per specializzazione. L'articolo di Zariski sulle corrispondenze birazionali [@zariski1943] è l'origine del nome del @thm:mph-zariski. Grothendieck diede le forme generali con morfismi di presentazione finita: il teorema sulle immagini [@grothendieck1964, Theorem 1.8.4], la propagazione e il teorema principale [@grothendieck1966, Section 8]. Ax trovò la dimostrazione dell'@exr:mph-ax mediante insiemi finiti [@ax1969].
+Chevalley dimostrò il teorema sulle immagini nel seminario di geometria algebrica del 1955 e 1956 [@chevalley1955, Exposé 7]. Lo stesso exposé contiene la normalizzazione di uno schema nel suo senso, e l'osservazione che un insieme costruibile è chiuso quando è stabile per specializzazione. L'articolo di Zariski sulle corrispondenze birazionali [@zariski1943] è l'origine del nome del @thm:mph-zariski. Grothendieck diede le forme generali con morfismi di presentazione finita: il teorema sulle immagini [@grothendieck1964, Teorema 1.8.4], la propagazione e il teorema principale [@grothendieck1966, Sezione 8]. Ax trovò la dimostrazione dell'@exr:mph-ax mediante insiemi finiti [@ax1969].
 
 ## Dove porta
 

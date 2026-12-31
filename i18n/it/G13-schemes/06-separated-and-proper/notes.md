@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Zariski diede una topologia all'insieme di tutte le valutazioni di un campo di funzioni algebriche e dimostrò che questo spazio è quasicompatto [@zariski1944]. Weil costruì le varietà incollando pezzi affini [@weil1946]. Una varietà di questo tipo può non stare in uno spazio proiettivo. Nagata dimostrò che ciascuna di esse è una parte aperta di una completa [@nagata1962b].
 
-Grothendieck parlò di morfismi e non solo di varietà. Definì i morfismi separati con la diagonale nella prima parte degli *Éléments* [@grothendieck1960, Chapter I, Definition 5.4.1]. La definizione di morfismi propri e i due criteri si trovano nella seconda parte [@grothendieck1961a, Definition 5.4.1 and Sections 7.2 and 7.3]. In quella sezione il Corollario 7.3.10 è un criterio per gli schemi integri. Richiede che un anello di valutazione del campo delle funzioni di $X$ domini un anello locale di $X$ se domina uno della base. L'Osservazione 7.3.12 dice che la geometria algebrica classica prende questa come definizione di morfismo proprio.
+Grothendieck parlò di morfismi e non solo di varietà. Definì i morfismi separati con la diagonale nella prima parte degli *Éléments* [@grothendieck1960, Capitolo I, Definition 5.4.1]. La definizione di morfismi propri e i due criteri si trovano nella seconda parte [@grothendieck1961a, Definition 5.4.1 and Sections 7.2 and 7.3]. In quella sezione il Corollario 7.3.10 è un criterio per gli schemi integri. Richiede che un anello di valutazione del campo delle funzioni di $X$ domini un anello locale di $X$ se domina uno della base. L'Osservazione 7.3.12 dice che la geometria algebrica classica prende questa come definizione di morfismo proprio.
 
 ## Dove porta
 

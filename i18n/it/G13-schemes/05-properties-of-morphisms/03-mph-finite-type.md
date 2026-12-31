@@ -151,7 +151,7 @@ La fibra generica è uno schema su un campo, ma decide ciò che accade su un ape
 Per $\operatorname{Spec}\mathbb{Q} \to \operatorname{Spec}\mathbb{Z}$ la fibra generica non è vuota, ma l'immagine non contiene alcun aperto non vuoto. Valgono tutte le altre condizioni del @cor:mph-generic-image. Quale passo della dimostrazione non funziona? Nel @lem:mph-generic-structure un elemento $a$ deve eliminare i denominatori di tutti i generatori e qui i generatori sono infiniti.
 :::
 
-Il teorema ha una versione senza la parola noetheriano. L'immagine di un insieme costruibile mediante un morfismo di presentazione finita è costruibile, con una definizione opportuna di insieme costruibile [@grothendieck1964, Theorem 1.8.4].
+Il teorema ha una versione senza la parola noetheriano. L'immagine di un insieme costruibile mediante un morfismo di presentazione finita è costruibile, con una definizione opportuna di insieme costruibile [@grothendieck1964, Teorema 1.8.4].
 
 ::: check chk:mph-finite-type
 1. Quali di queste $\mathbb{Z}$-algebre sono di tipo finito: $\mathbb{Z}[1/10]$, $\mathbb{Z}_{(5)}$, $\mathbb{Z}[\sqrt{2}]$, $\mathbb{F}_2(t)$?

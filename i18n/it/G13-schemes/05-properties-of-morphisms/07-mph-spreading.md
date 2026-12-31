@@ -54,7 +54,7 @@ L'aperto $V$ non è vuoto, quindi per $S = \operatorname{Spec}\mathbb{Z}$ contie
 Sia $S = Y = \operatorname{Spec}\mathbb{Z}$ e $X = \operatorname{Spec}\mathbb{Q}$. Allora $f_\eta$ è un isomorfismo, ma $f_V$ non è suriettiva per alcun aperto non vuoto $V$.
 :::
 
-Per la versione con la presentazione finita al posto della condizione noetheriana, e per un elenco di ulteriori proprietà, vedi [@grothendieck1966, Theorem 8.10.5]. Lo stesso metodo mostra che uno schema di tipo finito su un campo proviene da uno schema su un anello finitamente generato su $\mathbb{Z}$. Nell'@exr:mph-ax usi questo fatto per dimostrare un teorema sulle varietà complesse con campi finiti.
+Per la versione con la presentazione finita al posto della condizione noetheriana, e per un elenco di ulteriori proprietà, vedi [@grothendieck1966, Teorema 8.10.5]. Lo stesso metodo mostra che uno schema di tipo finito su un campo proviene da uno schema su un anello finitamente generato su $\mathbb{Z}$. Nell'@exr:mph-ax usi questo fatto per dimostrare un teorema sulle varietà complesse con campi finiti.
 
 ::: check chk:mph-spreading
 1. Trova i primi cattivi di $x^2 = 5$. Confronta con la tabella nell'@ex:mph-root-five.

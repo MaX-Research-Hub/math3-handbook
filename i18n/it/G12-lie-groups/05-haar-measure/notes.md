@@ -14,7 +14,7 @@ Crofton studiò rette tracciate a caso in un piano [@crofton1868]. Stewart scris
 
 ## Altri libri
 
-[@knapp2023, Chapter VIII] e [@lee2013, Chapter 16] trattano l'integrazione sui gruppi di Lie e sulle varietà. Per i gruppi compatti vedi [@broeckertomdieck1985, Chapter I] e [@duistermaatkolk2000, Chapter 3].
+[@knapp2023, Capitolo VIII] e [@lee2013, Capitolo 16] trattano l'integrazione sui gruppi di Lie e sulle varietà. Per i gruppi compatti vedi [@broeckertomdieck1985, Capitolo I] e [@duistermaatkolk2000, Capitolo 3].
 
 Alcuni autori chiamano l'inverso del nostro $\Delta_G$ la funzione modulare. Mathlib lo fa in `MeasureTheory.Measure.modularCharacter` [@mathlib2026]. Contiene anche `MeasureTheory.Measure.haarMeasure` e `haarMeasure_unique`, e misure sui quozienti in `Haar/Quotient.lean`.
 

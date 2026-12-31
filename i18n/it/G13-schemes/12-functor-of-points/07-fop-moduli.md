@@ -50,7 +50,7 @@ La piattezza è ciò che tiene insieme le fibre $Z_t$, come hai visto nel Capito
 Sia $S$ uno schema noetheriano e $X$ un sottoschema chiuso di $\mathbb{P}^n_S$. Sugli $S$-schemi localmente noetheriani il funtore di Hilbert di $X$ su $S$ è rappresentato da un'unione disgiunta di schemi $\operatorname{Hilb}^P$, uno per ogni polinomio di Hilbert $P$. Ogni $\operatorname{Hilb}^P$ è proiettivo su $S$.
 :::
 
-La dimostrazione è in [@grothendieck1961b, Section 3], e [@fantechi2005] contiene una dimostrazione con tutti i dettagli. Lo schema è lo *schema di Hilbert* di $X$. Per i sottospazi lineari di $\mathbb{P}^{n - 1}$ di dimensione $r - 1$ è la grassmanniana. Per $P = 1$ è $X$ stesso, perché una famiglia di un punto è una sezione.
+La dimostrazione è in [@grothendieck1961b, Sezione 3], e [@fantechi2005] contiene una dimostrazione con tutti i dettagli. Lo schema è lo *schema di Hilbert* di $X$. Per i sottospazi lineari di $\mathbb{P}^{n - 1}$ di dimensione $r - 1$ è la grassmanniana. Per $P = 1$ è $X$ stesso, perché una famiglia di un punto è una sezione.
 
 ## I fibrati in rette non hanno uno spazio così
 
@@ -64,7 +64,7 @@ Sia $X$ uno schema non vuoto su un campo $k$. Il funtore $T \mapsto \operatornam
 Sia $T = \mathbb{P}^1_k$ con il suo ricoprimento $T = U_0 \cup U_1$, e $\mathcal{L} = q^\ast\mathcal{O}(1)$ per la proiezione $q : X_T \to T$. La restrizione di $\mathcal{O}(1)$ a $U_i$ è banale. Quindi $\mathcal{L}$ e $\mathcal{O}_{X_T}$ hanno le stesse restrizioni a $X_{U_0}$ e a $X_{U_1}$, a meno di isomorfismi. Ma non sono isomorfi. Scegli un punto di $X$ e sia $K$ il suo campo residuo. Questo dà un morfismo $\mathbb{P}^1_K \to X_T$ sopra $T$. Il pullback di $\mathcal{L}$ è $\mathcal{O}(1)$ su $\mathbb{P}^1_K$, e questo fascio non è banale per il @cor:lbd-pic-pn. Quindi $\mathcal{L}$ non è banale.
 :::
 
-Che cosa non va? Un fibrato in rette ha automorfismi, le unità. Con essi puoi incollare fibrati banali e ottenere un fibrato non banale. Un rimedio comune toglie i fibrati che provengono da $T$. Se $X$ è proiettivo e piatto su uno schema localmente noetheriano $S$, con fibre geometriche integre e una sezione $S \to X$, allora uno schema rappresenta $T \mapsto \operatorname{Pic}(X_T)/\operatorname{Pic}(T)$ sugli $S$-schemi localmente noetheriani. È lo *schema di Picard*, e la parte di Kleiman in [@fantechi2005] contiene la dimostrazione. Per le curve si spezza in componenti per grado. In una famiglia piatta proiettiva di curve su una base localmente noetheriana il grado di un fibrato in rette sulle fibre è localmente costante, perché i polinomi di Hilbert di $\mathcal{L}$ e $\mathcal{O}$ lo sono [@hartshorne1977, Section III.9].
+Che cosa non va? Un fibrato in rette ha automorfismi, le unità. Con essi puoi incollare fibrati banali e ottenere un fibrato non banale. Un rimedio comune toglie i fibrati che provengono da $T$. Se $X$ è proiettivo e piatto su uno schema localmente noetheriano $S$, con fibre geometriche integre e una sezione $S \to X$, allora uno schema rappresenta $T \mapsto \operatorname{Pic}(X_T)/\operatorname{Pic}(T)$ sugli $S$-schemi localmente noetheriani. È lo *schema di Picard*, e la parte di Kleiman in [@fantechi2005] contiene la dimostrazione. Per le curve si spezza in componenti per grado. In una famiglia piatta proiettiva di curve su una base localmente noetheriana il grado di un fibrato in rette sulle fibre è localmente costante, perché i polinomi di Hilbert di $\mathcal{L}$ e $\mathcal{O}$ lo sono [@hartshorne1977, Sezione III.9].
 
 ## Moduli
 

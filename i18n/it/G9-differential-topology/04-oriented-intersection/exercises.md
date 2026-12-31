@@ -9,7 +9,7 @@ reviewed_by: ""
 ::: exercise exr:oint-sine {level=1}
 Sia $X$ il grafico di $y = \sin x$ nel piano, orientato verso destra, e sia $Z$ l'asse $x$, orientato verso destra.
 
-1. Trova il segno di ogni intersezione di $X$ con $Z$ con @eq:oint-sign.
+1. Trova il segno di ogni intersezione di $X$ con $Z$ usando @eq:oint-sign.
 2. Prendi la parte di $X$ sopra $[-10, 10]$. Qual è la somma dei segni? Perché non deve essere $0$, e perché la somma su una tale parte può essere solo $-1$, $0$ oppure $1$?
 :::
 

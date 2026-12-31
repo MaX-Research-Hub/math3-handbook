@@ -77,7 +77,7 @@ Quindi su uno schema localmente noetheriano i fasci coerenti sono dati su aperti
 ::: pitfall pit:qcoh-coherent
 Usiamo il termine coerente solo su schemi localmente noetheriani. Su altri spazi anellati un fascio si dice coerente quando è di tipo finito e ogni morfismo $\mathcal{O}_U^n \to \mathcal{F}|_U$, su ogni aperto $U$, ha nucleo di tipo finito. Su uno schema non localmente noetheriano le due condizioni differiscono, e $\mathcal{O}_X$ stesso potrebbe non soddisfare la seconda.
 
-L'immagine diretta di un fascio coerente non è necessariamente coerente. Per $\mathbb{A}^1_k \to \operatorname{Spec} k$ l'immagine diretta di $\mathcal{O}$ è lo spazio vettoriale $k[t]$. Per un morfismo finito è coerente, per la definizione di finito. È coerente per ogni morfismo proprio di schemi localmente noetheriani [@grothendieck1961, Theorem 3.2.1]. Non dimostriamo questo fatto.
+L'immagine diretta di un fascio coerente non è necessariamente coerente. Per $\mathbb{A}^1_k \to \operatorname{Spec} k$ l'immagine diretta di $\mathcal{O}$ è lo spazio vettoriale $k[t]$. Per un morfismo finito è coerente, per la definizione di finito. È coerente per ogni morfismo proprio di schemi localmente noetheriani [@grothendieck1961, Teorema 3.2.1]. Non dimostriamo questo fatto.
 :::
 
 ## Sezioni con poli

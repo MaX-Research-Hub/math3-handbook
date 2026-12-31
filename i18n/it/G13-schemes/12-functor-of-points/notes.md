@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Storia
 
-L'articolo di Yoneda del 1954 riguarda i gruppi di Ext di moduli [@yoneda1954]. Mac Lane diede al lemma il suo nome. La prima parte degli Éléments definisce i punti di uno schema con valori in un altro schema [@grothendieck1960, Section 3.4], e la terza parte contiene una sezione sui funtori rappresentabili [@grothendieck1961, Chapter 0, Section 8]. Nel maggio 1961 Grothendieck tenne una conferenza sugli schemi di Hilbert al Séminaire Bourbaki [@grothendieck1961b]. Vi costruisce schemi a partire dai loro funtori: lo schema dei quozienti di un fascio coerente e, come caso particolare, lo schema di Hilbert. Il suo Corollario 5.3 determina gli spazi tangenti.
+L'articolo di Yoneda del 1954 riguarda i gruppi di Ext di moduli [@yoneda1954]. Mac Lane diede al lemma il suo nome. La prima parte degli Éléments definisce i punti di uno schema con valori in un altro schema [@grothendieck1960, Sezione 3.4], e la terza parte contiene una sezione sui funtori rappresentabili [@grothendieck1961, Capitolo 0, Sezione 8]. Nel maggio 1961 Grothendieck tenne una conferenza sugli schemi di Hilbert al Séminaire Bourbaki [@grothendieck1961b]. Vi costruisce schemi a partire dai loro funtori: lo schema dei quozienti di un fascio coerente e, come caso particolare, lo schema di Hilbert. Il suo Corollario 5.3 determina gli spazi tangenti.
 
 In una conferenza del 1962 Cartier definì un gruppo algebrico come un funtore rappresentabile dalle algebre commutative ai gruppi [@cartier1962]. Questo è il punto di vista della @sec:fop-groups.
 

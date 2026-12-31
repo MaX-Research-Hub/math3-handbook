@@ -76,7 +76,7 @@ Sia $X$ una superficie di Riemann compatta con una funzione meromorfa $f$ che ha
 La fibra sopra $\infty$ dà $\deg f = 1$. Quindi ogni fibra è un punto $p$ con $e_p = 1$, e $f$ è una biiezione. Nella forma normale $f$ è data da $z \mapsto z$ vicino a ogni punto, quindi l'applicazione inversa è olomorfa.
 :::
 
-Quindi una superficie compatta di genere $g \ge 1$ non ha funzioni meromorfe con un solo polo semplice, poiché $\mathbb{P}^1$ ha genere $0$. Per un toro questo è il @cor:ell-no-order-one di N5.
+Quindi una superficie compatta di genere $g \ge 1$ non ha funzioni meromorfe con un solo polo semplice, poiché $\mathbb{P}^1$ ha genere $0$. Per un toro questo è il @cor:ell-no-order-one.
 
 ## Funzioni razionali
 

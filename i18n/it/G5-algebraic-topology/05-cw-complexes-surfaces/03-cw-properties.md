@@ -80,7 +80,7 @@ Sia $A$ un sottocomplesso contraibile di un complesso CW $X$. Allora l'applicazi
 La coppia $(X, A)$ ha la proprietà di estensione dell'omotopia per il @thm:cw-hep. Allora si applica il @thm:htpy-collapse.
 :::
 
-Il quoziente $X/A$ è a sua volta un complesso CW. Le sue celle sono le celle di $X$ fuori da $A$, insieme a una $0$-cella, l'immagine di $A$. Le applicazioni di attaccamento sono quelle di $X$, seguite da $q$ [@hatcher2002, Chapter 0]. Per un grafo connesso e un albero massimale, il risultato è il bouquet della @prop:htpy-graph-wedge.
+Il quoziente $X/A$ è a sua volta un complesso CW. Le sue celle sono le celle di $X$ fuori da $A$, insieme a una $0$-cella, l'immagine di $A$. Le applicazioni di attaccamento sono quelle di $X$, seguite da $q$ [@hatcher2002, Capitolo 0]. Per un grafo connesso e un albero massimale, il risultato è il bouquet della @prop:htpy-graph-wedge.
 
 Un secondo esempio usa la struttura della @fig:cw-skeleta sul toro. Il suo $1$-scheletro ha $4$ vertici e $8$ lati. Tre lati che formano un cammino attraverso i $4$ vertici costituiscono un albero $A$, contraibile per il @lem:htpy-tree. Il quoziente $T^2/A$ ha $1$ vertice, $5$ lati e $4$ quadrati, e ha il tipo omotopico del toro. Il conteggio alternato resta $1 - 5 + 4 = 0$. La contrazione di un albero con $k$ lati elimina $k$ vertici e $k$ lati, quindi non cambia mai questo conteggio.
 

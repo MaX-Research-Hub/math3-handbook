@@ -1,0 +1,4 @@
+'(a)~the strip': '(a)~la striscia'
+'(b)~three parallel lines': '(b)~tre rette parallele'
+alt:
+  g17-catz-strip: '(a) Una striscia in ombra tra le rette c e c''. Un segmento colorato va da P sulla retta in basso a Q sulla retta in alto, passando per p e q. (b) Tre rette parallele c, c_1 e c_2 nello spazio, con strisce in ombra tra loro. Un cammino colorato parte su c, tocca c_1 e c_2 e torna su c. Finisce prima di un punto vuoto, a distanza b.'

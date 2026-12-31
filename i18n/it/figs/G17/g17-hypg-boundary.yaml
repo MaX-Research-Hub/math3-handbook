@@ -1,0 +1,4 @@
+'(a)~the tree and a ray': '(a)~l''albero e un raggio'
+'(b)~words with $1$ to $4$ letters': '(b)~parole da $1$ a $4$ lettere'
+alt:
+  g17-hypg-boundary: 'A sinistra: un albero in una circonferenza. Quattro lati escono dal vertice centrale 1 e finiscono in a, b e nei loro inversi, da ognuno ne partono altri tre, e così via fino alla circonferenza, disegnata come tanti piccoli archi. Un cammino colorato va da 1 a un punto della circonferenza. A destra: quattro righe di intervalli. La prima ha 4 intervalli, e in ogni riga successiva sotto ogni intervallo ce ne sono tre più corti. In ogni riga un intervallo è colorato, ognuno sotto il precedente.'

@@ -1,0 +1,2 @@
+alt:
+  g17-grow-solvable: 'A sinistra un albero binario con tre livelli che cresce verso destra. I lati in alto aggiungono Mv, M al quadrato v e M al cubo v, quelli in basso aggiungono 0, e agli otto estremi ci sono le coppie (0, 0), (13, 8), (5, 3), (18, 11), (2, 1), (15, 9), (7, 4), (20, 12). A destra 64 punti in piccoli gruppi lungo una retta per 0.'

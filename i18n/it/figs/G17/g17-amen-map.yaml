@@ -1,0 +1,9 @@
+'amenable': 'amenabili'
+'elementary amenable': 'elementari amenabili'
+'virtually solvable': 'virtualmente risolubili'
+'polynomial growth': 'crescita polinomiale'
+'finite': 'finiti'
+'no free subgroup': 'senza sottogruppi liberi'
+'free subgroup': 'con un sottogruppo libero'
+alt:
+  g17-amen-map: 'Cinque rettangoli, uno dentro l''altro: gruppi finiti con l''esempio Z/2, crescita polinomiale con Z al quadrato, gruppi virtualmente risolubili con il gruppo del lampionaio, gruppi elementari amenabili con un gruppo del lampionaio che ha le lampadine in A_5, e gruppi amenabili con il gruppo di Grigorchuk. A destra di una linea spessa ci sono due rettangoli: i gruppi che contengono un gruppo libero, con l''esempio F_2, e i gruppi che non ne contengono, con i gruppi di Adian.'

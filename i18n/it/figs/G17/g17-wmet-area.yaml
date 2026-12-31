@@ -1,0 +1,4 @@
+'(a)~nine squares': '(a)~nove quadrati'
+'(b)~eight squares': '(b)~otto quadrati'
+alt:
+  g17-wmet-area: 'Due griglie di quadratini. A sinistra nove quadrati, numerati dal basso in alto in ogni colonna, a partire dalla colonna di destra. Un cammino spesso fa due passi a destra e due in alto fino all''angolo del quadrato 3. A destra manca il quadrato in basso a destra, e il laccio spesso attorno agli altri otto quadrati rientra in quell''angolo.'

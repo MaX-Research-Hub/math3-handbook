@@ -1,0 +1,5 @@
+'(a)~three squares': '(a)~tre quadrati'
+'(b)~a solid cube': '(b)~un cubo pieno'
+'(c)~four squares': '(c)~quattro quadrati'
+alt:
+  g17-spcc-flag: 'Tre disegni, ognuno con un link sotto. Primo: tre quadrati in un angolo di un cubo, aperto sul davanti. Attorno all''angolo c''è un piccolo triangolo, e il link è un triangolo senza interno. Secondo: il cubo pieno, e il link è un triangolo pieno. Terzo: quattro quadrati attorno a un vertice nel piano, e il link è un laccio di quattro lati.'

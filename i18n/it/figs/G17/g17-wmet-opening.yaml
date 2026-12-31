@@ -1,0 +1,4 @@
+'(a)~the generator $1$': '(a)~il generatore $1$'
+'(b)~the generators $2$ and $3$': '(b)~i generatori $2$ e $3$'
+alt:
+  g17-wmet-opening: 'Due file di quindici punti su una retta. Nella fila in alto delle linee uniscono i vicini, e i numeri sotto i punti scendono da 7 a 0 e risalgono a 7. Nella fila in basso archi bassi continui uniscono punti a distanza due, archi più alti tratteggiati uniscono punti a distanza tre, e i numeri sono 3, 2, 2, 2, 1, 1, 2, 0 e poi gli stessi in ordine inverso. Tre archi spessi portano dal punto 0 all''ultimo punto.'

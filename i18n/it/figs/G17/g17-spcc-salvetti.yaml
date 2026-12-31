@@ -1,0 +1,2 @@
+alt:
+  g17-spcc-salvetti: 'Un grafo con otto vertici, chiamati a, b, c, d con un più o un meno in alto. I due vertici di a sono uniti ai due di b, quelli di b a quelli di c, e quelli di c a quelli di d. Ognuna delle tre coppie dà un laccio di quattro lati con il suo colore. Il grafo non contiene triangoli.'

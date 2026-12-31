@@ -1,0 +1,4 @@
+'9 steps': '9 passi'
+'11 steps': '11 passi'
+alt:
+  g17-wmet-lamplighter: 'Una fila di lampadine sopra i numeri da -4 a 5. Le lampadine in -2 e 3 sono accese, con dei raggi, le altre sono cerchietti vuoti. Un omino sta sotto la lampadina in 1. Sotto, due passeggiate partono da 0 e finiscono in 1. La prima va a sinistra fino a -2, poi a destra fino a 3, poi torna indietro, in 9 passi. La seconda va a destra fino a 3, poi a sinistra fino a -2, poi a destra, in 11 passi.'

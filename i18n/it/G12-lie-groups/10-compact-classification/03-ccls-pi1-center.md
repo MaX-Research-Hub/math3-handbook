@@ -98,5 +98,5 @@ Qui $P/\mathbb{Z}\Phi$ è ciclico di ordine $4$, quindi ha tre sottogruppi. Dann
 ::: check chk:ccls-pi1
 1. Quali sono i coroot e $X_*(T)$ per $SO(3)$, nella coordinata per cui $X_*(T) = \mathbb{Z}$?
 2. Perché il laccio di un coroot in $T$ è contraibile in $G$, ma non in $T$?
-3. Cosa dice il @thm:ccls-center su $Z(G)$ se $G$ è un toro?
+3. Che cosa dice il @thm:ccls-center su $Z(G)$ se $G$ è un toro?
 :::

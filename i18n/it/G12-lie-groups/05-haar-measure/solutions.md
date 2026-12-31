@@ -29,13 +29,13 @@ reviewed_by: ""
 ::: answer chk:lhaa-formulas
 1. Quelli con $\beta$ vicino a $0$ o a $\pi$. Lasciano $\mathbf{e}_3$ quasi fisso o quasi invertito.
 2. $j(X) = |(1 - e^{-x})/x|$ con valore $1$ in $x = 0$. La misura di Haar a destra ha densità $j(-X) = |(e^x - 1)/x|$.
-3. L'applicazione $\exp$ non è iniettiva in quel punto. La rotazione attorno a $\mathbf{n}$ di angolo $\theta > \pi$ è la rotazione attorno a $-\mathbf{n}$ di angolo $2\pi - \theta$. La formula conterrebbe quasi tutte le rotazioni due volte e darebbe massa totale $16\pi^2$.
+3. L'applicazione $\exp$ non è iniettiva su questa palla. La rotazione attorno a $\mathbf{n}$ di angolo $\theta > \pi$ è la rotazione attorno a $-\mathbf{n}$ di angolo $2\pi - \theta$. La formula conterrebbe quasi tutte le rotazioni due volte e darebbe massa totale $16\pi^2$.
 :::
 
 ::: answer chk:lhaa-quotients
 1. $\mu_G$ è la misura di Lebesgue e $\mu_H$ è il numero degli elementi. Quindi $\lambda$ è la misura di Lebesgue sul quadrato $[0, 1)^2$ e la formula dice che $\int_{\mathbb{R}^2} f \, dx = \int_{[0,1)^2} \sum_{k \in \mathbb{Z}^2} f(x + k) \, dx$.
-2. $G/H$ è un gruppo di Lie per il @cor:gsub-quotient-group. Un elemento $g$ vi agisce come moltiplicazione a sinistra per $gH$. Quindi la misura di Haar a sinistra di $G/H$ è $G$-invariante e il @thm:lhaa-quotient-measure dà $\Delta_G = \Delta_H$ su $H$.
-3. No. Se i due punti hanno angoli $s$ e $t$, allora $|p| = r|\cos\frac{s - t}{2}|$. Questa non è uniforme su $[0, r]$. Per esempio, $|p| \le r/2$ ha probabilità $\frac13$ e non $\frac12$.
+2. $G/H$ è un gruppo di Lie per il @cor:gsub-quotient-group. Un elemento $g$ agisce su $G/H$ come moltiplicazione a sinistra per $gH$. Quindi la misura di Haar a sinistra di $G/H$ è $G$-invariante e il @thm:lhaa-quotient-measure dà $\Delta_G = \Delta_H$ su $H$.
+3. No. Se i due punti hanno angoli $s$ e $t$, allora $|p| = r|\cos\frac{s - t}{2}|$. Questo numero non è uniforme su $[0, r]$. Per esempio, $|p| \le r/2$ ha probabilità $\frac13$ e non $\frac12$.
 :::
 
 ::: answer chk:lhaa-averaging
@@ -46,7 +46,7 @@ reviewed_by: ""
 
 ::: answer chk:lhaa-random
 1. È $0$. Moltiplica a destra per $\operatorname{diag}(-1, 1, \dots, 1)$. Questo cambia il segno di $g_{11}$ ma non quello di $g_{12}$.
-2. Il passo «Invariante», per $n \ge 2$. La densità è costante su un cubo e $0$ all'esterno, e l'applicazione $M \mapsto AM$ non conserva il cubo.
+2. Il passo «Invarianza», per $n \ge 2$. La densità è costante su un cubo e $0$ all'esterno, e l'applicazione $M \mapsto AM$ non conserva il cubo.
 3. Per $i \ne j$ la media di $g_{ii}g_{jj}$ è $0$, per un cambio di segno della $i$-esima riga. Quindi la media è $n \cdot \frac1n = 1$.
 :::
 
@@ -63,7 +63,7 @@ La moltiplicazione per $c$ ha determinante $c$ su $\mathbb{R}$ e $|c|^2$ su $\ma
 :::
 
 ::: solution exr:lhaa-other-coordinates
-Come nell'@ex:lhaa-axb le misure $da \, db/a^2$ e $da \, db/|a|$ sono misure di Haar sinistra e destra per $a \ne 0$. Qui $b = as$. Per $a$ fisso si ha $db = |a| \, ds$ come misure, quindi $da \, db = |a| \, da \, ds$. La misura di Haar sinistra è $\frac{da \, ds}{|a|}$, mentre quella destra è $da \, ds$.
+Come nell'@ex:lhaa-axb le misure $da \, db/a^2$ e $da \, db/|a|$ sono misure di Haar a sinistra e destra per $a \ne 0$. Qui $b = as$. Per $a$ fisso si ha $db = |a| \, ds$ come misure, quindi $da \, db = |a| \, da \, ds$. La misura di Haar a sinistra è $\frac{da \, ds}{|a|}$, mentre quella destra è $da \, ds$.
 :::
 
 ::: solution exr:lhaa-gl
@@ -89,26 +89,26 @@ Per la mediana risolviamo $t - \sin t = \frac{\pi}{2}$ e otteniamo $t \approx 2.
 :::
 
 ::: solution exr:lhaa-line-measure
-Il gruppo $M$ agisce transitivamente sulle rette, e le rette con $\varphi$ e $p$ sono i punti di $M/H$, dove $H$ è il gruppo chiuso dei moti che mandano una retta in sé. La misura $dp \, d\varphi$ è una misura di Radon invariante per l'@ex:lhaa-lines. Quindi per il @thm:lhaa-quotient-measure ogni altra è un multiplo di essa.
+Il gruppo $M$ agisce transitivamente sulle rette, e le rette con $\varphi$ e $p$ sono i punti di $M/H$, dove $H$ è il gruppo chiuso dei moti che mandano una retta in sé. La misura $dp \, d\varphi$ è una misura di Radon invariante per l'@ex:lhaa-lines. Quindi per il @thm:lhaa-quotient-measure ogni altra è un suo multiplo.
 
-La misura $|p| \, dp \, d\varphi$ non è invariante. Le rette con $|p| \le 1$ hanno misura $\pi$ per essa. Una traslazione di un vettore $v$ con $0 < |v| \le 1$ le trasforma nelle rette con $|p - s| \le 1$, dove $s = v_1\cos\varphi + v_2\sin\varphi$. Per $\varphi$ fissato si ha $\int_{s-1}^{s+1} |p| \, dp = 1 + s^2$. Quindi la misura dopo la traslazione è $\int_0^\pi (1 + s^2) \, d\varphi > \pi$. Questa misura sta in un altro sorteggio casuale: il piede della perpendicolare da $0$ è un punto uniforme del disco.
+La misura $|p| \, dp \, d\varphi$ non è invariante. Le rette con $|p| \le 1$ hanno misura $\pi$. Una traslazione di un vettore $v$ con $0 < |v| \le 1$ le trasforma nelle rette con $|p - s| \le 1$, dove $s = v_1\cos\varphi + v_2\sin\varphi$. Per $\varphi$ fissato si ha $\int_{s-1}^{s+1} |p| \, dp = 1 + s^2$. Quindi la misura dopo la traslazione è $\int_0^\pi (1 + s^2) \, d\varphi > \pi$. Questa misura corrisponde a un altro modo di scegliere a caso: il piede della perpendicolare da $0$ è un punto uniforme del disco.
 :::
 
 ::: solution exr:lhaa-perfect
-$\Delta_G$ è un omomorfismo in un gruppo commutativo. Quindi vale $1$ su ogni commutatore $xyx^{-1}y^{-1}$, e quindi sul gruppo che essi generano.
+$\Delta_G$ è un omomorfismo in un gruppo commutativo. Quindi vale $1$ su ogni commutatore $xyx^{-1}y^{-1}$, e quindi sul gruppo che i commutatori generano.
 
 Se $\mathfrak{g} = [\mathfrak{g}, \mathfrak{g}]$, allora ogni $\operatorname{ad} X$ è una somma di applicazioni $\operatorname{ad}[Y, Z] = \operatorname{ad} Y\operatorname{ad} Z - \operatorname{ad} Z\operatorname{ad} Y$, e queste hanno traccia $0$. Quindi $\det\operatorname{Ad}(\exp X) = e^{\operatorname{tr}\operatorname{ad} X} = 1$. Gli elementi $\exp X$ generano il gruppo connesso $G$, e $\Delta_G = 1$.
 
 ::: solution exr:lhaa-unique-product
-Siano $\langle\ ,\ \rangle$ e $\langle\ ,\ \rangle'$ prodotti scalari inarianti. Esiste un'applicazione $S$ di $\mathfrak{g}$, simmetrica rispetto al primo, tale che $\langle X, Y \rangle' = \langle SX, Y \rangle$. Per ogni $X, Y, Z$
+Siano $\langle\ ,\ \rangle$ e $\langle\ ,\ \rangle'$ prodotti scalari invarianti. Esiste un'applicazione $S$ di $\mathfrak{g}$, simmetrica rispetto al primo, tale che $\langle X, Y \rangle' = \langle SX, Y \rangle$. Per ogni $X, Y, Z$
 $$ \langle S[X, Y], Z \rangle = \langle [X, Y], Z \rangle' = -\langle Y, [X, Z] \rangle' = -\langle SY, [X, Z] \rangle = \langle [X, SY], Z \rangle . $$
 Quindi $S$ commuta con tutti gli $\operatorname{ad} X$. $S$ ha un autovalore reale $c$ e il suo autospazio è un ideale non nullo. Quindi coincide con $\mathfrak{g}$ e $\langle X, Y \rangle' = c\langle X, Y \rangle$.
 
-Su $\mathfrak{su}(2) \cong \mathbb{R}^3$ con il prodotto vettoriale, un ideale che contiene $X \ne 0$ contiene tutti i vettori ortogonali a $X$, e quindi tutti i vettori. Così la prima parte si applica. Sia $-\kappa$ e $-\operatorname{tr}(XY) = \operatorname{tr}(XY^*)$ tutti e due prodotti scalari invarianti. Sia $X = \frac12\operatorname{diag}(i, -i)$. Gli autovalori di $\operatorname{ad} X$ sono $0$ e $\pm i$, quindi $\kappa(X, X) = -2$. Inoltre $\operatorname{tr} X^2 = -\frac12$. Così $-\kappa(X, Y) = -4\operatorname{tr}(XY)$.
+Su $\mathfrak{su}(2) \cong \mathbb{R}^3$ con il prodotto vettoriale, un ideale che contiene $X \ne 0$ contiene tutti i vettori ortogonali a $X$, e quindi tutti i vettori. Quindi vale la prima parte. Tutti e due $-\kappa$ e $-\operatorname{tr}(XY) = \operatorname{tr}(XY^*)$ sono prodotti scalari invarianti. Sia $X = \frac12\operatorname{diag}(i, -i)$. Gli autovalori di $\operatorname{ad} X$ sono $0$ e $\pm i$, quindi $\kappa(X, X) = -2$. Inoltre $\operatorname{tr} X^2 = -\frac12$. Quindi $-\kappa(X, Y) = -4\operatorname{tr}(XY)$.
 :::
 
 ::: solution exr:lhaa-su2-mass
-Prendi la base $i, j, k$ dei quaternioni immaginari. È ortonormale in $\mathbb{R}^4$, e la moltiplicazione a sinistra conserva la lunghezza, quindi $|\omega|$ è la misura superficiale $\sigma$. Per un versore $\mathbf{n}$ si ha $\exp(t\mathbf{n}) = \cos t + \sin t \, \mathbf{n}$. Quindi $\exp$ è iniettiva sulla palla $|X| < \pi$, e la sua immagine è $S^3$ private del punto $-1$. Poiché $[X, Y] = XY - YX = 2X \times Y$, gli autovalori di $\operatorname{ad} X$ per $|X| = t$ sono $0$ e $\pm 2it$. Quindi $j(X) = (\sin t/t)^2$, e la massa totale è
+Prendi la base $i, j, k$ dei quaternioni immaginari. È ortonormale in $\mathbb{R}^4$, e la moltiplicazione a sinistra conserva la lunghezza, quindi $|\omega|$ è la misura di superficie $\sigma$. Per un versore $\mathbf{n}$ si ha $\exp(t\mathbf{n}) = \cos t + \sin t \, \mathbf{n}$. Quindi $\exp$ è iniettiva sulla palla $|X| < \pi$, e la sua immagine è $S^3$ privata del punto $-1$. Poiché $[X, Y] = XY - YX = 2X \times Y$, gli autovalori di $\operatorname{ad} X$ per $|X| = t$ sono $0$ e $\pm 2it$. Quindi $j(X) = (\sin t/t)^2$, e la massa totale è
 $$ \int_0^\pi 4\pi t^2 \, \frac{\sin^2 t}{t^2} \, dt = 4\pi \cdot \frac{\pi}{2} = 2\pi^2 . $$
 L'omomorfismo $\rho$ manda $\exp(t\mathbf{n})$ nella rotazione di angolo $2t$ attorno ad $\mathbf{n}$. Quindi $d\rho$ raddoppia ogni vettore e moltiplica il volume per $8$, e $\rho$ prende ogni valore due volte. Questo dà $\frac12 \cdot 8 \cdot 2\pi^2 = 8\pi^2$.
 :::
@@ -116,27 +116,27 @@ L'omomorfismo $\rho$ manda $\exp(t\mathbf{n})$ nella rotazione di angolo $2t$ at
 ::: solution exr:lhaa-first-coordinate
 Ragioniamo come nell'@ex:lhaa-angle. Sia $u_1 = \cos\psi$ con $0 < \psi < \pi$. I punti con $\psi$ fisso formano una sfera di dimensione $n - 2$ e raggio $\sin\psi$. Quindi la densità di $\psi$ è un multiplo di $\sin^{n-2}\psi$. Con $x = \cos\psi$ e $|dx| = \sin\psi \, d\psi$, la densità di $u_1$ è un multiplo di $(1 - x^2)^{(n-3)/2}$ su $(-1, 1)$. La massa totale deve essere $1$, quindi otteniamo
 $$ n = 2 \colon \; \frac{1}{\pi\sqrt{1 - x^2}} , \qquad n = 3 \colon \; \frac12 , \qquad n = 4 \colon \; \frac2\pi\sqrt{1 - x^2} . $$
-Solo per $n = 3$ la $u_1$ è uniforme. Questo è coerente con $\cos\beta$ nell'@ex:lhaa-euler.
+Solo per $n = 3$ il numero $u_1$ è uniforme. Questo è coerente con $\cos\beta$ nell'@ex:lhaa-euler.
 :::
 
 ::: solution exr:lhaa-fixed-point
 Scegli $x_0 \in C$ e poni $p = \int_G gx_0 \, dg \in \mathbb{R}^N$.
 
-*$p$ sta in $C$.* In caso contrario, sia $c$ il punto di $C$ più vicino a $p$ e sia $\ell(x) = \langle x - c, p - c \rangle$. Allora $\ell \le 0$ su $C$ perché $C$ è convesso, mentre $\ell(p) > 0$. Ma $\ell(p) = \int_G \ell(gx_0) \, dg \le 0$, e questa è e questa è una contraddizione.
+*$p$ sta in $C$.* In caso contrario, sia $c$ il punto di $C$ più vicino a $p$ e sia $\ell(x) = \langle x - c, p - c \rangle$. Allora $\ell \le 0$ su $C$ perché $C$ è convesso, mentre $\ell(p) > 0$. Ma $\ell(p) = \int_G \ell(gx_0) \, dg \le 0$, e questa è una contraddizione.
 
-*$p$ è fissato.* Sia $h \in G$. Estendiamo $x \mapsto hx$ a un'applicazione affine. Scegli punti affinementemente indipendenti $c_0, \dots, c_k$ in $C$ con lo stesso inviluppo affine $E$ di $C$, e sia $T$ l'applicazione affine su $E$ tale che $Tc_i = hc_i$. Un punto $x \in C$ è della forma $\sum_i s_ic_i$ con $\sum_i s_i = 1$. Portiamo i termini con $s_i < 0$ dal lato di $x$ e dividiamo per la somma dei numeri in un lato. Allora due combinazioni di punti di $C$ con coefficienti $\ge 0$ e somma $1$ sono uguali. L'applicazione $h$ conserva queste combinazioni, per induzione sul numero dei punti. Quindi $hx = \sum_i s_i \, hc_i = Tx$. Ora
+*$p$ è fissato.* Sia $h \in G$. Estendiamo $x \mapsto hx$ a un'applicazione affine. Scegli punti affinemente indipendenti $c_0, \dots, c_k$ in $C$ con lo stesso inviluppo affine $E$ di $C$, e sia $T$ l'applicazione affine su $E$ tale che $Tc_i = hc_i$. Un punto $x \in C$ è della forma $\sum_i s_ic_i$ con $\sum_i s_i = 1$. Portiamo i termini con $s_i < 0$ dalla parte di $x$ e dividiamo per la somma dei numeri di un lato. Allora due combinazioni di punti di $C$ con coefficienti $\ge 0$ e somma $1$ sono uguali. L'applicazione $h$ conserva queste combinazioni, per induzione sul numero dei punti. Quindi $hx = \sum_i s_i \, hc_i = Tx$. Ora
 $$ hp = Tp = \int_G T(gx_0) \, dg = \int_G hgx_0 \, dg = p . $$
 
-*Il teorema.* $G$ agisce linearmente sullo spazio delle forme simmetriche (o hermitiane) $B$ su $V$ con $(gB)(v, w) = B(\rho(g)^{-1}v, \rho(g)^{-1}w)$. Sia $B_0$ un prodotto scalare e sia $C$ la chiusura dell'insieme di tutte le somme $\sum_i s_i \, g_iB_0$ con $s_i \ge 0$ e $\sum_i s_i = 1$. È convesso e $G$ lo conserva. L'orbita di $B_0$ è compatta, quindi $C$ è limitata e quindi compatta. Fissa una norma su $V$. La funzione continua $(gB_0)(v, v)$ sull'insieme compatto di tutti i $g \in G$ con $|v| = 1$ ha un minimo $m > 0$. Quindi $B(v, v) \ge m$ per ogni $B \in C$ e $|v| = 1$. Un punto fisso in $C$ è un prodotto scalare invariante.
+*Il teorema.* $G$ agisce linearmente sullo spazio delle forme simmetriche (o hermitiane) $B$ su $V$ con $(gB)(v, w) = B(\rho(g)^{-1}v, \rho(g)^{-1}w)$. Sia $B_0$ un prodotto scalare e sia $C$ la chiusura dell'insieme di tutte le somme $\sum_i s_i \, g_iB_0$ con $s_i \ge 0$ e $\sum_i s_i = 1$. È convesso e $G$ lo conserva. L'orbita di $B_0$ è compatta, quindi $C$ è limitato, e quindi compatto. Fissa una norma su $V$. La funzione continua $(gB_0)(v, v)$ sull'insieme compatto di tutte le coppie $g \in G$, $|v| = 1$ ha un minimo $m > 0$. Quindi $B(v, v) \ge m$ per ogni $B \in C$ e $|v| = 1$. Un punto fisso in $C$ è un prodotto scalare invariante.
 :::
 
 ::: solution exr:lhaa-spheres
 $S^0 = \{1, -1\}$, $S^1$ e $S^3 = SU(2)$ sono gruppi di Lie. Sia $G$ un gruppo di Lie diffeomorfo a $S^n$ con $n \ge 2$. È compatto e connesso.
 
-1. Sia $\alpha$ una forma lineare su $\mathfrak{g}$ che vale $0$ su tutti i commutatori. Come $1$-forma invarianti a sinistra è chiusa per l'@eq:lgp-maurer-cartan, che dice $d\alpha(X, Y) = -\alpha([X, Y])$. Poiché $H^1(S^n) = 0$ (@thm:drc-spheres), $\alpha = df$ per una funzione $f$. In un massimo di $f$ la forma $\alpha$ vale $0$, ed essendo invarianti a sinistra, $\alpha = 0$. Quindi $[\mathfrak{g}, \mathfrak{g}] = \mathfrak{g}$.
-2. Prendi un prodotto scalare invariante rispetto a $\operatorname{Ad}(G)$ e poni $\varphi(X, Y, Z) = \langle [X, Y], Z \rangle$. Cambia segno se si scambiano $X$ e $Y$. Per l'@eq:lhaa-invariant si ha $\varphi(X, Y, Z) = -\langle Y, [X, Z] \rangle = -\varphi(X, Z, Y)$. Quindi $\varphi$ è alternante. Non vale $0$, perché qualche $[X, Y]$ non è $0$, e si può prendere $Z = [X, Y]$. Indica ancora con $\varphi$ la $3$-forma invarianti a sinistra che assume questo valore in $e$. Per la dimostrazione della @prop:lhaa-modular $R_g^*\varphi$ è la forma invarianti a sinistra che assume il valore $\varphi(\operatorname{Ad}(g^{-1})X, \operatorname{Ad}(g^{-1})Y, \operatorname{Ad}(g^{-1})Z)$ in $e$. Questo coincide con $\varphi(X, Y, Z)$, poiché $\operatorname{Ad}(g^{-1})$ conserva la parentesi e il prodotto scalare.
+1. Sia $\alpha$ una forma lineare su $\mathfrak{g}$ che vale $0$ su tutti i commutatori. Come $1$-forma invariante a sinistra è chiusa per l'@eq:lgp-maurer-cartan, che dice $d\alpha(X, Y) = -\alpha([X, Y])$. Poiché $H^1(S^n) = 0$ (@thm:drc-spheres), $\alpha = df$ per una funzione $f$. In un massimo di $f$ la forma $\alpha$ vale $0$, ed essendo invariante a sinistra, $\alpha = 0$. Quindi $[\mathfrak{g}, \mathfrak{g}] = \mathfrak{g}$.
+2. Prendi un prodotto scalare invariante rispetto a $\operatorname{Ad}(G)$ e poni $\varphi(X, Y, Z) = \langle [X, Y], Z \rangle$. Cambia segno se si scambiano $X$ e $Y$. Per l'@eq:lhaa-invariant si ha $\varphi(X, Y, Z) = -\langle Y, [X, Z] \rangle = -\varphi(X, Z, Y)$. Quindi $\varphi$ è alternante. Non vale $0$, perché qualche $[X, Y]$ non è $0$, e si può prendere $Z = [X, Y]$. Indica ancora con $\varphi$ la $3$-forma invariante a sinistra che assume questo valore in $e$. Per la dimostrazione della @prop:lhaa-modular $R_g^*\varphi$ è la forma invariante a sinistra che assume il valore $\varphi(\operatorname{Ad}(g^{-1})X, \operatorname{Ad}(g^{-1})Y, \operatorname{Ad}(g^{-1})Z)$ in $e$. Questo coincide con $\varphi(X, Y, Z)$, poiché $\operatorname{Ad}(g^{-1})$ conserva la parentesi e il prodotto scalare.
 3. Sia $\omega$ una $k$-forma invariante da tutte e due le parti e sia $\iota(g) = g^{-1}$. Poiché $\iota \circ L_g = R_{g^{-1}} \circ \iota$ e $\iota \circ R_g = L_{g^{-1}} \circ \iota$, la forma $\iota^*\omega$ è ancora invariante da tutte e due le parti. Il differenziale di $\iota$ in $e$ è $-1$. Quindi $\iota^*\omega = (-1)^k\omega$ in $e$, e quindi dappertutto. La forma $d\omega$ è una $(k + 1)$-forma invariante da tutte e due le parti. Quindi $(-1)^{k+1}d\omega = \iota^*d\omega = d\iota^*\omega = (-1)^kd\omega$, e $d\omega = 0$.
-4. Supponi che $\varphi = d\eta$. Poni $\bar\eta = \int_G\int_G L_g^*R_h^*\eta \, dg \, dh$, con l'integrale inteso punto per punto. La funzione integranda è liscio e $G$ è compatta, quindi si può differenziare sotto il segno di integrale. Si ottiene $d\bar\eta = \int_G\int_G L_g^*R_h^*\varphi \, dg \, dh = \varphi$. La forma $\bar\eta$ è invariante da tutte e due le parti, perché lo sono $dg$ e $dh$. Per la parte 3 essa è chiusa, quindi $\varphi = 0$, e questa è e questa è una contraddizione.
+4. Supponi che $\varphi = d\eta$. Poni $\bar\eta = \int_G\int_G L_g^*R_h^*\eta \, dg \, dh$, con l'integrale fatto punto per punto. La funzione integranda è liscia e $G$ è compatto, quindi si può derivare sotto il segno di integrale. Si ottiene $d\bar\eta = \int_G\int_G L_g^*R_h^*\varphi \, dg \, dh = \varphi$. La forma $\bar\eta$ è invariante da tutte e due le parti, perché lo sono $dg$ e $dh$. Per la parte 3 è chiusa, quindi $\varphi = 0$, e questa è una contraddizione.
 
 Quindi $\varphi$ è una forma chiusa che non è esatta, e $H^3(S^n) \ne 0$. Per il @thm:drc-spheres si ha $n = 3$.
 :::
@@ -144,7 +144,7 @@ Quindi $\varphi$ è una forma chiusa che non è esatta, e $H^3(S^n) \ne 0$. Per 
 ::: solution exr:lhaa-finite-quotient
 Per il @thm:lhaa-quotient-measure si ha $\Delta_G = \Delta_H = 1$ su $H$. Quindi $\delta(gH) = \Delta_G(g)$ è una funzione continua su $G/H$. Sia $\nu(B) = \lambda(\delta^{-1}(B))$ per gli insiemi di Borel $B \subseteq (0, \infty)$. Questa è una misura finita e non nulla. Poiché $\delta(g \cdot xH) = \Delta_G(g)\delta(xH)$ e $\lambda$ è invariante, si ha $\nu(\Delta_G(g)B) = \nu(B)$ per ogni $g \in G$.
 
-Supponi che $\Delta_G$ non sia $1$ dappertutto. Allora esiste un $g$ con $c = \Delta_G(g) > 1$. Gli intervalli $[c^k, c^{k+1})$ con $k \in \mathbb{Z}$ sono disgiunti, coprono $(0, \infty)$ e hanno tutti la stessa misura rispetto a $\nu$. Quindi $\nu$ ha massa totale $0$ o $\infty$, e questa è e questa è una contraddizione.
+Supponi che $\Delta_G$ non sia $1$ dappertutto. Allora esiste un $g$ con $c = \Delta_G(g) > 1$. Gli intervalli $[c^k, c^{k+1})$ con $k \in \mathbb{Z}$ sono disgiunti, ricoprono $(0, \infty)$ e hanno tutti la stessa misura rispetto a $\nu$. Quindi $\nu$ ha massa totale $0$ o $\infty$, e questa è una contraddizione.
 
 Un sottogruppo discreto $\Gamma$ è chiuso e unimodulare. Il gruppo $G$ delle applicazioni $ax + b$ non è unimodulare. Quindi per nessun sottogruppo discreto $\Gamma$ lo spazio $G/\Gamma$ ha una misura invariante di massa totale finita non nulla.
 :::
@@ -154,7 +154,7 @@ Un sottogruppo discreto $\Gamma$ è chiuso e unimodulare. Il gruppo $G$ delle ap
 
 L'insieme dei $(p, \varphi)$ con $p \in h_\varphi(I_j)$ è l'immagine di $I_j \times [0, \pi)$ con un'applicazione continua. $I_j \times [0, \pi)$ è un'unione numerabile di insiemi compatti, quindi l'immagine è un insieme di Borel. Quindi $N_m$ e $n$ sono funzioni di Borel. Per $\varphi$ fissato e $h = h_\varphi$, l'insieme $h(I_j)$ è un intervallo, e la sua lunghezza $l_j$ soddisfa
 $$ |h(b_j) - h(a_j)| \le l_j \le \int_{I_j} |h'(s)| \, ds , $$
-dove $a_j$ e $b_j$ sono gli estremi di $I_j$. Per il teorema del valor medio il primo membro è $|h'(\xi_j)|(b_j - a_j)$ con $\xi_j$ compreso tra $a_j$ e $b_j$. Quindi la somma su $j$ dei membri sinistri è una somma di Riemann di $|h'|$, e tende a $\int_0^L |h'| \, ds$. Per la convergenza monotona
+dove $a_j$ e $b_j$ sono gli estremi di $I_j$. Per il teorema del valor medio il primo membro è $|h'(\xi_j)|(b_j - a_j)$ con $\xi_j$ compreso tra $a_j$ e $b_j$. Quindi la somma su $j$ dei primi membri è una somma di Riemann di $|h'|$, e tende a $\int_0^L |h'| \, ds$. Per la convergenza monotona
 $$ \int_{\mathbb{R}} n(p, \varphi) \, dp = \lim_m \sum_j l_j = \int_0^L |c'(s) \cdot u(\varphi)| \, ds . $$
 Sia $c'(s) = u(\psi)$. Allora $c'(s) \cdot u(\varphi) = \cos(\varphi - \psi)$, e $\int_0^\pi |\cos(\varphi - \psi)| \, d\varphi = 2$. Quindi il @thm:fub-tonelli dà
 $$ \int_0^\pi\int_{\mathbb{R}} n(p, \varphi) \, dp \, d\varphi = \int_0^L\int_0^\pi |c'(s) \cdot u(\varphi)| \, d\varphi \, ds = 2L . $$
@@ -170,8 +170,8 @@ Le medie non cambiano se moltiplichiamo $u$ a sinistra o a destra per una matric
 1. Moltiplica per $e^{it}I$. La media di $u_{ij}$ viene moltiplicata per $e^{it}$ per ogni $t$, quindi è $0$. Moltiplica a sinistra per $\operatorname{diag}(e^{it_1}, \dots, e^{it_n})$. La media di $u_{ij}\overline{u_{kl}}$ viene moltiplicata per $e^{i(t_i - t_k)}$, quindi è $0$ per $i \ne k$. A destra si ottiene lo stesso per $j \ne l$. Le medie di $|u_{ij}|^2$ sono tutte uguali, e la somma su $j$ è $1$. Quindi la media di $u_{ij}\overline{u_{kl}}$ è $\frac1n$ per $(i, j) = (k, l)$ e $0$ altrimenti.
 2. Siano $a$ e $b$ le medie di $|u_{11}|^4$ e, per $n \ge 2$, di $|u_{11}|^2|u_{12}|^2$. Ruotando le prime due colonne di $45^\circ$ si sostituisce $u_{11}$ con $(x + y)/\sqrt2$ con $x = u_{11}$, $y = u_{12}$. Quindi $4a$ è la media di
 $$ |x + y|^4 = |x|^4 + |y|^4 + 2|x|^2|y|^2 + 4(\operatorname{Re} x\bar y)^2 + 4(|x|^2 + |y|^2)\operatorname{Re} x\bar y . $$
-Possibile moltiplicare $x$ per $e^{it}$ senza cambiare le medie. Quindi l'ultimo termine ha media $0$, e $4(\operatorname{Re} x\bar y)^2 = 2|x|^2|y|^2 + 2\operatorname{Re}(x^2\bar y^2)$ ha media $2b$. Si ottiene $4a = 2a + 4b$, cioè $a = 2b$. La media di $|u_{11}|^2\sum_j |u_{1j}|^2 = |u_{11}|^2$ è $a + (n - 1)b = \frac1n$. Quindi $b = \frac{1}{n(n + 1)}$ e $a = \frac{2}{n(n + 1)}$. Per $n = 1$ la seconda formula dà $a = 1$, il che è corretto.
-3. Gli stessi passaggi con righe e colonne scambiate mostrano che la media di $|u_{11}|^2|u_{21}|^2$ è ancora $b$. Sia $e$ la media di $|u_{11}|^2|u_{22}|^2$. La media di $|u_{11}|^2\sum_j |u_{2j}|^2 = |u_{11}|^2$ è $b + (n - 1)e = \frac1n$. Quindi $e = \frac{1}{n^2 - 1}$. Le prime due righe sono ortogonali, quindi $\sum_j u_{1j}\overline{u_{2j}} = 0$. Moltiplica questa per $u_{22}\overline{u_{12}}$ e prendiamo la media. Il termine con $j = 2$ dà $b$. Ognuno degli altri $n - 1$ termini dà la stessa media $f$ del termine con $j = 1$, che è il prodotto in questione. Quindi $b + (n - 1)f = 0$ e $f = -\frac{1}{n(n^2 - 1)}$.
+Possiamo moltiplicare $x$ per $e^{it}$ senza cambiare le medie. Quindi l'ultimo termine ha media $0$, e $4(\operatorname{Re} x\bar y)^2 = 2|x|^2|y|^2 + 2\operatorname{Re}(x^2\bar y^2)$ ha media $2b$. Si ottiene $4a = 2a + 4b$, cioè $a = 2b$. La media di $|u_{11}|^2\sum_j |u_{1j}|^2 = |u_{11}|^2$ è $a + (n - 1)b = \frac1n$. Quindi $b = \frac{1}{n(n + 1)}$ e $a = \frac{2}{n(n + 1)}$. Per $n = 1$ la seconda formula dà $a = 1$, che è giusto.
+3. Gli stessi passaggi con righe e colonne scambiate mostrano che la media di $|u_{11}|^2|u_{21}|^2$ è ancora $b$. Sia $e$ la media di $|u_{11}|^2|u_{22}|^2$. La media di $|u_{11}|^2\sum_j |u_{2j}|^2 = |u_{11}|^2$ è $b + (n - 1)e = \frac1n$. Quindi $e = \frac{1}{n^2 - 1}$. Le prime due righe sono ortogonali, quindi $\sum_j u_{1j}\overline{u_{2j}} = 0$. Moltiplica questa somma per $u_{22}\overline{u_{12}}$ e prendi la media. Il termine con $j = 2$ dà $b$. Ognuno degli altri $n - 1$ termini dà la stessa media $f$ del termine con $j = 1$, che è il prodotto in questione. Quindi $b + (n - 1)f = 0$ e $f = -\frac{1}{n(n^2 - 1)}$.
 :::
 
 ::: solution exr:lhaa-two-laws

@@ -22,7 +22,7 @@ Dopo questo capitolo saprai:
 
 - trovare un'involution di Cartan di un'algebra di Lie reale semisemplice e i suoi due autospazi;
 - decidere se il gruppo $K$ di un gruppo semisemplice connesso è compatto, e coniugare un sottogruppo compatto in $K$;
-- calcolare le radici ristrette di un gruppo classico con le loro multiplicità;
+- calcolare le radici ristrette di un gruppo classico con le loro molteplicità;
 - fattorizzare una matrice come $kan$ e come $k_1ak_2$, e dire quali fattori sono unici;
 - integrare su un gruppo semisemplice in queste coordinate;
 - trovare la cella $BwB$ di una matrice e le dimensioni delle celle di una varietà di bandiere.

@@ -29,7 +29,7 @@ $$ \int_{SU(2)} F(g) \, dg = \frac2\pi \int_0^\pi f(t)\sin^2 t \, dt . $$ {#eq:s
 ::: proof
 Come quaternione unitario, un elemento di $SU(2)$ è $q = \cos t + \sin t\,\mathbf{n}$ con $t \in [0, \pi]$ e $\mathbf{n}$ un versore. Il coniugio per $SU(2)$ dà tutte le rotazioni di $\mathbf{n}$, quindi $q$ è coniugato a $\cos t + \sin t\,i$, che è $d(t)$. La traccia di $d(t)$ è $2\cos t$. Quindi valori diversi di $t \in [0, \pi]$ danno elementi non coniugati.
 
-La misura di Haar è $\sigma/(2\pi^2)$ con la misura superficiale $\sigma$ di $S^3$ (@ex:lhaa-three-groups). I punti con parametro $t$ formano una sfera di raggio $\sin t$ e area $4\pi\sin^2 t$. Quindi rispetto a $dg$ il parametro $t$ ha densità $4\pi\sin^2 t/(2\pi^2) = \frac2\pi\sin^2 t$ su $[0, \pi]$ (@ex:lhaa-angle). Poiché $F(g) = f(t)$ dipende solo da $t$, questo dà l'@eq:sutw-integration.
+La misura di Haar è $\sigma/(2\pi^2)$ con la misura di superficie $\sigma$ di $S^3$ (@ex:lhaa-three-groups). I punti con parametro $t$ formano una sfera di raggio $\sin t$ e area $4\pi\sin^2 t$. Quindi rispetto a $dg$ il parametro $t$ ha densità $4\pi\sin^2 t/(2\pi^2) = \frac2\pi\sin^2 t$ su $[0, \pi]$ (@ex:lhaa-angle). Poiché $F(g) = f(t)$ dipende solo da $t$, questo dà l'@eq:sutw-integration.
 :::
 
 Per una funzione di classe su $SO(3)$ i parametri $t = \theta/2$ e $t = \pi - \theta/2$ danno lo stesso angolo $\theta$. Quindi l'@eq:sutw-integration diventa la densità $(1 - \cos\theta)/\pi$ dell'@eq:lhaa-angle.

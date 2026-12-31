@@ -90,7 +90,7 @@ Alcuni gruppi tornano in molti capitoli. Verifica ogni nuovo teorema su di essi.
 - La circonferenza $U(1)$ e il toro $T^n$, dove il libro diventa la teoria delle serie di Fourier e dei reticoli.
 - $SU(2)$ e $SO(3)$, i più piccoli gruppi compatti e connessi non abeliani.
 - $SU(3)$ con le sue sei radici, il più piccolo gruppo semplice per cui il disegno ha dimensione 2.
-- Il gruppo delle applicazioni $x \mapsto ax + b$ con $a > 0$, le cui misure di Haar sinistra e destra differiscono.
+- Il gruppo delle applicazioni $x \mapsto ax + b$ con $a > 0$, le cui misure di Haar a sinistra e destra differiscono.
 - Il gruppo di Heisenberg delle matrici triangolari $3 \times 3$ con $1$ sulla diagonale, per cui la serie di parentesi di Lie si ferma dopo una parentesi.
 - $SL(2, \mathbb{R})$, che muove il piano iperbolico, e il suo sottogruppo $SL(2, \mathbb{Z})$.
 
@@ -100,7 +100,7 @@ $G$ è un gruppo di Lie con elemento neutro $e$ e algebra di Lie $\mathfrak{g}$,
 
 I libri differiscono nel nome dei gruppi simplettici. Qui $Sp(n)$ è il gruppo compatto delle matrici $n \times n$ quaternioniche unitarie, così $Sp(1)$ è $SU(2)$. I gruppi $Sp(2n, \mathbb{R})$ e $Sp(2n, \mathbb{C})$ conservano una forma alternante, e il numero nel nome è la dimensione della matrice.
 
-$\mu_G$ è una misura di Haar sinistra su $G$, e ha massa totale 1 se $G$ è compatto. La funzione modulare $\Delta_G$ è definita da
+$\mu_G$ è una misura di Haar a sinistra su $G$, e ha massa totale 1 se $G$ è compatto. La funzione modulare $\Delta_G$ è definita da
 $$ \mu_G(Ag) = \Delta_G(g)\,\mu_G(A) . $$
 Alcuni libri scrivono $\Delta_G$ per l'inverso di questa funzione. $V_m$ è la rappresentazione irriducibile di $SU(2)$ di dimensione $m + 1$, e $\chi_V$ è il carattere di $V$.
 

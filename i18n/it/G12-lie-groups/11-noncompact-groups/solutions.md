@@ -48,7 +48,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:ncss-real-forms
-1. $K = Sp(1) \times Sp(1)$, il rango reale è $1$ e le radici sono $\pm2t_1$ con multiplicità $3$. L'algebra $\mathfrak{so}(1, 4)$ ha anch'essa una coppia di radici con multiplicità $3$, e $\dim\mathfrak{k} = 6$ in tutti e due i casi.
+1. $K = Sp(1) \times Sp(1)$, il rango reale è $1$ e le radici sono $\pm2t_1$ con molteplicità $3$. L'algebra $\mathfrak{so}(1, 4)$ ha anch'essa una coppia di radici con molteplicità $3$, e $\dim\mathfrak{k} = 6$ in tutti e due i casi.
 2. Sì. Con $J = \begin{pmatrix} 0 & 1 \\ -1 & 0 \end{pmatrix}$ ottieni $J\operatorname{diag}(2, \frac12)J^{-1} = \operatorname{diag}(\frac12, 2)$.
 3. L'algebra di Lie non è semplice. La proiezione su $SU(2)$ è una rappresentazione unitaria non banale.
 :::
@@ -184,7 +184,7 @@ $$ \sum_{j \in J} y_j \le t_1 + \dots + t_m \quad \text{per } |J| = m , \qquad \
 
 Supponi che $y$ non appartenga al hull convesso $C$ dei $wH$. Allora esiste un vettore $c$ tale che $\sum c_jy_j > \sum c_jz_j$ per ogni $z \in C$. Sia $\pi$ una permutazione con $c_{\pi(1)} \ge \dots \ge c_{\pi(n)}$. Per una somma per parti e le disuguaglianze sopra
 $$ \sum_j c_{\pi(j)}y_{\pi(j)} = \sum_{m < n} (c_{\pi(m)} - c_{\pi(m + 1)})\sum_{j \le m} y_{\pi(j)} \le \sum_{m < n} (c_{\pi(m)} - c_{\pi(m + 1)})\sum_{j \le m} t_j = \sum_j c_{\pi(j)}t_j . $$
-Il secondo membro è $\sum c_jz_j$ per il punto $z = wH$ con $z_{\pi(j)} = t_j$. Questa è e questa è e questa è una contraddizione.
+Il secondo membro è $\sum c_jz_j$ per il punto $z = wH$ con $z_{\pi(j)} = t_j$. Questa è e questa è una contraddizione.
 :::
 
 ::: solution exr:ncss-self-adjoint

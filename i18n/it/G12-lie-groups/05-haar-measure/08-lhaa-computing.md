@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Una rotazione casuale
 
 ::: algorithm alg:lhaa-random-rotation (Rotazione casuale)
-Uscita: un elemento casuale di $SO(3)$ con legge $\mu_{SO(3)}$.
+In uscita: un elemento casuale di $SO(3)$ con legge $\mu_{SO(3)}$.
 
 1. Prendi quattro numeri normali standard indipendenti $x = (x_0, x_1, x_2, x_3)$. Se $x = 0$, ripeti questo passo.
 2. Poni $q = x/|x|$, un quaternione unitario.
@@ -36,19 +36,19 @@ func RandomRotation(r *rand.Rand) Rotation {
 
 ## Una catena di sottogruppi
 
-Per $O(n)$ possiamo costruire la matrice dal piccolo al grande, con un vettore casuale per ogni dimensione. Sia $H \cong O(n - 1)$ il gruppo delle matrici $\begin{pmatrix} 1 & 0 \\ 0 & h \end{pmatrix}$ in $O(n)$. Per $v \in S^{n-1}$ sia $A(v)$ il [[householder-reflection|riflessione]] $I - \frac{2}{|w|^2} \, ww^{\mathsf{T}}$ con $w = \mathbf{e}_1 - v$. Scambia $\mathbf{e}_1$ e $v$. Poni $A(\mathbf{e}_1) = I$.
+Per $O(n)$ possiamo costruire la matrice a partire da quelle piccole, con un vettore casuale per ogni dimensione. Sia $H \cong O(n - 1)$ il gruppo delle matrici $\begin{pmatrix} 1 & 0 \\ 0 & h \end{pmatrix}$ in $O(n)$. Per $v \in S^{n-1}$ sia $A(v)$ la [[householder-reflection|riflessione]] $I - \frac{2}{|w|^2} \, ww^{\mathsf{T}}$ con $w = \mathbf{e}_1 - v$. Scambia $\mathbf{e}_1$ e $v$. Poni $A(\mathbf{e}_1) = I$.
 
 ::: algorithm alg:lhaa-subgroup (Matrice ortogonale casuale)
-Ingresso: $n \ge 1$. Uscita: un elemento casuale di $O(n)$ con legge $\mu_{O(n)}$.
+In ingresso: $n \ge 1$. In uscita: un elemento casuale di $O(n)$ con legge $\mu_{O(n)}$.
 
-1. Sia $Q$ la matrice $1 \times 1$ $(\varepsilon)$, dove $\varepsilon$ vale $1$ o $-1$ con probabilità $\frac12$ ognuna.
-2. Per $k = 2, \dots, n$ prendi $x \in \mathbb{R}^k$ con componenti normali standard indipendenti. Se $x = 0$, prendi un nuovo $x$. Poni $v = x/|x|$ e sostituisci $Q$ con $A(v)\begin{pmatrix} 1 & 0 \\ 0 & Q \end{pmatrix}$.
+1. Sia $Q = (\varepsilon)$, una matrice $1 \times 1$, dove $\varepsilon$ vale $1$ o $-1$ con probabilità $\frac12$ ognuna.
+2. Per $k = 2, \dots, n$ prendi $x \in \mathbb{R}^k$ con elementi normali standard indipendenti. Se $x = 0$, prendi un altro $x$. Poni $v = x/|x|$ e sostituisci $Q$ con $A(v)\begin{pmatrix} 1 & 0 \\ 0 & Q \end{pmatrix}$.
 3. Restituisci $Q$.
 :::
 
 *Perché funziona.* Per $n = 1$ il segno ha legge $\mu_{O(1)}$. Sia $n \ge 2$ e per induzione sia $Q$ con legge $\mu_H$ e indipendente dal punto uniforme $v$. La classe laterale in $O(n)/H = S^{n-1}$ del punto $v$ è $A(v)H$, perché $A(v)\mathbf{e}_1 = v$. L'applicazione $A$ è continua tranne in $\mathbf{e}_1$. Quindi per l'@eq:lhaa-weil la media di $f(A(v)Q)$ è $\int_{S^{n-1}}\int_H f(A(v)h) \, d\mu_H(h) \, d\lambda(v) = \int_{O(n)} f \, d\mu_{O(n)}$ per ogni funzione di Borel $f \ge 0$ su $O(n)$. Qui $\lambda$ è $\sigma$ divisa per la sua massa totale.
 
-Il segno casuale è necessario. Con probabilità $1$ ogni $A(v)$ è una riflessione, quindi il risultato ha determinante $\varepsilon(-1)^{n-1}$. Con $\varepsilon = 1$ otterremmo solo una componente di $O(n)$. Con $\varepsilon = (-1)^{n-1}$ al posto del segno casuale si ottiene la legge di $Q$ condizionatamente a $\det Q = 1$. È invariante per $SO(n)$, quindi è $\mu_{SO(n)}$.
+Il segno casuale è necessario. Con probabilità $1$ ogni $A(v)$ è una riflessione, quindi il risultato ha determinante $\varepsilon(-1)^{n-1}$. Con $\varepsilon = 1$ otterremmo solo una componente di $O(n)$. Con $\varepsilon = (-1)^{n-1}$ al posto del segno casuale si ottiene la legge di $Q$ sotto la condizione $\det Q = 1$. È invariante rispetto a $SO(n)$, quindi è $\mu_{SO(n)}$.
 
 ```go file=examples/G12/haar/orthogonal.go region=orthogonal
 func RandomOrthogonal(r *rand.Rand, n int) [][]float64 {
@@ -75,7 +75,7 @@ func RandomOrthogonal(r *rand.Rand, n int) [][]float64 {
 ```
 
 ::: example ex:lhaa-tests (Tre test)
-Un test con numeri casuali deve tenere conto del caso. La media di $N$ risultati indipendenti ha errore standard $s/\sqrt N$, dove $s^2$ è la varianza di un risultato. I test del pacchetto usano semi fissi. Per 100 000 rotazioni casuali l'angolo medio era $126.57^\circ$, con errore standard $0.12^\circ$. La media esatta è $126.48^\circ$. Per i momenti @eq:lhaa-moments prendiamo 20 000 matrici per ogni $n$:
+Un test con numeri casuali deve tener conto del caso. La media di $N$ risultati indipendenti ha errore standard $s/\sqrt N$, dove $s^2$ è la varianza di un risultato. I test del pacchetto usano semi fissi. Per 100 000 rotazioni casuali l'angolo medio è $126.57^\circ$, con errore standard $0.12^\circ$. La media esatta è $126.48^\circ$. Per i momenti dell'@eq:lhaa-moments prendiamo 20 000 matrici per ogni $n$:
 
 | $n$ | media di $g_{11}^2$ | esatto | media di $g_{11}^4$ | esatto |
 | --- | --- | --- | --- | --- |
@@ -89,5 +89,5 @@ Tutti e sei i valori differiscono dai numeri esatti per meno di $2$ errori stand
 ::: check chk:lhaa-computing
 1. Per quali $n$ l'@alg:lhaa-subgroup con $\varepsilon = 1$ dà una matrice di determinante $1$ con probabilità $1$?
 2. Quanti numeri normali usa l'@alg:lhaa-subgroup, e quanti ne usa la @prop:lhaa-qr?
-3. Modifica il passo 1 dell'@alg:lhaa-random-rotation: scegli $x$ uniformemente nel cubo $[-1, 1]^4$. Quali punti possiamo scartare per ottenere la legge corretta?
+3. Modifica il passo 1 dell'@alg:lhaa-random-rotation: scegli $x$ uniformemente nel cubo $[-1, 1]^4$. Quali punti devi scartare per ottenere la legge corretta?
 :::

@@ -14,7 +14,7 @@ Il Capitolo 5 costruì la misura di Haar sui gruppi di Lie, e il Capitolo 7 le s
 
 ## X8 Dinamica omogenea e G30 Reticolari e rigidità
 
-La Sezione 12.8 ha trasformato una questione su le frazioni in una questione su un'orbita nello spazio delle reticolari. X8 ne fa un metodo. Il suo traguardo è il teorema di Ratner sulle misure preservate da un flusso unipotente, con la dimostrazione di Margulis della congettura di Oppenheim. G30 studia le reticolari stesse. Il suo traguardo è il teorema di Margulis secondo cui una reticolare irriducibile in un gruppo semisemplice di rango reale almeno 2 deriva da aritmetica. Tutti e due sono volumi di ricerca. X8 richiede anche N16 e T8, e G30 richiede G8, G17, A11 e X8.
+La Sezione 12.8 ha trasformato una questione su le frazioni in una questione su un'orbita nello spazio delle reticolari. X8 ne fa un metodo. Il suo traguardo è il teorema di Ratner sulle misure conservate da un flusso unipotente, con la dimostrazione di Margulis della congettura di Oppenheim. G30 studia le reticolari stesse. Il suo traguardo è il teorema di Margulis secondo cui una reticolare irriducibile in un gruppo semisemplice di rango reale almeno 2 deriva da aritmetica. Tutti e due sono volumi di ricerca. X8 richiede anche N16 e T8, e G30 richiede G8, G17, A11 e X8.
 
 ## T11 Forme automorfe
 
@@ -38,7 +38,7 @@ La Sezione 10.5 chiedeva un insieme finito di radici. A20 elimina questa condizi
 
 ## G8 Geometria riemanniana e G11 Classi caratteristiche
 
-Un gruppo compatto ha una metrica preservata da tutte le traslazioni a sinistra e a destra, e il quoziente $G/K$ della Sezione 11.10 è uno spazio simmetrico. G8 calcola la curvatura di tutti e due. G11 prende poi i polinomi su $\mathfrak{t}$ che il gruppo di Weyl conserva, e ne fa classi di fibrati vettoriali. G8 richiede anche G3.
+Un gruppo compatto ha una metrica conservata da tutte le traslazioni a sinistra e a destra, e il quoziente $G/K$ della Sezione 11.10 è uno spazio simmetrico. G8 calcola la curvatura di tutti e due. G11 prende poi i polinomi su $\mathfrak{t}$ che il gruppo di Weyl conserva, e ne fa classi di fibrati vettoriali. G8 richiede anche G3.
 
 ## Altri libri
 

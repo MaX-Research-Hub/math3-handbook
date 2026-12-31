@@ -14,7 +14,7 @@ Nel 1936 Birkhoff dimostrò che il quoziente del gruppo di Heisenberg per un sot
 
 ## La fisica
 
-Il gruppo $SL(2, \mathbb{C})$ agisce sullo spazio della relatività ristretta per la parte 5 del @thm:lcor-low-rank. Gli elementi di $\mathbb{C}^2$ su cui agisce si chiamano spinori, e cambiano segno dopo un giro completo. Il Capitolo 14 tratta lo spin nella meccanica quantistica.
+Il gruppo $SL(2, \mathbb{C})$ agisce sullo spazio della relatività ristretta per la parte 5 del @thm:lcor-low-rank. Gli elementi di $\mathbb{C}^2$ su cui agisce si chiamano spinori, e cambiano segno dopo un giro completo. C14 tratta lo spin nella meccanica quantistica.
 
 ## Altri libri
 

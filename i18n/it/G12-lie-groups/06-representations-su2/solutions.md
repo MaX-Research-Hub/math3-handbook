@@ -129,7 +129,7 @@ Viceversa, per $m \ge 0$ e $k \in \mathbb{Z}$ sia $U(2)$ ad agire sui polinomi d
 :::
 
 ::: solution exr:sutw-catalan
-L'integrale è la molteplicità di $V_0$ in $V_1^{\otimes 2n}$, quindi è la dimensione dello spazio dei vettori inarianti. Per il @thm:sutw-integration si ha
+L'integrale è la molteplicità di $V_0$ in $V_1^{\otimes 2n}$, quindi è la dimensione dello spazio dei vettori invarianti. Per il @thm:sutw-integration si ha
 $$ \frac2\pi\int_0^\pi (2\cos t)^{2n}\sin^2 t \, dt = \frac1\pi\int_0^\pi \big( e^{it} + e^{-it} \big)^{2n}(1 - \cos 2t) \, dt . $$
 In $(e^{it} + e^{-it})^{2n}$ il termine costante è $\binom{2n}n$, mentre $e^{2it}$ e $e^{-2it}$ hanno coefficiente $\binom{2n}{n-1}$. Quindi l'integrale vale $\binom{2n}n - \binom{2n}{n-1} = \binom{2n}n\big( 1 - \frac{n}{n+1} \big) = \frac{1}{n+1}\binom{2n}n$. I primi valori sono $1, 2, 5, 14, 42$ per $n = 1, \dots, 5$.
 

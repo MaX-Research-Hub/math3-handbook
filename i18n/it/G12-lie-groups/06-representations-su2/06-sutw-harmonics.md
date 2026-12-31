@@ -34,7 +34,7 @@ Polinomi armonici sulla sfera, una riga per ogni grado $l = 0, 1, 2, 3$. Sono po
 
 *Parte 2.* La moltiplicazione per $|v|^2$ è iniettiva. Quindi $\dim\mathcal{H}_l = \frac12(l + 1)(l + 2) - \frac12(l - 1)l = 2l + 1$. Il polinomio $(x - iy)^l$ è armonico, perché le sue derivate seconde in $x$ e in $y$ hanno somma $l(l - 1)(1 + i^2)(x - iy)^{l-2} = 0$. La rotazione di $\theta = 2t$ attorno all'asse $z$ manda $x - iy$ in $e^{i\theta}(x - iy)$ (@ex:sutw-small). Quindi una delle parti irriducibili $V_m$ di $\mathcal{H}_l$ ha peso $2l$. Allora $m \ge 2l$, e la dimensione di questa parte è almeno $2l + 1 = \dim\mathcal{H}_l$. Quindi $\mathcal{H}_l \cong V_{2l}$.
 
-*Parte 3.* Se $p \in \mathcal{H}_l$ è $0$ su $S^2$, allora $p(v) = |v|^lp(v/|v|) = 0$ per ogni $v \ne 0$. La misura superficiale di $S^2$ è invariante per le rotazioni (@thm:cvar-polar), quindi il prodotto scalare di $L^2(S^2)$ è invariante. Per $k \ne l$ le restrizioni di $\mathcal{H}_k$ e $\mathcal{H}_l$ sono irriducibili con dimensioni diverse. Quindi sono ortogonali per il @lem:sutw-orthogonal.
+*Parte 3.* Se $p \in \mathcal{H}_l$ è $0$ su $S^2$, allora $p(v) = |v|^lp(v/|v|) = 0$ per ogni $v \ne 0$. La misura di superficie di $S^2$ è invariante per le rotazioni (@thm:cvar-polar), quindi il prodotto scalare di $L^2(S^2)$ è invariante. Per $k \ne l$ le restrizioni di $\mathcal{H}_k$ e $\mathcal{H}_l$ sono irriducibili con dimensioni diverse. Quindi sono ortogonali per il @lem:sutw-orthogonal.
 
 Su $S^2$ si ha $|v|^2 = 1$. Per la parte 1 la restrizione di ogni polinomio è una somma di armonici. I polinomi a coefficienti complessi formano un'algebra di funzioni su $S^2$ che contiene $1$ e il coniugato di ogni elemento e separa i punti. Quindi è densa in $C(S^2)$ rispetto alla norma del supremo (@thm:sw-complex). Poiché $S^2$ ha area finita, questa norma moltiplicata per una costante limita la norma di $L^2$, e $C(S^2)$ è densa in $L^2(S^2)$ (@thm:rmk-cc-dense). Quindi la somma degli $\mathcal{H}_l$ è densa. Sia $f_l$ la proiezione ortogonale di $f$ su $\mathcal{H}_l$. Allora $f_0 + \dots + f_n$ è la migliore approssimazione di $f$ in $\mathcal{H}_0 \oplus \dots \oplus \mathcal{H}_n$, quindi converge a $f$.
 :::
@@ -50,7 +50,7 @@ Sia $f = |z|$ su $S^2$. Compaiono solo valori pari di $l$, e $f_0 = \frac12$, $f
 :::
 
 ::: figure fig:sutw-sum {fig=g12-sutw-sum width=1.0}
-La funzione $|z|$ sulla sfera e le somme parziali fino ai gradi $0$, $2$ e $4$. Un tono più scuro indica un valore maggiore. In basso, le stesse funzioni dell'altezza $z$: la tratteggiata è $|z|$.
+La funzione $|z|$ sulla sfera e le somme parziali fino ai gradi $0$, $2$ e $4$. Un tono più scuro indica un valore maggiore. In basso, le stesse funzioni dell'altezza $z$: la linea tratteggiata è $|z|$.
 :::
 
 ## L'elemento di Casimir

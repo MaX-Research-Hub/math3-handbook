@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Come scegli un elemento casuale di $O(n)$ con legge $\mu_{O(n)}$? Le $n^2$ elementi sono dipendenti tra loro. Ma possiamo partire da una matrice senza condizioni.
 
-Un numero normale standard ha densità $\frac{1}{\sqrt{2\pi}}e^{-x^2/2}$ su $\mathbb{R}$. Sia $M$ una matrice reale casuale $n \times n$ le cui elementi sono numeri normali standard indipendenti. Il prodotto delle densità è
+Un numero normale standard ha densità $\frac{1}{\sqrt{2\pi}}e^{-x^2/2}$ su $\mathbb{R}$. Sia $M$ una matrice reale casuale $n \times n$ i cui elementi sono numeri normali standard indipendenti. Il prodotto delle densità è
 $$ (2\pi)^{-n^2/2} \, e^{-|M|^2/2} , \qquad |M|^2 = \sum_{i,j} m_{ij}^2 . $$ {#eq:lhaa-normal}
 Dipende solo dalla lunghezza di $M$ in $\mathbb{R}^{n^2}$. La [[qr-factorization|fattorizzazione]] $M = QR$ di una matrice invertibile, con $Q \in O(n)$ e $R$ triangolare superiore con diagonale *positiva*, è il risultato del [[gram-schmidt|processo di Gram-Schmidt]] sulle colonne.
 
@@ -17,17 +17,17 @@ Sia $M$ una matrice casuale $n \times n$ con elementi normali standard indipende
 :::
 
 ::: proof
-*Invertibile.* Fissa le prime $k - 1$ colonne. Generano un sottospazio di dimensione minore di $n$, un insieme di misura di Lebesgue $0$ in $\mathbb{R}^n$. Quindi la $k$-esima colonna vi appartiene con probabilità $0$. Per il @thm:fub-tonelli le colonne sono linearmente dipendenti con probabilità $0$.
+*Invertibile.* Fissa le prime $k - 1$ colonne. Generano un sottospazio di dimensione minore di $n$, un insieme di misura di Lebesgue $0$ in $\mathbb{R}^n$. Quindi la $k$-esima colonna sta in questo sottospazio con probabilità $0$. Per il @thm:fub-tonelli le colonne sono linearmente dipendenti con probabilità $0$.
 
-*Unicità.* Se $QR = Q'R'$, allora $Q'^{-1}Q = R'R^{-1}$ è ortogonale e triangolare superiore con diagonale positiva. La sua inversa è la sua trasposta, quindi è diagonale, e quindi è $I$. Il processo di Gram e Schmidt dà $Q(M)$ con formule continue.
+*Unicità.* Se $QR = Q'R'$, allora $Q'^{-1}Q = R'R^{-1}$ è ortogonale e triangolare superiore con diagonale positiva. La sua inversa è la sua trasposta, quindi è diagonale, e quindi è $I$. Il processo di Gram-Schmidt dà $Q(M)$ con formule continue.
 
-*Invarianza.* Sia $A \in O(n)$. L'applicazione $M \mapsto AM$ conserva la lunghezza di ogni colonna, quindi è ortogonale su $\mathbb{R}^{n^2}$. Conserva la densità @eq:lhaa-normal e la misura di Lebesgue. Quindi $AM$ ha la stessa legge di $M$. Ma $AM = (AQ)R$, quindi $Q(AM) = AQ(M)$ per l'unicità. Quindi $AQ(M)$ ha la stessa legge di $Q(M)$. Questa legge è una misura invarianti a sinistra di massa totale $1$ su $O(n)$, quindi è $\mu_{O(n)}$ per il @thm:lhaa-haar.
+*Invarianza.* Sia $A \in O(n)$. L'applicazione $M \mapsto AM$ conserva la lunghezza di ogni colonna, quindi è ortogonale su $\mathbb{R}^{n^2}$. Conserva la densità dell'@eq:lhaa-normal e la misura di Lebesgue. Quindi $AM$ ha la stessa legge di $M$. Ma $AM = (AQ)R$, quindi $Q(AM) = AQ(M)$ per l'unicità. Quindi $AQ(M)$ ha la stessa legge di $Q(M)$. Questa legge è una misura invariante a sinistra di massa totale $1$ su $O(n)$, quindi è $\mu_{O(n)}$ per il @thm:lhaa-haar.
 :::
 
 La stessa dimostrazione funziona per $U(n)$, con parti reali e immaginarie normali indipendenti.
 
 ::: pitfall pit:lhaa-sign
-Molti programmi restituiscono una fattorizzazione $M = QR$ in cui $R$ ha numeri negativi sulla diagonale. Allora la legge di $Q$ dipende dalla regola per i segni. Per $n = 1$ un programma può sempre restituire $Q = 1$ e $R = M$. Ma $\mu_{O(1)}$ assegna a $1$ e $-1$ probabilità $\frac12$ ognuno. Il rimedio è moltiplicare la $j$-esima colonna di $Q$ per il segno di $r_{jj}$.
+Molti programmi restituiscono una fattorizzazione $M = QR$ in cui $R$ ha numeri negativi sulla diagonale. Allora la legge di $Q$ dipende dalla regola per i segni. Per $n = 1$ un programma può sempre restituire $Q = 1$ e $R = M$. Ma $\mu_{O(1)}$ assegna a $1$ e $-1$ probabilità $\frac12$ ciascuno. Per rimediare, moltiplica la $j$-esima colonna di $Q$ per il segno di $r_{jj}$.
 :::
 
 ::: example ex:lhaa-moments (I primi momenti)
@@ -41,7 +41,7 @@ Per $n = 3, 4, 5$ il secondo numero è $\frac15$, $\frac18$, $\frac{3}{35}$. Se 
 La @fig:lhaa-random mostra di nuovo le due leggi della Sezione 5.1.
 
 ::: figure fig:lhaa-random {fig=g12-lhaa-random width=1.0}
-500 rotazioni casuali come vettori $\theta\mathbf{n}$ nella palla di raggio $\pi$, viste da un lato. (a) Con un asse uniforme e un angolo uniforme i punti si addensano al centro. (b) Con la misura di Haar non è così. La loro densità nella palla è quella della @fig:lhaa-exp.
+500 rotazioni casuali come vettori $\theta\mathbf{n}$ nella palla di raggio $\pi$, viste da un lato. (a) Con asse uniforme e un angolo uniforme i punti si addensano al centro. (b) Con la misura di Haar no. La loro densità nella palla è quella della @fig:lhaa-exp.
 :::
 
 ::: check chk:lhaa-random

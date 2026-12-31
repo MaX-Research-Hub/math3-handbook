@@ -18,7 +18,7 @@ Questa misura non cambia sotto $g \mapsto ga$ né sotto $g \mapsto g^{-1}$. Per 
 
 Una rappresentazione di $G$ su $V$ è un omomorfismo continuo $\rho \colon G \to GL(V)$, come nella @def:sutw-representation. Qui $V$ è uno spazio vettoriale complesso di dimensione finita $d_V > 0$. Scrivi $gv$ per $\rho(g)v$. Un'applicazione lineare $S \colon V \to V'$ tra due rappresentazioni è una $G$-applicazione se $S(gv) = gS(v)$, e $V \cong V'$ significa che esiste una $G$-applicazione biiettiva. La media di un prodotto scalare su $G$ è un prodotto scalare invariante, per la dimostrazione del @thm:lhaa-averaging, che usa solo $\mu_G$. Scegli sempre un [[inner-product|prodotto scalare]] invariante su $V$, lineare nel secondo argomento. Come nel @cor:lhaa-complete-reducibility, $V$ è una somma ortogonale di rappresentazioni irriducibili.
 
-Ci serve il [[schur-lemma|lemma di Schur]], con la dimostrazione della @prop:sutw-schur. Siano $V$ e $V'$ irriducibili, e sia $S \colon V \to V'$ una $G$-applicazione. Nucleo e immagine di $S$ sono inarianti, quindi $S = 0$ oppure $S$ è biiettiva. Se $V = V'$, allora $S$ ha un autovalore $c$. L'applicazione $S - cI$ è una $G$-applicazione con nucleo $\ne \{0\}$, quindi $S = cI$.
+Ci serve il [[schur-lemma|lemma di Schur]], con la dimostrazione della @prop:sutw-schur. Siano $V$ e $V'$ irriducibili, e sia $S \colon V \to V'$ una $G$-applicazione. Nucleo e immagine di $S$ sono invarianti, quindi $S = 0$ oppure $S$ è biiettiva. Se $V = V'$, allora $S$ ha un autovalore $c$. L'applicazione $S - cI$ è una $G$-applicazione con nucleo $\ne \{0\}$, quindi $S = cI$.
 
 ## Voci come funzioni
 

@@ -29,4 +29,4 @@ Dopo questo capitolo saprai:
 
 ## Prerequisiti
 
- Dai Capitoli 2 e 3: gli omomorfismi continui sono lisci, e i sottogruppi chiusi sono gruppi di Lie. Dal Capitolo 5: la misura di Haar e i prodotti scalari inarianti. Dal Capitolo 6: le rappresentazioni irriducibili di $SU(2)$ e $SO(3)$ e i loro caratteri. Dalla Nota 3: il teorema di Stone-Weierstrass. Dalla Nota 6: gli spazi $L^p$ e il teorema di Fubini. Dalla Nota 7: i sistemi ortonormali completi e il teorema spettrale per operatori autoaggiunti compatti.
+ Dai Capitoli 2 e 3: gli omomorfismi continui sono lisci, e i sottogruppi chiusi sono gruppi di Lie. Dal Capitolo 5: la misura di Haar e i prodotti scalari invarianti. Dal Capitolo 6: le rappresentazioni irriducibili di $SU(2)$ e $SO(3)$ e i loro caratteri. Dalla Nota 3: il teorema di Stone-Weierstrass. Dalla Nota 6: gli spazi $L^p$ e il teorema di Fubini. Dalla Nota 7: i sistemi ortonormali completi e il teorema spettrale per operatori autoaggiunti compatti.

@@ -153,7 +153,7 @@ Il gruppo $\mathrm{Heis}$ è un gruppo di matrici per l'@eq:gliea-heisenberg. Co
 
 Scegli un numero primo $p > n$ e sia $u$ la classe di $(0, 0, c/p)$. Sta nel centro e $u^p$ è l'elemento neutro. Inoltre è il commutatore $xyx^{-1}y^{-1}$ delle classi $x$ di $(1, 0, 0)$ e $y$ di $(0, c/p, 0)$.
 
-Supponi che $F(u) \ne I$. Poiché $F(u)^p = I$, la matrice $F(u)$ è diagonalizzabile e ha un autovalore $\zeta \ne 1$ con $\zeta^p = 1$. Sia $W$ il suo autospazio. Le matrici $F(x)$ e $F(y)$ commutano con $F(u)$, quindi mandano $W$ in sé. Su $W$ il commutatore di $F(x)$ e $F(y)$ ha determinante $1$. È anche $\zeta I$, con determinante $\zeta^{\dim W}$. Quindi $\zeta^{\dim W} = 1$ e $p$ divide $\dim W$. Ma $1 \le \dim W \le n < p$, e questa è e questa è una contraddizione.
+Supponi che $F(u) \ne I$. Poiché $F(u)^p = I$, la matrice $F(u)$ è diagonalizzabile e ha un autovalore $\zeta \ne 1$ con $\zeta^p = 1$. Sia $W$ il suo autospazio. Le matrici $F(x)$ e $F(y)$ commutano con $F(u)$, quindi mandano $W$ in sé. Su $W$ il commutatore di $F(x)$ e $F(y)$ ha determinante $1$. È anche $\zeta I$, con determinante $\zeta^{\dim W}$. Quindi $\zeta^{\dim W} = 1$ e $p$ divide $\dim W$. Ma $1 \le \dim W \le n < p$, e questa è una contraddizione.
 
 Quindi $F(u) = I$. La classe $u$ non è l'elemento neutro, perché $0 < c/p < c$. Quindi $F$ non è iniettiva.
 :::

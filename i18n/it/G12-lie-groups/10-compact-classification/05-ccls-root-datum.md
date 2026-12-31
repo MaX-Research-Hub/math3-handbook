@@ -43,7 +43,7 @@ Sia $(X, \Phi, X^\vee, \Phi^\vee)$ un datum di radici con $\Phi \ne \emptyset$. 
 :::
 
 ::: proof
-Le riflessioni $s_\alpha$ mandano $E$ in sé e permutano l'insieme finito $\Phi$, che genera $E$. Quindi generano un gruppo finito. La media di un prodotto scalare su questo gruppo è un prodotto scalare su $E$ preservato da tutte le $s_\alpha$. Poiché $s_\alpha\alpha = -\alpha$ e $s_\alpha$ è l'identità su un iperpiano, è la riflessione ortogonale. Quindi $\langle\beta, \alpha^\vee\rangle = 2(\beta, \alpha)/(\alpha, \alpha)$, e $\Phi$ è un sistema di radici (@def:rsys-root-system).
+Le riflessioni $s_\alpha$ mandano $E$ in sé e permutano l'insieme finito $\Phi$, che genera $E$. Quindi generano un gruppo finito. La media di un prodotto scalare su questo gruppo è un prodotto scalare su $E$ conservato da tutte le $s_\alpha$. Poiché $s_\alpha\alpha = -\alpha$ e $s_\alpha$ è l'identità su un iperpiano, è la riflessione ortogonale. Quindi $\langle\beta, \alpha^\vee\rangle = 2(\beta, \alpha)/(\alpha, \alpha)$, e $\Phi$ è un sistema di radici (@def:rsys-root-system).
 
 Per una base $\{\alpha_1, \dots, \alpha_\ell\}$ la matrice $(\langle\alpha_i, \alpha_j^\vee\rangle)$ ha determinante $\ne 0$ (@prop:dynk-det). Quindi $\dim V_1 \ge \dim E$. Su $E$ la funzione $\langle\,\cdot\,, \alpha^\vee\rangle$ determina $\alpha$, quindi anche $\Phi^\vee$ soddisfa la condizione 3. Quindi possiamo scambiare $\Phi$ e $\Phi^\vee$, e ottenere $\dim V_1 = \dim E$. Quindi $\alpha_1^\vee, \dots, \alpha_\ell^\vee$ è una base di $V_1$. Un elemento di $V_0 \cap V_1$ è $0$ per lo stesso determinante. E $\dim V_0 = \dim V - \dim E$.
 :::

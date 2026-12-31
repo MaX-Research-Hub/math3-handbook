@@ -62,7 +62,7 @@ Sia $G$ un gruppo di Lie compatto e $f \in C^\infty(G)$. Allora la serie @eq:pew
 :::
 
 ::: proof
-*Passo 1: derivate.* Un campo invarianti a sinistra agisce come $(Xf)(g) = \frac{d}{dt}f(g\exp tX)\big|_{t=0}$. Le funzioni in $\mathcal{M}(V)$ sono lisce, per il @thm:gexp-continuous-smooth. Poiché $\chi_V$ è una funzione di classe, $(f * \chi_V)(g) = (\chi_V * f)(g) = \int \chi_V(x)\,f(x^{-1}g) \, dx$. Sotto l'integrale $X$ agisce su $f$, quindi $X(f * \chi_V) = (Xf) * \chi_V$. Quindi $XS_Ff = S_FXf$, e lo stesso vale per un prodotto di più campi.
+*Passo 1: derivate.* Un campo invariante a sinistra agisce come $(Xf)(g) = \frac{d}{dt}f(g\exp tX)\big|_{t=0}$. Le funzioni in $\mathcal{M}(V)$ sono lisce, per il @thm:gexp-continuous-smooth. Poiché $\chi_V$ è una funzione di classe, $(f * \chi_V)(g) = (\chi_V * f)(g) = \int \chi_V(x)\,f(x^{-1}g) \, dx$. Sotto l'integrale $X$ agisce su $f$, quindi $X(f * \chi_V) = (Xf) * \chi_V$. Quindi $XS_Ff = S_FXf$, e lo stesso vale per un prodotto di più campi.
 
 *Passo 2: una limitazione per il massimo.* Siano $Y_1, \dots, Y_d$ una base dei campi invarianti a sinistra, $d = \dim G$. Affermazione: esiste una costante $C$ tale che
 $$ \lVert u \rVert_\infty \le C\sum_{m=0}^d \sum_{i_1, \dots, i_m} \lVert Y_{i_1} \cdots Y_{i_m}u \rVert \qquad \text{per ogni } u \in C^\infty(G) . $$ {#eq:pewe-sobolev}

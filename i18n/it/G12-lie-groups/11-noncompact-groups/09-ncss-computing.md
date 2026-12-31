@@ -53,7 +53,7 @@ La permutazione del @thm:ncss-bruhat è un altro tipo di risultato. Salta se un 
 
 Questa è la funzione `Permutation` nel file `bruhat.go`. Un test verifica che $w$ non cambi se moltiplichiamo $g$ a sinistra e a destra per matrici triangolari superiori.
 
-*Radici ristrette.* Per $H \in \mathfrak{a}$ la matrice di $\operatorname{ad} H$ in una base ortonormale è simmetrica. I suoi autovalori sono i numeri $\alpha(H)$ con le multiplicabilità $m_\alpha$, insieme a $0$. Se tutti gli $\alpha(H)$ sono distinti, un solo $H$ basta. Per $\mathfrak{su}(3, 2)$ e $t = (1, 4)$ il programma trova gli autovalori positivi $1, 4, 3, 5$ con multiplicità $2$ e $2, 8$ con multiplicità $1$. Questi sono $t_1$, $t_2$, $t_2 - t_1$, $t_1 + t_2$, $2t_1$ e $2t_2$.
+*Radici ristrette.* Per $H \in \mathfrak{a}$ la matrice di $\operatorname{ad} H$ in una base ortonormale è simmetrica. I suoi autovalori sono i numeri $\alpha(H)$ con le multiplicabilità $m_\alpha$, insieme a $0$. Se tutti gli $\alpha(H)$ sono distinti, un solo $H$ basta. Per $\mathfrak{su}(3, 2)$ e $t = (1, 4)$ il programma trova gli autovalori positivi $1, 4, 3, 5$ con molteplicità $2$ e $2, 8$ con molteplicità $1$. Questi sono $t_1$, $t_2$, $t_2 - t_1$, $t_1 + t_2$, $2t_1$ e $2t_2$.
 
 ::: check chk:ncss-computing
 1. Quali autovalori ha $\operatorname{ad} H$ in $\mathfrak{su}(3, 2)$ per $t = (1, 2)$? Perché questo $H$ non mostra le radici?

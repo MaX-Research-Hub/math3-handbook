@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ::: answer chk:sutw-opening
 1. La traccia è $3$, quindi la forma è $(x^2 + y^2 + z^2) + (2x^2 - y^2 - z^2 + 2xy)$.
-2. La matrice è $\operatorname{diag}(1, 1, -2)$. Una rotazione mantiene la forma esattamente quando lascia invariante l'auto-spazio di $-2$, cioè l'asse $z$. Si tratta delle rotazioni attorno all'asse $z$ e delle rotazioni di $180^\circ$ attorno agli assi del piano $z = 0$.
+2. La matrice è $\operatorname{diag}(1, 1, -2)$. Una rotazione conserva la forma esattamente quando lascia invariante l'autospazio di $-2$, cioè l'asse $z$. Si tratta delle rotazioni attorno all'asse $z$ e delle rotazioni di $180^\circ$ attorno agli assi del piano $z = 0$.
 3. Sì. La retta $x^2 + y^2 - 2z^2$, lo spazio generato da $xz$ e $yz$, e lo spazio generato da $x^2 - y^2$ e $xy$ sono invarianti rispetto alle rotazioni attorno all'asse $z$.
 :::
 
@@ -29,7 +29,7 @@ reviewed_by: ""
 ::: answer chk:sutw-characters
 1. Per l'@eq:sutw-character-so3 si ha $\chi_4 = 1 + 2\cos\theta + 2\cos 2\theta$. I valori sono $1 + 0 - 2 = -1$, $1 - 1 - 1 = -1$ e $1 - 2 + 2 = 1$.
 2. $4\cos^2 t = e^{2it} + 2 + e^{-2it}$, quindi $n_2 = 1$ e $n_0 = 2$. Per l'@eq:sutw-count ottieni $V_2 \oplus V_0$, che è anche $V_1 \otimes V_1$.
-3. No. $F(d(t)) = e^{3it} + e^{-3it}$. Questa è $\chi_3 - \chi_1$ e i $\chi_m$ sono linearmente indipendenti. Un carattere non ha moltiplicità negativa.
+3. No. $F(d(t)) = e^{3it} + e^{-3it}$. Questa è $\chi_3 - \chi_1$ e i $\chi_m$ sono linearmente indipendenti. Un carattere non ha molteplicità negativa.
 :::
 
 ::: answer chk:sutw-clebsch-gordan
@@ -41,18 +41,18 @@ reviewed_by: ""
 ::: answer chk:sutw-harmonics
 1. $\frac12 \cdot 5 \cdot 6 = 15 = 9 + 5 + 1$, per $\mathcal{H}_4$, $|v|^2\mathcal{H}_2$ e $|v|^4\mathcal{H}_0$.
 2. $L(x^2) = 2$ e $L|v|^2 = 6$. Quindi $x^2 = \big( x^2 - \frac13|v|^2 \big) + \frac13|v|^2$.
-3. Sì, una a meno di un fattore, perché il peso $0$ compare una volta in $V_8$. È $35z^4 - 30z^2|v|^2 + 3|v|^4$. Sulla sfera questa è la funzione $f_4$ dell'@ex:sutw-sum a meno di un fattore.
+3. Sì, uno a meno di un fattore, perché il peso $0$ compare una volta in $V_8$. È $35z^4 - 30z^2|v|^2 + 3|v|^4$. Sulla sfera questa è la funzione $f_4$ dell'@ex:sutw-sum a meno di un fattore.
 :::
 
 ::: answer chk:sutw-wigner
 1. Per $m = 2$ e $j = k = 1$ la radice è $1$. I termini sono $s = 0$ con $\cos^2\frac\beta2$ e $s = 1$ con $-\sin^2\frac\beta2$. La somma è $\cos\beta = P_1(\cos\beta)$.
-2. Per $\beta = 0$ la matrice è la matrice unità. Per $\beta = \pi$ si ha $\cos\frac\beta2 = 0$, quindi resta solo un termine con $m - k + j = 2s$. Poiché $s \le j$ e $s \le m - k$, ciò richiede $s = j = m - k$. Quindi gli elementi con $j + k = m$ non sono $0$, e valgono $(-1)^k$.
+2. Per $\beta = 0$ la matrice è l'identità. Per $\beta = \pi$ si ha $\cos\frac\beta2 = 0$, quindi resta solo un termine con $m - k + j = 2s$. Poiché $s \le j$ e $s \le m - k$, deve essere $s = j = m - k$. Quindi gli elementi con $j + k = m$ non sono $0$, e valgono $(-1)^k$.
 3. È la traccia $\sum_j D^m_{jj}(g)$. Per $m = 4$ la traccia della matrice nell'@eq:sutw-ninety è $\frac14 - \frac12 - \frac12 - \frac12 + \frac14 = -1$, e $1 + 2\cos 90^\circ + 2\cos 180^\circ = -1$.
 :::
 
 ::: answer chk:sutw-types
 1. La dimensione $4$ è $V_3$, di tipo quaternionico. La dimensione $5$ è $V_4$, di tipo reale.
-2. Sì. Sia $K(v, w) = (-Jw, Jv)$ su $V \oplus V$. Allora $K$ è antilineare e commuta con $G$, e $K^2(v, w) = (-J^2v, -J^2w) = (v, w)$. Come nella dimostrazione della @prop:sutw-structure, i vettori tali che $K(v, w) = (v, w)$ formano uno spazio reale invariante da $G$, e una sua base è una base di $V \oplus V$.
+2. Sì. Sia $K(v, w) = (-Jw, Jv)$ su $V \oplus V$. Allora $K$ è antilineare e commuta con $G$, e $K^2(v, w) = (-J^2v, -J^2w) = (v, w)$. Come nella dimostrazione della @prop:sutw-structure, i vettori tali che $K(v, w) = (v, w)$ formano uno spazio reale invariante rispetto a $G$, e una sua base è una base di $V \oplus V$.
 3. Una forma bilineare su $\mathbb{C}$ è $b(v, w) = cvw$, e $g$ la moltiplica per $e^{2ikt}$. Quindi il tipo è reale per $k = 0$ e complesso per $k \ne 0$.
 :::
 
@@ -98,19 +98,19 @@ Come nell'@ex:sutw-cubic la parte in $|v|^2\mathcal{H}_1$ è $\frac{1}{10}|v|^2L
 
 Una base di $\mathcal{H}_3$ è
 $$ xyz , \quad x(y^2 - z^2) , \; y(z^2 - x^2) , \; z(x^2 - y^2) , \quad x^3 - \tfrac35x|v|^2 , \; y^3 - \tfrac35y|v|^2 , \; z^3 - \tfrac35z|v|^2 . $$
-Tutti e sette sono armonici. I monomi di $x(y^2 - z^2)$ e $x^3 - \frac35x|v|^2$ sono $x^3$, $xy^2$ e $xz^2$, e nessun altro polinomio della elenco li contiene. Questi due sono indipendenti, e lo stesso vale per $y$ e $z$. Quindi i sette sono indipendenti e $\dim\mathcal{H}_3 = 7$. Una rotazione di $90^\circ$ attorno a un asse porta $x, y, z$ a una permutazione di $\pm x, \pm y, \pm z$. Quindi permuta l'elenco a meno di segni.
+Tutti e sette sono armonici. I monomi di $x(y^2 - z^2)$ e $x^3 - \frac35x|v|^2$ sono $x^3$, $xy^2$ e $xz^2$, e nessun altro polinomio dell'elenco li contiene. Questi due sono indipendenti, e lo stesso vale per $y$ e $z$. Quindi i sette sono indipendenti e $\dim\mathcal{H}_3 = 7$. Una rotazione di $90^\circ$ attorno a un asse manda $x, y, z$ in una permutazione di $\pm x, \pm y, \pm z$. Quindi permuta l'elenco a meno di segni.
 :::
 
 ::: solution exr:sutw-elastic-law
-Lo spazio delle matrici simmetriche è $V_4 \oplus V_0$ (con coefficienti complessi) ed è auto-duale. I coefficienti formano
+Lo spazio delle matrici simmetriche è $V_4 \oplus V_0$ (con coefficienti complessi) ed è autoduale. I coefficienti formano
 $$ \operatorname{Sym}^2(V_4 \oplus V_0) = \operatorname{Sym}^2 V_4 \oplus (V_4 \otimes V_0) \oplus \operatorname{Sym}^2 V_0 = (V_8 \oplus V_4 \oplus V_0) \oplus V_4 \oplus V_0 $$
-per l'@exr:sutw-squares. Le dimensioni sono $9 + 5 + 1 + 5 + 1 = 21$. Ci sono due copie di $V_0$, quindi le forme quadratiche invarianti hanno dimensione $2$. Le forme $(\operatorname{tr} S)^2$ e $\operatorname{tr}(S^2)$ sono invarianti e sono indipendenti: solo la prima è $0$ su tutte le matriche di traccia $0$.
+per l'@exr:sutw-squares. Le dimensioni sono $9 + 5 + 1 + 5 + 1 = 21$. Ci sono due copie di $V_0$, quindi le forme quadratiche invarianti hanno dimensione $2$. Le forme $(\operatorname{tr} S)^2$ e $\operatorname{tr}(S^2)$ sono invarianti e sono indipendenti: solo la prima è $0$ su tutte le matrici di traccia $0$.
 :::
 
 ::: solution exr:sutw-y-turn
 Sia $g = r(\beta)$, $c = \cos\beta$ e $s = \sin\beta$. Allora $g$ manda $\mathbf{e}_1$ in $(c, 0, -s)$, fissa $\mathbf{e}_2$ e manda $\mathbf{e}_3$ in $(s, 0, c)$. La funzione $gz$ in $v$ vale $\langle \mathbf{e}_3, g^{-1}v \rangle = \langle g\mathbf{e}_3, v \rangle = sx + cz$. Allo stesso modo $gx = cx - sz$ e $gy = y$. Con $x = \frac{1}{\sqrt2}(p_2 - p_0)$ la colonna $k = 1$ è
 $$ gp_1 = -\tfrac{s}{\sqrt2}\,p_0 + c\,p_1 + \tfrac{s}{\sqrt2}\,p_2 . $$
-Da $gp_0 = -\frac{1}{\sqrt2}(cx - sz - iy)$ e $iy = \frac{1}{\sqrt2}(p_0 + p_2)$ ottieni $gp_0 = \frac{1+c}2p_0 + \frac{s}{\sqrt2}p_1 + \frac{1-c}2p_2$. La colonna $k = 2$ segue nello stesso modo da $p_2 = \frac{1}{\sqrt2}(x + iy)$. Quindi
+Da $gp_0 = -\frac{1}{\sqrt2}(cx - sz - iy)$ e $iy = \frac{1}{\sqrt2}(p_0 + p_2)$ ottieni $gp_0 = \frac{1+c}2p_0 + \frac{s}{\sqrt2}p_1 + \frac{1-c}2p_2$. La colonna $k = 2$ si trova nello stesso modo da $p_2 = \frac{1}{\sqrt2}(x + iy)$. Quindi
 $$ D^2(r(\beta)) = \begin{pmatrix} \frac{1+c}2 & -\frac{s}{\sqrt2} & \frac{1-c}2 \\ \frac{s}{\sqrt2} & c & -\frac{s}{\sqrt2} \\ \frac{1-c}2 & \frac{s}{\sqrt2} & \frac{1+c}2 \end{pmatrix} . $$
 :::
 
@@ -123,9 +123,9 @@ Per $p \in \mathcal{H}_l$ si ha $Lp = 0$ e $\mathcal{E}p = lp$. Quindi $Cp = -(l
 :::
 
 ::: solution exr:sutw-u2
-Sia $V$ irriducibile rispetto a $U(2)$. Le matrici scalari $\lambda \in U(1)$ commutano con $U(2)$, quindi agiscono come numeri (@prop:sutw-schur), e per l'@ex:sutw-circle il numero è $\lambda^n$ con $n \in \mathbb{Z}$. Ogni $g \in U(2)$ è della forma $\lambda h$ con $\lambda^2 = \det g$ e $h \in SU(2)$. Quindi $SU(2)$ ha gli stessi sottospazi invarianti di $U(2)$, e $V \cong V_m$ come rappresentazione di $SU(2)$. L'elemento $-1$ appartiene a tutti e due i gruppi, quindi $(-1)^n = (-1)^m$.
+Sia $V$ irriducibile rispetto a $U(2)$. Le matrici scalari $\lambda \in U(1)$ commutano con $U(2)$, quindi agiscono come numeri (@prop:sutw-schur), e per l'@ex:sutw-circle il numero è $\lambda^n$ con $n \in \mathbb{Z}$. Ogni $g \in U(2)$ è della forma $\lambda h$ con $\lambda^2 = \det g$ e $h \in SU(2)$. Quindi $SU(2)$ ha gli stessi sottospazi invarianti di $U(2)$, e $V \cong V_m$ come rappresentazione di $SU(2)$. L'elemento $-1$ sta in tutti e due i gruppi, quindi $(-1)^n = (-1)^m$.
 
-Viceversa, per $m \ge 0$ e $k \in \mathbb{Z}$ sia $U(2)$ ad agire sui polinomi di grado $m$ con $(gp)(z) = (\det g)^k\,p(g^{-1}z)$. Questa è $V_m$ su $SU(2)$, e $\lambda$ agisce con $\lambda^{2k-m}$. Ogni $n$ con $n \equiv m \pmod 2$ compare per un unico $k$. La coppia $(m, n)$ determina $V$, perché $g = \lambda h$. Quindi l'elenco è completo, e coppie diverse $(m, k)$ danno rappresentazioni non isomorfe.
+Viceversa, per $m \ge 0$ e $k \in \mathbb{Z}$ fai agire $U(2)$ sui polinomi di grado $m$ con $(gp)(z) = (\det g)^k\,p(g^{-1}z)$. Questa è $V_m$ su $SU(2)$, e $\lambda$ agisce con $\lambda^{2k-m}$. Ogni $n$ con $n \equiv m \pmod 2$ compare per un solo $k$. La coppia $(m, n)$ determina $V$, perché $g = \lambda h$. Quindi l'elenco è completo, e coppie diverse $(m, k)$ danno rappresentazioni non isomorfe.
 :::
 
 ::: solution exr:sutw-catalan
@@ -137,11 +137,11 @@ Per $t$ uniforme la media è $\binom{2n}n$. Questo è un numero diverso: è la d
 :::
 
 ::: solution exr:sutw-so4
-*Parte 1.* Il vettore $p_i \otimes p_j$ è un autovettore di $(d(t), d(t'))$ con autovalore $e^{i(m-2i)t + i(n-2j)t'}$, dove la prima $i$ in ogni termine dell'esponente è l'unità immaginaria. Coppie diverse di indici danno funzioni diverse. Quindi uno spazio invariante $U \ne 0$ contiene qualche $p_i \otimes p_j$ e, per mezzo delle applicazioni a scala di tutti e due i fattori, contiene tutti.
+*Parte 1.* Il vettore $p_i \otimes p_j$ è un autovettore di $(d(t), d(t'))$ con autovalore $e^{i(m-2i)t + i(n-2j)t'}$, dove la prima $i$ in ogni addendo dell'esponente è l'unità immaginaria. Coppie diverse di indici danno funzioni diverse. Quindi uno spazio invariante $U \ne 0$ contiene qualche $p_i \otimes p_j$ e, con gli operatori a scala dei due fattori, li contiene tutti.
 
-Let $V$ sia irriducibile di dimensione finita. Il primo fattore $SU(2) \times 1$ ha un sottospazio irriducibile in $V$, diciamo $V_m$. Sia $W$ lo spazio delle applicazioni $A \colon V_m \to V$ che commutano con il primo fattore. Il secondo fattore agisce su $W$ con $A \mapsto hA$, poiché commuta con il primo. $W \ne 0$ contiene qualche $V_n$ irriducibile. Allora $v \otimes A \mapsto Av$ è un'applicazione $V_m \otimes V_n \to V$ che commuta con tutti e due i fattori. Non è $0$, quindi è biiettiva (@prop:sutw-schur). La coppia $(m, n)$ è unica, perché il primo fattore agisce su $V_m \otimes V_n$ come $n + 1$ copie di $V_m$, e il secondo come $m + 1$ copie di $V_n$.
+Sia $V$ irriducibile di dimensione finita. Il primo fattore $SU(2) \times 1$ ha un sottospazio irriducibile in $V$, diciamo $V_m$. Sia $W$ lo spazio delle applicazioni $A \colon V_m \to V$ che commutano con il primo fattore. Il secondo fattore agisce su $W$ con $A \mapsto hA$, poiché commuta con il primo. $W \ne 0$ contiene qualche $V_n$ irriducibile. Allora $v \otimes A \mapsto Av$ è un'applicazione $V_m \otimes V_n \to V$ che commuta con tutti e due i fattori. Non è $0$, quindi è biiettiva (@prop:sutw-schur). La coppia $(m, n)$ è unica, perché il primo fattore agisce su $V_m \otimes V_n$ come $n + 1$ copie di $V_m$, e il secondo come $m + 1$ copie di $V_n$.
 
-*Parte 2.* Il nucleo dell'applicazione su $SO(4)$ è $\{\pm(1, 1)\}$ e $(-1, -1)$ agisce su $V_m \otimes V_n$ come $(-1)^{m+n}$. Quindi la condizione è che $m + n$ sia pari. Su $\mathbb{R}^4$, lo spazio degli quaternioni, $(p, q)$ agisce con $x \mapsto px\bar q$. Qui $(-1, 1)$ e $(1, -1)$ agiscono come $-1$. Quindi in ogni parte irriducibile di $\mathbb{C}^4$ sia $m$ sia $n$ sono dispari e la sua dimensione è almeno $4$. Quindi $\mathbb{C}^4 \cong V_1 \otimes V_1$.
+*Parte 2.* Il nucleo dell'applicazione su $SO(4)$ è $\{\pm(1, 1)\}$ e $(-1, -1)$ agisce su $V_m \otimes V_n$ come $(-1)^{m+n}$. Quindi la condizione è che $m + n$ sia pari. Su $\mathbb{R}^4$, lo spazio dei quaternioni, $(p, q)$ agisce con $x \mapsto px\bar q$. Qui $(-1, 1)$ e $(1, -1)$ agiscono come $-1$. Quindi in ogni parte irriducibile di $\mathbb{C}^4$ sia $m$ sia $n$ sono dispari e la sua dimensione è almeno $4$. Quindi $\mathbb{C}^4 \cong V_1 \otimes V_1$.
 
 *Parte 3.* Lo scambio dei due fattori di $(V_1 \otimes V_1) \otimes (V_1 \otimes V_1)$ è il prodotto $ss'$. Qui $s$ scambia i due spazi $V_1$ del primo gruppo e $s'$ quelli del secondo. Il prodotto è $-1$ esattamente quando uno tra $s$ e $s'$ vale $1$ e l'altro vale $-1$. Quindi
 $$ \Lambda^2(V_1 \otimes V_1) = (\operatorname{Sym}^2 V_1 \otimes \Lambda^2 V_1) \oplus (\Lambda^2 V_1 \otimes \operatorname{Sym}^2 V_1) = (V_2 \otimes V_0) \oplus (V_0 \otimes V_2) . $$
@@ -151,17 +151,17 @@ Tutte e due le parti hanno dimensione $3$ e non sono isomorfe.
 ::: solution exr:sutw-curvature
 Le prime due regole dicono che $R$ è una forma bilineare simmetrica su $\Lambda^2\mathbb{R}^3$, che ha dimensione $3$. Queste forme hanno dimensione $6$.
 
-La terza regola segue dalle prime due. Sia $B(x, y, z, w)$ il suo primo membro. Non cambia se si permutano ciclicamente $x, y, z$. Per $y = x$ si ha $0 + R(x, z, x, w) + R(z, x, x, w) = 0$. Quindi $B$ è alternante in $x, y, z$, ed è sufficiente prendere $x, y, z = \mathbf{e}_1, \mathbf{e}_2, \mathbf{e}_3$ e $w$ uno di essi. Per la simmetria ciclica si può porre $w = \mathbf{e}_1$. Con $R_{ijkl} = R(\mathbf{e}_i, \mathbf{e}_j, \mathbf{e}_k, \mathbf{e}_l)$ la somma è
+La terza regola viene dalle prime due. Sia $B(x, y, z, w)$ il suo primo membro. Non cambia se si permutano ciclicamente $x, y, z$. Per $y = x$ si ha $0 + R(x, z, x, w) + R(z, x, x, w) = 0$. Quindi $B$ è alternante in $x, y, z$, e basta prendere $x, y, z = \mathbf{e}_1, \mathbf{e}_2, \mathbf{e}_3$ e $w$ uno di essi. Per la simmetria ciclica si può porre $w = \mathbf{e}_1$. Con $R_{ijkl} = R(\mathbf{e}_i, \mathbf{e}_j, \mathbf{e}_k, \mathbf{e}_l)$ la somma è
 $$ R_{1231} + R_{2311} + R_{3121} = R_{1231} + 0 + R_{2131} = 0 , $$
 dove $R_{3121} = R_{2131}$ è lo scambio delle coppie, e $R_{2131} = -R_{1231}$.
 
-Il prodotto vettoriale dà un isomorfismo $\Lambda^2\mathbb{R}^3 \to \mathbb{R}^3$ che commuta con $SO(3)$. Quindi $R$ corrisponde a una forma quadratica su $\mathbb{R}^3$, e queste si decompongono come $1 + 5$ (@prop:sutw-five).
+Il prodotto vettoriale dà un isomorfismo $\Lambda^2\mathbb{R}^3 \to \mathbb{R}^3$ che commuta con $SO(3)$. Quindi $R$ corrisponde a una forma quadratica su $\mathbb{R}^3$, e queste si scompongono come $1 + 5$ (@prop:sutw-five).
 :::
 
 ::: solution exr:sutw-triple
-La dimensione dello spazio dei vettori invarianti è la molteplicità di $V_0$. Per il @thm:sutw-clebsch-gordan $V_a \otimes V_b$ è la somma degli $V_n$ con $n = a + b, a + b - 2, \dots, |a - b|$, e $V_n \otimes V_c$ contiene $V_0$ esattamente quando $n = c$, e in tal caso una sola volta. Quindi esiste un vettore invariante $v \ne 0$ esattamente quando $a + b + c$ è pari e $|a - b| \le c \le a + b$, ed è unico a meno di un fattore.
+La dimensione dello spazio dei vettori invarianti è la molteplicità di $V_0$. Per il @thm:sutw-clebsch-gordan $V_a \otimes V_b$ è la somma dei $V_n$ con $n = a + b, a + b - 2, \dots, |a - b|$, e $V_n \otimes V_c$ contiene $V_0$ esattamente quando $n = c$, e allora una volta sola. Quindi esiste un vettore invariante $v \ne 0$ esattamente quando $a + b + c$ è pari e $|a - b| \le c \le a + b$, ed è unico a meno di un fattore.
 
-Sia $[z, w] = z_1w_2 - z_2w_1$. Non cambia sotto una sostituzione comune con determinante $1$. Nel caso precedente gli esponenti in
+Sia $[z, w] = z_1w_2 - z_2w_1$. Non cambia se si applica a tutti e due i vettori la stessa matrice di determinante $1$. Nel caso di sopra gli esponenti in
 $$ [z, w]^{(a+b-c)/2} \, [w, u]^{(b+c-a)/2} \, [u, z]^{(c+a-b)/2} $$
 sono interi $\ge 0$. Il polinomio ha grado $a$ in $z$, $b$ in $w$ e $c$ in $u$. È invariante e non è $0$ come prodotto di polinomi non nulli.
 :::
@@ -169,17 +169,17 @@ sono interi $\ge 0$. Il polinomio ha grado $a$ in $z$, $b$ in $w$ e $c$ in $u$. 
 ::: solution exr:sutw-hermite
 Per il @cor:sutw-multiplicity basta confrontare i caratteri su $d(t)$, quindi contiamo i pesi. $\operatorname{Sym}^n V_m$ ha come base i prodotti $p_{i_1}p_{i_2}\cdots p_{i_n}$ con $m \ge i_1 \ge \dots \ge i_n \ge 0$. Il peso di questo prodotto è $\sum_k (m - 2i_k) = mn - 2(i_1 + \dots + i_n)$. I numeri $i_1 \ge \dots \ge i_n$ formano una partizione della loro somma $s$ con al più $n$ parti, ognuna al più $m$. Quindi il peso $mn - 2s$ compare tante volte quante sono queste partizioni.
 
-Per $\operatorname{Sym}^m V_n$ contiamo le partizioni di $s$ con al più $m$ parti, ognuna al più $n$. Disegna una partizione come riga di celle e scambia righe e colonne. Questa è una biiezione tra i due insiemi, e $s$ resta invariante. Quindi ogni peso compare con la stessa frequenza. (Le stesse partizioni compaiono nell'@exr:sltw-partitions-in-a-box.)
+Per $\operatorname{Sym}^m V_n$ contiamo le partizioni di $s$ con al più $m$ parti, ognuna al più $n$. Disegna una partizione come riga di celle e scambia righe e colonne. Questa è una biiezione tra i due insiemi, e $s$ resta lo stesso. Quindi ogni peso compare lo stesso numero di volte. (Le stesse partizioni compaiono nell'@exr:sltw-partitions-in-a-box.)
 :::
 
 ::: solution exr:sutw-coefficients
 *L'applicazione.* Per $p \in V_M$ sia
 $$ \Phi(p) = (z_1w_2 - z_2w_1)^r \, \frac{(a-r)!}{M!}\Big( w_1\frac{\partial}{\partial z_1} + w_2\frac{\partial}{\partial z_2} \Big)^{b-r}p . $$
-Ha grado $a$ in $z$ e $b$ in $w$, perché $M - (b - r) + r = a$. Come nella dimostrazione della @prop:sutw-recursion è un'applicazione $G$-equivariante, e il primo fattore è invariante. La derivata nella direzione $w$ di $\ell(z)^n$ è $n\,\ell(w)\ell(z)^{n-1}$. Quindi $\Phi(\ell^M) = (z_1w_2 - z_2w_1)^r\,\ell(z)^{a-r}\ell(w)^{b-r}$.
+Ha grado $a$ in $z$ e $b$ in $w$, perché $M - (b - r) + r = a$. Come nella dimostrazione della @prop:sutw-recursion $\Phi$ è una $G$-applicazione, e il primo fattore è invariante. La derivata nella direzione $w$ di $\ell(z)^n$ è $n\,\ell(w)\ell(z)^{n-1}$. Quindi $\Phi(\ell^M) = (z_1w_2 - z_2w_1)^r\,\ell(z)^{a-r}\ell(w)^{b-r}$.
 
 *I coefficienti.* Prendi $\ell(z) = \sigma z_2 - \tau z_1$ con parametri $\sigma, \tau$. Per l'@eq:sutw-basis
 $$ \ell^M = \sum_j \binom Mj \sigma^{M-j}\tau^jz_2^{M-j}(-z_1)^j = \sum_j \sigma^{M-j}\tau^j \, \frac{M!}{\sqrt{(M-j)!\,j!}} \, p_j . $$
-Espandiamo anche $\Phi(\ell^M)$. Prendi $\tau$ da $x$ fattori di $\ell(z)^{a-r}$ e da $j - x$ fattori di $\ell(w)^{b-r}$, e scriviamo
+Sviluppiamo anche $\Phi(\ell^M)$. Prendi $\tau$ da $x$ fattori di $\ell(z)^{a-r}$ e da $j - x$ fattori di $\ell(w)^{b-r}$, e scriviamo
 $$ (z_1w_2 - z_2w_1)^r = \sum_s \binom rs (-1)^s(-z_1)^sw_2^s \, z_2^{r-s}(-w_1)^{r-s} . $$
 La potenza di $-z_1$ è $i = x + s$, e la potenza di $-w_1$ è $j - x + r - s = j + r - i = k$. Il monomio $z_2^{a-i}(-z_1)^i$ è $\sqrt{(a-i)!\,i!}\,p_i$, e lo stesso vale per $w$. Confrontiamo i coefficienti di $\sigma^{M-j}\tau^j$. Il coefficiente di $p_i \otimes p_k$ in $\Phi(p_j)$ è
 $$ \frac{\sqrt{(M-j)!\,j!\,(a-i)!\,i!\,(b-k)!\,k!}}{M!} \sum_s (-1)^s \binom rs \binom{a-r}{i-s} \binom{b-r}{j-i+s} . $$
@@ -188,7 +188,7 @@ $$ \frac{\sqrt{(M-j)!\,j!\,(a-i)!\,i!\,(b-k)!\,k!}}{M!} \sum_s (-1)^s \binom rs 
 $$ \nu^2 = \frac{1}{M!}\sum_{i=0}^r \binom ri^2 (a-i)!\,i!\,(b-r+i)!\,(r-i)! = \frac{(r!)^2(a-r)!\,(b-r)!}{M!} \sum_{i=0}^r \binom{a-i}{r-i}\binom{b-r+i}{i} . $$
 L'ultima somma è il coefficiente di $x^r$ in $(1 - x)^{-(a-r+1)}(1 - x)^{-(b-r+1)} = (1 - x)^{-(M+2)}$. Questo è $\binom{M+1+r}{r} = \binom{a+b-r+1}{r}$.
 
-*La stessa base.* I vettori $\Phi(p_j)/\nu$ sono ortonormali e $F$ li trasforma come nell'@eq:sutw-ladder. Il coefficiente di $p_0 \otimes p_r$ in $\Phi(p_0)$ ha termine solo per $s = 0$, quindi è positivo. Per l'unicità di $q_0$, sono i vettori $q_j$ dell'@alg:sutw-cg-coefficient.
+*La stessa base.* I vettori $\Phi(p_j)/\nu$ sono ortonormali e $F$ li trasforma come nell'@eq:sutw-ladder. Il coefficiente di $p_0 \otimes p_r$ in $\Phi(p_0)$ ha un termine solo per $s = 0$, quindi è positivo. Per l'unicità di $q_0$, sono i vettori $q_j$ dell'@alg:sutw-cg-coefficient.
 :::
 
 ::: solution exr:sutw-forms-table

@@ -36,7 +36,7 @@ Polinomi armonici sulla sfera, una riga per ogni grado $l = 0, 1, 2, 3$. Sono po
 
 *Parte 3.* Se $p \in \mathcal{H}_l$ è $0$ su $S^2$, allora $p(v) = |v|^lp(v/|v|) = 0$ per ogni $v \ne 0$. La misura di superficie di $S^2$ è invariante per le rotazioni (@thm:cvar-polar), quindi il prodotto scalare di $L^2(S^2)$ è invariante. Per $k \ne l$ le restrizioni di $\mathcal{H}_k$ e $\mathcal{H}_l$ sono irriducibili con dimensioni diverse. Quindi sono ortogonali per il @lem:sutw-orthogonal.
 
-Su $S^2$ si ha $|v|^2 = 1$. Per la parte 1 la restrizione di ogni polinomio è una somma di armonici. I polinomi a coefficienti complessi formano un'algebra di funzioni su $S^2$ che contiene $1$ e il coniugato di ogni elemento e separa i punti. Quindi è densa in $C(S^2)$ rispetto alla norma del supremo (@thm:sw-complex). Poiché $S^2$ ha area finita, questa norma moltiplicata per una costante limita la norma di $L^2$, e $C(S^2)$ è densa in $L^2(S^2)$ (@thm:rmk-cc-dense). Quindi la somma degli $\mathcal{H}_l$ è densa. Sia $f_l$ la proiezione ortogonale di $f$ su $\mathcal{H}_l$. Allora $f_0 + \dots + f_n$ è la migliore approssimazione di $f$ in $\mathcal{H}_0 \oplus \dots \oplus \mathcal{H}_n$, quindi converge a $f$.
+Su $S^2$ si ha $|v|^2 = 1$. Per la parte 1 la restrizione di ogni polinomio è una somma di armonici. I polinomi a coefficienti complessi formano un'algebra di funzioni su $S^2$ che contiene $1$ e il coniugato di ogni elemento e separa i punti. Quindi è densa in $C(S^2)$ rispetto alla norma del supremo (@thm:sw-complex). Poiché $S^2$ ha area finita, questa norma moltiplicata per una costante maggiora la norma di $L^2$, e $C(S^2)$ è densa in $L^2(S^2)$ (@thm:rmk-cc-dense). Quindi la somma dei $\mathcal{H}_l$ è densa. Sia $f_l$ la proiezione ortogonale di $f$ su $\mathcal{H}_l$. Allora $f_0 + \dots + f_n$ è la migliore approssimazione di $f$ in $\mathcal{H}_0 \oplus \dots \oplus \mathcal{H}_n$, quindi converge a $f$.
 :::
 
 Lo spazio $L^2(S^2)$ è una rappresentazione nel senso della @def:sutw-representation. Per $f$ continua le funzioni $gf$ convergono uniformemente a $f$ per $g \to e$. Per $f \in L^2(S^2)$ scegli una funzione continua $f'$ con $\|f - f'\| < \varepsilon$. Le applicazioni sono unitarie, quindi $\|gf - f\| \le 2\varepsilon + \|gf' - f'\| < 3\varepsilon$ per $g$ vicino a $e$.
@@ -57,7 +57,7 @@ La funzione $|z|$ sulla sfera e le somme parziali fino ai gradi $0$, $2$ e $4$. 
 
 Siano $X_1, X_2, X_3 \in \mathfrak{su}(2)$ gli elementi i cui esponenziali $\exp(\theta X_k)$ danno le rotazioni di angolo $\theta$ attorno agli assi $x$, $y$ e $z$. Per l'@eq:sutw-rotation
 $$ X_1 = \tfrac{i}{2}(E + F) , \qquad X_2 = \tfrac12(F - E) , \qquad X_3 = \tfrac{i}{2}H . $$ {#eq:sutw-generators}
-In una rappresentazione si forma $C = X_1^2 + X_2^2 + X_3^2$. Questo è l'[[casimir-element|elemento di Casimir]] della @def:ssla-casimir per la forma invariante $\beta(X, Y) = -2\operatorname{tr}(XY)$, perché $X_1, X_2, X_3$ sono ortonormali rispetto a $\beta$. Quindi $C$ commuta con l'algebra (@prop:ssla-casimir-commutes), e agisce su $V_m$ come un numero.
+In una rappresentazione poni $C = X_1^2 + X_2^2 + X_3^2$. Questo è l'[[casimir-element|elemento di Casimir]] della @def:ssla-casimir per la forma invariante $\beta(X, Y) = -2\operatorname{tr}(XY)$, perché $X_1, X_2, X_3$ sono ortonormali rispetto a $\beta$. Quindi $C$ commuta con l'algebra (@prop:ssla-casimir-commutes), e agisce su $V_m$ come un numero.
 
 ::: proposition prop:sutw-casimir (L'elemento di Casimir e la sfera) {lean="none: the statement uses the Casimir element and the Laplace operator of the sphere, which Mathlib does not have"}
 1. $C$ agisce su $V_m$ come $-\frac14m(m + 2)$, quindi su $V_{2l}$ come $-l(l + 1)$.
@@ -69,10 +69,10 @@ In una rappresentazione si forma $C = X_1^2 + X_2^2 + X_3^2$. Questo è l'[[casi
 
 *Parte 2.* Sia $Y_k$ il campo vettoriale $Y_k(v) = \mathbf{e}_k \times v$ su $S^2$. Il suo flusso è la rotazione attorno all'asse $k$-esimo. Poiché $(\exp(\theta X_k)f)(v)$ è $f$ nel punto ruotato di $-\theta$, si ha $X_kf = -Y_kf$ e $Cf = \sum_k Y_k(Y_kf)$. Per un vettore tangente $u$ in $v \in S^2$,
 $$ \sum_k \langle Y_k(v), u \rangle Y_k(v) = \sum_k \langle \mathbf{e}_k, v \times u \rangle \, \mathbf{e}_k \times v = (v \times u) \times v = u . $$
-Si prende $u = \operatorname{grad} f$ e ottieni $\operatorname{grad} f = \sum_k (Y_kf)Y_k$. Il flusso di $Y_k$ conserva la forma d'area, quindi $\operatorname{div} Y_k = 0$ (@eq:stk-divergence). La regola del prodotto $\operatorname{div}(hY) = Yh + h\operatorname{div} Y$ segue dall'@eq:stk-divergence-chart. Quindi $L_Sf = \operatorname{div}\operatorname{grad} f = \sum_k Y_k(Y_kf) = Cf$.
+Prendi $u = \operatorname{grad} f$ e ottieni $\operatorname{grad} f = \sum_k (Y_kf)Y_k$. Il flusso di $Y_k$ conserva la forma d'area, quindi $\operatorname{div} Y_k = 0$ (@eq:stk-divergence). La regola del prodotto $\operatorname{div}(hY) = Yh + h\operatorname{div} Y$ viene dall'@eq:stk-divergence-chart. Quindi $L_Sf = \operatorname{div}\operatorname{grad} f = \sum_k Y_k(Y_kf) = Cf$.
 :::
 
-Un'altra forma invariante cambia il numero per un fattore. La forma traccia $\operatorname{tr}(XY)$ dà l'elemento $c = -2C$ dell'@eq:sltw-c, con valore $\frac12m(m + 2)$.
+Un'altra forma invariante cambia il numero per un fattore. La forma di traccia $\operatorname{tr}(XY)$ dà l'elemento $c = -2C$ dell'@eq:sltw-c, con valore $\frac12m(m + 2)$.
 
 ::: check chk:sutw-harmonics
 1. Trova la dimensione dello spazio dei polinomi omogenei di grado $4$ su $\mathbb{R}^3$ e delle sue parti irriducibili.

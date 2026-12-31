@@ -46,7 +46,7 @@ Per l'@eq:sutw-character e l'@eq:sutw-integration
 $$ \int_{SU(2)} F\chi_m \, dg = \frac2\pi \int_0^\pi f(t)\sin t \, \sin((m + 1)t) \, dt . $$ {#eq:sutw-sine-coefficient}
 Per $F = \chi_n$ ottieni $\frac2\pi\int_0^\pi \sin((n + 1)t)\sin((m + 1)t) \, dt$, che vale $1$ se $m = n$ e $0$ altrimenti. Questo dimostra la parte 1.
 
-Per la parte 2 definisci $f(t) = F(d(t))$ per ogni $t$ reale. È continua e ha periodo $2\pi$. Le matrici $d(t)$ e $d(-t)$ sono coniugate con $\begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}$, quindi $f$ è pari. Allora $h(t) = f(t)\sin t$ è dispari, e il suo integrale su un periodo moltiplicato per $\cos kt$ vale $0$ per ogni $k \ge 0$. L'integrale moltiplicato per $\sin kt$ è il doppio dell'integrale su $[0, \pi]$. Per l'@eq:sutw-sine-coefficient questo vale $0$ per ogni $k \ge 1$. Quindi $\int_{-\pi}^\pi h\,q \, dt = 0$ per ogni polinomio trigonometrico $q$. Per il @cor:sw-trigonometric esistono tali $q$ che convergono uniformemente a $\bar h$. Quindi $\int_{-\pi}^\pi |h|^2 dt = 0$ e $h = 0$. Quindi $f(t) = 0$ se $\sin t \ne 0$, e per continuità dappertutto. Ogni elemento è coniugato a un qualche $d(t)$, quindi $F = 0$.
+Per la parte 2 definisci $f(t) = F(d(t))$ per ogni $t$ reale. È continua e ha periodo $2\pi$. Le matrici $d(t)$ e $d(-t)$ sono coniugate con $\begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}$, quindi $f$ è pari. Allora $h(t) = f(t)\sin t$ è dispari, e il suo integrale su un periodo moltiplicato per $\cos kt$ vale $0$ per ogni $k \ge 0$. L'integrale moltiplicato per $\sin kt$ è il doppio dell'integrale su $[0, \pi]$. Per l'@eq:sutw-sine-coefficient questo vale $0$ per ogni $k \ge 1$. Quindi $\int_{-\pi}^\pi h\,q \, dt = 0$ per ogni polinomio trigonometrico $q$. Per il @cor:sw-trigonometric esistono polinomi $q$ di questo tipo che convergono uniformemente a $\bar h$. Quindi $\int_{-\pi}^\pi |h|^2 dt = 0$ e $h = 0$. Quindi $f(t) = 0$ se $\sin t \ne 0$, e per continuità dappertutto. Ogni elemento è coniugato a un qualche $d(t)$, quindi $F = 0$.
 :::
 
 ::: corollary cor:sutw-multiplicity (Il carattere determina la rappresentazione) {lean="none: the statement uses the characters of the representations V_m, which this library has not defined yet"}
@@ -59,7 +59,7 @@ Quindi due rappresentazioni con lo stesso carattere sono isomorfe, e $V$ è irri
 $\chi_V = \sum_m a_m\chi_m$, e i $\chi_m$ sono reali e ortonormali.
 :::
 
-Non serve alcun integrale per calcolare $a_m$. Scrivi $\chi_V(d(t)) = \sum_k n_ke^{ikt}$, dove $n_k$ è il numero di vettori di peso indipendenti di peso $k$. In $V_m$ ognuno dei pesi $m, m - 2, \dots, -m$ compare una volta, quindi $n_m = a_m + a_{m+2} + \dots$ per $m \ge 0$, e
+Non serve nessun integrale per calcolare $a_m$. Scrivi $\chi_V(d(t)) = \sum_k n_ke^{ikt}$, dove $n_k$ è il numero di vettori indipendenti di peso $k$. In $V_m$ ognuno dei pesi $m, m - 2, \dots, -m$ compare una volta, quindi $n_m = a_m + a_{m+2} + \dots$ per $m \ge 0$, e
 $$ a_m = n_m - n_{m+2} . $$ {#eq:sutw-count}
 Questo è l'@eq:sltw-multiplicity nel linguaggio dei gruppi.
 
@@ -69,6 +69,6 @@ Lo spazio delle forme quadratiche su $\mathbb{R}^3$ a coefficienti complessi è 
 
 ::: check chk:sutw-characters
 1. Calcola $\chi_4$ nelle rotazioni di angolo $90^\circ$, $120^\circ$ e $180^\circ$.
-2. Una rappresentazione di $SU(2)$ ha carattere $4\cos^2 t$ su $d(t)$. Quale è?
+2. Una rappresentazione di $SU(2)$ ha carattere $4\cos^2 t$ su $d(t)$. Quale?
 3. La funzione $F(g) = \operatorname{tr}(g^3)$ è il carattere di una rappresentazione di $SU(2)$?
 :::

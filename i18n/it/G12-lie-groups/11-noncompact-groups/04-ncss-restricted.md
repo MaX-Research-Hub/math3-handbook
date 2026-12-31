@@ -68,7 +68,7 @@ dipende solo da $\mathfrak{g}$, per il @thm:ncss-a-conjugate e il @thm:ncss-conj
 
 ## Un sistema di radici {#sec:ncss-root-system}
 
-La forma $\kappa$ è un prodotto scalare su $\mathfrak{a}$. Per $\alpha \in \mathfrak{a}^*$ sia $H_\alpha \in \mathfrak{a}$ il vettore tale che $\kappa(H, H_\alpha) = \alpha(H)$, e sia $(\alpha, \beta) = \kappa(H_\alpha, H_\beta)$. La riflessione $s_\alpha$ è $s_\alpha(H) = H - \alpha(H)\frac{2H_\alpha}{(\alpha, \alpha)}$ su $\mathfrak{a}$, e agisce su $\mathfrak{a}^*$ nello stesso modo. Sia $W$ il gruppo generato dalle $s_\alpha$ con $\alpha \in \Phi$. Siano $N_K(\mathfrak{a})$ e $Z_K(\mathfrak{a})$ i gruppi degli $k \in K$ per cui $\operatorname{Ad}(k)$ lascia invariante lo spazio $\mathfrak{a}$, e fissa ognuno dei suoi punti.
+La forma $\kappa$ è un prodotto scalare su $\mathfrak{a}$. Per $\alpha \in \mathfrak{a}^*$ sia $H_\alpha \in \mathfrak{a}$ il vettore tale che $\kappa(H, H_\alpha) = \alpha(H)$, e sia $(\alpha, \beta) = \kappa(H_\alpha, H_\beta)$. La riflessione $s_\alpha$ è $s_\alpha(H) = H - \alpha(H)\frac{2H_\alpha}{(\alpha, \alpha)}$ su $\mathfrak{a}$, e agisce su $\mathfrak{a}^*$ nello stesso modo. Sia $W$ il gruppo generato dalle $s_\alpha$ con $\alpha \in \Phi$. Siano $N_K(\mathfrak{a})$ e $Z_K(\mathfrak{a})$ i gruppi dei $k \in K$ per cui $\operatorname{Ad}(k)$ lascia invariante lo spazio $\mathfrak{a}$, e fissa ognuno dei suoi punti.
 
 ::: theorem thm:ncss-restricted-system (Il sistema di radici ristrette) {lean="none: Mathlib has root systems, but not the restricted root system of a real semisimple Lie algebra"}
 Sia $\mathfrak{a} \ne 0$.

@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Semplifichiamo una matrice con operazioni che sommano una riga a una riga successiva e una colonna a una colonna successiva. Resta una permutazione. Questa sezione chiarisce che cosa significa.
 
-Sia $M = Z_K(\mathfrak{a})$ e $B = MAN$. Per $SL(n, \mathbb{R})$ il gruppo $M$ è formato dalle matriche diagonali con elementi $\pm1$, e $B$ è il gruppo di tutte le matrici triangolari superiori di determinante $1$.
+Sia $M = Z_K(\mathfrak{a})$ e $B = MAN$. Per $SL(n, \mathbb{R})$ il gruppo $M$ è formato dalle matrici diagonali con elementi $\pm1$, e $B$ è il gruppo di tutte le matrici triangolari superiori di determinante $1$.
 
 ::: definition def:ncss-parabolic (Sottogruppi parabolici standard) {lean="none: the definition uses a base of the restricted root system, which this library has not defined yet"}
 Sia $I$ un sottoinsieme della base $\{\alpha_1, \dots, \alpha_r\}$ e sia $\Phi_I$ l'insieme delle radici ristrette nell'inviluppo lineare di $I$. Sia

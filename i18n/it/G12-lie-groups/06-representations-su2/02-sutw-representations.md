@@ -17,11 +17,11 @@ Se $V$ è uno spazio di Hilbert di dimensione infinita, allora ogni $g$ deve agi
 ::: lean def:sutw-representation
 :::
 
-In dimensione finita la condizione per ogni $v$ equivale alla prima: applicatela ai vettori di una base. In questo capitolo ogni rappresentazione ha dimensione finita, tranne gli spazi di funzioni nelle Sezioni 6.6 e 6.7.
+In dimensione finita la condizione per ogni $v$ equivale alla prima: applicala ai vettori di una base. In questo capitolo ogni rappresentazione ha dimensione finita, tranne gli spazi di funzioni nelle Sezioni 6.6 e 6.7.
 
-Un'applicazione lineare $A \colon V \to W$ tra due rappresentazioni è una [$G$-applicazione]{.idx} se $A(gv) = g(Av)$ per ogni $g$ e $v$. Le rappresentazioni sono isomorfe se esiste una $G$-applicazione biiettiva. Gli sottospazi invarianti e le rappresentazioni irriducibili sono definiti nella @sec:lhaa-averaging. Se $G$ è compatto, allora $V$ ha un prodotto scalare invariante (@thm:lhaa-averaging), e $V$ è una somma diretta di rappresentazioni irriducibili (@cor:lhaa-complete-reducibility).
+Un'applicazione lineare $A \colon V \to W$ tra due rappresentazioni è una [$G$-applicazione]{.idx} se $A(gv) = g(Av)$ per ogni $g$ e $v$. Le rappresentazioni sono isomorfe se esiste una $G$-applicazione biiettiva. I sottospazi invarianti e le rappresentazioni irriducibili sono definiti nella @sec:lhaa-averaging. Se $G$ è compatto, allora $V$ ha un prodotto scalare invariante (@thm:lhaa-averaging), e $V$ è una somma diretta di rappresentazioni irriducibili (@cor:lhaa-complete-reducibility).
 
-Da $V$ e $W$ costruiamo nuove rappresentazioni. Su $V \oplus W$ il gruppo agisce in tutte e due le parti. Sul [[tensor-product|prodotto tensoriale]] e sullo [[dual-space|spazio duale]] agisce con $g(v \otimes w) = gv \otimes gw$ e $(g\varphi)(v) = \varphi(g^{-1}v)$, e sulle applicazioni lineari $A \colon V \to W$ con $gAg^{-1}$. L'inverso rende la seconda regola un omomorfismo. La [[symmetric-power|potenza simmetrica]] $\operatorname{Sym}^2 V$ e la [[exterior-power|potenza esterna]] $\Lambda^2 V$ sono le immagini delle due proiezioni $\frac12(1 \pm s)$ di $V \otimes V$, dove $s(v \otimes w) = w \otimes v$. Allo stesso modo $\operatorname{Sym}^n V$ è la parte di $V^{\otimes n}$ fissata da tutte le permutazioni. Poiché $s$ è una $G$-applicazione, $V \otimes V = \operatorname{Sym}^2 V \oplus \Lambda^2 V$ come rappresentazione.
+Da $V$ e $W$ costruiamo nuove rappresentazioni. Su $V \oplus W$ il gruppo agisce in tutte e due le parti. Sul [[tensor-product|prodotto tensoriale]] e sullo [[dual-space|spazio duale]] agisce con $g(v \otimes w) = gv \otimes gw$ e $(g\varphi)(v) = \varphi(g^{-1}v)$, e sulle applicazioni lineari $A \colon V \to W$ con $gAg^{-1}$. Grazie all'inverso la seconda regola è un omomorfismo. La [[symmetric-power|potenza simmetrica]] $\operatorname{Sym}^2 V$ e la [[exterior-power|potenza esterna]] $\Lambda^2 V$ sono le immagini delle due proiezioni $\frac12(1 \pm s)$ di $V \otimes V$, dove $s(v \otimes w) = w \otimes v$. Allo stesso modo $\operatorname{Sym}^n V$ è la parte di $V^{\otimes n}$ fissata da tutte le permutazioni. Poiché $s$ è una $G$-applicazione, $V \otimes V = \operatorname{Sym}^2 V \oplus \Lambda^2 V$ come rappresentazione.
 
 ::: proposition prop:sutw-schur (Lemma di Schur)
 Siano $V$ e $W$ rappresentazioni complesse irriducibili di $G$ di dimensione finita.
@@ -37,10 +37,10 @@ Il nucleo e l'immagine di $A$ sono invarianti. Se $A \ne 0$, allora il nucleo è
 ::: lean prop:sutw-schur
 :::
 
-Questo è il [[schur-lemma|lemma di Schur]] per gruppi. Se $V = V_1 \oplus \dots \oplus V_r$ con $V_i$ irriducibili, e $W$ è irriducibile, allora le $G$-applicazioni $W \to V$ formano uno spazio la cui dimensione è il numero dei $V_i$ isomorfi a $W$. Quindi questo numero dipende solo da $V$. Lo chiamiamo la moltiplicità di $W$ in $V$.
+Questo è il [[schur-lemma|lemma di Schur]] per gruppi. Se $V = V_1 \oplus \dots \oplus V_r$ con $V_i$ irriducibili, e $W$ è irriducibile, allora le $G$-applicazioni $W \to V$ formano uno spazio la cui dimensione è il numero dei $V_i$ isomorfi a $W$. Quindi questo numero dipende solo da $V$. Lo chiamiamo la molteplicità di $W$ in $V$.
 
 ::: lemma lem:sutw-orthogonal (Parti ortogonali) {lean="none: this library has not stated it yet"}
-Siano $U$ e $W$ sottospazi irriducibili di una rappresentazione $V$ con un prodotto scalare invariante, dove $V$ può essere uno spazio di Hilbert e $U$, $W$ hanno dimensione finita. Se $U$ e $W$ non sono isomorfe, allora $U \perp W$.
+Siano $U$ e $W$ sottospazi irriducibili di una rappresentazione $V$ con un prodotto scalare invariante, dove $V$ può essere uno spazio di Hilbert e $U$, $W$ hanno dimensione finita. Se $U$ e $W$ non sono isomorfi, allora $U \perp W$.
 :::
 
 ::: proof
@@ -54,22 +54,22 @@ Sia $V$ una rappresentazione continua complessa di $G$ di dimensione finita. Il 
 ::: lean def:sutw-character
 :::
 
-Il carattere è continuo, $\chi_V(e) = \dim V$, e $\chi_V(hgh^{-1}) = \chi_V(g)$. Una funzione con quest'ultima proprietà è detta [funzione di classe]{.idx}. Rappresentazioni isomorfe hanno lo stesso carattere. Dalle tracce delle matrici a blocchi si ottiene
+Il carattere è continuo, $\chi_V(e) = \dim V$, e $\chi_V(hgh^{-1}) = \chi_V(g)$. Una funzione con quest'ultima proprietà si chiama [funzione di classe]{.idx}. Rappresentazioni isomorfe hanno lo stesso carattere. Dalle tracce delle matrici a blocchi si ottiene
 $$ \chi_{V \oplus W} = \chi_V + \chi_W , \qquad \chi_{V \otimes W} = \chi_V\chi_W , \qquad \chi_{V^*}(g) = \chi_V(g^{-1}) . $$ {#eq:sutw-character-rules}
 
 Sia $G$ compatto. In una base ortonormale rispetto a un prodotto scalare invariante ogni $g$ è una matrice unitaria, quindi è diagonalizzabile, con autovalori $\lambda_1, \dots, \lambda_n$ di valore assoluto $1$. Quindi $\chi_{V^*} = \overline{\chi_V}$. Gli autovalori di $g$ sono $\lambda_i\lambda_j$ con $i \le j$ su $\operatorname{Sym}^2 V$, e con $i < j$ su $\Lambda^2 V$. Quindi
 $$ \chi_{\operatorname{Sym}^2 V}(g) = \tfrac12\big( \chi_V(g)^2 + \chi_V(g^2) \big) , \qquad \chi_{\Lambda^2 V}(g) = \tfrac12\big( \chi_V(g)^2 - \chi_V(g^2) \big) . $$ {#eq:sutw-squares}
 
 ::: example ex:sutw-circle (La circonferenza)
-Sia $G = U(1)$ il gruppo della circonferenza. Se $V$ è irriducibile, allora ogni $g$ è esso stesso una $G$-applicazione, perché $G$ è abeliano. Quindi $g$ agisce come uno scalare, e $\dim V = 1$. Gli omomorfismi continui $U(1) \to \mathbb{C}^\times$ sono $e^{it} \mapsto e^{ikt}$ con $k \in \mathbb{Z}$: un gruppo a un parametro $t \mapsto e^{ct}$ ha periodo $2\pi$ esattamente quando $c \in i\mathbb{Z}$.
+Sia $G = U(1)$ la circonferenza. Se $V$ è irriducibile, allora ogni $g$ è una $G$-applicazione, perché $G$ è abeliano. Quindi $g$ agisce come uno scalare, e $\dim V = 1$. Gli omomorfismi continui $U(1) \to \mathbb{C}^\times$ sono $e^{it} \mapsto e^{ikt}$ con $k \in \mathbb{Z}$: un gruppo a un parametro $t \mapsto e^{ct}$ ha periodo $2\pi$ esattamente quando $c \in i\mathbb{Z}$.
 :::
 
 ::: pitfall pit:sutw-real (Spazi reali)
-La parte 2 della @prop:sutw-schur è falsa per spazi vettoriali reali. Le rotazioni del piano agiscono su $\mathbb{R}^2$, e questa rappresentazione è irriducibile. Ma ogni rotazione commuta con tutte le altre. Sulla [[complexification|complessificazione]] $\mathbb{C}^2$ esse hanno gli autovettori comuni $(1, \pm i)$, quindi $\mathbb{C}^2$ si spezza.
+La parte 2 della @prop:sutw-schur è falsa per spazi vettoriali reali. Le rotazioni del piano agiscono su $\mathbb{R}^2$, e questa rappresentazione è irriducibile. Ma ogni rotazione commuta con tutte le altre. Sulla [[complexification|complessificazione]] $\mathbb{C}^2$ hanno gli autovettori comuni $(1, \pm i)$, quindi $\mathbb{C}^2$ si spezza.
 :::
 
 ::: check chk:sutw-representations
-1. Sia $SO(3)$ che agisce su $V = \mathbb{C}^3$. Quanto vale $\chi_V$ nella rotazione di angolo $\theta$, e quanto vale $\chi_{V \otimes V}$?
+1. $SO(3)$ agisce su $V = \mathbb{C}^3$. Quanto vale $\chi_V$ nella rotazione di angolo $\theta$, e quanto vale $\chi_{V \otimes V}$?
 2. Dimostra che $A \mapsto gAg^{-1}$ sulle applicazioni lineari $V \to W$ è isomorfo a $V^* \otimes W$.
-3. Sia $V$ irriducibile. Quante $G$-applicazioni $V \oplus V \to V \oplus V$ esistono: qual è la dimensione dello spazio?
+3. Sia $V$ irriducibile. Quante sono le $G$-applicazioni $V \oplus V \to V \oplus V$, cioè qual è la dimensione dello spazio che formano?
 :::

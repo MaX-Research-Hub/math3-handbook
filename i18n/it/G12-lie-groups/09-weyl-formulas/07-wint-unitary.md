@@ -66,7 +66,7 @@ Uno **schema di Gelfand-Tsetlin** con prima riga $\lambda = (\lambda_1, \dots, \
 
 Quindi la dimensione di $V(\lambda)$ è il numero degli schemi con prima riga $\lambda$. Per l'@eq:wint-branch-weight, lo schema con righe $r_n = \lambda, r_{n-1}, \dots, r_1$ sta in un vettore di peso $\mu$ con
 $$ \mu_k = |r_k| - |r_{k-1}| , \qquad |r_0| = 0 . $$ {#eq:wint-pattern-weight}
-Quindi la moltiplicità di $\mu$ è il numero degli schemi con questo peso. Le $V(\mu)$ nel @thm:wint-branching sono a due a due diverse. Quindi la catena $U(1) \subset \dots \subset U(n)$ determina le rette, e $V(\lambda)$ ha una base ortogonale con un vettore per ogni schema, unico a meno di fattori.
+Quindi la molteplicità di $\mu$ è il numero degli schemi con questo peso. Le $V(\mu)$ nel @thm:wint-branching sono a due a due diverse. Quindi la catena $U(1) \subset \dots \subset U(n)$ determina le rette, e $V(\lambda)$ ha una base ortogonale con un vettore per ogni schema, unico a meno di fattori.
 
 ::: example ex:wint-patterns (La rappresentazione di dimensione 8)
 Per $\lambda = (2, 1, 0)$ la seconda riga $(p, q)$ soddisfa $2 \ge p \ge 1 \ge q \ge 0$. Questo dà $V(2, 1)$, $V(2, 0)$, $V(1, 1)$ e $V(1, 0)$, e $8 = 2 + 3 + 1 + 2$ (@fig:wint-pattern). Su $SU(3)$ il peso $(1, 1, 1)$ è $0$, quindi questa è la rappresentazione di dimensione $8$ dell'@ex:wint-characters.

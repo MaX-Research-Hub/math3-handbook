@@ -45,13 +45,13 @@ Sia $H$ una rappresentazione unitaria di un gruppo compatto $G$ su uno spazio di
 
 $H$ è separabile, quindi esiste una successione $s_1, s_2, \dots$ in $S$ densa in $H$. Ogni $s_n$ sta in un sottospazio invariante di dimensione finita $F_n$. Sia $E_0 = \{0\}$ e $E_n = F_1 + \dots + F_n$. Il complementare ortogonale di $E_{n-1}$ in $E_n$ è un sottospazio invariante di dimensione finita, quindi è una somma ortogonale di sottospazi irriducibili (@sec:pewe-orthogonality). Tutti questi sottospazi per $n = 1, 2, \dots$ sono a due a due ortogonali, e le loro somme finite contengono ogni $s_n$.
 
-2\. Siano $H_1, H_2, \dots$ i sottospazi, e sia $T \colon V \to H$ un'applicazione $G$-equivariante. La sua composizione con la proiezione su $H_j$ è un'applicazione $G$-equivariante. Per il lemma di Schur essa è $0$ se $H_j \not\cong V$, e un multiplo $c_jS_j$ di un isometria fissata $S_j \colon V \to H_j$ se $H_j \cong V$. Quindi $\lVert Tv \rVert^2 = \sum_j |c_j|^2\lVert v \rVert^2$. Se ci sono solo un numero finito di tali $j$, i numeri $c_j$ sono arbitrari, e la dimensione è il loro numero. Se ce ne sono infiniti, allora le $S_j$ sono indipendenti, e la dimensione è infinita.
+2\. Siano $H_1, H_2, \dots$ i sottospazi, e sia $T \colon V \to H$ una $G$-applicazione. La sua composizione con la proiezione su $H_j$ è una $G$-applicazione. Per il lemma di Schur essa è $0$ se $H_j \not\cong V$, e un multiplo $c_jS_j$ di un isometria fissata $S_j \colon V \to H_j$ se $H_j \cong V$. Quindi $\lVert Tv \rVert^2 = \sum_j |c_j|^2\lVert v \rVert^2$. Se ci sono solo un numero finito di tali $j$, i numeri $c_j$ sono arbitrari, e la dimensione è il loro numero. Se ce ne sono infiniti, allora le $S_j$ sono indipendenti, e la dimensione è infinita.
 :::
 
-Chiamiamo questo numero la moltiplicità di $V$ in $H$.
+Chiamiamo questo numero la molteplicità di $V$ in $H$.
 
 ::: example ex:pewe-regular (La rappresentazione regolare)
-Fissa $V \in \widehat G$ e $v \in V$. La funzione $\varphi_{v,w}$ soddisfa $R_a\varphi_{v,w} = \varphi_{v,aw}$. Quindi $w \mapsto \varphi_{v,w}$ è un'applicazione $G$-equivariante da $V$ a $L^2(G)$. Per una base ortonormale $e_1, \dots, e_d$ di $V$, le immagini per $v = e_1, \dots, e_d$ sono le righe del blocco di $V$ nella @fig:pewe-blocks. Sono ortogonali, e ognuna è isomorfa a $V$. Quindi $V$ ha moltiplicità $d_V$ nella rappresentazione regolare.
+Fissa $V \in \widehat G$ e $v \in V$. La funzione $\varphi_{v,w}$ soddisfa $R_a\varphi_{v,w} = \varphi_{v,aw}$. Quindi $w \mapsto \varphi_{v,w}$ è una $G$-applicazione da $V$ a $L^2(G)$. Per una base ortonormale $e_1, \dots, e_d$ di $V$, le immagini per $v = e_1, \dots, e_d$ sono le righe del blocco di $V$ nella @fig:pewe-blocks. Sono ortogonali, e ognuna è isomorfa a $V$. Quindi $V$ ha molteplicità $d_V$ nella rappresentazione regolare.
 :::
 
 Per i gruppi che non sono compatti il teorema è falso. Il gruppo $\mathbb{R}$ agisce su $L^2(\mathbb{R})$ con $(R_ah)(x) = h(x + a)$. Un sottospazio invariante di dimensione finita $\ne \{0\}$ conterrebbe un autovettore comune $h$ degli $R_a$, poiché questi operatori commutano. Gli autovalori di un operatore unitario hanno valore assoluto $1$, quindi $|h|$ sarebbe costante quasi dappertutto. Ma una costante diversa da $0$ non sta in $L^2(\mathbb{R})$.

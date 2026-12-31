@@ -56,11 +56,11 @@ I pesi di $SU(3)$. I punti grandi sono i punti del reticolo delle radici $\mathb
 
 Sia $V$ una rappresentazione di $G$. Gli elementi di $T$ agiscono come operatori unitari che commutano tra loro, quindi $V$ è la somma ortogonale degli spazi
 $$ V_\mu = \{v \in V : tv = e^\mu(t)v \text{ per ogni } t \in T\} , \qquad \mu \in X^*(T) . $$ {#eq:wint-weight-spaces}
-I $\mu$ con $V_\mu \ne 0$ sono i pesi di $V$, e $\dim V_\mu$ è la moltiplicità di $\mu$. Quindi su $T$ il carattere è una somma finita con coefficienti interi,
+I $\mu$ con $V_\mu \ne 0$ sono i pesi di $V$, e $\dim V_\mu$ è la molteplicità di $\mu$. Quindi su $T$ il carattere è una somma finita con coefficienti interi,
 $$ \chi_V|_T = \sum_{\mu} (\dim V_\mu)\, e^\mu , \qquad \dim V_{w\mu} = \dim V_\mu \;\; \text{per } w \in W . $$ {#eq:wint-character-sum}
 Per la seconda uguaglianza sia $w = nT$. Allora $nV_\mu = V_{w\mu}$, perché $tnv = n(n^{-1}tn)v = e^\mu(w^{-1}t)nv = e^{w\mu}(t)nv$.
 
-Per il @thm:mtor-conjugacy il carattere è noto su $G$ quando lo è su $T$. Quindi per il @cor:pewe-characters i pesi di $V$ con le loro moltiplicità determinano $V$ a meno di isomorfismo. I pesi di $\mathbb{C}^n$ sotto $U(n)$ sono $\theta_1, \dots, \theta_n$. I pesi di $\mathfrak{g}_{\mathbb{C}}$ sotto $\operatorname{Ad}$ sono le radici, ognuna una volta, e $0$ con moltiplicità $\dim T$.
+Per il @thm:mtor-conjugacy il carattere è noto su $G$ quando lo è su $T$. Quindi per il @cor:pewe-characters i pesi di $V$ con le loro molteplicità determinano $V$ a meno di isomorfismo. I pesi di $\mathbb{C}^n$ sotto $U(n)$ sono $\theta_1, \dots, \theta_n$. I pesi di $\mathfrak{g}_{\mathbb{C}}$ sotto $\operatorname{Ad}$ sono le radici, ognuna una volta, e $0$ con molteplicità $\dim T$.
 
 ## L'ordine
 

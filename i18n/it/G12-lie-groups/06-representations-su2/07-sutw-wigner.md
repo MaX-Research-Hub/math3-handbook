@@ -42,7 +42,7 @@ Il polinomio di Legendre di grado $l$ è $P_l(x) = \frac{1}{2^l\,l!}\,\frac{d^l}
 $$ D^{2l}_{ll}(r(\beta)) = \frac{1}{2^l} \sum_{s=0}^l \binom ls^2 (x+1)^{l-s}(x-1)^s . $$
 La regola del prodotto per la derivata $l$-esima di $(x-1)^l(x+1)^l$ dà la stessa somma per $P_l(x)$.
 
-*Parte 2.* Sia $\mathbf{e}_3 = (0, 0, 1)$ e definisci $f_j(\rho(g)\mathbf{e}_3) = \overline{D^{2l}_{jl}(g)}$ per $j = 0, \dots, 2l$. Le rotazioni che fissano $\mathbf{e}_3$ vengono dalle $d(t)$. Agiscono su $p_l$ con fattore $1$, quindi la colonna $l$ di $D^{2l}(g\,d(t))$ è quella di $D^{2l}(g)$, e $f_j$ è ben definita. Per $h \in SU(2)$ si ha $D^{2l}(h^{-1}g) = D^{2l}(h)^*D^{2l}(g)$, quindi $hf_j = \sum_k D^{2l}_{kj}(h)f_k$. Quindi $p_j \mapsto f_j$ è un'applicazione $G$-equivariante da $V_{2l}$ alle funzioni continue su $S^2$. Non è $0$, perché $f_l(\mathbf{e}_3) = 1$. Quindi la sua immagine è isomorfa a $V_{2l}$. Per il @lem:sutw-orthogonal essa è ortogonale a $\mathcal{H}_k$ per $k \ne l$, e per il @thm:sutw-harmonics essa sta in $\mathcal{H}_l$. La funzione $f_l$ corrisponde a $p_l$, quindi le rotazioni attorno all'asse $z$ la fissano. All'altezza $z = \cos\beta$ il suo valore è $P_l(z)$, per la parte 1, perché gli angoli $\alpha$ e $\gamma$ non cambiano un elemento centrale. Il peso $0$ compare una sola volta in $V_{2l}$, quindi è quello unico.
+*Parte 2.* Sia $\mathbf{e}_3 = (0, 0, 1)$ e definisci $f_j(\rho(g)\mathbf{e}_3) = \overline{D^{2l}_{jl}(g)}$ per $j = 0, \dots, 2l$. Le rotazioni che fissano $\mathbf{e}_3$ vengono dalle $d(t)$. Agiscono su $p_l$ con fattore $1$, quindi la colonna $l$ di $D^{2l}(g\,d(t))$ è quella di $D^{2l}(g)$, e $f_j$ è ben definita. Per $h \in SU(2)$ si ha $D^{2l}(h^{-1}g) = D^{2l}(h)^*D^{2l}(g)$, quindi $hf_j = \sum_k D^{2l}_{kj}(h)f_k$. Quindi $p_j \mapsto f_j$ è una $G$-applicazione da $V_{2l}$ alle funzioni continue su $S^2$. Non è $0$, perché $f_l(\mathbf{e}_3) = 1$. Quindi la sua immagine è isomorfa a $V_{2l}$. Per il @lem:sutw-orthogonal è ortogonale a $\mathcal{H}_k$ per $k \ne l$, e per il @thm:sutw-harmonics sta in $\mathcal{H}_l$. La funzione $f_l$ corrisponde a $p_l$, quindi le rotazioni attorno all'asse $z$ la fissano. All'altezza $z = \cos\beta$ il suo valore è $P_l(z)$, per la parte 1, perché gli angoli $\alpha$ e $\gamma$ non cambiano un elemento centrale. Il peso $0$ compare una sola volta in $V_{2l}$, quindi questo elemento è unico.
 :::
 
 ::: example ex:sutw-ninety (La rotazione di $90^\circ$ su $\mathcal{H}_2$)
@@ -50,11 +50,11 @@ L'elemento centrale della matrice $5 \times 5$ è $P_2(0) = -\frac12$. Lo verifi
 :::
 
 ::: figure fig:sutw-wigner {fig=g12-sutw-wigner width=1.0}
-Elementi di $D^4(r(\beta))$ per $0 \le \beta \le \pi$. A sinistra: la riga $j = 0$, per $k = 0, \dots, 4$. A destra: la riga centrale $j = 2$. Il suo elemento per $k = 2$ è $P_2(\cos\beta)$, con valore $-\frac12$ in $\beta = 90^\circ$ (punto). Le curve tratteggiate stanno in $k = 3$ e $k = 4$. A destra le curve per $k = 0$ e $k = 4$ sono uguali.
+Elementi di $D^4(r(\beta))$ per $0 \le \beta \le \pi$. A sinistra: la riga $j = 0$, per $k = 0, \dots, 4$. A destra: la riga centrale $j = 2$. Il suo elemento per $k = 2$ è $P_2(\cos\beta)$, con valore $-\frac12$ in $\beta = 90^\circ$ (punto). Le curve tratteggiate sono per $k = 3$ e $k = 4$. A destra le curve per $k = 0$ e $k = 4$ sono uguali.
 :::
 
 ::: pitfall pit:sutw-conventions (Tabelle di altri libri)
-Prima di usare una tabella stampata, verificala per $m = 1$. I libri differiscono nell'ordine e nei segni dei vettori della base, e nella direzione della rotazione. Ogni variazione sostituisce $D^m$ con un'altra matrice, spesso con la sua trasposta.
+Prima di usare una tabella stampata, verificala per $m = 1$. I libri differiscono nell'ordine e nei segni dei vettori della base, e nella direzione della rotazione. Ogni differenza sostituisce $D^m$ con un'altra matrice, spesso con la sua trasposta.
 :::
 
 ::: check chk:sutw-wigner

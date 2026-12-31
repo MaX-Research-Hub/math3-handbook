@@ -27,7 +27,7 @@ Mostra con le applicazioni $T_r$ che $\operatorname{Sym}^2 V_m = V_{2m} \oplus V
 :::
 
 ::: exercise exr:sutw-cubic {level=2}
-Scomponi $x^2y$ e $xyz$ come nell'@ex:sutw-cubic. Trova una base di $\mathcal{H}_3$ di polinomi reali tale che ogni rotazione di $90^\circ$ attorno a un asse coordinate le permuti a meno di segni.
+Scomponi $x^2y$ e $xyz$ come nell'@ex:sutw-cubic. Trova una base di $\mathcal{H}_3$ di polinomi reali tale che ogni rotazione di $90^\circ$ attorno a un asse coordinato li permuti a meno di segni.
 :::
 
 ::: exercise exr:sutw-elastic-law {level=2}
@@ -39,7 +39,7 @@ Trova la matrice $D^2(r(\beta))$ dalla rotazione delle funzioni $x$, $y$, $z$ e 
 :::
 
 ::: exercise exr:sutw-casimir-polynomials {level=2}
-Dimostra direttamente $Cp = -l(l + 1)p$ per $p \in \mathcal{H}_l$: esprima $\sum_k Y_k^2$ agendo sui polinomi in termini di $|v|^2$, $L$ e $\mathcal{E} = x\frac{\partial}{\partial x} + y\frac{\partial}{\partial y} + z\frac{\partial}{\partial z}$.
+Dimostra direttamente $Cp = -l(l + 1)p$ per $p \in \mathcal{H}_l$: scrivi $\sum_k Y_k^2$, che agisce sui polinomi, con $|v|^2$, $L$ e $\mathcal{E} = x\frac{\partial}{\partial x} + y\frac{\partial}{\partial y} + z\frac{\partial}{\partial z}$.
 :::
 
 ::: exercise exr:sutw-u2 {level=2}
@@ -47,17 +47,17 @@ Trova tutte le rappresentazioni irriducibili di $U(2)$ di dimensione finita.
 :::
 
 ::: exercise exr:sutw-catalan {level=2}
-Mostra che $\int_{SU(2)} \chi_1^{2n} \, dg = \frac{1}{n+1}\binom{2n}{n}$, un numero di Catalan. Cosa conta questo numero in $V_1^{\otimes 2n}$? Qual è la media di $(2\cos t)^{2n}$ per $t$ uniforme?
+Mostra che $\int_{SU(2)} \chi_1^{2n} \, dg = \frac{1}{n+1}\binom{2n}{n}$, un numero di Catalan. Che cosa conta questo numero in $V_1^{\otimes 2n}$? Qual è la media di $(2\cos t)^{2n}$ per $t$ uniforme?
 :::
 
 ::: exercise exr:sutw-so4 {level=3}
-1. Mostra che $SU(2) \times SU(2)$ agisce irriducibilmente su $V_m \otimes V_n$ con $(g, h)(v \otimes w) = gv \otimes hw$, e che queste sono tutte le sue rappresentazioni irriducibili di dimensione finita.
+1. Mostra che $V_m \otimes V_n$ con $(g, h)(v \otimes w) = gv \otimes hw$ è una rappresentazione irriducibile di $SU(2) \times SU(2)$, e che queste sono tutte le sue rappresentazioni irriducibili di dimensione finita.
 2. Quali di esse sono rappresentazioni di $SO(4)$ (per il @thm:lcor-low-rank)? Quale è $\mathbb{C}^4$?
 3. Mostra che $\Lambda^2\,\mathbb{C}^4$ è somma di due rappresentazioni irriducibili di dimensione $3$.
 :::
 
 ::: exercise exr:sutw-curvature {level=3}
-Un tensore di curvatura su $\mathbb{R}^3$ è una forma $R(x, y, z, w)$, lineare in ogni vettore, con $R(y, x, z, w) = -R(x, y, z, w)$, $R(z, w, x, y) = R(x, y, z, w)$ e $R(x, y, z, w) + R(y, z, x, w) + R(z, x, y, w) = 0$. Mostra che queste forme costituiscono uno spazio di dimensione $6$, che si scompone come $1 + 5$ sotto $SO(3)$.
+Un tensore di curvatura su $\mathbb{R}^3$ è una forma $R(x, y, z, w)$, lineare in ogni vettore, con $R(y, x, z, w) = -R(x, y, z, w)$, $R(z, w, x, y) = R(x, y, z, w)$ e $R(x, y, z, w) + R(y, z, x, w) + R(z, x, y, w) = 0$. Mostra che queste forme formano uno spazio di dimensione $6$, che si scompone come $1 + 5$ rispetto a $SO(3)$.
 :::
 
 ::: exercise exr:sutw-triple {level=3}
@@ -71,11 +71,11 @@ Mostra che $\operatorname{Sym}^n V_m \cong \operatorname{Sym}^m V_n$. Questa è 
 ::: exercise exr:sutw-coefficients {level=4 source=racah1942}
 Sia $M = a + b - 2r$ e $k = j + r - i$. Mostra che il coefficiente di $p_i \otimes p_k$ nel vettore $q_j$ dell'@alg:sutw-cg-coefficient è
 $$ \frac{\sqrt{(M-j)!\,j!\,(a-i)!\,i!\,(b-k)!\,k!}}{M!\,\nu} \sum_s (-1)^s \binom rs \binom{a-r}{i-s} \binom{b-r}{j-i+s} , \qquad \nu^2 = \frac{(r!)^2(a-r)!\,(b-r)!}{M!}\binom{a+b-r+1}{r} . $$
-Suggerimento: trova un'applicazione $G$-equivariante $V_M \to V_a \otimes V_b$ che mandi $\ell(z)^M$ in $(z_1w_2 - z_2w_1)^r\,\ell(z)^{a-r}\ell(w)^{b-r}$ per ogni forma lineare $\ell$.
+Suggerimento: trova una $G$-applicazione $V_M \to V_a \otimes V_b$ che mandi $\ell(z)^M$ in $(z_1w_2 - z_2w_1)^r\,\ell(z)^{a-r}\ell(w)^{b-r}$ per ogni forma lineare $\ell$.
 :::
 
 ::: exercise exr:sutw-forms-table {level=2 compute=true}
-Scrivi un programma che trovi le parti irriducibili delle forme di grado $d$ su $\mathbb{R}^3$ contando i pesi. Eseguiilo per $d = 1, \dots, 10$ e confronta con il @thm:sutw-harmonics.
+Scrivi un programma che trovi le parti irriducibili delle forme di grado $d$ su $\mathbb{R}^3$ contando i pesi. Eseguilo per $d = 1, \dots, 10$ e confronta con il @thm:sutw-harmonics.
 :::
 
 ::: exercise exr:sutw-lean {level=1 lean=true}

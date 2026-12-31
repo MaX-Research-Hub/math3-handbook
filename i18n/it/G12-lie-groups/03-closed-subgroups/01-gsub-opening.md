@@ -28,7 +28,7 @@ Costruiamo ora i quozienti. Il gruppo $T^2/L_{2/3}$ è una circonferenza: l'appl
 
 Questo capitolo risponde a due domande su un sottogruppo $H$ di un gruppo di Lie $G$.
 
-1. Quando $H$ è esso stesso un gruppo di Lie, con la struttura liscia che ha come sottoinsieme di $G$?
+1. Quando $H$ è un gruppo di Lie, con la struttura liscia che ha come sottoinsieme di $G$?
 2. Quando l'insieme $G/H$ delle classi laterali è una varietà su cui $G$ agisce in modo liscio?
 
 La risposta a tutte e due è: esattamente quando $H$ è chiuso. L'algebra $\mathfrak{g}$ non vede la differenza. Le rette $L_{2/3}$ e $L_{\sqrt 2}$ stanno nelle sottoalgebre $\mathbb{R}(1, 2/3)$ e $\mathbb{R}(1, \sqrt 2)$ di $\mathbb{R}^2$, e un automorfismo dell'algebra di Lie $\mathbb{R}^2$ manda una nell'altra.

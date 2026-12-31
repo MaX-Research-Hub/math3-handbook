@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Ora puoi passare da un gruppo di Lie alla sua algebra di Lie e ritorno. Puoi integrare su un gruppo e decomporre una funzione su un gruppo compatto nelle suoi coefficienti matriciali. Sai che un gruppo compatto connesso è determinato da una reticolare con radici, e la formula di Weyl ti dà tutti i suoi caratteri. Hai fattorizzato i gruppi non compatti in vari modi, e hai visto uno dei loro grandi sottogruppi discreti, $SL(n, \mathbb{Z})$. Queste competenze aprono diverse strade.
+Ora puoi passare da un gruppo di Lie alla sua algebra di Lie e ritorno. Puoi integrare su un gruppo e scomporsi una funzione su un gruppo compatto nelle suoi coefficienti matriciali. Sai che un gruppo compatto connesso è determinato da una reticolare con radici, e la formula di Weyl ti dà tutti i suoi caratteri. Hai fattorizzato i gruppi non compatti in vari modi, e hai visto uno dei loro grandi sottogruppi discreti, $SL(n, \mathbb{Z})$. Queste competenze aprono diverse strade.
 
 ## N26 Analisi armonica astratta
 

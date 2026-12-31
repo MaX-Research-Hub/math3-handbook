@@ -18,7 +18,7 @@ In uscita: $P \in SO(m)$ e angoli tali che $P^{\mathsf T}QP = R(\theta_1, \dots,
 
 1. Trova una base ortonormale di autovettori di $\frac12(Q + Q^{\mathsf T})$. Parti da un elenco vuota $L$ di vettori.
 2. Sottrai da ogni autovettore la sua proiezione sullo spazio generato da $L$. Sia $x$ il risultato più lungo, normalizzato a lunghezza $1$.
-3. Sottrai da $Qx$ la sua proiezione sullo spazio generato da $L$ e $x$. Se il risultato è $0$, allora $x$ genera una retta e $Qx = \pm x$. Aggiungi $x$ a $L$. Altrimenti normalizza il risultato a lunghezza $1$. Questo è $y$, e la (@eq:mtor-plane) dà l'angolo in $(0, \pi)$. Aggiungi $x$ e $y$ a $L$.
+3. Sottrai da $Qx$ la sua proiezione sullo spazio generato da $L$ e $x$. Se il risultato è $0$, allora $x$ genera una retta e $Qx = \pm x$. Aggiungi $x$ a $L$. Altrimenti normalizza il risultato a lunghezza $1$. Questo è $y$, e l'@eq:mtor-plane dà l'angolo in $(0, \pi)$. Aggiungi $x$ e $y$ a $L$.
 4. Ripeti i passi 2 e 3 finché $L$ ha $m$ vettori.
 5. Accoppia le rette con $Qx = -x$ con angolo $\pi$. Accoppia le rette con $Qx = x$ con angolo $0$. Se avanza una retta, mettila in fondo.
 6. Scrivi i vettori nelle colonne di $P$. Se $\det P = -1$, cambia il segno dell'ultima colonna. Per $m = 2n$ questo cambia il segno di $\theta_n$.
@@ -56,7 +56,7 @@ Per $U \in SU(n)$ una base ortonormale di autovettori dà gli angoli, ma solo a 
 
 ## Un toro massimale di un'algebra di Lie
 
-Ora sia $G$ dato solo con una base della sua algebra di Lie. Per la @prop:mtor-maximal ogni $X \in \mathfrak{g}$ sta in una sottoalgebra abeliana massimale $\mathfrak{t}$. Per la (@eq:mtor-root-spaces) il nucleo di $\operatorname{ad} X$ è $\mathfrak{t}$ se nessuna radice è $0$ in $X$. Quasi ogni elemento ha questa proprietà.
+Ora sia $G$ dato solo con una base della sua algebra di Lie. Per la @prop:mtor-maximal ogni $X \in \mathfrak{g}$ sta in una sottoalgebra abeliana massimale $\mathfrak{t}$. Per l'@eq:mtor-root-spaces il nucleo di $\operatorname{ad} X$ è $\mathfrak{t}$ se nessuna radice è $0$ in $X$. Quasi ogni elemento ha questa proprietà.
 
 ::: proposition prop:mtor-random (Un elemento casuale trova il toro) {lean="none: the proof needs the conjugacy of maximal tori, which this library has not stated yet"}
 Sia $G$ un gruppo di Lie compatto e connesso. Per ogni $X \in \mathfrak{g}$ esterno a un insieme di misura $0$ vale quanto segue. Il nucleo $\mathfrak{t}$ di $\operatorname{ad} X$ è una sottoalgebra abeliana massimale, e le radici rispetto a $\mathfrak{t}$ soddisfano $\alpha(X) \ne 0$, e $\alpha(X) \ne \pm\beta(X)$ per $\beta \ne \pm\alpha$.

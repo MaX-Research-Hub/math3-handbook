@@ -188,9 +188,9 @@ Sia $H$ la chiusura dell'insieme di tutti i prodotti di potenze $a^n$ e $b^n$ co
 :::
 
 ::: solution exr:pewe-tannaka
-*Passo 1: somme e vettori fissi.* Gli inclusioni di $V$ e $V'$ in $V \oplus V'$ sono applica $G$-equivarianti. Quindi $u_{V \oplus V'} = u_V \oplus u_{V'}$. Se ogni $g \in G$ agisce come identità su $W$, allora ogni $w \in W$ definisce un'applicazione $G$-equivariante $\mathbb{C} \to W$, $c \mapsto cw$. Quindi $u_Ww = w$, e $u_W = I$.
+*Passo 1: somme e vettori fissi.* Gli inclusioni di $V$ e $V'$ in $V \oplus V'$ sono applica $G$-equivarianti. Quindi $u_{V \oplus V'} = u_V \oplus u_{V'}$. Se ogni $g \in G$ agisce come identità su $W$, allora ogni $w \in W$ definisce una $G$-applicazione $\mathbb{C} \to W$, $c \mapsto cw$. Quindi $u_Ww = w$, e $u_W = I$.
 
-*Passo 2: $u_V$ è unitario.* Scegli un prodotto scalare invariante su $V$. L'applicazione $s \colon \overline V \otimes V \to \mathbb{C}$, $s(\bar v \otimes w) = \langle v, w \rangle$, è lineare ed è un'applicazione $G$-equivariante. Quindi
+*Passo 2: $u_V$ è unitario.* Scegli un prodotto scalare invariante su $V$. L'applicazione $s \colon \overline V \otimes V \to \mathbb{C}$, $s(\bar v \otimes w) = \langle v, w \rangle$, è lineare ed è una $G$-applicazione. Quindi
 $$ \langle u_Vv, u_Vw \rangle = s\big( u_{\overline V}\bar v \otimes u_Vw \big) = s\big( u_{\overline V \otimes V}(\bar v \otimes w) \big) = u_{\mathbb{C}}\,s(\bar v \otimes w) = \langle v, w \rangle . $$
 
 *Passo 3: $u_V = \rho(g)$ per qualche $g$.* Qui $\rho \colon G \to U(V)$ è la rappresentazione. Sia $K = \rho(G)$ e $u = u_V$, e supponi che $u \notin K$. Allora $K$ e $Ku$ sono sottoinsiemi compatti disgiunti di $U(V)$. La funzione che vale $0$ su $K$ e $1$ su $Ku$ è continua su $K \cup Ku$. Per il @thm:sw-complex esiste un polinomio $F$ negli elementi della matrice e nei loro coniugati tale che $|F| \le \frac14$ su $K$ e $|F - 1| \le \frac14$ su $Ku$.
@@ -199,7 +199,7 @@ Come nella dimostrazione della @prop:pewe-algebra c'è una somma $W$ di prodotti
 $$ F(x) = \langle p, x_Wq \rangle \qquad \text{per ogni } x \in U(V) . $$
 Qui $x_W$ è l'applicazione su $W$ che si ottiene da $x$ su $V$, da $\bar x$ su $\overline V$ e da $1$ su $\mathbb{C}$. Per $x = \rho(g)$ questa è $g|_W$. Per $x = u$ è $u_W$, per le ipotesi e il Passo 1. Quindi per $x = \rho(g)u$ è $g|_Wu_W$.
 
-La media $P = \int_G g|_W \, dg$ è la proiezione sullo spazio $W^G$ dei vettori fissi, ed è un'applicazione $G$-equivariante. Quindi $Pu_W = u_WP$, e per il Passo 1 $u_WP = P$. Quindi
+La media $P = \int_G g|_W \, dg$ è la proiezione sullo spazio $W^G$ dei vettori fissi, ed è una $G$-applicazione. Quindi $Pu_W = u_WP$, e per il Passo 1 $u_WP = P$. Quindi
 $$ \int_G F(\rho(g)u) \, dg = \langle p, Pu_Wq \rangle = \langle p, Pq \rangle = \int_G F(\rho(g)) \, dg . $$
 Il primo membro dista al più $\frac14$ da $1$, mentre quello di destra dista al più $\frac14$ da $0$. Questa è e questa è una contraddizione. Quindi $u_V \in \rho(G)$.
 

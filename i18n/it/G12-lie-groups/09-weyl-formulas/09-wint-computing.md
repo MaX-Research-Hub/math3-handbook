@@ -58,7 +58,7 @@ Le chiavi sono in ordine decrescente, quindi una somma parte dall'inizio della s
 
 ## Prodotti tensoriali
 
-Un modo di decomporre $V(\lambda) \otimes V(\mu)$ consiste nel togliere i pesi massimi: trova un peso massimo nel prodotto dei due caratteri, sottrai il carattere della sua rappresentazione e ripeti. C'è un modo più veloce. Come nell'@eq:wint-add-box
+Un modo di scomporsi $V(\lambda) \otimes V(\mu)$ consiste nel togliere i pesi massimi: trova un peso massimo nel prodotto dei due caratteri, sottrai il carattere della sua rappresentazione e ripeti. C'è un modo più veloce. Come nell'@eq:wint-add-box
 $$ \chi_\lambda\,A_{\mu + \rho} = \sum_\nu (\dim V(\lambda)_\nu)\,A_{\mu + \nu + \rho} , $$ {#eq:wint-tensor}
 perché $W$ permuta i pesi $\nu$ di $V(\lambda)$ e mantiene le multiplicity. Questa è @lem:wchf-tensor per il gruppo. Il primo membro è $\sum_\kappa n_\kappa A_{\kappa + \rho}$, dove $n_\kappa$ è la multiplicity di $V(\kappa)$ nel prodotto.
 

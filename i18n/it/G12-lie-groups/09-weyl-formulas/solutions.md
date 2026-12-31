@@ -28,8 +28,8 @@ reviewed_by: ""
 
 ::: answer chk:wint-character
 1. Vale $e^{\alpha/2}(d(t)) = e^{it}$. Quindi $\chi_V = \dfrac{e^{i(m+1)t} - e^{-i(m+1)t}}{e^{it} - e^{-it}} = e^{imt} + e^{i(m-2)t} + \dots + e^{-imt}$.
-2. $V$ è una somma di rappresentazioni irriducibili e ogni componente con peso massimo $\lambda$ contribuisce con $A_{\lambda + \rho}$. Quindi $c_\nu$ è la moltiplicità della rappresentazione con peso massimo $\nu - \rho$.
-3. No. Il prodotto con $A_\rho$ è $A_{\theta_1 + \rho} - A_\rho$ e una moltiplicità non può essere $-1$. La funzione è la differenza di due caratteri.
+2. $V$ è una somma di rappresentazioni irriducibili e ogni componente con peso massimo $\lambda$ contribuisce con $A_{\lambda + \rho}$. Quindi $c_\nu$ è la molteplicità della rappresentazione con peso massimo $\nu - \rho$.
+3. No. Il prodotto con $A_\rho$ è $A_{\theta_1 + \rho} - A_\rho$ e una molteplicità non può essere $-1$. La funzione è la differenza di due caratteri.
 :::
 
 ::: answer chk:wint-highest-weight
@@ -51,7 +51,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:wint-laplacian
-1. $\lambda = l\alpha$ e $\rho = \frac\alpha2$ danno $c_\lambda = (l + \frac12)^2 - \frac14 = l(l + 1)$ con moltiplicità $(2l + 1)^2$.
+1. $\lambda = l\alpha$ e $\rho = \frac\alpha2$ danno $c_\lambda = (l + \frac12)^2 - \frac14 = l(l + 1)$ con molteplicità $(2l + 1)^2$.
 2. $\Gamma(0) \cong V(0)$ ha dimensione $1$. Contiene le costanti, quindi è formato dalle costanti.
 3. I vettori $X_k/\sqrt s$ costituiscono una base ortonormale rispetto al nuovo prodotto scalare. Quindi $\Omega$ e tutti i $c_\lambda$ vengono divisi per $s$.
 :::

@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Matrici di Wigner
 
-Nell'@eq:sutw-wigner-formula i termini hanno tutti e due i segni e per $m$ grande sono molto più grandi della somma. Per $m = 40$ e $\beta = 90^\circ$ l'elemento centrale è $P_{20}(0) \approx 0.176$, ma il termine più grande della sua somma è $\binom{20}{10}^2/2^{20} \approx 32553$. Quindi si perdono cifre. Una ricorsione sul grado evita questo problema.
+Nell'@eq:sutw-wigner-formula i termini hanno tutti e due i segni e per $m$ grande sono molto più grandi della somma. Per $m = 40$ e $\beta = 90^\circ$ l'elemento centrale è $P_{20}(0) \approx 0.176$, ma il termine più grande della sua somma è $\binom{20}{10}^2/2^{20} \approx 32553$. Quindi si perdono cifre. Una ricorsione sul grado evita il problema.
 
 ::: proposition prop:sutw-recursion (Dal grado $m - 1$ al grado $m$) {lean="none: the statement uses the representations V_m of SU(2), which this library has not defined yet"}
 Per $m \ge 1$ l'applicazione lineare $W \colon V_m \to V_{m-1} \otimes V_1$ data da
@@ -24,7 +24,7 @@ Per l'@eq:sutw-basis $W$ è l'applicazione $p \mapsto \frac{1}{\sqrt m}\big( w_1
 In ingresso: $m \ge 0$ e $g$ con elementi $a$, $b$ come nell'@eq:sutw-element.
 In uscita: $D^m(g)$.
 
-1. Sia $D$ la matrice $1 \times 1$ $(1)$.
+1. Sia $D = (1)$, una matrice $1 \times 1$.
 2. Per $n = 1, \dots, m$ sia $D'$ la matrice $(n+1) \times (n+1)$ nulla. Per ogni elemento $D_{jk}$ poni $x = D_{jk}/n$ e aggiungi
 $$ \begin{aligned} & \sqrt{(n-j)(n-k)}\,ax \text{ a } D'_{j,k} , & & \sqrt{(n-j)(k+1)}\,bx \text{ a } D'_{j,k+1} , \\ & -\sqrt{(j+1)(n-k)}\,\bar bx \text{ a } D'_{j+1,k} , & & \sqrt{(j+1)(k+1)}\,\bar ax \text{ a } D'_{j+1,k+1} . \end{aligned} $$
 Poi sostituisci $D$ con $D'$.
@@ -57,15 +57,15 @@ func Wigner(m int, g Element) [][]complex128 {
 }
 ```
 
-Il numero di operazioni è dell'ordine di $m^3$. Le applicazioni $W$, $W^*$ e $D^{n-1} \mapsto D^{n-1} \otimes g$ non aumentano le norme. Quindi un errore in un passaggio non viene amplificato dai passaggi successivi. Per $m = 40$ e la rotazione di $90^\circ$ gli elementi di $D^{\mathsf{T}}D - 1$ sono inferiori a $10^{-14}$, mentre la somma finita, con i fattoriali calcolati dal logaritmo della funzione gamma, ha un errore superiore a $10^{-10}$.
+Il numero di operazioni è dell'ordine di $m^3$. Le applicazioni $W$, $W^*$ e $D^{n-1} \mapsto D^{n-1} \otimes g$ non aumentano le norme. Quindi un errore in un passaggio non viene amplificato dai passaggi successivi. Per $m = 40$ e la rotazione di $90^\circ$ gli elementi di $D^{\mathsf{T}}D - 1$ sono inferiori a $10^{-14}$, mentre la formula con la somma, con i fattoriali calcolati dal logaritmo della funzione gamma, ha un errore superiore a $10^{-10}$.
 
 ## Coefficienti di un prodotto tensoriale
 
-Here $a$ and $b$ sono gradi. Sia $M = a + b - 2r$ con $0 \le r \le \min(a, b)$. Il sottospazio $V_M$ di $V_a \otimes V_b$ ha una base ortonormale $q_0, \dots, q_M$ che $E$ e $F$ trasformano come nell'@eq:sutw-ladder. Per i pesi, solo i prodotti $p_i \otimes p_k$ con $i + k = j + r$ compaiono in $q_j$. Il vettore $q_0 = \sum_i c_i \, p_i \otimes p_{r-i}$ soddisfa $Eq_0 = 0$ e per l'@eq:sutw-ladder questo significa
+Qui $a$ e $b$ sono gradi. Sia $M = a + b - 2r$ con $0 \le r \le \min(a, b)$. Il sottospazio $V_M$ di $V_a \otimes V_b$ ha una base ortonormale $q_0, \dots, q_M$ che $E$ e $F$ trasformano come nell'@eq:sutw-ladder. A causa dei pesi, solo i prodotti $p_i \otimes p_k$ con $i + k = j + r$ compaiono in $q_j$. Il vettore $q_0 = \sum_i c_i \, p_i \otimes p_{r-i}$ soddisfa $Eq_0 = 0$ e per l'@eq:sutw-ladder questo significa
 $$ \sqrt{(i+1)(a-i)} \; c_{i+1} = -\sqrt{(r-i)(b-r+i+1)} \; c_i , \qquad 0 \le i < r . $$ {#eq:sutw-highest}
 Quindi $q_0$ è unico a meno di un fattore. Scegli $c_0 > 0$.
 
-::: algorithm alg:sutw-cg-coefficient (Coefficienti con applicazioni a scala)
+::: algorithm alg:sutw-cg-coefficient (Coefficienti con gli operatori a scala)
 In ingresso: $a$, $b$, $r$.
 In uscita: i coefficienti di $q_0, \dots, q_M$.
 

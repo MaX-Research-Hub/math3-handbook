@@ -1,0 +1,6 @@
+'$\text{small bias, small variance}$': '$\text{distorsione piccola, varianza piccola}$'
+'$\text{large bias, small variance}$': '$\text{distorsione grande, varianza piccola}$'
+'$\text{small bias, large variance}$': '$\text{distorsione piccola, varianza grande}$'
+'$\text{large bias, large variance}$': '$\text{distorsione grande, varianza grande}$'
+alt:
+  p2-pest-bias-variance: 'Quattro piccoli riquadri. In ognuno c''è una campana su un asse con una linea verticale in theta. In alto a sinistra: una campana stretta con il centro in theta. In alto a destra: una campana stretta spostata a destra di theta. In basso a sinistra: una campana larga con il centro in theta. In basso a destra: una campana larga spostata a destra.'

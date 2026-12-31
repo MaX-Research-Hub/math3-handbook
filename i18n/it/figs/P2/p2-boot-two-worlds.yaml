@@ -1,0 +1,4 @@
+'real world': 'mondo reale'
+'bootstrap world': 'mondo bootstrap'
+alt:
+  p2-boot-two-worlds: 'Due file di tre riquadri uniti da frecce. Fila in alto: F, poi il campione da x1 a xn, poi theta cappello, uguale a T di F n. Fila in basso: F n, poi il campione bootstrap da x* 1 a x* n, poi theta cappello con l''asterisco. Una freccia scende dal campione a F n. La fila in alto si chiama mondo reale, quella in basso mondo bootstrap.'

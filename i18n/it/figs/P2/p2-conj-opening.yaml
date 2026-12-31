@@ -1,0 +1,5 @@
+'prior': 'a priori'
+'likelihood': 'verosimiglianza'
+'posterior': 'a posteriori'
+alt:
+  p2-conj-opening: 'Tre curve in funzione di p da 0 a 1. Una gobba bassa e larga, tratteggiata, con il centro in un mezzo: la legge a priori. Una gobba a tratti e punti con il massimo in 0,7: la verosimiglianza. Una gobba continua, la più alta, con il massimo vicino a 0,68: la legge a posteriori.'

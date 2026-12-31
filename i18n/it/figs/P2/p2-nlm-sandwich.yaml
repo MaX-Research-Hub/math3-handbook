@@ -1,0 +1,4 @@
+'$\text{classical}$': '$\text{classico}$'
+'$\text{sandwich}$': '$\text{sandwich}$'
+alt:
+  p2-nlm-sandwich: 'Due spezzate con la copertura in funzione della dimensione del campione, che raddoppia da 10 a 320. La linea classica resta piatta attorno a 0,89. La linea sandwich parte più in basso, da circa 0,78, supera quella classica tra n = 20 e 40 e si avvicina alla linea tratteggiata a 0,95.'

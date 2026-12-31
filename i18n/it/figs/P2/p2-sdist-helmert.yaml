@@ -1,0 +1,2 @@
+alt:
+  p2-sdist-helmert: 'Una figura nello spazio. Dall''origine partono una freccia verso il punto x = (1; 2; 6) e una freccia lungo la diagonale fino a (3; 3; 3); la freccia del residuo va da (3; 3; 3) a x, perpendicolare alla diagonale. Un disco chiaro per l''origine rappresenta il piano dei vettori di somma 0; una copia del residuo che parte dall''origine sta nel disco.'

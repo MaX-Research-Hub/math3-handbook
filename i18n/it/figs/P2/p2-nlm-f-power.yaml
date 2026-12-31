@@ -1,0 +1,4 @@
+'$F(2, 12)\text{: area } 0.05$': '$F(2, 12)\text{: area } 0{,}05$'
+'$F(2, 12, 5.625)\text{: area } 0.449$': '$F(2, 12, 5{,}625)\text{: area } 0{,}449$'
+alt:
+  p2-nlm-f-power: 'Due curve di densità decrescenti sull''asse positivo. La densità F centrale parte da 1 e decresce rapidamente. La densità non centrale parte più in basso e ha una coda destra molto più pesante. La regione a destra di 3,885 è ombreggiata sotto tutte e due le curve.'

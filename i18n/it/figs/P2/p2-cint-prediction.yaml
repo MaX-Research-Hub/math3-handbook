@@ -1,0 +1,4 @@
+'confidence': 'confidenza'
+'prediction': 'previsione'
+alt:
+  p2-cint-prediction: 'Due curve della semiampiezza in funzione della dimensione del campione n da 3 a 60. La curva dell''intervallo di confidenza parte vicino a 2,5 e scende verso 0. La curva dell''intervallo di previsione parte vicino a 5 e scende a circa 2, restando sopra una linea tratteggiata a 1,96.'

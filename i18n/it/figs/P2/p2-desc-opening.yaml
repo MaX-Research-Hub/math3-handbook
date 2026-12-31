@@ -1,0 +1,5 @@
+'hours': 'ore'
+'$\text{median } 1.3$': '$\text{mediana } 1{,}3$'
+'$\text{fence } 3.0$': '$\text{barriera } 3{,}0$'
+alt:
+  p2-desc-opening: 'Dieci punti su una retta da 0 a 5 ore: nove tra 0 e 2,4, due sovrapposti in 1,3, e uno molto lontano in 4,6. Sotto la retta, i segni della mediana 1,3 e della media 1,58. Più in basso, un diagramma a scatola con la scatola da 1,0 a 1,8, i baffi fino a 0 e 2,4, una barriera tratteggiata in 3,0 e il punto 4,6 oltre la barriera.'

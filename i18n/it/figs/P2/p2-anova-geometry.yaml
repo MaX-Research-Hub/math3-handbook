@@ -1,0 +1,3 @@
+'$\text{treatment space}$': '$\text{spazio dei trattamenti}$'
+alt:
+  p2-anova-geometry: 'Un piano orizzontale, lo spazio dei trattamenti. Una freccia dall''origine esce dal piano: è il vettore dei dati centrati. Una seconda freccia, nel piano, è la sua proiezione. Un segmento tratteggiato dalla punta della proiezione alla punta della prima freccia è il residuo, perpendicolare al piano. I quadrati delle lunghezze sono 133, 85 e 48.'

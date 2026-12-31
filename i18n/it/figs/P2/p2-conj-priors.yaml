@@ -1,0 +1,4 @@
+'(a)~4 successes in 5 trials': '(a)~4 successi in 5 prove'
+'(b)~70 successes in 100 trials': '(b)~70 successi in 100 prove'
+alt:
+  p2-conj-priors: 'Due riquadri rispetto a p da 0 a 1, ognuno con tre curve. A sinistra, dopo 4 su 5, una curva continua e una tratteggiata crescono verso p = 1 e una curva punteggiata ha un massimo vicino a 0,56. A destra, dopo 70 su 100, tre picchi stretti vicino a 0,7 quasi sovrapposti.'

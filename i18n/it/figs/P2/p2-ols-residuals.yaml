@@ -1,0 +1,4 @@
+'$\text{sum of squares } 1.9$': '$\text{somma dei quadrati } 1{,}9$'
+'$\text{sum of squares } 2$': '$\text{somma dei quadrati } 2$'
+alt:
+  p2-ols-residuals: 'Due riquadri con gli stessi cinque punti. (a) La retta 1,3 + 0,9 x, con un segmento verticale da ogni punto alla retta e un quadrato disegnato su ogni segmento; la somma delle aree è 1,9. (b) La retta 1 + x, che passa per tre punti, con due quadrati di lato 1; la somma delle aree è 2.'

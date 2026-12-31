@@ -1,0 +1,7 @@
+'cell means': 'medie di cella'
+'grand': 'generale'
+'rows': 'righe'
+'columns': 'colonne'
+'interactions': 'interazioni'
+alt:
+  p2-anova-two-way-table: 'Cinque piccole tabelle unite da un segno di uguale e da segni più. La tabella 3 per 4 delle medie di cella, da 16 a 25, è uguale alla media generale 20, più la colonna degli effetti di riga -2, 0, 2, più la riga degli effetti di colonna -3, -1, 1, 3, più la tabella 3 per 4 delle interazioni, con valori 1, 0 e -1 che hanno somma 0 lungo ogni riga e ogni colonna.'

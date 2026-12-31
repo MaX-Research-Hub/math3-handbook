@@ -1,0 +1,6 @@
+'(a)~set 1': '(a)~insieme 1'
+'(b)~set 2': '(b)~insieme 2'
+'(c)~set 3': '(c)~insieme 3'
+'(d)~set 4': '(d)~insieme 4'
+alt:
+  p2-ols-anscombe: 'Quattro piccoli diagrammi di dispersione, tutti con la stessa retta crescente. (a) Punti sparsi attorno alla retta. (b) Punti su un arco liscio. (c) Dieci punti su una retta meno ripida e un punto molto più in alto, cerchiato. (d) Dieci punti in colonna con x = 8 e un punto molto a destra con x = 19, cerchiato.'

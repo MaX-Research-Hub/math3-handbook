@@ -1,0 +1,2 @@
+alt:
+  p2-boot-correlation: 'A sinistra: una nube di 15 punti che sale da in basso a sinistra verso in alto a destra. A destra: un istogramma di 2000 correlazioni bootstrap comprese tra circa meno 0,7 e 0,95, con un picco vicino a 0,65 e una lunga coda verso sinistra. Una linea tratteggiata indica la correlazione campionaria 0,569.'

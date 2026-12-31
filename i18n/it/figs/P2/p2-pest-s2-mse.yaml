@@ -1,0 +1,2 @@
+alt:
+  p2-pest-s2-mse: 'Tre file di punti al variare di n da 2 a 20, tutte decrescenti verso 0. La fila superiore, relativa a S quadro con divisore n meno 1, parte da 2. La fila centrale, con divisore n, parte da 0,75. La fila inferiore, con divisore n più 1, parte da circa 0,67. Le file si avvicinano man mano che n cresce.'

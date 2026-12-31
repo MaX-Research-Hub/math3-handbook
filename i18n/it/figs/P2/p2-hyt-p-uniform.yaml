@@ -1,0 +1,4 @@
+'(a)~null: $\mu = 0$': '(a)~nulla: $\mu = 0$'
+'(b)~alternative: $\mu = 2$': '(b)~alternativa: $\mu = 2$'
+alt:
+  p2-hyt-p-uniform: 'Due istogrammi di valori p tra 0 e 1. A sinistra, sotto l''ipotesi nulla: venti barre tutte vicino all''altezza 1, una forma piatta. A destra, sotto un''alternativa: la prima barra è alta circa 13 e le barre calano rapidamente verso 0.'

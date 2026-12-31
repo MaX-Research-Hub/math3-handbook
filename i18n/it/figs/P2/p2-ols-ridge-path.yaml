@@ -1,0 +1,8 @@
+'(a)~the ridge path of one sample': '(a)~i coefficienti ridge di un campione'
+'$\text{MSE}$': '$\text{MSE}$'
+'$\text{variance}$': '$\text{varianza}$'
+'$\text{bias}^2$': '$\text{distorsione}^2$'
+'$\text{total}$': '$\text{totale}$'
+'(b)~exact mean squared error': '(b)~errore quadratico medio esatto'
+alt:
+  p2-ols-ridge-path: 'Due riquadri con il logaritmo in base 10 di lambda in orizzontale, da -2 a 3. (a) Tre curve dei coefficienti partono da 0,35, 1,54 e 1,20, si avvicinano tra 0,8 e 0,9 quando lambda è circa 10 e scendono a 0 al crescere di lambda. (b) La curva dell''errore quadratico medio parte da 1,11, scende a un minimo di 0,10 vicino a lambda = 5 e poi risale; è la somma di una curva decrescente della varianza e di una curva crescente del quadrato della distorsione.'

@@ -1,0 +1,2 @@
+alt:
+  p2-sdist-mean-histograms: 'Tre istogrammi di medie campionarie. Per n = 1 l''istogramma scende da un picco in 0 come la densità esponenziale, lontano dalla curva a campana disegnata sopra. Per n = 4 è una gobba asimmetrica. Per n = 16 è stretto e vicino alla curva a campana con il centro in 1.'

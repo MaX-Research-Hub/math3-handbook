@@ -1,0 +1,4 @@
+'(a)~densities': '(a)~densità'
+'(b)~$\mathbb{P}(T > x)$, log scale': '(b)~$\mathbb{P}(T > x)$, scala logaritmica'
+alt:
+  p2-sdist-t-densities: 'Due riquadri. A sinistra: quattro densità a campana per x da -5 a 5; quella normale è la più alta in 0 e quella t(1) la più bassa, con code più pesanti. A destra: le probabilità della coda superiore su scala logaritmica da 1 a 10 alla -9; la coda normale scende più in fretta e quella t(1) più lentamente, e resta vicina a 0,05 in x = 6.'

@@ -1,0 +1,4 @@
+'means': 'medie'
+'medians': 'mediane'
+alt:
+  p2-boot-jackknife: 'Due file di punti su una scala da 1,1 a 1,9. Fila in alto: dieci medie calcolate togliendo un dato, da 1,24 a 1,76, attorno a un segno in 1,58, con due punti sovrapposti in 1,61. Fila in basso: tutte e dieci le mediane calcolate togliendo un dato cadono nello stesso punto 1,3, disegnate una sopra l''altra.'

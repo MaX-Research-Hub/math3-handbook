@@ -1,0 +1,7 @@
+'(a)~the data and three lines': '(a)~i dati e tre rette'
+'$\text{slope}$': '$\text{pendenza}$'
+'$\text{weighted}$': '$\text{pesati}$'
+'$\text{ordinary}$': '$\text{ordinari}$'
+'(b)~the two slopes, 2000 data sets': '(b)~le due pendenze, 2000 insiemi di dati'
+alt:
+  p2-nlm-gls: 'Riquadro a: quaranta punti sempre più dispersi da sinistra a destra, con la retta vera, la retta dei minimi quadrati ordinari e la retta dei minimi quadrati pesati, vicine tra loro. Riquadro b: due istogrammi di pendenze con il centro in 0,5; quello dei minimi quadrati pesati è più alto e più stretto.'

@@ -1,0 +1,4 @@
+'(a)~squared loss': '(a)~perdita quadratica'
+'(b)~absolute loss': '(b)~perdita assoluta'
+alt:
+  p2-conj-loss: 'Due riquadri con curve convesse in funzione della stima da 0 a 0,5. A sinistra, una parabola con il punto più basso in 0,214 e un punto segnato poco più in alto in 0,200. A destra, una curva con il punto più basso in 0,200 e un punto segnato poco più in alto in 0,214.'

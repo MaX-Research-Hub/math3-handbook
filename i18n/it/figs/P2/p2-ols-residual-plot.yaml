@@ -1,0 +1,5 @@
+'(a)~data, line and parabola': '(a)~dati, retta e parabola'
+'(b)~residuals of the line': '(b)~residui della retta'
+'(c)~residuals of the parabola': '(c)~residui della parabola'
+alt:
+  p2-ols-residual-plot: 'Tre riquadri. (a) Undici punti su un arco che sale e poi si appiattisce, con una retta e una parabola; la parabola passa per tutti i punti. (b) I residui della retta rispetto a x si dispongono su un arco: negativi alle due estremità e positivi in mezzo. (c) I residui della parabola stanno tutti sulla linea degli zero.'

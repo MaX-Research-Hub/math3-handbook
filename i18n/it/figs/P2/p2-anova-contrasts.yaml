@@ -1,0 +1,6 @@
+'$\text{difference (kg)}$': '$\text{differenza (kg)}$'
+'$\text{Bonferroni}$': '$\text{Bonferroni}$'
+'$\text{Tukey}$': '$\text{Tukey}$'
+'$\text{Scheffé}$': '$\text{Scheffé}$'
+alt:
+  p2-anova-contrasts: 'Sei righe, una per ogni coppia di fertilizzanti, con quattro intervalli orizzontali in ogni riga: t non corretto, Bonferroni, Tukey e Scheffé. Una linea verticale segna 0. Le righe B meno A, D meno A e D meno C stanno a destra di 0 per tutti e quattro i metodi. La riga B meno C evita lo 0 solo con l''intervallo non corretto.'

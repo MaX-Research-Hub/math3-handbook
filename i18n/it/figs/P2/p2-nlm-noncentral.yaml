@@ -1,0 +1,6 @@
+'$\lambda = 0,\ \text{power}\ 0.050$': '$\lambda = 0,\ \text{potenza}\ 0{,}050$'
+'$\lambda = 2,\ \text{power}\ 0.192$': '$\lambda = 2,\ \text{potenza}\ 0{,}192$'
+'$\lambda = 5,\ \text{power}\ 0.441$': '$\lambda = 5,\ \text{potenza}\ 0{,}441$'
+'$\lambda = 10,\ \text{power}\ 0.761$': '$\lambda = 10,\ \text{potenza}\ 0{,}761$'
+alt:
+  p2-nlm-noncentral: 'Quattro curve di densità asimmetriche sull''asse positivo. Al crescere di lambda da 0 a 10 la curva si sposta a destra e diventa più bassa e più larga. Una linea verticale tratteggiata in 7,815 taglia una piccola coda destra della prima curva e la maggior parte dell''ultima.'

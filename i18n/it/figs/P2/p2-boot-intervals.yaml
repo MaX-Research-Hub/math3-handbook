@@ -1,0 +1,7 @@
+'normal': 'normale'
+'percentile': 'percentile'
+'basic': 'base'
+'bootstrap-t': 'bootstrap-t'
+'Student t': 't di Student'
+alt:
+  p2-boot-intervals: 'Istogramma di 2000 medie bootstrap dei dati sul sonno, da circa 0,7 a 3, asimmetrico a destra. Sotto cinque barre orizzontali: l''intervallo normale da 0,85 a 2,31, l''intervallo percentilare da 0,96 a 2,42, l''intervallo base da 0,74 a 2,20, l''intervallo bootstrap-t da 0,93 a 3,05, che si estende più lontano a destra, e l''intervallo t di Student da 0,70 a 2,46.'

@@ -1,0 +1,4 @@
+'(a)~30 fitted lines and the true line': '(a)~30 rette stimate e la retta vera'
+'(b)~the 30 pairs $(\hat\beta_0, \hat\beta_1)$': '(b)~le 30 coppie $(\hat\beta_0, \hat\beta_1)$'
+alt:
+  p2-ols-sampling: 'Due riquadri. (a) Trenta rette sottili attorno alla retta vera, spessa, più vicine tra loro al centro dell''intervallo delle x che agli estremi. (b) Trenta punti lungo un''ellisse inclinata che scende da sinistra a destra, con la coppia vera di coefficienti nel centro.'

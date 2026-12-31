@@ -1,0 +1,2 @@
+alt:
+  p2-mle-information: 'Due curve di log-verosimiglianza di p per 40 prove, ognuna spostata in modo che il massimo sia 0. La curva per 4 successi ha il massimo in 0,1 e scende rapidamente. La curva per 20 successi ha il massimo in 0,5 e scende lentamente. Due parabole tratteggiate con curvature 444 e 160 seguono le due curve vicino al massimo.'

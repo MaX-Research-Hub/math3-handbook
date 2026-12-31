@@ -1,0 +1,2 @@
+alt:
+  p2-sdist-slutsky: 'Tre funzioni di ripartizione empiriche e una normale tratteggiata, per x da -4 a 3. Tutte crescono da 0 a 1. La curva per n = 5 sta molto sopra la curva normale a sinistra, con una lunga coda; le curve per n = 20 e n = 80 si avvicinano alla curva tratteggiata.'

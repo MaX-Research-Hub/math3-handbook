@@ -1,0 +1,4 @@
+'$3 \text{ three times}$': '$3 \text{ tre volte}$'
+'$1 \text{ six times}$': '$1 \text{ sei volte}$'
+alt:
+  d11-bij-glaisher: 'A sinistra: dieci righe di celle, di lunghezze 5, 3, 3, 3, 1, 1, 1, 1, 1, 1, con un colore per ogni lunghezza. A destra: cinque righe di lunghezze 6, 5, 4, 3, 2. Le righe 4 e 2 sono formate da numeri 1, le righe 6 e 3 da numeri 3, e la riga 5 è l''unico 5. Le linee sottili all''interno di una riga mostrano le parti che sono state unite.'

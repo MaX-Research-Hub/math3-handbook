@@ -1,0 +1,4 @@
+'1023 subsets': '1023 sottoinsiemi'
+'354 different sums': '354 somme diverse'
+alt:
+  d11-php-opening: 'Grafico a barre su un asse orizzontale da 0 a 945. Sopra ogni somma di un sottoinsieme dei dieci numeri c''è una barra sottile la cui altezza conta i sottoinsiemi con quella somma. Le barre riempiono la parte dell''asse fino a 526 e raggiungono l''altezza 8. La maggior parte delle barre è più alta di 1 e queste barre sono colorate. L''asse oltre 526 è vuoto.'

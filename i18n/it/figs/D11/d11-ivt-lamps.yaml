@@ -1,0 +1,5 @@
+'one move': 'una mossa'
+'before': 'prima'
+'after': 'dopo'
+alt:
+  d11-ivt-lamps: 'Due file di dieci caselle numerati, una sopra l''altra; ogni casella contiene una lampada disegnata come un cerchio, pieno quando la lampada è accesa. Le caselle hanno tre tonalità a seconda del resto della divisione per 3 del loro numero. Nella fila superiore le lampade 1, 4, 5 e 9 sono accese. Una parentesi graffa segna le lampade 4, 5 e 6, e nella fila inferiore le lampade 1, 6 e 9 sono accese.'

@@ -1,0 +1,5 @@
+'62 squares': '62 caselle'
+'30 dark, 32 light': '30 scure, 32 chiare'
+'each domino: one of each': 'ogni domino: una e una'
+alt:
+  d11-tile-opening: 'Una scacchiera otto per otto con le caselle d''angolo in basso a sinistra e in alto a destra tolte e segnate con una croce. Sono tutte e due scure. Tre domino stanno sulla scacchiera e ognuno copre una casella scura e una chiara. Accanto alla scacchiera: 30 caselle scure e 32 caselle chiare.'

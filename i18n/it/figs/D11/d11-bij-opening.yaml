@@ -1,0 +1,4 @@
+'$\text{base}$': '$\text{base}$'
+'$\text{root}$': '$\text{radice}$'
+alt:
+  d11-bij-opening: 'Tre riquadri. A sinistra: un esagono con vertici numerati da 0 a 5, con il lato di base 0-5 in basso, suddiviso in quattro triangoli dalle diagonali 1-3, 0-3 e 3-5. Un punto in ogni triangolo e archi arancioni tra triangoli vicini formano un albero binario la cui radice è il triangolo sulla base. Al centro: lo stesso albero binario con quattro nodi, disegnato nel modo usuale. A destra: il suo cammino di Dyck UUDUDDUD, che sale e scende tra le altezze 0 e 2.'

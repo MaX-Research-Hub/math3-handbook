@@ -1,0 +1,6 @@
+'$A = \{0, 1, 2\} \text{ (thick)}$': '$A = \{0, 1, 2\} \text{ (spesso)}$'
+'$\{1, 2, 3\} \text{ and } \{5, 6, 0\} \text{ are disjoint (orange)}$': '$\{1, 2, 3\} \text{ e } \{5, 6, 0\} \text{ sono disgiunti (arancione)}$'
+'$\{2, 3, 4\} \text{ and } \{6, 0, 1\} \text{ are disjoint (blue)}$': '$\{2, 3, 4\} \text{ e } \{6, 0, 1\} \text{ sono disgiunti (blu)}$'
+'$\text{so at most } 1 + 2 = 3 \text{ arcs}$': '$\text{quindi al più } 1 + 2 = 3 \text{ archi}$'
+alt:
+  d11-dbc-katona: 'Sette punti lungo una circonferenza, numerati da 0 a 6. L''arco che passa per 0, 1, 2 è spesso, appena fuori dalla circonferenza. Più in fuori ci sono altri quattro archi di tre punti che incontrano il primo: due continui e due tratteggiati. Ogni arco continuo è disgiunto da un arco tratteggiato.'

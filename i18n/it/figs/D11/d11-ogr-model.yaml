@@ -1,0 +1,2 @@
+alt:
+  d11-ogr-model: 'A sinistra: una scacchiera tre per tre. I cerchi vuoti nei due angoli superiori sono i cavalli bianchi, e i cerchi pieni nei due angoli inferiori sono i cavalli neri. Le linee collegano i centri delle otto celle esterne a una mossa di cavallo l''una dall''altra; formano un cammino chiuso a forma di stella. A destra: le stesse otto celle come vertici di un ottagono, ognuna collegata alle sue due vicine. Percorrendo l''ottagono, si incontrano in quest''ordine: nero, vuoto, nero, vuoto, bianco, vuoto, bianco, vuoto.'

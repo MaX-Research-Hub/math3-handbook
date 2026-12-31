@@ -1,0 +1,5 @@
+'solvable': 'risolvibili'
+'not solvable': 'non risolvibili'
+'moves to the solved board': 'mosse per arrivare alla posizione risolta'
+alt:
+  d11-ivt-eight-puzzle: 'A sinistra: una barra alta divisa in due metà uguali, con le scritte 181 440 posizioni risolvibili e 181 440 non risolvibili. A destra: un grafico a barre del numero di posizioni risolvibili in funzione del numero di mosse necessarie, da 0 a 31. Le barre crescono fino a un picco di 24 047 a 24 mosse e calano fino a 2 a 31.'

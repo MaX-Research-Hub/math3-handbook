@@ -1,0 +1,2 @@
+alt:
+  d11-tile-gomory: 'Due scacchiere otto per otto. A sinistra: un cammino chiuso attraverso i centri di tutte le 64 caselle, lungo la riga inferiore, avanti e indietro attraverso le altre righe, e giù per la prima colonna. Due caselle di colori opposti sono tolte e segnate con una croce; spezzano il cammino in due pezzi di lunghezza pari, disegnati in due modi diversi. A destra: la scacchiera senza le due caselle, ricoperta da 31 domino ricavati dai due pezzi del cammino.'

@@ -1,0 +1,4 @@
+'$\text{total } {-2}$': '$\text{totale } {-2}$'
+'$\text{total } {16}$': '$\text{totale } {16}$'
+alt:
+  d11-mono-signs: 'Due tabelle di 3 righe e 4 colonne, con le somme di riga a destra e le somme di colonna in basso. A sinistra, la situazione iniziale: righe 1, -2, 3, -4 e -3, 2, 0, 1 e 2, -1, -2, 1, somme di riga -2, 0, 0, somme di colonna 0, -1, 1, -2, totale -2. A destra, la situazione finale dopo 4 cambi di segno: righe 1, 2, 3, 4 e 3, 2, 0, 1 e 2, 1, -2, -1, somme di riga 10, 6, 0, somme di colonna 6, 5, 1, 4, totale 16. Nella seconda tabella sono evidenziate la riga 1 e la riga 3 e le colonne 1 e 3.'

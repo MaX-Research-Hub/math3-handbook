@@ -1,0 +1,4 @@
+'soldiers': 'soldati'
+'the line': 'la linea'
+alt:
+  d11-mono-conway: 'Una griglia di 11 colonne e 8 righe. Le tre righe inferiori, sotto una linea spessa, sono ombreggiate e contengono un punto in ogni casella: sono i soldati. La casella cinque righe sopra la linea nella colonna centrale è segnata con T. Ogni casella mostra la sua distanza a passi orizzontali e verticali da T, da 0 in T a 12 negli angoli inferiori.'

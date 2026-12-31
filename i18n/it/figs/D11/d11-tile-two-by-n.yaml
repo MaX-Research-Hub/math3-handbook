@@ -1,0 +1,2 @@
+alt:
+  d11-tile-two-by-n: 'Cinque file di piccole tavole, alte due caselle. La riga n contiene tutti le tassellazioni con domino della tavola di due righe e n colonne, per n da 1 a 5: 1, 2, 3, 5 e 8 tassellazioni. In ogni riga le tassellazioni che cominciano con un domino verticale vengono per prime e sono ombreggiate; le altre cominciano con due domino orizzontali.'

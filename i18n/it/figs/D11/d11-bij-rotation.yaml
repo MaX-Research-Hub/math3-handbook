@@ -1,0 +1,4 @@
+'$\text{6 orbits of 3 sets: one good set each}$': '$\text{6 orbite di 3 insiemi: uno buono in ognuna}$'
+'$\text{2 fixed sets, both good}$': '$\text{2 insiemi fissi, tutti e due buoni}$'
+alt:
+  d11-bij-rotation: 'Sei righe di tre insiemi, una riga per ogni orbita della rotazione, e un''ultima riga con i due insiemi fissi {1,2,3} e {4,5,6}. Sotto ogni insieme è scritto la sua somma modulo 3. In ogni riga di tre, i resti sono 0, 1 e 2 in qualche ordine, e l''insieme con resto 0 è ombreggiato. Anche i due insiemi fissi sono ombreggiati.'

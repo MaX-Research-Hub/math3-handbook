@@ -1,0 +1,6 @@
+'Understand the problem': 'Capisci il problema'
+'Make a plan': 'Fai un piano'
+'Carry out the plan': 'Esegui il piano'
+'Look back': 'Guarda indietro'
+alt:
+  d11-atk-polya-loop: 'Quattro riquadri arrotondati disposti a quadrato. In alto a sinistra: Capisci il problema. In alto a destra: Fai un piano. In basso a destra: Esegui il piano. In basso a sinistra: Guarda indietro. Le frecce collegano ogni riquadro al successivo in senso orario, e da Guarda indietro risalgono a Capisci il problema. Una freccia tratteggiata va da Esegui il piano indietro a Fai un piano.'

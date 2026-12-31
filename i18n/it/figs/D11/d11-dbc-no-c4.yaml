@@ -1,0 +1,5 @@
+'$10 \cdot \tbinom{3}{2} = 30 \text{ cherries}$': '$10 \cdot \tbinom{3}{2} = 30 \text{ ciliegie}$'
+'$\tbinom{10}{2} = 45 \text{ pairs of vertices}$': '$\tbinom{10}{2} = 45 \text{ coppie di vertici}$'
+'$\text{each pair ends at most one cherry}$': '$\text{una ciliegia al più per ogni coppia}$'
+alt:
+  d11-dbc-no-c4: 'Il grafo di Petersen: un pentagono esterno, una stella a cinque punte interna e cinque raggi che li collegano, dieci punti in tutto. Due punti non collegati sono cerchiati e l''unico cammino di lunghezza 2 tra loro è più spesso. Il testo accanto al grafo conta 30 cammini di questo tipo e 45 coppie di punti.'

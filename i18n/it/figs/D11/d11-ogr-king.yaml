@@ -1,0 +1,3 @@
+'the players that $x$ beats': 'i giocatori battuti da $x$'
+alt:
+  d11-ogr-king: 'A sinistra: sei punti su una circonferenza, numerati da 0 a 5, con una freccia tra due punti qualsiasi. Le frecce da 0 a 1, 2 e 3 sono colorate; le frecce da 2 a 4 e da 3 a 5 sono spesse e nere; le altre frecce sono grigie. A destra: un punto x, un ovale con i tre punti che x batte, e un punto w con frecce tratteggiate verso x e verso i tre punti dell''ovale.'

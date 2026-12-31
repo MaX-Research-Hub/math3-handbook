@@ -1,0 +1,4 @@
+'greedy': 'goloso'
+'best': 'migliore'
+alt:
+  d11-cons-greedy: 'A sinistra: una barra lunga di lunghezza 1 con i primi 7/15 colorati. Sotto essa tre pezzi uno dopo l''altro, di lunghezze 1/3, 1/8 e un sottile 1/120, che insieme corrispondono alla parte colorata. A destra: due file di monete. La fila superiore, con la scritta «goloso», ha monete 4, 1, 1. La fila inferiore, con la scritta «migliore», ha monete 3, 3.'

@@ -1,0 +1,5 @@
+'period 1': 'fascia 1'
+'period 2': 'fascia 2'
+'period 3': 'fascia 3'
+alt:
+  d11-ogr-timetable: 'A sinistra: tre docenti t1, t2, t3 in una fila superiore e tre classi c1, c2, c3 in una fila inferiore, uniti da otto archi in tre colori: due archi da t1 a c1, uno da t1 a c2, uno da t2 a c2 e uno a c3, uno da t3 a c1 e due da t3 a c3. A destra: una tabella con una riga per ognuna delle fasce orarie 1, 2, 3 e una colonna per ogni docente. Le sue celle indicano la classe che il docente incontra in quella fascia oppure restano vuote, e ogni riga ha il colore della sua fascia.'

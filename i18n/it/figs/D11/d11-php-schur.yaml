@@ -1,0 +1,5 @@
+'1 and 4: orange, dashed edges': '1 e 4: arancione, tratteggiati'
+'2, 3 and 5: blue, shaded': '2, 3 e 5: blu, ombreggiati'
+'2 + 3 = 5 in one colour': '2 + 3 = 5 di un solo colore'
+alt:
+  d11-php-schur: 'A sinistra: i numeri da 1 a 5 in cinque caselle; 1 e 4 sono arancioni, 2, 3 e 5 sono blu. A destra: sei vertici da 0 a 5 su un esagono, ogni coppia unita da un arco del colore della differenza dei due numeri dei vertici: tratteggiato arancione per le differenze 1 e 4, blu per 2, 3 e 5. Il triangolo 0, 2, 5 è disegnato più spesso: tutti e tre i suoi archi sono blu, con differenze 2, 3 e 5.'

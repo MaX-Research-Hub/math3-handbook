@@ -1,0 +1,4 @@
+'(a)~ten people': '(a)~dieci persone'
+'(b)~the survivor': '(b)~chi resta'
+alt:
+  d11-atk-josephus: 'A sinistra: dieci punti numerati disposti lungo una circonferenza, con 1 in alto e i numeri che procedono in senso orario. Accanto a ogni punto un numero piccolo dice quando esce quella persona: 2 esce per prima, poi 4, 6, 8, 10, 3, 7, 1 e 9. Il punto 5 è colorato. A destra: un grafico di J(n) per n da 1 a 40. I punti salgono a gradini di 2 e ricadono a 1 in n = 1, 2, 4, 8, 16 e 32, come i denti di una sega.'

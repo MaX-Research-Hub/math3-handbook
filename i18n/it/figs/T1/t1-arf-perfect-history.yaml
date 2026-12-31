@@ -1,0 +1,7 @@
+'perfect number $2^{p-1}(2^p - 1)$': 'numero perfetto $2^{p-1}(2^p - 1)$'
+'found': 'trovato'
+'antiquity': 'antichità'
+'1588 Cataldi': '1588 Cataldi'
+'1772 Euler': '1772 Eulero'
+alt:
+  t1-arf-perfect-history: 'Una tabella con otto righe e quattro colonne: p, il numero primo di Mersenne 2 alla p meno 1, il numero perfetto e l''anno. Le righe corrispondenti a p = 2, 3, 5, 7 (noti nell''antichità) hanno i numeri perfetti 6, 28, 496, 8128; p = 13 (1456) con 33550336; p = 17 e 19 (Cataldi, 1588); e p = 31 (Eulero, 1772) con il numero perfetto 2305843008139952128.'

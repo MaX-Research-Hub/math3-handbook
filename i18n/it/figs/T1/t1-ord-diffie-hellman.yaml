@@ -1,0 +1,5 @@
+'Alice': 'Alice'
+'public': 'pubblico'
+'Bob': 'Bob'
+alt:
+  t1-ord-diffie-hellman: 'Tre riquadri. Il riquadro di sinistra, Alice, contiene il segreto a = 6 e la chiave 19 alla 6 = 2. Il riquadro di destra, Bob, contiene il segreto b = 15 e la chiave 8 alla 15 = 2. Il riquadro centrale, pubblica, contiene p = 23, g = 5, A = 8 e B = 19. Frecce portano A da Alice al centro e B da Bob al centro.'

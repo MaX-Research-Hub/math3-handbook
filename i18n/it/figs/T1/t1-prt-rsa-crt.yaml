@@ -1,0 +1,5 @@
+'$\text{cost } 1$': '$\text{costo } 1$'
+'$\text{cost } \tfrac18 + \tfrac18$': '$\text{costo } \tfrac18 + \tfrac18$'
+'$\text{CRT}$': '$\text{resti}$'
+alt:
+  t1-prt-rsa-crt: 'Due cammini da una casella c a una casella m. Il cammino superiore ha una sola casella, c alla d modulo n, con la scritta costo 1. Il cammino inferiore si divide in due caselle, c alla d_p modulo p e c alla d_q modulo q, ognuna con la scritta costo 1/8, che si ricongiungono in una casella TCR prima di m.'

@@ -1,0 +1,4 @@
+'baby steps $2^j$': 'passi piccoli $2^j$'
+'giant steps $3 \cdot 65^i$': 'passi grandi $3 \cdot 65^i$'
+alt:
+  t1-ord-bsgs: 'Due strisce. La striscia superiore contiene i passi piccoli: 2 elevato a j modulo 101 per j da 0 a 9: 1, 2, 4, 8, 16, 32, 64, 27, 54, 7. La striscia inferiore contiene i passi grandi: 3 volte 65 elevato a i per i da 0 a 6: 3, 94, 50, 18, 59, 98, 7. Una linea collega l''ultimo passo grande 7 con il passo piccolo 7 corrispondente a j = 9, ottenendo x = 69.'

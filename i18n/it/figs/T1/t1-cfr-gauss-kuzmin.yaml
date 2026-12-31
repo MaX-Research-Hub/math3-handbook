@@ -1,0 +1,2 @@
+alt:
+  t1-cfr-gauss-kuzmin: 'Grafico a barre, per k da 1 a 10, della quota di quozienti parziali uguali a k tra 200000 quozienti parziali di numeri casuali. Le barre decrescono da circa 0,41 per k = 1 a 0,17, 0,09 e così via fino a circa 0,01 per k = 10. Un punto arancione vicino alla cima di ogni barra mostra la legge di Gauss-Kuzmin.'

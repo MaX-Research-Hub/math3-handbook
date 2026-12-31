@@ -1,0 +1,10 @@
+'Gauss''s lemma': 'lemma di Gauss'
+'Eisenstein''s lemma': 'lemma di Eisenstein'
+'lattice count': 'conteggio dei punti'
+'Gauss sum $g$': 'somma di Gauss $g$'
+'$g^q$ two ways': '$g^q$ in due modi'
+'Euler''s criterion': 'criterio di Eulero'
+'quadratic': 'reciprocità'
+'reciprocity': 'quadratica'
+alt:
+  t1-rcp-proof-map: 'Due file di riquadri collegati da frecce. Riga superiore: lemma di Gauss, lemma di Eisenstein, conteggio dei punti. Riga inferiore: somma di Gauss g, g al quadrato uguale a p stella, g elevato a q calcolato in due modi, criterio di Eulero. Tutte e due le file terminano con frecce verso un riquadro a destra con la scritta reciprocità quadratica.'

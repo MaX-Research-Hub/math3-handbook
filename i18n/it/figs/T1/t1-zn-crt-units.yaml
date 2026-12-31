@@ -1,0 +1,2 @@
+alt:
+  t1-zn-crt-units: 'Una griglia di tre righe, segnate 0, 1, 2 per x modulo 3, e cinque colonne, segnate da 0 a 4 per x modulo 5. Le celle contengono i numeri da 0 a 14: la riga 0 contiene 0, 6, 12, 3, 9; la riga 1 contiene 10, 1, 7, 13, 4; la riga 2 contiene 5, 11, 2, 8, 14. Le otto celle nelle righe 1 e 2 e nelle colonne da 1 a 4 sono ombreggiate; sono gli elementi invertibili modulo 15.'

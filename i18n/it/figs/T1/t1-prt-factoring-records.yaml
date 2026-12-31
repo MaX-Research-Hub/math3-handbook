@@ -1,0 +1,8 @@
+'$\text{year}$': '$\text{anno}$'
+'$\text{digits}$': '$\text{cifre}$'
+'RSA-100': 'RSA-100'
+'RSA-129': 'RSA-129'
+'RSA-768': 'RSA-768'
+'RSA-250': 'RSA-250'
+alt:
+  t1-prt-factoring-records: 'I punti dei record salgono da 100 cifre nel 1991 a 129 nel 1994, 155 nel 1999, 200 nel 2005 e 232 nel 2009 fino a 240 nel 2019 e 250 nel 2020, uniti da una linea a gradini. Altri numeri della sfida stanno sotto la linea a gradini.'

@@ -1,0 +1,2 @@
+alt:
+  t1-prt-lucas-lehmer: 'A sinistra una circonferenza, modulo 127, con sei punti s_0 = 4, s_1 = 14, s_2 = 67, s_3 = 42, s_4 = 111 e s_5 = 0 uniti in ordine da frecce; l''ultimo punto, 0, sta in cima. A destra un elenco dei dieci termini modulo 2047, da s_0 = 4 a s_9 = 1736, che non è 0.'

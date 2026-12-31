@@ -1,0 +1,5 @@
+'(a)~$x^2 + y^2 = 5$: 8 points': '(a)~$x^2 + y^2 = 5$: 8 punti'
+'(b)~$x^2 + y^2 = 25$: 12 points': '(b)~$x^2 + y^2 = 25$: 12 punti'
+'(c)~$x^2 + y^2 = 65$: 16 points': '(c)~$x^2 + y^2 = 65$: 16 punti'
+alt:
+  t1-sqs-opening: 'Tre riquadri, ognuno con una circonferenza centrata nell''origine su una griglia quadrata con i punti a coordinate intere segnati. La circonferenza x al quadrato più y al quadrato uguale a 5 passa per 8 punti come (2, 1); quella per 25 passa per 12 punti come (5, 0), (4, 3) e (3, 4); quella per 65 passa per 16 punti come (8, 1), (7, 4), (4, 7) e (1, 8).'

@@ -1,0 +1,9 @@
+'$\text{digits}$': '$\text{cifre}$'
+'$\log_{10} \text{seconds}$': '$\log_{10} \text{secondi}$'
+'one second': 'un secondo'
+'one year': 'un anno'
+'age of the universe': 'età dell''universo'
+'trial division': 'divisione per tentativi'
+'Miller-Rabin, 20 bases': 'Miller-Rabin, 20 basi'
+alt:
+  t1-prt-cost: 'Grafico del logaritmo in base 10 del tempo in secondi rispetto al numero di cifre, da 10 a 1000 su scala logaritmica. La retta della divisione per tentativi cresce ripida e supera un anno intorno alle 30 cifre e l''età dell''universo intorno alle 53 cifre. La curva di Miller-Rabin resta bassa, da circa un milionesimo di secondo a 10 cifre a circa un terzo di secondo a 1000 cifre.'

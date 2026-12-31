@@ -1,0 +1,4 @@
+'Jacobi': 'Jacobi'
+'Euclid': 'Euclide'
+alt:
+  t1-rcp-jacobi-steps: 'Due colonne. A sinistra, intitolata Jacobi: le coppie 1001 su 9907, 898 su 1001, 449 su 1001, 103 su 449, 37 su 103, 29 su 37, 8 su 29, 1 su 29, ognuna con il proprio segno t, che terminano con la risposta -1. A destra, intitolata Euclide: i resti 898, 103, 74, 29, 16, 13, 3, 1, 0 dell''algoritmo di Euclide applicato a 9907 e 1001.'

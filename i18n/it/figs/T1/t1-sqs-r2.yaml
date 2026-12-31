@@ -1,0 +1,2 @@
+alt:
+  t1-sqs-r2: 'Barre di r2(n), il numero di coppie di interi (x, y) con x al quadrato più y al quadrato uguale a n, per n da 1 a 100. La maggior parte delle barre ha altezza 4 oppure 8, e per 57 valori di n non c''è alcuna barra. Le barre più alte, di altezza 16, stanno in 65 e 85. Le barre nei quadrati 25 e 100 hanno altezza 12.'

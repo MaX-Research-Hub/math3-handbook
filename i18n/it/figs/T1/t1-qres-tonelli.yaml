@@ -1,0 +1,6 @@
+'order of $t$': 'ordine di $t$'
+'start': 'inizio'
+'round 1': 'giro 1'
+'round 2': 'giro 2'
+alt:
+  t1-qres-tonelli: 'Una tabella con tre righe, quella iniziale e due giri, e colonne b, x, t, l''ordine di t, e c. Iniziale: x è 2, t è 9 di ordine 4, c è 38. Giro 1: b è 38, x è 35, t è 40 di ordine 2, c è 9. Giro 2: b è 9, x è 28, t è 1 di ordine 1. Una freccia indica la risposta 28, il cui quadrato è 5 modulo 41.'

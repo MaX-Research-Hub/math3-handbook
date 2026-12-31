@@ -1,0 +1,3 @@
+'$\text{cubes}$': '$\text{cubi}$'
+alt:
+  t1-sqs-waring: 'Punti del numero minimo di cubi positivi la cui somma dà n, per n da 1 a 249, con altezze da 1 a 9. La maggior parte dei punti sta alle altezze da 3 a 6. Dieci punti stanno all''altezza 8 e solo due, per n = 23 e n = 239, raggiungono l''altezza 9; questi due sono arancioni e con il loro numero.'

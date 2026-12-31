@@ -1,0 +1,2 @@
+alt:
+  t1-cheb-legendre-formula: 'Trenta colonne, una per ogni n da 1 a 30. La colonna n ha una pila di caselle, una per ogni potenza di 2 che divide n. La fila inferiore ha 15 caselle (i numeri pari), poi 7 (multipli di 4), quindi 3 (multipli di 8) e 1 (16). A destra si legge 15, 7, 3, 1, per un totale di 26.'

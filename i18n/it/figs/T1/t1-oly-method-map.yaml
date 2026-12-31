@@ -1,0 +1,10 @@
+'orders': 'ordini'
+'LTE': 'LTE'
+'Vieta': 'Viète'
+'Zsigmondy': 'Zsigmondy'
+'modulus': 'modulo'
+'size': 'stime'
+'Fermat': 'Fermat'
+'CRT': 'resti'
+alt:
+  t1-oly-method-map: 'Una griglia di dodici righe, i problemi delle olimpiadi dal 1964/1 al 2007/5, e otto colonne: ordini, LTE, Viète, Zsigmondy, modulo, stime, Fermat e teorema cinese dei resti. I quadratini pieni indicano i metodi usati da ogni problema. Ordini e LTE riempiono il maggior numero di celle, e ogni riga ha da uno a tre quadratini pieni.'

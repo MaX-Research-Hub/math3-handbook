@@ -1,0 +1,2 @@
+alt:
+  t1-ord-orders-table: 'Una tabella triangolare con righe n da 2 a 20 e colonne a da 1 a 19. Ogni cella contiene l''ordine di a modulo n, oppure un punto quando a non è invertibile. Le celle il cui ordine è uguale a phi di n sono evidenziate in blu. Le righe 8, 12, 15, 16 e 20 non hanno nessuna cella evidenziata.'

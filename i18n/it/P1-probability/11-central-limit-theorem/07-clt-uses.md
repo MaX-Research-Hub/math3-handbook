@@ -65,7 +65,7 @@ ha livello asintotico $0.95$. Con $\sigma$ al posto di $s_n$, si ottiene il calc
 La probabilità riguarda la procedura, non un singolo intervallo. Prima che i dati arrivino, l'intervallo è casuale e contiene $\mu$ con probabilità $0.95$. Dopo che i dati arrivano, l'intervallo è fisso e contiene $\mu$ oppure no. La @fig:clt-confidence-interval mostra 50 ripetizioni della procedura.
 
 ::: figure fig:clt-confidence-interval {fig=p1-confidence-interval width=1}
-Cinquanta intervalli di confidenza al 95% per la media di un dado equilibrato. Ognuno viene da 50 lanci, con @eq:clt-interval. La linea verticale è la media vera $3.5$. Tre intervalli (ripetizioni 21, 28 e 29, in colore) non la contengono; il numero atteso è $2.5$.
+Cinquanta intervalli di confidenza al 95% per la media di un dado equilibrato. Ognuno viene da 50 lanci, con l'@eq:clt-interval. La linea verticale è la media vera $3.5$. Tre intervalli (ripetizioni 21, 28 e 29, in colore) non la contengono; il numero atteso è $2.5$.
 :::
 
 La funzione Go `Coverage` di `examples/P1/galton` ripete la procedura molte volte e conta gli intervalli che contengono $\mu$.

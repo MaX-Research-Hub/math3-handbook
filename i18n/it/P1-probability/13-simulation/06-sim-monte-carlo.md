@@ -47,7 +47,7 @@ Dal teorema seguono tre fatti importanti nella pratica.
 
 Le funzioni `MonteCarlo` e `estimate` di `examples/P1/sampling` calcolano la stima e il suo errore standard.
 
-::: example ex:sim-mc-exp (La media di e^U)
+::: example ex:sim-mc-exp (La media di $e^U$)
 Stima $\theta = \mathbb{E}[e^U] = \int_0^1 e^u \, du = e - 1 \approx 1.718282$. La varianza di un singolo campione è
 $$ \sigma^2 = \mathbb{E}[e^{2U}] - (e - 1)^2 = \frac{e^2 - 1}{2} - (e - 1)^2 \approx 0.242036 , $$
 quindi $\sigma \approx 0.49197$. Il test del pacchetto dà:

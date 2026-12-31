@@ -138,7 +138,7 @@ Sia $f : [0, 1] \to \mathbb{R}$ tale che $|f(s) - f(t)| \le L |s - t|$ per ogni 
 
 1. Usa l'@eq:lln-bernstein-mean e la disuguaglianza di Jensen per dimostrare che $|B_n f(x) - f(x)| \le L \sqrt{\frac{x(1 - x)}{n}} \le \frac{L}{2\sqrt n}$.
 2. Supponi che $f$ abbia una derivata seconda continua. Dimostra che $|B_n f(x) - f(x)| \le \frac{\lVert f'' \rVert}{8n}$, dove $\lVert f'' \rVert$ è il valore massimo di $|f''|$ su $[0, 1]$.
-3. Confronta con gli errori della @fig:lln-bernstein e con l'@exr:fs-bernstein-lipschitz di N1.
+3. Confronta con gli errori della @fig:lln-bernstein e con l'@exr:fs-bernstein-lipschitz.
 :::
 
 ::: exercise exr:lln-truncation {level=4 source=khinchin1929}

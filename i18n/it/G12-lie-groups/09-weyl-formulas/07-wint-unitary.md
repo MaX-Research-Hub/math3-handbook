@@ -81,7 +81,7 @@ Gli otto schemi con prima riga $(2, 1, 0)$, in quattro gruppi secondo la seconda
 Il gruppo $W$ permuta $\theta_1, \dots, \theta_n$, quindi
 $$ (e^{\theta_1} + \dots + e^{\theta_n})\,A_{\lambda + \rho} = \sum_{w, j} \det(w)\,e^{w(\lambda + \rho) + w\theta_j} = \sum_{j=1}^n A_{\lambda + \theta_j + \rho} . $$ {#eq:wint-add-box}
 Se $\lambda + \theta_j$ non è dominante, allora $\lambda_{j-1} = \lambda_j$. In questo caso una trasposizione fissa $\lambda + \theta_j + \rho$ e il termine è $0$. Quindi
-$$ V(\lambda) \otimes \mathbb{C}^n \cong \bigoplus_j V(\lambda + \theta_j) , \qquad \text{per ogni } j \text{ with } \lambda + \theta_j \text{ dominant} . $$ {#eq:wint-pieri}
+$$ V(\lambda) \otimes \mathbb{C}^n \cong \bigoplus_j V(\lambda + \theta_j) , \qquad \text{per ogni } j \text{ con } \lambda + \theta_j \text{ dominant} . $$ {#eq:wint-pieri}
 Si comincia con $\lambda = 0$ e si ripete questa operazione $k$ volte. La molteplicità di $V(\lambda)$ in $(\mathbb{C}^n)^{\otimes k}$ è il numero $f^\lambda$ dei modi da $0$ a $\lambda$ che aggiungono $1$ a una componente in ogni passo e passano solo per pesi dominanti. Per l'@eq:wint-squares
 $$ M_k(n) = \sum_{|\lambda| = k, \, \lambda_n \ge 0} (f^\lambda)^2 . $$ {#eq:wint-paths}
 Per $n = 3$ e $k = 4$ i numeri $f^\lambda$ sono $1$, $3$, $2$ e $3$ per $\lambda = (4, 0, 0)$, $(3, 1, 0)$, $(2, 2, 0)$ e $(2, 1, 1)$. Quindi $M_4(3) = 1 + 9 + 4 + 9 = 23$. Questo è ciò che contano le medie.

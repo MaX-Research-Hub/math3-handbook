@@ -11,7 +11,7 @@ Scrivi il @thm:pewe-peter-weyl, il @thm:pewe-plancherel e il @cor:pewe-class-fun
 :::
 
 ::: exercise exr:pewe-su2-entries {level=1}
-Su $SU(2)$ poni $a = \cos\eta \, e^{i\xi}$ e $b = \sin\eta \, e^{i\zeta}$ con $0 \le \eta \le \frac\pi2$. Allora $\mu_G$ è $\frac1{4\pi^2}\sin 2\eta \, d\eta \, d\xi \, d\zeta$. Verifica l'@eq:pewe-orthogonality per le quattro elementi $a$, $-\bar b$, $b$, $\bar a$ con questi integrali.
+Su $SU(2)$ poni $a = \cos\eta \, e^{i\xi}$ e $b = \sin\eta \, e^{i\zeta}$ con $0 \le \eta \le \frac\pi2$. Allora $\mu_G$ è $\frac1{4\pi^2}\sin 2\eta \, d\eta \, d\xi \, d\zeta$. Verifica l'@eq:pewe-orthogonality per i quattro elementi $a$, $-\bar b$, $b$, $\bar a$ con questi integrali.
 :::
 
 ::: exercise exr:pewe-tensor {level=1}
@@ -31,7 +31,7 @@ Sia $G$ un gruppo finito con $N$ elementi e $c$ classi di coniugio. Dimostra che
 :::
 
 ::: exercise exr:pewe-cp2 {level=2}
-Sia $H \cong U(2)$ il sottogruppo di $SU(3)$ che fissa la retta $\mathbb{C}\mathbf{e}_3$, cosicché $\mathbb{CP}^2 = SU(3)/H$. Sia $\mathcal{P}_k$ lo spazio dei polinomi su $\mathbb{C}^3$ omogenei di grado $k$ in $z$ e di grado $k$ in $\bar z$, e sia $\mathcal{H}_k$ il sottospazio delle $p \in \mathcal{P}_k$ con $\sum_i \frac{\partial^2p}{\partial z_i\partial\bar z_i} = 0$.
+Sia $H \cong U(2)$ il sottogruppo di $SU(3)$ che fissa la retta $\mathbb{C}\mathbf{e}_3$, quindi $\mathbb{CP}^2 = SU(3)/H$. Sia $\mathcal{P}_k$ lo spazio dei polinomi su $\mathbb{C}^3$ omogenei di grado $k$ in $z$ e di grado $k$ in $\bar z$, e sia $\mathcal{H}_k$ il sottospazio dei $p \in \mathcal{P}_k$ con $\sum_i \frac{\partial^2p}{\partial z_i\partial\bar z_i} = 0$.
 
 1. Dimostra che $\mathcal{P}_k = \mathcal{H}_k \oplus |z|^2\mathcal{P}_{k-1}$ e che $\dim\mathcal{H}_k = (k + 1)^3$.
 2. Dimostra che $\dim\mathcal{P}_k^H = k + 1$.
@@ -39,7 +39,7 @@ Sia $H \cong U(2)$ il sottogruppo di $SU(3)$ che fissa la retta $\mathbb{C}\math
 :::
 
 ::: exercise exr:pewe-random-angle {level=2}
-A ogni passo l'asse è uniforme e l'angolo è indipendente da esso con densità $w$ su $[0, \pi]$. Trova i fattori $r_l$. Quali sono essi per un angolo uniforme? Confronta la limitazione con l'@ex:pewe-quarter. Per quali $w$ tutti gli $r_l$ con $l \ge 1$ sono uguali a $0$?
+A ogni passo l'asse è uniforme e l'angolo è indipendente da esso con densità $w$ su $[0, \pi]$. Trova i fattori $r_l$. Quali sono per un angolo uniforme? Confronta la stima con l'@ex:pewe-quarter. Per quali $w$ tutti gli $r_l$ con $l \ge 1$ sono uguali a $0$?
 :::
 
 ::: exercise exr:pewe-countable {level=2}
@@ -47,7 +47,7 @@ Sia $G$ un gruppo di Lie compatto. Usa una rappresentazione fedele per trovare u
 :::
 
 ::: exercise exr:pewe-infinite-torus {level=2}
-Sia $G$ il prodotto di infiniti cerchi numerabili. Trova $\widehat G$ e dimostra che $G$ non ha rappresentazioni fedeli.
+Sia $G$ il prodotto di un'infinità numerabile di circonferenze. Trova $\widehat G$ e dimostra che $G$ non ha rappresentazioni fedeli.
 :::
 
 ::: exercise exr:pewe-even {level=2}
@@ -55,11 +55,11 @@ Sia $\rho \colon SU(2) \to SO(3)$ il rivestimento doppio. Dimostra che l'applica
 :::
 
 ::: exercise exr:pewe-limit {level=3}
-Sia $G$ un gruppo compatto. Dimostra che esistono sottogruppi normali chiusi $N_1 \supseteq N_2 \supseteq \cdots$ tali che ogni $G/N_j$ sia isomorfo a un gruppo di Lie compatto e $\bigcap_j N_j = \{e\}$. Dimostra che l'applicazione $g \mapsto (gN_1, gN_2, \dots)$ è un isomorfismo di $G$ sul gruppo di tutte le successioni $(x_j)$ con $x_j \in G/N_j$ per cui $x_{j+1}$ tende a $x_j$ per ogni $j$.
+Sia $G$ un gruppo compatto. Dimostra che esistono sottogruppi normali chiusi $N_1 \supseteq N_2 \supseteq \cdots$ tali che ogni $G/N_j$ sia isomorfo a un gruppo di Lie compatto e $\bigcap_j N_j = \{e\}$. Dimostra che l'applicazione $g \mapsto (gN_1, gN_2, \dots)$ è un isomorfismo di $G$ sul gruppo di tutte le successioni $(x_j)$ con $x_j \in G/N_j$ per cui $x_{j+1}$ va in $x_j$ per ogni $j$.
 :::
 
 ::: exercise exr:pewe-uniform {level=3}
-Una successione $x_1, x_2, \dots$ in un gruppo compatto $G$ è uniformemente distribuita se $\frac1N\sum_{n \le N} f(x_n) \to \int_G f \, dg$ per ogni $f \in C(G)$. Dimostra che questo vale esattamente per $\frac1N\sum_{n \le N} \varphi(x_n) \to 0$ per ogni coefficiente matriciale $\varphi$ di ogni rappresentazione irriducibile non banale. Per quali $x \in U(1)$ la successione $x, x^2, x^3, \dots$ è uniformemente distribuita?
+Una successione $x_1, x_2, \dots$ in un gruppo compatto $G$ è uniformemente distribuita se $\frac1N\sum_{n \le N} f(x_n) \to \int_G f \, dg$ per ogni $f \in C(G)$. Dimostra che questo vale esattamente quando $\frac1N\sum_{n \le N} \varphi(x_n) \to 0$ per ogni coefficiente matriciale $\varphi$ di ogni rappresentazione irriducibile non banale. Per quali $x \in U(1)$ la successione $x, x^2, x^3, \dots$ è uniformemente distribuita?
 :::
 
 ::: exercise exr:pewe-dense {level=3}
@@ -70,26 +70,26 @@ Una successione $x_1, x_2, \dots$ in un gruppo compatto $G$ è uniformemente dis
 ::: exercise exr:pewe-tannaka {level=4 source=tannaka1939}
 Le rappresentazioni di un gruppo compatto $G$ determinano $G$. Per ogni rappresentazione $V$ di $G$ sia data un'applicazione lineare $u_V \colon V \to V$ tale che
 
-- $Su_V = u_{V'}S$ per ogni applicazione $G$-equivariante $S \colon V \to V'$,
+- $Su_V = u_{V'}S$ per ogni $G$-applicazione $S \colon V \to V'$,
 - $u_{V \otimes V'} = u_V \otimes u_{V'}$, $u_{\overline V} = \overline{u_V}$, e $u_{\mathbb{C}} = 1$ per la rappresentazione banale.
 
-Dimostra che esiste un unico $g \in G$ tale che $u_V = g|_V$ per ogni $V$. Inizia con una sola $V$: se $u_V$ non sta nell'immagine $\rho(G)$ di $G$, separa $\rho(G)$ da $\rho(G)u_V$ con un polinomio nelle elementi e nei loro coniugati.
+Dimostra che esiste un unico $g \in G$ tale che $u_V = g|_V$ per ogni $V$. Inizia con una sola $V$: se $u_V$ non sta nell'immagine $\rho(G)$ di $G$, separa $\rho(G)$ da $\rho(G)u_V$ con un polinomio negli elementi della matrice e nei loro coniugati.
 :::
 
 ::: exercise exr:pewe-planes {level=4 source=rosenthal1994}
-In $\mathbb{R}^n$ scegli un piano casuale uniforme e ruota di un angolo fisso $\theta \in (0, \pi]$ in questo piano, con probabilità $\frac12$ in ognuna delle due direzioni. Ripeti l'operazione in modo indipendente. Sia $T_m$ la traccia del prodotto dopo $m$ passi e sia $a = 1 - \cos\theta$.
+In $\mathbb{R}^n$ scegli a caso un piano, in modo uniforme, e ruota di un angolo fisso $\theta \in (0, \pi]$ in questo piano, con probabilità $\frac12$ in ognuna delle due direzioni. Ripeti l'operazione in modo indipendente. Sia $T_m$ la traccia del prodotto dopo $m$ passi e sia $a = 1 - \cos\theta$.
 
 1. Dimostra che la media di $T_m$ è $n(1 - \frac{2a}n)^m$.
 2. Trova la media di $T_m^2$ a partire dalle parti $\mathbb{C}$, $\Lambda^2$ e le matrici simmetriche di traccia $0$ di $\mathbb{C}^n \otimes \mathbb{C}^n$.
-3. Sia $c > 0$ e sia $m$ la parte intera di $\frac{n(\log n - c)}{2a}$. Dimostra che per $n \to \infty$ il limite inferiore della distanza $d_{TV}$ della legge da $\mu_{SO(n)}$ è almeno $1 - 8e^{-2c}$. Quindi sono necessari circa $\frac{n\log n}{2(1 - \cos\theta)}$ passi.
+3. Sia $c > 0$ e sia $m$ la parte intera di $\frac{n(\log n - c)}{2a}$. Dimostra che per $n \to \infty$ il limite inferiore della distanza $d_{TV}$ della legge da $\mu_{SO(n)}$ è almeno $1 - 8e^{-2c}$. Quindi servono circa $\frac{n\log n}{2(1 - \cos\theta)}$ passi.
 :::
 
 ::: exercise exr:pewe-sixty {level=2 compute=true}
-Supponi che ogni rotazione abbia angolo $60^\circ$. Calcola i primi $12$ fattori $r_l$ e la limitazione $\frac12\sqrt{B_n}$ per $n = 1, \dots, 10$. Dopo quante rotazioni la distanza è al massimo $0.05$ secondo la limitazione? Confronta con le rotazioni di $90^\circ$.
+Supponi che ogni rotazione abbia angolo $60^\circ$. Calcola i primi $12$ fattori $r_l$ e la stima $\frac12\sqrt{B_n}$ per $n = 1, \dots, 10$. Dopo quante rotazioni la distanza è al massimo $0.05$ secondo la stima? Confronta con le rotazioni di $90^\circ$.
 :::
 
 ::: exercise exr:pewe-lean {level=1 lean=true}
-Sia $G$ un gruppo finito con una rappresentazione $\rho$ su uno spazio complesso $V$ in cui solo $0$ è fissata da tutte le $g$. Dimostra in Lean che $\sum_g f(\rho(g)v) = 0$ per ogni forma lineare $f$ e ogni $v \in V$.
+Sia $G$ un gruppo finito con una rappresentazione $\rho$ su uno spazio complesso $V$ in cui solo $0$ è fissato da tutti i $g$. Dimostra in Lean che $\sum_g f(\rho(g)v) = 0$ per ogni forma lineare $f$ e ogni $v \in V$.
 :::
 
 ::: lean exr:pewe-lean

@@ -1,0 +1,2 @@
+alt:
+  g8-lcc-error: 'Un grafico con due scale logaritmiche. L''errore scende da 10^-2 a 4 passi fino a sotto 10^-9 a 256 passi, lungo una retta di pendenza -4.'

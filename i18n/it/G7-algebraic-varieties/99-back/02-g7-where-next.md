@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Ora puoi passare tra equazioni, ideali, punti e funzioni. Puoi trovare la dimensione e i punti singolari di una varietà, contare i punti comuni di due curve piane e trovare le funzioni su una curva con poli assegnati. Puoi fare lo scoppiamento di un punto e trattare le rette dello spazio come i punti di una varietà. Hai dimostrato che una superficie cubica liscia ha esattamente 27 rette. Queste competenze aprono diverse strade, e ognuno dei libri qui sotto richiede a sua volta altri libri.
 
-## G13 Schemi
+## G13 Teoria degli schemi
 
 Il Capitolo 12 ha descritto una varietà come uno spazio con funzioni, incollato da pezzi affini, e la sua ultima sezione ha indicato ciò che questa descrizione lascia fuori. Uno schema ha un punto per ogni ideale primo e può avere funzioni nilpotenti, che ricordano che un punto conta due volte. Può anche vivere su $\mathbb{Z}$, così che l'anello degli interi e una curva piana diventano spazi dello stesso tipo. G13 costruisce questo linguaggio a partire dai pezzi affini della Sezione 12.3 e dall'incollamento della Sezione 12.4. La Sezione 3.5 ha dimostrato che le varietà proiettive sono complete. Il traguardo di G13 è lo stesso teorema per gli schemi: i morfismi proiettivi sono propri. Richiede anche F6 Teoria delle categorie.
 

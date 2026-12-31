@@ -1,0 +1,7 @@
+'UUUDDD': 'UUUDDD'
+'UUDUDD': 'UUDUDD'
+'UUDDUD': 'UUDDUD'
+'UDUUDD': 'UDUUDD'
+'UDUDUD': 'UDUDUD'
+alt:
+  d1-dyck-paths: 'Cinque cammini a zigzag affiancati. Ciascuno inizia e finisce su una linea di base, usa sei passi verso l''alto o verso il basso e non scende mai sotto la linea di base. Le parole sotto di essi sono UUUDDD, UUDUDD, UUDDUD, UDUUDD e UDUDUD.'

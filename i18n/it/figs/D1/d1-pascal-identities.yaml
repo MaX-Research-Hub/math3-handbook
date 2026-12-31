@@ -1,0 +1,4 @@
+'(a)~symmetry: $\binom{6}{2} = \binom{6}{4}$': '(a)~simmetria: $\binom{6}{2} = \binom{6}{4}$'
+'(b)~the hockey stick: $1 + 3 + 6 + 10 + 15 = 35$': '(b)~mazza da hockey: $1 + 3 + 6 + 10 + 15 = 35$'
+alt:
+  d1-pascal-identities: 'Due copie del triangolo di Tartaglia, dalla riga 0 alla riga 7, con i numeri disposti a triangolo. (a) Una linea verticale tratteggiata lungo il centro, e nella riga 6 le due voci 15 sono cerchiate e collegate da una freccia che attraversa la linea. (b) Le voci 1, 3, 6, 10, 15 su una diagonale che scende verso sinistra dalla riga 2 sono cerchiate e collegate da una linea spessa, che in fondo piega verso la voce 35 incorniciata nella riga 7.'

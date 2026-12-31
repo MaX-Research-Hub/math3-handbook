@@ -1,0 +1,7 @@
+'(a)~tetrahedron': '(a)~tetraedro'
+'(b)~cube': '(b)~cubo'
+'(c)~octahedron': '(c)~ottaedro'
+'(d)~dodecahedron': '(d)~dodecaedro'
+'(e)~icosahedron': '(e)~icosaedro'
+alt:
+  d1-platonic-graphs: 'Cinque grafi piani in fila. Il tetraedro: un triangolo con un vertice al centro, 4 − 6 + 4 = 2. Il cubo: un quadrato dentro un quadrato con gli angoli uniti, 8 − 12 + 6 = 2. L''ottaedro: un triangolo dentro un triangolo, 6 − 12 + 8 = 2. Il dodecaedro: un pentagono esterno con due anelli di vertici interni, tutte le facce sono pentagoni, 20 − 30 + 12 = 2. L''icosaedro: un triangolo esterno con triangoli più piccoli impaccati all''interno, 12 − 30 + 20 = 2.'

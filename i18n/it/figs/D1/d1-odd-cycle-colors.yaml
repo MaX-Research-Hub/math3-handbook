@@ -1,0 +1,5 @@
+'(a)~$C_6$: two colors': '(a)~$C_6$: due colori'
+'(b)~$C_5$: the last vertex is stuck': '(b)~$C_5$: manca un colore'
+'(c)~$C_5$: three colors': '(c)~$C_5$: tre colori'
+alt:
+  d1-odd-cycle-colors: 'Tre cicli. (a) Un esagono con vertici colorati 1, 2, 1, 2, 1, 2 attorno. (b) Un pentagono colorato 1, 2, 1, 2 in senso orario a partire dal vertice superiore, con il quinto vertice contrassegnato da un punto interrogativo; i suoi due archi tratteggiati conducono a un vertice di colore 2 e a un vertice di colore 1. (c) Il pentagono colorato 1, 2, 1, 2, 3.'

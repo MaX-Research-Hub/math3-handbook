@@ -1,0 +1,2 @@
+alt:
+  d1-pruefer: 'Sette piccoli disegni di un albero con vertici da 1 a 8, disposti in una riga di quattro e una riga di tre. In ogni disegno la foglia più piccola è cava e il suo arco è colorato, e le foglie tolte in precedenza sono scomparse. Sotto i disegni il codice cresce: vuoto, poi 6, poi 6, 4, e così via fino a 6, 4, 6, 8, 4, 8. L''ultimo disegno è il singolo arco da 7 a 8.'

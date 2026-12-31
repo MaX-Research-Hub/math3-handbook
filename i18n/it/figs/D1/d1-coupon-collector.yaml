@@ -1,0 +1,4 @@
+'(a)~the mean number of boxes': '(a)~numero medio di scatole'
+'(b)~the stages for $n = 10$': '(b)~le fasi per $n = 10$'
+alt:
+  d1-coupon-collector: 'Due riquadri. A sinistra: un grafico rispetto a n da 1 a 50 di n volte H_n, una curva continua che sale fino a circa 225 per n = 50, una curva tratteggiata n ln n appena sotto di essa, e dei punti con le medie simulate sulla curva continua. A destra: dieci barre per le fasi da 0 a 9 con n = 10, di altezze 1, 1,11, 1,25, 1,43, 1,67, 2, 2,5, 3,33, 5 e 10.'

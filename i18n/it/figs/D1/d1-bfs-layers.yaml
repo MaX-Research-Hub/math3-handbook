@@ -1,0 +1,2 @@
+alt:
+  d1-bfs-layers: 'Un grafo disegnato in cinque colonne. La colonna a sinistra contiene solo il vertice s. Le colonne successive contengono i vertici a distanza 1, 2, 3 e 4 da s, rispettivamente 3, 3, 2 e 2 vertici; la distanza è scritta sotto ogni colonna. Gli archi colorati formano un albero che raggiunge ogni vertice dalla colonna precedente; gli archi grigi uniscono vertici della stessa colonna o di due colonne contigue.'

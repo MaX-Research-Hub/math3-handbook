@@ -1,0 +1,5 @@
+'(a)~the chain of $v_1$ in colors 1, 3': '(a)~catena di $v_1$, colori 1 e 3'
+'(b)~swap 1 and 3 on it; $v$ gets 1': '(b)~scambio 1 e 3; $v$ prende 1'
+'(c)~the chain reaches $v_3$ and fences $v_2$ in': '(c)~la catena chiude $v_2$ dentro'
+alt:
+  d1-five-color-kempe: 'Tre riquadri: in ciascuno un vertice v al centro collegato a cinque vicini da v1 a v5 disposti attorno, colorati da 1 a 5 in senso orario a partire dal vertice superiore, con alcuni vertici aggiuntivi all''esterno. (a) v è vuoto; i vertici v1, x e y, colorati 1, 3, 1, sono uniti da archi spessi: la catena dei colori 1 e 3 a partire da v1. Non raggiunge v3. (b) Su quella catena i colori 1 e 3 vengono scambiati, così v1 ha colore 3 e v prende colore 1. (c) In un secondo grafo la catena v1, x, y raggiunge v3; il ciclo per v, v1, x, y e v3 è tratteggiato e contiene v2 all''interno, mentre v4 si trova all''esterno.'

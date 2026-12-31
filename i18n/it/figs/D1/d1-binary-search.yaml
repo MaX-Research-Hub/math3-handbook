@@ -1,0 +1,7 @@
+'round 1': 'giro 1'
+'round 2': 'giro 2'
+'round 3': 'giro 3'
+'round 4': 'giro 4'
+'$37 = 37,\ \text{found}$': '$37 = 37,\ \text{trovato}$'
+alt:
+  d1-binary-search: 'Quattro righe con gli stessi sedici numeri 3, 7, 10, 14, 18, 21, 24, 27, 29, 37, 41, 46, 50, 55, 61, 68. Nella riga 1 tutte le celle sono ombreggiate e 29 è cerchiato; la nota dice 29 < 37. Nella riga 2 le celle da 37 a 68 sono ombreggiate e 50 è cerchiato, con 50 > 37. Nella riga 3 le celle 37, 41, 46 sono ombreggiate e 41 è cerchiato, con 41 > 37. Nella riga 4 solo 37 è ombreggiato e cerchiato, con 37 = 37, trovato.'

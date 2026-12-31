@@ -1,0 +1,5 @@
+'(a)~red: the pentagon': '(a)~rosso: il pentagono'
+'(b)~blue: the pentagram': '(b)~blu: il pentagramma'
+'(c)~both': '(c)~insieme'
+alt:
+  d1-k5-no-triangle: 'Tre disegni di cinque punti su una circonferenza, numerati da 0 a 4. (a) I cinque archi rossi continui del pentagono. (b) I cinque archi tratteggiati blu della stella a cinque punte. (c) Tutti e dieci gli archi insieme.'

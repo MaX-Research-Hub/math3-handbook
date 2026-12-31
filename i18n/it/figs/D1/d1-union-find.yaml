@@ -1,0 +1,4 @@
+'(a)~before $\mathrm{Find}(5)$': '(a)~prima di $\mathrm{Find}(5)$'
+'(b)~after': '(b)~dopo'
+alt:
+  d1-union-find: 'Due alberi con radice, con otto punti numerati e frecce da ogni punto verso il suo genitore. A sinistra: un albero alto con la radice 1 in cima; una catena colorata di frecce va dal punto 5 verso l''alto attraverso 4, 3 e 2 fino a 1. A destra: gli stessi elementi dopo la chiamata; 2, 3, 4, 5 e 6 puntano tutti direttamente a 1, mentre 7 e 8 pendono sotto 3 e 2.'

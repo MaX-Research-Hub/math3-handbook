@@ -1,0 +1,4 @@
+'toss': 'lancio'
+'6 heads': '6 teste'
+alt:
+  d1-indicator-sum: 'Due file di dieci celle. La fila superiore mostra gli esiti H, T, H, H, T, H, T, H, H, T. La fila inferiore mostra i valori 1, 0, 1, 1, 0, 1, 0, 1, 1, 0 delle indicatrici di testa, con le celle di valore 1 ombreggiate. A destra, la somma della fila inferiore è 6, il numero di teste.'

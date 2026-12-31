@@ -1,0 +1,2 @@
+alt:
+  d1-big-o-definition: 'Un grafico con n che varia da 1 a 24. Una linea grigia g cresce lentamente e una linea tratteggiata Cg cresce il doppio. I punti della successione f partono intorno a 11, sopra entrambe le linee, e crescono lentamente. La linea tratteggiata supera i punti e, a partire dal punto segnato n_0 = 12, tutti i punti si trovano sotto la linea tratteggiata, anche se ancora sopra g.'

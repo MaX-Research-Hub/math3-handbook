@@ -1,0 +1,2 @@
+alt:
+  d1-master-cases: 'Tre alberi di punti, ciascuno con tre livelli, e delle barre alla loro destra. A sinistra: un albero binario, con i valori n al quadrato, n al quadrato diviso 2 e n al quadrato diviso 4 sui suoi livelli; le barre si accorciano scendendo verso il basso. Al centro: un albero binario con lavoro n su ogni livello; le barre sono uguali. A destra: un albero con quattro figli per vertice, con 1, 4 e 16 punti, e lavoro n, 2n e 4n; le barre si allungano scendendo verso il basso.'

@@ -1,0 +1,5 @@
+'(a)~the first closed trail': '(a)~primo percorso chiuso'
+'(b)~a closed trail from 1': '(b)~percorso chiuso da 1'
+'(c)~the spliced circuit': '(c)~il circuito unito'
+alt:
+  d1-euler-circuit: 'Tre copie del grafo completo su cinque vertici da 0 a 4 posti agli angoli di un pentagono. A sinistra: sei archi colorati, numerati da 1 a 6 lungo il percorso chiuso 0, 1, 2, 0, 3, 4, 0. Al centro: gli altri quattro archi in nero spesso, numerati da 1 a 4 lungo 1, 3, 2, 4, 1. A destra: tutti e dieci gli archi numerati da 1 a 10 lungo il circuito 0, 1, 3, 2, 4, 1, 2, 0, 3, 4, 0.'

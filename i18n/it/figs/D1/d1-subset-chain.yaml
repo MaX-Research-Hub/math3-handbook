@@ -1,0 +1,2 @@
+alt:
+  d1-subset-chain: 'Otto punti etichettati su quattro livelli. In basso l''insieme vuoto; sopra di esso gli insiemi {1}, {2}, {3}; sopra di questi {1,2}, {1,3}, {2,3}; in cima {1,2,3}. Dodici linee uniscono gli insiemi che differiscono per un solo elemento. I quattro insiemi privi di 3, cioè l''insieme vuoto, {1}, {2} e {1,2}, formano un parallelogramma tratteggiato a sinistra, e i quattro insiemi contenenti 3 formano un parallelogramma tratteggiato a destra. Le quattro linee che aggiungono 3 sono tratteggiate. A destra sono riportati i conteggi 1, 3, 3, 1 dei livelli.'

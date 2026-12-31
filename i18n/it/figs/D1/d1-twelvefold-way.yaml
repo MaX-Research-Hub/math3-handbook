@@ -1,0 +1,11 @@
+'any': 'qualsiasi'
+'at most one': 'al più una'
+'at least one': 'almeno una'
+'balls': 'palline'
+'boxes': 'scatole'
+'Ch. 5': 'Cap. 5'
+'Ch. 8': 'Cap. 8'
+'Ch. 5, 8': 'Cap. 5, 8'
+'Ch. 7, 8': 'Cap. 7, 8'
+alt:
+  d1-twelvefold-way: 'Una tabella con quattro righe e tre colonne. Intestazioni di riga: palline D scatole D; palline I scatole D; palline D scatole I; palline I scatole I. Intestazioni di colonna: qualsiasi, al più una, almeno una. Riga 1: n elevato a k, il fattoriale decrescente, n fattoriale per S(k, n) contrassegnato Cap. 5. Riga 2: n più k meno 1 su k, n su k, k meno 1 su n meno 1. Riga 3: la somma di S(k, j) per j fino a n contrassegnato Cap. 8, [k al più n], S(k, n) contrassegnato Cap. 5, 8. Riga 4: la somma di p_j(k) per j fino a n contrassegnato Cap. 7, 8, [k al più n], p_n(k) contrassegnato Cap. 8. Le sette celle senza indicazione di capitolo sono ombreggiate.'

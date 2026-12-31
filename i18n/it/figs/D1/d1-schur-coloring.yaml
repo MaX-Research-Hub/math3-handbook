@@ -1,0 +1,2 @@
+alt:
+  d1-schur-coloring: 'Una fila di quattordici dischi numerati, da 1 a 14. I dischi 1, 4, 10, 13 hanno il primo colore, 2, 3, 11, 12 il secondo e da 5 a 9 il terzo; il 14 è bianco. Tre archi annidati sopra la fila collegano 1 e 13, 2 e 12, e 5 e 9, ciascuno nel colore della propria classe, e l''etichetta sotto la fila dice che ogni coppia ha somma 14.'

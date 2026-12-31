@@ -1,0 +1,3 @@
+'(c)~$6 - 5 + 1 = 2$, then $5 - 4 + 1 = 2$': '(c)~$6 - 5 + 1 = 2$, poi $5 - 4 + 1 = 2$'
+alt:
+  d1-euler-formula-steps: 'Tre riquadri. (a) Un grafo piano con 6 vertici e 8 archi: un quadrato, un triangolo come tetto, una diagonale del quadrato disegnata tratteggiata e un arco pendulo; i due triangoli sui lati della diagonale tratteggiata sono ombreggiati in modo diverso. (b) Lo stesso disegno senza la diagonale: il quadrato è ora una faccia. (c) Un albero con 6 vertici il cui arco foglia in alto a destra è tratteggiato.'

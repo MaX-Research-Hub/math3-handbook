@@ -17,15 +17,15 @@ reviewed_by: ""
 
 ::: answer chk:prj-proj
 1. $S_{(x)} = k[y/x^2]$ e $S_{(y)} = k[x^2/y]$. Il secondo non è $k[x/y]$, poiché $x/y$ ha grado $-1$.
-2. In $S_x$ si ha $xy = 0$, quindi $y = 0$. Quindi $S_{(x)} = \mathbb{Z}$, e nello stesso modo $S_{(y)} = \mathbb{Z}$. L'intersezione è $D_+(xy) = \emptyset$. Quindi lo schema è dato da due copie disgiunte di $\operatorname{Spec}\mathbb{Z}$.
+2. In $S_x$ si ha $xy = 0$, quindi $y = 0$. Quindi $S_{(x)} = \mathbb{Z}$, e allo stesso modo $S_{(y)} = \mathbb{Z}$. L'intersezione è $D_+(xy) = \emptyset$. Quindi lo schema è formato da due copie disgiunte di $\operatorname{Spec}\mathbb{Z}$.
 3. La frazione $a^d/f^n$ ha grado $0$ per ogni $a \in S_n$. Con $d = 0$ essa è $1/f^n$ e non dice nulla su $a$. Con $d \ge 1$ anche ogni $\mathfrak{p} \in D_+(f)$ è un punto di $\operatorname{Proj}$, perché $f \in S_+$.
 4. Entrambi sono $\operatorname{Spec} A$. Si ha $\operatorname{Proj} S_\bullet = D_+(x)$ con anello $S_{(x)} = A$. L'ideale $T_+$ di $T_\bullet$ è $(x^2, x^3)$, e $D_+(x^2) = D_+(x^3)$. Quindi $\operatorname{Proj} T_\bullet = D_+(x^2)$ con anello $A$. L'inclusione $T_\bullet \to S_\bullet$ induce l'isomorfismo.
 :::
 
 ::: answer chk:prj-examples
-1. L'ideale è saturo. Se $z^Na \in (x^2, xy)$, allora $a \in (x^2, xy)$, perché $z$ non compare nei generatori. Quindi qui l'ideale e $(x)$ definiscono sottoschemi diversi di $\mathbb{P}^2$. Nel punto $(0 : 0 : 1)$ il primo ha una funzione nilpotente. Nell'@ex:prj-two-ideals non c'è la variabile $z$, e la differenza è nell'origine, fuori da $\operatorname{Proj}$.
+1. L'ideale è saturato. Se $z^Na \in (x^2, xy)$, allora $a \in (x^2, xy)$, perché $z$ non compare nei generatori. Quindi qui l'ideale e $(x)$ definiscono sottoschemi diversi di $\mathbb{P}^2$. Nel punto $(0 : 0 : 1)$ il primo ha una funzione nilpotente. Nell'@ex:prj-two-ideals non c'è la variabile $z$, e la differenza è nell'origine, fuori da $\operatorname{Proj}$.
 2. Gli ideali $I$ con $S_+^N \subseteq I$ per qualche $N$: il sottoschema vuoto è definito dall'ideale $S_\bullet$, e $I^{\mathrm{sat}} = S_\bullet$ significa $1 \in I^{\mathrm{sat}}$.
-3. L'ideale $(\ell_1\ell_2)$. È saturo, poiché $x^Na$ e $y^Na$ possono entrambi essere divisibili per $\ell_1\ell_2$ solo se lo è $a$. Su ogni pezzo $D_+(\ell)$ esso dà l'ideale dei due punti, o di uno di essi.
+3. L'ideale $(\ell_1\ell_2)$. È saturato, poiché $x^Na$ e $y^Na$ possono essere tutti e due divisibili per $\ell_1\ell_2$ solo se lo è $a$. Su ogni pezzo $D_+(\ell)$ esso dà l'ideale dei due punti, o di uno di essi.
 4. È $\mathbb{P}^n_A$. I gradi che compaiono sono i multipli di $d$, e $S_\bullet^{(d)}$ è l'anello dei polinomi con tutte le variabili di grado $1$. Usa la @prop:prj-veronese.
 :::
 
@@ -37,8 +37,8 @@ reviewed_by: ""
 :::
 
 ::: answer chk:prj-proper
-1. Su $\mathbb{Z}_{(2)}$ si divide per $6$, che ha il valore minimo $1$: $(2/3 : 1 : 5/3)$. Su $\mathbb{Z}_{(3)}$ il valore minimo è $0$ e $(4 : 6 : 10)$ è già esso stesso un sollevamento. Il vettore $(2 : 3 : 5)$ è unimodulare su entrambi.
-2. La matrice è diagonale con entrate $t$ e $1$, quindi $J_1 = (t)$. Abbiamo $x \cdot t$ e $y \cdot t$ in $I$. Modulo $y$ l'ideale $I$ diventa $(tx)$ in $k[t][x]$, quindi nessun $c \in k[t]$ esterno a $(t)$ soddisfa $cx^m \in I$. Quindi l'intersezione è $(t)$ e l'immagine è il punto $t = 0$.
+1. Su $\mathbb{Z}_{(2)}$ si divide per $6$, che ha il valore minimo $1$: $(2/3 : 1 : 5/3)$. Su $\mathbb{Z}_{(3)}$ il valore minimo è $0$ e $(4 : 6 : 10)$ è già un sollevamento. Il vettore $(2 : 3 : 5)$ è unimodulare su entrambi.
+2. La matrice è diagonale con elementi $t$ e $1$, quindi $J_1 = (t)$. Abbiamo $x \cdot t$ e $y \cdot t$ in $I$. Modulo $y$ l'ideale $I$ diventa $(tx)$ in $k[t][x]$, quindi nessun $c \in k[t]$ fuori da $(t)$ soddisfa $cx^m \in I$. Quindi l'intersezione è $(t)$ e l'immagine è il punto $t = 0$.
 3. È un quoziente di $S_m$, e $S_m$ è generato da un numero finito di monomi.
 4. Per i punti dove $b^2 - 4ac = 0$. In caratteristica diversa da $2$ uno zero comune è uno zero doppio della forma, oppure la forma è $0$. In caratteristica $2$ le ultime due forme sono $by$ e $bx$. Se $b \ne 0$, non hanno uno zero comune. Se $b = 0$, allora $ax^2 + cy^2$ ha uno zero in un'estensione, quindi la fibra non è vuota. Qui $b^2 - 4ac = b^2$, quindi la risposta è la stessa.
 :::
@@ -51,30 +51,30 @@ reviewed_by: ""
 :::
 
 ::: answer chk:prj-blow-up
-1. Per $f = x^2$ il pezzo è $k[x, y, y^2/x^2] = k[x, y, w]/(wx^2 - y^2)$. L'ideale di $E$ è $(x^2)$, e lascia $k[x, y, w]/(x^2, y^2)$. L'altro pezzo è lo stesso con $x$ e $y$ scambiati. Le derivate parziali $2wx$, $-2y$, $x^2$ di $wx^2 - y^2$ sono tutte $0$ sulla retta $x = y = 0$. Quindi ogni pezzo è singolare lungo una retta.
+1. Per $f = x^2$ il pezzo è $k[x, y, y^2/x^2] = k[x, y, w]/(wx^2 - y^2)$. L'ideale di $E$ è $(x^2)$, e resta $k[x, y, w]/(x^2, y^2)$. L'altro pezzo è lo stesso con $x$ e $y$ scambiati. Le derivate parziali $2wx$, $-2y$, $x^2$ di $wx^2 - y^2$ sono tutte $0$ sulla retta $x = y = 0$. Quindi ogni pezzo è singolare lungo una retta.
 2. Il primo è vuoto, perché l'ideale è $0$ e $A[It] = A$. Il secondo è $X$, perché l'ideale è $A$ e $\operatorname{Proj} A[t] = \operatorname{Spec} A$.
 3. Con $y = xt$ l'equazione è $x^2(t^2 - x) = 0$, e la trasformata stretta è la parabola $x = t^2$. Con $x = sy$ si ha $y^2(1 - s^3y) = 0$, e la trasformata stretta è $s^3y = 1$. Non incontra $E$ in questo pezzo.
 4. Prima dello scoppiamento $x = 5$, $x = 10$ e $x = 30$ passano per il punto, e $x = 6$ no. Dopo, i valori di $c/5$ modulo $5$ sono $1$, $2$ e $1$. Quindi $x = 5$ e $x = 30$ si incontrano ancora, poiché $30 \equiv 5$ modulo $25$, e $x = 10$ è separato da essi.
 :::
 
 ::: answer chk:prj-chow
-1. È quasi-proiettiva, come parte aperta di $\mathbb{P}^1_k$. È $\mathbb{A}^1_k$, che non è propria, quindi non è proiettiva.
-2. $U = X$. Il morfismo $U \to X$ è proprio, perché $U$ è propria e $X$ è separata su $k$. Quindi $U$ è chiuso, aperto e non vuoto.
+1. È quasi-proiettivo, come parte aperta di $\mathbb{P}^1_k$. È $\mathbb{A}^1_k$, che non è proprio, quindi non è proiettivo.
+2. $U = X$. Il morfismo $U \to X$ è proprio, perché $U$ è proprio e $X$ è separato su $k$. Quindi $U$ è chiuso, aperto e non vuoto.
 3. $X' = X$ e $\pi = \mathrm{id}$, con $U = X$.
 4. La seconda. In $p_2$ anche $L_1$ si spezza in $M_2$ e una retta della famiglia $L_2$, quindi $\deg L_1 = \deg M_2 + \deg L_2$. Non c'è contraddizione. Si può dimostrare con fibrati in rette ampi (Capitolo 9) che questo schema è proiettivo.
 :::
 
 ::: answer chk:prj-computing
-1. $d = 5$ dà $z = (0, -6, 20)$. Il massimo comun divisore è $2$ e la prima voce non nulla è negativa, quindi $g = -2$. Il risultato è $(0 : 3 : -10)$.
+1. $d = 5$ dà $z = (0, -6, 20)$. Il massimo comun divisore è $2$ e la prima componente non nulla è negativa, quindi $g = -2$. Il risultato è $(0 : 3 : -10)$.
 2. Poiché $x^2 \in I$, si ha $(I : x^\infty) = k[x, y]$. Poiché $yx \in I$ e $I \subseteq (x)$, si ha $(I : y^\infty) = (x)$. L'intersezione è $(x)$.
-3. Dà la base $\{1\}$. Ogni primo omogeneo che contiene $x^3$ e $y^5$ contiene $S_+$, quindi lo sottoschema è vuoto.
+3. Dà la base $\{1\}$. Ogni primo omogeneo che contiene $x^3$ e $y^5$ contiene $S_+$, quindi il sottoschema è vuoto.
 4. Per nessuno. Gli ideali $I$ e $S_+I$ hanno la stessa saturazione per ogni $I$, perché $S_+^Na \subseteq I$ implica $S_+^{N + 1}a \subseteq S_+I$.
 :::
 
 ## Esercizi
 
 ::: solution exr:prj-clear
-Moltiplica per $12$ e otteniamo $(9 : 10 : 12)$, con massimo comun divisore $1$. Una coordinata diventa $0$ modulo $2$, $3$ e $5$. Le riduzioni sono $(1 : 0 : 0)$ modulo $2$, $(0 : 1 : 0)$ modulo $3$ e $(4 : 0 : 2) = (2 : 0 : 1)$ modulo $5$.
+Moltiplica per $12$ e ottieni $(9 : 10 : 12)$, con massimo comun divisore $1$. Una coordinata diventa $0$ modulo $2$, $3$ e $5$. Le riduzioni sono $(1 : 0 : 0)$ modulo $2$, $(0 : 1 : 0)$ modulo $3$ e $(4 : 0 : 2) = (2 : 0 : 1)$ modulo $5$.
 :::
 
 ::: solution exr:prj-point
@@ -105,33 +105,33 @@ Come esempio prendi $S_\bullet = k[x_1, x_2, \dots]/(x_1^2, x_2^2, \dots)$ con t
 :::
 
 ::: solution exr:prj-p112
-Siano $u, v, w$ di grado $1, 1, 2$. I pezzi $D_+(u) = \operatorname{Spec} k[v/u, w/u^2]$ e $D_+(v)$ sono piani. In ogni punto chiuso di un piano $\mathfrak{m}/\mathfrak{m}^2$ ha dimensione $2$. L'unico punto esterno a questi pezzi è $q = (0 : 0 : 1)$.
+Siano $u, v, w$ di grado $1, 1, 2$. I pezzi $D_+(u) = \operatorname{Spec} k[v/u, w/u^2]$ e $D_+(v)$ sono piani. In ogni punto chiuso di un piano $\mathfrak{m}/\mathfrak{m}^2$ ha dimensione $2$. L'unico punto fuori da questi pezzi è $q = (0 : 0 : 1)$.
 
-appartiene a $D_+(w)$, il cui anello è $B = k[a, b, c]/(ac - b^2)$ con $a = u^2/w$, $b = uv/w$ e $c = v^2/w$ (la dimostrazione della @prop:prj-weighted). In $q$ si ha $a = b = c = 0$, quindi $\mathfrak{m}_q = (a, b, c)$. La relazione $ac - b^2$ non ha termini di grado $0$ e $1$, quindi $\mathfrak{m}_q/\mathfrak{m}_q^2$ ha base $a, b, c$ e dimensione $3$. La caratteristica non è stata usata.
+Questo punto appartiene a $D_+(w)$, il cui anello è $B = k[a, b, c]/(ac - b^2)$ con $a = u^2/w$, $b = uv/w$ e $c = v^2/w$ (la dimostrazione della @prop:prj-weighted). In $q$ si ha $a = b = c = 0$, quindi $\mathfrak{m}_q = (a, b, c)$. La relazione $ac - b^2$ non ha termini di grado $0$ e $1$, quindi $\mathfrak{m}_q/\mathfrak{m}_q^2$ ha base $a, b, c$ e dimensione $3$. La caratteristica non è stata usata.
 :::
 
 ::: solution exr:prj-saturate
-Abbiamo $I = xy \cdot (x, y) = S_+ \cdot (xy)$. Quindi $(xy) \subseteq I^{\mathrm{sat}}$. Se $x^Na$ e $y^Na$ stanno in $I \subseteq (xy)$, allora $y$ divide $x^Na$ e $x$ divide $y^Na$. Perciò $x$ e $y$ dividono $a$, e $a \in (xy)$. Così $I^{\mathrm{sat}} = (xy)$. L'unica forma che manca in $I$ a meno di un fattore è $xy$, di grado $2$, e gli ideali coincidono in tutti i gradi $m \ge 3$. Lo sottospazio è formato dai due punti ridotti $(0 : 1)$ e $(1 : 0)$.
+Abbiamo $I = xy \cdot (x, y) = S_+ \cdot (xy)$. Quindi $(xy) \subseteq I^{\mathrm{sat}}$. Se $x^Na$ e $y^Na$ stanno in $I \subseteq (xy)$, allora $y$ divide $x^Na$ e $x$ divide $y^Na$. Perciò $x$ e $y$ dividono $a$, e $a \in (xy)$. Quindi $I^{\mathrm{sat}} = (xy)$. L'unica forma che manca in $I$ a meno di un fattore è $xy$, di grado $2$, e gli ideali coincidono in tutti i gradi $m \ge 3$. Il sottoschema è formato dai due punti ridotti $(0 : 1)$ e $(1 : 0)$.
 :::
 
 ::: solution exr:prj-product
 Siano $X \to \mathbb{P}^m_S$ e $Y \to \mathbb{P}^n_S$ immersioni chiuse. La composizione
 $$ X \times_S Y \to \mathbb{P}^m_S \times_S Y \to \mathbb{P}^m_S \times_S \mathbb{P}^n_S \xrightarrow{\ \sigma\ } \mathbb{P}^N_S $$
-è costituita da due cambi di base di immersioni chiuse e dall'embedding di Segre della @prop:prj-segre. Quindi è un'immersione chiusa.
+è formata da due cambi di base di immersioni chiuse e dall'embedding di Segre della @prop:prj-segre. Quindi è un'immersione chiusa.
 
-Nel precedente esempio l'equazione è $x_0x_1 = 0$. Sul prodotto la moltiplichiamo per $y_0^2$, $y_0y_1$ e $y_1^2$. Si ottengono $z_{00}z_{10} = 0$, $z_{00}z_{11} = 0$ e $z_{01}z_{11} = 0$, insieme a $z_{00}z_{11} = z_{01}z_{10}$. Queste sono le equazioni giuste: sul pezzo dove $x_i \ne 0$, $y_j \ne 0$ una delle tre è $x_0x_1y_j^2$, e dà $x_0x_1/x_i^2 = 0$. L'immagine è l'unione delle due rette disgiunte $z_{00} = z_{01} = 0$ e $z_{10} = z_{11} = 0$.
+Nell'esempio l'equazione è $x_0x_1 = 0$. Sul prodotto la moltiplichiamo per $y_0^2$, $y_0y_1$ e $y_1^2$. Si ottengono $z_{00}z_{10} = 0$, $z_{00}z_{11} = 0$ e $z_{01}z_{11} = 0$, insieme a $z_{00}z_{11} = z_{01}z_{10}$. Queste sono le equazioni giuste: sul pezzo dove $x_i \ne 0$, $y_j \ne 0$ una delle tre è $x_0x_1y_j^2$, e dà $x_0x_1/x_i^2 = 0$. L'immagine è l'unione delle due rette disgiunte $z_{00} = z_{01} = 0$ e $z_{10} = z_{11} = 0$.
 :::
 
 ::: solution exr:prj-segre-product
-Sia $f \in S_1$ e $g \in T_1$. Ogni elemento di $S_{(f)}$ è della forma $a/f^n$ con $a \in S_n$. Quindi $S_{(f)}$ è il limite diretto di $S_0 \to S_1 \to S_2 \to \cdots$, dove ogni applicazione è la moltiplicazione per $f$. Allo stesso modo $T_{(g)}$ è il limite diretto delle $T_n$ con moltiplicazione per $g$, e $R_{(f \otimes g)}$ è il limite diretto delle $S_n \otimes_A T_n$ con moltiplicazione per $f \otimes g$. Il prodotto tensoriale commuta con i limiti diretti, e le coppie $(n, n)$ sono sufficienti per un limite su coppie $(m, n)$. Quindi
+Sia $f \in S_1$ e $g \in T_1$. Ogni elemento di $S_{(f)}$ è della forma $a/f^n$ con $a \in S_n$. Quindi $S_{(f)}$ è il limite diretto di $S_0 \to S_1 \to S_2 \to \cdots$, dove ogni applicazione è la moltiplicazione per $f$. Allo stesso modo $T_{(g)}$ è il limite diretto dei $T_n$ con moltiplicazione per $g$, e $R_{(f \otimes g)}$ è il limite diretto degli $S_n \otimes_A T_n$ con moltiplicazione per $f \otimes g$. Il prodotto tensoriale commuta con i limiti diretti, e le coppie $(n, n)$ sono sufficienti per un limite su coppie $(m, n)$. Quindi
 $$ S_{(f)} \otimes_A T_{(g)} \cong R_{(f \otimes g)} , \qquad \frac{a}{f^n} \otimes \frac{b}{g^n} \mapsto \frac{a \otimes b}{(f \otimes g)^n} . $$
-Questo è un isomorfismo di anelli, e rispetta le applicazioni di frazioni.
+Questo è un isomorfismo di anelli, e rispetta le applicazioni di localizzazione.
 
 L'anello $R_\bullet$ è generato su $A$ dai prodotti $f \otimes g$ con $f \in S_1$ e $g \in T_1$, perché $S_n$ e $T_n$ sono generati da prodotti di $n$ elementi di grado $1$. Quindi gli insiemi $D_+(f \otimes g)$ ricoprono $\operatorname{Proj} R_\bullet$. I prodotti $D_+(f) \times D_+(g)$ ricoprono il prodotto fibrato. Gli isomorfismi si incollano: su una seconda coppia $f', g'$ le intersezioni sono date dall'invertire $f'/f \otimes 1$ e $1 \otimes g'/g$ da una parte e il loro prodotto $(f' \otimes g')/(f \otimes g)$ dall'altra. Il prodotto di due elementi è invertibile esattamente quando entrambi lo sono.
 :::
 
 ::: solution exr:prj-graph
-Sia $X \to \mathbb{P}^n_k$ un'immersione chiusa. Lo schema $Y$ è separato su $k$, quindi il grafo $\Gamma_u : X \to X \times_k Y$ è un'immersione chiusa (@prop:vlc-graph). Il cambio di base $X \times_k Y \to \mathbb{P}^n_k \times_k Y = \mathbb{P}^n_Y$ è pure un'immersione chiusa. Quindi la composizione $X \to \mathbb{P}^n_Y$ è un'immersione chiusa, e con la proiezione su $Y$ essa dà $u$. Abbiamo usato solo che $Y$ è separato su $k$. La stessa dimostrazione funziona su ogni schema di base $S$ al posto di $k$.
+Sia $X \to \mathbb{P}^n_k$ un'immersione chiusa. Lo schema $Y$ è separato su $k$, quindi il grafico $\Gamma_u : X \to X \times_k Y$ è un'immersione chiusa (@prop:vlc-graph). Il cambio di base $X \times_k Y \to \mathbb{P}^n_k \times_k Y = \mathbb{P}^n_Y$ è anch'esso un'immersione chiusa. Quindi la composizione $X \to \mathbb{P}^n_Y$ è un'immersione chiusa, e con la proiezione su $Y$ essa dà $u$. Abbiamo usato solo che $Y$ è separato su $k$. La stessa dimostrazione funziona su ogni schema di base $S$ al posto di $k$.
 :::
 
 ::: solution exr:prj-p23
@@ -141,44 +141,44 @@ Sia $S_\bullet = A[x, y]$ con i gradi $2$ e $3$, e prendi $d = 6$. Un monomio $x
 ::: solution exr:prj-finite
 Siano $b_1, \dots, b_r$ generatori di $B$ come $A$-algebra. L'omomorfismo suriettivo $A[t_1, \dots, t_r] \to B$ induce un'immersione chiusa $\operatorname{Spec} B \to \mathbb{A}^r_A = D_+(x_0) \subset \mathbb{P}^r_A$. Quindi $\operatorname{Spec} B$ è quasi-proiettivo su $A$. È proprio, perché $B$ è finito (@prop:vlc-finite-proper). Per la @prop:prj-quasi-proper è proiettivo.
 
-*Con equazioni.* Sia $I$ l'ideale di $A[x_0, \dots, x_r]$ generato dalle forme $F$ con $F(1, b_1, \dots, b_r) = 0$. Allora $I_{(0)}$ è il nucleo di $A[t_1, \dots, t_r] \to B$, poiché ogni polinomio nelle $t_j = x_j/x_0$ è $F/x_0^m$ con una forma $F$. Quindi la parte $D_+(x_0)$ di $Z = \operatorname{Proj} A[x_0, \dots, x_r]/I$ è $\operatorname{Spec} B$. Ciascun $b_j$ è intero su $A$, con un'equazione $b_j^m + c_1b_j^{m - 1} + \dots + c_m = 0$. Perciò
+*Con equazioni.* Sia $I$ l'ideale di $A[x_0, \dots, x_r]$ generato dalle forme $F$ con $F(1, b_1, \dots, b_r) = 0$. Allora $I_{(0)}$ è il nucleo di $A[t_1, \dots, t_r] \to B$, poiché ogni polinomio nei $t_j = x_j/x_0$ è $F/x_0^m$ con una forma $F$. Quindi la parte $D_+(x_0)$ di $Z = \operatorname{Proj} A[x_0, \dots, x_r]/I$ è $\operatorname{Spec} B$. Ciascun $b_j$ è intero su $A$, con un'equazione $b_j^m + c_1b_j^{m - 1} + \dots + c_m = 0$. Perciò
 $$ x_j^m + c_1x_0x_j^{m - 1} + \dots + c_mx_0^m \in I . $$
-Un primo omogeneo che contiene $I$ e $x_0$ contiene $x_j^m$ per ogni $j$, quindi contiene $S_+$. Così $Z$ non ha punti con $x_0 = 0$, e $Z = \operatorname{Spec} B$.
+Un primo omogeneo che contiene $I$ e $x_0$ contiene $x_j^m$ per ogni $j$, quindi contiene $S_+$. Quindi $Z$ non ha punti con $x_0 = 0$, e $Z = \operatorname{Spec} B$.
 :::
 
 ::: solution exr:prj-principal
-L'ideale è generato da un elemento, quindi $\operatorname{Bl} = D_+(ft)$ è lo spettro di $A[I/f]$ (@prop:prj-blow-up-pieces). Le frazioni $a/f$ con $a \in (f)$ sono le immagini di elementi di $A$. Quindi $A[I/f]$ è l'immagine di $A \to A_f$. Se $f$ non è un divisore di zero, questa coincide con $A$.
+L'ideale è generato da un elemento, quindi $\operatorname{Bl} = D_+(ft)$ è lo spettro di $A[I/f]$ (@prop:prj-blow-up-pieces). Le frazioni $a/f$ con $a \in (f)$ sono le immagini di elementi di $A$. Quindi $A[I/f]$ è l'immagine di $A \to A_f$. Se $f$ non è un divisore dello zero, questa coincide con $A$.
 
 In $A = k[x, y]/(xy)$ il nucleo di $A \to A_x$ è formato dagli elementi annullati da una potenza di $x$. Questo è l'ideale $(y)$. Quindi lo scoppiamento è $\operatorname{Spec} k[x]$, una delle due rette. L'altra retta, su cui $x = 0$, scompare.
 :::
 
 ::: solution exr:prj-hilbert
-1. Due ideali di $Z$ coincidono in tutti i gradi sufficientemente grandi, per la parte 3 del @thm:prj-saturation, poiché $S_0 = k$ è noetheriano. Quindi le dimensioni dei quozienti coincidono lì, e queste determinano il polinomio.
+1. Due ideali che definiscono $Z$ coincidono in tutti i gradi sufficientemente grandi, per la parte 3 del @thm:prj-saturation, poiché $S_0 = k$ è noetheriano. Quindi le dimensioni dei quozienti coincidono lì, e queste determinano il polinomio.
 2. *Il polinomio di una forma.* Per una forma $F \ne 0$ di grado $d$, la moltiplicazione per $F$ è iniettiva. Quindi $\dim (S_\bullet/(F))_n = (n + 1) - (n - d + 1) = d$ per $n \ge d$.
 
-*Iniettiva.* L'ideale $(F)$ è saturo: se $F$ divide $x^Na$ e $y^Na$, allora $F$ divide $a$, perché $x^N$ e $y^N$ non hanno fattore comune. Quindi il sottoschema determina $(F)$, e $(F)$ determina $F$ a meno di un fattore in $k^\times$.
+*Iniettiva.* L'ideale $(F)$ è saturato: se $F$ divide $x^Na$ e $y^Na$, allora $F$ divide $a$, perché $x^N$ e $y^N$ non hanno fattore comune. Quindi il sottoschema determina $(F)$, e $(F)$ determina $F$ a meno di un fattore in $k^\times$.
 
-*Suriettiva.* Sia $P_Z = d$ e sia $I$ l'ideale saturo di $Z$. Per $I = 0$ il polinomio è $n + 1$, quindi $I \ne 0$. Sia $F$ il massimo comun divisore delle forme in $I$. È una forma, perché i fattori di forme sono forme. Allora $I = F \cdot I'$ con un ideale omogeneo $I'$ le cui forme non hanno un fattore comune. Mostriamo che $V_+(I')$ è vuoto. Su $D_+(y)$ l'anello è $k[u]$ con $u = x/y$, e $I'_{(y)}$ è generato dai polinomi $G(u, 1)$ per le forme $G \in I'$. Un fattore comune di grado positivo darebbe un fattore comune delle forme $G$. Quindi non ce n'è e l'ideale è $k[u]$. Su $D_+(x)$ il ragionamento è lo stesso.
+*Suriettiva.* Sia $P_Z = d$ e sia $I$ l'ideale saturato di $Z$. Per $I = 0$ il polinomio è $n + 1$, quindi $I \ne 0$. Sia $F$ il massimo comun divisore delle forme in $I$. È una forma, perché i fattori di forme sono forme. Allora $I = F \cdot I'$ con un ideale omogeneo $I'$ le cui forme non hanno un fattore comune. Mostriamo che $V_+(I')$ è vuoto. Su $D_+(y)$ l'anello è $k[u]$ con $u = x/y$, e $I'_{(y)}$ è generato dai polinomi $G(u, 1)$ per le forme $G \in I'$. Un fattore comune di grado positivo darebbe un fattore comune delle forme $G$. Quindi non ce n'è e l'ideale è $k[u]$. Su $D_+(x)$ il ragionamento è lo stesso.
 
-Per il @lem:prj-radical una qualche potenza di $x$ e una qualche potenza di $y$ stanno in $I'$. Quindi $x^NF$ e $y^NF$ stanno in $I$ per un $N$ sufficientemente grande, e $F \in I^{\mathrm{sat}} = I$. Quindi $I = (F)$. Per il primo passo $\deg F = d$.
+Per il @lem:prj-radical una potenza di $x$ e una potenza di $y$ stanno in $I'$. Quindi $x^NF$ e $y^NF$ stanno in $I$ per un $N$ sufficientemente grande, e $F \in I^{\mathrm{sat}} = I$. Quindi $I = (F)$. Per il primo passo $\deg F = d$.
 :::
 
 ::: solution exr:prj-chow
-*Piano.* Copriamo $X$ con un numero finito di aperti affini $U_i$ e chiudiamo ciascuno di essi in uno spazio proiettivo. Sull'intersezione $U$ tutte queste immersioni sono definite contemporaneamente. Lo schema $X'$ è la chiusura del grafo di $U \to P$, dove $P$ è il prodotto delle chiusure. Il punto principale è che $X' \to P$ è un'immersione.
+*Piano.* Ricopri $X$ con un numero finito di aperti affini $U_i$ e prendi la chiusura di ciascuno in uno spazio proiettivo. Sull'intersezione $U$ tutte queste immersioni sono definite insieme. Lo schema $X'$ è la chiusura del grafico di $U \to P$, dove $P$ è il prodotto delle chiusure. Il punto principale è che $X' \to P$ è un'immersione.
 
-*I pezzi.* Tutti gli schemi qui sono di tipo finito su $S$. Quindi sono noetheriani, e i morfismi tra loro sono quasicompatti, come richiede la @prop:fpr-image. Lo schema $X$ ha un rivestimento finito da aperti affini non vuoti $U_1, \dots, U_r$ tali che $U_i$ si manda in un aperto affine $V_i \subseteq S$. Per il tipo finito $U_i$ è un sottoschema chiuso di un qualche $\mathbb{A}^{n_i}_{V_i}$, che è aperto in $\mathbb{P}^{n_i}_S$. Quindi $U_i \to \mathbb{P}^{n_i}_S$ è un'immersione. Sia $P_i$ la sua immagine schematica (@prop:fpr-image). Sopra l'aperto $\mathbb{A}^{n_i}_{V_i}$ l'immagine è $U_i$ stesso, quindi $U_i$ è un sottoschema aperto di $P_i$. Lo schema $P_i$ è ridotto ed è proiettivo su $S$.
+*I pezzi.* Tutti gli schemi qui sono di tipo finito su $S$. Quindi sono noetheriani, e i morfismi tra loro sono quasicompatti, come richiede la @prop:fpr-image. Lo schema $X$ ha un ricoprimento finito con aperti affini non vuoti $U_1, \dots, U_r$ tali che $U_i$ vada in un aperto affine $V_i \subseteq S$. Per il tipo finito $U_i$ è un sottoschema chiuso di qualche $\mathbb{A}^{n_i}_{V_i}$, che è aperto in $\mathbb{P}^{n_i}_S$. Quindi $U_i \to \mathbb{P}^{n_i}_S$ è un'immersione. Sia $P_i$ la sua immagine schematica (@prop:fpr-image). Sopra l'aperto $\mathbb{A}^{n_i}_{V_i}$ l'immagine è $U_i$ stesso, quindi $U_i$ è un sottoschema aperto di $P_i$. Lo schema $P_i$ è ridotto ed è proiettivo su $S$.
 
-Sia $U = U_1 \cap \dots \cap U_r$. È aperto e non vuoto, poiché $X$ è irriducibile. Sia $P = P_1 \times_S \dots \times_S P_r$. Per l'@exr:prj-product è proiettiva su $S$. L'inclusione $U \to X$ e le inclusioni $U \to U_i \to P_i$ definiscono un morfismo $h : U \to X \times_S P$. Sia $X'$ la sua immagine schematica, con le proiezioni $\pi : X' \to X$ e $q : X' \to P$. Poiché $U$ è integra, $X'$ è ridotta, ed è irriducibile in quanto chiusura dell'immagine di $U$. Quindi $X'$ è integra.
+Sia $U = U_1 \cap \dots \cap U_r$. È aperto e non vuoto, poiché $X$ è irriducibile. Sia $P = P_1 \times_S \dots \times_S P_r$. Per l'@exr:prj-product è proiettivo su $S$. L'inclusione $U \to X$ e le inclusioni $U \to U_i \to P_i$ definiscono un morfismo $h : U \to X \times_S P$. Sia $X'$ la sua immagine schematica, con le proiezioni $\pi : X' \to X$ e $q : X' \to P$. Poiché $U$ è integro, $X'$ è ridotto, ed è irriducibile in quanto chiusura dell'immagine di $U$. Quindi $X'$ è integro.
 
-*Il morfismo $\pi$.* La proiezione $X \times_S P \to X$ è proiettiva come cambio di base di $P \to S$, e $X'$ è chiuso in $X \times_S P$. Quindi $\pi$ è proiettivo. Su $U$ lo schema $X'$ è l'immagine schematica di $U \to U \times_S P$. Questa è il grafico del morfismo $U \to P$, un'immersione chiusa, perché $P$ è separato su $S$ (@prop:vlc-graph). Quindi $\pi^{-1}(U) \cong U$. L'immagine di $\pi$ è chiusa, poiché $\pi$ è propria, e contiene l'insieme denso $U$. Quindi $\pi$ è suriettiva.
+*Il morfismo $\pi$.* La proiezione $X \times_S P \to X$ è proiettiva come cambio di base di $P \to S$, e $X'$ è chiuso in $X \times_S P$. Quindi $\pi$ è proiettivo. Su $U$ lo schema $X'$ è l'immagine schematica di $U \to U \times_S P$. Questo è il grafico del morfismo $U \to P$, un'immersione chiusa, perché $P$ è separato su $S$ (@prop:vlc-graph). Quindi $\pi^{-1}(U) \cong U$. L'immagine di $\pi$ è chiusa, poiché $\pi$ è proprio, e contiene l'insieme denso $U$. Quindi $\pi$ è suriettivo.
 
-*Il morfismo $q$.* Sia $P_i^\circ \subseteq P$ la controimmagine di $U_i$ con la proiezione $\mathrm{pr}_i : P \to P_i$. È aperto. Sia $X'_i = \pi^{-1}(U_i)$. Su $X'_i$ ci sono due morfismi verso $P_i$, cioè $\mathrm{pr}_i \circ q$ e $\pi$ composto con l'inclusione $U_i \subseteq P_i$. Coincidono sull'aperto denso $U$, poiché lo schema $X'_i$ è ridotto e $P_i$ è separato su $S$. Quindi sono uguali (@prop:vlc-agree), e $q(X'_i) \subseteq P_i^\circ$. Gli $X'_i$ ricoprono $X'$, così gli insiemi $W_i = q^{-1}(P_i^\circ) \supseteq X'_i$ ricoprono anch'essi $X'$.
+*Il morfismo $q$.* Sia $P_i^\circ \subseteq P$ la controimmagine di $U_i$ con la proiezione $\mathrm{pr}_i : P \to P_i$. È aperto. Sia $X'_i = \pi^{-1}(U_i)$. Su $X'_i$ ci sono due morfismi verso $P_i$, cioè $\mathrm{pr}_i \circ q$ e $\pi$ composto con l'inclusione $U_i \subseteq P_i$. Coincidono sull'aperto denso $U$, poiché lo schema $X'_i$ è ridotto e $P_i$ è separato su $S$. Quindi sono uguali (@prop:vlc-agree), e $q(X'_i) \subseteq P_i^\circ$. Gli $X'_i$ ricoprono $X'$, quindi gli insiemi $W_i = q^{-1}(P_i^\circ) \supseteq X'_i$ ricoprono anch'essi $X'$.
 
-Sia $g_i : P_i^\circ \to U_i \to X$ la proiezione seguita dall'inclusione. Su $W_i$ i morfismi $g_i \circ q$ e $\pi$ verso $X$ coincidono su $U$. Poiché $X$ è separato su $S$, sono uguali. Quindi il sottoschema chiuso $W_i$ di $X \times_S P_i^\circ$ è contenuto nel sottoschema su cui la proiezione verso $X$ coincide con $g_i$. Questo è il grafico di $g_i$ con i fattori scambiati. È chiuso in $X \times_S P_i^\circ$ e la proiezione verso $P_i^\circ$ lo manda isomorficamente. Perciò $W_i \to P_i^\circ$ è un'immersione chiusa.
+Sia $g_i : P_i^\circ \to U_i \to X$ la proiezione seguita dall'inclusione. Su $W_i$ i morfismi $g_i \circ q$ e $\pi$ verso $X$ coincidono su $U$. Poiché $X$ è separato su $S$, sono uguali. Quindi il sottoschema chiuso $W_i$ di $X \times_S P_i^\circ$ è contenuto nel sottoschema su cui la proiezione verso $X$ coincide con $g_i$. Questo è il grafico di $g_i$ con i fattori scambiati. È chiuso in $X \times_S P_i^\circ$ e la proiezione verso $P_i^\circ$ lo manda isomorficamente su $P_i^\circ$. Perciò $W_i \to P_i^\circ$ è un'immersione chiusa.
 
-Quindi $q$ è un'immersione chiusa nell'aperto $P_1^\circ \cup \dots \cup P_r^\circ$ di $P$, ed è un'immersione. Con un'immersione chiusa $P \to \mathbb{P}^N_S$ si ottiene un'immersione $X' \to \mathbb{P}^N_S$ su $S$ (@prop:fpr-immersions, parte 3, per l'immersione aperta e l'immersione chiusa $P \to \mathbb{P}^N_S$). È quasicompatta, poiché $X'$ è noetheriana. Quindi $X'$ è quasi-proiettiva su $S$.
+Quindi $q$ è un'immersione chiusa nell'aperto $P_1^\circ \cup \dots \cup P_r^\circ$ di $P$, ed è un'immersione. Con un'immersione chiusa $P \to \mathbb{P}^N_S$ si ottiene un'immersione $X' \to \mathbb{P}^N_S$ su $S$ (@prop:fpr-immersions, parte 3, per l'immersione aperta e l'immersione chiusa $P \to \mathbb{P}^N_S$). È quasicompatta, poiché $X'$ è noetheriano. Quindi $X'$ è quasi-proiettivo su $S$.
 
-*Il caso proprio.* Se $X$ è proprio su $S$, allora anche $X'$ lo è, perché $\pi$ è proprio. Per la @prop:prj-quasi-proper è proiettiva su $S$.
+*Il caso proprio.* Se $X$ è proprio su $S$, allora anche $X'$ lo è, perché $\pi$ è proprio. Per la @prop:prj-quasi-proper è proiettivo su $S$.
 :::
 
 ::: solution exr:prj-compute
@@ -242,7 +242,7 @@ Il risultato è lo stesso per $p = 7$, $p = 11$ e $p = 101$:
 | $(0 : 1 : 0 : 0)$ | $0$, $0$, $1$ | $y_0y_2^2 = y_1^3$ | $p + 1$ | $p + 1$ |
 | $(1 : 0 : 0 : 1)$ | $0$, $0$, $1$ | $y_0y_1y_2 = y_0^3 - y_1^3$ | $p$ | $p$ |
 
-A mano: i punti di $C$ sono $(s^3 : s^2t : st^2 : t^3)$. Il primo centro sta su $C$, e l'immagine degli altri è $(s^2 : st : t^2)$ con $t \ne 0$. La chiusura è una conica, e ha l'ulteriore punto $(1 : 0 : 0)$. Il secondo centro sta sulla retta tangente in $(1 : 0 : 0 : 0)$. L'immagine $(s^3 : st^2 : t^3)$ ha una cuspide in $(1 : 0 : 0)$, e l'applicazione è iniettiva. Il terzo centro sta sulla retta per $(1 : 0 : 0 : 0)$ e $(0 : 0 : 0 : 1)$. Questi due punti hanno la stessa immagine $(0 : 0 : 1)$, un nodo, quindi ci sono $p$ punti e non $p + 1$.
+A mano: i punti di $C$ sono $(s^3 : s^2t : st^2 : t^3)$. Il primo centro sta su $C$, e l'immagine degli altri è $(s^2 : st : t^2)$ con $t \ne 0$. La chiusura è una conica, e ha in più il punto $(1 : 0 : 0)$. Il secondo centro sta sulla retta tangente in $(1 : 0 : 0 : 0)$. L'immagine $(s^3 : st^2 : t^3)$ ha una cuspide in $(1 : 0 : 0)$, e l'applicazione è iniettiva. Il terzo centro sta sulla retta per $(1 : 0 : 0 : 0)$ e $(0 : 0 : 0 : 1)$. Questi due punti hanno la stessa immagine $(0 : 0 : 1)$, un nodo, quindi ci sono $p$ punti e non $p + 1$.
 :::
 
 ::: solution exr:prj-lean

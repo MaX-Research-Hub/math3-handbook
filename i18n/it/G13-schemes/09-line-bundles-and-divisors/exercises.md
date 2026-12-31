@@ -38,7 +38,7 @@ Sia $U$ un sottoinsieme aperto non vuoto di $\mathbb{A}^n_k$. Dimostra che $\ope
 :::
 
 ::: exercise exr:lbd-two-sections {level=2}
-Prendi due tra le sezioni $x_0^2, x_0x_1, x_1^2$ di $\mathcal{O}(2)$ su $\mathbb{P}^1_k$. Per ogni scelta stabilisci se generano $\mathcal{O}(2)$. Descrivi il morfismo verso $\mathbb{P}^1_k$ che esse definiscono, su $\mathbb{P}^1_k$ o all'esterno dei punti base, e la sua immagine.
+Prendi due tra le sezioni $x_0^2, x_0x_1, x_1^2$ di $\mathcal{O}(2)$ su $\mathbb{P}^1_k$. Per ogni scelta stabilisci se generano $\mathcal{O}(2)$. Descrivi il morfismo verso $\mathbb{P}^1_k$ che esse definiscono, su $\mathbb{P}^1_k$ o fuori dai punti base, e la sua immagine.
 :::
 
 ::: exercise exr:lbd-segre {level=2}
@@ -48,7 +48,7 @@ Trova il pullback di $\mathcal{O}(1)$ con l'embedding di Segre $\mathbb{P}^m_k \
 ::: exercise exr:lbd-random-functions {level=2 compute=true}
 Sia $k = \mathbb{F}_p$ e siano $f, g \in k[t]$ polinomi non nulli di grado al più $8$.
 
-1. Scrivi un programma che calcoli il divisore di $f/g$ su $\mathbb{P}^1_k$, con un elemento per ogni polinomio irriducibile monico e una per il punto $\infty$. Verifica per $1000$ coppie casuali e per $p = 2, 3, 5$ che il grado sia $0$.
+1. Scrivi un programma che calcoli il divisore di $f/g$ su $\mathbb{P}^1_k$, con un elemento per ogni polinomio monico irriducibile e uno per il punto $\infty$. Verifica per $1000$ coppie casuali e per $p = 2, 3, 5$ che il grado sia $0$.
 2. Trova una funzione per cui la somma degli ordini senza i fattori $[\kappa(x) : k]$ non sia $0$.
 3. Dimostra che un polinomio casuale di grado al più $8$, con $0$ compreso, ha in media uno zero in $\mathbb{F}_p$, dove gli zeri multipli contano una volta sola. Confronta con il programma.
 :::
@@ -69,7 +69,7 @@ Sia $k$ un campo, $n \geq 1$ e $A = k[u, v, w]/(uv - w^n)$.
 :::
 
 ::: exercise exr:lbd-ample-quadric {level=3}
-Sia $k$ un campo e $X = \mathbb{P}^1_k \times_k \mathbb{P}^1_k$. Dimostra che $\mathcal{O}(a, b)$ è globalmente generato se e solo se $a, b \geq 0$, e che è ampio se e solo se $a, b > 0$. Dimostra che ogni $\mathcal{O}(a, b)$ ampio è molto ampio rispetto a $k$.
+Sia $k$ un campo e $X = \mathbb{P}^1_k \times_k \mathbb{P}^1_k$. Dimostra che $\mathcal{O}(a, b)$ è globalmente generato esattamente quando $a, b \geq 0$, e che è ampio esattamente quando $a, b > 0$. Dimostra che ogni $\mathcal{O}(a, b)$ ampio è molto ampio rispetto a $k$.
 :::
 
 ::: exercise exr:lbd-cusp {level=3}
@@ -101,15 +101,15 @@ Sia $X$ la retta su $k$ con due origini $o_1$ e $o_2$ (@ex:schm-two-origins).
 :::
 
 ::: exercise exr:lbd-claborn {level=4 source=claborn1966}
-Sia $A$ un anello di Dedekind con campo delle frazioni $K$, e sia $T$ un insieme di ideali massimali di $A$, non tutti. Sia $B$ l'insieme degli $x \in K$ con $v_{\mathfrak{p}}(x) \geq 0$ per tutti gli ideali massimali $\mathfrak{p} \notin T$.
+Sia $A$ un dominio di Dedekind con campo delle frazioni $K$, e sia $T$ un insieme di ideali massimali di $A$, non tutti. Sia $B$ l'insieme degli $x \in K$ con $v_{\mathfrak{p}}(x) \geq 0$ per tutti gli ideali massimali $\mathfrak{p} \notin T$.
 
 1. Dimostra che $\mathfrak{p}B = B$ per $\mathfrak{p} \in T$, e $\mathfrak{p}B \neq B$ per $\mathfrak{p} \notin T$.
-2. Dimostra che $J = (J \cap A)B$ per ogni ideale $J$ di $B$. Deduci che $B$ è un anello di Dedekind con ideali massimali $\mathfrak{p}B$, $\mathfrak{p} \notin T$.
+2. Dimostra che $J = (J \cap A)B$ per ogni ideale $J$ di $B$. Deduci che $B$ è un dominio di Dedekind con ideali massimali $\mathfrak{p}B$, $\mathfrak{p} \notin T$.
 3. Dimostra che $\operatorname{Cl}(B)$ è il quoziente di $\operatorname{Cl}(A)$ per il sottogruppo generato dalle classi dei $\mathfrak{p} \in T$.
-4. Prendi dalla fonte: per ogni gruppo abeliano libero $F$ esiste un anello di Dedekind $A$ con $\operatorname{Cl}(A) \cong F$ in cui ogni classe diversa da $0$ contiene un ideale massimale. Deduci che ogni gruppo abeliano è il gruppo delle classi di un anello di Dedekind.
+4. Prendi dalla fonte: per ogni gruppo abeliano libero $F$ esiste un dominio di Dedekind $A$ con $\operatorname{Cl}(A) \cong F$ in cui ogni classe diversa da $0$ contiene un ideale massimale. Deduci che ogni gruppo abeliano è il gruppo delle classi di un dominio di Dedekind.
 :::
 
-## Approfondimenti
+## Approfondimento
 
 1. «Un fibrato in rette non ha funzioni, ma ha quozienti.» Spiega questa frase con $\mathcal{O}(1)$ e con l'ideale $(2, 1 + \sqrt{-5})$.
 2. I divisori di Weil sono facili da disegnare, e i divisori di Cartier sono facili da tirare indietro. Trova un esempio in cui il pullback di un divisore di Weil crea problemi. Usa il cono.

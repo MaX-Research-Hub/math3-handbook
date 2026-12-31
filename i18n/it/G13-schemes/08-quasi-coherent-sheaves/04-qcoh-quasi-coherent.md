@@ -8,12 +8,12 @@ reviewed_by: ""
 
 ## Generatori e relazioni vicino a ogni punto
 
-Ogni $A$-modulo ha generatori e relazioni. In altri termini, è il conucleo di un'applicazione $A^{(J)} \to A^{(I)}$ di moduli liberi. Noi prendiamo questa come definizione di un buon fascio di moduli, vicino a ogni punto.
+Ogni $A$-modulo ha generatori e relazioni. In altre parole, è il conucleo di un'applicazione $A^{(J)} \to A^{(I)}$ di moduli liberi. Noi prendiamo questa come definizione di un buon fascio di moduli, vicino a ogni punto.
 
 ::: definition def:qcoh-quasi-coherent (Fascio quasicoerente)
 Sia $X$ uno schema. Un **fascio quasicoerente** su $X$ è un $\mathcal{O}_X$-modulo $\mathcal{F}$ con la seguente proprietà. Ogni punto ha un intorno aperto $U$ con una successione esatta
 $$ \mathcal{O}_U^{(J)} \longrightarrow \mathcal{O}_U^{(I)} \longrightarrow \mathcal{F}|_U \longrightarrow 0 $$ {#eq:qcoh-presentation}
-per opportuni insieme $I$ e $J$, finiti o infiniti.
+per opportuni insiemi $I$ e $J$, finiti o infiniti.
 :::
 
 ::: lean def:qcoh-quasi-coherent
@@ -21,17 +21,17 @@ per opportuni insieme $I$ e $J$, finiti o infiniti.
 
 Un fascio localmente libero è quasicoerente, con $J = \varnothing$. Su $\operatorname{Spec} A$ il fascio $\widetilde{M}$ è quasicoerente: applica la @prop:qcoh-tilde-rules ai generatori e alle relazioni di $M$.
 
-C'è qualcos'altro su uno schema affine? Prima un caso in cui la presentazione è data sull'intero spazio.
+Ce ne sono altri su uno schema affine? Prima un caso in cui la presentazione è data sull'intero spazio.
 
 ::: lemma lem:qcoh-presented (Una presentazione globale) {lean="none: the proof is long and is left to a later pass"}
 Sia $X = \operatorname{Spec} A$ e sia $\mathcal{O}_X^{(J)} \to \mathcal{O}_X^{(I)} \to \mathcal{F} \to 0$ esatta. Allora $\mathcal{F} \cong \widetilde{M}$ per un $A$-modulo $M$.
 :::
 
 ::: proof
-Il fascio $\mathcal{O}_X^{(I)}$ è associato al modulo $A^{(I)}$. Quindi per la @prop:qcoh-tilde-functor la prima applicazione deriva da un'applicazione lineare $u : A^{(J)} \to A^{(I)}$. Sia $M$ il conucleo di $u$. Per la parte 1 della @prop:qcoh-tilde-rules il fascio $\widetilde{M}$ è il conucleo della prima applicazione.
+Il fascio $\mathcal{O}_X^{(I)}$ è associato al modulo $A^{(I)}$. Quindi per la @prop:qcoh-tilde-functor la prima applicazione proviene da un'applicazione lineare $u : A^{(J)} \to A^{(I)}$. Sia $M$ il conucleo di $u$. Per la parte 1 della @prop:qcoh-tilde-rules il fascio $\widetilde{M}$ è il conucleo della prima applicazione.
 :::
 
-La definizione dà una presentazione del genere solo vicino a ogni punto. Il lemma successivo estende il risultato all'intero spazio.
+La definizione dà una presentazione di questo tipo solo vicino a ogni punto. Il lemma successivo estende il risultato all'intero spazio.
 
 ::: lemma lem:qcoh-affine-extension (Sezioni su un aperto principale) {lean="none: the proof is long and is left to a later pass"}
 Sia $X = \operatorname{Spec} A$, sia $\mathcal{F}$ un fascio quasicoerente su $X$ e sia $f \in A$.
@@ -43,7 +43,7 @@ Sia $X = \operatorname{Spec} A$, sia $\mathcal{F}$ un fascio quasicoerente su $X
 ::: proof
 Ogni punto ha un intorno $D(g)$ contenuto in un insieme $U$ come nell'@eq:qcoh-presentation. Poiché $X$ è quasicompatto, un numero finito di essi, $D(g_1), \dots, D(g_r)$, ricopre $X$. Per il @lem:qcoh-presented per l'anello $A_{g_i}$ esiste un $A_{g_i}$-modulo $M_i$ tale che $\mathcal{F}|_{D(g_i)}$ è il fascio di $M_i$. Quindi $\Gamma(D(g_i), \mathcal{F}) = M_i$ e $\Gamma(D(fg_i), \mathcal{F}) = (M_i)_f$.
 
-1. La restrizione $s_i \in M_i$ di $s$ diventa $0$ in $(M_i)_f$. Quindi $f^{n_i} s_i = 0$ per qualche $n_i$. Sia $n$ il massimo dei $r$ numeri $n_i$. Allora $f^n s$ è $0$ su tutti i $D(g_i)$, quindi è $0$.
+1. La restrizione $s_i \in M_i$ di $s$ diventa $0$ in $(M_i)_f$. Quindi $f^{n_i} s_i = 0$ per qualche $n_i$. Sia $n$ il massimo degli $r$ numeri $n_i$. Allora $f^n s$ è $0$ su tutti i $D(g_i)$, quindi è $0$.
 2. La restrizione di $t$ a $D(fg_i)$ è una frazione in $(M_i)_f$. Quindi per un $n$ comune esistono $m_i \in M_i$ con $m_i|_{D(fg_i)} = f^n t|_{D(fg_i)}$. Le sezioni $m_i$ e $m_j$ possono differire su $D(g_i g_j)$, ma la loro differenza è $0$ su $D(f g_i g_j)$. La parte 1 per lo schema affine $D(g_ig_j)$ dà un numero $r_{ij}$ con $f^{r_{ij}}(m_i - m_j) = 0$ su $D(g_ig_j)$. Sia $r$ il massimo degli $r_{ij}$. Allora le sezioni $f^r m_i$ si incollano in una sezione su $X$. La sua restrizione a $D(f)$ è $f^{n + r} t$.
 :::
 
@@ -62,7 +62,7 @@ Ogni punto ha un intorno $D(g)$ contenuto in un insieme $U$ come nell'@eq:qcoh-p
 ::: lean thm:qcoh-affine
 :::
 
-Quindi una proprietà che conosciamo per i moduli diventa una proprietà dei fasci quasicoerenti sugli schemi affini. Il primo utilizzo è che le sezioni globali sono esatte lì.
+Quindi una proprietà che conosciamo per i moduli diventa una proprietà dei fasci quasicoerenti sugli schemi affini. La prima conseguenza è che lì il passaggio alle sezioni globali è esatto.
 
 ::: corollary cor:qcoh-sections-exact (Sezioni su un aperto affine) {lean="none: the proof is long and is left to a later pass"}
 Sia $0 \to \mathcal{F}' \to \mathcal{F} \to \mathcal{F}'' \to 0$ una successione esatta di fasci quasicoerenti su uno schema $X$ e sia $U$ un aperto affine. Allora
@@ -71,7 +71,7 @@ $$ 0 \to \Gamma(U, \mathcal{F}') \to \Gamma(U, \mathcal{F}) \to \Gamma(U, \mathc
 :::
 
 ::: proof
-Su $U$ la successione è associata alla successione dei moduli di sezioni. Per la parte 1 della @prop:qcoh-tilde-rules entrambe sono esatte oppure nessuna delle due lo è.
+Su $U$ la successione è associata alla successione dei moduli di sezioni. Per la parte 1 della @prop:qcoh-tilde-rules o sono esatte tutte e due, o non lo è nessuna.
 :::
 
 Su un aperto che non è affine l'ultima applicazione può non essere suriettiva. Lo vediamo su $\mathbb{P}^1$ nelle domande della @sec:qcoh-proj.
@@ -79,7 +79,7 @@ Su un aperto che non è affine l'ultima applicazione può non essere suriettiva.
 ## Un fascio che non è quasicoerente
 
 ::: example ex:qcoh-dvr (Moduli su due punti)
-Sia $A$ un anello di valutazione discreta con campo delle frazioni $K$ e uniformante $\pi$. Allora $X = \operatorname{Spec} A$ ha gli aperti $\varnothing$, $\{\eta\} = D(\pi)$ e $X$. Quindi un $\mathcal{O}_X$-modulo è un $A$-modulo $M = \mathcal{F}(X)$, uno spazio vettoriale $V = \mathcal{F}(\{\eta\})$ su $K$, e un'applicazione $A$-lineare $\rho : M \to V$. Ogni terna di questo tipo è un fascio, poiché un ricoprimento di $X$ contiene $X$ stesso. Per la parte 3 del @thm:qcoh-affine è quasicoerente esattamente quando $\rho$ induce un isomorfismo $M_\pi = M \otimes_A K \to V$.
+Sia $A$ un anello di valutazione discreta con campo delle frazioni $K$ e uniformizzante $\pi$. Allora $X = \operatorname{Spec} A$ ha gli aperti $\varnothing$, $\{\eta\} = D(\pi)$ e $X$. Quindi un $\mathcal{O}_X$-modulo è un $A$-modulo $M = \mathcal{F}(X)$, uno spazio vettoriale $V = \mathcal{F}(\{\eta\})$ su $K$, e un'applicazione $A$-lineare $\rho : M \to V$. Ogni terna di questo tipo è un fascio, poiché un ricoprimento di $X$ contiene $X$ stesso. Per la parte 3 del @thm:qcoh-affine è quasicoerente esattamente quando $\rho$ induce un isomorfismo $M_\pi = M \otimes_A K \to V$.
 
 Quindi $(A, K)$ con l'inclusione è il fascio strutturale, e $(K, K)$ è $\widetilde{K}$. La terna $(A, 0)$ non è quasicoerente, e nemmeno $(0, K)$. Questi sono i due modi in cui può fallire il @lem:qcoh-affine-extension. In $(A, 0)$ la sezione $1$ si annulla su $D(\pi)$, ma nessun $\pi^n \cdot 1$ è $0$. In $(0, K)$ nessun $\pi^n \cdot 1$ si estende da $D(\pi)$ a $X$.
 :::
@@ -88,5 +88,5 @@ Quindi $(A, K)$ con l'inclusione è il fascio strutturale, e $(K, K)$ è $\widet
 1. Per un anello di valutazione discreta $A$ descrivi il nucleo e il conucleo del morfismo $(0, K) \to (A, K)$ dell'@ex:qcoh-dvr come terne. Quali dei fasci sono quasicoerenti?
 2. Sia $X$ l'unione disgiunta di $\operatorname{Spec} A$ e $\operatorname{Spec} B$. Che cos'è un fascio quasicoerente su $X$? Confronta con i moduli su $A \times B$.
 3. Il fascio costante $\underline{\mathbb{Z}}$ su $\operatorname{Spec}\mathbb{Z}$ è un $\mathcal{O}$-modulo? $\underline{\mathbb{Q}}$ è un fascio quasicoerente?
-4. Dove nella dimostrazione del @lem:qcoh-affine-extension si usa che un numero finito di insiemi $D(g_i)$ ricopre $X$?
+4. Dove si usa, nella dimostrazione del @lem:qcoh-affine-extension, che un numero finito di insiemi $D(g_i)$ ricopre $X$?
 :::

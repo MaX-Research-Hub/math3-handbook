@@ -31,7 +31,7 @@ Gli ideali primi di $\mathbb{Z}/12$ sono $(2)$ e $(3)$. Entrambi sono massimali,
 
 ## La retta affine su un campo
 
-Sia $k$ un campo. L'anello $k[x]$ è un dominio a ideali principali. Quindi i suoi ideali primi sono $(0)$ e gli ideali $(f)$ con $f$ polinomio irriducibile monico. Quelli di secondo tipo sono i punti chiusi, e il campo residuo è $k[x]/(f)$, un'estensione di $k$ di grado $\deg f$. Il punto $\eta$ con il primo $(0)$ è il [[generic-point|punto generico]]. La sua chiusura è tutta la retta, e il suo campo residuo è $k(x)$. Il valore di un polinomio in $\eta$ è il polinomio stesso, come elemento di $k(x)$.
+Sia $k$ un campo. L'anello $k[x]$ è un dominio a ideali principali. Quindi i suoi ideali primi sono $(0)$ e gli ideali $(f)$ con $f$ polinomio monico irriducibile. Quelli di secondo tipo sono i punti chiusi, e il campo residuo è $k[x]/(f)$, un'estensione di $k$ di grado $\deg f$. Il punto $\eta$ con il primo $(0)$ è il [[generic-point|punto generico]]. La sua chiusura è tutta la retta, e il suo campo residuo è $k(x)$. Il valore di un polinomio in $\eta$ è il polinomio stesso, come elemento di $k(x)$.
 
 Se $k$ è algebricamente chiuso, i polinomi monici irriducibili sono gli $x - a$ con $a \in k$. Quindi i punti chiusi sono gli elementi di $k$, tutti i campi residui dei punti chiusi sono $k$, e il valore di $f$ in $(x - a)$ è $f(a)$. A parte il punto $\eta$, questa è la retta affine di G7.
 

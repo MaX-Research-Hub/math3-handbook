@@ -73,7 +73,7 @@ reviewed_by: ""
 ::: solution exr:aff-real-points
 1. Su $\mathbb{R}$ si ha $f = (x - 1)(x + 1)(x^2 + 1)$. Gli zeri sono $(x - 1)$ e $(x + 1)$ con campo residuo $\mathbb{R}$, e $(x^2 + 1)$ con $\mathbb{R}[x]/(x^2 + 1) \cong \mathbb{C}$. Su $\mathbb{C}$ ci sono quattro zeri, i punti $(x - a)$ con $a = 1, -1, i, -i$, tutti con campo residuo $\mathbb{C}$.
 2. A questo punto $x^2 = -x - 1$, quindi $x^3 = -x^2 - x = 1$. Il valore è $1$, benché $x$ non abbia valore $1$. La classe di $x$ è una radice terza dell'unità in $\mathbb{C}$.
-3. Scrivi $f = c \prod_i g_i^{m_i}$ con i $g_i$ irriducibili monici distinti. I punti chiusi con $\operatorname{ord}_x(f) \ne 0$ sono gli $(g_i)$, con $\operatorname{ord} = m_i$ e $[\kappa : \mathbb{R}] = \deg g_i$. La somma è $\sum_i m_i\deg g_i = \deg f$.
+3. Scrivi $f = c \prod_i g_i^{m_i}$ con i $g_i$ monici irriducibili distinti. I punti chiusi con $\operatorname{ord}_x(f) \ne 0$ sono gli $(g_i)$, con $\operatorname{ord} = m_i$ e $[\kappa : \mathbb{R}] = \deg g_i$. La somma è $\sum_i m_i\deg g_i = \deg f$.
 :::
 
 ::: solution exr:aff-z12-open-sets

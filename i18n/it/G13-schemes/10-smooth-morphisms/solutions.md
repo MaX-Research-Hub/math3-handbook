@@ -16,27 +16,27 @@ reviewed_by: ""
 :::
 
 ::: answer chk:smo-kaehler
-1. Per $B = A/I$ tutti i $db$ sono $0$, perché ogni $b$ proviene da $A$. Per $B = A[x]/(x^2 - x)$ la relazione è $(2x - 1)\,dx = 0$. Poiché $(2x - 1)^2 = 4(x^2 - x) + 1 = 1$, il fattore è un'unità. Quindi $\Omega_{B/A} = 0$ in entrambi i casi.
-2. Prendi $\omega = x\,dy = -y\,dx$. Allora $x\omega = -xy\,dx = 0$ e $y\omega = xy\,dy = 0$. Se $\omega = 0$, allora $(0, x) = c\,(y, x)$ per qualche $c \in B$. Da $cy = 0$ ottieni $c \in (x)$, e da $cx = x$ ottieni $c - 1 \in (y)$. Allora $1 \in (x, y)$, il che è falso.
+1. Per $B = A/I$ tutti i $db$ sono $0$, perché ogni $b$ proviene da $A$. Per $B = A[x]/(x^2 - x)$ la relazione è $(2x - 1)\,dx = 0$. Poiché $(2x - 1)^2 = 4(x^2 - x) + 1 = 1$, il fattore è un'unità. Quindi $\Omega_{B/A} = 0$ in tutti e due i casi.
+2. Prendi $\omega = x\,dy = -y\,dx$. Allora $x\omega = -xy\,dx = 0$ e $y\omega = xy\,dy = 0$. Se $\omega = 0$, allora $(0, x) = c\,(y, x)$ per qualche $c \in B$. Da $cy = 0$ ottieni $c \in (x)$, e da $cx = x$ ottieni $c - 1 \in (y)$. Allora $1 \in (x, y)$, e questo è falso.
 3. La regola del prodotto dà $d(b^p) = pb^{p - 1}\,db = 0$.
 4. $\delta(x^2) = y^2 - x^2 = (y - x)(y + x) \equiv 2x\,(y - x)$, poiché $y + x = 2x + (y - x)$. Quindi $d(x^2) = 2x\,dx$.
 :::
 
 ::: answer chk:smo-sequences
-1. Con $C = \mathbb{Z}[x, y]$ si ha $0 \to C\,dx \to C\,dx \oplus C\,dy \to C\,dy \to 0$. È esatta e scinde.
+1. Con $C = \mathbb{Z}[x, y]$ si ha $0 \to C\,dx \to C\,dx \oplus C\,dy \to C\,dy \to 0$. È esatta e si spezza.
 2. Qui $J/J^2 = k \cdot x$, $C \otimes_B \Omega_{B/A} = k\,dx$ e $\Omega_{k/k} = 0$. L'applicazione $\beta$ manda $x$ in $dx$ ed è un isomorfismo. L'applicazione $s$ è l'inclusione $k \to k[x]/(x^2)$.
-3. Un omomorfismo di anelli $\mathbb{F}_p \to \mathbb{Z}/p^2$ manderebbe $p = 0$ in $p \neq 0$, quindi non esiste nessuno. L'applicazione $\beta$ parte da $(p)/(p^2) \cong \mathbb{F}_p$ e arriva in $\mathbb{F}_p \otimes \Omega_{\mathbb{Z}/\mathbb{Z}} = 0$. Non è iniettiva, come afferma il teorema.
+3. Un omomorfismo di anelli $\mathbb{F}_p \to \mathbb{Z}/p^2$ manderebbe $p = 0$ in $p \neq 0$, quindi non esiste nessuno. L'applicazione $\beta$ parte da $(p)/(p^2) \cong \mathbb{F}_p$ e arriva in $\mathbb{F}_p \otimes \Omega_{\mathbb{Z}/\mathbb{Z}} = 0$. Non è iniettiva, in accordo con il teorema.
 4. Si ha $\Omega_{B/k} = B\,dx/(nx^{n - 1}dx)$. Per $n = 1$ è $0$ e non è libero di rango $1$ su $B = k$. Per $n \ge 2$ si ha $x^{n - 1} \neq 0$. Quindi $\Omega_{B/k}$ è libero di rango $1$ esattamente quando $n = 0$ in $k$. In tutti i casi la risposta è: le caratteristiche che dividono $n$.
 :::
 
 ::: answer chk:smo-fields
 1. Una base è $dx$, e $y^2 = x^3 - x$ dà $dy = \frac{3x^2 - 1}{2y}\,dx$.
-2. Per $\mathbb{F}_p$ è $2$, con base $ds$, $dt$. Per $\mathbb{F}_p(s)$ è $1$, con base $dt$. Per $\mathbb{F}_p(s^p, t^p)$ è $2$: per l'@eq:smo-first dividiamo $\Omega_{K/\mathbb{F}_p}$ solo per $d(s^p) = 0$ e $d(t^p) = 0$.
-3. Usa $g'(\theta) \neq 0$. Per un $\theta$ inseparabile questa è $0$, e allora una derivazione di $L$ può non avere estensione, oppure averne più di una.
+2. Per $\mathbb{F}_p$ è $2$, con base $ds$, $dt$. Per $\mathbb{F}_p(s)$ è $1$, con base $dt$. Per $\mathbb{F}_p(s^p, t^p)$ è $2$: per l'@eq:smo-first dividi $\Omega_{K/\mathbb{F}_p}$ solo per $d(s^p) = 0$ e $d(t^p) = 0$.
+3. Usa $g'(\theta) \neq 0$. Per un $\theta$ inseparabile questo valore è $0$, e allora una derivazione di $L$ può non avere estensione, oppure averne più di una.
 :::
 
 ::: answer chk:smo-sheaf
-1. È $0$ in entrambi i casi. Per un'immersione aperta la diagonale è un isomorfismo e il suo ideale è $0$. Per un'immersione chiusa si ha $\Omega_{B/B'} = 0$ per il quoziente $B$ di $B'$.
+1. È $0$ in tutti e due i casi. Per un'immersione aperta la diagonale è un isomorfismo e il suo ideale è $0$. Per un'immersione chiusa si ha $\Omega_{B/B'} = 0$ per il quoziente $B$ di $B'$.
 2. Si ha $\theta(dt) = (-x_1/x_0^2, 1/x_0) = x_0^{-2}(-x_1, x_0)$. Quindi mediante $\Omega_{P/A} \cong \mathcal{O}(-2)$ l'applicazione $\theta$ è $h \mapsto (-x_1h, x_0h)$. La stessa formula vale su $U_1$, poiché $\theta(ds) = -x_1^{-2}(-x_1, x_0)$.
 3. La proiezione $p : X \to Y$ induce $p^\ast\Omega_{Y/S} \to \Omega_{X/S}$. Il conucleo è $\Omega_{X/Y} \cong q^\ast\Omega_{Z/S}$, per le parti 1 e 3 della @prop:smo-sheaf-rules.
 4. È lo spazio vettoriale $(x, y)/(x, y)^2$ su $k$, di dimensione $2$ con base $x$, $y$.
@@ -50,9 +50,9 @@ reviewed_by: ""
 :::
 
 ::: answer chk:smo-regular
-1. Nessuna delle due. Sia $\mathfrak{n} = (2, x - 1)$ in $\mathbb{Z}[x]$. Allora $x^2 - 5 = (x - 1)^2 + 2(x - 1) - 4 \in \mathfrak{n}^2$. L'anello $\mathbb{Z}[x]_{\mathfrak{n}}$ è regolare, quindi per il @cor:rlr-hypersurface il quoziente non è regolare. La fibra sopra $2$ è $\operatorname{Spec}\mathbb{F}_2[x]/(x - 1)^2$. Non è ridotta, quindi non è liscia su $\mathbb{F}_2$, per la parte 2 del @thm:smo-regular.
-2. Tutti gli anelli locali sono regolari, quindi sono domini (@thm:rlr-domain). Una funzione nilpotente è $0$ in ogni anello locale, quindi $X$ è ridotta. Se due componenti irriducibili si incontrano in $x$, allora $\mathcal{O}_{X,x}$ ha due primi minimali. Questo è impossibile in un dominio. Un $X$ noetheriano ha un numero finito di componenti, e qui sono disgiunte e chiuse. Quindi un $X$ connesso ne ha esattamente una e $X$ è integra (@prop:schm-integral).
-3. Per $f = y^2 - x^3 - tx$ in caratteristica $2$ le derivate parziali sono $\partial f/\partial y = 0$ e $\partial f/\partial x = x^2 + t$. Si annullano per $x^2 = t$. Allora $y^2 = x(x^2 + t) = 0$, quindi $y = 0$. Si tratta di un punto chiuso $z$ con ideale massimale $\mathfrak{m} = (x^2 + t, y)$ e campo residuo $k(\sqrt{t})$. Nell'anello locale del piano, $x$ è un'unità, e $f = y^2 - x(x^2 + t)$ non sta in $\mathfrak{m}^2$. Quindi la curva è regolare in $z$ (@cor:rlr-hypersurface).
+1. Né l'uno né l'altro. Sia $\mathfrak{n} = (2, x - 1)$ in $\mathbb{Z}[x]$. Allora $x^2 - 5 = (x - 1)^2 + 2(x - 1) - 4 \in \mathfrak{n}^2$. L'anello $\mathbb{Z}[x]_{\mathfrak{n}}$ è regolare, quindi per il @cor:rlr-hypersurface il quoziente non è regolare. La fibra sopra $2$ è $\operatorname{Spec}\mathbb{F}_2[x]/(x - 1)^2$. Non è ridotta, quindi non è liscia su $\mathbb{F}_2$, per la parte 2 del @thm:smo-regular.
+2. Tutti gli anelli locali sono regolari, quindi sono domini (@thm:rlr-domain). Una funzione nilpotente è $0$ in ogni anello locale, quindi $X$ è ridotto. Se due componenti irriducibili si incontrano in $x$, allora $\mathcal{O}_{X,x}$ ha due primi minimali. Questo è impossibile in un dominio. Un $X$ noetheriano ha un numero finito di componenti, e qui sono disgiunte e chiuse. Quindi un $X$ connesso ne ha esattamente una e $X$ è integro (@prop:schm-integral).
+3. Per $f = y^2 - x^3 - tx$ in caratteristica $2$ le derivate parziali sono $\partial f/\partial y = 0$ e $\partial f/\partial x = x^2 + t$. Si annullano per $x^2 = t$. Allora $y^2 = x(x^2 + t) = 0$, quindi $y = 0$. Questo è un punto chiuso $z$ con ideale massimale $\mathfrak{m} = (x^2 + t, y)$ e campo residuo $k(\sqrt{t})$. Nell'anello locale del piano, $x$ è un'unità, e $f = y^2 - x(x^2 + t)$ non sta in $\mathfrak{m}^2$. Quindi la curva è regolare in $z$ (@cor:rlr-hypersurface).
 4. Il campo residuo $\kappa = k(t^{1/p})$ non è separabile su $k$. Quindi $\Omega_{\kappa/k}$ ha dimensione $1$, mentre $\operatorname{trdeg}_k\kappa = 0$.
 :::
 
@@ -64,29 +64,29 @@ reviewed_by: ""
 :::
 
 ::: answer chk:smo-lifting
-1. Ci sono $4$ soluzioni modulo $3$, ovvero $(0, \pm 1)$ e $(\pm 1, 0)$. Ogni passo da $3$ a $9$ e da $9$ a $27$ moltiplica il numero per $3$. Otteniamo così $36$.
-2. No, i quadrati modulo $8$ sono $0$, $1$ e $4$. La derivata $2x$ è $0$ modulo $2$. Quindi $\operatorname{Spec}\mathbb{Z}_2[x]/(x^2 - 5)$ non è liscia su $\mathbb{Z}_2$ nel punto della fibra chiusa.
-3. Sia $X$ uno schema aperto di $S$. Un sollevamento è una fattorizzazione del morfismo dato $T \to S$ attraverso $X$. I punti di $T$ sono quelli di $T_0$ e vanno in $X$. Esiste quindi esattamente una fattorizzazione e un'immersione aperta è étale.
-4. Sia $R = k[t]/(t^3)$, $I = (t^2)$ e sia $T_0$ che va al nodo con $x \mapsto t$, $y \mapsto t$. Questo è lecito poiché $t^2 = 0$ in $R/I$. Un sollevamento manda $x$ in $t + at^2$ e $y$ in $t + bt^2$ con $a, b \in k$. Il prodotto è $t^2 \neq 0$ in $R$. Quindi non esiste alcun sollevamento. Poiché $T$ ha un solo punto, non esiste alcun sollevamento vicino a questo punto.
+1. Ci sono $4$ soluzioni modulo $3$, cioè $(0, \pm 1)$ e $(\pm 1, 0)$. Ogni passo da $3$ a $9$ e da $9$ a $27$ moltiplica il numero per $3$. Ottieni così $36$.
+2. No, i quadrati modulo $8$ sono $0$, $1$ e $4$. La derivata $2x$ è $0$ modulo $2$. Quindi $\operatorname{Spec}\mathbb{Z}_2[x]/(x^2 - 5)$ non è liscio su $\mathbb{Z}_2$ nel punto della fibra chiusa.
+3. Sia $X$ un sottoschema aperto di $S$. Un sollevamento è una fattorizzazione del morfismo dato $T \to S$ attraverso $X$. I punti di $T$ sono quelli di $T_0$ e vanno in $X$. Esiste quindi esattamente una fattorizzazione e un'immersione aperta è étale.
+4. Sia $R = k[t]/(t^3)$, $I = (t^2)$ e manda $T_0$ nel nodo con $x \mapsto t$, $y \mapsto t$. Puoi farlo, poiché $t^2 = 0$ in $R/I$. Un sollevamento manda $x$ in $t + at^2$ e $y$ in $t + bt^2$ con $a, b \in k$. Il prodotto è $t^2 \neq 0$ in $R$. Quindi non esiste alcun sollevamento. Poiché $T$ ha un solo punto, non esiste alcun sollevamento vicino a questo punto.
 :::
 
 ::: answer chk:smo-canonical
-1. Siano $e_1, e_2$ una base di $\mathcal{E}$ e $l$ una base di $\mathcal{L}$ su un aperto. Manda $(e_1 \otimes l) \wedge (e_2 \otimes l)$ in $(e_1 \wedge e_2) \otimes (l \otimes l)$. Se $l$ diventa $ul$, entrambi i membri vengono moltiplicati per $u^2$. Se gli $e_i$ cambiano per una matrice, entrambi i membri vengono moltiplicati per il suo determinante. Quindi le applicazioni si incollano.
-2. Abbiamo $\omega_Y \cong \mathcal{O}(d - 5)|_Y$, e questo è banale per $d = 5$. Per altri valori di $d$ non è banale. Per vederlo, sia $m = d - 5 \neq 0$ e supponi che $\mathcal{O}(m)|_Y \cong \mathcal{O}_Y$. Possiamo assumere $k$ algebricamente chiusa e $m > 0$, poiché il duale è banale pure. Le sezioni $x_i^m$ diventano funzioni su $Y$. Su una componente connessa $Y'$ sono costanti $c_i$ (@prop:vlc-constants). Quindi $c_ix_j^m = c_jx_i^m$ su $Y'$, e non tutti i $c_i$ sono $0$. Quindi $Y'$ è finita. Ma la sua dimensione è $3$.
+1. Siano $e_1, e_2$ una base di $\mathcal{E}$ e $l$ una base di $\mathcal{L}$ su un aperto. Manda $(e_1 \otimes l) \wedge (e_2 \otimes l)$ in $(e_1 \wedge e_2) \otimes (l \otimes l)$. Se $l$ diventa $ul$, i due membri si moltiplicano per $u^2$. Se gli $e_i$ cambiano con una matrice, i due membri si moltiplicano per il suo determinante. Quindi le applicazioni si incollano.
+2. Abbiamo $\omega_Y \cong \mathcal{O}(d - 5)|_Y$, e questo è banale per $d = 5$. Per altri valori di $d$ non è banale. Per vederlo, sia $m = d - 5 \neq 0$ e supponi che $\mathcal{O}(m)|_Y \cong \mathcal{O}_Y$. Puoi supporre $k$ algebricamente chiuso e $m > 0$, poiché anche il duale è banale. Le sezioni $x_i^m$ diventano funzioni su $Y$. Su una componente connessa $Y'$ sono costanti $c_i$ (@prop:vlc-constants). Quindi $c_ix_j^m = c_jx_i^m$ su $Y'$, e non tutti i $c_i$ sono $0$. Quindi $Y'$ è finita. Ma la sua dimensione è $3$.
 3. Il corollario con $n = 2$ e $d = 1$ dà $\mathcal{O}(-2)|_Y$. La retta è isomorfa a $\mathbb{P}^1_k$, e $\omega_{\mathbb{P}^1_k} \cong \mathcal{O}(-2)$.
 4. Le derivate sono $3x_i^2$. Su $\mathbb{F}_2$ e $\mathbb{F}_5$ non hanno zero comune, e la curva è liscia. Su $\mathbb{F}_3$ la forma è $(x_0 + x_1 + x_2)^3$, e la curva non è liscia.
 :::
 
 ::: answer chk:smo-link-g4
 1. Sì, poiché la derivata $(2x, 2y)$ è $(2, 2i) \neq 0$ in quel punto. Il valore è $1 + i^2 = 0$. La fibra è $x^2 + y^2 = (x + iy)(x - iy) = 0$. Questa è unione di due rette e il punto appartiene a una di esse.
-2. No. La derivata $3x^2$ è $0$ in $0$, quindi la fibra di $\Omega$ ha dimensione $1$ in quel punto. Un omeomorfismo sui punti reali non dice nulla a riguardo.
+2. No. La derivata $3x^2$ è $0$ in $0$, quindi la fibra di $\Omega$ ha dimensione $1$ in quel punto. Un omeomorfismo sui punti reali non dice nulla su questo.
 :::
 
 ::: answer chk:smo-computing
-1. Le derivate di $y^2 - x^3 - 1$ sono $2y$ e $-3x^2$. Per $p \ge 5$ un zero comune ha $x = y = 0$, e questo punto non appartiene alla curva. Per $p = 2$ il punto $(0, 1)$ è singolare. Per $p = 3$ il punto $(-1, 0)$ è singolare. Quindi i primi cattivi sono $2$ e $3$.
+1. Le derivate di $y^2 - x^3 - 1$ sono $2y$ e $-3x^2$. Per $p \ge 5$ uno zero comune ha $x = y = 0$, e questo punto non appartiene alla curva. Per $p = 2$ il punto $(0, 1)$ è singolare. Per $p = 3$ il punto $(-1, 0)$ è singolare. Quindi i primi cattivi sono $2$ e $3$.
 2. Qui $e = 1$ e $\partial g/\partial y = 1$. Quindi $R_1 = 1$ e $N = 1$, e non ci sono primi cattivi.
 3. Nel piano affine $2x = 2y = 0$ sulla curva è possibile solo per $p = 2$, dove l'equazione è $(x + y + 1)^2 = 0$. Quindi $2$ è l'unico primo cattivo. Per la chiusura $x^2 + y^2 = z^2$ le derivate $2x$, $2y$, $-2z$ non hanno uno zero comune per $p$ dispari. Quindi la risposta è di nuovo $2$.
-4. Si ottiene $16Y^2 = 16X^3 - X$. Su $\mathbb{F}_2$ questa è la retta $X = 0$, che è liscia. La chiusura proiettiva è $16Y^2Z = 16X^3 - XZ^2$, e su $\mathbb{F}_2$ è $XZ^2 = 0$. Questa è singolare: la retta $Z = 0$ compare due volte. Quindi la parte affine può nascondere un primo cattivo. L'ultima domanda riguarda tutte le equazioni cubiche della curva proiettiva. Per una risposta «no» serve un numero che si può calcolare da ogni equazione, che contiene i primi cattivi e che cambia in modo controllato sotto un cambiamento di coordinate. Per le equazioni cubiche il discriminante ha questa proprietà. La teoria delle curve ellittiche mostra così che la risposta è «no». Noi non lo dimostriamo qui.
+4. Ottieni $16Y^2 = 16X^3 - X$. Su $\mathbb{F}_2$ questa è la retta $X = 0$, che è liscia. La chiusura proiettiva è $16Y^2Z = 16X^3 - XZ^2$, e su $\mathbb{F}_2$ è $XZ^2 = 0$. Questa è singolare: la retta $Z = 0$ compare due volte. Quindi la parte affine può nascondere un primo cattivo. L'ultima domanda riguarda tutte le equazioni cubiche della curva proiettiva. Per una risposta «no» serve un numero che si calcola da ogni equazione, che contiene i primi cattivi e che cambia in modo controllato con un cambio di coordinate. Per le equazioni cubiche il discriminante ha questa proprietà. Con esso la teoria delle curve ellittiche mostra che la risposta è «no». Qui non lo dimostriamo.
 :::
 
 ## Esercizi
@@ -98,7 +98,7 @@ Il morfismo $x \mapsto f(x)$ è $\operatorname{Spec}\mathbb{F}_7[t][x]/(f(x) - t
 :::
 
 ::: solution exr:smo-double-point
-Per la @prop:smo-jacobian, $\Omega_{B/k} = B\,dx/(2x\,dx)$. In caratteristica $2$ la relazione è $0$, quindi $\Omega_{B/k} = B\,dx$ è libero di rango $1$, di dimensione $2$ su $k$. In caratteristica $3$ il numero $2$ è invertibile, quindi $x\,dx = 0$. Il modulo è $k\,dx$, di dimensione $1$. Lo stesso vale in ogni caratteristica diversa da $2$. Un $B$-modulo libero di rango finito ha dimensione pari su $k$, quindi $\Omega_{B/k}$ è libero solo in caratteristica $2$.
+Per la @prop:smo-jacobian si ha $\Omega_{B/k} = B\,dx/(2x\,dx)$. In caratteristica $2$ la relazione è $0$, quindi $\Omega_{B/k} = B\,dx$ è libero di rango $1$, di dimensione $2$ su $k$. In caratteristica $3$ il numero $2$ è invertibile, quindi $x\,dx = 0$. Il modulo è $k\,dx$, di dimensione $1$. Lo stesso vale in ogni caratteristica diversa da $2$. Un $B$-modulo libero di rango finito ha dimensione pari su $k$, quindi $\Omega_{B/k}$ è libero solo in caratteristica $2$.
 :::
 
 ::: solution exr:smo-nodal-five
@@ -114,14 +114,14 @@ In $(0, 0)$ tutti i vettori $(u, v)$ sono vettori tangenti. In $(-1, 0)$ si ha $
 
 ::: solution exr:smo-quadratic-rings
 1. Abbiamo $B = \mathbb{Z}[x]/(x^2 - d)$, quindi $\Omega_{B/\mathbb{Z}} \cong B/(2\sqrt{d})$. L'ideale ha per elementi $2\sqrt{d}(a + b\sqrt{d}) = 2db + 2a\sqrt{d}$. Quindi come gruppo $\Omega_{B/\mathbb{Z}} \cong \mathbb{Z}/2d \oplus \mathbb{Z}/2$, con $4\lvert d\rvert$ elementi. La lunghezza di un gruppo abeliano finito è il numero dei fattori primi del suo ordine. Quindi qui è il numero dei fattori primi di $4d$, contati con molteplicità. Per $d = -1$ questo è l'@ex:smo-gaussian.
-2. Per i primi $p$ che non dividono $2d$ la derivata $2\sqrt{d}$ è un'unità, poiché il suo quadrato è $4d$. Quindi il morfismo è étale lì. Se $p \mid 2d$, allora $\Omega_{B/\mathbb{Z}} \otimes \mathbb{F}_p \neq 0$. Quindi il morfismo è ramificato in qualche punto sopra $p$.
-3. Il numero $\varphi = \frac{1 + \sqrt{5}}{2}$ è una radice di $x^2 - x - 1$, con derivata $2\varphi - 1 = \sqrt{5}$. Quindi $\Omega \cong \mathbb{Z}[\varphi]/(\sqrt{5})$ ha $5$ elementi e lunghezza $1$. Il morfismo è étale fuori dal primo $5$. Per $\mathbb{Z}[\sqrt{5}]$ ci sono $20$ elementi, la lunghezza è $3$, e il primo $2$ è ramificato anche. I due anelli sono uguali dopo aver invertito $2$. L'anello più grande è regolare sopra $2$, poiché è étale sopra $\mathbb{Z}$ lì, mentre il più piccolo non lo è, per la domanda 1 del @chk:smo-regular.
+2. Per i primi $p$ che non dividono $2d$ la derivata $2\sqrt{d}$ è un'unità, poiché il suo quadrato è $4d$. Quindi lì il morfismo è étale. Se $p \mid 2d$, allora $\Omega_{B/\mathbb{Z}} \otimes \mathbb{F}_p \neq 0$. Quindi il morfismo è ramificato in qualche punto sopra $p$.
+3. Il numero $\varphi = \frac{1 + \sqrt{5}}{2}$ è una radice di $x^2 - x - 1$, con derivata $2\varphi - 1 = \sqrt{5}$. Quindi $\Omega \cong \mathbb{Z}[\varphi]/(\sqrt{5})$ ha $5$ elementi e lunghezza $1$. Il morfismo è étale fuori dal primo $5$. Per $\mathbb{Z}[\sqrt{5}]$ ci sono $20$ elementi, la lunghezza è $3$, e anche il primo $2$ è ramificato. I due anelli sono uguali dopo aver invertito $2$. L'anello più grande è regolare sopra $2$, poiché lì è étale su $\mathbb{Z}$, mentre il più piccolo non lo è, per la domanda 1 del @chk:smo-regular.
 :::
 
 ::: solution exr:smo-conic-three
-Le derivate di $F = x^2 + y^2 - 3z^2$ sono $2x$, $2y$ e $-6z$. Un morfismo liscio ha fibre lisce (@prop:smo-permanence). Viceversa, supponi che una derivata dell'equazione in una carta sia diversa da $0$ in un punto. Allora il morfismo è liscio lì, per il @lem:smo-minor.
+Le derivate di $F = x^2 + y^2 - 3z^2$ sono $2x$, $2y$ e $-6z$. Un morfismo liscio ha fibre lisce (@prop:smo-permanence). Viceversa, supponi che una derivata dell'equazione in una carta sia diversa da $0$ in un punto. Allora lì il morfismo è liscio, per il @lem:smo-minor.
 
-Quindi esaminiamo le carte. Nella carta $z = 1$ le derivate parziali sono $2x$ e $2y$. Per $p \ge 5$ e in caratteristica $0$ si annullano solo nell'origine, e lì $-3 \neq 0$. Per $p = 3$ si annullano nell'origine, e questo punto appartiene alla conica. Nella carta $x = 1$ l'equazione è $1 + y^2 - 3z^2 = 0$ con derivate parziali $2y$ e $-6z$. Per $p = 3$ entrambe si annullano per $y = 0$, ma allora $1 = 0$. Per $p \ge 5$ entrambe si annullano solo per $y = z = 0$, e $1 \neq 0$. La carta $y = 1$ è identica.
+Quindi guarda le carte. Nella carta $z = 1$ le derivate parziali sono $2x$ e $2y$. Per $p \ge 5$ e in caratteristica $0$ si annullano solo nell'origine, e lì $-3 \neq 0$. Per $p = 3$ si annullano nell'origine, e questo punto appartiene alla conica. Nella carta $x = 1$ l'equazione è $1 + y^2 - 3z^2 = 0$ con derivate parziali $2y$ e $-6z$. Per $p = 3$ si annullano tutte e due per $y = 0$, ma allora $1 = 0$. Per $p \ge 5$ si annullano tutte e due solo per $y = z = 0$, e $1 \neq 0$. La carta $y = 1$ è uguale.
 
 Per $p = 2$ l'equazione è $(x + y + z)^2 = 0$. La fibra non è ridotta in nessun punto, quindi non è liscia in nessun punto. Quindi $2$ e $3$ sono i primi cattivi di $X$ e della parte affine. I punti in cui $X \to \operatorname{Spec}\mathbb{Z}$ non è liscio sono tutti i punti della fibra sopra $2$, e il punto $(0 : 0 : 1)$ sopra $3$.
 :::
@@ -133,13 +133,13 @@ Sia $X$ étale di tipo finito su $k$. Per la @prop:smo-unramified ogni anello lo
 :::
 
 ::: hint exr:smo-composition
-Innanzitutto fai coincidere gli aperti affini per $f$ e $g$ su $Y$. Poi unisci le due presentazioni in una sola. La matrice jacobiana ha un blocco di zeri.
+Prima fai coincidere gli aperti affini per $f$ e $g$ su $Y$. Poi unisci le due presentazioni in una sola. La matrice jacobiana ha un blocco di zeri.
 :::
 
 ::: solution exr:smo-composition
-*Insiemi affini comuni.* Sia $y = f(x)$. Esiste un aperto affine $\operatorname{Spec} B \ni y$ in $Y$ con $B$ standard liscio su un anello $A$, dove $\operatorname{Spec} A \subseteq S$. Esiste un aperto affine $\operatorname{Spec} B' \ni y$ e un aperto affine $\operatorname{Spec} C' \ni x$ su di esso con $C'$ standard liscio su $B'$. Per la parte 3 della @prop:schm-basis esiste un aperto $W \ni y$ nell'intersezione che è elementare in entrambi. Quindi $W = \operatorname{Spec} B_b = \operatorname{Spec} B'_{b'}$ per opportuni $b \in B$ e $b' \in B'$. Per il @lem:smo-minor l'anello $B_b$ è standard liscio su $A$. Il cambio di base $C = C'_{b'}$ è standard liscio su $B'_{b'} = B_b$, e $x \in \operatorname{Spec} C$. Quindi possiamo scrivere $B$ al posto di $B_b$.
+*Insiemi affini comuni.* Sia $y = f(x)$. Esiste un aperto affine $\operatorname{Spec} B \ni y$ in $Y$ con $B$ liscia standard su un anello $A$, dove $\operatorname{Spec} A \subseteq S$. Esiste un aperto affine $\operatorname{Spec} B' \ni y$ e un aperto affine $\operatorname{Spec} C' \ni x$ su di esso con $C'$ liscia standard su $B'$. Per la parte 3 della @prop:schm-basis esiste un aperto $W \ni y$ nell'intersezione che è principale in tutti e due. Quindi $W = \operatorname{Spec} B_b = \operatorname{Spec} B'_{b'}$ per opportuni $b \in B$ e $b' \in B'$. Per il @lem:smo-minor l'algebra $B_b$ è liscia standard su $A$. Il cambio di base $C = C'_{b'}$ è liscia standard su $B'_{b'} = B_b$, e $x \in \operatorname{Spec} C$. Quindi puoi scrivere $B$ al posto di $B_b$.
 
-*Una presentazione.* Sia $B = A[x_1, \dots, x_n]/(f_1, \dots, f_r)$ e $C = B[y_1, \dots, y_m]/(g_1, \dots, g_q).$ Solleva i coefficienti degli $g_i$ a polinomi in $A[x_1, \dots, x_n].$ Questo dà $G_i \in A[x_1, \dots, x_n, y_1, \dots, y_m]$ e
+*Una presentazione.* Sia $B = A[x_1, \dots, x_n]/(f_1, \dots, f_r)$ e $C = B[y_1, \dots, y_m]/(g_1, \dots, g_q)$. Solleva i coefficienti dei $g_i$ a polinomi in $A[x_1, \dots, x_n]$. Questo dà $G_i \in A[x_1, \dots, x_n, y_1, \dots, y_m]$ e
 $$ C = A[x_1, \dots, x_n, y_1, \dots, y_m]/(f_1, \dots, f_r, G_1, \dots, G_q) . $$
 Prendi il minore delle variabili $x_1, \dots, x_r, y_1, \dots, y_q$. Gli $f_i$ non contengono i $y_j$, quindi la matrice è
 $$ \begin{pmatrix} \partial f_i/\partial x_j & 0 \\ \partial G_i/\partial x_j & \partial G_i/\partial y_j \end{pmatrix} . $$
@@ -147,18 +147,18 @@ Il suo determinante è il prodotto dei due minori dati, quindi è un'unità in $
 :::
 
 ::: solution exr:smo-product-map
-La sorgente è $\operatorname{Spec} k[t][x, y]/(xy - t)$ su $\operatorname{Spec} k[t]$ e le derivate sono $y$ e $x$. Fuori dall'origine una di queste non è $0$. Quindi $m$ è liscia lì di dimensione relativa $2 - 1 = 1$ (@lem:smo-minor). Nell'origine la fibra di $\Omega$ ha dimensione $2$. Se $m$ fosse liscia nell'origine, allora $\Omega$ sarebbe libera intorno ad essa, di rango $2$. Ma ogni intorno dell'origine contiene altri punti, e lì il rango è $1$. Quindi $m$ non è liscia nell'origine.
+Il dominio è $\operatorname{Spec} k[t][x, y]/(xy - t)$ su $\operatorname{Spec} k[t]$ e le derivate sono $y$ e $x$. Fuori dall'origine una di queste non è $0$. Quindi lì $m$ è liscio di dimensione relativa $2 - 1 = 1$ (@lem:smo-minor). Nell'origine la fibra di $\Omega$ ha dimensione $2$. Se $m$ fosse liscio nell'origine, allora $\Omega$ sarebbe libero intorno a essa, di rango $2$. Ma ogni intorno dell'origine contiene altri punti, e lì il rango è $1$. Quindi $m$ non è liscio nell'origine.
 
-Per $x^2y$ le derivate sono $2xy$ e $x^2$. Se $x \neq 0$ in un punto, allora il morfismo è regolare lì di dimensione relativa $1$. Se $x = 0$, entrambe le derivate sono $0$ e il rango di $\Omega$ è $2$. Ogni intorno di un tale punto contiene punti con $x \neq 0$, dove il rango è $1$. Come prima, il morfismo non è regolare lì. Quindi è regolare esattamente su $D(x)$, in ciascuna caratteristica.
+Per $x^2y$ le derivate sono $2xy$ e $x^2$. Se $x \neq 0$ in un punto, allora lì il morfismo è liscio di dimensione relativa $1$. Se $x = 0$, entrambe le derivate sono $0$ e il rango di $\Omega$ è $2$. Ogni intorno di un punto così contiene punti con $x \neq 0$, dove il rango è $1$. Come prima, lì il morfismo non è liscio. Quindi è liscio esattamente su $D(x)$, in ogni caratteristica.
 :::
 
 ::: solution exr:smo-products
-1. Le proiezioni forniscono morfismi da $p^\ast\Omega_{X/S}$ e $q^\ast\Omega_{Y/S}$ in $\Omega_{X \times_S Y/S}$ (@prop:smo-sheaf-rules), quindi forniscono un morfismo dalla somma. È sufficiente mostrare che è un isomorfismo sugli aperti affini $\operatorname{Spec} B \times_{\operatorname{Spec} A}\operatorname{Spec} C$, che ricoprono il prodotto. Sia $B = A[x_i]/(f_j)$ e $C = A[y_l]/(g_m)$ con qualsiasi insieme di variabili ed equazioni. Allora $B \otimes_A C = A[x_i, y_l]/(f_j, g_m)$. Per la @prop:smo-jacobian il suo modulo delle differenziali ha generatori $dx_i$, $dy_l$ e relazioni $df_j = 0$, $dg_m = 0$. Le prime relazioni contengono solo i $dx_i$, e le seconde solo i $dy_l$. Quindi il modulo è la somma di $\Omega_{B/A} \otimes_A C$ e $B \otimes_A \Omega_{C/A}$.
-2. Il prodotto è liscio su $k$ di dimensione relativa $a + b$ (@prop:smo-permanence). Applica il @lem:smo-det alla somma nella parte 1. Il pullback di un determinante è il determinante del pullback, poiché una base va in una base. Questo dà $\omega_{X \times Y} \cong p^\ast\omega_X \otimes q^\ast\omega_Y$. Per $\mathbb{P}^1_k \times \mathbb{P}^1_k$ otteniamo $p^\ast\mathcal{O}(-2) \otimes q^\ast\mathcal{O}(-2)$.
+1. Le proiezioni forniscono morfismi da $p^\ast\Omega_{X/S}$ e $q^\ast\Omega_{Y/S}$ verso $\Omega_{X \times_S Y/S}$ (@prop:smo-sheaf-rules), quindi forniscono un morfismo dalla somma. È sufficiente mostrare che è un isomorfismo sugli aperti affini $\operatorname{Spec} B \times_{\operatorname{Spec} A}\operatorname{Spec} C$, che ricoprono il prodotto. Sia $B = A[x_i]/(f_j)$ e $C = A[y_l]/(g_m)$ con insiemi qualsiasi di variabili ed equazioni. Allora $B \otimes_A C = A[x_i, y_l]/(f_j, g_m)$. Per la @prop:smo-jacobian il suo modulo dei differenziali ha generatori $dx_i$, $dy_l$ e relazioni $df_j = 0$, $dg_m = 0$. Le prime relazioni contengono solo i $dx_i$, e le seconde solo i $dy_l$. Quindi il modulo è la somma di $\Omega_{B/A} \otimes_A C$ e $B \otimes_A \Omega_{C/A}$.
+2. Il prodotto è liscio su $k$ di dimensione relativa $a + b$ (@prop:smo-permanence). Applica il @lem:smo-det alla somma nella parte 1. Il pullback di un determinante è il determinante del pullback, poiché una base va in una base. Questo dà $\omega_{X \times Y} \cong p^\ast\omega_X \otimes q^\ast\omega_Y$. Per $\mathbb{P}^1_k \times \mathbb{P}^1_k$ ottieni $p^\ast\mathcal{O}(-2) \otimes q^\ast\mathcal{O}(-2)$.
 :::
 
 ::: solution exr:smo-lean
-Il nome `Ω[S⁄R]` è la notazione di Mathlib per `KaehlerDifferential R S`. La base delle differenziali delle variabili è `KaehlerDifferential.mvPolynomialBasis`.
+Il nome `Ω[S⁄R]` è la notazione di Mathlib per `KaehlerDifferential R S`. La base dei differenziali delle variabili è `KaehlerDifferential.mvPolynomialBasis`.
 
 ```lean
 import Mathlib.RingTheory.Kaehler.Polynomial
@@ -174,7 +174,7 @@ Su carta: una derivazione $D$ di $B = R[x_i : i \in I]$ su $R$ a valori in un mo
 :::
 
 ::: solution exr:smo-fifty
-1. Il programma (o il numero nella parte 2) dà i primi cattivi. Per esempio, $a = -1$, $b = 0$ dà $37$, e $a = 2$, $b = 3$ dà $5, 7, 29$. Il primo $3$ è brutto per le $10$ curve con $a = 0$ e per nessun'altra curva. Esattamente $18$ curve hanno un solo primo cattivo. Il primo cattivo più grande è $36899$, per $a = -1$ e $b = 9$.
+1. Il programma (o il numero nella parte 2) dà i primi cattivi. Per esempio, $a = -1$, $b = 0$ dà $37$, e $a = 2$, $b = 3$ dà $5, 7, 29$. Il primo $3$ è cattivo per le $10$ curve con $a = 0$ e per nessun'altra curva. Esattamente $18$ curve hanno un solo primo cattivo. Il primo cattivo più grande è $36899$, per $a = -1$ e $b = 9$.
 
 2. La derivata di $g = y^2 + y - x^3 - ax - b$ rispetto a $y$ è $2y + 1$. Per $p = 2$ vale $1$, quindi $2$ non è mai un cattivo. Il numero $64a^3 + 27(4b + 1)^2$ è dispari, quindi l'affermazione vale per $p = 2$. Sia $p$ dispari e poni $c = 4b + 1$. Un punto singolare ha $y = -1/2$, e $4g = (2y + 1)^2 - (4x^3 + 4ax + c)$. Quindi $x$ è radice di $h = 4x^3 + 4ax + c$ e della derivata $3x^2 + a = h'/4$. Viceversa ogni radice comune dà un punto singolare. Quindi $p$ è cattivo esattamente quando $h$ ha una radice multipla su $\overline{\mathbb{F}}_p$. Questo significa che il discriminante di $h/4 = x^3 + ax + c/4$ è $0$. Per A5, la @prop:cgal-cubic-formula, vale $-4a^3 - 27(c/4)^2 = -(64a^3 + 27c^2)/16$. Questa formula è un'identità a coefficienti interi, quindi vale in ogni caratteristica.
 :::
@@ -193,7 +193,7 @@ Nella parte 1 dimostra che l'ideale della diagonale è di tipo finito e usa il l
 ::: solution exr:smo-etale-maps
 *Presentazione finita.* Possiamo prendere $S = \operatorname{Spec} A$, $Y = \operatorname{Spec} B$ e $X = \operatorname{Spec} C$. Siano $b_1, \dots, b_m$ generatori di $B$ su $A$ e $c_1, \dots, c_n$ generatori di $C$ su $A$. La suriezione $A[y_1, \dots, y_m, x_1, \dots, x_n] \to C$ con $y_i \mapsto h^\flat(b_i)$ e $x_j \mapsto c_j$ ha nucleo finitamente generato (@prop:mph-presentation). Le immagini dei generatori generano il nucleo di $B[x_1, \dots, x_n] \to C$. Quindi $h$ è localmente di presentazione finita.
 
-*Lifting.* Sia dato un quadrato di prova per $h$: $u : T_0 \to X$ e $v : T \to Y$ con $v|_{T_0} = h \circ u$. Componiamo $v$ con $Y \to S$. Poiché $X$ è étale su $S$, esiste un unico $S$-morfismo $w : T \to X$ con $w|_{T_0} = u$. Dobbiamo dimostrare che $h \circ w = v$. Entrambi sono $S$-morfismi $T \to Y$ con restrizione $h \circ u$ a $T_0$. Poiché $Y$ è non diramato su $S$, sono uguali. Quindi $w$ è un lifting per $h$. Un altro lifting per $h$ è anch'esso un lifting su $S$, quindi coincide con $w$. Per la parte 3 del @thm:smo-lifting, $h$ è étale.
+*Lifting.* Sia dato un quadrato di prova per $h$: $u : T_0 \to X$ e $v : T \to Y$ con $v|_{T_0} = h \circ u$. Componiamo $v$ con $Y \to S$. Poiché $X$ è étale su $S$, esiste un unico $S$-morfismo $w : T \to X$ con $w|_{T_0} = u$. Dobbiamo dimostrare che $h \circ w = v$. Entrambi sono $S$-morfismi $T \to Y$ con restrizione $h \circ u$ a $T_0$. Poiché $Y$ è non ramificato su $S$, sono uguali. Quindi $w$ è un lifting per $h$. Un altro lifting per $h$ è anch'esso un lifting su $S$, quindi coincide con $w$. Per la parte 3 del @thm:smo-lifting, $h$ è étale.
 
 Da $Y$ abbiamo usato solo che è non ramificata su $S$.
 :::
@@ -201,7 +201,7 @@ Da $Y$ abbiamo usato solo che è non ramificata su $S$.
 ::: solution exr:smo-not-reduced
 Sia $\theta = t^{1/p}$ e $K = k(\theta)$. Il polinomio $u^p - t$ è irriducibile su $k$ (A5, @ex:sepn-xp-t), quindi $k[u]/(u^p - t) = K$.
 
-1. Su $U$ poni $u = x/y$. Allora $U = \operatorname{Spec} k[u, y, 1/y]/(u^p - t) = \operatorname{Spec} K[y, 1/y]$. Questo è una localizzazione di un dominio a ideali principali. L'anello locale nel punto generico è il campo $K(y)$. Negli altri punti è l'anello $K[y]_{(h)}$ con $h$ irriducibile monico $h \neq y$, un anello di valutazione discreta. Quindi $U$ è regolare di dimensione $1$. All'origine sia $\mathfrak{m} = (x, y)$ nell'anello locale del piano. L'equazione $x^p - ty^p$ appartiene a $\mathfrak{m}^p \subseteq \mathfrak{m}^2$ e non è $0$. Quindi $X$ non è regolare lì (@cor:rlr-hypersurface).
+1. Su $U$ poni $u = x/y$. Allora $U = \operatorname{Spec} k[u, y, 1/y]/(u^p - t) = \operatorname{Spec} K[y, 1/y]$. Questo è una localizzazione di un dominio a ideali principali. L'anello locale nel punto generico è il campo $K(y)$. Negli altri punti è l'anello $K[y]_{(h)}$ con $h$ monico irriducibile $h \neq y$, un anello di valutazione discreta. Quindi $U$ è regolare di dimensione $1$. All'origine sia $\mathfrak{m} = (x, y)$ nell'anello locale del piano. L'equazione $x^p - ty^p$ appartiene a $\mathfrak{m}^p \subseteq \mathfrak{m}^2$ e non è $0$. Quindi $X$ non è regolare lì (@cor:rlr-hypersurface).
 2. Abbiamo $U \times_k \operatorname{Spec} k' = \operatorname{Spec} k'[u, y, 1/y]/((u - \theta)^p)$. La funzione $u - \theta$ è nilpotente e non è $0$. Quindi lo schema non è ridotto. Entrambe le derivate di $x^p - ty^p$ sono $0$. Quindi $\Omega_{X/k}$ è libero di rango $2$. Ma $X$ è una curva nel piano, di dimensione $1$. Per il @thm:smo-regular, $X$ non è liscia su $k$ in nessun punto.
 3. Nella carta $z = 1$ l'anello è $k[x, y]/(x^p + sy^p + t)$. È una localizzazione di
 $$ \mathbb{F}_p[s, t, x, y]/(t + x^p + sy^p) \cong \mathbb{F}_p[s, x, y] , $$
@@ -232,7 +232,7 @@ Nella parte 1 l'anello locale di $\mathbb{Z}[x_1, \dots, x_n]$ ha dimensione $n 
 ::: solution exr:smo-minkowski
 1. L'immagine di un punto chiuso mediante un morfismo finito è chiusa (@prop:mph-finite-closed), quindi $x$ sta sopra un primo $p$. Per la @def:smo-smooth abbiamo $\mathcal{O}_{X,x} = R/(f_1, \dots, f_n)$, dove $R$ è l'anello locale di $P = \mathbb{Z}[x_1, \dots, x_n]$ in un ideale massimale $\mathfrak{n}$ con $p \in \mathfrak{n}$. L'anello $R$ è regolare (@prop:rlr-polynomial). L'ideale $\mathfrak{n}/(p)$ di $\mathbb{F}_p[x_1, \dots, x_n]$ ha altezza $n$ (@prop:rlr-polynomial-local), e $(0) \subset (p)$ è un passo in più. Quindi $\dim R \ge n + 1$.
 
-Per la @prop:smo-unramified l'ideale massimale di $\mathcal{O}_{X,x}$ è generato da $p$. Quindi l'ideale massimale di $R$ è generato dagli $n + 1$ elementi $p, f_1, \dots, f_n$. Quindi $\dim R = n + 1$ e questi elementi costituiscono un sistema regolare di parametri. Per la @prop:rlr-quotient, $\mathcal{O}_{X,x}$ è regolare di dimensione $1$. Quindi è un anello di valutazione discreta (@prop:rlr-dimension-one), con ideale massimale $(p)$.
+Per la @prop:smo-unramified l'ideale massimale di $\mathcal{O}_{X,x}$ è generato da $p$. Quindi l'ideale massimale di $R$ è generato dagli $n + 1$ elementi $p, f_1, \dots, f_n$. Quindi $\dim R = n + 1$ e questi elementi formano un sistema regolare di parametri. Per la @prop:rlr-quotient, $\mathcal{O}_{X,x}$ è regolare di dimensione $1$. Quindi è un anello di valutazione discreta (@prop:rlr-dimension-one), con ideale massimale $(p)$.
 2. Poiché $f$ è finita, $X = \operatorname{Spec} B$, dove $B$ è un $\mathbb{Z}$-modulo finitamente generato. Ogni anello locale di $B$ è una localizzazione di un anello locale in un punto chiuso. Quindi tutti gli anelli locali sono domini. Poiché $X$ è connesso, noetheriano e non vuoto, è integro, come nella domanda 2 del @chk:smo-regular. Quindi $B$ è un dominio. Per la parte 1 ogni primo $p$ sotto un punto chiuso non è $0$ in $B$. Se un primo $q$ fosse $0$ in $B$, allora tutti i giacerebbero sopra $q$, e questa è una contraddizione. Quindi $\mathbb{Z} \subseteq B$, e il campo delle frazioni $K$ di $B$ è un'estensione finita di $\mathbb{Q}$. Gli anelli locali di $B$ negli ideali massimali sono integralmente chiusi, quindi $B$ è integralmente chiuso (@prop:intx-normal-local). È inoltre intero su $\mathbb{Z}$. Quindi $B = \mathcal{O}_K$. Per la parte 1 nessun primo $p$ è ramificato in $K$: gli ideali massimali di $\mathcal{O}_K$ sopra $p$ compaiono con esponente $1$ in $p\,\mathcal{O}_K$.
 3. Questa è la parte di teoria dei numeri. Il teorema di Minkowski afferma che il discriminante $d_K$ di un campo di numeri $K \neq \mathbb{Q}$ soddisfa $\lvert d_K\rvert > 1$ [@minkowski1891] (T2, @thm:geon-ramified-prime). Per il teorema di Dedekind ogni divisore primo di $d_K$ è ramificato in $K$ (T2, @thm:ramk-discriminant). Quindi $K = \mathbb{Q}$ e $B = \mathbb{Z}$, e $f$ è un isomorfismo.
 :::

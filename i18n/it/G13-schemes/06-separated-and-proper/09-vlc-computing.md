@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Un punto su un campo di serie
 
-Il criterio per $\mathbb{P}^n$ dà una regola che un programma può seguire. Sia $k((t))$ il campo delle serie formali di Laurent, il campo delle frazioni di $k[[t]]$. Un punto di $\mathbb{P}^n(k((t)))$ è dato da $n + 1$ serie. Per l'@ex:vlc-projective-space il suo limite in $t = 0$ richiede una divisione, e poi si pone $t = 0$. Per il programma le componenti sono polinomi di Laurent, quindi hanno un numero finito di termini.
+Il criterio per $\mathbb{P}^n$ dà una regola che un programma può seguire. Sia $k((t))$ il campo delle serie formali di Laurent, il campo delle frazioni di $k[[t]]$. Un punto di $\mathbb{P}^n(k((t)))$ è dato da $n + 1$ serie. Per l'@ex:vlc-projective-space il suo limite in $t = 0$ richiede una divisione, e poi si pone $t = 0$. Nel programma le componenti sono polinomi di Laurent, quindi hanno un numero finito di termini.
 
 ::: algorithm alg:vlc-limit (Il limite di un punto in t = 0)
 *Input:* polinomi di Laurent $f_0, \dots, f_n$ su $k$, non tutti nulli. *Output:* il limite di $(f_0 : \dots : f_n)$ in $\mathbb{P}^n(k)$ in $t = 0$.
@@ -45,7 +45,7 @@ func Limit(f []Laurent) []*big.Rat {
 Il punto $(t : t^2 : t^3)$ ha $m = 1$ e il limite $(1 : 0 : 0)$. Lo vediamo a mano, poiché $(t : t^2 : t^3) = (1 : t : t^2)$. In $t = \infty$ scriviamo $s = 1/t$. Lo stesso punto è $(s^{-1} : s^{-2} : s^{-3})$ con esponente più basso $-3$, e il limite è $(0 : 0 : 1)$.
 :::
 
-Se una componente dell'input è una serie con infiniti termini, il programma ha bisogno solo del suo primo termine non nullo. Ma non può sapere da un numero finito di coefficienti nulli che una serie è $0$. Quindi un programma valido per tutte le serie ha bisogno di un limite superiore per l'ordine come parte dell'input.
+Se una componente dell'input è una serie con infiniti termini, il programma ha bisogno solo del suo primo termine non nullo. Ma non può sapere da un numero finito di coefficienti nulli che una serie è $0$. Quindi un programma valido per tutte le serie ha bisogno di una stima dall'alto dell'ordine come parte dell'input.
 
 ## Un punto razionale modulo tutti i primi
 
@@ -95,7 +95,7 @@ Sia $P = (2/3 : 4/5)$. *Con le valutazioni.* I valori delle componenti in $2$ so
 Modulo $7$ il primo metodo dà $5/3 = 5 \cdot 5 = 4$, lo stesso valore. Questi sono i punti contrassegnati nella @fig:vlc-reduction.
 :::
 
-Il secondo metodo tratta tutti i primi insieme, perché $\mathbb{Z}$ è un dominio a ideali principali. In un dominio di Dedekind con ideali non principali potrebbe non esistere un vettore comune che sia unimodulare per tutti i primi. Il primo metodo funziona ancora, un primo alla volta, e la @prop:vlc-dedekind dice che i risultati si combinano.
+Il secondo metodo tratta tutti i primi insieme, perché $\mathbb{Z}$ è un dominio a ideali principali. In un dominio di Dedekind con ideali non principali potrebbe non esistere un vettore comune che sia unimodulare per tutti i primi. Il primo metodo funziona lo stesso, un primo alla volta, e la @prop:vlc-dedekind dice che i risultati si combinano.
 
 I test del pacchetto confrontano i metodi su punti casuali. Controllano anche che il limite non dipenda dalle coordinate. Sia $M(t)$ una matrice su $k[t]$ il cui valore $M(0)$ è invertibile, e sia $f$ un vettore di polinomi di Laurent. Allora il limite di $M(t)f$ è $M(0)$ volte il limite di $f$, perché $M(t)$ è un automorfismo di $\mathbb{P}^n$ su $k[[t]]$.
 

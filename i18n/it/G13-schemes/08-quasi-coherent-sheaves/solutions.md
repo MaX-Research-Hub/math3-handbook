@@ -18,36 +18,36 @@ reviewed_by: ""
 ::: answer chk:qcoh-modules
 1. Sia $U$ aperto e non vuoto, e $a \in \mathcal{O}_X(U)$ con $a\,s|_U = 0$. Su uno schema integro l'anello $\mathcal{O}_X(U)$ è un dominio e le applicazioni di restrizione verso aperti non vuoti sono iniettive. Quindi $s|_U \ne 0$, e $a = 0$.
 2. È un $A$-modulo $M$, le sezioni sull'intero spazio. Le sezioni su $\varnothing$ sono $0$. Il prodotto tensoriale è $M \otimes_A N$, e $\mathcal{H}om$ è $\operatorname{Hom}_A(M, N)$.
-3. Entrambi hanno rango $rs$. Su un aperto dove entrambi sono liberi, $\mathcal{O}^r \otimes \mathcal{O}^s \cong \mathcal{O}^{rs}$, perché il prodotto tensoriale commuta con le somme dirette. Un morfismo $\mathcal{O}^r \to \mathcal{O}^s$ è una matrice di $rs$ funzioni.
-4. Il pullback di $\mathcal{O}$ è il fascio strutturale del punto, con sezioni $\mathbb{F}_5$. L'applicazione diventa moltiplicazione per $5$, che è $0$. Su $\operatorname{Spec}\mathbb{Z}$ è iniettiva. Quindi $i^\ast$ non è esatto.
+3. Hanno tutti e due rango $rs$. Su un aperto dove tutti e due i fasci sono liberi, $\mathcal{O}^r \otimes \mathcal{O}^s \cong \mathcal{O}^{rs}$, perché il prodotto tensoriale commuta con le somme dirette. Un morfismo $\mathcal{O}^r \to \mathcal{O}^s$ è una matrice di $rs$ funzioni.
+4. Il pullback di $\mathcal{O}$ è il fascio strutturale del punto, con sezioni $\mathbb{F}_5$. L'applicazione diventa la moltiplicazione per $5$, che è $0$. Su $\operatorname{Spec}\mathbb{Z}$ è iniettiva. Quindi $i^\ast$ non è esatto.
 :::
 
 ::: answer chk:qcoh-tilde
 1. Su $D(t)$ ottieni $M_t = 0$. Su $M$ l'elemento $t - 1$ agisce come una biiezione, perché $t$ è nilpotente su $M$. Quindi le sezioni su $D(t - 1)$ sono $M$. La spiga è $M$ in $t = 0$ e $0$ in tutti gli altri punti.
-2. Si ha $K_f = K$ per $f \ne 0$ e tutte le spighe sono $K$. Sì: tutte le applicazioni di restrizione tra aperto non vuoti sono l'identità di $K$. Su uno spazio irriducibile ogni aperto è connesso, quindi questo è il fascio costante.
-3. È $k[x, y]$, poiché $\widetilde{M} = \mathcal{O}_X$ e ogni funzione su $U$ si estende al piano (@prop:aff-punctured). Il teorema riguarda gli insiemi $D(f)$. L'insieme $U$ non è nessuno di essi, poiché un polinomio non costante si annulla su una curva.
+2. Si ha $K_f = K$ per $f \ne 0$ e tutte le spighe sono $K$. Sì: tutte le applicazioni di restrizione tra aperti non vuoti sono l'identità di $K$. Su uno spazio irriducibile ogni aperto è connesso, quindi questo è il fascio costante.
+3. È $k[x, y]$, poiché $\widetilde{M} = \mathcal{O}_X$ e ogni funzione su $U$ si estende al piano (@prop:aff-punctured). Il teorema riguarda gli insiemi $D(f)$. L'insieme $U$ non è uno di questi, poiché un polinomio non costante si annulla su una curva.
 4. Il fascio $f_\ast\mathcal{O}$ è associato al $\mathbb{Z}$-modulo $\mathbb{Z}[1/2]$. Il pullback è associato a $\mathbb{Z}[1/2] \otimes \mathbb{Z}/6 = \mathbb{Z}/3$.
 :::
 
 ::: answer chk:qcoh-quasi-coherent
 1. Il nucleo è $0$. Il conucleo è $(A, 0)$, poiché il fascio dei quozienti è già un fascio. Qui $0$ e $(A, K)$ sono quasicoerenti, mentre $(0, K)$ e $(A, 0)$ non lo sono.
-2. È una coppia costituita da un $A$-modulo $M$ e un $B$-modulo $N$. Poiché $X = \operatorname{Spec}(A \times B)$, è anche un $(A \times B)$-modulo. Ha la forma $M \times N$, con gli idempotenti $(1, 0)$ e $(0, 1)$.
+2. È una coppia formata da un $A$-modulo $M$ e un $B$-modulo $N$. Poiché $X = \operatorname{Spec}(A \times B)$, è anche un $(A \times B)$-modulo. Ha la forma $M \times N$, con gli idempotenti $(1, 0)$ e $(0, 1)$.
 3. No. Su $D(2)$ il numero $2$ è invertibile in $\mathcal{O}$, ma la moltiplicazione per $2$ su $\mathbb{Z}$ non è biiettiva. Il fascio $\underline{\mathbb{Q}}$ è quasicoerente: è il fascio del modulo $\mathbb{Q}$, per la domanda 2 della sezione precedente.
-4. Prende il più grande tra i numeri $n_i$, tra i $n$ associati agli $m_i$ e tra i $r_{ij}$. Infiniti numeri non devono necessariamente ammettere uno massimo.
+4. Dove prende il più grande dei numeri $n_i$, degli $n$ degli $m_i$ e degli $r_{ij}$. Infiniti numeri possono non avere un massimo.
 :::
 
 ::: answer chk:qcoh-operations
-1. Sia $R = \Gamma(X, \mathcal{O}_X)$ e sia $g : X \to \operatorname{Spec} R$ il morfismo canonico. È quasicompatto e quasiseparato, perché il bersaglio è affine. Quindi $g_\ast\mathcal{F}$ è quasicoerente, con $\Gamma(X, \mathcal{F})$ come sezioni globali e $\Gamma(X_f, \mathcal{F})$ su $D(f)$. Seconda dimostrazione: nel @lem:qcoh-extend prendi $\mathcal{L} = \mathcal{O}_X$. La parte 1 dice che l'applicazione è iniettiva, e la parte 2 dice che è suriettiva.
+1. Sia $R = \Gamma(X, \mathcal{O}_X)$ e sia $g : X \to \operatorname{Spec} R$ il morfismo canonico. È quasicompatto e quasiseparato, perché il codominio è affine. Quindi $g_\ast\mathcal{F}$ è quasicoerente, con $\Gamma(X, \mathcal{F})$ come sezioni globali e $\Gamma(X_f, \mathcal{F})$ su $D(f)$. Seconda dimostrazione: nel @lem:qcoh-extend prendi $\mathcal{L} = \mathcal{O}_X$. La parte 1 dice che l'applicazione è iniettiva, e la parte 2 dice che è suriettiva.
 2. Non su $\operatorname{Spec}\mathbb{Z}$, poiché $\mathbb{Q}$ non è un gruppo abeliano finitamente generato. Sì su $\operatorname{Spec}\mathbb{Q}$.
-3. Il fascio $f_\ast\mathcal{O}$ è il fascio puntiforme $k$ nell'origine, il fascio di $k[t]/(t)$. Il fascio d'ideale è libero con generatore $t$. Quindi il suo pullback è uno spazio vettoriale di dimensione $1$.
+3. Il fascio $f_\ast\mathcal{O}$ è il fascio a grattacielo $k$ nell'origine, il fascio di $k[t]/(t)$. Il fascio di ideali è libero con generatore $t$. Quindi il suo pullback è uno spazio vettoriale di dimensione $1$.
 4. Sono i fasci dei sottogruppi finitamente generati di $\mathbb{Q}$, e questi sono i gruppi $\mathbb{Z}q$ con $q \in \mathbb{Q}$. I gruppi $\frac{1}{n!}\mathbb{Z}$ hanno unione $\mathbb{Q}$.
 :::
 
 ::: answer chk:qcoh-ideals
 1. Il punto è dato da $x_0 = 0$. Non appartiene a $U_0$, quindi $\mathcal{I}_x|_{U_0} = \mathcal{O}$. Su $U_1$ è l'ideale $(x_0/x_1)$ di $k[x_0/x_1]$. Entrambi sono liberi di rango $1$.
-2. è $0$ solo per $Z = X$, e $\mathcal{O}_X$ solo per $Z = \varnothing$. Questo segue dalla biiezione del @thm:qcoh-closed.
-3. è $X \sqcup X$, perché $\operatorname{Spec}(B \times B)$ è $\operatorname{Spec} B \sqcup \operatorname{Spec} B$ su ogni insieme affine $\operatorname{Spec} B$. Per $\mathcal{A} = 0$ è vuoto.
-4. Ogni funzione sul piano lessato si estende (@prop:aff-punctured), e lo stesso vale su ogni $D(f)$, come nella soluzione dell'@exr:qcoh-many-extensions. Quindi $j_\ast\mathcal{O}_U = \mathcal{O}_X$ e il suo spettro relativo è $X$. Il teorema restituisce $U$ solo se $j$ è affine. Non lo è, poiché $U$ non è affine.
+2. È $0$ solo per $Z = X$, e $\mathcal{O}_X$ solo per $Z = \varnothing$. Questo segue dalla biiezione del @thm:qcoh-closed.
+3. È $X \sqcup X$, perché $\operatorname{Spec}(B \times B)$ è $\operatorname{Spec} B \sqcup \operatorname{Spec} B$ su ogni insieme affine $\operatorname{Spec} B$. Per $\mathcal{A} = 0$ è vuoto.
+4. Ogni funzione sul piano privato dell'origine si estende (@prop:aff-punctured), e lo stesso vale su ogni $D(f)$, come nella soluzione dell'@exr:qcoh-many-extensions. Quindi $j_\ast\mathcal{O}_U = \mathcal{O}_X$ e il suo spettro relativo è $X$. Il teorema restituisce $U$ solo se $j$ è affine. Non lo è, poiché $U$ non è affine.
 :::
 
 ::: answer chk:qcoh-fibres
@@ -61,21 +61,21 @@ reviewed_by: ""
 1. Le sezioni sono le forme quadratiche in $x_0, \dots, x_3$ su $\mathbb{Z}$, un modulo libero di rango $\binom{5}{2} = 10$. Su $U_0$ si ha $x_0x_1 = (x_1/x_0)\,x_0^2$.
 2. Su $U_0$ l'elemento $x_0$ è un'unità e annulla $M$, quindi $M_{(x_0)} = 0$. Su $U_1$ si ottiene la parte di grado $0$ di $k[x_1, 1/x_1]$, cioè $k$. Quindi $\widetilde{M}$ è il fascio strutturale del punto $(0 : 1)$.
 3. Il fascio $\mathcal{O}(-1)$ è localmente libero, quindi la nuova successione è esatta: $0 \to \mathcal{O}(-2) \to \mathcal{O}(-1) \to i_\ast\mathcal{O}_Z \to 0$. Per l'ultimo termine abbiamo usato che $\mathcal{O}(-1)$ è libero vicino al punto $Z$. Le sezioni di $\mathcal{O}(-1)$ sono $0$, e le sezioni di $i_\ast\mathcal{O}_Z$ sono $k$.
-4. Il modulo $S/(x_1) = k[x_0]$. Tutti i ritorti del fascio di un punto sono isomorfi ad esso, quindi $\Gamma_\ast$ ha dimensione $1$ in ogni grado, anche in quelli negativi. È $k[x_0, 1/x_0]$.
+4. Il modulo $S/(x_1) = k[x_0]$. Tutti i twist del fascio di un punto sono isomorfi al fascio stesso, quindi $\Gamma_\ast$ ha dimensione $1$ in ogni grado, anche in quelli negativi. È $k[x_0, 1/x_0]$.
 :::
 
 ::: answer chk:qcoh-serre
-1. Il fascio d'ideale è isomorfo a $\mathcal{O}(-2)$, per moltiplicazione con la forma $x_0x_2 - x_1^2$. Quindi il torsione per $m$ è $\mathcal{O}(m - 2)$. È globalmente generato esattamente per $m \ge 2$.
+1. Il fascio di ideali è isomorfo a $\mathcal{O}(-2)$, con la moltiplicazione per la forma $x_0x_2 - x_1^2$. Quindi il twist per $m$ è $\mathcal{O}(m - 2)$. È globalmente generato esattamente per $m \ge 2$.
 2. Tutti. Intorno a $x$ il fascio $\mathcal{O}(m)$ è libero di rango $1$. Quindi $\kappa(x)(m) \cong \kappa(x)$, e la sezione $1$ lo genera.
 3. Siano gli $s_i$ generatori di $\mathcal{F}$ e i $t_j$ generatori di $\mathcal{G}$. I germi di $s_i \otimes t_j$ generano $\mathcal{F}_x \otimes \mathcal{G}_x$, e questa è la spiga del prodotto tensoriale per l'@eq:qcoh-tensor-stalk.
-4. Il torsione per $m$ ha il quoziente $\mathcal{O}(m - d)$ per ogni $d \ge 1$. Per $d > m$ questo fascio non è $0$ e ha solo la sezione $0$. Un quoziente di un fascio globalmente generato è globalmente generato, quindi il torsione per $m$ non lo è. Le somme su $d \le D$ sono coerenti, e il loro torsione per $D$ è globalmente generato. La loro unione è tutto il fascio.
+4. Il twist per $m$ ha il quoziente $\mathcal{O}(m - d)$ per ogni $d \ge 1$. Per $d > m$ questo fascio non è $0$ e ha solo la sezione $0$. Un quoziente di un fascio globalmente generato è globalmente generato, quindi il twist per $m$ non lo è. Le somme su $d \le D$ sono coerenti, e il loro twist per $D$ è globalmente generato. La loro unione è tutto il fascio.
 :::
 
 ::: answer chk:qcoh-computing
-1. Il modulo è $k[x, y]/(x) \oplus k[x, y]/(y)$. Il rango è $2$ nell'origine, $1$ sui due assi privi dell'origine, e $0$ altrove. Su $\mathbb{F}_p$ questi sono $1$, $2(p - 1)$ e $(p - 1)^2$ punti.
+1. Il modulo è $k[x, y]/(x) \oplus k[x, y]/(y)$. Il rango è $2$ nell'origine, $1$ sui due assi privati dell'origine, e $0$ altrove. Su $\mathbb{F}_p$ questi sono $1$, $2(p - 1)$ e $(p - 1)^2$ punti.
 2. Il rango di $\Phi(x)$ è al più $m$. Quindi il rango del conucleo è almeno $n - m$. È uguale a $n - m$ quando le prime $m$ righe sono la matrice identità.
 3. Il modulo ha base $1, x_0$. Quindi la dimensione è $1$ per $d = 0$ e $d = 1$, e $0$ altrimenti. Il fascio è $0$, perché una potenza di ogni $x_i$ annulla $M$.
-4. No. Prendi la matrice con l'unico elemento $x^p - x$. Si annulla in tutti i punti di $\mathbb{F}_p^2$, quindi il conucleo ha rango $1$ lì. Nel punto generico il rango è $0$. Un fascio localmente libero sul piano ha rango costante, perché il piano è connesso.
+4. No. Prendi la matrice con l'unico elemento $x^p - x$. Si annulla in tutti i punti di $\mathbb{F}_p^2$, quindi lì il conucleo ha rango $1$. Nel punto generico il rango è $0$. Un fascio localmente libero sul piano ha rango costante, perché il piano è connesso.
 :::
 
 ## Esercizi
@@ -85,11 +85,11 @@ Abbiamo $\mathbb{Z}/60 = \mathbb{Z}/4 \oplus \mathbb{Z}/3 \oplus \mathbb{Z}/5$. 
 :::
 
 ::: solution exr:qcoh-cubics
-Per il @thm:qcoh-sections i monomi di grado $3$ costituiscono una base: $x_0^3$, $x_0^2x_1$, $x_0^2x_2$, $x_0x_1^2$, $x_0x_1x_2$, $x_0x_2^2$, $x_1^3$, $x_1^2x_2$, $x_1x_2^2$, $x_2^3$. Sono $\binom{5}{2} = 10$. Una forma cubica si annulla in $(1 : 0 : 0)$ esattamente quando il suo coefficiente di $x_0^3$ è $0$. Quindi la dimensione è $9$.
+Per il @thm:qcoh-sections i monomi di grado $3$ formano una base: $x_0^3$, $x_0^2x_1$, $x_0^2x_2$, $x_0x_1^2$, $x_0x_1x_2$, $x_0x_2^2$, $x_1^3$, $x_1^2x_2$, $x_1x_2^2$, $x_2^3$. Sono $\binom{5}{2} = 10$. Una forma cubica si annulla in $(1 : 0 : 0)$ esattamente quando il suo coefficiente di $x_0^3$ è $0$. Quindi la dimensione è $9$.
 :::
 
 ::: solution exr:qcoh-cross-support
-Entrambi i supporti sono l'unione dei due assi. L'annullatore di $M$ è $(xy)$. L'annullatore di $N$ è $(x) \cap (y) = (xy)$. Il rango di $\widetilde{M}$ è $1$ sugli assi e $0$ altrove. Il rango di $\widetilde{N}$ è $2$ nell'origine, $1$ negli altri punti degli assi e $0$ altrove. Quindi i fasci non sono isomorfi, benché i supporti e gli annullatori coincidano.
+I due supporti sono tutti e due l'unione dei due assi. L'annullatore di $M$ è $(xy)$. L'annullatore di $N$ è $(x) \cap (y) = (xy)$. Il rango di $\widetilde{M}$ è $1$ sugli assi e $0$ altrove. Il rango di $\widetilde{N}$ è $2$ nell'origine, $1$ negli altri punti degli assi e $0$ altrove. Quindi i fasci non sono isomorfi, benché i supporti e gli annullatori coincidano.
 :::
 
 ::: solution exr:qcoh-pullback-z12
@@ -97,32 +97,32 @@ Per la parte 3 della @prop:qcoh-tilde-rules calcoliamo $B \otimes_{\mathbb{Z}} \
 :::
 
 ::: solution exr:qcoh-zero-fibres
-1. Se $\widetilde{M} = 0$, allora tutte le fibre sono $0$. Viceversa, le spighe $M_{\mathfrak{p}}$ sono finitamente generati, e $M_{\mathfrak{p}}/\mathfrak{p}M_{\mathfrak{p}} = 0$. Per il lemma di Nakayama $M_{\mathfrak{p}} = 0$ per ogni $\mathfrak{p}$. Quindi $\widetilde{M} = 0$.
+1. Se $\widetilde{M} = 0$, allora tutte le fibre sono $0$. Viceversa, le spighe $M_{\mathfrak{p}}$ sono finitamente generate, e $M_{\mathfrak{p}}/\mathfrak{p}M_{\mathfrak{p}} = 0$. Per il lemma di Nakayama $M_{\mathfrak{p}} = 0$ per ogni $\mathfrak{p}$. Quindi $\widetilde{M} = 0$.
 2. Ogni elemento di $\mathbb{Q}/\mathbb{Z}$ è annullato da un intero positivo, quindi $\mathbb{Q}/\mathbb{Z} \otimes \mathbb{Q} = 0$. La moltiplicazione per un primo $p$ su $\mathbb{Q}/\mathbb{Z}$ è suriettiva. Quindi $\mathbb{Q}/\mathbb{Z} \otimes \mathbb{F}_p = (\mathbb{Q}/\mathbb{Z})/p(\mathbb{Q}/\mathbb{Z}) = 0$. Il modulo non è $0$, quindi la parte 1 non vale per i moduli che non sono finitamente generati.
 :::
 
 ::: solution exr:qcoh-twists
 1. Il prodotto fornisce un morfismo $\mathcal{O}(e - d) \otimes \mathcal{O}(d) \to \mathcal{O}(e)$ (@prop:qcoh-twist). Quindi una sezione $s$ di $\mathcal{O}(e - d)$ su un aperto fornisce il morfismo $u \mapsto su$. Su $U_i$ un morfismo $\mathcal{O}(d) \to \mathcal{O}(e)$ manda la base $x_i^d$ in $ax_i^e$ per una funzione $a$. Questa è la moltiplicazione per $ax_i^{e - d}$. Quindi l'applicazione $\mathcal{O}(e - d) \to \mathcal{H}om(\mathcal{O}(d), \mathcal{O}(e))$ è un isomorfismo su ogni $U_i$.
-2. Sia $\mathcal{O}(d) \cong \mathcal{O}(e)$ con $d > e$. Tensorizza con $\mathcal{O}(-d)$ per ottenere $\mathcal{O} \cong \mathcal{O}(e - d)$. Il primo membro ha le sezioni $A \ne 0$. Il secondo membro ha solo la sezione $0$, perché $e - d < 0$ e $n \ge 1$. Questa è una contraddizione.
+2. Sia $\mathcal{O}(d) \cong \mathcal{O}(e)$ con $d > e$. Fai il prodotto tensoriale con $\mathcal{O}(-d)$: ottieni $\mathcal{O} \cong \mathcal{O}(e - d)$. Il primo membro ha le sezioni $A \ne 0$. Il secondo membro ha solo la sezione $0$, perché $e - d < 0$ e $n \ge 1$. Questa è una contraddizione.
 3. Per $d, e \ge 0$ è suriettiva: ogni monomio di grado $d + e$ è un prodotto di un monomio di grado $d$ e uno di grado $e$. Se $d < 0$ oppure $e < 0$, allora il primo membro è $0$. Quindi l'applicazione è suriettiva esattamente quando $\Gamma(\mathcal{O}(d + e)) = 0$, cioè quando $d + e < 0$. In sintesi, è suriettiva quando $d, e \ge 0$ oppure $d + e < 0$.
 :::
 
 ::: solution exr:qcoh-square-map
 1. Il morfismo appartiene a $k[t] \to k[x]$ con $t \mapsto x^2$. Per la parte 3 della @prop:qcoh-tilde-rules $f_\ast\mathcal{O}$ è il fascio del $k[t]$-modulo $k[x]$. Ogni polinomio è $a(x^2) + b(x^2)x$ per un'unica coppia $a, b$. Quindi $1, x$ è una base. Poiché $x \cdot 1 = x$ e $x \cdot x = t$, la matrice è
    $$ \begin{pmatrix} 0 & t \\ 1 & 0 \end{pmatrix} . $$
-2. Il fascio grattacielo in $x = 0$ è il fascio di $k[x]/(x)$. Come $k[t]$-modulo è $k[t]/(t)$, lo grattacielo in $t = 0$. Per $x = 1$ ottieni $k[t]/(t - 1)$, lo grattacielo in $t = 1$.
-3. Il fascio $\mathcal{F}$ appartiene a un modulo finitamente generato $N$ su $k[x]$ (@prop:qcoh-finite-type). Le sue localizzazioni sono liberi, quindi $N$ non ha torsione. Per il @cor:snf-torsion-free $N \cong k[x]^r$. Quindi $f_\ast\mathcal{F} \cong (f_\ast\mathcal{O})^r$ è libero di rango $2r$.
+2. Il fascio a grattacielo in $x = 0$ è il fascio di $k[x]/(x)$. Come $k[t]$-modulo è $k[t]/(t)$, il fascio a grattacielo in $t = 0$. Per $x = 1$ ottieni $k[t]/(t - 1)$, il fascio a grattacielo in $t = 1$.
+3. Il fascio $\mathcal{F}$ appartiene a un modulo finitamente generato $N$ su $k[x]$ (@prop:qcoh-finite-type). Le sue localizzazioni sono libere, quindi $N$ non ha torsione. Per il @cor:snf-torsion-free $N \cong k[x]^r$. Quindi $f_\ast\mathcal{F} \cong (f_\ast\mathcal{O})^r$ è libero di rango $2r$.
 :::
 
 ::: solution exr:qcoh-extension-by-zero
 1. Le applicazioni di restrizione di $\mathcal{O}_X$ rispettano gli ideali $\mathcal{J}(V)$, perché $V' \subseteq V \subseteq U$ implica $V' \subseteq U$. Quindi $\mathcal{J}$ è un prefascio di ideali. Sia $V = \bigcup V_i$ con $V_i$ non vuoti e sia $s \in \mathcal{O}_X(V)$ con restrizioni $s_i \in \mathcal{J}(V_i)$. Dobbiamo mostrare che $s \in \mathcal{J}(V)$. Se $V \subseteq U$, questo vale per definizione. Altrimenti qualche $V_i$ non è contenuto in $U$, quindi $s_i = 0$. La retta è integra, quindi $s = 0$. Perciò $\mathcal{J}$ è un sottofascio. La spiga in $x \in U$ è $\mathcal{O}_{X, x}$. Un punto $x \notin U$ non ha intorno contenuto in $U$, quindi la spiga è $0$.
-2. Lo spazio $X$ è affine e $\mathcal{J}(X) = 0$ perché $X \not\subseteq U$. Se $\mathcal{J}$ fosse quoziente-coerente, sarebbe $0$ per il @thm:qcoh-affine. Ma le sue spighe su $U$ non sono $0$.
+2. Lo spazio $X$ è affine e $\mathcal{J}(X) = 0$ perché $X \not\subseteq U$. Se $\mathcal{J}$ fosse quasicoerente, sarebbe $0$ per il @thm:qcoh-affine. Ma le sue spighe su $U$ non sono $0$.
 3. Per $V \subseteq U$ si ha $V \cap Z = \varnothing$, quindi $\mathcal{I}_Z(V) = \mathcal{O}_X(V) = \mathcal{J}(V)$. Per gli altri $V$ si ha $\mathcal{J}(V) = 0$.
 :::
 
 ::: solution exr:qcoh-onto-iso
 1. Questo si può verificare sugli aperti affini $V = \operatorname{Spec} A$ sui quali entrambi i fasci sono liberi. Lì $\varphi$ è una matrice quadrata $P$ su $A$ con $r$ righe. L'applicazione $A^r \to A^r$ è suriettiva (@cor:qcoh-sections-exact). Scegli le controimmagini dei vettori della base. Sono le colonne di una matrice $Q$ con $PQ = 1$. Quindi $\det P \cdot \det Q = 1$, il determinante di $P$ è un elemento invertibile e $P$ è invertibile.
-2. La moltiplicazione per $2$ su $\mathcal{O}$ su $\operatorname{Spec}\mathbb{Z}$ è iniettiva ma non suriettiva. Per rango infinito prendi lo spostamento su $\mathcal{O}^{(\mathbb{N})}$ su uno schema non vuoto, $(a_0, a_1, a_2, \dots) \mapsto (a_1, a_2, \dots)$. È suriettivo e il suo nucleo è $\mathcal{O}$.
+2. La moltiplicazione per $2$ su $\mathcal{O}$ in $\operatorname{Spec}\mathbb{Z}$ è iniettiva ma non suriettiva. Per il rango infinito prendi lo spostamento su $\mathcal{O}^{(\mathbb{N})}$ su uno schema non vuoto, $(a_0, a_1, a_2, \dots) \mapsto (a_1, a_2, \dots)$. È suriettivo e il suo nucleo è $\mathcal{O}$.
 :::
 
 ::: solution exr:qcoh-lean
@@ -163,7 +163,7 @@ Su carta: su $D(f)$ le sezioni sono $(M \oplus N)_f = M_f \oplus N_f$, e questo 
 | $5$ | $19.241$ | $5.715$ | $0.044$ |
 | $7$ | $41.167$ | $7.811$ | $0.022$ |
 
-Tutti sono vicini alle medie della parte 2.
+Sono tutte vicine alle medie della parte 2.
 :::
 
 ::: solution exr:qcoh-hom
@@ -195,21 +195,21 @@ Tutti sono vicini alle medie della parte 2.
 :::
 
 ::: solution exr:qcoh-many-extensions
-1. Sia $\mathfrak{m} = (x, y)$. Per ogni $n \ge 0$ il fascio dell'ideale $\mathfrak{m}^n$ è coerente. Su $D(x)$ e su $D(y)$ l'ideale contiene un elemento invertibile, quindi la restrizione a $U$ è $\mathcal{O}_U$. La fibra nell'origine è $\mathfrak{m}^n/\mathfrak{m}^{n + 1}$, con base data dai $n + 1$ monomi di grado $n$. Quindi i ranghi nell'origine sono diversi, e nessuna coppia di questi fasci è isomorfa.
+1. Sia $\mathfrak{m} = (x, y)$. Per ogni $n \ge 0$ il fascio dell'ideale $\mathfrak{m}^n$ è coerente. Su $D(x)$ e su $D(y)$ l'ideale contiene un elemento invertibile, quindi la restrizione a $U$ è $\mathcal{O}_U$. La fibra nell'origine è $\mathfrak{m}^n/\mathfrak{m}^{n + 1}$, con base data dagli $n + 1$ monomi di grado $n$. Quindi i ranghi nell'origine sono diversi, e questi fasci sono a due a due non isomorfi.
 2. L'aggiunzione fornisce un morfismo $\mathcal{E} \to j_\ast(\mathcal{E}|_U)$. Che questo sia un isomorfismo è una condizione locale su $X$, quindi possiamo restringerci a un insieme $D(f)$ su cui $\mathcal{E}$ è libero. Per somme dirette finite è sufficiente il caso $\mathcal{E} = \mathcal{O}$. Allora l'affermazione è $\mathcal{O}(D(f) \cap U) = A_f$ con $A = k[x, y]$. L'insieme $D(f) \cap U$ è $D(fx) \cup D(fy)$. Quindi le sezioni sono $A_{fx} \cap A_{fy}$ nel campo $k(x, y)$. Sia $a/x^n = b/y^m$ con $a, b \in A_f$. Allora $y^ma = x^nb$ nell'anello a fattorizzazione unica $A_f$. In esso $x$ è primo o invertibile, e non divide $y$ se è primo. Quindi $x^n$ divide $a$, e l'elemento appartiene ad $A_f$.
 
-Se $\mathcal{E}$ e $\mathcal{E}'$ sono due estensioni di uno stesso fascio $\mathcal{G}$ su $U$, entrambe localmente libere di rango finito, allora entrambe sono isomorfe a $j_\ast\mathcal{G}$.
+Se $\mathcal{E}$ e $\mathcal{E}'$ sono due estensioni di uno stesso fascio $\mathcal{G}$ su $U$, localmente libere di rango finito, allora sono tutte e due isomorfe a $j_\ast\mathcal{G}$.
 :::
 
 ::: hint exr:qcoh-curve-splitting
-Per la parte 3 costruisci un morfismo $\mathcal{F} \to i_{z\ast}T_z$ a partire da un'applicazione lineare tra le spighe in $z$. Gli anelli locali nei punti chiusi sono anelli di valutazione discreta, e lì la parte di torsione si stacca come somma diretta.
+Per la parte 3 costruisci un morfismo $\mathcal{F} \to i_{z\ast}T_z$ a partire da un'applicazione lineare tra le spighe in $z$. Gli anelli locali nei punti chiusi sono anelli di valutazione discreta, e lì la parte di torsione si stacca come addendo diretto.
 :::
 
 ::: solution exr:qcoh-curve-splitting
 Un punto chiuso $z$ non è il punto generico $\eta$. Quindi $\mathcal{O}_{X, z}$ è un dominio noetheriano integralmente chiuso, la cui dimensione è $1$. Per il @thm:dede-dvr è un anello di valutazione discreta, e quindi è un dominio a ideali principali.
 
-1. Sia $U = \operatorname{Spec} A$ e $M = \Gamma(U, \mathcal{F})$. Un elemento $m \in M$ è di torsione se $am = 0$ per qualche $a \ne 0$ in $A$. Gli elementi di torsione formano un sottomodulo $M'$. Per $f \ne 0$ si ha $(M_f)' = (M')_f$: se $a/f^i$ annulla $m/f^j$ e $a \ne 0$, allora $f^lam = 0$ per qualche $l$, quindi $m \in M'$. Sia $\mathcal{T}(V)$ l'insieme delle sezioni di $\mathcal{F}$ su $V$ con germe $0$ in $\eta$, per $V$ aperto e non vuoto. Questo è un fascio sottostante e su un affine $U$ coincide con il sottomodulo di torsione. Quindi $\mathcal{T}$ è quasicoerente per la parte 3 del @thm:qcoh-affine. È coerente, poiché $X$ è noetheriano. Allo stesso modo $\mathcal{T}_x$ è la torsione di $\mathcal{F}_x$ per ogni punto $x$. Quindi le spighe di $\mathcal{F}/\mathcal{T}$ sono finitamente generati e privi di torsione. In $\eta$ la spiga è uno spazio vettoriale, e in $z$ è un modulo sopra un dominio a ideali principali, quindi è libero per il @cor:snf-torsion-free. Per la @prop:qcoh-free-modules $\mathcal{F}/\mathcal{T}$ è localmente libero.
-2. Si ha $\mathcal{T}_\eta = 0$. Quindi il supporto di $\mathcal{T}$ è un chiuso che non contiene $\eta$ (@thm:qcoh-semicontinuous). Ha un numero finito di componenti irriducibili e poiché $\dim X = 1$ ciascuna di esse è un punto chiuso. Siano $z_1, \dots, z_q$ questi punti. Le applicazioni nei germe danno un morfismo da $\mathcal{T}$ alla somma diretta degli $i_{z_l\ast}T_{z_l}$. La spiga dello strato di grattacielo in $z_l$ è $T_{z_l}$ in $z_l$ e $0$ altrove, perché $z_l$ è chiuso. Quindi il morfismo è un isomorfismo su tutte le spighe.
+1. Sia $U = \operatorname{Spec} A$ e $M = \Gamma(U, \mathcal{F})$. Un elemento $m \in M$ è di torsione se $am = 0$ per qualche $a \ne 0$ in $A$. Gli elementi di torsione formano un sottomodulo $M'$. Per $f \ne 0$ si ha $(M_f)' = (M')_f$: se $a/f^i$ annulla $m/f^j$ e $a \ne 0$, allora $f^lam = 0$ per qualche $l$, quindi $m \in M'$. Sia $\mathcal{T}(V)$ l'insieme delle sezioni di $\mathcal{F}$ su $V$ con germe $0$ in $\eta$, per $V$ aperto e non vuoto. Questo è un sottofascio e su un aperto affine $U$ coincide con il sottomodulo di torsione. Quindi $\mathcal{T}$ è quasicoerente per la parte 3 del @thm:qcoh-affine. È coerente, poiché $X$ è noetheriano. Allo stesso modo $\mathcal{T}_x$ è la torsione di $\mathcal{F}_x$ per ogni punto $x$. Quindi le spighe di $\mathcal{F}/\mathcal{T}$ sono finitamente generate e prive di torsione. In $\eta$ la spiga è uno spazio vettoriale, e in $z$ è un modulo sopra un dominio a ideali principali, quindi è libero per il @cor:snf-torsion-free. Per la @prop:qcoh-free-modules $\mathcal{F}/\mathcal{T}$ è localmente libero.
+2. Si ha $\mathcal{T}_\eta = 0$. Quindi il supporto di $\mathcal{T}$ è un chiuso che non contiene $\eta$ (@thm:qcoh-semicontinuous). Ha un numero finito di componenti irriducibili e poiché $\dim X = 1$ ciascuna di esse è un punto chiuso. Siano $z_1, \dots, z_q$ questi punti. Le applicazioni che passano ai germi danno un morfismo da $\mathcal{T}$ alla somma diretta degli $i_{z_l\ast}T_{z_l}$. La spiga del fascio a grattacielo in $z_l$ è $T_{z_l}$ in $z_l$ e $0$ altrove, perché $z_l$ è chiuso. Quindi il morfismo è un isomorfismo su tutte le spighe.
 3. Per il @cor:snf-torsion-split esiste un'applicazione lineare $r_z : \mathcal{F}_z \to T_z$ che è l'identità su $T_z$. Per ogni aperto $V$ che contiene $z$ l'applicazione $s \mapsto r_z(s_z)$ dà un morfismo $\mathcal{F} \to i_{z\ast}T_z$. La somma su $z_1, \dots, z_q$ è un morfismo $r : \mathcal{F} \to \mathcal{T}$ per la parte 2. È l'identità su $\mathcal{T}$, poiché lo è sulle spighe. Quindi $\mathcal{F} = \mathcal{T} \oplus \ker r$, e $\ker r \cong \mathcal{F}/\mathcal{T}$.
 4. Sia $A = k[t^2, t^3]$ e $\mathfrak{m} = (t^2, t^3)$. Il fascio di $\mathfrak{m}$ non ha torsione. Nel punto generico ha rango $1$. La fibra nel punto di $\mathfrak{m}$ è $\mathfrak{m}/\mathfrak{m}^2$, con $\mathfrak{m}^2 = (t^4, t^5, t^6)$. Quindi il rango lì è $2$ e il fascio non è localmente libero.
 :::
@@ -220,7 +220,7 @@ Nella parte 4 supponi una relazione $\sum c_i s^{d_i}e_i \in sM_1$. Scegli $l$ c
 
 ::: solution exr:qcoh-line-bundles-sum
 1. L'anello $\Gamma(U_0, \mathcal{O}) = k[t]$ è un dominio a ideali principali. Il modulo $M_0$ è finitamente generato (@prop:qcoh-finite-type) e le sue localizzazioni sono libere di rango $r$. Quindi non ha torsione e per il @cor:snf-torsion-free è libero. Lo stesso vale per $M_1$ su $k[s]$. Inoltre $L = M_0[1/t] = M_1[1/s]$ è libero di rango $r$ su $R = k[t, 1/t]$.
-2. Poiché $e \in M_1[1/s]$, si ha $s^de \in M_1$ per ogni $d$ sufficientemente grande. Se $s^de \in M_1$, allora anche $s^{d + 1}e \in M_1$. Sia $e$ con coordinate $u_1, \dots, u_r \in R$ in una base di $M_1$. Alcuni $u_i$ non è $0$. Se $d$ è negativo e $|d|$ è grande, allora $s^du_i$ non sta in $k[s]$. Quindi esiste un minimo $d$.
+2. Poiché $e \in M_1[1/s]$, si ha $s^de \in M_1$ per ogni $d$ sufficientemente grande. Se $s^de \in M_1$, allora anche $s^{d + 1}e \in M_1$. Sia $e$ con coordinate $u_1, \dots, u_r \in R$ in una base di $M_1$. Qualche $u_i$ non è $0$. Se $d$ è negativo e $|d|$ è grande, allora $s^du_i$ non sta in $k[s]$. Quindi esiste un minimo $d$.
 3. Siano $g_1, \dots, g_r$ una base di $M_1$. Sia $C$ la matrice su $R$ che esprime $e_1, \dots, e_r$ in tale base. Entrambe le famiglie sono basi di $L$ su $R$. Quindi $\det C$ è un'unità di $R$, cioè $\det C = cs^{N}$ con $c \in k^\times$ e $N \in \mathbb{Z}$. Per un'altra base di $M_0$ il determinante cambia per un'unità di $k[t]$, cioè un elemento di $k^\times$. Quindi $N$ non dipende dalla base. Gli elementi $h_i = s^{d_i}e_i$ stanno in $M_1$ e la loro matrice ha elementi in $k[s]$ e determinante $cs^{N + \sum d_i}$. Quindi $\sum d_i \ge -N$ per ogni base. Un insieme non vuoto di interi limitato inferiormente ha un elemento minimo.
 4. Supponi che $\sum c_ih_i \in sM_1$ con $c_i \in k$, non tutti $0$. Scegli $l$ con $c_l \ne 0$ tale che $d_l$ sia il più grande possibile tra i $d_i$ con $c_i \ne 0$. Sia
    $$ e_l' = \sum_{c_i \neq 0} c_i\,t^{d_l - d_i}\,e_i . $$

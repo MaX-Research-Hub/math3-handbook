@@ -31,7 +31,7 @@ Sia $X$ uno spazio localmente anellato e $f \in \Gamma(X, \mathcal{O}_X)$. Poni 
 
 Quindi una funzione senza zeri è invertibile.
 
-Se $f(x) \ne 0$ allora $f_x \ne 0$, quindi $X_f \subseteq \operatorname{supp} f$. I due insiemi possono essere diversi. Per la funzione $\max(0, x)$ su $\mathbb{R}$ l'insieme $X_f$ è il semiasse aperto $x > 0$, mentre il supporto è il §semiorto chiuso $x \ge 0$. Confronta le due funzioni nella @fig:lrs-value.
+Se $f(x) \ne 0$ allora $f_x \ne 0$, quindi $X_f \subseteq \operatorname{supp} f$. I due insiemi possono essere diversi. Per la funzione $\max(0, x)$ su $\mathbb{R}$ l'insieme $X_f$ è il semiasse aperto $x > 0$, mentre il supporto è il semiasse chiuso $x \ge 0$. Confronta le due funzioni nella @fig:lrs-value.
 
 ::: figure fig:lrs-value {fig=g13-lrs-value width=0.95}
 A sinistra: una funzione continua $f$ su una retta con tre zeri, il suo valore in due punti, e l'aperto $X_f$ su cui esiste $1/f$. I punti vuoti non appartengono a $X_f$. A destra: la funzione $\varepsilon$ nel punto doppio. Il suo valore è $0$, quindi $X_\varepsilon$ è vuoto, ma il suo supporto è il punto. La freccia rappresenta la derivata, che il valore non vede.

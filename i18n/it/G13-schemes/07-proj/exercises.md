@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: exercise exr:prj-clear {level=1}
-Trova il vettore intero primitivo del punto $(3/4 : 5/6 : 1)$. Rispetto a quali primi una coordinata del punto diventa $0$? Dai le riduzioni in quei primi.
+Trova il vettore intero primitivo del punto $(3/4 : 5/6 : 1)$. Modulo quali primi una coordinata del punto diventa $0$? Dai le riduzioni modulo quei primi.
 :::
 
 ::: exercise exr:prj-point {level=1}
@@ -19,18 +19,18 @@ Sia $C = \operatorname{Proj} A[x, y, z]/(xz - y^2)$ su un anello $A$. Calcola gl
 :::
 
 ::: exercise exr:prj-irrelevant {level=1}
-Dimostra che $(x, y)$ è l alone ideale primo omogeneo di $k[x, y]$ che non è un punto di $\operatorname{Proj} k[x, y]$. Quali ideali primi omogenei di $A[x, y]$ restano esclusi per un anello $A$?
+Dimostra che $(x, y)$ è l'unico ideale primo omogeneo di $k[x, y]$ che non è un punto di $\operatorname{Proj} k[x, y]$. Quali ideali primi omogenei di $A[x, y]$ restano esclusi per un anello $A$?
 :::
 
 ::: exercise exr:prj-intersection {level=2}
 Siano $f$ e $g$ elementi omogenei di grado positivo di un anello graduato.
 
 1. Dimostra che $D_+(f) \cap D_+(g) = D_+(fg)$.
-2. Sia $f$ e $g$ dello stesso grado. Dimostra che $D_+(f + g) \subseteq D_+(f) \cup D_+(g)$ e fai un esempio in cui i due membri sono diversi.
+2. Siano $f$ e $g$ dello stesso grado. Dimostra che $D_+(f + g) \subseteq D_+(f) \cup D_+(g)$ e fai un esempio in cui i due membri sono diversi.
 :::
 
 ::: exercise exr:prj-empty {level=2}
-Dimostra che $\operatorname{Proj} S_\bullet$ è vuoto se e solo se ogni elemento di $S_+$ è nilpotente. Fai un esempio in cui $\operatorname{Proj} S_\bullet$ è vuoto e nessuna potenza dell'ideale $S_+$ è $0$.
+Dimostra che $\operatorname{Proj} S_\bullet$ è vuoto esattamente quando ogni elemento di $S_+$ è nilpotente. Fai un esempio in cui $\operatorname{Proj} S_\bullet$ è vuoto e nessuna potenza dell'ideale $S_+$ è $0$.
 :::
 
 ::: exercise exr:prj-p112 {level=2}
@@ -50,7 +50,7 @@ Siano $S_\bullet$ e $T_\bullet$ algebre graduate su $A$ con $S_0 = T_0 = A$, gen
 :::
 
 ::: exercise exr:prj-graph {level=3}
-Siano $X$ e $Y$ proiettivi su un campo $k$. Dimostra che ogni $k$-morfismo $u : X \to Y$ è proiettivo. Cosa usi riguardo a $Y$?
+Siano $X$ e $Y$ proiettivi su un campo $k$. Dimostra che ogni $k$-morfismo $u : X \to Y$ è proiettivo. Che cosa usi di $Y$?
 :::
 
 ::: exercise exr:prj-p23 {level=3}
@@ -58,11 +58,11 @@ Dimostra che $\mathbb{P}_A(2, 3) \cong \mathbb{P}^1_A$ per ogni anello $A$. L'an
 :::
 
 ::: exercise exr:prj-finite {level=3}
-Sia $B$ un'$A$-algebra finita. Dimostra che $\operatorname{Spec} B$ è proiettiva su $A$. Poi dimostra di nuovo il risultato senza la @prop:prj-quasi-proper: trova un ideale omogeneo $I$ tale che $\operatorname{Proj} A[x_0, \dots, x_r]/I$ sia $\operatorname{Spec} B$, e mostra che non ci sono punti con $x_0 = 0$.
+Sia $B$ una $A$-algebra finita. Dimostra che $\operatorname{Spec} B$ è proiettivo su $A$. Poi dimostra di nuovo il risultato senza la @prop:prj-quasi-proper: trova un ideale omogeneo $I$ tale che $\operatorname{Proj} A[x_0, \dots, x_r]/I$ sia $\operatorname{Spec} B$, e mostra che non ci sono punti con $x_0 = 0$.
 :::
 
 ::: exercise exr:prj-principal {level=3}
-Sia $f$ un elemento di un anello $A$ che non è zero divisore. Dimostra che lo scoppiamento di $\operatorname{Spec} A$ rispetto a $(f)$ è un isomorfismo. Qual è lo scoppiamento di $\operatorname{Spec} k[x, y]/(xy)$ rispetto a $(x)$?
+Sia $f$ un elemento di un anello $A$ che non è un divisore dello zero. Dimostra che lo scoppiamento di $\operatorname{Spec} A$ rispetto a $(f)$ è un isomorfismo. Qual è lo scoppiamento di $\operatorname{Spec} k[x, y]/(xy)$ rispetto a $(x)$?
 :::
 
 ::: exercise exr:prj-hilbert {level=3}
@@ -89,8 +89,8 @@ Dimostra in Lean che un'immersione chiusa seguita da un morfismo proprio è prop
 
 ## Approfondimenti
 
-1. Un amico dice che $\operatorname{Proj}$ è $\operatorname{Spec}$ degli ideali omogenei. Cosa c'è di giusto, e cosa si perde con l'ideale irrilevante?
-2. Gli ideali $(x)$ e $(x^2, xy)$ sono diversi ma danno un punto. È un difetto del linguaggio, oppure aiuta?
-3. Quale preferiresti usare per dimostrate che un morfismo è proprio: un embedding in $\mathbb{P}^n_S$ o il criterio valutativo? Trova un caso per ciascuno.
+1. Un amico dice che $\operatorname{Proj}$ è $\operatorname{Spec}$ con gli ideali omogenei. Che cosa c'è di giusto, e che cosa si perde con l'ideale irrilevante?
+2. Gli ideali $(x)$ e $(x^2, xy)$ sono diversi ma danno lo stesso punto. È un difetto del linguaggio, oppure è utile?
+3. Che cosa preferiresti usare per dimostrare che un morfismo è proprio: un embedding in $\mathbb{P}^n_S$ o il criterio valutativo? Trova un caso per ciascuno.
 
 Progetto: scegli una superficie $uy = x^m$ e trova ideali di $k[x, y]$ il cui scoppiamento abbia questa superficie come pezzo. Poi fai lo scoppiamento del suo punto singolare, e continua finché tutti i pezzi sono piani.

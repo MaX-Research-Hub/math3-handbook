@@ -35,7 +35,7 @@ Sia $S$ uno schema noetheriano integro e $X \to S$ un morfismo di tipo finito. A
 :::
 
 ::: proof
-Possiamo prendere $S = \operatorname{Spec} A$. Copri $X$ con un numero finito di aperti affini $\operatorname{Spec} B_i$, e sia $a$ il prodotto degli elementi $a_i \neq 0$ tali che $(B_i)_{a_i}$ sia libero su $A_{a_i}$. Allora $V = D(a)$ funziona.
+Possiamo prendere $S = \operatorname{Spec} A$. Ricopri $X$ con un numero finito di aperti affini $\operatorname{Spec} B_i$, e sia $a$ il prodotto degli elementi $a_i \neq 0$ tali che $(B_i)_{a_i}$ sia libero su $A_{a_i}$. Allora $V = D(a)$ funziona.
 :::
 
 Una base ridotta è necessaria. Per $S = \operatorname{Spec} k[\varepsilon]$ con $\varepsilon^2 = 0$ e $X = \operatorname{Spec} k$, l'unico aperto non vuoto è $S$, e $k$ non è piatto su $k[\varepsilon]$: tensore dell'inclusione $(\varepsilon) \to k[\varepsilon]$ con $k$ dà l'applicazione nulla $k \to k$.

@@ -115,7 +115,7 @@ Sia $A$ un anello e $X = \operatorname{Spec} A$.
 L'anello $A_{\mathfrak{p}}$ è locale con ideale massimale $\mathfrak{p}A_{\mathfrak{p}}$ (@prop:lclz-local). Il suo campo residuo è $\kappa(x)$, e la classe del germe di $f \in A$ in esso è $f(x)$.
 :::
 
-La stessa dimostrazione funziona per un modulo. Con $M(U)$ al posto di $\mathcal{O}(U)$ essa dà un fascio di gruppi abeliani su $X$ con valori $M_f$ sugli insiemi $D(f)$ e spighe $M_{\mathfrak{p}}$. Per l'anello di una varietà affina, l'equazione $\Gamma(X, \mathcal{O}_X) = A$ è il @thm:mrat-affine-regular: una funzione che è regolare in ogni punto è un polinomio.
+La stessa dimostrazione funziona per un modulo. Con $M(U)$ al posto di $\mathcal{O}(U)$ essa dà un fascio di gruppi abeliani su $X$ con valori $M_f$ sugli insiemi $D(f)$ e spighe $M_{\mathfrak{p}}$. Per l'anello di una varietà affine, l'equazione $\Gamma(X, \mathcal{O}_X) = A$ è il @thm:mrat-affine-regular: una funzione che è regolare in ogni punto è un polinomio.
 
 ::: definition def:aff-affine-scheme (Fascio strutturale e schema affine)
 Il fascio $\mathcal{O}_X$ del @thm:aff-structure-sheaf è il fascio strutturale dello **spettro di un anello** $X = \operatorname{Spec} A$. D'ora in poi $\operatorname{Spec} A$ indica lo spazio localmente anellato $(\operatorname{Spec} A, \mathcal{O}_{\operatorname{Spec} A})$. Uno **schema affine** è uno spazio localmente anellato isomorfo a $\operatorname{Spec} A$ per un qualche anello $A$. Un *morfismo di schemi affini* è un morfismo di spazi localmente anellati.

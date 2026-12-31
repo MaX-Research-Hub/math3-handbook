@@ -27,7 +27,7 @@ Sia $X$ la curva $y^2 = x^3 + x^2$ su $\mathbb{F}_5$. Trova tutti i punti di $X$
 Sia $d$ un intero non quadrato perfetto e sia $B = \mathbb{Z}[\sqrt{d}]$.
 
 1. Trova $\Omega_{B/\mathbb{Z}}$, il numero dei suoi elementi e la sua lunghezza come gruppo abeliano.
-2. Rispetto a quali primi $\operatorname{Spec} B \to \operatorname{Spec}\mathbb{Z}$ è étale?
+2. Sopra quali primi $\operatorname{Spec} B \to \operatorname{Spec}\mathbb{Z}$ è étale?
 3. Ripeti per $\mathbb{Z}[\frac{1 + \sqrt{5}}{2}]$ e confronta con $\mathbb{Z}[\sqrt{5}]$.
 :::
 
@@ -51,34 +51,34 @@ Sia $k$ un campo e sia $m : \mathbb{A}^2_k \to \mathbb{A}^1_k$ il morfismo $(x, 
 Siano $X$ e $Y$ schemi su $S$, e siano $p$ e $q$ le proiezioni di $X \times_S Y$.
 
 1. Dimostra che $\Omega_{X \times_S Y/S} \cong p^\ast\Omega_{X/S} \oplus q^\ast\Omega_{Y/S}$.
-2. Sia $X$ e $Y$ liscio su un campo $k$, di dimensioni relative $a$ e $b$. Dimostra che $\omega_{X \times Y} \cong p^\ast\omega_X \otimes q^\ast\omega_Y$. Cosa è $\omega$ per $\mathbb{P}^1_k \times \mathbb{P}^1_k$?
+2. Siano $X$ e $Y$ lisci su un campo $k$, di dimensioni relative $a$ e $b$. Dimostra che $\omega_{X \times Y} \cong p^\ast\omega_X \otimes q^\ast\omega_Y$. Che cos'è $\omega$ per $\mathbb{P}^1_k \times \mathbb{P}^1_k$?
 :::
 
 ::: exercise exr:smo-lean {level=2 lean=true}
-Enuncia e dimostra in Lean che il modulo delle differenziali di un anello polinomiale $R[x_i : i \in I]$ su $R$ è libero.
+Enuncia e dimostra in Lean che il modulo dei differenziali di un anello di polinomi $R[x_i : i \in I]$ su $R$ è libero.
 :::
 
 ::: lean exr:smo-lean
 :::
 
 ::: exercise exr:smo-fifty {level=2 compute=true}
-1. Trova i primi cattivi delle $50$ curve $y^2 + y = x^3 + ax + b$ con $-2 \le a \le 2$ e $0 \le b \le 9$. Per quante di esse $3$ è brutto? Quante ne hanno solo uno brutto?
-2. Dimostra che $p$ è brutto esattamente quando $p$ divide $64a^3 + 27(4b + 1)^2$.
+1. Trova i primi cattivi delle $50$ curve $y^2 + y = x^3 + ax + b$ con $-2 \le a \le 2$ e $0 \le b \le 9$. Per quante di esse $3$ è cattivo? Quante ne hanno uno solo?
+2. Dimostra che $p$ è cattivo esattamente quando $p$ divide $64a^3 + 27(4b + 1)^2$.
 :::
 
 ::: exercise exr:smo-open-diagonal {level=3}
-1. Sia $f : X \to S$ localmente di tipo finito. Dimostra che $f$ è non diramato esattamente quando il diagonale $\Delta : X \to X \times_S X$ è un'immersione aperta.
+1. Sia $f : X \to S$ localmente di tipo finito. Dimostra che $f$ è non ramificato esattamente quando la diagonale $\Delta : X \to X \times_S X$ è un'immersione aperta.
 2. Sia $i : Y \to X$ un'immersione chiusa che è étale. Dimostra che $i$ è anche un'immersione aperta.
 :::
 
 ::: exercise exr:smo-etale-maps {level=3}
-Siano $X$ e $Y$ étale su $S$. Dimostra che ogni $S$-morfismo $h : X \to Y$ è étale. Quale parte dell'ipotesi su $Y$ viene usata nella dimostrazione?
+Siano $X$ e $Y$ étale su $S$. Dimostra che ogni $S$-morfismo $h : X \to Y$ è étale. Quale parte dell'ipotesi su $Y$ si usa nella dimostrazione?
 :::
 
 ::: exercise exr:smo-not-reduced {level=3}
 Sia $k = \mathbb{F}_p(t)$, sia $X = \operatorname{Spec} k[x, y]/(x^p - ty^p)$ e sia $U \subset X$ l'aperto $y \neq 0$.
 
-1. Trova gli anelli locali di $U$ e dimostra che $U$ è regolare di dimensione $1$. $X$ è regolare nell'origine?
+1. Trova gli anelli locali di $U$ e dimostra che $U$ è regolare di dimensione $1$. Lo schema $X$ è regolare nell'origine?
 2. Sia $k' = k(t^{1/p})$. Dimostra che $U \times_k \operatorname{Spec} k'$ non è ridotto, e che $X$ non è liscio su $k$ in nessun punto.
 3. Ora sia $k = \mathbb{F}_p(s, t)$. Dimostra che la curva proiettiva $x^p + sy^p + tz^p = 0$ in $\mathbb{P}^2_k$ è regolare e non liscia in nessun punto.
 :::
@@ -100,10 +100,10 @@ Sia $X$ uno schema connesso e non vuoto, e sia $f : X \to \operatorname{Spec}\ma
 3. Usa un teorema della teoria dei numeri per dimostrare che $f$ è un isomorfismo. Quindi $\operatorname{Spec}\mathbb{Z}$ non ha alcun rivestimento étale finito connesso di grado maggiore di $1$.
 :::
 
-## Approfondimenti
+## Approfondimento
 
 1. «Regolare è una proprietà di uno spazio, liscio è una proprietà di una famiglia.» Spiega questo a un amico con $\operatorname{Spec}\mathbb{Z}[i]$ e con $x^p = t$.
 2. La derivata di $x^p$ è $0$ in caratteristica $p$, ma $x^p$ non è costante. Quali enunciati di analisi falliscono per questo motivo? Quali enunciati di questo capitolo richiedono un campo perfetto?
-3. Un topologo chiama un'applicazione un rivestimento se è localmente un prodotto con uno spazio discreto. Cosa mantiene «étale» di questa nozione, e cosa rinuncia?
+3. Un topologo chiama un'applicazione un rivestimento se è localmente un prodotto con uno spazio discreto. Che cosa conserva «étale» di questa nozione, e a che cosa rinuncia?
 
 Progetto: scegli una curva $y^2 = x^3 + ax + b$ con $a$ e $b$ interi, e trova i suoi primi cattivi con il programma. In ogni punto singolare trova i vettori tangenti e la forma di grado $2$ nell'equazione in quel punto. È un prodotto di due forme lineari su $\mathbb{F}_p$, su $\mathbb{F}_{p^2}$, oppure è un quadrato? Fai una tabella per dieci curve.

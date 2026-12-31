@@ -42,4 +42,4 @@ Cinque libri ricoprono gran parte del materiale di questo, ciascuno con il propr
 - D. Eisenbud e J. Harris, *Geometria degli schemi*, è un libro di esempi: punti doppi, famiglie, limiti piatti e schemi su $\mathbb{Z}$, con molte figure.
 - D. Mumford, *Il libro rosso delle varietà e degli schemi*, passa dalle varietà agli schemi in tre capitoli, e mostra le figure dietro le definizioni.
 
-Rileggi i tuoi appunti con una domanda in mente. Per ogni teorema, sopravvive a un cambio di base? Le fibre ridotte possono diventare punti doppi quando estendi il campo, e uno schema connesso può spezzarsi in pezzi. La properità e la liscezza sopravvivono. Quindi un enunciato su una curve su $\mathbb{Q}$ spesso ha una forma migliore come enunciato su una famiglia su $\mathbb{Z}$.
+Rileggi i tuoi appunti con una domanda in mente. Per ogni teorema, sopravvive a un cambio di base? Le fibre ridotte possono diventare punti doppi quando estendi il campo, e uno schema connesso può spezzarsi in pezzi. La proprietà e la liscezza sopravvivono. Quindi un enunciato su una curve su $\mathbb{Q}$ spesso ha una forma migliore come enunciato su una famiglia su $\mathbb{Z}$.

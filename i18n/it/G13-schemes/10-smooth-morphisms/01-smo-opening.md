@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Un numero con quadrato nullo
 
-Sia $A$ un anello. Nei numeri duali $A[\varepsilon]$ si ha $\varepsilon^2 = 0$ (@def:aff-thickening). Quindi $(a + \varepsilon)^m = a^m + ma^{m - 1}\varepsilon$, perché tutti gli altri termini del teorema binomiale contengono $\varepsilon^2$. Per un polinomio $f \in A[x]$ sia $f'$ il polinomio con $mx^{m - 1}$ al posto di ogni $x^m$. Sommando si ottiene
+Sia $A$ un anello. Nei numeri duali $A[\varepsilon]$ si ha $\varepsilon^2 = 0$ (@def:aff-thickening). Quindi $(a + \varepsilon)^m = a^m + ma^{m - 1}\varepsilon$, perché tutti gli altri termini del teorema binomiale contengono $\varepsilon^2$. Per un polinomio $f \in A[x]$ sia $f'$ il polinomio con $mx^{m - 1}$ al posto di ogni $x^m$. Sommando ottieni
 $$ f(a + b\varepsilon) = f(a) + f'(a)\,b\,\varepsilon \qquad (a, b \in A) . $$ {#eq:smo-dual}
 Questa è la formula di Taylor, ed è esatta. Vale su ogni anello, anche dove $m = 0$ in $A$.
 
@@ -42,15 +42,15 @@ Per il grafico nella @fig:smo-opening il programma restituisce $f(2 + \varepsilo
 
 Sia $k$ un campo, $g \in k[x, y]$, e $(a, b)$ un punto con coordinate in $k$ sulla curva $g = 0$. Un morfismo da $\operatorname{Spec} k[\varepsilon]$ alla curva che parte da $(a, b)$ è una soluzione $(a + u\varepsilon, b + v\varepsilon)$ di $g = 0$. Per l'@eq:smo-dual, per ogni variabile questo significa
 $$ \frac{\partial g}{\partial x}(a, b)\,u + \frac{\partial g}{\partial y}(a, b)\,v = 0 . $$ {#eq:smo-tangent}
-Quindi i vettori tangenti in un punto formano uno spazio vettoriale, di dimensione $1$ o $2$. La dimensione è $2$ esattamente quando entrambe le derivate si annullano nel punto.
+Quindi i vettori tangenti in un punto formano uno spazio vettoriale, di dimensione $1$ o $2$. La dimensione è $2$ esattamente quando tutte e due le derivate si annullano nel punto.
 
 ::: example ex:smo-tangent-line (Una curva con una retta tangente in ogni punto)
-Sia $g = y^2 - x^3 + x$. Le derivate sono $1 - 3x^2$ e $2y$. Supponi che la caratteristica di $k$ sia diversa da $2$, e che entrambe si annullino in $(a, b)$. Allora $b = 0$, quindi $a \in \{0, 1, -1\}$. Ma $1 - 3a^2$ vale $1$ oppure $-2$ in quei punti, e non è $0$. Quindi la curva $y^2 = x^3 - x$ ha una retta tangente in ogni punto con coordinate in $k$.
+Sia $g = y^2 - x^3 + x$. Le derivate sono $1 - 3x^2$ e $2y$. Supponi che la caratteristica di $k$ sia diversa da $2$, e che si annullino tutte e due in $(a, b)$. Allora $b = 0$, quindi $a \in \{0, 1, -1\}$. Ma $1 - 3a^2$ vale $1$ oppure $-2$ in quei punti, e non è $0$. Quindi la curva $y^2 = x^3 - x$ ha una retta tangente in ogni punto con coordinate in $k$.
 
 In caratteristica $2$ le derivate sono $1 + x^2 = (1 + x)^2$ e $0$. Si annullano in $(1, 0)$, e questo punto sta sulla curva. Lì ogni vettore $(u, v)$ è un vettore tangente.
 :::
 
-Le coordinate sono numeri interi, quindi la curva vive su $\mathbb{Z}$, e abbiamo una curva per ogni primo. Il primo $2$ è diverso dagli altri. Il nostro obiettivo è un linguaggio in cui questo sia un enunciato su un unico morfismo $X \to \operatorname{Spec}\mathbb{Z}$. Per questo abbiamo bisogno delle derivate di una funzione prima di scegliere un punto.
+Le coordinate sono numeri interi, quindi la curva vive su $\mathbb{Z}$, e c'è una curva per ogni primo. Il primo $2$ è diverso dagli altri. Il nostro obiettivo è un linguaggio in cui questo sia un enunciato su un unico morfismo $X \to \operatorname{Spec}\mathbb{Z}$. Per questo servono le derivate di una funzione prima di scegliere un punto.
 
 ::: check chk:smo-opening
 1. Calcola $f(1 + \varepsilon)$ per $f = x^4 + x$ su $\mathbb{Z}/6$. Quanto vale $f'(1)$?

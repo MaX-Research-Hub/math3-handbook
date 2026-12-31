@@ -65,7 +65,7 @@ Sopra un campo di caratteristica $p$ lo schema $\mu_p = \operatorname{Spec} k[x]
 Sia $k$ un campo di caratteristica $0$ e $G$ uno schema in gruppi localmente di tipo finito su $k$. Allora $G$ è liscio su $k$.
 :::
 
-Per una dimostrazione vedi [@stacksproject2026, Tag 047N]. L'idea è che dopo un cambio di base a un chiusura algebrica di $k$ le traslazioni mandano $e$ in ogni altro punto chiuso, quindi il fascio delle differenziali è libero, e in caratteristica $0$ un fascio di differenziali libero dà la liscezza. Quindi un sistema di equazioni polinomiali su $\mathbb{Q}$ le cui soluzioni formano un gruppo in ogni $\mathbb{Q}$-algebra definisce uno schema liscio. Non bisogna calcolare alcuna derivata.
+Per una dimostrazione vedi [@stacksproject2026, Tag 047N]. L'idea è che dopo un cambio di base a un chiusura algebrica di $k$ le traslazioni mandano $e$ in ogni altro punto chiuso, quindi il fascio dei differenziali è libero, e in caratteristica $0$ un fascio di differenziali libero dà la liscezza. Quindi un sistema di equazioni polinomiali su $\mathbb{Q}$ le cui soluzioni formano un gruppo in ogni $\mathbb{Q}$-algebra definisce uno schema liscio. Non bisogna calcolare alcuna derivata.
 
 Lo spazio tangente $T_eG$ di uno schema in gruppi su $k$ è uno spazio vettoriale, e per l'@ex:fop-tangent-groups consiste in tutte le matrici per $\operatorname{GL}_n$. Il commutatore delle matrici deriva dal gruppo e rende $T_eG$ un'algebra di Lie (A9).
 

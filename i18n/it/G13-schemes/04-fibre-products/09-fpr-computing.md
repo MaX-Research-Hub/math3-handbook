@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## La forma di una fibra
 
-Sia $f \in \mathbb{Z}[x]$ e $X = \operatorname{Spec}\mathbb{Z}[x]/(f)$. La fibra sopra $p$ è $\operatorname{Spec}\mathbb{F}_p[x]/(\bar f)$, con $\bar f$ la riduzione di $f$ modulo $p$. Nella @sec:aff-fibres abbiamo trovato i suoi punti dai fattori irriducibili di $\bar f$. Spesso ci serve solo la forma della fibra: quanti punti hanno campo residuo $\mathbb{F}_{p^d}$ e molteplicità $e$? I punti con valori in $\mathbb{F}_{p^d}$ rispondono a questa domanda senza una fattorizzazione. Gli elementi di $\mathbb{F}_{p^d}$ sono le radici di $x^{p^d} - x$, che non ha radici multiple. Quindi $\gcd(\bar f, x^{p^d} - x)$ è il prodotto dei fattori irriducibili monici distinti di $\bar f$ il cui grado divide $d$.
+Sia $f \in \mathbb{Z}[x]$ e $X = \operatorname{Spec}\mathbb{Z}[x]/(f)$. La fibra sopra $p$ è $\operatorname{Spec}\mathbb{F}_p[x]/(\bar f)$, con $\bar f$ la riduzione di $f$ modulo $p$. Nella @sec:aff-fibres abbiamo trovato i suoi punti dai fattori irriducibili di $\bar f$. Spesso ci serve solo la forma della fibra: quanti punti hanno campo residuo $\mathbb{F}_{p^d}$ e molteplicità $e$? I punti con valori in $\mathbb{F}_{p^d}$ rispondono a questa domanda senza una fattorizzazione. Gli elementi di $\mathbb{F}_{p^d}$ sono le radici di $x^{p^d} - x$, che non ha radici multiple. Quindi $\gcd(\bar f, x^{p^d} - x)$ è il prodotto dei fattori monici irriducibili distinti di $\bar f$ il cui grado divide $d$.
 
 ::: algorithm alg:fpr-fibre (La forma di una fibra)
 *Input:* $f \in \mathbb{Z}[x]$ e un numero primo $p$ con $\bar f \ne 0$. *Output:* per ogni $d$ e $e$ il numero $n_{d, e}$ dei punti di $\operatorname{Spec}\mathbb{F}_p[x]/(\bar f)$ con campo residuo $\mathbb{F}_{p^d}$ e molteplicità $e$.

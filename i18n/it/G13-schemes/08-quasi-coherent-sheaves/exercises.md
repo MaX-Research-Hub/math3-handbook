@@ -28,7 +28,7 @@ Sia $\mathcal{F}$ il fascio di $\mathbb{Z}/12$ su $\operatorname{Spec}\mathbb{Z}
 :::
 
 ::: exercise exr:qcoh-twists {level=2}
-Sia $A \ne 0$ un anello, e siano $\mathcal{O}(d)$ e $\mathcal{O}(e)$ dei fasci su $\mathbb{P}^n_A$ con $n \ge 1$.
+Sia $A \ne 0$ un anello, e siano $\mathcal{O}(d)$ e $\mathcal{O}(e)$ fasci su $\mathbb{P}^n_A$ con $n \ge 1$.
 
 1. Dimostra che $\mathcal{H}om(\mathcal{O}(d), \mathcal{O}(e)) \cong \mathcal{O}(e - d)$.
 2. Dimostra che $\mathcal{O}(d) \cong \mathcal{O}(e)$ solo per $d = e$.
@@ -39,7 +39,7 @@ Sia $A \ne 0$ un anello, e siano $\mathcal{O}(d)$ e $\mathcal{O}(e)$ dei fasci s
 Sia $k$ un campo e $f : \mathbb{A}^1_k \to \mathbb{A}^1_k$ il morfismo $x \mapsto x^2$. Sia $t$ la coordinata del codominio.
 
 1. Dimostra che $f_\ast\mathcal{O}$ è libero di rango $2$. Trova la matrice della moltiplicazione per $x$ su di esso.
-2. Trova le immagini dirette dei fasci a gradino nei punti $x = 0$ e $x = 1$.
+2. Trova le immagini dirette dei fasci a grattacielo nei punti $x = 0$ e $x = 1$.
 3. Sia $\mathcal{F}$ localmente libero di rango $r$ sul dominio. Dimostra che $f_\ast\mathcal{F}$ è localmente libero di rango $2r$.
 :::
 
@@ -64,7 +64,7 @@ Enuncia e dimostra in Lean che il fascio della somma diretta $M \oplus N$ di due
 :::
 
 ::: exercise exr:qcoh-random-strata {level=2 compute=true}
-Prendi una matrice con $n$ righe e $m$ colonne le cui elementi sono $a + bx + cy$ con $a, b, c \in \mathbb{F}_p$.
+Prendi una matrice con $n$ righe e $m$ colonne i cui elementi sono $a + bx + cy$ con $a, b, c \in \mathbb{F}_p$.
 
 1. Considera tutte le $p^{3mn}$ matrici di questo tipo. Dimostra che il numero medio di punti di $\mathbb{F}_p^2$ nei quali il conucleo ha rango $r$ è $p^2 N_{n - r}/p^{mn}$. Qui $N_s$ è il numero delle matrici di rango $s$ su $\mathbb{F}_p$ con $n$ righe e $m$ colonne.
 2. Calcola le medie per $n = m = 2$ e $p = 3, 5, 7$.
@@ -72,7 +72,7 @@ Prendi una matrice con $n$ righe e $m$ colonne le cui elementi sono $a + bx + cy
 :::
 
 ::: exercise exr:qcoh-hom {level=3}
-Siano $\mathcal{F}$ e $\mathcal{G}$ dei fasci quasicoerenti su uno schema $X$.
+Siano $\mathcal{F}$ e $\mathcal{G}$ fasci quasicoerenti su uno schema $X$.
 
 1. Sia $\mathcal{F}$ di presentazione finita. Dimostra che $\mathcal{H}om(\mathcal{F}, \mathcal{G})$ è quasicoerente.
 2. Sia $X$ localmente noetheriano, e siano $\mathcal{F}$ e $\mathcal{G}$ coerenti. Dimostra che $\mathcal{H}om(\mathcal{F}, \mathcal{G})$ è coerente.
@@ -84,7 +84,7 @@ Sia $f : X \to Y$ un morfismo di spazi anellati, $\mathcal{F}$ un $\mathcal{O}_X
 
 1. Costruisci un morfismo $f_\ast\mathcal{F} \otimes \mathcal{E} \to f_\ast(\mathcal{F} \otimes f^\ast\mathcal{E})$, e dimostra che è un isomorfismo.
 2. Sia $f : \mathbb{P}^n_A \to \operatorname{Spec} A$. Trova $\Gamma(\mathbb{P}^n_A, f^\ast\widetilde{P})$ per un $A$-modulo libero di tipo finito $P$.
-3. Sia $f$ l'inclusione del piano privato nel piano. Dimostra che la parte 1 fallisce per $\mathcal{F} = \mathcal{O}$ e il fascio a gradino $\mathcal{E} = \kappa(0)$ dell'origine.
+3. Sia $f$ l'inclusione nel piano del piano privato dell'origine. Dimostra che la parte 1 fallisce per $\mathcal{F} = \mathcal{O}$ e il fascio a grattacielo $\mathcal{E} = \kappa(0)$ dell'origine.
 :::
 
 ::: exercise exr:qcoh-infinite-union {level=3}
@@ -92,13 +92,13 @@ Sia $X$ l'unione disgiunta degli schemi $X_n = \operatorname{Spec}\mathbb{Z}$ pe
 
 1. Dimostra che $f_\ast\mathcal{O}_X$ non è quasicoerente.
 2. Quale ipotesi del @thm:qcoh-direct-image fallisce, e quale vale?
-3. Sia $\mathcal{F}$ il fascio su $X$ associato a $\mathbb{Z}/2$ su ogni $X_n$. È $f_\ast\mathcal{F}$ quasicoerente?
+3. Sia $\mathcal{F}$ il fascio su $X$ associato a $\mathbb{Z}/2$ su ogni $X_n$. $f_\ast\mathcal{F}$ è quasicoerente?
 :::
 
 ::: exercise exr:qcoh-large-degrees {level=3}
 Sia $A$ un anello, $S = A[x_0, \dots, x_n]$, e $M$ un $S$-modulo graduato. Per $e \in \mathbb{Z}$ poni $M_{\ge e} = \bigoplus_{d \ge e} M_d$.
 
-1. Dimostra che $M_{\ge e}$ è un sottomodulo, e che dà lo stesso fascio su $\mathbb{P}^n_A$ di $M$.
+1. Dimostra che $M_{\ge e}$ è un sottomodulo, e che dà su $\mathbb{P}^n_A$ lo stesso fascio di $M$.
 2. Sia $M$ di tipo finito. Dimostra che $\widetilde{M} = 0$ esattamente quando $M_d = 0$ per tutti i $d$ sufficientemente grandi.
 3. Trova due ideali omogenei diversi di $k[x_0, x_1]$ che danno lo stesso sottoschema chiuso con un punto. Dimostra anche che la parte 2 fallisce senza l'ipotesi «di tipo finito».
 :::
@@ -106,8 +106,8 @@ Sia $A$ un anello, $S = A[x_0, \dots, x_n]$, e $M$ un $S$-modulo graduato. Per $
 ::: exercise exr:qcoh-many-extensions {level=3}
 Sia $X = \mathbb{A}^2_k$ e $U$ il piano senza l'origine.
 
-1. Dimostra che il fascio $\mathcal{O}_U$ ha infinite estensioni a fasci coerenti su $X$, nessuna due delle quali isomorfe.
-2. Sia $\mathcal{E}$ localmente libero di rango finito su $X$, con l'inclusione $j : U \to X$. Dimostra che $\mathcal{E} \cong j_\ast(\mathcal{E}|_U)$. Deduci che un fascio su $U$ ha al più un'estensione a un fascio localmente libero di rango finito.
+1. Dimostra che il fascio $\mathcal{O}_U$ ha infinite estensioni a fasci coerenti su $X$, a due a due non isomorfe.
+2. Sia $\mathcal{E}$ localmente libero di rango finito su $X$, con l'inclusione $j : U \to X$. Dimostra che $\mathcal{E} \cong j_\ast(\mathcal{E}|_U)$. Deduci che un fascio su $U$ ha al più una estensione a un fascio localmente libero di rango finito.
 :::
 
 ::: exercise exr:qcoh-curve-splitting {level=3}
@@ -120,9 +120,9 @@ Sia $X$ uno schema noetheriano, normale e integro di dimensione $1$, e $\mathcal
 :::
 
 ::: exercise exr:qcoh-line-bundles-sum {level=4 source=hazewinkelmartin1982}
-Sia $k$ un campo e $\mathcal{E}$ un fascio localmente libero di rango $r$ su $\mathbb{P}^1_k$. Dimostra che $\mathcal{E} \cong \mathcal{O}(m_1) \oplus \dots \oplus \mathcal{O}(m_r)$, e che gli $m_i$ sono unici a meno del loro ordine. Sia $t = x_1/x_0$, $s = 1/t$, $M_0 = \Gamma(U_0, \mathcal{E})$ e $M_1 = \Gamma(U_1, \mathcal{E})$. Entrambi sono sottomodulo di $L = \Gamma(U_0 \cap U_1, \mathcal{E})$.
+Sia $k$ un campo e $\mathcal{E}$ un fascio localmente libero di rango $r$ su $\mathbb{P}^1_k$. Dimostra che $\mathcal{E} \cong \mathcal{O}(m_1) \oplus \dots \oplus \mathcal{O}(m_r)$, e che gli $m_i$ sono unici a meno del loro ordine. Sia $t = x_1/x_0$, $s = 1/t$, $M_0 = \Gamma(U_0, \mathcal{E})$ e $M_1 = \Gamma(U_1, \mathcal{E})$. Tutti e due sono sottomoduli di $L = \Gamma(U_0 \cap U_1, \mathcal{E})$.
 
-1. Dimostra che $M_0$ è libero su $k[t]$ e $M_1$ è libero su $k[s]$, entrambi di rango $r$.
+1. Dimostra che $M_0$ è libero su $k[t]$ e $M_1$ è libero su $k[s]$, tutti e due di rango $r$.
 2. Per $e \in M_0$, $e \ne 0$, dimostra che esiste un intero minimo $\delta(e)$ tale che $s^{\delta(e)}e \in M_1$.
 3. Dimostra che esiste una base $e_1, \dots, e_r$ di $M_0$ per cui la somma dei $d_i = \delta(e_i)$ è la più piccola possibile. Usa il determinante della matrice che esprime gli $e_i$ in una base di $M_1$.
 4. Dimostra che per una base di questo tipo gli elementi $s^{d_i}e_i$ sono linearmente indipendenti in $M_1/sM_1$. Deduci che sono una base di $M_1$.

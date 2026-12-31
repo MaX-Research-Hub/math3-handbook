@@ -12,7 +12,7 @@ Sia $k$ un campo. Un punto che si muove sulla retta affine è una funzione del t
 
 Un punto mobile con coordinata $\varphi \in K$ è l'omomorfismo $k[x] \to K$, $x \mapsto \varphi$. Nel linguaggio degli schemi è un morfismo $a : \operatorname{Spec} K \to \mathbb{A}^1_k$. Lo schema $\operatorname{Spec} R$ ha due punti. Il punto generico porta $\operatorname{Spec} K$, e il punto chiuso è il tempo $t = 0$. Quindi $\operatorname{Spec} R$ è $\operatorname{Spec} K$ insieme al tempo $0$.
 
-Questo dà una formulazione esatta della domanda. Sia $X$ uno schema su $k$ e $a : \operatorname{Spec} K \to X$ un morfismo su $k$. Esiste un morfismo su $k$ $c : \operatorname{Spec} R \to X$ il cui composto con $\operatorname{Spec} K \to \operatorname{Spec} R$ sia $a$? Se esiste, chiamiamo immagine del punto chiuso un *limite* di $a$. Nessuna distanza compare in questa definizione. L'unica informazione su «vicino a $0$» è l'anello $R$, cioè la conoscenza di quali funzioni hanno un polo.
+Questo dà una formulazione esatta della domanda. Sia $X$ uno schema su $k$ e $a : \operatorname{Spec} K \to X$ un morfismo su $k$. Esiste un morfismo su $k$, $c : \operatorname{Spec} R \to X$, la cui composizione con $\operatorname{Spec} K \to \operatorname{Spec} R$ sia $a$? Se esiste, chiamiamo immagine del punto chiuso un *limite* di $a$. Nessuna distanza compare in questa definizione. L'unica informazione su «vicino a $0$» è l'anello $R$, che sa quali funzioni hanno un polo.
 
 ## Due, nessuno e uno
 
@@ -25,7 +25,7 @@ Sia $a$ il punto con coordinata $t$.
 4. *La retta proiettiva.* Per il @thm:schm-local-points un morfismo $\operatorname{Spec} R \to \mathbb{P}^1$ è una coppia $(b_0, b_1)$ di elementi di $R$, uno dei quali un'unità, a meno di unità di $R$. I moti $(1 : t)$ e $(1 : 1/t)$ sono entrambi dati da queste coppie, poiché $(1 : 1/t) = (t : 1)$. In $t = 0$ si leggono i limiti $(1 : 0)$ e $(0 : 1)$.
 :::
 
-Nel punto 4 il limite è unico. Siano $(b_0, b_1)$ e $(\lambda b_0, \lambda b_1)$ due queste coppie relative a uno stesso punto, con $\lambda \in K^\times$. La prima coppia ha un $b_i$ unità, quindi $\lambda = \lambda b_i/b_i$ appartiene a $R$. Per simmetria $1/\lambda$ appartiene a $R$. Quindi $\lambda$ è un'unità di $R$, e le due coppie hanno uno stesso valore in $t = 0$.
+Nel punto 4 il limite è unico. Siano $(b_0, b_1)$ e $(\lambda b_0, \lambda b_1)$ due queste coppie per lo stesso punto, con $\lambda \in K^\times$. Nella prima coppia un $b_i$ è un'unità, quindi $\lambda = \lambda b_i/b_i$ appartiene a $R$. Per simmetria $1/\lambda$ appartiene a $R$. Quindi $\lambda$ è un'unità di $R$, e le due coppie hanno lo stesso valore in $t = 0$.
 
 ::: pitfall pit:vlc-limit-topology
 Un limite in questo senso non è un limite nella topologia di Zariski. Nella topologia di Zariski di $\mathbb{A}^1_{\mathbb{C}}$ la successione $1, 2, 3, \dots$ converge a ogni punto. La parola limite qui riguarda un morfismo da $\operatorname{Spec} K$ e un anello $R$, non una successione di punti.
@@ -41,8 +41,8 @@ Il numero $3/5$ ha un resto modulo $2$, $3$ e $7$, e nessuno modulo $5$. Sulla r
 
 Per un morfismo $X \to S$ e un anello come $R$ ci sono due domande.
 
-- Un punto mobile ha *al più un* limite? La risposta è no quando i punti di $X$ sono doppiati. Questo porta ai morfismi separati (@sec:vlc-separated to @sec:vlc-valuative-separated).
-- Un punto mobile ha *almeno un* limite? La risposta è no quando mancano punti di $X$. Questo porta ai morfismi propri (@sec:vlc-proper to @sec:vlc-curves).
+- Un punto mobile ha *al più un* limite? La risposta è no quando alcuni punti di $X$ sono doppi. Questo porta ai morfismi separati (dalla @sec:vlc-separated alla @sec:vlc-valuative-separated).
+- Un punto mobile ha *almeno un* limite? La risposta è no quando mancano punti di $X$. Questo porta ai morfismi propri (dalla @sec:vlc-proper alla @sec:vlc-curves).
 
 Gli anelli di valutazione discreta non bastano per tutti gli schemi. In generale servono gli anelli $R$ con campo delle frazioni $K$ tali che per ogni $\varphi \in K^\times$ uno tra $\varphi$ e $1/\varphi$ appartenga a $R$. Sono gli [[valuation-ring|anelli di valutazione]] (@def:dede-valuation-ring). Per essi ogni $\varphi$ ha un valore nel punto chiuso, oppure $1/\varphi$ ha valore $0$ lì.
 

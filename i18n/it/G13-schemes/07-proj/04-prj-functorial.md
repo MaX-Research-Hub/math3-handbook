@@ -25,17 +25,17 @@ Sia $\varphi : S_\bullet \to T_\bullet$ un omomorfismo di anelli graduati e $d \
 ::: example ex:prj-projection (Proiezione lineare)
 Per $0 \le r < n$ l'inclusione $A[x_0, \dots, x_r] \to A[x_0, \dots, x_n]$ dà il morfismo
 $$ \mathbb{P}^n_A \setminus V_+(x_0, \dots, x_r) \to \mathbb{P}^r_A , \qquad (a_0 : \dots : a_n) \mapsto (a_0 : \dots : a_r) . $$ {#eq:prj-projection}
-Lo sottoschema chiuso $V_+(x_0, \dots, x_r)$ è il *centro* della proiezione. È uno spazio proiettivo di dimensione $n - r - 1$ su $A$. Per $r = 0$ il bersaglio è $\operatorname{Spec} A$, e il morfismo si estende. Per $r \ge 1$ e $A \ne 0$ non esiste un'estensione a tutto $\mathbb{P}^n_A$. Infatti lavoriamo su un campo residuo $\kappa$ di $A$ e fissa un punto del centro con coordinate in $\kappa$. La proiezione è costante su ogni retta per esso che non sta nel centro, e queste rette non hanno tutte lo stesso valore. Se il centro è un solo punto, rette diverse hanno valori diversi.
+Il sottoschema chiuso $V_+(x_0, \dots, x_r)$ è il *centro* della proiezione. È uno spazio proiettivo di dimensione $n - r - 1$ su $A$. Per $r = 0$ il codominio è $\operatorname{Spec} A$, e il morfismo si estende. Per $r \ge 1$ e $A \ne 0$ non esiste un'estensione a tutto $\mathbb{P}^n_A$. Infatti lavora su un campo residuo $\kappa$ di $A$ e fissa un punto del centro con coordinate in $\kappa$. La proiezione è costante su ogni retta per esso che non sta nel centro, e queste rette non hanno tutte lo stesso valore. Se il centro è un solo punto, rette diverse hanno valori diversi.
 :::
 
 L'insieme $U$ può essere più piccolo dell'insieme su cui esiste un morfismo. Per $x \mapsto x^2$ e $y \mapsto xy$ su $k[x, y]$ si ha $U = D_+(x)$, ma il morfismo $(x^2 : xy) = (x : y)$ è l'identità lì, e si estende a $\mathbb{P}^1_k$.
 
 ## Cambio di base
 
-Un omomorfismo di anelli $A \to S_0$ rende $S_\bullet$ un $A$-algebra graduato. Ciascun $S_n$ è allora un $A$-modulo. L'anello $S_0$ può essere diverso da $A$.
+Un omomorfismo di anelli $A \to S_0$ rende $S_\bullet$ una $A$-algebra graduata. Ogni $S_n$ è allora un $A$-modulo. L'anello $S_0$ può essere diverso da $A$.
 
 ::: proposition prop:prj-base-change (Proj commuta con il cambio di base) {lean="none: the proof is long and is left to a later pass"}
-Sia $S_\bullet$ un $A$-algebra graduato e sia $A \to B$ un omomorfismo di anelli. Si dia a $S_\bullet \otimes_A B$ la componente $S_n \otimes_A B$ in grado $n$. Allora
+Sia $S_\bullet$ una $A$-algebra graduata e sia $A \to B$ un omomorfismo di anelli. Dai a $S_\bullet \otimes_A B$ la componente $S_n \otimes_A B$ in grado $n$. Allora
 $$ \operatorname{Proj}(S_\bullet \otimes_A B) \cong \operatorname{Proj} S_\bullet \times_{\operatorname{Spec} A} \operatorname{Spec} B , $$ {#eq:prj-base-change}
 e $D_+(f \otimes 1)$ è la controimmagine di $D_+(f)$ per ogni $f$ omogeneo di grado positivo.
 :::
@@ -58,7 +58,7 @@ Questa fibra è una retta doppia. Come insieme è una retta con $3$ punti su $\m
 La conica $x^2 + y^2 = z^2$ su $\operatorname{Spec}\mathbb{Z}$. Sopra $3$, $5$ e $7$ la fibra è una conica liscia. Sopra $2$ è una retta doppia, disegnata con due tratti. I numeri contano i punti su $\mathbb{F}_p$.
 :::
 
-Per uno schema $S$ non affine non definiamo qui un Proj su $S$. Una famiglia di algebre graduate sugli aperti affini di $S$ sarebbe il dato in ingresso, e il linguaggio adatto arriva nel Capitolo 8. Nello spazio proiettivo su $S$ si è già fatto con l'@eq:fpr-spaces.
+Per uno schema $S$ non affine non definiamo qui un Proj su $S$. Una famiglia di algebre graduate sugli aperti affini di $S$ sarebbe il dato di partenza, e il linguaggio adatto arriva nel Capitolo 8. Lo spazio proiettivo su $S$ c'è già, con l'@eq:fpr-spaces.
 
 ::: check chk:prj-functorial
 1. Quale morfismo corrisponde a $k[x_0, x_1, x_2] \to k[s, t]$ con $x_0 \mapsto s^2$, $x_1 \mapsto st$, $x_2 \mapsto t^2$? Quali sono $U$ e l'immagine?

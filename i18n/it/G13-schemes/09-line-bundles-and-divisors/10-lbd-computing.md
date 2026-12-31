@@ -1,5 +1,5 @@
 ---
-title: Curve e ordini calcolati da un elaboratore
+title: Curve e ordini al calcolatore
 source: content/G13-schemes/09-line-bundles-and-divisors/10-lbd-computing.md
 source_hash: "8e6bd9bd"
 translator: agent
@@ -10,9 +10,9 @@ reviewed_by: ""
 
 Sia $X$ una curva normale su un campo $k$ come nel Capitolo 6: integra, normale, separata, di tipo finito e di dimensione $1$. I suoi divisori primi sono i punti chiusi. L'anello locale in un punto chiuso è un anello di valutazione discreta, quindi $X$ è localmente fattoriale e $\operatorname{Pic}(X) \cong \operatorname{Cl}(X)$. Se $k$ è algebricamente chiuso e $X$ è proiettiva, questo è il gruppo delle classi di G7 (@def:cdiv-class-group).
 
-Su un campo generico $k$ un punto chiuso $x$ ha un campo residuo di grado finito su $k$. Il *grado* di un divisore è
+Su un campo $k$ qualsiasi un punto chiuso $x$ ha un campo residuo di grado finito su $k$. Il *grado* di un divisore è
 $$ \deg \sum_x n_x x = \sum_x n_x\,[\kappa(x) : k] . $$ {#eq:lbd-degree}
-Se $X$ è propria su $k$, i divisori principali hanno grado $0$. Per $k$ algebricamente chiuso questo è @cor:cdiv-degree-zero. Per $\mathbb{P}^1_k$ è @thm:lbd-class-pn con $n = 1$, perché il punto $V_+(F)$ ha grado $\deg F$. Il caso generale è in [@stacksproject2026, Tag 02RU], e noi non lo dimostriamo. Quindi per una curva normale propria il grado è un omomorfismo $\operatorname{Pic}(X) \to \mathbb{Z}$.
+Se $X$ è propria su $k$, i divisori principali hanno grado $0$. Per $k$ algebricamente chiuso questo è il @cor:cdiv-degree-zero. Per $\mathbb{P}^1_k$ è il @thm:lbd-class-pn con $n = 1$, perché il punto $V_+(F)$ ha grado $\deg F$. Il caso generale è in [@stacksproject2026, Tag 02RU], e noi non lo dimostriamo. Quindi per una curva normale propria il grado è un omomorfismo $\operatorname{Pic}(X) \to \mathbb{Z}$.
 
 ::: example ex:lbd-elliptic (Una cubica sui numeri razionali)
 Sia $E$ la curva $y^2 = x^3 - x$ dell'@ex:lbd-ample-elliptic su $k = \mathbb{Q}$, con il punto $Q$ all'infinito e $P = (0, 0)$. In $P$ la funzione $y$ genera l'ideale massimale, poiché $x(x^2 - 1) = y^2$ e $x^2 - 1$ è un'unità. Quindi $v_P(x) = 2$ e
@@ -24,7 +24,7 @@ La funzione $x - 2$ ha un solo zero. È il punto chiuso $R$ con $x = 2$ e $y^2 =
 
 ## L'ordine lungo una retta
 
-Per una funzione razionale $f/g$ su $\mathbb{A}^2$ su $\mathbb{F}_p$ l'ordine lungo la retta $\ell = 0$ è il numero di fattori $\ell$ in $f$ meno quello in $g$. Possiamo contare senza nessuna divisione tra polinomi.
+Per una funzione razionale $f/g$ su $\mathbb{A}^2$ su $\mathbb{F}_p$ l'ordine lungo la retta $\ell = 0$ è il numero di fattori $\ell$ in $f$ meno quello in $g$. Puoi contarli senza nessuna divisione tra polinomi.
 
 ::: algorithm alg:lbd-order (L'ordine lungo una retta)
 *Input:* un primo $p$, un polinomio $f \neq 0$ su $\mathbb{F}_p$ in $x$ e $y$, e una retta $\ell = ax + by + c = 0$ con $(a, b) \neq (0, 0)$. *Output:* l'ordine di $f$ lungo la retta.
@@ -65,10 +65,10 @@ Sia $X$ uno schema integro normale noetheriano e $U$ un sottoinsieme aperto non 
 :::
 
 ::: proof
-Per la @prop:lbd-open il gruppo $\bigoplus_i \mathbb{Z}Z_i$ si suriettiva su $\operatorname{Cl}(X)$. Un elemento è nel nucleo se è $\operatorname{div} f$ per qualche $f$ nel campo delle funzioni. Allora $f$ ha ordine $0$ lungo ogni divisore primo che incontra $U$. Quindi $f$ è un'unità su $U$ per il @cor:lbd-codim-one. Viceversa, per un'unità $f$ su $U$ solo le $Z_i$ compaiono in $\operatorname{div} f$.
+Per la @prop:lbd-open il gruppo $\bigoplus_i \mathbb{Z}Z_i$ ha un'applicazione suriettiva su $\operatorname{Cl}(X)$. Un elemento sta nel nucleo se è $\operatorname{div} f$ per qualche $f$ nel campo delle funzioni. Allora $f$ ha ordine $0$ lungo ogni divisore primo che incontra $U$. Quindi $f$ è un'unità su $U$ per il @cor:lbd-codim-one. Viceversa, per un'unità $f$ su $U$ solo gli $Z_i$ compaiono in $\operatorname{div} f$.
 :::
 
-Se un numero finito di unità $f_1, \dots, f_m$ e le unità di divisore $0$ generano $\mathcal{O}_X(U)^\times$, allora $\operatorname{Cl}(X)$ è il quoziente di $\mathbb{Z}^r$ per le righe della matrice $(v_{Z_j}(f_i))$. Con operazioni elementari su righe e colonne a coefficienti interi la si porta a forma diagonale.
+Se un numero finito di unità $f_1, \dots, f_m$ e le unità di divisore $0$ generano $\mathcal{O}_X(U)^\times$, allora $\operatorname{Cl}(X)$ è il quoziente di $\mathbb{Z}^r$ per le righe della matrice $(v_{Z_j}(f_i))$. Operazioni elementari intere su righe e colonne la portano a forma diagonale.
 
 ::: algorithm alg:lbd-class-group (Divisori modulo divisori principali)
 *Input:* un numero $r$ e un numero finito di righe in $\mathbb{Z}^r$. *Output:* il quoziente di $\mathbb{Z}^r$ per le righe, come $\mathbb{Z}^s \oplus \mathbb{Z}/d_1 \oplus \mathbb{Z}/d_2 \oplus \cdots$ con $1 < d_1 \mid d_2 \mid \cdots$.
@@ -124,9 +124,9 @@ func pivot(a [][]int, t int) bool {
 ```
 
 ::: example ex:lbd-cone-n (I coni uv = w^n)
-Sia $X_n = \operatorname{Spec} k[u, v, w]/(uv - w^n)$ con $n \geq 1$. È integra e normale (@exr:lbd-cone-n). Su $U = D(w)$ si ha $v = w^n/u$. Quindi $U = \operatorname{Spec} k[u, u^{-1}, w, w^{-1}]$, lo spettro di un dominio a fattorizzazione unica. Le sue unità sono le $cu^aw^b$ con $c \in k^\times$. Il complementare $w = 0$ ha le due componenti $L = V(u, w)$ e $M = V(v, w)$. Presso un punto generico di $L$ la funzione $v$ è un'unità e $u = w^n/v$. Quindi
+Sia $X_n = \operatorname{Spec} k[u, v, w]/(uv - w^n)$ con $n \geq 1$. È integra e normale (@exr:lbd-cone-n). Su $U = D(w)$ si ha $v = w^n/u$. Quindi $U = \operatorname{Spec} k[u, u^{-1}, w, w^{-1}]$, lo spettro di un dominio a fattorizzazione unica. Le sue unità sono le $cu^aw^b$ con $c \in k^\times$. Il complementare $w = 0$ ha le due componenti $L = V(u, w)$ e $M = V(v, w)$. Nel punto generico di $L$ la funzione $v$ è un'unità e $u = w^n/v$. Quindi
 $$ \operatorname{div} u = nL, \qquad \operatorname{div} w = L + M, \qquad \operatorname{div} v = nM . $$ {#eq:lbd-cone-n}
-La matrice con righe $(n, 0)$ e $(1, 1)$ dà $\operatorname{Cl}(X_n) = \mathbb{Z}/n$, generato da $L$ con $M \sim -L$. Per $n = 1$ lo schema è il piano, e per $n = 2$ si ottiene di nuovo @prop:lbd-cone (@fig:lbd-classes mostra $n = 3$). Il programma trova $\mathbb{Z}/n$ per $n = 1, \dots, 12$, e $\mathbb{Z}$ per il cono proiettivo dell'@ex:lbd-projective-cone, con generatori $L$, $M$, $H$ e righe $(2, 0, -1)$ e $(1, 1, -1)$ di $u/z$ e $w/z$.
+La matrice con righe $(n, 0)$ e $(1, 1)$ dà $\operatorname{Cl}(X_n) = \mathbb{Z}/n$, generato da $L$ con $M \sim -L$. Per $n = 1$ lo schema è il piano, e per $n = 2$ ottieni di nuovo la @prop:lbd-cone (@fig:lbd-classes mostra $n = 3$). Il programma trova $\mathbb{Z}/n$ per $n = 1, \dots, 12$, e $\mathbb{Z}$ per il cono proiettivo dell'@ex:lbd-projective-cone, con generatori $L$, $M$, $H$ e righe $(2, 0, -1)$ e $(1, 1, -1)$ di $u/z$ e $w/z$.
 :::
 
 ::: figure fig:lbd-classes {fig=g13-lbd-classes width=0.8}
@@ -137,5 +137,5 @@ I divisori $aL + bM$ sul cono $uv = w^3$ come punti di un reticolo. I punti pien
 1. Trova il grado del punto chiuso $V_+(x_0^2 + x_0x_1 + x_1^2)$ di $\mathbb{P}^1_{\mathbb{F}_2}$ e una funzione che abbia questo punto come unico zero, di ordine $1$.
 2. Per la curva $E$ dell'esempio trova i divisori di $y$ e di $(x - 1)/x$.
 3. Usa la @prop:lbd-class-open per $X = \mathbb{P}^n_k$ e $U = D_+(x_0 \cdots x_n)$. Quale matrice ottieni e quale gruppo?
-4. Cosa restituisce l'@alg:lbd-class-group per le righe $(2, 4)$ e $(6, 8)$?
+4. Che cosa restituisce l'@alg:lbd-class-group per le righe $(2, 4)$ e $(6, 8)$?
 :::

@@ -82,7 +82,7 @@ L'anello $\mathbb{Z}[x]/(2x)$ è generato da $x$, quindi il terzo morfismo è di
 :::
 
 ::: solution exr:mph-degree-two
-Sono i polinomi irriducibili monici di grado $2$. Un polinomio $x^2 + bx + c$ è irriducibile quando il suo discriminante $b^2 - 4c = b^2 - c$ non è un quadrato in $\mathbb{F}_3$, cioè quando vale $2$. Questo dà $x^2 + 1$, $x^2 + x + 2$ e $x^2 + 2x + 2$. Gli zeri sono $(-b \pm i)/2 = b \pm i$, perché $1/2 = -1$ e $2 = -1$ in $\mathbb{F}_3$. Quindi le coppie sono $\pm i$, $1 \pm i$ e $2 \pm i$. Questi sono i $6$ elementi di $\mathbb{F}_9$ fuori da $\mathbb{F}_3$.
+Sono i polinomi monici irriducibili di grado $2$. Un polinomio $x^2 + bx + c$ è irriducibile quando il suo discriminante $b^2 - 4c = b^2 - c$ non è un quadrato in $\mathbb{F}_3$, cioè quando vale $2$. Questo dà $x^2 + 1$, $x^2 + x + 2$ e $x^2 + 2x + 2$. Gli zeri sono $(-b \pm i)/2 = b \pm i$, perché $1/2 = -1$ e $2 = -1$ in $\mathbb{F}_3$. Quindi le coppie sono $\pm i$, $1 \pm i$ e $2 \pm i$. Questi sono i $6$ elementi di $\mathbb{F}_9$ fuori da $\mathbb{F}_3$.
 :::
 
 ::: solution exr:mph-image-localization
@@ -190,7 +190,7 @@ Per la parte 2 sia $u + vx$ intero su $k[y]$ con $u, v \in k(y)$. Considera la n
 ::: solution exr:mph-specialization
 1. L'insieme $C$ è un'unione finita di insiemi non vuoti $U_i \cap Z_i$ con $U_i$ aperto e $Z_i$ chiuso. Lo spazio $Z_i$ ha un numero finito di componenti irriducibili, quindi possiamo supporre che ogni $Z_i$ sia irriducibile. Sia $z_i$ il suo punto generico. L'aperto non vuoto $U_i \cap Z_i$ di $Z_i$ contiene $z_i$. Quindi $z_i \in C$ e $Z_i = \overline{\{z_i\}} \subseteq C$. Perciò $C$ è l'unione finita dei chiusi $Z_i$.
 2. Un chiuso contiene la chiusura di ciascuno dei suoi punti. Per l'altro verso, $f(X)$ è costruibile per il @thm:mph-chevalley. Usa la parte 1.
-3. Prendi l'insieme di tutti i punti chiusi. Contiene la chiusura $\{x\}$ di ciascuno dei suoi punti $x$. L'anello dei polinomi $k[t]$ ha infiniti polinomi irriducibili monici, per il ragionamento di Euclide. Quindi l'insieme è infinito e la sua chiusura è tutta la retta. Il punto generico manca.
+3. Prendi l'insieme di tutti i punti chiusi. Contiene la chiusura $\{x\}$ di ciascuno dei suoi punti $x$. L'anello dei polinomi $k[t]$ ha infiniti polinomi monici irriducibili, per il ragionamento di Euclide. Quindi l'insieme è infinito e la sua chiusura è tutta la retta. Il punto generico manca.
 :::
 
 ::: solution exr:mph-dimension-closed-point

@@ -24,4 +24,4 @@ In Mathlib [@mathlib2026] un fascio su uno spazio è `TopCat.Sheaf`, e le sue sp
 
 ## Altri libri
 
-Hartshorne tratta i fasci nel Capitolo II, Sezione 1, e gli spazi localmente anellati all'inizio della sua Sezione 2 [@hartshorne1977]. Vakil tratta i fasci nel suo Capitolo 2, con molti piccoli esercizi [@vakil2025]. Görtz e Wedhorn trattano i fasci e gli spazi localmente anellati nel loro Capitolo 2, insieme allo spettro di un anello [@gortzwedhorn2010]. Il capitolo «Sheaves on Spaces» dello Stacks Project contiene dimostrazioni complete, anche per una base non chiusa per intersezioni finite (§tag 009H) [@stacksproject2026].
+Hartshorne tratta i fasci nel Capitolo II, Sezione 1, e gli spazi localmente anellati all'inizio della sua Sezione 2 [@hartshorne1977]. Vakil tratta i fasci nel suo Capitolo 2, con molti piccoli esercizi [@vakil2025]. Görtz e Wedhorn trattano i fasci e gli spazi localmente anellati nel loro Capitolo 2, insieme allo spettro di un anello [@gortzwedhorn2010]. Il capitolo «Sheaves on Spaces» dello Stacks Project contiene dimostrazioni complete, anche per una base non chiusa per intersezioni finite (Tag 009H) [@stacksproject2026].

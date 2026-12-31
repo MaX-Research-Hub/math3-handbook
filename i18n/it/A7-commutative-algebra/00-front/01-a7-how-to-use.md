@@ -36,7 +36,7 @@ Quando avrai finito il libro, potrai:
 
 ## A chi è destinato questo libro
 
-Il libro è destinato a studenti del quarto anno universitario che hanno completato A5 Teoria di Galois e A6 Moduli, e anche agli adulti che studiano da soli. Puoi studiarlo con amici o in un gruppo: calcolate insieme gli ideali a mano e confrontateli con i programmi. G7 Varietà algebriche, T2 Teoria algebrica dei numeri, A16 Anelli Cohen-Macaulay, G25 Geometria di incidenza ed edifici e A13 K-teoria algebrica iniziano da questo libro. G13 Schemi vi arriva attraverso G7.
+Il libro è destinato a studenti del quarto anno universitario che hanno completato A5 Teoria di Galois e A6 Moduli, e anche agli adulti che studiano da soli. Puoi studiarlo con amici o in un gruppo: calcolate insieme gli ideali a mano e confrontateli con i programmi. G7 Varietà algebriche, T2 Teoria algebrica dei numeri, A16 Anelli Cohen-Macaulay, G25 Geometria di incidenza ed edifici e A13 K-teoria algebrica iniziano da questo libro. G13 Teoria degli schemi vi arriva attraverso G7.
 
 Da A4 Anelli ti servono i Capitoli da 1 a 5, 7, 8 e 11. Danno gli ideali primi e massimali, gli anelli di frazioni di un dominio, la scomposizione e il suo fallimento in $\mathbb{Z}[\sqrt{-5}]$, e gli anelli di polinomi con il lemma di Gauss. Danno anche il teorema cinese dei resti, i moduli, il teorema della base di Hilbert, il lemma di Dickson, le varietà e il teorema di Lasker-Noether. La Sezione 3.7 di A4 affermava che l'anello $R_P$ è locale e rimandava a questo libro la dimostrazione completa, e il Capitolo 2 la dà. La Sezione 11.5 di A4 nominava il Nullstellensatz, e il Capitolo 6 lo dimostra.
 
@@ -111,6 +111,6 @@ Puoi leggere il libro in ordine. I percorsi qui sotto sono più brevi, e ciascun
 - Il percorso verso il traguardo: la parte comune, poi i Capitoli 7, 8 e 9. Alcuni esempi nel Capitolo 7 usano la dimensione di un'algebra affine dalla Sezione 6.6 e il Nullstellensatz forte della Sezione 6.4. Puoi prendere questi due risultati senza dimostrazione.
 - Il percorso verso G7 Varietà algebriche: la parte comune, poi i Capitoli da 5 a 9, le Sezioni da 10.1 a 10.3, e il Capitolo 11.
 - Il percorso verso T2 Teoria algebrica dei numeri: la parte comune, poi i Capitoli 5 e 10.
-- Il percorso verso G13 Schemi: la parte comune, poi i Capitoli 5, 7 e 8, le Sezioni da 10.1 a 10.4, e il Capitolo 12. Per gli esempi nel Capitolo 7, vedi il percorso verso il traguardo. La fine della Sezione 12.8 usa il polinomio di Hilbert, quindi leggi le Sezioni 9.2 e 9.3 prima di essa.
+- Il percorso verso G13 Teoria degli schemi: la parte comune, poi i Capitoli 5, 7 e 8, le Sezioni da 10.1 a 10.4, e il Capitolo 12. Per gli esempi nel Capitolo 7, vedi il percorso verso il traguardo. La fine della Sezione 12.8 usa il polinomio di Hilbert, quindi leggi le Sezioni 9.2 e 9.3 prima di essa.
 - Il percorso verso A16 Anelli Cohen-Macaulay: i Capitoli da 1 a 9, le Sezioni da 10.1 a 10.3, e i Capitoli 11 e 12. Una proposizione della Sezione 12.2 usa i domini di Dedekind della Sezione 10.4, e puoi saltarla.
 - Un corso di un semestre: i Capitoli da 1 a 7.

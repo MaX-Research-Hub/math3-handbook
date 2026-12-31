@@ -14,7 +14,7 @@ Il lemma di Chow viene da un articolo di Wei-Liang Chow del 1957 [@chow1957]. Ma
 
 ## Dove porta
 
-A11 Gruppi algebrici fa il quoziente di un gruppo lineare per un sottogruppo chiuso. G13 Schemi sostituisce le funzioni con elementi di anelli.
+A11 Gruppi algebrici fa il quoziente di un gruppo lineare per un sottogruppo chiuso. G13 Teoria degli schemi sostituisce le funzioni con elementi di anelli.
 
 In Mathlib [@mathlib2026] gli oggetti di questo capitolo sono schemi speciali. Il tipo degli schemi è `AlgebraicGeometry.Scheme`, con dati di incollamento `AlgebraicGeometry.Scheme.GlueData` e la proprietà `AlgebraicGeometry.Scheme.IsSeparated`. Il file `Mathlib/AlgebraicGeometry/Normalization.lean` tratta la normalizzazione di uno schema rispetto a un morfismo. Gli invarianti di un gruppo sono `FixedPoints.subalgebra`, e `Algebra.IsInvariant.isIntegral` afferma che un anello è intero sugli invarianti di un gruppo finito. Non abbiamo trovato una definizione di uno spazio con funzioni a valori in $k$ nel senso della @def:vspc-space.
 

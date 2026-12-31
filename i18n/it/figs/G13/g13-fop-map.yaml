@@ -1,4 +1,5 @@
-'Schemes': 'Schemi'
+'G13': 'G13 Teoria'
+'Schemes': 'degli schemi'
 'G14 Cohomology of Schemes': 'G14 Coomologia degli schemi'
 'from Chapters 8 and 11': 'dai Capitoli 8 e 11'
 'G19 Étale Cohomology': 'G19 Coomologia étale'
@@ -8,4 +9,4 @@
 'X6 Condensed Mathematics': 'X6 Matematica condensata'
 'from Sections 11.8 and 12.3': 'dalle Sezioni 11.8 e 12.3'
 alt:
-  g13-fop-map: 'Una casella con il testo G13 Schemi a sinistra, e frecce da essa verso quattro caselle a destra. G14 Coomologia degli schemi parte dai capitoli 8 e 11, G19 Coomologia étale dalle sezioni 10.8 e 11.8, G23 Stack e moduli dalle sezioni 11.8 e 12.7, e X6 Matematica condensata dalle sezioni 11.8 e 12.3.'
+  g13-fop-map: 'Una casella con il testo G13 Teoria degli schemi a sinistra, e frecce da essa verso quattro caselle a destra. G14 Coomologia degli schemi parte dai capitoli 8 e 11, G19 Coomologia étale dalle sezioni 10.8 e 11.8, G23 Stack e moduli dalle sezioni 11.8 e 12.7, e X6 Matematica condensata dalle sezioni 11.8 e 12.3.'

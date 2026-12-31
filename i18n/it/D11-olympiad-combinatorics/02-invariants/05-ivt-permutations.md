@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Molti processi spostano oggetti tra posizioni: tessere in una scatola, carte in un mazzo, persone in una coda. Uno stato è allora una [[permutation]], e una mossa cambia la permutazione. Questa sezione trova un invariante che funziona per tutti questi processi, la parità del numero di inversioni, e lo usa per risolvere il gioco del 15.
+Molti processi spostano oggetti tra posizioni: tessere in una scatola, carte in un mazzo, persone in una coda. Uno stato è allora una [[permutation|permutazione]], e una mossa cambia la permutazione. Questa sezione trova un invariante che funziona per tutti questi processi, la parità del numero di inversioni, e lo usa per risolvere il gioco del 15.
 
 ## Inversioni
 

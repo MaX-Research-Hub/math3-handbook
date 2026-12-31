@@ -18,4 +18,4 @@ Il Capitolo 12 trova gli accoppiamenti con cammini che alternano due tipi di arc
 
 ## Altri libri
 
-[@west2001, Sections 2.1-2.3] tratta le descrizioni degli alberi, i codici di Prüfer, il teorema matrice-albero e gli algoritmi di Kruskal e Prim, con molti esercizi. [@bondy2008, Chapter 4] tratta gli alberi e gli alberi ricoprenti con cura. [@diestel2017, Section 1.5] è breve e denso. [@lovasz2003, Chapters 8 and 9] conta gli alberi in diversi modi e discute gli algoritmi golosi.
+[@west2001, Sezioni 2.1-2.3] tratta le descrizioni degli alberi, i codici di Prüfer, il teorema matrice-albero e gli algoritmi di Kruskal e Prim, con molti esercizi. [@bondy2008, Capitolo 4] tratta gli alberi e gli alberi ricoprenti con cura. [@diestel2017, Sezione 1.5] è breve e denso. [@lovasz2003, Capitoli 8 and 9] conta gli alberi in diversi modi e discute gli algoritmi golosi.

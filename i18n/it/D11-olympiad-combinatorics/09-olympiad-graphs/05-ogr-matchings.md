@@ -20,7 +20,7 @@ Sia $G$ un multigrafo bipartito con parti $X$ e $Y$, e sia $d \ge 1$. Se ogni ve
 Sia $S \subseteq X$ e sia $N(S)$ l'insieme dei vertici di $Y$ uniti a qualche vertice di $S$. Almeno $d \lvert S \rvert$ archi escono da $S$ e ciascuno di essi termina in $N(S)$. Al più $d \lvert N(S) \rvert$ archi terminano in $N(S)$. Quindi $d \lvert S \rvert \le d \lvert N(S) \rvert$, e quindi $\lvert N(S) \rvert \ge \lvert S \rvert$. Per il teorema di Hall un accoppiamento copre $X$.
 :::
 
-Con $d = k$ e ogni grado uguale a $k$, il lemma dà un accoppiamento perfetto in un grafo bipartito $k$-regolare. È il @cor:match-regular di D1, dimostrato lì con lo stesso conteggio.
+Con $d = k$ e ogni grado uguale a $k$, il lemma dà un accoppiamento perfetto in un grafo bipartito $k$-regolare. È il @cor:match-regular, dimostrato lì con lo stesso conteggio.
 
 ## Il gioco delle cinque carte
 

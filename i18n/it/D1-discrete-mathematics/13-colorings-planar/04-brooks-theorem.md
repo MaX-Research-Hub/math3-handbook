@@ -29,7 +29,7 @@ Sia $\Delta = \Delta(G)$ e sia $d(v)$ la distanza da $v$ a $r$, che è finita pe
 Prendi un vertice $v \ne r$. Un cammino minimo da $v$ a $r$ inizia con un arco verso un vicino $u$ con $d(u) = d(v) - 1$. Questo $u$ viene dopo $v$ nell'ordine, quindi non è ancora colorato quando $v$ viene colorato. Quindi al più $\deg(v) - 1 \le \Delta - 1$ vicini di $v$ sono colorati prima di $v$, e il metodo goloso assegna a $v$ un colore al più $\Delta$. Il vertice $r$ viene per ultimo e ha $\deg(r) \le \Delta - 1$ vicini, quindi anch'esso riceve un colore al più $\Delta$.
 :::
 
-La stessa idea avvia la dimostrazione del teorema completo, dovuta a L. Lovász, che puoi leggere in [@west2001, Section 5.1] oppure in [@diestel2017, Section 5.2].
+La stessa idea avvia la dimostrazione del teorema completo, dovuta a L. Lovász, che puoi leggere in [@west2001, Sezione 5.1] oppure in [@diestel2017, Sezione 5.2].
 
 ::: example ex:col-brooks-examples (Il teorema di Brooks in azione)
 1. Il grafo di Petersen è connesso, 3-regolare, non completo e non è un ciclo. Quindi $\chi \le 3$ per il @thm:brooks, e contiene un 5-ciclo, quindi $\chi = 3$.

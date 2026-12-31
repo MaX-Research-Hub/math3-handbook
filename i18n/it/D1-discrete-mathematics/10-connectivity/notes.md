@@ -20,4 +20,4 @@ Il Capitolo 11 studia gli alberi, cioè i grafi connessi privi di cicli; gli alb
 
 ## Altri libri
 
-[@west2001, Sections 1.2 and 7.2] tratta passeggiate, connettività, circuiti euleriani e cicli hamiltoniani, con molti esercizi. [@bondy2008, Chapters 3, 6 and 18] approfondisce gli stessi argomenti, inclusa la chiusura. [@diestel2017, Chapters 1 and 10] è breve e denso. [@lovasz2003, Chapter 7] è un inizio più accessibile.
+[@west2001, Sezioni 1.2 e 7.2] tratta passeggiate, connettività, circuiti euleriani e cicli hamiltoniani, con molti esercizi. [@bondy2008, Capitoli 3, 6 and 18] approfondisce gli stessi argomenti, inclusa la chiusura. [@diestel2017, Capitoli 1 and 10] è breve e denso. [@lovasz2003, Capitolo 7] è un inizio più accessibile.

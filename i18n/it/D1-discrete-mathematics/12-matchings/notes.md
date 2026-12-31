@@ -20,4 +20,4 @@ Il teorema di Kőnig è un caso particolare del teorema del flusso massimo e del
 
 ## Altri libri
 
-[@west2001, Chapter 3] dimostra i teoremi di Hall, Kőnig, Tutte e Petersen, tratta gli algoritmi di questo capitolo e contiene molti esercizi. [@bondy2008, Chapter 16] tratta gli accoppiamenti con cura, incluso l'algoritmo di Edmonds. [@diestel2017, Chapter 2] è breve e dà la dimostrazione del teorema di Tutte che questo capitolo omette. [@lovasz2003, Chapter 10] è un'introduzione elementare. Gusfield e Irving hanno scritto un libro sugli accoppiamenti stabili [@gusfield1989].
+[@west2001, Capitolo 3] dimostra i teoremi di Hall, Kőnig, Tutte e Petersen, tratta gli algoritmi di questo capitolo e contiene molti esercizi. [@bondy2008, Capitolo 16] tratta gli accoppiamenti con cura, incluso l'algoritmo di Edmonds. [@diestel2017, Capitolo 2] è breve e dà la dimostrazione del teorema di Tutte che questo capitolo omette. [@lovasz2003, Capitolo 10] è un'introduzione elementare. Gusfield e Irving hanno scritto un libro sugli accoppiamenti stabili [@gusfield1989].

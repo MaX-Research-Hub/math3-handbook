@@ -49,7 +49,7 @@ una somma finita, dato che $\theta(y) = 0$ per $y < 2$. Le funzioni $\pi$ e $\th
 
 ## Intervalli tra primi
 
-In media i primi vicino a $x$ distano $\log x$ l'uno dall'altro. Alcuni intervalli sono molto più lunghi. Per la @prop:pc-prime-gaps di F1, i numeri $n! + 2, \dots, n! + n$ sono tutti composti, quindi esistono intervalli di ogni lunghezza. Quella costruzione trova però sequenze molto lontane. La prima sequenza di 13 composti inizia a 114, non vicino a $14!$, e il primo intervallo di lunghezza almeno 100 segue il primo 370261. Nel verso opposto, la @sec:cheb-bertrand mostra che l'intervallo dopo un primo $p$ è sempre minore di $p$.
+In media i primi vicino a $x$ distano $\log x$ l'uno dall'altro. Alcuni intervalli sono molto più lunghi. Per la @prop:pc-prime-gaps, i numeri $n! + 2, \dots, n! + n$ sono tutti composti, quindi esistono intervalli di ogni lunghezza. Quella costruzione trova però sequenze molto lontane. La prima sequenza di 13 composti inizia a 114, non vicino a $14!$, e il primo intervallo di lunghezza almeno 100 segue il primo 370261. Nel verso opposto, la @sec:cheb-bertrand mostra che l'intervallo dopo un primo $p$ è sempre minore di $p$.
 
 ::: check chk:cheb-counting
 1. Calcola $\pi(50)$, $\theta(12)$ e $\psi(12)$.

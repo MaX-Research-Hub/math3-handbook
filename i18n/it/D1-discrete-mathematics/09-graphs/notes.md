@@ -22,4 +22,4 @@ Il Capitolo 10 studia passeggiate, cammini e grafi connessi, e dimostra il teore
 
 ## Altri libri
 
-[@west2001, Chapter 1] tratta gli argomenti di questo capitolo con esercizi aggiuntivi, molti dei quali più difficili. [@bondy2008, Chapter 1] e [@diestel2017, Chapter 1] sono testi universitari; il primo capitolo di Diestel è breve e denso. [@lovasz2003, Chapter 7] è un inizio più graduale, basato su rompicapi. [@levin2019, Chapter 4] è disponibile gratuitamente online e tratta i grafi nell'ambito della matematica discreta, come fa questo volume.
+[@west2001, Capitolo 1] tratta gli argomenti di questo capitolo con esercizi aggiuntivi, molti dei quali più difficili. [@bondy2008, Capitolo 1] e [@diestel2017, Capitolo 1] sono testi universitari; il primo capitolo di Diestel è breve e denso. [@lovasz2003, Capitolo 7] è un inizio più graduale, basato su rompicapi. [@levin2019, Capitolo 4] è disponibile gratuitamente online e tratta i grafi nell'ambito della matematica discreta, come fa questo volume.

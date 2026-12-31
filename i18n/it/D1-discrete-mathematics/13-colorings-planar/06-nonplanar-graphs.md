@@ -58,7 +58,7 @@ Ogni sottografo di un grafo planare è planare, poiché un disegno del grafo con
 Un grafo è planare se e solo se non ha un sottografo che è una suddivisione di $K_5$ o di $K_{3,3}$.
 :::
 
-Per una dimostrazione vedi [@diestel2017, Section 4.4]. Il grafo di Petersen non è planare, poiché ha un sottografo che è una suddivisione di $K_{3,3}$. L'@exr:col-petersen-nonplanar ti chiede una dimostrazione più breve, con un conteggio.
+Per una dimostrazione vedi [@diestel2017, Sezione 4.4]. Il grafo di Petersen non è planare, poiché ha un sottografo che è una suddivisione di $K_{3,3}$. L'@exr:col-petersen-nonplanar ti chiede una dimostrazione più breve, con un conteggio.
 
 ## I solidi platonici
 

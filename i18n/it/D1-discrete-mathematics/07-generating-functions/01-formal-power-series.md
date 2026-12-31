@@ -54,7 +54,7 @@ una somma sulle terne $(i, j, l)$ di interi $i, j, l \ge 0$ con $i + j + l = n$.
 ::: lean prop:convolution-product
 :::
 
-Una successione $(c_n)$ ottenuta da $(a_n)$ e $(b_n)$ con @eq:gf-convolution è la convoluzione delle due successioni. La @fig:gf-convolution mostra da dove provengono i suoi termini. Scrivi i prodotti $a_i b_j$ in una tabella, con $i$ che indica la colonna e $j$ la riga. Allora $c_n$ è la somma delle voci della tabella sulla diagonale $i + j = n$.
+Una successione $(c_n)$ ottenuta da $(a_n)$ e $(b_n)$ con l'@eq:gf-convolution è la convoluzione delle due successioni. La @fig:gf-convolution mostra da dove provengono i suoi termini. Scrivi i prodotti $a_i b_j$ in una tabella, con $i$ che indica la colonna e $j$ la riga. Allora $c_n$ è la somma delle voci della tabella sulla diagonale $i + j = n$.
 
 ::: figure fig:gf-convolution {fig=d1-convolution width=0.85}
 I prodotti $a_i b_j$ in una tabella, con $i$ che indica la colonna e $j$ la riga. Il coefficiente $c_n$ di $x^n$ in $A(x) B(x)$ è la somma lungo la diagonale $i + j = n$; la diagonale ombreggiata dà $c_4$. Con $a_i = i + 1$ e $b_j = 1$, le somme sono $c_n = 1 + 2 + \dots + (n + 1)$.

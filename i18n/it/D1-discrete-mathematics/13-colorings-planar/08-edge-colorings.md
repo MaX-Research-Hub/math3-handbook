@@ -28,7 +28,7 @@ Ogni grafo $G$ soddisfa $\Delta(G) \le \chi'(G) \le \Delta(G) + 1$.
 ::: lean thm:col-vizing
 :::
 
-Per una dimostrazione vedi [@west2001, Section 7.1]. Entrambi i valori si verificano. Un ciclo pari ha $\chi' = 2 = \Delta$. Un ciclo dispari $C_n$ ha $\chi' = 3 = \Delta + 1$, poiché ogni classe di colore è un accoppiamento con al massimo $(n - 1)/2$ archi tra gli $n$, quindi due classi non possono contenerli tutti.
+Per una dimostrazione vedi [@west2001, Sezione 7.1]. Entrambi i valori si verificano. Un ciclo pari ha $\chi' = 2 = \Delta$. Un ciclo dispari $C_n$ ha $\chi' = 3 = \Delta + 1$, poiché ogni classe di colore è un accoppiamento con al massimo $(n - 1)/2$ archi tra gli $n$, quindi due classi non possono contenerli tutti.
 
 ## Un girone all'italiana
 

@@ -46,7 +46,7 @@ Ci serve un fatto dalla geometria del piano. Un poligono chiuso è una curva chi
 Un poligono chiuso suddivide il resto del piano in esattamente due regioni, un interno limitato e un esterno illimitato. Ogni spezzata da un punto interno a un punto esterno incontra il poligono.
 :::
 
-La dimostrazione per i poligoni è elementare ma lunga; vedi [@diestel2017, Section 4.1]. In un grafo piano un ciclo è disegnato come un poligono chiuso, quindi i due lati di un arco su un ciclo appartengono a facce diverse, una dentro il ciclo e una fuori.
+La dimostrazione per i poligoni è elementare ma lunga; vedi [@diestel2017, Sezione 4.1]. In un grafo piano un ciclo è disegnato come un poligono chiuso, quindi i due lati di un arco su un ciclo appartengono a facce diverse, una dentro il ciclo e una fuori.
 
 ## Formula di Eulero
 

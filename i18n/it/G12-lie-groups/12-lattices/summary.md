@@ -23,7 +23,7 @@ reviewed_by: ""
 | $K$ | il gruppo $SO(n)$ | @sec:mahl-modular |
 | $A$ | le matrici diagonali positive di determinante $1$ | @sec:mahl-modular |
 | $N$ | le matrici triangolari superiori con $1$ sulla diagonale | @sec:mahl-modular |
-| $a_i$ | le voci diagonali di $a$ in $g = kan$ | @sec:mahl-modular |
+| $a_i$ | gli elementi diagonali di $a$ in $g = kan$ | @sec:mahl-modular |
 | $t_i$ | i quozienti $a_i/a_{i + 1}$ | @sec:mahl-modular |
 | $\rho(a)$ | la densità $\prod_{i < j} a_i/a_j$ | @sec:mahl-modular |
 | $\tau(g)$ | la forma $v_2/v_1 = x + iy$ di una base del piano | @sec:mahl-modular |

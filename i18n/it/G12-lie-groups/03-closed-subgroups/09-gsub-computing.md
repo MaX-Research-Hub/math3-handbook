@@ -13,7 +13,8 @@ Questa sezione calcola la dimensione di un'orbita e i due fattori della decompos
 Sia $G$ che agisce linearmente su $\mathbb{R}^n$ e siano gli elementi di una base di $\mathfrak{g}$ rappresentati dalle matrici $n \times n$ $X_1, \dots, X_d$. Per la parte 1 della @prop:gsub-orbit la dimensione dell'orbita di $v$ è la dimensione dello spazio generato da $X_1v, \dots, X_dv$. Quindi è il rango di una matrice.
 
 ::: algorithm alg:gsub-orbit-dimension (Dimensione di un'orbita)
-Input: matrici razionali $n \times n$ $X_1, \dots, X_d$, l'azione di una base di $\mathfrak{g}$, e $v \in \mathbb{Q}^n$. Output: $\dim Gv$.
+In ingresso: matrici razionali $n \times n$ $X_1, \dots, X_d$, l'azione di una base di $\mathfrak{g}$, e $v \in \mathbb{Q}^n$.
+In uscita: $\dim Gv$.
 
 1. Calcola i vettori $X_1v, \dots, X_dv$.
 2. Scrivili come righe di una matrice $d \times n$ e trova il suo rango con la riduzione a scalini su $\mathbb{Q}$.
@@ -38,12 +39,12 @@ func OrbitDimension(xs []Matrix, v []*big.Rat) int {
 ```
 
 ::: example ex:gsub-binary-cubics (Forme cubiche binarie)
-$SL(2, \mathbb{R})$ agisce sullo spazio delle forme $ax^3 + bx^2y + cxy^2 + dy^3$, di dimensione $4$, mediante cambiamenti lineari delle variabili. A meno di segno l'algebra di Lie agisce con $y\partial_x$, $x\partial_y$ e $x\partial_x - y\partial_y$. Per $f = x^3$ si ottengono $3x^2y$, $0$ e $3x^3$, quindi l'orbita ha dimensione $2$. Per $x^2y$ si ottengono $2xy^2$, $x^3$ e $x^2y$, e la dimensione è $3$. Per $x^3 + y^3$ è pure $3$. Nessuna orbita ha dimensione $4$, perché $\dim SL(2, \mathbb{R}) = 3$.
+$SL(2, \mathbb{R})$ agisce sullo spazio delle forme $ax^3 + bx^2y + cxy^2 + dy^3$, di dimensione $4$, con cambiamenti lineari delle variabili. A meno di segno l'algebra di Lie agisce con $y\partial_x$, $x\partial_y$ e $x\partial_x - y\partial_y$. Per $f = x^3$ si ottengono $3x^2y$, $0$ e $3x^3$, quindi l'orbita ha dimensione $2$. Per $x^2y$ si ottengono $2xy^2$, $x^3$ e $x^2y$, e la dimensione è $3$. Per $x^3 + y^3$ è pure $3$. Nessuna orbita ha dimensione $4$, perché $\dim SL(2, \mathbb{R}) = 3$.
 :::
 
 ## Il fattore polare
 
-A2 calcola il fattore unitario di una matrice invertibile $A$ mediante l'iterazione di Newton
+A2 calcola il fattore unitario di una matrice invertibile $A$ con l'iterazione di Newton
 $$ X_0 = A , \qquad X_{k+1} = \tfrac12\big( X_k + (X_k^*)^{-1} \big) , $$ {#eq:gsub-newton}
 e spiega perché converge (@alg:spec-polar-newton). Qui determiniamo l'errore esatto e un criterio di arresto. Siano $s_1, \dots, s_n > 0$ i [[singular-value|valori singolari]] di $A$. Per una matrice $M$ indichiamo con $\lVert M \rVert$ la norma operatore.
 
@@ -65,7 +66,8 @@ perché $4s \le (s + 1)^2$. Prendi il massimo su $i$.
 Il numero di cifre esatte raddoppia a ogni passo, quando $\tau^{2^k}$ diventa piccolo. Se un passo varia la matrice di $10^{-8}$, in aritmetica esatta il nuovo errore è minore di $10^{-16}$. Se $A$ non è invertibile, $X_1$ non esiste. Il programma restituisce un errore se incontra un pivot $0$, ma l'arrotondamento può nascondere una matrice singolare.
 
 ::: algorithm alg:gsub-polar (Decomposizione polare in un gruppo)
-Input: un elemento $A$ di un gruppo $G$ come nel @thm:gsub-polar, e una tolleranza $\delta > 0$. Output: approssimazioni di $k \in K$ e $P = e^X$ con $A = ke^X$.
+In ingresso: un elemento $A$ di un gruppo $G$ come nel @thm:gsub-polar, e una tolleranza $\delta > 0$.
+In uscita: approssimazioni di $k \in K$ e $P = e^X$ con $A = ke^X$.
 
 1. Poni $Y = A$.
 2. Calcola $Y' = \frac12(Y + (Y^*)^{-1})$ e sia $c$ la norma di Frobenius di $Y' - Y$. Poni $Y = Y'$.

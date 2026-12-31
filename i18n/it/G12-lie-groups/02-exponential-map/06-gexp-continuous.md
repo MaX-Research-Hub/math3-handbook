@@ -13,9 +13,9 @@ Sia $F \colon G \to H$ un omomorfismo continuo di gruppi di Lie. Allora $F$ è r
 :::
 
 ::: proof
-*Passo 1: radici quadrate in $H$.* Scegli una norma sulla algebraia di Lie $\mathfrak{h}$ di $H$ e $\rho > 0$ tale che $\exp$ sia un omeomorfismo dalla palla aperta $B_{2\rho}$ su un insieme aperto. Sia $V = \exp B_\rho$. Affermazione: ogni $\exp X$ con $X \in B_\rho$ ha esattamente una radice quadrata in $V$, ed è $\exp \frac{1}{2} X$. Sia $\exp K$ con $K \in B_\rho$ una radice quadrata. Allora $\exp 2K = \exp X$, e sia $2K$ sia $X$ appartengono a $B_{2\rho}$. Quindi $2K = X$.
+*Passo 1: radici quadrate in $H$.* Scegli una norma sulla algebra di Lie $\mathfrak{h}$ di $H$ e $\rho > 0$ tale che $\exp$ sia un omeomorfismo dalla palla aperta $B_{2\rho}$ su un insieme aperto. Sia $V = \exp B_\rho$. Affermazione: ogni $\exp X$ con $X \in B_\rho$ ha esattamente una radice quadrata in $V$, e è $\exp \frac{1}{2} X$. Sia $\exp K$ con $K \in B_\rho$ una radice quadrata. Allora $\exp 2K = \exp X$, e sia $2K$ sia $X$ appartengono a $B_{2\rho}$. Quindi $2K = X$.
 
-*Passo 2: il caso $G = \mathbb{R}$.* Sia $\gamma \colon \mathbb{R} \to H$ un omomorfismo continuo. Scegli $t_0 > 0$ con $\gamma(t) \in V$ per $|t| \le t_0$, e sia $\gamma(t_0) = \exp(t_0 X)$ con $t_0 X \in B_\rho$. L'elemento $\gamma(t_0/2)$ appartiene a $V$ ed è una radice quadrata di $\gamma(t_0)$, quindi è $\exp(t_0 X/2)$. Per induzione $\gamma(t_0/2^m) = \exp(t_0 X/2^m)$, e così $\gamma(t) = \exp(tX)$ per ogni $t = t_0 k/2^m$ con $k \in \mathbb{Z}$ e $m \ge 0$. Questi numeri sono densi in $\mathbb{R}$. Per continuità $\gamma(t) = \exp(tX)$ per ogni $t$.
+*Passo 2: il caso $G = \mathbb{R}$.* Sia $\gamma \colon \mathbb{R} \to H$ un omomorfismo continuo. Scegli $t_0 > 0$ con $\gamma(t) \in V$ per $|t| \le t_0$, e sia $\gamma(t_0) = \exp(t_0 X)$ con $t_0 X \in B_\rho$. L'elemento $\gamma(t_0/2)$ appartiene a $V$ e è una radice quadrata di $\gamma(t_0)$, quindi è $\exp(t_0 X/2)$. Per induzione $\gamma(t_0/2^m) = \exp(t_0 X/2^m)$, e così $\gamma(t) = \exp(tX)$ per ogni $t = t_0 k/2^m$ con $k \in \mathbb{Z}$ e $m \ge 0$. Questi numeri sono densi in $\mathbb{R}$. Per continuità $\gamma(t) = \exp(tX)$ per ogni $t$.
 
 *Passo 3: il caso generale.* Sia $E_1, \dots, E_n$ una base di $\mathfrak{g}$. Per il Passo 2 esistono $Y_i \in \mathfrak{h}$ tali che $F(\exp tE_i) = \exp(tY_i)$ per ogni $t$. Quindi
 $$ F\big( \exp(x_1 E_1) \cdots \exp(x_n E_n) \big) = \exp(x_1 Y_1) \cdots \exp(x_n Y_n) . $$ {#eq:gexp-second-kind-hom}
@@ -31,7 +31,7 @@ Un [[topological-group|gruppo topologico]] ha al più una struttura liscia che l
 :::
 
 ::: proof
-Siano $G_1$ e $G_2$ i gruppi di Lie per due strutture di questo tipo. L'applicazione identità $G_1 \to G_2$ è un omomorfismo, ed è continua in tutte e due le direzioni. Per il teorema è un diffeomorfismo.
+Siano $G_1$ e $G_2$ i gruppi di Lie per due strutture di questo tipo. L'applicazione identità $G_1 \to G_2$ è un omomorfismo, e è continua in tutte e due le direzioni. Per il teorema è un diffeomorfismo.
 :::
 
 Per le varietà senza una struttura di prodotto questo è falso: la retta ammette altre strutture lisce, per esempio con la carta $t^3$ (@prop:smf-cube-root). In quella struttura l'addizione non è regolare in $(0, 0)$, poiché diventa $(u^{1/3} + v^{1/3})^3$. La topologia deve essere data nel corollario. Come gruppi senza topologia, $\mathbb{R}$ e $\mathbb{R}^2$ sono isomorfi: per l'assioma di scelta tutti e due sono spazi vettoriali su $\mathbb{Q}$ con basi della stessa cardinalità.

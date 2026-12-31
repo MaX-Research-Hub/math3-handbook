@@ -19,19 +19,19 @@ Se $V$ è uno spazio di Hilbert di dimensione infinita, allora ogni $g$ deve agi
 
 In dimensione finita la condizione per ogni $v$ equivale alla prima: applicatela ai vettori di una base. In questo capitolo ogni rappresentazione ha dimensione finita, tranne gli spazi di funzioni nelle Sezioni 6.6 e 6.7.
 
-Un'applicazione lineare $A \colon V \to W$ tra due rappresentazioni è una [$G$-applicazione]{.idx} se $A(gv) = g(Av)$ per ogni $g$ e $v$. Le rappresentazioni sono isomorfe se esiste una $G$-applicazione biettiva. Gli sottospazi invarianti e le rappresentazioni irriducibili sono definiti nella @sec:lhaa-averaging. Se $G$ è compatto, allora $V$ ammette un prodotto scalare invariante (@thm:lhaa-averaging), e $V$ è una somma diretta di rappresentazioni irriducibili (@cor:lhaa-complete-reducibility).
+Un'applicazione lineare $A \colon V \to W$ tra due rappresentazioni è una [$G$-applicazione]{.idx} se $A(gv) = g(Av)$ per ogni $g$ e $v$. Le rappresentazioni sono isomorfe se esiste una $G$-applicazione biiettiva. Gli sottospazi invarianti e le rappresentazioni irriducibili sono definiti nella @sec:lhaa-averaging. Se $G$ è compatto, allora $V$ ammette un prodotto scalare invariante (@thm:lhaa-averaging), e $V$ è una somma diretta di rappresentazioni irriducibili (@cor:lhaa-complete-reducibility).
 
 Da $V$ e $W$ costruiamo nuove rappresentazioni. Su $V \oplus W$ il gruppo agisce in tutte e due le parti. Sul [[tensor-product|prodotto tensoriale]] e sullo [[dual-space|spazio duale]] agisce con $g(v \otimes w) = gv \otimes gw$ e $(g\varphi)(v) = \varphi(g^{-1}v)$, e sulle applicazioni lineari $A \colon V \to W$ con $gAg^{-1}$. L'inverso rende la seconda regola un omomorfismo. La [[symmetric-power|potenza simmetrica]] $\operatorname{Sym}^2 V$ e la [[exterior-power|potenza esterna]] $\Lambda^2 V$ sono le immagini delle due proiezioni $\frac12(1 \pm s)$ di $V \otimes V$, dove $s(v \otimes w) = w \otimes v$. Allo stesso modo $\operatorname{Sym}^n V$ è la parte di $V^{\otimes n}$ fissata da tutte le permutazioni. Poiché $s$ è una $G$-applicazione, $V \otimes V = \operatorname{Sym}^2 V \oplus \Lambda^2 V$ come rappresentazione.
 
 ::: proposition prop:sutw-schur (Lemma di Schur)
 Siano $V$ e $W$ rappresentazioni complesse irriducibili di $G$ di dimensione finita.
 
-1. Una $G$-applicazione $A \colon V \to W$ è $0$ oppure biettiva.
+1. Una $G$-applicazione $A \colon V \to W$ è $0$ oppure biiettiva.
 2. Una $G$-applicazione $A \colon V \to V$ è $c \cdot 1$ con un numero $c \in \mathbb{C}$.
 :::
 
 ::: proof
-Il nucleo e l'immagine di $A$ sono invarianti. Se $A \ne 0$, allora il nucleo è $0$ e l'immagine è $W$. Nella parte 2 sia $c$ un autovalore di $A$. Allora $A - c \cdot 1$ è una $G$-applicazione non biettiva, quindi è $0$ per la parte 1.
+Il nucleo e l'immagine di $A$ sono invarianti. Se $A \ne 0$, allora il nucleo è $0$ e l'immagine è $W$. Nella parte 2 sia $c$ un autovalore di $A$. Allora $A - c \cdot 1$ è una $G$-applicazione non biiettiva, quindi è $0$ per la parte 1.
 :::
 
 ::: lean prop:sutw-schur

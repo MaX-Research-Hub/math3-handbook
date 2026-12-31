@@ -9,7 +9,7 @@ reviewed_by: ""
 Come si scompone $V_m \otimes V_n$? Rispondiamo con applicazioni esplicite. Il tensore $p \otimes q$ è il polinomio $p(z)q(w)$ nelle quattro variabili $z_1, z_2, w_1, w_2$. Quindi $V_m \otimes V_n$ è lo spazio dei polinomi $P(z, w)$ omogenei di grado $m$ in $z$ e di grado $n$ in $w$, con $(gP)(z, w) = P(g^{-1}z, g^{-1}w)$. Sia
 $$ \Omega = \frac{\partial}{\partial z_1}\frac{\partial}{\partial w_2} - \frac{\partial}{\partial z_2}\frac{\partial}{\partial w_1} . $$ {#eq:sutw-omega}
 
-::: lemma lem:sutw-omega (L'operatore commute con il gruppo) {lean="none: the statement uses the operator Omega on polynomials in z and w, which this library has not defined yet"}
+::: lemma lem:sutw-omega (L'operatore commuta con il gruppo) {lean="none: the statement uses the operator Omega on polynomials in z and w, which this library has not defined yet"}
 $\Omega(gP) = g(\Omega P)$ per ogni $g \in SL(2, \mathbb{C})$ e per ogni polinomio $P(z, w)$.
 :::
 

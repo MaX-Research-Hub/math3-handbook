@@ -6,13 +6,13 @@ translator: agent
 reviewed_by: ""
 ---
 
-Un gruppo compatto ha una misura di Haar di massa totale $1$, ed è invariante da tutte e due le parti. Possiamo quindi prendere la media di una funzione sul gruppo. Per un gruppo finito si tratta di una somma finita divisa per il numero di elementi.
+Un gruppo compatto ha una misura di Haar di massa totale $1$, e è invariante da tutte e due le parti. Possiamo quindi prendere la media di una funzione sul gruppo. Per un gruppo finito si tratta di una somma finita divisa per il numero di elementi.
 
 Sia $V$ uno spazio vettoriale reale o complesso di dimensione finita, e sia $\rho \colon G \to GL(V)$ un omomorfismo continuo. Per il @thm:gexp-continuous-smooth è liscio. Lo chiamiamo una rappresentazione di $G$ su $V$. Un sottospazio $W$ è invariante se $\rho(g)W \subseteq W$ per ogni $g \in G$. L'integrale di una funzione continua a valori in $V$ si prende coordinata per coordinata. Nel caso complesso il prodotto scalare è hermitiano.
 
 ::: theorem thm:lhaa-averaging (Il prodotto scalare invariante) {lean="none: the proof is long and is left to a later pass"}
 Sia $\rho$ una rappresentazione di un gruppo di Lie compatto $G$ su $V$. Allora esiste un [[inner-product|prodotto scalare]] su $V$ tale che
-$$ \langle \rho(g)v, \rho(g)w \rangle = \langle v, w \rangle \qquad \text{for all } g \in G , \; v, w \in V . $$
+$$ \langle \rho(g)v, \rho(g)w \rangle = \langle v, w \rangle \qquad \text{per ogni } g \in G , \; v, w \in V . $$
 :::
 
 ::: proof
@@ -49,16 +49,16 @@ Anche i vettori si possono mediare. Per $v \in V$ poni $Pv = \int_G \rho(x)v \, 
 $$ \int_G \operatorname{tr}\rho(x) \, dx = \dim V^G . $$ {#eq:lhaa-trace}
 
 ::: example ex:lhaa-trace (La media del quadrato della traccia)
-Sia $SO(3)$ che agisce sulle matrici reali $3 \times 3$ con $\rho(g)B = gBg^{-1}$. Nella base delle matrici elementari la traccia di $\rho(g)$ è $\sum_{i,j} g_{ii}(g^{-1})_{jj} = (\operatorname{tr} g)^2$, perché $\operatorname{tr} g^{-1} = \operatorname{tr} g$. Una matrice $B$ è fissata esattamente quando commute con tutte le rotazioni. Allora commuta con le rotazioni di $180^\circ$ attorno agli assi, quindi è diagonale, e con le rotazioni di $90^\circ$, quindi è $cI$. Quindi la media di $(\operatorname{tr} g)^2$ è $1$.
+Sia $SO(3)$ che agisce sulle matrici reali $3 \times 3$ con $\rho(g)B = gBg^{-1}$. Nella base delle matrici elementari la traccia di $\rho(g)$ è $\sum_{i,j} g_{ii}(g^{-1})_{jj} = (\operatorname{tr} g)^2$, perché $\operatorname{tr} g^{-1} = \operatorname{tr} g$. Una matrice $B$ è fissata esattamente quando commuta con tutte le rotazioni. Allora commuta con le rotazioni di $180^\circ$ attorno agli assi, quindi è diagonale, e con le rotazioni di $90^\circ$, quindi è $cI$. Quindi la media di $(\operatorname{tr} g)^2$ è $1$.
 :::
 
 ## L'algebra di Lie di un gruppo compatto
 
-La rappresentazione adjunta di un gruppo compatto ammette un prodotto scalare invariante.
+La rappresentazione aggiunta di un gruppo compatto ammette un prodotto scalare invariante.
 
 ::: definition def:lhaa-compact-algebra (Algebra di Lie compatta)
 Un'algebra di Lie reale $\mathfrak{g}$ di dimensione finita è un'**algebra di Lie compatta** se ammette un prodotto scalare tale che
-$$ \langle [X, Y], Z \rangle = -\langle Y, [X, Z] \rangle \qquad \text{for all } X, Y, Z \in \mathfrak{g} . $$ {#eq:lhaa-invariant}
+$$ \langle [X, Y], Z \rangle = -\langle Y, [X, Z] \rangle \qquad \text{per ogni } X, Y, Z \in \mathfrak{g} . $$ {#eq:lhaa-invariant}
 :::
 
 ::: lean def:lhaa-compact-algebra

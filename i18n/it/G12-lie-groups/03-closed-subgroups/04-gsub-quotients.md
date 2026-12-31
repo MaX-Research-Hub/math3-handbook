@@ -37,7 +37,7 @@ Quindi il cambio di carte è $\varphi_{g'}^{-1}\varphi_g(Y) = \sigma_{g'}(g\exp 
 
 *Unicità.* Supponi che $\pi$ sia una submersione per due strutture lisce. L'identità dalla prima alla seconda, composta con $\pi$, è $\pi$, che è liscia. Quindi l'identità è liscia per il @cor:sie-characteristic. Lo stesso vale per la sua inversa.
 
-*Parti 2 e 3.* L'applicazione $\mathrm{id} \times \pi \colon G \times G \to G \times G/H$ è una submersione suriettiva. L'azione composta con essa è $(g, x) \mapsto \pi(gx)$, che è liscia. Quindi l'azione è liscia per il @cor:sie-characteristic. È transitiva, poiché $g(eH) = gH$. Infine, $d\pi_e$ è suriettiva ed è $0$ su $\mathfrak{h}$ perché $\pi$ è costante su $H$. Le dimensioni mostrano che il nucleo è $\mathfrak{h}$.
+*Parti 2 e 3.* L'applicazione $\mathrm{id} \times \pi \colon G \times G \to G \times G/H$ è una submersione suriettiva. L'azione composta con essa è $(g, x) \mapsto \pi(gx)$, che è liscia. Quindi l'azione è liscia per il @cor:sie-characteristic. È transitiva, poiché $g(eH) = gH$. Infine, $d\pi_e$ è suriettiva e è $0$ su $\mathfrak{h}$ perché $\pi$ è costante su $H$. Le dimensioni mostrano che il nucleo è $\mathfrak{h}$.
 :::
 
 La varietà $G/H$ è chiamata **spazio a classi laterali di un gruppo di Lie**. L'insieme $\exp V$ è una fetta trasversale alle classi laterali (@fig:gsub-slice). Deve essere piccola. Nella figura un segmento trasversale a $H$ più lungo di $1/\sqrt{13}$ incontra qualche classe laterale due volte. Un'applicazione $f$ da $G/H$ a una varietà è liscia esattamente quando $f \circ \pi$ è liscia su $G$, per il @cor:sie-characteristic.
@@ -60,7 +60,7 @@ Sia $G$ un gruppo di Lie e $N$ un sottogruppo normale chiuso.
 ::: proof
 1\. Il prodotto di $G/N$ composto con la submersione suriettiva $\pi \times \pi$ è $(x, y) \mapsto \pi(xy)$, che è liscia. Quindi il prodotto è liscio per il @cor:sie-characteristic, e allo stesso modo l'inverso. Ora $\pi$ è un omomorfismo di gruppi di Lie, e $d\pi_e$ è un omomorfismo di algebre di Lie. È suriettivo con nucleo $\mathfrak{n}$, quindi $\mathfrak{n}$ è un ideale e $\mathfrak{g}/\mathfrak{n}$ è l'algebra di Lie di $G/N$.
 
-2\. Sia $N = \ker F$, che è chiuso. L'applicazione $\bar F \colon G/N \to G'$, $gN \mapsto F(g)$, è ben definita e iniettiva, e $\bar F \circ \pi = F$ è liscio. Quindi $\bar F$ è un omomorfismo iniettivo di gruppi di Lie, e la sua immagine è un sottogruppo di Lie. Se $F$ è suriettiva, allora $\bar F$ è biettiva, e si applica il @cor:gliea-bijective.
+2\. Sia $N = \ker F$, che è chiuso. L'applicazione $\bar F \colon G/N \to G'$, $gN \mapsto F(g)$, è ben definita e iniettiva, e $\bar F \circ \pi = F$ è liscio. Quindi $\bar F$ è un omomorfismo iniettivo di gruppi di Lie, e la sua immagine è un sottogruppo di Lie. Se $F$ è suriettiva, allora $\bar F$ è biiettiva, e si applica il @cor:gliea-bijective.
 
 3\. Il gruppo $HN$ è chiuso, quindi è un gruppo di Lie con il sottogruppo normale chiuso $N$. Ogni classe laterale in $HN/N$ ha la forma $hN$. Quindi l'omomorfismo $H \to HN/N$, $h \mapsto hN$, è suriettivo. Il suo nucleo è $H \cap N$. Usa la parte 2.
 

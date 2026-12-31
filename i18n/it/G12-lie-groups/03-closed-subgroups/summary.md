@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-- Un sottogruppo chiuso di un gruppo di Lie è una sottovarietà immersa ed è un gruppo di Lie (@thm:gsub-closed-subgroup). La dimostrazione si basa sui limiti di direzioni (@lem:gsub-limit).
+- Un sottogruppo chiuso di un gruppo di Lie è una sottovarietà regolare e è un gruppo di Lie (@thm:gsub-closed-subgroup). La dimostrazione si basa sui limiti di direzioni (@lem:gsub-limit).
 - Centralizzatori, normalizzatori e stabilizzatori sono esempi (@cor:gsub-centralizer).
 - Tra i sottogruppi di Lie, quelli chiusi sono quelli immersi (@prop:gsub-embedded-closed).
 - Per un $H$ chiuso, l'insieme $G/H$ ha esattamente una struttura liscia per cui $G \to G/H$ è una submersione (@thm:gsub-quotient). Se $H$ è normale, $G/H$ è un gruppo di Lie (@cor:gsub-quotient-group).
@@ -28,4 +28,4 @@ reviewed_by: ""
 | $V_k(F^n)$ | la varietà di Stiefel | @sec:gsub-orbits |
 | $\partial$ | l'applicazione $\pi_1(G/H) \to \pi_0(H)$ | @sec:gsub-bundles |
 | $K$ | il gruppo $G \cap U(n)$ | @sec:gsub-polar |
-| $\mathfrak{k}$, $\mathfrak{p}$ | le matrici antihermitiana ed ermitiana in $\mathfrak{g}$ | @sec:gsub-polar |
+| $\mathfrak{k}$, $\mathfrak{p}$ | le matrici antihermitiana e hermitiana in $\mathfrak{g}$ | @sec:gsub-polar |

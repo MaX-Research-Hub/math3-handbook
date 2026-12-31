@@ -24,7 +24,7 @@ Dopo questo capitolo potrai:
 - spiegare perché un operatore di convoluzione è compatto, e come i suoi autospazi dimostrano il teorema di Peter e Weyl;
 - dimostrare che un gruppo di Lie compatto è isomorfo a un gruppo chiuso di matrici unitarie;
 - scrivere una funzione su un gruppo compatto come serie di Fourier, e calcolare la sua norma dai coefficienti;
-- trovare le parti irriducibili di $L^2(G/H)$ mediante la reciprocità di Frobenius;
+- trovare le parti irriducibili di $L^2(G/H)$ con la reciprocità di Frobenius;
 - limitare la distanza di una passeggiata aleatoria su un gruppo compatto dalla misura di Haar.
 
 ## Prerequisiti

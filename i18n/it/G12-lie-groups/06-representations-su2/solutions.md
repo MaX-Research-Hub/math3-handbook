@@ -46,7 +46,7 @@ reviewed_by: ""
 
 ::: answer chk:sutw-wigner
 1. Per $m = 2$ e $j = k = 1$ la radice è $1$. I termini sono $s = 0$ con $\cos^2\frac\beta2$ e $s = 1$ con $-\sin^2\frac\beta2$. La somma è $\cos\beta = P_1(\cos\beta)$.
-2. Per $\beta = 0$ la matrice è la matrice unità. Per $\beta = \pi$ si ha $\cos\frac\beta2 = 0$, quindi resta solo un termine con $m - k + j = 2s$. Poiché $s \le j$ e $s \le m - k$, ciò richiede $s = j = m - k$. Quindi le voci con $j + k = m$ non sono $0$, e valgono $(-1)^k$.
+2. Per $\beta = 0$ la matrice è la matrice unità. Per $\beta = \pi$ si ha $\cos\frac\beta2 = 0$, quindi resta solo un termine con $m - k + j = 2s$. Poiché $s \le j$ e $s \le m - k$, ciò richiede $s = j = m - k$. Quindi gli elementi con $j + k = m$ non sono $0$, e valgono $(-1)^k$.
 3. È la traccia $\sum_j D^m_{jj}(g)$. Per $m = 4$ la traccia della matrice nell'@eq:sutw-ninety è $\frac14 - \frac12 - \frac12 - \frac12 + \frac14 = -1$, e $1 + 2\cos 90^\circ + 2\cos 180^\circ = -1$.
 :::
 
@@ -102,7 +102,7 @@ Tutti e sette sono armonici. I monomi di $x(y^2 - z^2)$ e $x^3 - \frac35x|v|^2$ 
 :::
 
 ::: solution exr:sutw-elastic-law
-Lo spazio delle matrici simmetriche è $V_4 \oplus V_0$ (con coefficienti complessi) ed è auto-duale. I coefficienti formano
+Lo spazio delle matrici simmetriche è $V_4 \oplus V_0$ (con coefficienti complessi) e è auto-duale. I coefficienti formano
 $$ \operatorname{Sym}^2(V_4 \oplus V_0) = \operatorname{Sym}^2 V_4 \oplus (V_4 \otimes V_0) \oplus \operatorname{Sym}^2 V_0 = (V_8 \oplus V_4 \oplus V_0) \oplus V_4 \oplus V_0 $$
 per l'@exr:sutw-squares. Le dimensioni sono $9 + 5 + 1 + 5 + 1 = 21$. Ci sono due copie di $V_0$, quindi le forme quadratiche invarianti hanno dimensione $2$. Le forme $(\operatorname{tr} S)^2$ e $\operatorname{tr}(S^2)$ sono invarianti e sono indipendenti: solo la prima è $0$ su tutte le matriche di traccia $0$.
 :::
@@ -123,9 +123,9 @@ Per $p \in \mathcal{H}_l$ si ha $Lp = 0$ e $\mathcal{E}p = lp$. Quindi $Cp = -(l
 :::
 
 ::: solution exr:sutw-u2
-Sia $V$ irriducibile rispetto a $U(2)$. Le matrici scalari $\lambda \in U(1)$ commutano con $U(2)$, quindi agiscono come numeri (@prop:sutw-schur), e per l'@ex:sutw-circle il numero è $\lambda^n$ con $n \in \mathbb{Z}$. Ciascun $g \in U(2)$ è della forma $\lambda h$ con $\lambda^2 = \det g$ e $h \in SU(2)$. Quindi $SU(2)$ ha gli stessi sottospazi invarianti di $U(2)$, e $V \cong V_m$ come rappresentazione di $SU(2)$. L'elemento $-1$ appartiene a tutti e due i gruppi, quindi $(-1)^n = (-1)^m$.
+Sia $V$ irriducibile rispetto a $U(2)$. Le matrici scalari $\lambda \in U(1)$ commutano con $U(2)$, quindi agiscono come numeri (@prop:sutw-schur), e per l'@ex:sutw-circle il numero è $\lambda^n$ con $n \in \mathbb{Z}$. Ogni $g \in U(2)$ è della forma $\lambda h$ con $\lambda^2 = \det g$ e $h \in SU(2)$. Quindi $SU(2)$ ha gli stessi sottospazi invarianti di $U(2)$, e $V \cong V_m$ come rappresentazione di $SU(2)$. L'elemento $-1$ appartiene a tutti e due i gruppi, quindi $(-1)^n = (-1)^m$.
 
-Viceversa, per $m \ge 0$ e $k \in \mathbb{Z}$ sia $U(2)$ ad agire sui polinomi di grado $m$ con $(gp)(z) = (\det g)^k\,p(g^{-1}z)$. Questa è $V_m$ su $SU(2)$, e $\lambda$ agisce con $\lambda^{2k-m}$. Ciascun $n$ con $n \equiv m \pmod 2$ compare per un unico $k$. La coppia $(m, n)$ determina $V$, perché $g = \lambda h$. Quindi l'elenco è completo, e coppie diverse $(m, k)$ danno rappresentazioni non isomorfe.
+Viceversa, per $m \ge 0$ e $k \in \mathbb{Z}$ sia $U(2)$ ad agire sui polinomi di grado $m$ con $(gp)(z) = (\det g)^k\,p(g^{-1}z)$. Questa è $V_m$ su $SU(2)$, e $\lambda$ agisce con $\lambda^{2k-m}$. Ogni $n$ con $n \equiv m \pmod 2$ compare per un unico $k$. La coppia $(m, n)$ determina $V$, perché $g = \lambda h$. Quindi l'elenco è completo, e coppie diverse $(m, k)$ danno rappresentazioni non isomorfe.
 :::
 
 ::: solution exr:sutw-catalan
@@ -151,15 +151,15 @@ Tutte e due le parti hanno dimensione $3$ e non sono isomorfe.
 ::: solution exr:sutw-curvature
 Le prime due regole dicono che $R$ è una forma bilineare simmetrica su $\Lambda^2\mathbb{R}^3$, che ha dimensione $3$. Queste forme hanno dimensione $6$.
 
-La terza regola segue dalle prime due. Sia $B(x, y, z, w)$ il suo primo membro. Non cambia se si permutano ciclicamente $x, y, z$. Per $y = x$ si ha $0 + R(x, z, x, w) + R(z, x, x, w) = 0$. Quindi $B$ è alternante in $x, y, z$, ed è sufficiente prendere $x, y, z = \mathbf{e}_1, \mathbf{e}_2, \mathbf{e}_3$ e $w$ uno di essi. Per la simmetria ciclica si può porre $w = \mathbf{e}_1$. Con $R_{ijkl} = R(\mathbf{e}_i, \mathbf{e}_j, \mathbf{e}_k, \mathbf{e}_l)$ la somma è
+La terza regola segue dalle prime due. Sia $B(x, y, z, w)$ il suo primo membro. Non cambia se si permutano ciclicamente $x, y, z$. Per $y = x$ si ha $0 + R(x, z, x, w) + R(z, x, x, w) = 0$. Quindi $B$ è alternante in $x, y, z$, e è sufficiente prendere $x, y, z = \mathbf{e}_1, \mathbf{e}_2, \mathbf{e}_3$ e $w$ uno di essi. Per la simmetria ciclica si può porre $w = \mathbf{e}_1$. Con $R_{ijkl} = R(\mathbf{e}_i, \mathbf{e}_j, \mathbf{e}_k, \mathbf{e}_l)$ la somma è
 $$ R_{1231} + R_{2311} + R_{3121} = R_{1231} + 0 + R_{2131} = 0 , $$
 dove $R_{3121} = R_{2131}$ è lo scambio delle coppie, e $R_{2131} = -R_{1231}$.
 
-Il prodotto vettoriale fornisce un isomorfismo $\Lambda^2\mathbb{R}^3 \to \mathbb{R}^3$ che commute con $SO(3)$. Quindi $R$ corrisponde a una forma quadratica su $\mathbb{R}^3$, e queste si decompongono come $1 + 5$ (@prop:sutw-five).
+Il prodotto vettoriale fornisce un isomorfismo $\Lambda^2\mathbb{R}^3 \to \mathbb{R}^3$ che commuta con $SO(3)$. Quindi $R$ corrisponde a una forma quadratica su $\mathbb{R}^3$, e queste si decompongono come $1 + 5$ (@prop:sutw-five).
 :::
 
 ::: solution exr:sutw-triple
-La dimensione dello spazio dei vettori invarianti è la molteplicità di $V_0$. Per il @thm:sutw-clebsch-gordan $V_a \otimes V_b$ è la somma degli $V_n$ con $n = a + b, a + b - 2, \dots, |a - b|$, e $V_n \otimes V_c$ contiene $V_0$ esattamente se $n = c$, e in tal caso una sola volta. Quindi esiste un vettore invariante $v \ne 0$ esattamente se $a + b + c$ è pari e $|a - b| \le c \le a + b$, ed è unico a meno di un fattore.
+La dimensione dello spazio dei vettori invarianti è la molteplicità di $V_0$. Per il @thm:sutw-clebsch-gordan $V_a \otimes V_b$ è la somma degli $V_n$ con $n = a + b, a + b - 2, \dots, |a - b|$, e $V_n \otimes V_c$ contiene $V_0$ esattamente se $n = c$, e in tal caso una sola volta. Quindi esiste un vettore invariante $v \ne 0$ esattamente se $a + b + c$ è pari e $|a - b| \le c \le a + b$, e è unico a meno di un fattore.
 
 Sia $[z, w] = z_1w_2 - z_2w_1$. Non cambia sotto una sostituzione comune con determinante $1$. Nel caso precedente gli esponenti in
 $$ [z, w]^{(a+b-c)/2} \, [w, u]^{(b+c-a)/2} \, [u, z]^{(c+a-b)/2} $$

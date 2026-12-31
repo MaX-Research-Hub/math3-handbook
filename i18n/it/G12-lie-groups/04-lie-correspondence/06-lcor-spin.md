@@ -12,7 +12,7 @@ Per il @thm:gsub-pi1-classical il gruppo $\pi_1(SO(n))$ ha due elementi per $n \
 Sia $n \ge 3$. Il **gruppo di spin** $\mathrm{Spin}(n)$ è il gruppo rivestimento universale di $SO(n)$.
 :::
 
-È compatto, poiché $SO(n)$ è unione di un numero finito di insiemi coperti equamente compatti, e l'controimmagine di ognuno di essi consta di due copie di esso. La sua dimensione è $n(n - 1)/2$ ed è unico a meno di isomorfismo su $SO(n)$. Il nucleo di $\mathrm{Spin}(n) \to SO(n)$ è un sottogruppo centrale con due elementi. Per $n \le 6$ il gruppo di spin è un gruppo classico del Capitolo 1, oppure per $n = 4$ è un prodotto di due.
+È compatto, poiché $SO(n)$ è unione di un numero finito di insiemi coperti equamente compatti, e l'controimmagine di ognuno di essi consta di due copie di esso. La sua dimensione è $n(n - 1)/2$ e è unico a meno di isomorfismo su $SO(n)$. Il nucleo di $\mathrm{Spin}(n) \to SO(n)$ è un sottogruppo centrale con due elementi. Per $n \le 6$ il gruppo di spin è un gruppo classico del Capitolo 1, oppure per $n = 4$ è un prodotto di due.
 
 ::: theorem thm:lcor-low-rank (Rivestimenti in dimensione bassa) {lean="none: the proof is long and is left to a later pass"}
 Le seguenti applicazioni sono omomorfismi di gruppi di Lie suriettivi sul gruppo a destra, e ogni nucleo ha due elementi.
@@ -27,7 +27,7 @@ Le seguenti applicazioni sono omomorfismi di gruppi di Lie suriettivi sul gruppo
 Le applicazioni da 1 a 5 sono i rivestimenti universali. Quindi $\mathrm{Spin}(3) \cong SU(2)$, $\mathrm{Spin}(4) \cong SU(2) \times SU(2)$, $\mathrm{Spin}(5) \cong Sp(2)$ e $\mathrm{Spin}(6) \cong SU(4)$.
 :::
 
-Tutte e sei le dimostrazioni hanno la stessa forma. Si trova uno spazio vettoriale reale con una forma quadratica che il gruppo lascia invariata. Ciò fornisce un omomorfismo in un gruppo ortogonale. Il primo gruppo è connesso, quindi l'immagine appartiene alla componente dell'identità. Se il nucleo è discreto, allora il differenziale è iniettivo (@prop:gliea-constant-rank). Se anche le dimensioni sono uguali, il differenziale è biettivo, e il @lem:lcor-covering-hom mostra che l'applicazione è un rivestimento. La @fig:lcor-low-rank elenca le sei applicazioni.
+Tutte e sei le dimostrazioni hanno la stessa forma. Si trova uno spazio vettoriale reale con una forma quadratica che il gruppo lascia invariata. Ciò fornisce un omomorfismo in un gruppo ortogonale. Il primo gruppo è connesso, quindi l'immagine appartiene alla componente dell'identità. Se il nucleo è discreto, allora il differenziale è iniettivo (@prop:gliea-constant-rank). Se anche le dimensioni sono uguali, il differenziale è biiettivo, e il @lem:lcor-covering-hom mostra che l'applicazione è un rivestimento. La @fig:lcor-low-rank elenca le sei applicazioni.
 
 ::: figure fig:lcor-low-rank {fig=g12-lcor-low-rank width=1.0}
 I rivestimenti del @thm:lcor-low-rank. Ogni freccia ha due falde, e i due gruppi in una riga hanno la stessa dimensione. Il gruppo fondamentale del gruppo a sinistra è a destra: è banale tranne nell'ultima riga.
@@ -40,9 +40,9 @@ I rivestimenti del @thm:lcor-low-rank. Ogni freccia ha due falde, e i due gruppi
 
 *Parte 3.* Le matrici sono
 $$ X = \begin{pmatrix} t & u \\ \bar u & -t \end{pmatrix} , \quad t \in \mathbb{R}, \; u \in \mathbb{H} , \qquad X^2 = (t^2 + |u|^2)I . $$ {#eq:lcor-spin5}
-Formano uno spazio reale $V$ di dimensione $5$, con la norma $|X|^2 = t^2 + |u|^2$. Sia $A \in Sp(2)$, quindi $A^* = A^{-1}$, e sia $X' = AXA^*$. Allora $(X')^* = X'$, quindi le sue voci diagonali sono reali. Per i quaternioni $a$ e $b$ le parti reali di $ab$ e $ba$ sono uguali, quindi $\operatorname{Re} \operatorname{tr}(MN) = \operatorname{Re} \operatorname{tr}(NM)$ per matrici quaternioniche. Quindi $\operatorname{tr} X' = \operatorname{Re} \operatorname{tr}(AXA^{-1}) = \operatorname{Re} \operatorname{tr} X = 0$, e $X' \in V$. Da $(X')^2 = AX^2A^{-1} = |X|^2I$ ottieni $|X'| = |X|$. Quindi $Sp(2)$, che è connesso, si applica in $SO(5)$.
+Formano uno spazio reale $V$ di dimensione $5$, con la norma $|X|^2 = t^2 + |u|^2$. Sia $A \in Sp(2)$, quindi $A^* = A^{-1}$, e sia $X' = AXA^*$. Allora $(X')^* = X'$, quindi i suoi elementi diagonali sono reali. Per i quaternioni $a$ e $b$ le parti reali di $ab$ e $ba$ sono uguali, quindi $\operatorname{Re} \operatorname{tr}(MN) = \operatorname{Re} \operatorname{tr}(NM)$ per matrici quaternioniche. Quindi $\operatorname{tr} X' = \operatorname{Re} \operatorname{tr}(AXA^{-1}) = \operatorname{Re} \operatorname{tr} X = 0$, e $X' \in V$. Da $(X')^2 = AX^2A^{-1} = |X|^2I$ ottieni $|X'| = |X|$. Quindi $Sp(2)$, che è connesso, si applica in $SO(5)$.
 
-Sia $A$ nel nucleo. Allora $AX = XA$ per ogni $X \in V$. Per $t = 1$ e $u = 0$ ciò rende $A$ diagonale con voci $a$ e $b$. Per $t = 0$ dice $au = ub$ per ogni $u$. Con $u = 1$ ottieni $a = b$, quindi $a$ commuta con tutti i quaternioni ed è reale. Poiché $|a| = 1$, il nucleo è $\{I, -I\}$. Tutte e due le dimensioni sono $10$ (@prop:gliea-classical-dimensions), e $Sp(2)$ è semplicemente connesso per il @thm:gsub-pi1-classical.
+Sia $A$ nel nucleo. Allora $AX = XA$ per ogni $X \in V$. Per $t = 1$ e $u = 0$ ciò rende $A$ diagonale con elementi $a$ e $b$. Per $t = 0$ dice $au = ub$ per ogni $u$. Con $u = 1$ ottieni $a = b$, quindi $a$ commuta con tutti i quaternioni e è reale. Poiché $|a| = 1$, il nucleo è $\{I, -I\}$. Tutte e due le dimensioni sono $10$ (@prop:gliea-classical-dimensions), e $Sp(2)$ è semplicemente connesso per il @thm:gsub-pi1-classical.
 
 *Parte 4.* Sia $E$ lo spazio complesso delle matrici complesse $4 \times 4$ antistrutturate $S$, di dimensione $6$. Ha le coordinate $s_{ij}$ con $i < j$. Per $S \in E$ sia $S' \in E$ la matrice con
 $$ s'_{12} = s_{34} , \; s'_{13} = -s_{24} , \; s'_{14} = s_{23} , \; s'_{23} = s_{14} , \; s'_{24} = -s_{13} , \; s'_{34} = s_{12} . $$ {#eq:lcor-dual}
@@ -78,7 +78,7 @@ Nella parte 5 i punti del cono di luce $x_0^2 = x_1^2 + x_2^2 + x_3^2$ sono le m
 ::: example ex:lcor-boost (Il boost di rapidità $1$)
 Sia $A = \operatorname{diag}(e^{1/2}, e^{-1/2}) \approx \operatorname{diag}(1.6487, 0.6065)$. Allora
 $$ AXA^* = \begin{pmatrix} e(x_0 + x_3) & x_1 - ix_2 \\ x_1 + ix_2 & e^{-1}(x_0 - x_3) \end{pmatrix} . $$
-Quindi $x_1$ e $x_2$ non cambiano. Metà della somma e metà della differenza delle voci diagonali sono
+Quindi $x_1$ e $x_2$ non cambiano. Metà della somma e metà della differenza degli elementi diagonali sono
 $$ x_0' = \cosh(1) \, x_0 + \sinh(1) \, x_3 , \qquad x_3' = \sinh(1) \, x_0 + \cosh(1) \, x_3 , $$
 con $\cosh 1 \approx 1.5431$ e $\sinh 1 \approx 1.1752$. Questo è il boost di rapidità $1$ lungo l'asse $x_3$. La matrice $-A$ dà lo stesso boost.
 :::

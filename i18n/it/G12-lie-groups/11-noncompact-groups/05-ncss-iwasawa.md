@@ -60,7 +60,7 @@ L'inversa di $kan$ è $n^{-1}a^{-1}k^{-1}$, quindi anche $G = NAK$, con fattori 
 Ogni $g \in G$ è della forma $k_1\exp(H)k_2$ con $k_1, k_2 \in K$ e $H \in \overline{\mathfrak{a}^+}$. L'elemento $H$ è unico.
 :::
 
-Scrivi $\overline{A^+} = \exp\overline{\mathfrak{a}^+}$. Per $SL(n, \mathbb{R})$ le voci di $\exp H$ sono i valori singolari di $g$ in ordine decrescente (@cor:spec-svd).
+Scrivi $\overline{A^+} = \exp\overline{\mathfrak{a}^+}$. Per $SL(n, \mathbb{R})$ gli elementi di $\exp H$ sono i valori singolari di $g$ in ordine decrescente (@cor:spec-svd).
 
 ::: proof
 Sia $g = k\exp X$ con $X \in \mathfrak{p}$. Per il @thm:ncss-a-conjugate $X = \operatorname{Ad}(k')H$ con $H \in \mathfrak{a}$. L'orbita $WH$ incontra $\overline{\mathfrak{a}^+}$ (@prop:wgrp-fundamental-domain). Poiché $W$ è l'immagine di $N_K(\mathfrak{a})$, possiamo cambiare $k'$ in modo che $H \in \overline{\mathfrak{a}^+}$. Allora $g = kk'\exp(H)k'^{-1}$.
@@ -68,7 +68,7 @@ Sia $g = k\exp X$ con $X \in \mathfrak{p}$. Per il @thm:ncss-a-conjugate $X = \o
 Sia $g = k_1\exp(H)k_2$. Con $\Theta$ del @thm:ncss-cartan ottieni $\Theta(g)^{-1}g = k_2^{-1}\exp(2H)k_2 = \exp(2\operatorname{Ad}(k_2^{-1})H)$. Quindi $g$ determina $\operatorname{Ad}(k_2^{-1})H \in \mathfrak{p}$. Se $H'$ è un'altra scelta, allora $H$ e $H'$ sono coniugati con $\operatorname{Ad}(K)$, quindi appartengono a una stessa orbita di $W$ (@cor:ncss-orbits). Questa orbita contiene un solo punto in $\overline{\mathfrak{a}^+}$.
 :::
 
-I fattori esterni non sono unici. Se $m \in K$ commute con $\exp H$, allora anche $k_1m$ e $m^{-1}k_2$ vanno bene. Nel disco iperbolico queste sono coordinate polari: $k_1$ è la direzione e $H$ la distanza dal centro (@fig:ncss-kak). Al centro non c'è direzione.
+I fattori esterni non sono unici. Se $m \in K$ commuta con $\exp H$, allora anche $k_1m$ e $m^{-1}k_2$ vanno bene. Nel disco iperbolico queste sono coordinate polari: $k_1$ è la direzione e $H$ la distanza dal centro (@fig:ncss-kak). Al centro non c'è direzione.
 
 ::: figure fig:ncss-kak {fig=g12-ncss-kak width=0.6}
 Coordinate polari nel disco iperbolico. Il punto $k\exp(H) \cdot 0$ per $H = \operatorname{diag}(t, -t)$ ha distanza $2t$ dal centro. Le circonferenze corrispondono a $t = 0.25, 0.5, 0.75, \dots$.

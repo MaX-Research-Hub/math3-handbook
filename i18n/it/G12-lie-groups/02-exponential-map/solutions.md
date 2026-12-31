@@ -28,7 +28,7 @@ reviewed_by: ""
 
 ::: answer chk:gexp-bch
 1. $X * Y = tE + tF + \frac{t^2}{2} H + \cdots$, poiché $[E, F] = H$.
-2. Per vettori perpendicolari $\mathbf{a} \times (\mathbf{a} \times \mathbf{b}) = -|\mathbf{a}|^2 \, \mathbf{b}$. Il parentesi di $Y$ con $[X, [X, Y]]$ è quindi un multiplo di $\mathbf{b} \times \mathbf{b} = \mathbf{0}$.
+2. Per vettori perpendicolari $\mathbf{a} \times (\mathbf{a} \times \mathbf{b}) = -|\mathbf{a}|^2 \, \mathbf{b}$. La parentesi di $Y$ con $[X, [X, Y]]$ è quindi un multiplo di $\mathbf{b} \times \mathbf{b} = \mathbf{0}$.
 3. Per $|X| + |Y| < \frac{1}{3} \ln 2 = 0.231$.
 :::
 
@@ -60,7 +60,7 @@ reviewed_by: ""
 ::: solution exr:gexp-axb
 Sia $M$ la matrice. Allora $M^2 = xM$, quindi $M^k = x^{k - 1} M$ per $k \ge 1$. Sia $E(x) = \frac{e^x - 1}{x}$ con $E(0) = 1$. Allora
 $$ e^M = I + \sum_{k \ge 1} \frac{x^{k - 1}}{k!} M = I + E(x) M = \begin{pmatrix} e^x & y E(x) \\ 0 & 1 \end{pmatrix} . $$
-Quindi $\exp(x, y) = (e^x, y E(x))$, come nell'@eq:gexp-axb. La funzione $E$ è liscia e positiva. Quindi $\exp$ ha l'inversa liscia $(a, b) \mapsto (\ln a, b/E(\ln a))$ ed è un diffeomorfismo su $G$.
+Quindi $\exp(x, y) = (e^x, y E(x))$, come nell'@eq:gexp-axb. La funzione $E$ è liscia e positiva. Quindi $\exp$ ha l'inversa liscia $(a, b) \mapsto (\ln a, b/E(\ln a))$ e è un diffeomorfismo su $G$.
 
 Il prodotto di $(a, b)$ e $(a', b')$ è $(aa', ab' + b)$. Quindi
 $$ (x, y) * (x', y') = \Big( x + x' , \; \frac{e^x E(x') \, y' + E(x) \, y}{E(x + x')} \Big) . $$
@@ -123,7 +123,7 @@ Gli autovalori di $\operatorname{ad} X$ sono $0$, $i\theta$ e $-i\theta$, quindi
 $$ \det \beta(\operatorname{ad} X) = \beta(0) \beta(i\theta) \beta(-i\theta) = \frac{(1 - e^{-i\theta})(1 - e^{i\theta})}{\theta^2} = \frac{2 - 2\cos\theta}{\theta^2} = \Big( \frac{2}{\theta} \sin\frac{\theta}{2} \Big)^2 . $$
 Per $X = 0$ il determinante vale $1$. Quindi i punti in cui $\exp$ non è un differomorfismo locale sono quelli con $\theta = 2\pi k$ e $k = 1, 2, \dots$
 
-In tale punto $\beta(\operatorname{ad} X)$ è l'identità su $\mathbb{R}X$ ed è $0$ sul piano ortogonale a $\mathbf{a}$. Quindi il nucleo di $d\exp_X$ è questo piano, che è il piano tangente alla sfera. L'immagine è la retta generata da $d(L_g) X$ con $g = \exp X = (-1)^k I$.
+In tale punto $\beta(\operatorname{ad} X)$ è l'identità su $\mathbb{R}X$ e è $0$ sul piano ortogonale a $\mathbf{a}$. Quindi il nucleo di $d\exp_X$ è questo piano, che è il piano tangente alla sfera. L'immagine è la retta generata da $d(L_g) X$ con $g = \exp X = (-1)^k I$.
 
 Intorno a $X$ l'applicazione non è iniettiva: ogni intorno di $X$ contiene infiniti punti della sfera, e tutti vanno in $g$.
 :::

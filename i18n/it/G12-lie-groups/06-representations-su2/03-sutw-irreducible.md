@@ -40,7 +40,7 @@ Per la (@eq:sutw-ladder) $H$ è autoaggiunta e $E^* = F$. Una matrice in $\mathf
 ## La classificazione
 
 ::: theorem thm:sutw-irreducible (Le rappresentazioni irriducibili) {lean="none: the statement uses the representations V_m of SU(2), which this library has not defined yet"}
-1. Ciascun $V_m$ è una rappresentazione irriducibile di $SU(2)$.
+1. Ogni $V_m$ è una rappresentazione irriducibile di $SU(2)$.
 2. Ognuna rappresentazione complessa irriducibile di $SU(2)$ di dimensione finita è isomorfa a esattamente un $V_m$.
 3. La rappresentazione $V_m$ deriva da una rappresentazione di $SO(3)$ esattamente quando $m$ è pari. Gli spazi $V_{2l}$ con $l \ge 0$, di dimensione $2l + 1$, sono tutte le rappresentazioni complesse irriducibili di $SO(3)$ di dimensione finita.
 :::

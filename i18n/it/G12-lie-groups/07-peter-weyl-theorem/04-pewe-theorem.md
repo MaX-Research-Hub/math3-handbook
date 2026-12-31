@@ -50,15 +50,15 @@ Lo spazio $L^2(G)$ come una successione di blocchi quadrati, un blocco per ogni 
 :::
 
 ::: example ex:pewe-circle-theorem (La circonferenza)
-Per $G = U(1)$ le funzioni rappresentanti sono i polinomi trigonometrici (@ex:pewe-circle-coefficients). Quindi il teorema afferma che sono densi nelle funzioni continue di periodo $2\pi$ e in $L^2$. Questo è il teorema di Weierstrass (@cor:sw-trigonometric), ed è la ragione per cui le funzioni $e^{imt}$ sono complete (@thm:hilb-trig-complete).
+Per $G = U(1)$ le funzioni rappresentanti sono i polinomi trigonometrici (@ex:pewe-circle-coefficients). Quindi il teorema afferma che sono densi nelle funzioni continue di periodo $2\pi$ e in $L^2$. Questo è il teorema di Weierstrass (@cor:sw-trigonometric), e è la ragione per cui le funzioni $e^{imt}$ sono complete (@thm:hilb-trig-complete).
 :::
 
 ::: example ex:pewe-p-adic (I numeri $p$-adici interi)
-Per $a \in \mathbb{Z}$ e $n \ge 0$ l'applicazione $x \mapsto e^{2\pi iax/p^n}$ è un omomorfismo $\mathbb{Z}_p \to U(1)$, dove $x$ conta modulo $p^n$. Questi funzioni generano le funzioni costanti sulle classes laterali dei sottogruppi $p^n\mathbb{Z}_p$. Sono tutte le rappresentazioni irriducibili, perché un'ulteriore rappresentazione sarebbe ortogonale a un sottospazio denso. Ogni rappresentazione di $\mathbb{Z}_p$ è banale su qualche $p^n\mathbb{Z}_p$.
+Per $a \in \mathbb{Z}$ e $n \ge 0$ l'applicazione $x \mapsto e^{2\pi iax/p^n}$ è un omomorfismo $\mathbb{Z}_p \to U(1)$, dove $x$ conta modulo $p^n$. Questi funzioni generano le funzioni costanti sulle classi laterali dei sottogruppi $p^n\mathbb{Z}_p$. Sono tutte le rappresentazioni irriducibili, perché un'ulteriore rappresentazione sarebbe ortogonale a un sottospazio denso. Ogni rappresentazione di $\mathbb{Z}_p$ è banale su qualche $p^n\mathbb{Z}_p$.
 :::
 
 ::: remark rem:pewe-matrix-groups (Gruppi di matrici)
-Sia $G$ un sottogruppo chiuso di $U(n)$. Le voci della matrice $g$ sono coefficienti di $\mathbb{C}^n$ e separano i punti di $G$. Per la @prop:pewe-algebra $\mathcal{R}(G)$ è un'algebra contenente le costanti e chiusa rispetto al coniugio. Quindi il @thm:sw-complex dà subito la parte 1. La nostra dimostrazione non ha bisogno di matrici predate.
+Sia $G$ un sottogruppo chiuso di $U(n)$. Gli elementi della matrice $g$ sono coefficienti di $\mathbb{C}^n$ e separano i punti di $G$. Per la @prop:pewe-algebra $\mathcal{R}(G)$ è un'algebra contenente le costanti e chiusa rispetto al coniugio. Quindi il @thm:sw-complex dà subito la parte 1. La nostra dimostrazione non ha bisogno di matrici predate.
 :::
 
 ::: check chk:pewe-theorem

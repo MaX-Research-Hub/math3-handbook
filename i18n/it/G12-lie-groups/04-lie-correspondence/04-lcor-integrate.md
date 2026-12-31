@@ -6,10 +6,10 @@ translator: agent
 reviewed_by: ""
 ---
 
-Siano $G$ e $H$ gruppi di Lie e sia $\varphi \colon \mathfrak{g} \to \mathfrak{h}$ un omomorfismo delle loro algebre di Lie. Cerchiamo un omomorfismo $F \colon G \to H$ tale che $dF_e = \varphi$. L'idea è di cercare il grafico di $F$. Il [[graph-of-function|grafico]] di un omomorfismo è un sottogruppo di $G \times H$, e la Sezione 4.2 costruisce sottogruppi a partire da sottalgebre. La @fig:lcor-graph mostra due esempi.
+Siano $G$ e $H$ gruppi di Lie e sia $\varphi \colon \mathfrak{g} \to \mathfrak{h}$ un omomorfismo delle loro algebre di Lie. Cerchiamo un omomorfismo $F \colon G \to H$ tale che $dF_e = \varphi$. L'idea è di cercare il grafico di $F$. Il [[graph-of-function|grafico]] di un omomorfismo è un sottogruppo di $G \times H$, e la Sezione 4.2 costruisce sottogruppi a partire da sottoalgebre. La @fig:lcor-graph mostra due esempi.
 
 ::: figure fig:lcor-graph {fig=g12-lcor-graph width=1.0}
-Grafici in $\mathbb{R} \times U(1)$ e in $U(1) \times U(1)$, disegnati come angoli in unità di un giro completo. (a) Il grafico di $t \mapsto e^{2\pi ict}$ con $c = 3/2$ è un sottogruppo $K$ che ha esattamente un punto sopra ogni $t \in \mathbb{R}$. (b) Sopra la circonferenza la stessa sottalgebra dà una curva chiusa con due punti sopra ogni $e^{2\pi it}$. Quindi non è il grafico di un'applicazione dalla circonferenza.
+Grafici in $\mathbb{R} \times U(1)$ e in $U(1) \times U(1)$, disegnati come angoli in unità di un giro completo. (a) Il grafico di $t \mapsto e^{2\pi ict}$ con $c = 3/2$ è un sottogruppo $K$ che ha esattamente un punto sopra ogni $t \in \mathbb{R}$. (b) Sopra la circonferenza la stessa sottoalgebra dà una curva chiusa con due punti sopra ogni $e^{2\pi it}$. Quindi non è il grafico di un'applicazione dalla circonferenza.
 :::
 
 ::: theorem thm:lcor-integrate (Integrazione di omomorfismi) {lean="none: the proof needs the Frobenius theorem on integral manifolds, which Mathlib does not have"}
@@ -21,9 +21,9 @@ Il passaggio da $\varphi$ a $F$ è l'**integrazione di un omomorfismo di algebre
 ::: proof
 Il gruppo $G$ è connesso, quindi esiste al più un $F$ (@thm:lgp-homomorphism).
 
-L'algebra di Lie di $G \times H$ è $\mathfrak{g} \oplus \mathfrak{h}$ con il parentesi @eq:gliea-product. Il grafico $\mathfrak{k} = \{ (X, \varphi(X)) : X \in \mathfrak{g} \}$ è una sottalgebra, perché
+L'algebra di Lie di $G \times H$ è $\mathfrak{g} \oplus \mathfrak{h}$ con la parentesi @eq:gliea-product. Il grafico $\mathfrak{k} = \{ (X, \varphi(X)) : X \in \mathfrak{g} \}$ è una sottoalgebra, perché
 $$ [(X, \varphi(X)), (Y, \varphi(Y))] = ([X, Y], [\varphi(X), \varphi(Y)]) = ([X, Y], \varphi([X, Y])) . $$
-Sia $K$ il sottogruppo di Lie connesso di $G \times H$ con algebra $\mathfrak{k}$ (@thm:lcor-subgroup). Le due proiezioni si restringono a omomorfismi di gruppi di Lie $\pi_G \colon K \to G$ e $\pi_H \colon K \to H$, poiché l'inclusione di $K$ è liscia. Il differenziale di $\pi_G$ è $(X, \varphi(X)) \mapsto X$, che è biettivo da $\mathfrak{k}$ a $\mathfrak{g}$. Poiché $K$ è connesso e $G$ è semplicemente connesso, $\pi_G$ è un isomorfismo (@lem:lcor-covering-hom). Poni $F = \pi_H \circ \pi_G^{-1}$. Questo è un omomorfismo di gruppi di Lie, e il suo differenziale è $X \mapsto (X, \varphi(X)) \mapsto \varphi(X)$.
+Sia $K$ il sottogruppo di Lie connesso di $G \times H$ con algebra $\mathfrak{k}$ (@thm:lcor-subgroup). Le due proiezioni si restringono a omomorfismi di gruppi di Lie $\pi_G \colon K \to G$ e $\pi_H \colon K \to H$, poiché l'inclusione di $K$ è liscia. Il differenziale di $\pi_G$ è $(X, \varphi(X)) \mapsto X$, che è biiettivo da $\mathfrak{k}$ a $\mathfrak{g}$. Poiché $K$ è connesso e $G$ è semplicemente connesso, $\pi_G$ è un isomorfismo (@lem:lcor-covering-hom). Poni $F = \pi_H \circ \pi_G^{-1}$. Questo è un omomorfismo di gruppi di Lie, e il suo differenziale è $X \mapsto (X, \varphi(X)) \mapsto \varphi(X)$.
 :::
 
 La @fig:lcor-graph mostra il passaggio che richiede un $G$ semplicemente connesso. Il rivestimento $\pi_G$ esiste sempre, ma sopra una circonferenza può avere più di un foglio.
@@ -37,7 +37,7 @@ Sia $\varphi$ l'integrale di $F$, e $\varphi^{-1}$ l'integrale di $F' \colon H \
 :::
 
 ::: example ex:lcor-integrate (Due integrali)
-1\. Sia $\lambda \colon \mathfrak{g} \to \mathbb{R}$ lineare e nulla su tutti i parentesi. Se $G$ è semplicemente connesso, esiste esattamente un omomorfismo $F \colon G \to \mathbb{R}$ con differenziale $\lambda$. Il gruppo $SO(2)$ mostra che ciò può fallire per altri gruppi: un omomorfismo da un gruppo compatto a $\mathbb{R}$ ha come immagine un sottogruppo compatto, e $\{0\}$ è l'unico.
+1\. Sia $\lambda \colon \mathfrak{g} \to \mathbb{R}$ lineare e nulla su tutte le parentesi. Se $G$ è semplicemente connesso, esiste esattamente un omomorfismo $F \colon G \to \mathbb{R}$ con differenziale $\lambda$. Il gruppo $SO(2)$ mostra che ciò può fallire per altri gruppi: un omomorfismo da un gruppo compatto a $\mathbb{R}$ ha come immagine un sottogruppo compatto, e $\{0\}$ è l'unico.
 
 2\. Per il @thm:sltw-classification l'algebra $\mathfrak{sl}(2, \mathbb{C})$ ha una rappresentazione irriducibile di ogni dimensione $m + 1 \ge 1$. Il gruppo $SL(2, \mathbb{C})$ è semplicemente connesso: per il @thm:gsub-polar è diffeomorfo a $SU(2) \times \mathbb{R}^3$. Ognuna di queste rappresentazioni è quindi il differenziale di una rappresentazione di $SL(2, \mathbb{C})$. La Sezione 4.8 le riprende.
 :::

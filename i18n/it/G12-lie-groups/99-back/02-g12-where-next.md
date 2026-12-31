@@ -6,13 +6,13 @@ translator: agent
 reviewed_by: ""
 ---
 
-Ora puoi passare da un gruppo di Lie alla sua algebra di Lie e ritorno. Puoi integrare su un gruppo e decomporre una funzione su un gruppo compatto nelle sue voci matriciali. Sai che un gruppo compatto connesso è determinato da una reticolare con radici, e la formula di Weyl ti dà tutti i suoi caratteri. Hai fattorizzato i gruppi non compatti in vari modi, e hai visto uno dei loro grandi sottogruppi discreti, $SL(n, \mathbb{Z})$. Queste competenze aprono diverse strade.
+Ora puoi passare da un gruppo di Lie alla sua algebra di Lie e ritorno. Puoi integrare su un gruppo e decomporre una funzione su un gruppo compatto nelle suoi coefficienti matriciali. Sai che un gruppo compatto connesso è determinato da una reticolare con radici, e la formula di Weyl ti dà tutti i suoi caratteri. Hai fattorizzato i gruppi non compatti in vari modi, e hai visto uno dei loro grandi sottogruppi discreti, $SL(n, \mathbb{Z})$. Queste competenze aprono diverse strade.
 
 ## N26 Analisi armonica astratta
 
 Il Capitolo 5 costruì la misura di Haar sui gruppi di Lie, e il Capitolo 7 le serie di Fourier di un gruppo compatto. N26 fa tutte e due le cose per gruppi che sono solo localmente compatti, e prosegue verso gruppi che non sono compatti. Lì le rappresentazioni unitarie irriducibili hanno spesso dimensione infinita, e una misura sull'insieme di loro prende il posto dei numeri $d_V$. La pietra miliare di N26 è questa formula per $SL(2, \mathbb{R})$. Richiede anche N14 Algebre di operatori.
 
-## X8 Dinamica omogenea e G30 Reticolari e rigidezza
+## X8 Dinamica omogenea e G30 Reticolari e rigidità
 
 La Sezione 12.8 ha trasformato una questione su le frazioni in una questione su un'orbita nello spazio delle reticolari. X8 ne fa un metodo. Il suo traguardo è il teorema di Ratner sulle misure preservate da un flusso unipotente, con la dimostrazione di Margulis della congettura di Oppenheim. G30 studia le reticolari stesse. Il suo traguardo è il teorema di Margulis secondo cui una reticolare irriducibile in un gruppo semisemplice di rango reale almeno 2 deriva da aritmetica. Tutti e due sono volumi di ricerca. X8 richiede anche N16 e T8, e G30 richiede G8, G17, A11 e X8.
 
@@ -24,7 +24,7 @@ Una forma modulare è una funzione sul semipiano, e per il Capitolo 11 il semipi
 
 Le particelle sono classificate per rappresentazioni del gruppo di Poincaré della Sezione 1.5 e di gruppi compatti come $SU(3)$. C16 inizia con campi che si trasformano sotto questi gruppi, e il suo ultimo capitolo colloca elementi di un gruppo compatto sui bordi di un reticolo e integra rispetto alla misura di Haar. C16 è un volume di ricerca, e richiede anche C19 e G11. C14 Meccanica quantistica è più vicino. Lì le rappresentazioni $V_m$ del Capitolo 6 sono gli stati di una particella con spin.
 
-## N42 Teoria ergodica liscia e rigidezza
+## N42 Teoria ergodica liscia e rigidità
 
 Una sola applicazione può essere complicata, e un'azione di un gruppo grande è spesso rigida. N42 studia queste azioni su varietà compatte, fino al programma di Zimmer sulle azioni di reticolari come quelli del Capitolo 12. Richiede anche N27.
 

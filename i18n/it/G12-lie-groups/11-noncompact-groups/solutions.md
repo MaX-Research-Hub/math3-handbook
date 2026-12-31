@@ -26,7 +26,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:ncss-restricted
-1. $SL(2, \mathbb{R})$: $\mathfrak{a} = \{\operatorname{diag}(t, -t)\}$, $W = \{\pm1\}$ e $\rho = t$, metà della radice $2t$. $SL(3, \mathbb{R})$: $\mathfrak{a}$ è lo spazio delle matrici diagonali di traccia $0$, $W$ è il gruppo delle permutazioni delle tre entrate e $\rho = \frac12((t_1 - t_2) + (t_2 - t_3) + (t_1 - t_3)) = t_1 - t_3$.
+1. $SL(2, \mathbb{R})$: $\mathfrak{a} = \{\operatorname{diag}(t, -t)\}$, $W = \{\pm1\}$ e $\rho = t$, metà della radice $2t$. $SL(3, \mathbb{R})$: $\mathfrak{a}$ è lo spazio delle matrici diagonali di traccia $0$, $W$ è il gruppo delle permutazioni dei tre elementi e $\rho = \frac12((t_1 - t_2) + (t_2 - t_3) + (t_1 - t_3)) = t_1 - t_3$.
 2. Sì: $\mathfrak{so}(1, 6)$ ha una sola radice positiva, con molteplicità $6 - 1 = 5$ (@ex:ncss-lorentz).
 :::
 
@@ -38,7 +38,7 @@ reviewed_by: ""
 ::: answer chk:ncss-haar
 1. La radice $2t$ ha molteplicità $2$, quindi $2\rho(H) = 4t$ per $H = \operatorname{diag}(t, -t)$. Le densità sono $e^{4t}$ e $\sinh^2(2t)$.
 2. Allora $\mathfrak{a}^+ = \{0\}$ e il prodotto è vuoto. La formula dice che $\int_G f$ è una costante moltiplicata per $\int_K\int_K f(k_1k_2)\,dk_1\,dk_2$. Questo è vero perché l'integrale interno non dipende da $k_2$.
-3. Se $Z(G)$ è infinito, allora $K$ non è compatto e ha misura infinita. L'applicazione $(k_1, H, k_2) \mapsto k_1\exp(H)k_2$ assume lo stesso valore lungo le orbite di $M \supseteq Z(G)$. Quindi il secondo membro conta ogni punto infinite volte, ed è $\infty$ per ogni $f \ge 0$ non nullo quasi dappertutto.
+3. Se $Z(G)$ è infinito, allora $K$ non è compatto e ha misura infinita. L'applicazione $(k_1, H, k_2) \mapsto k_1\exp(H)k_2$ assume lo stesso valore lungo le orbite di $M \supseteq Z(G)$. Quindi il secondo membro conta ogni punto infinite volte, e è $\infty$ per ogni $f \ge 0$ non nullo quasi dappertutto.
 :::
 
 ::: answer chk:ncss-bruhat
@@ -54,7 +54,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:ncss-computing
-1. Gli autovalori positivi sono $1$ con molteplicità $4$ (da $t_1$ e $t_2 - t_1$), $2$ con molteplicità $3$ (da $t_2$ e $2t_1$), $3$ con molteplicità $2$ e $4$ con molteplicità $1$. Quelli negativi sono gli stessi, e $0$ ha molteplicità $4$. Radici diverse hanno lo stesso valore, quindi gli autospazi sono somme di spazi radicali.
+1. Gli autovalori positivi sono $1$ con molteplicità $4$ (da $t_1$ e $t_2 - t_1$), $2$ con molteplicità $3$ (da $t_2$ e $2t_1$), $3$ con molteplicità $2$ e $4$ con molteplicità $1$. Quelli negativi sono gli stessi, e $0$ ha molteplicità $4$. Radici diverse hanno lo stesso valore, quindi gli autospazi sono somme di spazi delle radici.
 2. Per $\varepsilon \ne 0$ l'elemento $g_{21}$ non è $0$, quindi $w$ è lo scambio tra $1$ e $2$, mentre per $\varepsilon = 0$ è $1$. I fattori $k, a, n$ sono funzioni continue di $g$, quindi convergono a $1$.
 :::
 
@@ -102,7 +102,7 @@ Per operazioni per colonne: l'elemento non nullo più in basso della prima colon
 
 Il boost $a_s$ mantiene il piano di $e_0, e_1$, quindi $a_s(e_0 - e_1) = e^{-s}(e_0 - e_1)$. La matrice $a_sXa_s^{-1}$ manda $e_2$ in $e^sv$, $v$ in $0$ e $e_0 - e_1$ in $e^s \cdot 2e_2$. Quindi è $e^sX$, e $a_sn_xa_s^{-1} = n_{e^sx}$. Le derivate $H$ di $a_s$ e $X$ soddisfano $[H, X] = X$. Poiché il rango reale è $1$ e la molteplicità è $1$ (@ex:ncss-lorentz), $\mathbb{R}H$ è uno spazio $\mathfrak{a}$, e $\mathfrak{n} = \mathbb{R}X$ per la camera con $s > 0$. Quindi $G = KAN$ per il @thm:ncss-iwasawa.
 
-*Parte 2.* Vale $gv = ka_sv = e^skv$. La rotazione $k$ lascia invariata la prima coordinata, ed è $1$ su $v$. Il boost manda $e_0$ in $\cosh u\,e_0 + \sinh u\,e_2$ e $e_2$ in $\sinh u\,e_0 + \cosh u\,e_2$, e fissa $e_1$. Quindi $gv = (\cosh u, 1, \sinh u)$. Quindi $e^s = \cosh u$, e $k$ trasforma $e_1$ in $(1, \sinh u)/\cosh u$. È la rotazione dell'angolo $\vartheta$ con $\cos\vartheta = 1/\cosh u$ e $\sin\vartheta = \tanh u$. L'ultima riga di $a_sn_x$ è $(x, -x, 1)$. L'ultima riga di $k^{-1}g$ è $-\sin\vartheta$ volte la seconda riga di $g$ più $\cos\vartheta$ volte la terza, cioè $(\tanh u, -\tanh u, 1)$. Quindi $x = \tanh u$.
+*Parte 2.* Vale $gv = ka_sv = e^skv$. La rotazione $k$ lascia invariata la prima coordinata, e è $1$ su $v$. Il boost manda $e_0$ in $\cosh u\,e_0 + \sinh u\,e_2$ e $e_2$ in $\sinh u\,e_0 + \cosh u\,e_2$, e fissa $e_1$. Quindi $gv = (\cosh u, 1, \sinh u)$. Quindi $e^s = \cosh u$, e $k$ trasforma $e_1$ in $(1, \sinh u)/\cosh u$. È la rotazione dell'angolo $\vartheta$ con $\cos\vartheta = 1/\cosh u$ e $\sin\vartheta = \tanh u$. L'ultima riga di $a_sn_x$ è $(x, -x, 1)$. L'ultima riga di $k^{-1}g$ è $-\sin\vartheta$ volte la seconda riga di $g$ più $\cos\vartheta$ volte la terza, cioè $(\tanh u, -\tanh u, 1)$. Quindi $x = \tanh u$.
 :::
 
 ::: solution exr:ncss-half-plane
@@ -113,7 +113,7 @@ $$ \begin{pmatrix} 1 & 3 \\ 0 & 1 \end{pmatrix}\begin{pmatrix} 2 & 0 \\ 0 & \fra
 :::
 
 ::: solution exr:ncss-roots-su21
-L'algebra $\mathfrak{su}(2, 1)$ è formata dalle matrici $X = \begin{pmatrix} A & c \\ c^* & d \end{pmatrix}$ con un blocco $2 \times 2$ antiermitiano $A$, $c \in \mathbb{C}^2$ e $d = -\operatorname{tr} A$. Sia
+L'algebra $\mathfrak{su}(2, 1)$ è formata dalle matrici $X = \begin{pmatrix} A & c \\ c^* & d \end{pmatrix}$ con un blocco $2 \times 2$ antihermitiano $A$, $c \in \mathbb{C}^2$ e $d = -\operatorname{tr} A$. Sia
 $$ X_z = \begin{pmatrix} 0 & z & 0 \\ -\bar z & 0 & \bar z \\ 0 & z & 0 \end{pmatrix} , \qquad Y = i\begin{pmatrix} 1 & 0 & -1 \\ 0 & 0 & 0 \\ 1 & 0 & -1 \end{pmatrix} , \qquad U = i\operatorname{diag}(1, -2, 1) , $$
 con $z \in \mathbb{C}$. Tutte appartengono all'algebra. Il prodotto $HX$ scambia la prima e la terza riga di $X$ e mette $0$ nella seconda, e $XH$ fa lo stesso con le colonne. Quindi
 $$ HX_z = \begin{pmatrix} 0 & z & 0 \\ 0 & 0 & 0 \\ 0 & z & 0 \end{pmatrix} , \quad X_zH = \begin{pmatrix} 0 & 0 & 0 \\ \bar z & 0 & -\bar z \\ 0 & 0 & 0 \end{pmatrix} , \quad HY = Y , \quad YH = -Y . $$
@@ -161,7 +161,7 @@ Poiché $BQB = Q$, il gruppo $Q$ è unione di insiemi $BwB$. Sia $V$ l'insieme d
 
 Sia $w \in V$ e $i < j$ con $w(i) > w(j)$. Allora $\dot w(1 + xE_{ij})\dot w^{-1} = 1 \pm xE_{w(i)w(j)}$ appartiene a $Q$ per ogni $x$. Questa è una matrice triangolare inferiore.
 
-Se $V$ contiene $w = 321$, si ottengono le voci $(3, 2)$, $(3, 1)$ e $(2, 1)$. Se $V$ contiene un 3-ciclo, contiene $231$ e $312$. Il primo dà $(2, 1)$ e $(3, 1)$, e il secondo dà $(3, 1)$ e $(3, 2)$. In tutti e due i casi $Q$ contiene tutte le matrici $1 + xE_{ij}$ con $i \ne j$. Generano $SL(3, \mathbb{R})$, quindi $Q = G$.
+Se $V$ contiene $w = 321$, si ottengono gli elementi $(3, 2)$, $(3, 1)$ e $(2, 1)$. Se $V$ contiene un 3-ciclo, contiene $231$ e $312$. Il primo dà $(2, 1)$ e $(3, 1)$, e il secondo dà $(3, 1)$ e $(3, 2)$. In tutti e due i casi $Q$ contiene tutte le matrici $1 + xE_{ij}$ con $i \ne j$. Generano $SL(3, \mathbb{R})$, quindi $Q = G$.
 
 Gli altri sottogruppi di $S_3$ sono $\{1\}$, $\{1, 213\}$ e $\{1, 132\}$. Per il primo $Q = B$. Per il secondo $Q = B \cup B\dot wB$ con $w = 213$. Il gruppo delle matrici a blocchi triangolari superiori con i blocchi $2, 1$ contiene $B$, e le uniche matrici di permutazione in esso sono, a meno di segni, quelle di $1$ e $213$. Quindi è anche $B \cup B\dot wB$, e $Q = P_I$ con $I = \{t_1 - t_2\}$. Allo stesso modo il terzo sottogruppo dà i blocchi $1, 2$. Quindi non abbiamo avuto bisogno che $Q$ fosse chiuso.
 :::
@@ -169,17 +169,17 @@ Gli altri sottogruppi di $S_3$ sono $\{1\}$, $\{1, 213\}$ e $\{1, 132\}$. Per il
 ::: solution exr:ncss-normalizer
 Sia $g = k\exp X$ normalizzi $K$, con $X \in \mathfrak{p}$. Allora $\exp X$ normalizza $K$. Sia $l \in K$. L'elemento $\exp(X)l\exp(-X)$ sta in $K$, quindi $\Theta$ del @thm:ncss-cartan lo fissa, e
 $$ \exp(X)\,l\exp(-X) = \exp(-X)\,l\exp(X) . $$
-Quindi $l$ commute con $\exp(2X)$. Questo significa $\exp(2\operatorname{Ad}(l)X) = \exp(2X)$. L'applicazione $\exp$ è iniettiva su $\mathfrak{p}$, quindi $\operatorname{Ad}(l)X = X$ per ogni $l \in K$. Quindi $[U, X] = 0$ per $U \in \mathfrak{k}$.
+Quindi $l$ commuta con $\exp(2X)$. Questo significa $\exp(2\operatorname{Ad}(l)X) = \exp(2X)$. L'applicazione $\exp$ è iniettiva su $\mathfrak{p}$, quindi $\operatorname{Ad}(l)X = X$ per ogni $l \in K$. Quindi $[U, X] = 0$ per $U \in \mathfrak{k}$.
 
 Sia $Y \in \mathfrak{p}$. Allora $[X, Y] \in \mathfrak{k}$, e $\kappa([X, Y], U) = \kappa(Y, [U, X]) = 0$ per ogni $U \in \mathfrak{k}$. Poiché $\kappa$ è definita negativa su $\mathfrak{k}$, si ha $[X, Y] = 0$. Quindi $X$ appartiene al centro di $\mathfrak{g}$, che è $0$, e $g = k$.
 :::
 
 ::: solution exr:ncss-kostant
-*Parte 1.* Sia $t = t_1 = -t_2$. Sia la prima colonna di $k$ uguale a $(\cos\varphi, \sin\varphi)$. La prima voce della parte $A$ di $ak$ è la lunghezza della prima colonna, quindi $y(k) = \operatorname{diag}(s, -s)$ con
+*Parte 1.* Sia $t = t_1 = -t_2$. Sia la prima colonna di $k$ uguale a $(\cos\varphi, \sin\varphi)$. Il primo elemento della parte $A$ di $ak$ è la lunghezza della prima colonna, quindi $y(k) = \operatorname{diag}(s, -s)$ con
 $$ e^{2s} = e^{2t}\cos^2\varphi + e^{-2t}\sin^2\varphi . $$
 Questa è una funzione continua di $\varphi$ con minimo $e^{-2t}$ e massimo $e^{2t}$. Quindi $s$ assume esattamente i valori in $[-t, t]$.
 
-*Parte 2.* Sia $ak = k'a'n'$ e siano $a'_1, \dots, a'_n$ le voci di $a'$. Per un insieme $J = \{j_1 < \dots < j_m\}$ sia $e_J = e_{j_1} \wedge \dots \wedge e_{j_m}$ in $\bigwedge^m\mathbb{R}^n$. Poiché $a'n'$ è triangolare superiore, il coefficiente di $e_J$ in $\bigwedge^m(a'n')e_J$ è il prodotto degli $a'_j$ con $j \in J$. Le applicazioni $\bigwedge^m k$ e $\bigwedge^m k'$ sono ortogonali. Quindi il prodotto è al più la norma di $\bigwedge^m(ak) = \bigwedge^m(k'a'n')$, che è la norma di $\bigwedge^m a$, cioè $e^{t_1 + \dots + t_m}$. Quindi per $y = y(k)$
+*Parte 2.* Sia $ak = k'a'n'$ e siano $a'_1, \dots, a'_n$ gli elementi di $a'$. Per un insieme $J = \{j_1 < \dots < j_m\}$ sia $e_J = e_{j_1} \wedge \dots \wedge e_{j_m}$ in $\bigwedge^m\mathbb{R}^n$. Poiché $a'n'$ è triangolare superiore, il coefficiente di $e_J$ in $\bigwedge^m(a'n')e_J$ è il prodotto degli $a'_j$ con $j \in J$. Le applicazioni $\bigwedge^m k$ e $\bigwedge^m k'$ sono ortogonali. Quindi il prodotto è al più la norma di $\bigwedge^m(ak) = \bigwedge^m(k'a'n')$, che è la norma di $\bigwedge^m a$, cioè $e^{t_1 + \dots + t_m}$. Quindi per $y = y(k)$
 $$ \sum_{j \in J} y_j \le t_1 + \dots + t_m \quad \text{per } |J| = m , \qquad \sum_{j = 1}^n y_j = 0 = \sum_{j = 1}^n t_j . $$
 
 Supponi che $y$ non appartenga al hull convesso $C$ dei $wH$. Allora esiste un vettore $c$ tale che $\sum c_jy_j > \sum c_jz_j$ per ogni $z \in C$. Sia $\pi$ una permutazione con $c_{\pi(1)} \ge \dots \ge c_{\pi(n)}$. Per una somma per parti e le disuguaglianze sopra
@@ -188,9 +188,9 @@ Il secondo membro è $\sum c_jz_j$ per il punto $z = wH$ con $z_{\pi(j)} = t_j$.
 :::
 
 ::: solution exr:ncss-self-adjoint
-*Un gruppo compatto.* Sia $\theta$ un'involuzione di Cartan di $\mathfrak{g} \subseteq \mathfrak{gl}(n, \mathbb{R})$, con $\mathfrak{k}$ e $\mathfrak{p}$. In $\mathfrak{gl}(n, \mathbb{C})$ sia $\mathfrak{u} = \mathfrak{k} \oplus i\mathfrak{p}$. Questa è un'algebra di Lie reale. Se $X + iY = 0$ con matrici reali $X$ e $Y$, allora $X = Y = 0$. Quindi $\mathfrak{g} \oplus i\mathfrak{g}$ è la complessificazione di $\mathfrak{g}$ e $\mathfrak{u}$ ne è una forma reale. La sua forma di Killing è definita negativa, perché $\kappa(iX, iX) = -\kappa(X, X)$. Sia $U$ il sottogruppo di Lie connesso di $GL(n, \mathbb{C})$ con algebra di Lie $\mathfrak{u}$. L'algebra $\mathfrak{u}$ è compatta con centro $0$, quindi appartiene a un gruppo di Lie compatto (@thm:lhaa-compact-algebra). Per il @thm:ccls-weyl-finite il gruppo di rivestimento universale della componente identica è compatto. $U$ è un quoziente di questo gruppo semplicemente connesso, quindi $U$ è compatto.
+*Un gruppo compatto.* Sia $\theta$ un'involuzione di Cartan di $\mathfrak{g} \subseteq \mathfrak{gl}(n, \mathbb{R})$, con $\mathfrak{k}$ e $\mathfrak{p}$. In $\mathfrak{gl}(n, \mathbb{C})$ sia $\mathfrak{u} = \mathfrak{k} \oplus i\mathfrak{p}$. Questa è un'algebra di Lie reale. Se $X + iY = 0$ con matrici reali $X$ e $Y$, allora $X = Y = 0$. Quindi $\mathfrak{g} \oplus i\mathfrak{g}$ è la complessificazione di $\mathfrak{g}$ e $\mathfrak{u}$ ne è una forma reale. La sua forma di Killing è definita negativa, perché $\kappa(iX, iX) = -\kappa(X, X)$. Sia $U$ il sottogruppo di Lie connesso di $GL(n, \mathbb{C})$ con algebra di Lie $\mathfrak{u}$. L'algebra $\mathfrak{u}$ è compatta con centro $0$, quindi appartiene a un gruppo di Lie compatto (@thm:lhaa-compact-algebra). Per il @thm:ccls-weyl-finite il gruppo di rivestimento universale della componente dell'identità è compatto. $U$ è un quoziente di questo gruppo semplicemente connesso, quindi $U$ è compatto.
 
-*Un prodotto scalare.* Mediando su $U$ si ottiene un prodotto scalare hermitiano $\langle v, w \rangle$ su $\mathbb{C}^n$ che $U$ lascia invariante. Gli elementi di $\mathfrak{u}$ sono antiermitiani rispetto a esso. Quindi $X \in \mathfrak{k}$ è antiermitiano e $X \in \mathfrak{p}$ è ermitiano, poiché $iX$ è antiermitiano. Sia $b(v, w) = \operatorname{Re}\langle v, w \rangle$ per $v, w \in \mathbb{R}^n$. Questo è un prodotto scalare su $\mathbb{R}^n$. Le matrici in $\mathfrak{g}$ sono reali, quindi quelle in $\mathfrak{k}$ sono antisimmetriche e quelle in $\mathfrak{p}$ sono simmetriche rispetto a $b$.
+*Un prodotto scalare.* Mediando su $U$ si ottiene un prodotto scalare hermitiano $\langle v, w \rangle$ su $\mathbb{C}^n$ che $U$ lascia invariante. Gli elementi di $\mathfrak{u}$ sono antihermitiani rispetto a esso. Quindi $X \in \mathfrak{k}$ è antihermitiano e $X \in \mathfrak{p}$ è hermitiano, poiché $iX$ è antihermitiano. Sia $b(v, w) = \operatorname{Re}\langle v, w \rangle$ per $v, w \in \mathbb{R}^n$. Questo è un prodotto scalare su $\mathbb{R}^n$. Le matrici in $\mathfrak{g}$ sono reali, quindi quelle in $\mathfrak{k}$ sono antisimmetriche e quelle in $\mathfrak{p}$ sono simmetriche rispetto a $b$.
 
 *La coniugazione.* Scegli $h \in GL(n, \mathbb{R})$ con $b(v, w) = (hv)^Thw$. La trasposta di $X$ rispetto a $b$ è $h^{-1}(hXh^{-1})^Th$. Quindi $(hXh^{-1})^T = \mp hXh^{-1}$ per $X \in \mathfrak{k}$ e per $X \in \mathfrak{p}$. Quindi $h\mathfrak{g}h^{-1}$ contiene la trasposta di ognuno dei suoi elementi. Il gruppo $hGh^{-1}$ è generato dalle matrici $e^{X}$ con $X \in h\mathfrak{g}h^{-1}$, e $(e^X)^T = e^{X^T}$. Quindi contiene $g^T$ per ogni $g$.
 :::

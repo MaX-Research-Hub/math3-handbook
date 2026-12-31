@@ -39,7 +39,7 @@ Dimostra che $O(p) \times O(q)$ è un sottogruppo compatto massimale di $O(p, q)
 :::
 
 ::: exercise exr:gsub-gl-pi1 {level=2}
-Trova il gruppo fondamentale della componente identitaria di $GL(n, \mathbb{R})$ per ogni $n \ge 1$.
+Trova il gruppo fondamentale della componente dell'identità di $GL(n, \mathbb{R})$ per ogni $n \ge 1$.
 :::
 
 ::: exercise exr:gsub-frames {level=2}
@@ -47,7 +47,7 @@ Sia $T^1S^2$ l'insieme delle coppie $(p, v)$ con $p \in S^2$ e $v$ un vettore ta
 :::
 
 ::: exercise exr:gsub-so12 {level=2}
-Trova le orbite di $SO(1, 2)$ su $\mathbb{R}^{1,2}$ con la forma $x_0^2 - x_1^2 - x_2^2$, e lo stabilizzatore di un punto in ogni orbita. Confronta con le orbite della componente identitaria.
+Trova le orbite di $SO(1, 2)$ su $\mathbb{R}^{1,2}$ con la forma $x_0^2 - x_1^2 - x_2^2$, e lo stabilizzatore di un punto in ogni orbita. Confronta con le orbite della componente dell'identità.
 :::
 
 ::: exercise exr:gsub-sp-u {level=3}

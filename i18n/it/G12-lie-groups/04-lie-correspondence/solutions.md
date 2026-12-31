@@ -27,7 +27,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:lcor-integrate
-1. Solo quella banale. La differenziale $\varphi$ soddisfa $\varphi([X, Y]) = [\varphi(X), \varphi(Y)] = 0$, perché $\mathfrak{h}$ è abeliano. Poiché $\mathfrak{g} = [\mathfrak{g}, \mathfrak{g}]$, si ha $\varphi = 0$.
+1. Solo quella banale. Il differenziale $\varphi$ soddisfa $\varphi([X, Y]) = [\varphi(X), \varphi(Y)] = 0$, perché $\mathfrak{h}$ è abeliano. Poiché $\mathfrak{g} = [\mathfrak{g}, \mathfrak{g}]$, si ha $\varphi = 0$.
 2. Sia $G = H = \mathbb{R}/\mathbb{Z}$ e $\varphi(x) = \sqrt2 \, x$. Allora $K$ è la retta di pendenza $\sqrt2$ passante per $(0, 0)$ sul toro $G \times H$. È densa e non chiusa.
 3. La velocità sinistra di $\gamma$ è $2\pi i$. Quindi $h^{-1}h' = 2\pi ic$ e $h(t) = e^{2\pi ict}$. Il laccio $\gamma$ genera $\pi_1(U(1))$. Quindi $\varphi$ si integra esattamente se $h(1) = e^{2\pi ic} = 1$, cioè $c \in \mathbb{Z}$.
 :::
@@ -99,7 +99,7 @@ Per $s \ne 0$ l'applicazione $(x, y, z) \mapsto (x, sy, sz)$ è un automorfismo 
 ::: solution exr:lcor-derivation
 Sia $\alpha_t(x, y, z) = (e^tx, e^{-t}y, z)$. È un omomorfismo, perché $(e^tx)(e^{-t}y') = xy'$, e $\alpha_{-t}$ è il suo inverso. Il suo differenziale in $e$ ha matrice $\operatorname{diag}(e^t, e^{-t}, 1) = e^{tD}$. Poiché $\mathrm{Heis}$ è connesso, non esiste altro automorfismo con questo differenziale.
 
-In $\mathrm{Heis} \rtimes \mathbb{R}$ sia $(h, s)$ un elemento del centro. Commute con $(e, s')$ esattamente quando $\alpha_{s'}(h) = h$. Per ogni $s'$ questo dà $h = (0, 0, z)$. Allora $h$ è centrale in $\mathrm{Heis}$, e $(h, s)$ commute con $(h', 0)$ esattamente quando $\alpha_s(h') = h'$. Per ogni $h'$ questo dà $s = 0$. Quindi il centro è $\{((0, 0, z), 0) : z \in \mathbb{R}\} \cong \mathbb{R}$.
+In $\mathrm{Heis} \rtimes \mathbb{R}$ sia $(h, s)$ un elemento del centro. Commute con $(e, s')$ esattamente quando $\alpha_{s'}(h) = h$. Per ogni $s'$ questo dà $h = (0, 0, z)$. Allora $h$ è centrale in $\mathrm{Heis}$, e $(h, s)$ commuta con $(h', 0)$ esattamente quando $\alpha_s(h') = h'$. Per ogni $h'$ questo dà $s = 0$. Quindi il centro è $\{((0, 0, z), 0) : z \in \mathbb{R}\} \cong \mathbb{R}$.
 :::
 
 ::: solution exr:lcor-light-cone
@@ -131,7 +131,7 @@ Sia $F$ un omomorfismo continuo. È liscio (@thm:gexp-continuous-smooth). Sia $\
 :::
 
 ::: solution exr:lcor-center-sl2
-Identifica l'algebra di $\widetilde G$ con $\mathfrak{sl}(2, \mathbb{R})$ con $dp$. Allora $\operatorname{Ad}(x) = \operatorname{Ad}(p(x))$ per $x \in \widetilde G$, perché $p \circ C_x = C_{p(x)} \circ p$. Il centro di un gruppo connesso è il nucleo di $\operatorname{Ad}$ (per il @cor:gliea-center). Quindi $Z(\widetilde G) = p^{-1}(Z(SL(2, \mathbb{R})))$. Una matrice che commute con tutte le matrici di $SL(2, \mathbb{R})$ commute con $\operatorname{diag}(2, \frac12)$ e con $R(\pi/2)$. Quindi è della forma $cI$ e $c^2 = 1$. Quindi $Z(\widetilde G) = p^{-1}(\{I, -I\})$.
+Identifica l'algebra di $\widetilde G$ con $\mathfrak{sl}(2, \mathbb{R})$ con $dp$. Allora $\operatorname{Ad}(x) = \operatorname{Ad}(p(x))$ per $x \in \widetilde G$, perché $p \circ C_x = C_{p(x)} \circ p$. Il centro di un gruppo connesso è il nucleo di $\operatorname{Ad}$ (per il @cor:gliea-center). Quindi $Z(\widetilde G) = p^{-1}(Z(SL(2, \mathbb{R})))$. Una matrice che commuta con tutte le matrici di $SL(2, \mathbb{R})$ commuta con $\operatorname{diag}(2, \frac12)$ e con $R(\pi/2)$. Quindi è della forma $cI$ e $c^2 = 1$. Quindi $Z(\widetilde G) = p^{-1}(\{I, -I\})$.
 
 Sia $r \colon \mathbb{R} \to \widetilde G$ il sollevamento di $\theta \mapsto R(\theta)$ con $r(0) = \tilde e$. È un omomorfismo, l'integrale della stessa applicazione di algebre. Per la Sezione 4.7 il nucleo di $p$ è ciclico infinito con generatore $r(2\pi)$. Poiché $p(r(\pi)) = -I$, l'insieme $p^{-1}(-I)$ è $r(\pi)\ker p$. Quindi $Z(\widetilde G) = \ker p \cup r(\pi)\ker p$, e $r(\pi)^2 = r(2\pi)$. Quindi $r(\pi)$ genera $Z(\widetilde G)$. Ha ordine infinito, perché lo ha il suo quadrato. Il sottogruppo $\ker p$ è formato dalle potenze pari, quindi il suo indice è $2$.
 :::
@@ -143,7 +143,7 @@ Sia $r \colon \mathbb{R} \to \widetilde G$ il sollevamento di $\theta \mapsto R(
 :::
 
 ::: solution exr:lcor-ideal-closed
-Il quoziente $\mathfrak{g}/\mathfrak{n}$ è un algebra di Lie. Per il @thm:lcor-lie-third esiste un gruppo semplicemente connesso $Q$ con questa algebra. Per un quoziente generale si usa il teorema di Ado. Per il @thm:lcor-integrate la proiezione $\mathfrak{g} \to \mathfrak{g}/\mathfrak{n}$ si integra in un omomorfismo $F \colon G \to Q$. Il nucleo di $F$ è un sottogruppo normale chiuso con algebra $\mathfrak{n}$ (@prop:gliea-constant-rank). Sia $N$ la componente identitaria di $\ker F$. È chiuso in $\ker F$ e quindi in $G$. È un sottogruppo di Lie connesso di $G$ con algebra $\mathfrak{n}$. Quindi è il sottogruppo del @thm:lcor-subgroup. Il coniugio per $g \in G$ è un omeomorfismo di $\ker F$ che fissa $e$, quindi manda $N$ in se stesso e $N$ è normale.
+Il quoziente $\mathfrak{g}/\mathfrak{n}$ è un'algebra di Lie. Per il @thm:lcor-lie-third esiste un gruppo semplicemente connesso $Q$ con questa algebra. Per un quoziente generale si usa il teorema di Ado. Per il @thm:lcor-integrate la proiezione $\mathfrak{g} \to \mathfrak{g}/\mathfrak{n}$ si integra in un omomorfismo $F \colon G \to Q$. Il nucleo di $F$ è un sottogruppo normale chiuso con algebra $\mathfrak{n}$ (@prop:gliea-constant-rank). Sia $N$ la componente dell'identità di $\ker F$. È chiuso in $\ker F$ e quindi in $G$. È un sottogruppo di Lie connesso di $G$ con algebra $\mathfrak{n}$. Quindi è il sottogruppo del @thm:lcor-subgroup. Il coniugio per $g \in G$ è un omeomorfismo di $\ker F$ che fissa $e$, quindi manda $N$ in se stesso e $N$ è normale.
 
 Nel toro $\mathbb{R}^2/\mathbb{Z}^2$ ogni sottospazio algebrico è un ideale. La retta $\mathbb{R}(1, \sqrt2)$ determina un sottogruppo denso, che non è chiuso.
 :::
@@ -163,9 +163,9 @@ Usiamo induzione su $\dim G$. Per la dimensione $0$ non c'è nulla da dimostrare
 
 *Il gruppo $G$.* Come nel caso 2 della dimostrazione del @thm:lcor-lie-third, sia $\mathfrak{n}$ un ideale di codimensione $1$ che contiene $[\mathfrak{g}, \mathfrak{g}]$. Sia $N$ il gruppo semplicemente connesso con algebra $\mathfrak{n}$. Il gruppo semplicemente connesso è unico, quindi possiamo prendere $G = N \rtimes \mathbb{R}$. L'insieme $N = \{(n, 0)\}$ è chiuso in $G$ e la sua algebra è risolvibile.
 
-*Cas 1: $\mathfrak{h} \subseteq \mathfrak{n}$.* Allora $H$ è un sottogruppo di Lie connesso di $N$. Per induzione è chiuso in $N$ e semplicemente connesso.
+*Caso 1: $\mathfrak{h} \subseteq \mathfrak{n}$.* Allora $H$ è un sottogruppo di Lie connesso di $N$. Per induzione è chiuso in $N$ e semplicemente connesso.
 
-*Caso 2: $\mathfrak{h}$ non sta in $\mathfrak{n}$.* Scegli $y \in \mathfrak{h}$ la cui componente in $\mathbb{R}$ è $1$, e poni $\mathfrak{h}' = \mathfrak{h} \cap \mathfrak{n}$. Allora $\mathfrak{h} = \mathfrak{h}' \oplus \mathbb{R}y$, e $\mathfrak{h}'$ è un ideale di $\mathfrak{h}$. Sia $H'$ il sottogruppo di Lie connesso di $N$ con algebra $\mathfrak{h}'$. Per induzione è chiuso in $N$ e semplicemente connesso. In particolare è una sottovarietà immersa (la @prop:gsub-embedded-closed).
+*Caso 2: $\mathfrak{h}$ non sta in $\mathfrak{n}$.* Scegli $y \in \mathfrak{h}$ la cui componente in $\mathbb{R}$ è $1$, e poni $\mathfrak{h}' = \mathfrak{h} \cap \mathfrak{n}$. Allora $\mathfrak{h} = \mathfrak{h}' \oplus \mathbb{R}y$, e $\mathfrak{h}'$ è un ideale di $\mathfrak{h}$. Sia $H'$ il sottogruppo di Lie connesso di $N$ con algebra $\mathfrak{h}'$. Per induzione è chiuso in $N$ e semplicemente connesso. In particolare è una sottovarietà regolare (la @prop:gsub-embedded-closed).
 
 La proiezione $G \to \mathbb{R}$ è un omomorfismo, quindi $\exp ty = (c(t), t)$ con una curva liscia $c$ in $N$. L'applicazione
 $$ \Psi \colon N \times \mathbb{R} \to G , \qquad \Psi(n, t) = n \exp ty = (n \, c(t), \, t) $$
@@ -183,7 +183,7 @@ Con $100$ passi uguali l'algoritmo dà $10$ per $\gamma_{10}$. In un passo il se
 :::
 
 ::: solution exr:lcor-lean-kernel
-Sia $q = a + bi + cj + dk$ con $a^2 + b^2 + c^2 + d^2 = 1$. Il coefficiente di $i$ in $qi\bar q$ è $a^2 + b^2 - c^2 - d^2$, ed è $1$ per ipotesi. Quindi $c = d = 0$. Il coefficiente di $j$ in $qj\bar q$ è $a^2 - b^2 + c^2 - d^2 = 1$, quindi $b = 0$. Allora $a^2 = 1$.
+Sia $q = a + bi + cj + dk$ con $a^2 + b^2 + c^2 + d^2 = 1$. Il coefficiente di $i$ in $qi\bar q$ è $a^2 + b^2 - c^2 - d^2$, e è $1$ per ipotesi. Quindi $c = d = 0$. Il coefficiente di $j$ in $qj\bar q$ è $a^2 - b^2 + c^2 - d^2 = 1$, quindi $b = 0$. Allora $a^2 = 1$.
 
 ```lean
 import Mathlib.Algebra.Quaternion

@@ -14,7 +14,7 @@ In questo capitolo un gruppo compatto è uno spazio metrico [[metric-space|metri
 
 Un tale gruppo ammette una misura di Haar a sinistra. Per un gruppo di Lie questa è il @thm:lhaa-haar. Per gli altri gruppi compatti prendiamo esistenza e unicità dal @thm:rmk-haar, che N6 enuncia senza dimostrazione. Normalizziamo la misura alla massa totale $1$, la chiamiamo $\mu_G$, e scriviamo $dg$ per essa. Quindi $\int_G f \, dg$ è la media di $f$. Un numero finito di traslazioni di un insieme aperto non vuoto copre $G$, quindi un tale insieme ha misura positiva.
 
-Questa misura non cambia sotto $g \mapsto ga$ né sotto $g \mapsto g^{-1}$. Per $a \in G$ la misura $A \mapsto \mu_G(Aa)$ è invariante a sinistra di massa totale $1$, quindi è $\mu_G$ per unicità. Quindi $A \mapsto \mu_G(A^{-1})$ è anch'essa invariante a sinistra, ed è $\mu_G$ per lo stesso motivo.
+Questa misura non cambia sotto $g \mapsto ga$ né sotto $g \mapsto g^{-1}$. Per $a \in G$ la misura $A \mapsto \mu_G(Aa)$ è invariante a sinistra di massa totale $1$, quindi è $\mu_G$ per unicità. Quindi $A \mapsto \mu_G(A^{-1})$ è anch'essa invariante a sinistra, e è $\mu_G$ per lo stesso motivo.
 
 Una rappresentazione di $G$ su $V$ è un omomorfismo continuo $\rho \colon G \to GL(V)$, come nella @def:sutw-representation. Qui $V$ è uno spazio vettoriale complesso di dimensione finita $d_V > 0$. Scrivi $gv$ per $\rho(g)v$. Un'applicazione lineare $S \colon V \to V'$ tra due rappresentazioni è una $G$-applicazione se $S(gv) = gS(v)$, e $V \cong V'$ significa che esiste una $G$-applicazione biiettiva. La media di un prodotto scalare su $G$ è un prodotto scalare invariante, per la dimostrazione del @thm:lhaa-averaging, che usa solo $\mu_G$. Scegli sempre un [[inner-product|prodotto scalare]] invariante su $V$, lineare nel secondo argomento. Come nel @cor:lhaa-complete-reducibility, $V$ è una somma ortogonale di rappresentazioni irriducibili.
 
@@ -38,7 +38,7 @@ $\mathcal{R}(G)$ è un'algebra di funzioni continue. Contiene le costanti, e con
 :::
 
 ::: proof
-L'ultima affermazione viene prima: $\sum_i \langle v_i, gw_i \rangle$ è il coefficiente di $(v_i)$ e $(w_i)$ nella somma ortogonale delle rappresentazioni. I prodotti sono coefficienti del [[tensor-product|prodotto tensoriale]], $\langle v, gw \rangle\langle v', gw' \rangle = \langle v \otimes v', g(w \otimes w') \rangle$. La rappresentazione banale $\mathbb{C}$ dà le costanti. In una base ortonormale si faccia agire a $g$ su $\mathbb{C}^d$ con la matrice coniugata $\bar g$. Questa è la rappresentazione coniugata $\overline V$, e le sue voci sono le coniugate di quelle di $V$. Inoltre, $\langle v, agw \rangle = \langle a^{-1}v, gw \rangle$ e $\langle v, gaw \rangle = \langle v, g(aw) \rangle$. Infine $\langle v, g^{-1}w \rangle = \langle gv, w \rangle = \overline{\langle w, gv \rangle}$.
+L'ultima affermazione viene prima: $\sum_i \langle v_i, gw_i \rangle$ è il coefficiente di $(v_i)$ e $(w_i)$ nella somma ortogonale delle rappresentazioni. I prodotti sono coefficienti del [[tensor-product|prodotto tensoriale]], $\langle v, gw \rangle\langle v', gw' \rangle = \langle v \otimes v', g(w \otimes w') \rangle$. La rappresentazione banale $\mathbb{C}$ dà le costanti. In una base ortonormale si faccia agire a $g$ su $\mathbb{C}^d$ con la matrice coniugata $\bar g$. Questa è la rappresentazione coniugata $\overline V$, e i suoi elementi sono le coniugate di quelle di $V$. Inoltre, $\langle v, agw \rangle = \langle a^{-1}v, gw \rangle$ e $\langle v, gaw \rangle = \langle v, g(aw) \rangle$. Infine $\langle v, g^{-1}w \rangle = \langle gv, w \rangle = \overline{\langle w, gv \rangle}$.
 :::
 
 ::: example ex:pewe-circle-coefficients (Il cerchio)
@@ -63,7 +63,7 @@ $$ \tilde A = \int_G gAg^{-1} \, dg , \qquad gAg^{-1}x = \langle w, g^{-1}x \ran
 L'invarianza a sinistra dà $a\tilde Aa^{-1} = \tilde A$ per $a \in G$, quindi $\tilde A$ è una $G$-applicazione. Poiché $\langle gw, v \rangle = \overline{\langle v, gw \rangle}$, l'integrale nell'@eq:pewe-orthogonality è $\langle v', \tilde Av \rangle$. Se $V \not\cong V'$, allora $\tilde A = 0$. Se $V = V'$, allora $\tilde A = cI$. La traccia dà $c \, d_V = \operatorname{tr} A = \langle w, w' \rangle$. Quindi l'integrale è $c\langle v', v \rangle$, come asserito.
 :::
 
-Quindi per una base ortonormale $e_i$ di $V$ le $d_V^2$ funzioni $\sqrt{d_V} \, \langle e_i, ge_j \rangle$ sono ortonormali, e $\dim\mathcal{M}(V) = d_V^2$. Una singola voce ha media quadratica $1/d_V$, come deve essere: le $d_V$ voci di una colonna hanno quadrati assoluti con somma $1$.
+Quindi per una base ortonormale $e_i$ di $V$ le $d_V^2$ funzioni $\sqrt{d_V} \, \langle e_i, ge_j \rangle$ sono ortonormali, e $\dim\mathcal{M}(V) = d_V^2$. Un singolo elemento ha media quadratica $1/d_V$, come deve essere: i $d_V$ elementi di una colonna hanno quadrati assoluti con somma $1$.
 
 ::: example ex:pewe-su2-entries (Voci di $SU(2)$)
 Sia $SU(2)$ che agisce su $\mathbb{C}^2$, con $g = \begin{pmatrix} a & b \\ -\bar b & \bar a \end{pmatrix}$ e $|a|^2 + |b|^2 = 1$. Il teorema dice che $a$, $b$, $\bar a$ e $\bar b$ sono a due a due ortogonali, e che la media di $|a|^2$ è $\frac12$.
@@ -94,8 +94,8 @@ Sia $G$ un gruppo compatto.
 4\. Questo segue da $\chi_U = \sum_V m_V\chi_V$ e dalla parte 1. Una somma di quadrati di numeri interi è $1$ solo se uno di essi è $1$ e gli altri sono $0$.
 :::
 
-::: example ex:pewe-adjoint (La rappresentazione adjunta di $SU(2)$)
-$SU(2)$ agisce sulla complessificazione $\mathfrak{sl}(2, \mathbb{C})$ della sua algebra di Lie. Tramite $SU(2) \to SO(3)$ questa è l'azione di $SO(3)$ su $\mathbb{C}^3$, quindi $\chi(g) = \operatorname{tr} g$ è reale. Per l'@ex:lhaa-trace la media di $\chi^2$ è $1$. Quindi la rappresentazione adjunta è irriducibile.
+::: example ex:pewe-adjoint (La rappresentazione aggiunta di $SU(2)$)
+$SU(2)$ agisce sulla complessificazione $\mathfrak{sl}(2, \mathbb{C})$ della sua algebra di Lie. Tramite $SU(2) \to SO(3)$ questa è l'azione di $SO(3)$ su $\mathbb{C}^3$, quindi $\chi(g) = \operatorname{tr} g$ è reale. Per l'@ex:lhaa-trace la media di $\chi^2$ è $1$. Quindi la rappresentazione aggiunta è irriducibile.
 :::
 
 ::: pitfall pit:pewe-irreducible

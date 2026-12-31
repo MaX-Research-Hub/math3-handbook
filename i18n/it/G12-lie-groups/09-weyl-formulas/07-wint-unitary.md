@@ -43,7 +43,7 @@ ognuna compare una volta.
 :::
 
 ::: proof
-Poni $z_n = 1$ nell'@eq:wint-schur, e siano $z_1, \dots, z_{n-1}$ distinti e diversi da $1$. Sia $l_k = \lambda_k + n - k$, quindi $l_1 > \dots > l_n$. L'ultima riga della matrice $(z_j^{l_k})$ è $(1, \dots, 1)$. Per $k = 1, \dots, n - 1$ sottrai la colonna $k + 1$ dalla colonna $k$. Questo non cambia il determinante, e ora l'ultima riga è $(0, \dots, 0, 1)$. Le altre voci nella colonna $k < n$ sono
+Poni $z_n = 1$ nell'@eq:wint-schur, e siano $z_1, \dots, z_{n-1}$ distinti e diversi da $1$. Sia $l_k = \lambda_k + n - k$, quindi $l_1 > \dots > l_n$. L'ultima riga della matrice $(z_j^{l_k})$ è $(1, \dots, 1)$. Per $k = 1, \dots, n - 1$ sottrai la colonna $k + 1$ dalla colonna $k$. Questo non cambia il determinante, e ora l'ultima riga è $(0, \dots, 0, 1)$. Gli altri elementi nella colonna $k < n$ sono
 $$ z_j^{l_k} - z_j^{l_{k+1}} = (z_j - 1)\sum_{p = l_{k+1}}^{l_k - 1} z_j^p . $$
 Raccogli il fattore $z_j - 1$ da ogni riga e usa il fatto che il determinante è lineare in ogni colonna:
 $$ \det\big( z_j^{l_k} \big)_{j, k \le n} = \prod_{j < n} (z_j - 1) \cdot \sum_{p_1, \dots, p_{n-1}} \det\big( z_j^{p_k} \big)_{j, k < n} , \qquad l_{k+1} \le p_k < l_k . $$
@@ -81,7 +81,7 @@ Gli otto schemi con prima riga $(2, 1, 0)$, in quattro gruppi secondo la seconda
 Il gruppo $W$ permuta $\theta_1, \dots, \theta_n$, quindi
 $$ (e^{\theta_1} + \dots + e^{\theta_n})\,A_{\lambda + \rho} = \sum_{w, j} \det(w)\,e^{w(\lambda + \rho) + w\theta_j} = \sum_{j=1}^n A_{\lambda + \theta_j + \rho} . $$ {#eq:wint-add-box}
 Se $\lambda + \theta_j$ non è dominante, allora $\lambda_{j-1} = \lambda_j$. In questo caso una trasposizione fissa $\lambda + \theta_j + \rho$ e il termine è $0$. Quindi
-$$ V(\lambda) \otimes \mathbb{C}^n \cong \bigoplus_j V(\lambda + \theta_j) , \qquad \text{for all } j \text{ with } \lambda + \theta_j \text{ dominant} . $$ {#eq:wint-pieri}
+$$ V(\lambda) \otimes \mathbb{C}^n \cong \bigoplus_j V(\lambda + \theta_j) , \qquad \text{per ogni } j \text{ with } \lambda + \theta_j \text{ dominant} . $$ {#eq:wint-pieri}
 Si comincia con $\lambda = 0$ e si ripete questa operazione $k$ volte. La molteplicità di $V(\lambda)$ in $(\mathbb{C}^n)^{\otimes k}$ è il numero $f^\lambda$ dei modi da $0$ a $\lambda$ che aggiungono $1$ a una componente in ogni passo e passano solo per pesi dominanti. Per l'@eq:wint-squares
 $$ M_k(n) = \sum_{|\lambda| = k, \, \lambda_n \ge 0} (f^\lambda)^2 . $$ {#eq:wint-paths}
 Per $n = 3$ e $k = 4$ i numeri $f^\lambda$ sono $1$, $3$, $2$ e $3$ per $\lambda = (4, 0, 0)$, $(3, 1, 0)$, $(2, 2, 0)$ e $(2, 1, 1)$. Quindi $M_4(3) = 1 + 9 + 4 + 9 = 23$. Questo è ciò che contano le medie.

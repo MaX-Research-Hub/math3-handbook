@@ -21,9 +21,9 @@ $P_I$ è un sottogruppo chiuso con algebra di Lie $\mathfrak{q}_I$. Per l'insiem
 :::
 
 ::: proof
-L'algebra di Lie di $P_I$ è $\{X : [X, \mathfrak{q}_I] \subseteq \mathfrak{q}_I\}$. Contiene la sott algebra $\mathfrak{q}_I$. È invariante per $\operatorname{ad}\mathfrak{a}$, quindi se fosse più grande conterrebbe qualche $E \ne 0$ in uno spazio $\mathfrak{g}_\beta$ che non sta in $\mathfrak{q}_I$. Per $H \in \mathfrak{a}$ con $\beta(H) = 1$ ottieni $[E, H] = -E \notin \mathfrak{q}_I$, una contraddizione. Se $I$ è la base intera, allora $\mathfrak{q}_I = \mathfrak{g}$.
+L'algebra di Lie di $P_I$ è $\{X : [X, \mathfrak{q}_I] \subseteq \mathfrak{q}_I\}$. Contiene la sottoalgebra $\mathfrak{q}_I$. È invariante per $\operatorname{ad}\mathfrak{a}$, quindi se fosse più grande conterrebbe qualche $E \ne 0$ in uno spazio $\mathfrak{g}_\beta$ che non sta in $\mathfrak{q}_I$. Per $H \in \mathfrak{a}$ con $\beta(H) = 1$ ottieni $[E, H] = -E \notin \mathfrak{q}_I$, una contraddizione. Se $I$ è la base intera, allora $\mathfrak{q}_I = \mathfrak{g}$.
 
-Sia $I$ vuoto. I gruppi $M$, $A$ e $N$ stanno in $P_I$, per il @lem:ncss-root-spaces. Sia $g = kan \in P_I$. Allora $k \in P_I$. Poiché $\operatorname{Ad}(k)$ commute con $\theta$, lascia invarianti $\mathfrak{q}_I \cap \theta\mathfrak{q}_I = \mathfrak{g}_0$ e $\mathfrak{g}_0 \cap \mathfrak{p} = \mathfrak{a}$. Quindi $k \in N_K(\mathfrak{a})$ e permuta le radici in $\Phi^+$. Quindi lascia invariata la camera $\mathfrak{a}^+$. Per il @thm:ncss-restricted-system agisce su $\mathfrak{a}$ con un elemento di $W$, e l'unico elemento che lascia invariata $\mathfrak{a}^+$ è $1$. Quindi $k \in M$.
+Sia $I$ vuoto. I gruppi $M$, $A$ e $N$ stanno in $P_I$, per il @lem:ncss-root-spaces. Sia $g = kan \in P_I$. Allora $k \in P_I$. Poiché $\operatorname{Ad}(k)$ commuta con $\theta$, lascia invarianti $\mathfrak{q}_I \cap \theta\mathfrak{q}_I = \mathfrak{g}_0$ e $\mathfrak{g}_0 \cap \mathfrak{p} = \mathfrak{a}$. Quindi $k \in N_K(\mathfrak{a})$ e permuta le radici in $\Phi^+$. Quindi lascia invariata la camera $\mathfrak{a}^+$. Per il @thm:ncss-restricted-system agisce su $\mathfrak{a}$ con un elemento di $W$, e l'unico elemento che lascia invariata $\mathfrak{a}^+$ è $1$. Quindi $k \in M$.
 :::
 
 Per $SL(n, \mathbb{R})$ l'insieme $I$ stabilisce quali tra i vicini $t_i, t_{i + 1}$ appartengono allo stesso blocco. Allora $P_I$ è il gruppo delle matrici a blocchi triangolari superiori rispetto a questi blocchi. Ce ne sono $2^{n - 1}$.
@@ -68,7 +68,7 @@ Una bandiera è un punto $p$ del piano proiettivo con una retta $L$ passante per
 Le sei celle delle bandiere in $\mathbb{R}^3$. Il punto e la retta neri sono $p_0$ e $L_0$. Il punto e la retta colorati sono una bandiera della cella.
 :::
 
-La cella più grande corrisponde alla $w$ che inverte l'ordine. È aperta e densa, ed è formata dalle $g$ i cui angoli in basso a sinistra hanno tutti il rango massimo (@exr:ncss-big-cell).
+La cella più grande corrisponde alla $w$ che inverte l'ordine. È aperta e densa, e è formata dalle $g$ i cui angoli in basso a sinistra hanno tutti il rango massimo (@exr:ncss-big-cell).
 
 Per un $G$ generale vale lo stesso teorema con il gruppo di Weyl delle radici ristrette: $G$ è unione disgiunta degli insiemi $B\dot wB$ con $w \in W$, dove $\dot w \in N_K(\mathfrak{a})$ agisce come $w$. La cella di $w$ ha dimensione $\sum m_\alpha$ sugli $\alpha \in \Phi^+$ con $w^{-1}\alpha \notin \Phi^+$. Enunciamo il risultato senza dimostrazione [@bruhat1956; @knapp2023].
 

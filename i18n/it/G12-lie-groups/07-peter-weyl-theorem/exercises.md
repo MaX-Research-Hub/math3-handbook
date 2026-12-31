@@ -11,7 +11,7 @@ Scrivi il @thm:pewe-peter-weyl, il @thm:pewe-plancherel e il @cor:pewe-class-fun
 :::
 
 ::: exercise exr:pewe-su2-entries {level=1}
-Su $SU(2)$ poni $a = \cos\eta \, e^{i\xi}$ e $b = \sin\eta \, e^{i\zeta}$ con $0 \le \eta \le \frac\pi2$. Allora $\mu_G$ è $\frac1{4\pi^2}\sin 2\eta \, d\eta \, d\xi \, d\zeta$. Verifica l'@eq:pewe-orthogonality per le quattro entries $a$, $-\bar b$, $b$, $\bar a$ mediante questi integrali.
+Su $SU(2)$ poni $a = \cos\eta \, e^{i\xi}$ e $b = \sin\eta \, e^{i\zeta}$ con $0 \le \eta \le \frac\pi2$. Allora $\mu_G$ è $\frac1{4\pi^2}\sin 2\eta \, d\eta \, d\xi \, d\zeta$. Verifica l'@eq:pewe-orthogonality per le quattro entries $a$, $-\bar b$, $b$, $\bar a$ con questi integrali.
 :::
 
 ::: exercise exr:pewe-tensor {level=1}
@@ -73,7 +73,7 @@ Le rappresentazioni di un gruppo compatto $G$ determinano $G$. Per ogni rapprese
 - $Su_V = u_{V'}S$ per ogni applicazione $G$-equivariante $S \colon V \to V'$,
 - $u_{V \otimes V'} = u_V \otimes u_{V'}$, $u_{\overline V} = \overline{u_V}$, e $u_{\mathbb{C}} = 1$ per la rappresentazione banale.
 
-Dimostra che esiste un unico $g \in G$ tale che $u_V = g|_V$ per ogni $V$. Inizia con una sola $V$: se $u_V$ non appartiene all'immagine $\rho(G)$ di $G$, separa $\rho(G)$ da $\rho(G)u_V$ mediante un polinomio nelle entries e nei loro coniugati.
+Dimostra che esiste un unico $g \in G$ tale che $u_V = g|_V$ per ogni $V$. Inizia con una sola $V$: se $u_V$ non appartiene all'immagine $\rho(G)$ di $G$, separa $\rho(G)$ da $\rho(G)u_V$ con un polinomio nelle entries e nei loro coniugati.
 :::
 
 ::: exercise exr:pewe-planes {level=4 source=rosenthal1994}

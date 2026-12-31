@@ -20,7 +20,7 @@ Supponi che esista una soluzione diversa da $(0, 0, 0)$ e prendine una con $\max
 :::
 
 Sia $Q$ una forma quadratica in $n$ variabili a coefficienti interi, e sia
-$$ H = \{ h \in SL(n, \mathbb{R}) : Q(hx) = Q(x) \text{ for all } x \} . $$ {#eq:mahl-form-group}
+$$ H = \{ h \in SL(n, \mathbb{R}) : Q(hx) = Q(x) \text{ per ogni } x \} . $$ {#eq:mahl-form-group}
 Questo è un sottogruppo chiuso, quindi è un gruppo di Lie (@thm:gsub-closed-subgroup). Agisce su $X_n$, e lo stabilizzatore di $\mathbb{Z}^n$ è $H_{\mathbb{Z}} = H \cap SL(n, \mathbb{Z})$, i *punti interi* di $H$. Se $Q$ è indefinita e non degenere, la maggior parte delle orbite di $H$ in $X_n$ sono complicate, ma questa no.
 
 ::: lemma lem:mahl-closed-orbit (Un'orbita chiusa) {lean="none: not in Mathlib"}
@@ -48,7 +48,7 @@ Per il @lem:mahl-no-zero il teorema si applica a $Q = x^2 + y^2 - 3z^2$. Possiam
 
 Possiamo vedere questo quoziente. Le rette per $0$ su cui $Q$ è negativa sono i punti $(x, y, 1)$ con $x^2 + y^2 < 3$. Questo disco è un modello del piano iperbolico, e $H$ vi agisce per isometrie. Per un vettore $e$ con $Q(e) > 0$ la riflessione
 $$ s_e(v) = v - \frac{2B(v, e)}{Q(e)}e , \qquad B(v, w) = v_1w_1 + v_2w_2 - 3v_3w_3 , $$ {#eq:mahl-reflection}
-conserva $Q$, e $-s_e$ sta in $H$. Per $e = (1, -1, 0)$, $(0, 1, 0)$ e $(3, 0, 1)$ la matrice di $s_e$ ha entry intere. I tre specchi sono le rette $x = y$, $y = 0$ e $x = 1$ nel disco. Delimitano un triangolo con angoli $\frac\pi4$, $\frac\pi6$ e $\frac\pi2$ (@fig:mahl-anisotropic). Le sue immagini secondo $H_{\mathbb{Z}}$ ricoprono il disco senza sovrapposizioni, e ora lo dimostriamo. Il triangolo sta lontano dal bordo del disco, ed è questa la compattezza del teorema.
+conserva $Q$, e $-s_e$ sta in $H$. Per $e = (1, -1, 0)$, $(0, 1, 0)$ e $(3, 0, 1)$ la matrice di $s_e$ ha entry intere. I tre specchi sono le rette $x = y$, $y = 0$ e $x = 1$ nel disco. Delimitano un triangolo con angoli $\frac\pi4$, $\frac\pi6$ e $\frac\pi2$ (@fig:mahl-anisotropic). Le sue immagini secondo $H_{\mathbb{Z}}$ ricoprono il disco senza sovrapposizioni, e ora lo dimostriamo. Il triangolo sta lontano dal bordo del disco, e è questa la compattezza del teorema.
 
 Sia $o = (0, 0, 1)$, e sia $V$ l'insieme dei vettori $\pm ho$ con $h \in H_{\mathbb{Z}}$ la cui ultima coordinata è positiva. Per $p = (x, y, 1)$ nel disco e $v = (a, b, c)$ in $V$ si ha $-B(p, v) = 3c - ax - by$. Poiché $a^2 + b^2 = 3c^2 - 3$ e $x^2 + y^2 < 3$, questa quantità è positiva, e solo un numero finito di $v \in V$ danno un valore sotto un dato limite. Quindi qualche $v \in V$ dà il valore minimo.
 

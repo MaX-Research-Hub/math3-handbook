@@ -63,7 +63,7 @@ Questi sono i gruppi del @thm:gsub-pi1-classical, che derivavano da sfere e succ
 
 ## Il centro
 
-Sia $P^\vee = \{H \in i\mathfrak{t} : \alpha(H) \in \mathbb{Z} \text{ for all } \alpha \in \Phi\}$. Se $G$ è semisemplice, questo è il reticolo duale di $\mathbb{Z}\Phi$.
+Sia $P^\vee = \{H \in i\mathfrak{t} : \alpha(H) \in \mathbb{Z} \text{ per ogni } \alpha \in \Phi\}$. Se $G$ è semisemplice, questo è il reticolo duale di $\mathbb{Z}\Phi$.
 
 ::: theorem thm:ccls-center (Il centro dalle radici) {lean="none: the statement uses the roots of a compact Lie group, which this library has not defined yet"}
 Sia $T$ un toro massimale di un gruppo di Lie compatto connesso $G$.
@@ -84,7 +84,7 @@ Sia $T$ un toro massimale di un gruppo di Lie compatto connesso $G$.
 Il reticolo più grande $L = P$ dà $\widetilde S$, e quello più piccolo $L = \mathbb{Z}\Phi$ dà $\widetilde S/Z(\widetilde S)$, che ha centro banale. Reticoli diversi possono dare gruppi isomorfi, come mostra la @prop:ccls-four-groups.
 
 ::: proposition prop:ccls-centers (Centri dei gruppi semplicemente connessi) {lean="none: the proof is long and is left to a later pass"}
-Sia $\Phi$ irriducibile. Il gruppo $P/\mathbb{Z}\Phi$ è ciclico di ordine $n + 1$ per il tipo $A_n$, e di ordine $2$ per $B_n$ e $C_n$. Per $D_n$ è $\mathbb{Z}/4$ se $n$ è dispari, e $\mathbb{Z}/2 \times \mathbb{Z}/2$ se $n$ è pari. Ha ordine $3$ per $E_6$ e $2$ per $E_7$, ed è banale per $E_8$, $F_4$ e $G_2$.
+Sia $\Phi$ irriducibile. Il gruppo $P/\mathbb{Z}\Phi$ è ciclico di ordine $n + 1$ per il tipo $A_n$, e di ordine $2$ per $B_n$ e $C_n$. Per $D_n$ è $\mathbb{Z}/4$ se $n$ è dispari, e $\mathbb{Z}/2 \times \mathbb{Z}/2$ se $n$ è pari. Ha ordine $3$ per $E_6$ e $2$ per $E_7$, e è banale per $E_8$, $F_4$ e $G_2$.
 :::
 
 ::: proof

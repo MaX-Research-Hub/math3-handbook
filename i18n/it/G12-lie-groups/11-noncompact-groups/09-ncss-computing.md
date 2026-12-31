@@ -17,7 +17,7 @@ Per $SL(n, \mathbb{R})$ troviamo tutti i fattori con rotazioni tra due coordinat
 4. Sia $k = k_1k_2$ e $p = k_2^TDk_2$.
 :::
 
-Il passo 1 è corretto perché $qg = r$ a ogni istante, e gli zeri che compaiono restano tali. L'ultima voce $r_{nn}$ è positiva poiché $\det g = 1$. Nel passo 2 si ha $h = gv$ a ogni istante. Una rotazione diminuisce la somma dei quadrati dei prodotti scalari tra colonne diverse, del quadrato del prodotto che elimina. Con una piccola tolleranza pochi passaggi bastano nei test.
+Il passo 1 è corretto perché $qg = r$ a ogni istante, e gli zeri che compaiono restano tali. L'ultimo elemento $r_{nn}$ è positiva poiché $\det g = 1$. Nel passo 2 si ha $h = gv$ a ogni istante. Una rotazione diminuisce la somma dei quadrati dei prodotti scalari tra colonne diverse, del quadrato del prodotto che elimina. Con una piccola tolleranza pochi passaggi bastano nei test.
 
 ```go file=examples/G12/decompositions/factor.go region=iwasawa
 func Iwasawa(g Matrix) (k Matrix, a []float64, n Matrix) {
@@ -40,14 +40,14 @@ func Iwasawa(g Matrix) (k Matrix, a []float64, n Matrix) {
 }
 ```
 
-La funzione `KAK` nello stesso file esegue i passi 2 e 3. I test ripetono i numeri dell'@ex:ncss-three. Fattorizzano inoltre $1000$ matrici casuali di $SL(4, \mathbb{R})$ e moltiplicano di nuovo i fattori. Tutte le voci coincidono entro $10^{-10}$.
+La funzione `KAK` nello stesso file esegue i passi 2 e 3. I test ripetono i numeri dell'@ex:ncss-three. Fattorizzano inoltre $1000$ matrici casuali di $SL(4, \mathbb{R})$ e moltiplicano di nuovo i fattori. Tutti gli elementi coincidono entro $10^{-10}$.
 
-La permutazione del @thm:ncss-bruhat è un altro tipo di risultato. Salta se una voce passa da $0$ a $10^{-16}$, quindi l'arrotondamento non è ammesso.
+La permutazione del @thm:ncss-bruhat è un altro tipo di risultato. Salta se un elemento passa da $0$ a $10^{-16}$, quindi l'arrotondamento non è ammesso.
 
 ::: algorithm alg:ncss-bruhat (La permutazione di una matrice)
-**Input:** una matrice $g$ di determinante $1$ con voci razionali. **Output:** la permutazione $w$ con $g \in BwB$.
+**Input:** una matrice $g$ di determinante $1$ con elementi razionali. **Output:** la permutazione $w$ con $g \in BwB$.
 
-1. Calcola i ranghi $r_{ij}$ degli angoli in basso a sinistra di $g$ mediante eliminazione esatta.
+1. Calcola i ranghi $r_{ij}$ degli angoli in basso a sinistra di $g$ con eliminazione esatta.
 2. Per ogni colonna $j$ sia $w(j)$ la riga $i$ per cui vale l'@eq:ncss-corners.
 :::
 

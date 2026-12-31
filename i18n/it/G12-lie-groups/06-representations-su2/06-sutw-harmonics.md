@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-$SO(3)$ agisce sulle funzioni su $\mathbb{R}^3$ e sulla sfera unitaria $S^2$ mediante $(gf)(v) = f(g^{-1}v)$. Cominciamo dai polinomi a coefficienti complessi. Sia $\mathcal{P}_l$ lo spazio dei polinomi omogenei di grado $l$ su $\mathbb{R}^3$, insieme a $0$. La sua dimensione è $\frac12(l + 1)(l + 2)$. Sia $L = \frac{\partial^2}{\partial x^2} + \frac{\partial^2}{\partial y^2} + \frac{\partial^2}{\partial z^2}$ il [[laplacian|laplaciano]], e $|v|^2 = x^2 + y^2 + z^2$ per $v = (x, y, z)$. La regola della catena dà $L(gf) = g(Lf)$ per una rotazione $g$.
+$SO(3)$ agisce sulle funzioni su $\mathbb{R}^3$ e sulla sfera unitaria $S^2$ con $(gf)(v) = f(g^{-1}v)$. Cominciamo dai polinomi a coefficienti complessi. Sia $\mathcal{P}_l$ lo spazio dei polinomi omogenei di grado $l$ su $\mathbb{R}^3$, insieme a $0$. La sua dimensione è $\frac12(l + 1)(l + 2)$. Sia $L = \frac{\partial^2}{\partial x^2} + \frac{\partial^2}{\partial y^2} + \frac{\partial^2}{\partial z^2}$ il [[laplacian|laplaciano]], e $|v|^2 = x^2 + y^2 + z^2$ per $v = (x, y, z)$. La regola della catena dà $L(gf) = g(Lf)$ per una rotazione $g$.
 
 ::: definition def:sutw-harmonic-polynomial (Polinomio armonico)
 Un **polinomio armonico** di grado $l$ è un polinomio omogeneo $p \in \mathcal{P}_l$ con $Lp = 0$. Lo spazio di questi è $\mathcal{H}_l$.
@@ -57,7 +57,7 @@ La funzione $|z|$ sulla sfera e le somme parziali fino ai gradi $0$, $2$ e $4$. 
 
 Siano $X_1, X_2, X_3 \in \mathfrak{su}(2)$ gli elementi i cui esponenziali $\exp(\theta X_k)$ danno le rotazioni di angolo $\theta$ attorno agli assi $x$, $y$ e $z$. Per l'@eq:sutw-rotation
 $$ X_1 = \tfrac{i}{2}(E + F) , \qquad X_2 = \tfrac12(F - E) , \qquad X_3 = \tfrac{i}{2}H . $$ {#eq:sutw-generators}
-In una rappresentazione si forma $C = X_1^2 + X_2^2 + X_3^2$. Questo è l'[[casimir-element|elemento di Casimir]] della @def:ssla-casimir per la forma invariante $\beta(X, Y) = -2\operatorname{tr}(XY)$, perché $X_1, X_2, X_3$ sono ortonormali rispetto a $\beta$. Quindi $C$ commute con l'algebra (@prop:ssla-casimir-commutes), e agisce su $V_m$ come un numero.
+In una rappresentazione si forma $C = X_1^2 + X_2^2 + X_3^2$. Questo è l'[[casimir-element|elemento di Casimir]] della @def:ssla-casimir per la forma invariante $\beta(X, Y) = -2\operatorname{tr}(XY)$, perché $X_1, X_2, X_3$ sono ortonormali rispetto a $\beta$. Quindi $C$ commuta con l'algebra (@prop:ssla-casimir-commutes), e agisce su $V_m$ come un numero.
 
 ::: proposition prop:sutw-casimir (L'elemento di Casimir e la sfera) {lean="none: the statement uses the Casimir element and the Laplace operator of the sphere, which Mathlib does not have"}
 1. $C$ agisce su $V_m$ come $-\frac14m(m + 2)$, quindi su $V_{2l}$ come $-l(l + 1)$.

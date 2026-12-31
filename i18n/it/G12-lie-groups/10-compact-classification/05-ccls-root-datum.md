@@ -15,7 +15,7 @@ Siano $X$ e $X^\vee$ gruppi abeliani liberi di rango finito. Sia $\langle\ , \ \
 2. $x \mapsto x - \langle x, \alpha^\vee\rangle\alpha$ manda $\Phi$ in $\Phi$, e $y \mapsto y - \langle\alpha, y\rangle\alpha^\vee$ manda $\Phi^\vee$ in $\Phi^\vee$;
 3. gli unici multipli razionali di $\alpha$ in $\Phi$ sono $\pm\alpha$.
 
-Sia $T$ un toro massimo di un gruppo di Lie compatto connesso $G$. Il **datum delle radici di un gruppo compatto** $G$ rispetto a $T$ è $(X^*(T), \Phi, X_*(T), \Phi^\vee)$, dove $\Phi^\vee$ è l'insieme delle coradici.
+Sia $T$ un toro massimale di un gruppo di Lie compatto connesso $G$. Il **datum delle radici di un gruppo compatto** $G$ rispetto a $T$ è $(X^*(T), \Phi, X_*(T), \Phi^\vee)$, dove $\Phi^\vee$ è l'insieme delle coradici.
 :::
 
 ::: lean def:ccls-root-datum
@@ -24,7 +24,7 @@ Sia $T$ un toro massimo di un gruppo di Lie compatto connesso $G$. Il **datum de
 Un isomorfismo da $(X, \Phi, X^\vee, \Phi^\vee)$ a $(X_1, \Phi_1, X_1^\vee, \Phi_1^\vee)$ è un isomorfismo di gruppi $f \colon X^\vee \to X_1^\vee$ con la seguente proprietà. Sia $f_* \colon X \to X_1$ l'applicazione tale che $\langle f_*\lambda, f(y)\rangle = \langle\lambda, y\rangle$. Allora $f_*\Phi = \Phi_1$, e $f(\alpha^\vee) = (f_*\alpha)^\vee$ per ogni $\alpha \in \Phi$.
 
 ::: proposition prop:ccls-datum-of-group (Il datum di un gruppo) {lean="none: the statement uses the roots of a compact Lie group, which this library has not defined yet"}
-Siano $G$ e $G_1$ gruppi di Lie compatti connessi con tori massimi $T$ e $T_1$.
+Siano $G$ e $G_1$ gruppi di Lie compatti connessi con tori massimali $T$ e $T_1$.
 
 1. $(X^*(T), \Phi, X_*(T), \Phi^\vee)$ è un datum delle radici.
 2. Sia $\phi \colon G \to G_1$ un isomorfismo con $\phi(T) = T_1$. Allora la sua derivata su $i\mathfrak{t}$ induce un isomorfismo tra i datum delle radici. In particolare il datum non dipende da $T$, a meno di isomorfismo.
@@ -33,13 +33,13 @@ Siano $G$ e $G_1$ gruppi di Lie compatti connessi con tori massimi $T$ e $T_1$.
 ::: proof
 *Parte 1.* I due reticoli sono duali tra loro per l'@eq:mtor-lattices. Le coradici sono cocomeritteri, $\alpha(\alpha^\vee) = 2$, e le riflessioni della condizione 2 sono le azioni di $s_\alpha \in W$ su $i\mathfrak{t}^*$ e su $i\mathfrak{t}$ (@thm:mtor-su2-root). Un elemento di $W$ permuta le radici, e quindi anche le coradici. La condizione 3 è la @prop:mtor-roots-a9, e dà $\alpha^\vee \ne \beta^\vee$ per $\alpha \ne \beta$.
 
-*Parte 2.* L'applicazione $d\phi$ porta il nucleo di $H \mapsto \exp(2\pi iH)$ in quello di $T_1$, e gli spazi radicali negli spazi radicali. La coradice $\alpha^\vee$ è l'elemento di $[\mathfrak{g}_\alpha, \mathfrak{g}_{-\alpha}]$ con $\alpha(\alpha^\vee) = 2$. Quindi $d\phi$ conserva anche le coradici. Due tori massimi di $G$ sono coniugati (@thm:mtor-conjugacy), e una coniugazione è un isomorfismo.
+*Parte 2.* L'applicazione $d\phi$ porta il nucleo di $H \mapsto \exp(2\pi iH)$ in quello di $T_1$, e gli spazi delle radici negli spazi delle radici. La coradice $\alpha^\vee$ è l'elemento di $[\mathfrak{g}_\alpha, \mathfrak{g}_{-\alpha}]$ con $\alpha(\alpha^\vee) = 2$. Quindi $d\phi$ conserva anche le coradici. Due tori massimali di $G$ sono coniugati (@thm:mtor-conjugacy), e una coniugazione è un isomorfismo.
 :::
 
 Ci serve un fatto sui datum delle radici astratti.
 
 ::: lemma lem:ccls-datum-space (Radici in un datum di radici) {lean="none: the proof is long and is left to a later pass"}
-Sia $(X, \Phi, X^\vee, \Phi^\vee)$ un datum di radici con $\Phi \ne \emptyset$. Allora $\Phi$ è un sistema di radici nel suo span reale $E$, e i $\langle\beta, \alpha^\vee\rangle$ sono i suoi interi. Lo spazio $V = X^\vee \otimes \mathbb{R}$ è la somma diretta di $V_0 = \{v : \langle\alpha, v\rangle = 0 \text{ for all } \alpha \in \Phi\}$ e dello span $V_1$ di $\Phi^\vee$.
+Sia $(X, \Phi, X^\vee, \Phi^\vee)$ un datum di radici con $\Phi \ne \emptyset$. Allora $\Phi$ è un sistema di radici nel suo span reale $E$, e i $\langle\beta, \alpha^\vee\rangle$ sono i suoi interi. Lo spazio $V = X^\vee \otimes \mathbb{R}$ è la somma diretta di $V_0 = \{v : \langle\alpha, v\rangle = 0 \text{ per ogni } \alpha \in \Phi\}$ e dello span $V_1$ di $\Phi^\vee$.
 :::
 
 ::: proof

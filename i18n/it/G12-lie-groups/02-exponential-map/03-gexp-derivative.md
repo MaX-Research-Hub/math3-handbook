@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Per una curva di matrici la regola della catena suggerisce $\frac{d}{dt} e^{X(t)} = e^{X(t)} X'(t)$. Questo in generale è falso, perché $X(t)$ e $X'(t)$ non necessariamente commutano. La formula corretta contiene i parentesi di Lie di $X$ con $X'$.
+Per una curva di matrici la regola della catena suggerisce $\frac{d}{dt} e^{X(t)} = e^{X(t)} X'(t)$. Questo in generale è falso, perché $X(t)$ e $X'(t)$ non necessariamente commutano. La formula corretta contiene le parentesi di Lie di $X$ con $X'$.
 
 ## La velocità a sinistra
 
@@ -71,13 +71,13 @@ Per il teorema e il teorema della funzione inversa (@thm:tgt-inverse-function), 
 ::: example ex:gexp-axb (Le applicazioni $ax + b$)
 Sia $G$ il gruppo delle applicazioni $x \mapsto ax + b$ con $a > 0$, e si scriva $(x, y)$ per l'elemento $x \, \partial/\partial a + y \, \partial/\partial b$ di $\mathfrak{g} = T_{(1, 0)} G$. Per l'@eq:lgp-affine il sottogruppo a un parametro $(a(t), b(t))$ di $(x, y)$ soddisfa $a' = ax$ e $b' = ay$. Quindi $a = e^{tx}$, e
 $$ \exp(x, y) = \Big( e^x, \; y \, \frac{e^x - 1}{x} \Big) , $$ {#eq:gexp-axb}
-dove il quoziente vale $1$ in $x = 0$. Il parentesi è $[(x, y), (x', y')] = (0, xy' - yx')$ (@ex:gliea-ad-affine), quindi $\operatorname{ad}(x, y)$ ha autovalori $0$ e $x$. Sono reali, quindi $\exp$ è un diffeomorfismo locale dappertutto.
+dove il quoziente vale $1$ in $x = 0$. La parentesi è $[(x, y), (x', y')] = (0, xy' - yx')$ (@ex:gliea-ad-affine), quindi $\operatorname{ad}(x, y)$ ha autovalori $0$ e $x$. Sono reali, quindi $\exp$ è un diffeomorfismo locale dappertutto.
 :::
 
 ::: example ex:gexp-su2 (Sfere in $\mathfrak{su}(2)$)
-Si prenda la base $X_1, X_2, X_3$ di $\mathfrak{su}(2)$ con i parentesi @eq:lgp-so3-brackets, e sia $X = \sum a_i X_i$ con $\theta = |\mathbf{a}| > 0$. Allora $\operatorname{ad} X$ è l'applicazione $\mathbf{y} \mapsto \mathbf{a} \times \mathbf{y}$, con autovalori $0$ e $\pm i\theta$. Quindi $\exp$ non è un diffeomorfismo locale esattamente sulle sfere $\theta = 2\pi k$ con $k = 1, 2, \dots$. La matrice soddisfa $X^2 = -\frac{\theta^2}{4} I$, e la serie di $e^X$ dà
+Si prenda la base $X_1, X_2, X_3$ di $\mathfrak{su}(2)$ con le parentesi @eq:lgp-so3-brackets, e sia $X = \sum a_i X_i$ con $\theta = |\mathbf{a}| > 0$. Allora $\operatorname{ad} X$ è l'applicazione $\mathbf{y} \mapsto \mathbf{a} \times \mathbf{y}$, con autovalori $0$ e $\pm i\theta$. Quindi $\exp$ non è un diffeomorfismo locale esattamente sulle sfere $\theta = 2\pi k$ con $k = 1, 2, \dots$. La matrice soddisfa $X^2 = -\frac{\theta^2}{4} I$, e la serie di $e^X$ dà
 $$ \exp X = \cos\tfrac{\theta}{2} \, I + \tfrac{2}{\theta} \sin\tfrac{\theta}{2} \, X . $$ {#eq:gexp-su2}
-L'intera sfera $\theta = 2\pi$ va nel punto $-I$ (@fig:gexp-singular). I vettori lungo la sfera stanno nel nucleo di $d\exp_X$. Il raggio per $X$ fa parte di un sottogruppo a un parametro, che ha velocità diversa da $0$. Quindi $d\exp_X$ ha rango $1$ lì. Sulla palla aperta $\theta < 2\pi$ l'applicazione è una biiezione su $SU(2) \setminus \{-I\}$. La traccia di $g = \exp X$ dà $\theta$. La matrice $g - \cos\tfrac{\theta}{2} \, I$ è antiermitiana con traccia $0$, e per l'@eq:gexp-su2 dà $X$. Poiché è un diffeomorfismo locale in ogni punto della palla, è un diffeomorfismo.
+L'intera sfera $\theta = 2\pi$ va nel punto $-I$ (@fig:gexp-singular). I vettori lungo la sfera stanno nel nucleo di $d\exp_X$. Il raggio per $X$ fa parte di un sottogruppo a un parametro, che ha velocità diversa da $0$. Quindi $d\exp_X$ ha rango $1$ lì. Sulla palla aperta $\theta < 2\pi$ l'applicazione è una biiezione su $SU(2) \setminus \{-I\}$. La traccia di $g = \exp X$ dà $\theta$. La matrice $g - \cos\tfrac{\theta}{2} \, I$ è antihermitiana con traccia $0$, e per l'@eq:gexp-su2 dà $X$. Poiché è un diffeomorfismo locale in ogni punto della palla, è un diffeomorfismo.
 :::
 
 ::: figure fig:gexp-singular {fig=g12-gexp-singular width=1.0}

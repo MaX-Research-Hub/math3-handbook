@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Ora ci sono due gruppi che agiscono su $i\mathfrak{t}$. Uno è $W = N(T)/T$, dal gruppo $G$. L'altro è generato dalle riflessioni $s_\alpha$ con $\alpha \in \Phi$. Per un sistema di radici A9 lo chiama [[weyl-group|gruppo di Weyl]]. Per il @thm:mtor-su2-root il primo gruppo contiene il secondo.
 
-Gli specchi $\{ H \in i\mathfrak{t} : \alpha(H) = 0 \}$ sezionano $i\mathfrak{t}$ in pezzi. Le componenti connesse di $\{ H : \alpha(H) \ne 0 \text{ for all } \alpha \in \Phi \}$ sono le [[weyl-chamber|camere]] di $i\mathfrak{t}$. Ognuna è determinata dai segni dei numeri $\alpha(H)$, quindi è convessa. Se $G$ è un toro, non c'è alcuno specchio e $i\mathfrak{t}$ è l'unica camera.
+Gli specchi $\{ H \in i\mathfrak{t} : \alpha(H) = 0 \}$ sezionano $i\mathfrak{t}$ in pezzi. Le componenti connesse di $\{ H : \alpha(H) \ne 0 \text{ per ogni } \alpha \in \Phi \}$ sono le [[weyl-chamber|camere]] di $i\mathfrak{t}$. Ognuna è determinata dai segni dei numeri $\alpha(H)$, quindi è convessa. Se $G$ è un toro, non c'è alcuno specchio e $i\mathfrak{t}$ è l'unica camera.
 
 ::: theorem thm:mtor-weyl-roots (I due gruppi di Weyl coincidono) {lean="none: the statement uses the roots of a compact Lie group, which this library has not defined yet"}
 Sia $T$ un toro massimale di un gruppo di Lie compatto connesso $G$.
@@ -31,7 +31,7 @@ Poiché $C$ è convessa, $v \in C$. Quindi $uv = v$ e $\alpha(v) \ne 0$ per ogni
 Quindi i risultati di A9 sui gruppi di Weyl valgono per $W$. Scegli una camera $C$. Le radici positive su $C$ sono le radici positive $\Phi^+$, e quelle che non sono somma di due radici positive formano una [[root-system-base|base]] $\{\alpha_1, \dots, \alpha_\ell\}$. Le riflessioni $s_{\alpha_1}, \dots, s_{\alpha_\ell}$ generano $W$ (@thm:wgrp-generated). Ogni orbita di $W$ in $i\mathfrak{t}$ incontra la camera chiusa $\overline{C}$ in un punto (@prop:wgrp-fundamental-domain).
 
 ::: example ex:mtor-weyl-orbit (L'orbita di un punto)
-Sia $G = SU(3)$ e sia $H = \operatorname{diag}(a, b, c)$ con $a + b + c = 0$. L'orbita $WH$ è formata dalle matrici diagonali con le stesse voci in qualsiasi ordine. Se $a, b, c$ sono distinti, ha sei punti. Se esattamente due di essi coincidono, allora $H$ sta su un specchio e l'orbita ha tre punti. Per $H = 0$ essa ha un punto. La @fig:mtor-weyl mostra un'orbita e i tre specchi. In ognuna delle sei camere sta uno dei suoi sei punti.
+Sia $G = SU(3)$ e sia $H = \operatorname{diag}(a, b, c)$ con $a + b + c = 0$. L'orbita $WH$ è formata dalle matrici diagonali con i stessi elementi in qualsiasi ordine. Se $a, b, c$ sono distinti, ha sei punti. Se esattamente due di essi coincidono, allora $H$ sta su un specchio e l'orbita ha tre punti. Per $H = 0$ essa ha un punto. La @fig:mtor-weyl mostra un'orbita e i tre specchi. In ognuna delle sei camere sta uno dei suoi sei punti.
 
 Il gruppo $SO(5)$ ha i quattro specchi $\theta_1 = 0$, $\theta_2 = 0$, $\theta_1 = \theta_2$ e $\theta_1 = -\theta_2$ nel piano, e quindi ha otto camere. Corrispondono agli otto cambi degli angoli della Sezione 8.1. $W$ è il gruppo di simmetrie di un quadrato.
 :::

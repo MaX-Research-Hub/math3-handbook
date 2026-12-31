@@ -6,15 +6,15 @@ translator: agent
 reviewed_by: ""
 ---
 
-A9 ha sviluppato il commutatore di due piccole matrici vicino a $I$ al secondo ordine (@prop:lalg-group-commutator). Novità: una formula esatta per le quattro rotazioni, valida per tutti gli angoli.
+A9 ha sviluppato il commutatore di due piccole matrici vicino a $I$ al secondo ordine (@prop:lalg-group-commutator). Qui è nuova una formula esatta per le quattro rotazioni, valida per tutti gli angoli.
 
 Metti una scatola su un tavolo. Ruotala di un angolo $t$ attorno all'asse $x$, poi di $t$ attorno all'asse $y$, poi indietro di $t$ attorno a $x$, e indietro di $t$ attorno a $y$. Gli assi sono fissi nella stanza. La scatola torna nella sua posizione iniziale?
 
-Siano $X = \hat{e}_1$, $Y = \hat{e}_2$ e $Z = \hat{e}_3$ le matrici di $\mathfrak{so}(3)$ per i tre assi. Per la @prop:lgp-so3-cross, $[X, Y] = Z$. Le rotazioni di $t$ attorno a $x$ e $y$ sono $R_x(t) = e^{tX}$ e $R_y(t) = e^{tY}$ (@prop:lgp-rodrigues). La prima rotazione sta a destra, quindi le quattro rotazioni insieme sono
+Siano $X = \hat{e}_1$, $Y = \hat{e}_2$ e $Z = \hat{e}_3$ le matrici di $\mathfrak{so}(3)$ per i tre assi. Per la @prop:lgp-so3-cross, $[X, Y] = Z$. Le rotazioni di $t$ attorno a $x$ e $y$ sono $R_x(t) = e^{tX}$ e $R_y(t) = e^{tY}$ (@prop:lgp-rodrigues). La prima rotazione sta a destra, quindi le quattro rotazioni insieme danno
 $$ P(t) = R_y(-t) \, R_x(-t) \, R_y(t) \, R_x(t) . $$ {#eq:gliea-four-turns}
 
 ::: proposition prop:gliea-four-turns (L'angolo delle quattro rotazioni) {lean="none: the statement uses the angle of a rotation of space, which this library has not defined yet"}
-Per $0 \le t \le \pi$, $P(t)$ è una rotazione di angolo
+Per $0 \le t \le \pi$ la matrice $P(t)$ è una rotazione di angolo
 $$ \theta(t) = 4 \arcsin\big( \sin^2 \tfrac{t}{2} \big) $$ {#eq:gliea-angle}
 attorno a un certo asse, e $P(t) = I - t^2 [X, Y] + t^3 S(t)$ con $S(t)$ limitato per $0 \le t \le 1$.
 :::
@@ -30,25 +30,25 @@ Per la seconda affermazione, sostituisci $-Y$ e $-X$ al posto di $X$ e $Y$ nella
 Poiché $\sin^2\frac t2 = \frac{t^2}{4} - \frac{t^4}{48} + \cdots$, l'angolo è $\theta(t) = t^2 - \frac{t^4}{12} + \cdots$. La @fig:gliea-commutator lo confronta con $t^2$.
 
 ::: figure fig:gliea-commutator {fig=g12-gliea-commutator width=0.85}
-L'angolo $\theta(t)$ delle quattro rotazioni rispetto all'angolo $t$ di ogni rotazione (linea piena), e la parabola $t^2$ (tratteggiata), tutti e due in gradi. Per $t$ piccolo le due curve coincidono. Per $t = 90^\circ$ l'angolo è $120^\circ$ e la parabola dà $141.4^\circ$.
+L'angolo $\theta(t)$ delle quattro rotazioni rispetto all'angolo $t$ di ogni rotazione (linea continua), e la parabola $t^2$ (tratteggiata), in gradi. Per $t$ piccolo le due curve coincidono. Per $t = 90^\circ$ l'angolo è $120^\circ$ e la parabola dà $141.4^\circ$.
 :::
 
 ::: example ex:gliea-four-turns (Piccole rotazioni e quarti di giro)
-Per $t = 0.1$, @eq:gliea-angle dà $\theta = 0.00999$, cioè $0.5725^\circ$. Il prodotto
+Per $t = 0.1$ l'@eq:gliea-angle dà $\theta = 0.00999$, cioè $0.5725^\circ$. Il prodotto
 $$ R_y(-0.1) \, R_x(-0.1) \, R_y(0.1) \, R_x(0.1) $$
-ha vettore di rotazione (asse per angolo) $(0.0005, -0.0005, -0.00997)$. Questo è vicino al vettore $(0, 0, -0.01)$ pari a $-[X, Y]/100$. Quindi la scatola ruota di circa mezzo grado e ruota all'indietro attorno all'asse verticale.
+ha vettore di rotazione (asse per angolo) $(0.0005, -0.0005, -0.00997)$. È vicino al vettore $(0, 0, -0.01)$ di $-[X, Y]/100$. Quindi la scatola ruota di circa mezzo grado, all'indietro, attorno all'asse verticale.
 
-Per $t = 90^\circ$ si ha $\sin^2 45^\circ = \frac12$, e $\theta = 4 \cdot 30^\circ = 120^\circ$. Il prodotto manda $e_1 \mapsto -e_2$, $e_2 \mapsto e_3$, $e_3 \mapsto -e_1$. È un terzo di un giro completo attorno alla diagonale $(1, -1, -1)$, che è lontana dall'asse verticale.
+Per $t = 90^\circ$ si ha $\sin^2 45^\circ = \frac12$, e $\theta = 4 \cdot 30^\circ = 120^\circ$. Il prodotto manda $e_1 \mapsto -e_2$, $e_2 \mapsto e_3$, $e_3 \mapsto -e_1$. È un terzo di giro attorno alla diagonale $(1, -1, -1)$, che è lontana dall'asse verticale.
 :::
 
 ::: pitfall pit:gliea-moving-axes
-Se gli assi sono fissi nella scatola e ruotano con essa, ogni nuova rotazione sta a destra. Il prodotto è allora $R_x(t) R_y(t) R_x(-t) R_y(-t) = I + t^2[X, Y] + \cdots$, e la scatola ruota in avanti attorno all'asse verticale. Un errore di segno in una parentesi spesso deriva da un cambio di ordine come questo.
+Se gli assi sono fissi nella scatola e ruotano con essa, ogni nuova rotazione va a destra. Il prodotto è allora $R_x(t) R_y(t) R_x(-t) R_y(-t) = I + t^2[X, Y] + \cdots$, e la scatola ruota in avanti attorno all'asse verticale. Un errore di segno in una parentesi nasce spesso da un cambio di ordine come questo.
 :::
 
-Le due parti dell'esempio pongono due domande diverse. L'[[lie-algebra-of-group|algebra di Lie]] ha il commutatore, e il commutatore dà l'effetto delle rotazioni piccole. Quanto sa dell'effetto delle rotazioni grandi? Il Capitolo 2 dà la prima parte della risposta: vicino a $e$, il commutatore determina tutto il prodotto. Il Capitolo 4 dà la seconda parte: ciò che resta è la forma del gruppo come spazio. Questo capitolo prepara tutte e due. Riunisce i gruppi che studiamo e mostra come passare da un gruppo alla sua algebra di Lie e ritorno a fatti sul gruppo.
+Le due parti dell'esempio pongono due domande diverse. L'[[lie-algebra-of-group|algebra di Lie]] ha la parentesi, e la parentesi dà l'effetto delle rotazioni piccole. Quanto sa dell'effetto delle rotazioni grandi? Il Capitolo 2 dà la prima parte della risposta: vicino a $e$, la parentesi determina tutto il prodotto. Il Capitolo 4 dà la seconda parte: ciò che resta è la forma del gruppo come spazio. Questo capitolo prepara tutte e due. Raccoglie i gruppi che studiamo, e mostra come passare da un gruppo alla sua algebra di Lie e poi tornare a fatti sul gruppo.
 
 ::: check chk:gliea-opening
 1. Trova $P(t)$ per $t = 180^\circ$ senza una formula, e confronta con l'@eq:gliea-angle.
 2. Di quale angolo ruota la scatola per $t = 60^\circ$?
-3. Quanto può essere grande $t$ perché la scatola ruoti al massimo di un grado?
+3. Quanto può essere grande $t$ perché la scatola ruoti al più di un grado?
 :::

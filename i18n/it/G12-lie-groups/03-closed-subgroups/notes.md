@@ -12,7 +12,7 @@ Von Neumann dimostrò nel 1929 che un gruppo chiuso di matrici invertibili è un
 
 Stiefel studiò i sistemi di campi di direzioni su varietà nel 1935 [@stiefel1935], e le varietà di trame portano il suo nome. Hurewicz studiò i gruppi di omotopia di tutte le dimensioni nello stesso anno [@hurewicz1935]. La successione del @thm:gsub-exact-sequence è la conclusione di una successione più lunga per questi gruppi. Steenrod scrisse il primo libro sui fibrati [@steenrod1951].
 
-Montgomery e Samelson studiarono i gruppi che agiscono transitivamente sulle sfere [@montgomerysamelson1943]. Il problema dell'@exr:gsub-sphere-groups nasce da lì. Higham rese veloce l'iterazione di Newton per il fattore polare, mediante un riscalamento delle matrici, e ne studiò la stabilità [@higham1986].
+Montgomery e Samelson studiarono i gruppi che agiscono transitivamente sulle sfere [@montgomerysamelson1943]. Il problema dell'@exr:gsub-sphere-groups nasce da lì. Higham rese veloce l'iterazione di Newton per il fattore polare, con un riscalamento delle matrici, e ne studiò la stabilità [@higham1986].
 
 ## Un teorema che non dimostriamo
 

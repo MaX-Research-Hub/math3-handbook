@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Supponi dapprima che i parentesi quadre si annullino. Due fatti del Capitolo 1 sono usati in tutto il capitolo (@thm:gliea-ad, @eq:gliea-ad-exp). Per $g \in G$ e $X \in \mathfrak{g}$ si ha $g \exp(X) g^{-1} = \exp(\operatorname{Ad}(g) X)$, e
+Supponi dapprima che le parentesi di Lie si annullino. Due fatti del Capitolo 1 sono usati in tutto il capitolo (@thm:gliea-ad, @eq:gliea-ad-exp). Per $g \in G$ e $X \in \mathfrak{g}$ si ha $g \exp(X) g^{-1} = \exp(\operatorname{Ad}(g) X)$, e
 $$ \operatorname{Ad}(\exp X) = e^{\operatorname{ad} X} , \qquad \operatorname{ad} X(Y) = [X, Y] . $$ {#eq:gexp-ad}
 
 ::: lemma lem:gexp-commuting (Elementi che commutano) {lean="none: Mathlib has the exponential map only for matrices and normed algebras, not for a Lie group"}
@@ -38,7 +38,7 @@ Procediamo per induzione sulla dimensione $n$ dello spazio euclideo. Se $\Gamma 
 ::: lean lem:gexp-discrete
 :::
 
-La @fig:gexp-discrete mostra il passaggio da $v_1$ a $v_2$. Il lemma richiede che $\Gamma$ sia discreto. Il sottogruppo $\mathbb{Z} + \mathbb{Z}\sqrt{2}$ di $\mathbb{R}$ contiene $(\sqrt{2} - 1)^m$ per ogni $m \ge 1$, e questi elementi tendono a $0$. L'A4 dimostra che ogni sottogruppo di $\mathbb{Z}^n$ è libero di grado al più $n$ (@thm:snf-submodule-free). Qui $\Gamma$ non è dato all'interno di un gruppo $\mathbb{Z}^n$.
+La @fig:gexp-discrete mostra il passaggio da $v_1$ a $v_2$. Il lemma richiede che $\Gamma$ sia discreto. Il sottogruppo $\mathbb{Z} + \mathbb{Z}\sqrt{2}$ di $\mathbb{R}$ contiene $(\sqrt{2} - 1)^m$ per ogni $m \ge 1$, e questi elementi tendono a $0$. A4 dimostra che ogni sottogruppo di $\mathbb{Z}^n$ è libero di grado al più $n$ (@thm:snf-submodule-free). Qui $\Gamma$ non è dato all'interno di un gruppo $\mathbb{Z}^n$.
 
 ::: figure fig:gexp-discrete {fig=g12-gexp-discrete width=0.8}
 Un sottogruppo discreto di $\mathbb{R}^2$. Nessun elemento eccetto $0$ giace dentro la circonferenza passante per un vettore più breve $v_1$. Gli elementi stanno su rette parallele, e la distanza tra le rette è almeno $\frac{\sqrt{3}}{2} |v_1|$. Qualunque elemento $v_2$ sulla retta successiva completa la base.
@@ -58,7 +58,7 @@ Sia $G$ un gruppo di Lie abeliano connesso di dimensione $n$.
 1. L'algebra di Lie di un gruppo abeliano ha parentesi quadra $0$ (@cor:gliea-center), quindi $\exp$ è un omomorfismo per il @lem:gexp-commuting. La sua immagine è un sottogruppo che contiene un intorno di $e$ (@prop:lgp-exp-local). Per il @lem:lgp-generated coincide con $G$. Vicino a $0$ l'applicazione $\exp$ è un differomorfismo. Poiché $\exp(X_0 + X) = \exp(X_0) \exp(X)$, lo è anche vicino a ogni $X_0$. In particolare è iniettiva vicino a $0$, quindi $\Gamma$ è discreto.
 2. Siano $v_1, \dots, v_k$ i vettori del @lem:gexp-discrete per $\Gamma$, e completiamoli a una base $v_1, \dots, v_n$ di $\mathfrak{g}$. L'applicazione
 $$ (e^{2\pi i t_1}, \dots, e^{2\pi i t_k}, t_{k + 1}, \dots, t_n) \longmapsto \exp(t_1 v_1 + \dots + t_n v_n) $$
-è ben definita, poiché $\exp v_i = e$ per $i \le k$. È un omomorfismo su $G$. È iniettiva, perché $\sum t_i v_i \in \Gamma$ significa che $t_i \in \mathbb{Z}$ per $i \le k$ e $t_i = 0$ per $i > k$. Sia $(t_i) \mapsto (e^{2\pi i t_1}, \dots, t_n)$ sia $\exp$ sono differomorfismi locali, quindi anche l'applicazione lo è. Un differomorfismo locale biettivo è un differomorfismo.
+è ben definita, poiché $\exp v_i = e$ per $i \le k$. È un omomorfismo su $G$. È iniettiva, perché $\sum t_i v_i \in \Gamma$ significa che $t_i \in \mathbb{Z}$ per $i \le k$ e $t_i = 0$ per $i > k$. Sia $(t_i) \mapsto (e^{2\pi i t_1}, \dots, t_n)$ sia $\exp$ sono differomorfismi locali, quindi anche l'applicazione lo è. Un differomorfismo locale biiettivo è un differomorfismo.
 3. Sia $F \colon T^l \to T^k \times \mathbb{R}^{n - k}$ un omomorfismo iniettivo di gruppi di Lie. La proiezione della sua immagine su $\mathbb{R}^{n - k}$ è un sottogruppo compatto. È $\{0\}$, perché i multipli $mv$ di un vettore $v \ne 0$ non sono limitati. Quindi $F$ manda in $T^k$. Per $F \circ \exp = \exp \circ \, dF_e$ (@thm:lgp-homomorphism) e poiché $\exp$ è iniettiva vicino a $0$, l'applicazione $dF_e$ è iniettiva, quindi $l \le k$. L'inclusione di $T^k$ dà $l = k$.
 :::
 

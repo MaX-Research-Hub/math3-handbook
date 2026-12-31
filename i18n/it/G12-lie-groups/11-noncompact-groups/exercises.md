@@ -19,7 +19,7 @@ Trova un sottospazio abeliano massimale di $\mathfrak{p}$ e il rango reale per $
 :::
 
 ::: exercise exr:ncss-permutation {level=1}
-Trova il $w$ tale che $g \in BwB$ per $g = \begin{pmatrix} 1 & 0 & 1 \\ 2 & 2 & 1 \\ 1 & 1 & 1 \end{pmatrix}$, usando i ranghi degli angoli e anche mediante operazioni sulle colonne. Qual è la dimensione della sua cella?
+Trova il $w$ tale che $g \in BwB$ per $g = \begin{pmatrix} 1 & 0 & 1 \\ 2 & 2 & 1 \\ 1 & 1 & 1 \end{pmatrix}$, usando i ranghi degli angoli e anche con operazioni sulle colonne. Qual è la dimensione della sua cella?
 :::
 
 ::: exercise exr:ncss-so12 {level=2}

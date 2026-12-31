@@ -14,7 +14,7 @@ Sia $H$ un sottogruppo chiuso di $G$ e $\pi \colon G \to G/H$ l'applicazione ver
 
 Per $f \in C_c(G)$ integriamo sul cosetto $gH$:
 $$ f^H(gH) = \int_H f(gh) \, d\mu_H(h) . $$ {#eq:lhaa-fiber}
-Un altro elemento $gh'$ del cosetto dà lo stesso valore, perché $\mu_H$ è left-invariante.
+Un altro elemento $gh'$ del cosetto dà lo stesso valore, perché $\mu_H$ è invarianti a sinistra.
 
 ::: lemma lem:lhaa-fiber (Integrali sui cosetti) {lean="none: the proof is long and is left to a later pass"}
 L'applicazione $f \mapsto f^H$ è un'applicazione lineare da $C_c(G)$ su $C_c(G/H)$. Ogni $F \ge 0$ in $C_c(G/H)$ è $f^H$ per qualche $f \ge 0$.
@@ -30,7 +30,7 @@ Sia $F \in C_c(G/H)$ con supporto $L$. Le immagini con $\pi$ degli aperti di $G$
 
 ::: theorem thm:lhaa-quotient-measure (Misure invarianti sui quozienti) {lean="none: the proof is long and is left to a later pass"}
 Sia $H$ un sottogruppo chiuso di un gruppo di Lie $G$. Esiste una misura di Radon $G$-invariante $\lambda \ne 0$ su $G/H$ se e solo se
-$$ \Delta_G(h) = \Delta_H(h) \qquad \text{for all } h \in H . $$ {#eq:lhaa-quotient-condition}
+$$ \Delta_G(h) = \Delta_H(h) \qquad \text{per ogni } h \in H . $$ {#eq:lhaa-quotient-condition}
 In tal caso è unica a meno di un fattore positivo. Con un opportuno fattore, per ogni $f \in C_c(G)$ e ogni funzione di Borel $f \ge 0$ su $G$,
 $$ \int_G f \, d\mu_G = \int_{G/H} \Big( \int_H f(gh) \, d\mu_H(h) \Big) d\lambda(gH) . $$ {#eq:lhaa-weil}
 :::
@@ -38,7 +38,7 @@ $$ \int_G f \, d\mu_G = \int_{G/H} \Big( \int_H f(gh) \, d\mu_H(h) \Big) d\lambd
 L'@eq:lhaa-weil è la **formula di integrazione di Weil**: integriamo prima sulle fibre $gH$ e poi su $G/H$ (@fig:lhaa-fibres).
 
 ::: proof
-*La condizione è necessaria.* Sia $\lambda \ne 0$ invariante. La funzionale $\Lambda(f) = \int f^H \, d\lambda$ su $C_c(G)$ è positiva. Non è $0$ per il @lem:lhaa-fiber. Non cambia se $f$ viene traslata a sinistra. Per il @thm:rmk-riesz è l'integrale di una misura di Radon, che è una misura di Haar left-invariante. Quindi possiamo moltiplicare $\lambda$ per un fattore positivo tale che $\Lambda(f) = \int f \, d\mu_G$. Questa è @eq:lhaa-weil per $f \in C_c(G)$. Dà il valore di $\int F \, d\lambda$ per ogni $F \in C_c(G/H)$, poiché $F = f^H$ per qualche $f$. Quindi $\lambda$ è unica a meno di un fattore.
+*La condizione è necessaria.* Sia $\lambda \ne 0$ invariante. La funzionale $\Lambda(f) = \int f^H \, d\lambda$ su $C_c(G)$ è positiva. Non è $0$ per il @lem:lhaa-fiber. Non cambia se $f$ viene traslata a sinistra. Per il @thm:rmk-riesz è l'integrale di una misura di Radon, che è una misura di Haar invarianti a sinistra. Quindi possiamo moltiplicare $\lambda$ per un fattore positivo tale che $\Lambda(f) = \int f \, d\mu_G$. Questa è @eq:lhaa-weil per $f \in C_c(G)$. Dà il valore di $\int F \, d\lambda$ per ogni $F \in C_c(G/H)$, poiché $F = f^H$ per qualche $f$. Quindi $\lambda$ è unica a meno di un fattore.
 
 Fissa $k \in H$ e $f \in C_c(G)$ con $\int f \, d\mu_G \ne 0$, e poni $f_1(g) = f(gk^{-1})$. Per l'@eq:lhaa-right-translate in $G$ e in $H$ si ha $\int f_1 \, d\mu_G = \Delta_G(k)\int f \, d\mu_G$ e $f_1^H = \Delta_H(k)f^H$. Ora @eq:lhaa-weil per $f$ e $f_1$ dà $\Delta_G(k) = \Delta_H(k)$.
 
@@ -48,7 +48,7 @@ L'ultimo passaggio è @eq:lhaa-right-translate. Scambiamo di nuovo. Per la condi
 
 Quindi $f^H \mapsto \int f \, d\mu_G$ è una funzionale lineare su $C_c(G/H)$. È positiva per il @lem:lhaa-fiber, e $G$ la conserva. La misura $\lambda$ del @thm:rmk-riesz è invariante per l'unicità ivi, e l'@eq:lhaa-weil vale per $f \in C_c(G)$.
 
-*Funzioni di Borel.* Sia $A \subseteq G$ un insieme di Borel. Per il @thm:fub-tonelli su $G \times H$ la funzione $g \mapsto \int_H 1_A(gh) \, dh$ è di Borel. È costante sui classe laterale e $\pi$ ha sezioni locali lisce per il @thm:gsub-bundle, quindi è una funzione di Borel su $G/H$. Quindi il secondo membro dell'@eq:lhaa-weil con $f = 1_A$ è una misura in $A$. Per $A$ compatta essa è finita, poiché $1_A \le f$ per qualche $f \in C_c(G)$. Quindi è una misura di Radon (@thm:rmk-regular) con le stesse integrali su $C_c(G)$ di $\mu_G$, ed è $\mu_G$. Questo dà la formula per somme di funzioni indicatrici con fattori $\ge 0$, e per limiti monotoni per tutte le funzioni di Borel $f \ge 0$.
+*Funzioni di Borel.* Sia $A \subseteq G$ un insieme di Borel. Per il @thm:fub-tonelli su $G \times H$ la funzione $g \mapsto \int_H 1_A(gh) \, dh$ è di Borel. È costante sui classe laterale e $\pi$ ha sezioni locali lisce per il @thm:gsub-bundle, quindi è una funzione di Borel su $G/H$. Quindi il secondo membro dell'@eq:lhaa-weil con $f = 1_A$ è una misura in $A$. Per $A$ compatta essa è finita, poiché $1_A \le f$ per qualche $f \in C_c(G)$. Quindi è una misura di Radon (@thm:rmk-regular) con le stesse integrali su $C_c(G)$ di $\mu_G$, e è $\mu_G$. Questo dà la formula per somme di funzioni indicatrici con fattori $\ge 0$, e per limiti monotoni per tutte le funzioni di Borel $f \ge 0$.
 :::
 
 ::: figure fig:lhaa-fibres {fig=g12-lhaa-fibres width=1.0}

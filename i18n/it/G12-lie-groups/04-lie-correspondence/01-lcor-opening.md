@@ -1,5 +1,5 @@
 ---
-title: Quali applicazioni provengono dall'algebra?
+title: Quali applicazioni vengono dall'algebra?
 source: content/G12-lie-groups/04-lie-correspondence/01-lcor-opening.md
 source_hash: "8d226468"
 translator: agent
@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Sia $\rho \colon SU(2) \to SO(3)$ il rivestimento del @thm:lgp-su2-so3. Scrivi gli elementi di $SU(2)$ come quaternioni unitari $q$, e $\rho(q)$ è la rotazione $v \mapsto qv\bar q$ dello spazio dei quaternioni immaginari. Il differenziale $d\rho_1 \colon \mathfrak{su}(2) \to \mathfrak{so}(3)$ è un isomorfismo. Quindi l'inversa
 $$ \varphi = (d\rho_1)^{-1} \colon \mathfrak{so}(3) \to \mathfrak{su}(2) $$
-è pure un omomorfismo di algebre di Lie. L'applicazione $d\rho_1$ proviene da un omomorfismo di gruppi. E $\varphi$?
+è pure un omomorfismo di algebre di Lie. L'applicazione $d\rho_1$ viene da un omomorfismo di gruppi. E $\varphi$?
 
 ::: example ex:lcor-no-inverse (Un isomorfismo che nessun omomorfismo induce)
 Supponi che $F \colon SO(3) \to SU(2)$ sia un omomorfismo di gruppi di Lie con $dF_I = \varphi$. Allora $F \circ \rho$ è un omomorfismo da $SU(2)$ in se stesso, e il suo differenziale in $1$ è $\varphi \circ d\rho_1$, l'identità. L'identità di $SU(2)$ ha lo stesso differenziale. Poiché $SU(2)$ è connesso, il @thm:lgp-homomorphism dà $F \circ \rho = \mathrm{id}$. Ma $\rho(-1) = I = \rho(1)$, quindi $F(\rho(-1)) = F(\rho(1))$. Questo significa che $-1 = 1$, il che è falso. Quindi non esiste un $F$ di questo tipo.

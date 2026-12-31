@@ -11,7 +11,7 @@ Restano due domande. Un gruppo compatto connesso è determinato dal suo dato rad
 ## Unicità
 
 ::: theorem thm:ccls-uniqueness (Il dato radicale determina il gruppo) {lean="none: the proof is long and is left to a later pass"}
-Siano $G$ e $G_1$ gruppi di Lie compatti e connessi con tori massimi $T$ e $T_1$, e sia $f \colon X_*(T) \to X_*(T_1)$ un isomorfismo dei loro dati radicali.
+Siano $G$ e $G_1$ gruppi di Lie compatti e connessi con tori massimali $T$ e $T_1$, e sia $f \colon X_*(T) \to X_*(T_1)$ un isomorfismo dei loro dati radicali.
 
 1. Esiste un isomorfismo $\phi \colon G \to G_1$ con $\phi(T) = T_1$ la cui derivata su $i\mathfrak{t}$ è $f$.
 2. Se $\phi'$ è un altro isomorfismo con tale proprietà, esiste un $t \in T$ tale che $\phi'(x) = \phi(txt^{-1})$ per ogni $x \in G$.
@@ -28,7 +28,7 @@ Le applicazioni $g\sigma$ e $\sigma_1g$ sono semilineari, conservano le parentes
 $$ \ker q = \{ \widehat{\exp}(2\pi iH) : H \in X_*(T) \} , $$ {#eq:ccls-kernel}
 e lo stesso vale per $q_1$. Poiché $f$ manda $X_*(T)$ su $X_*(T_1)$, si ha $\Psi(\ker q) = \ker q_1$. Quindi $\Psi$ induce un isomorfismo $\phi \colon G \to G_1$ con derivata $\psi$. Inoltre $\phi(T) = \exp(\psi(\mathfrak{t})) = T_1$.
 
-*Parte 2.* L'automorfismo $\chi = \phi^{-1} \circ \phi'$ di $G$ è l'identità su $T$. Quindi $d\chi$ manda ogni spazio radicale in se stesso, e $d\chi(E_i) = c_iE_i$ con un $c_i \in \mathbb{C}$. Poiché $d\chi$ commute con $\sigma$, si ha $d\chi(F_i) = \bar c_iF_i$. La parentesi $\alpha_i^\vee$ resta fissa, quindi $|c_i| = 1$. Le $\alpha_i$ sono linearmente indipendenti su $i\mathfrak{t}$, quindi esiste un $H \in i\mathfrak{t}$ tale che $e^{i\alpha_i(H)} = c_i$ per ogni $i$. Per $t = \exp(iH)$ le applicazioni $\operatorname{Ad}(t)$ e $d\chi$ coincidono su $\mathfrak{t}$, sugli $E_i$ e sugli $F_i$. Questi generano $\mathfrak{g}_{\mathbb{C}}$, quindi $\chi(x) = txt^{-1}$.
+*Parte 2.* L'automorfismo $\chi = \phi^{-1} \circ \phi'$ di $G$ è l'identità su $T$. Quindi $d\chi$ manda ogni spazio della radice in se stesso, e $d\chi(E_i) = c_iE_i$ con un $c_i \in \mathbb{C}$. Poiché $d\chi$ commuta con $\sigma$, si ha $d\chi(F_i) = \bar c_iF_i$. La parentesi $\alpha_i^\vee$ resta fissa, quindi $|c_i| = 1$. Le $\alpha_i$ sono linearmente indipendenti su $i\mathfrak{t}$, quindi esiste un $H \in i\mathfrak{t}$ tale che $e^{i\alpha_i(H)} = c_i$ per ogni $i$. Per $t = \exp(iH)$ le applicazioni $\operatorname{Ad}(t)$ e $d\chi$ coincidono su $\mathfrak{t}$, sugli $E_i$ e sugli $F_i$. Questi generano $\mathfrak{g}_{\mathbb{C}}$, quindi $\chi(x) = txt^{-1}$.
 :::
 
 ::: corollary cor:ccls-isomorphic (Gruppi isomorfi) {lean="none: the proof needs the uniqueness and existence theorems for root data, which this library has not stated yet"}
@@ -36,7 +36,7 @@ Due gruppi di Lie compatti e connessi sono isomorfi esattamente quando i loro da
 :::
 
 ::: proof
-Se $\phi \colon G \to G_1$ è un isomorfismo, allora $\phi(T)$ è un toro massimo di $G_1$, e si applica la @prop:ccls-datum-of-group. Il viceversa è il @thm:ccls-uniqueness.
+Se $\phi \colon G \to G_1$ è un isomorfismo, allora $\phi(T)$ è un toro massimale di $G_1$, e si applica la @prop:ccls-datum-of-group. Il viceversa è il @thm:ccls-uniqueness.
 :::
 
 Il teorema descrive anche gli automorfismi di $G$. Sia $\operatorname{Inn}(G)$ il gruppo degli automorfismi interni $x \mapsto gxg^{-1}$, e sia $\operatorname{Aut}(R)$ il gruppo degli automorfismi del dato radicale $R$ di $G$. Contiene $W$.
@@ -63,19 +63,19 @@ Per il @thm:lhaa-compact-algebra esiste un gruppo di Lie compatto con algebra di
 :::
 
 ::: theorem thm:ccls-existence (Ogni dato radicale appartiene a un gruppo) {lean="none: the proof is long and is left to a later pass"}
-Per ogni dato radicale $(X, \Phi, X^\vee, \Phi^\vee)$ esiste un gruppo di Lie compatto e connesso il cui dato radicale gli è isomorfo. (Se $\Phi$ ha una parte di tipo $E_6$, $E_7$, $E_8$ o $F_4$, la dimostrazione usa il teorema di Serre che l'A9 enuncia senza dimostrazione.)
+Per ogni dato radicale $(X, \Phi, X^\vee, \Phi^\vee)$ esiste un gruppo di Lie compatto e connesso il cui dato radicale gli è isomorfo. (Se $\Phi$ ha una parte di tipo $E_6$, $E_7$, $E_8$ o $F_4$, la dimostrazione usa il teorema di Serre che A9 enuncia senza dimostrazione.)
 :::
 
 ::: proof
 Se $\Phi = \emptyset$, allora $\Phi^\vee = \emptyset$, e il toro $iV/2\pi iX^\vee$ con $V = X^\vee \otimes \mathbb{R}$ ha questo dato. Sia $\Phi \ne \emptyset$.
 
-*L'algebra di Lie.* Per il @lem:ccls-datum-space $\Phi$ è un sistema di radici nel suo span reale $E$. È unione ortogonale di sistemi di radici irriducibili (@prop:rsys-decomposition), e ognuno di essi ha uno dei tipi del @thm:dynk-root-systems. Per i tipi $A_n$–$D_n$ le algebre di Lie $\mathfrak{sl}(n + 1, \mathbb{C})$, $\mathfrak{so}(2n + 1, \mathbb{C})$, $\mathfrak{sp}(2n, \mathbb{C})$ e $\mathfrak{so}(2n, \mathbb{C})$ hanno questi sistemi di radici. Per i tipi eccezionali si usa il teorema di Serre, che l'A9 enuncia senza dimostrazione (@thm:dynk-serre). Per $G_2$ si può usare l'algebra del @thm:ccls-g2 in alternativa, la cui dimostrazione non richiede questa sezione. La somma diretta di queste algebre è un'algebra di Lie semisemplice con sistema di radici $\Phi$.
+*L'algebra di Lie.* Per il @lem:ccls-datum-space $\Phi$ è un sistema di radici nel suo span reale $E$. È unione ortogonale di sistemi di radici irriducibili (@prop:rsys-decomposition), e ognuno di essi ha uno dei tipi del @thm:dynk-root-systems. Per i tipi $A_n$–$D_n$ le algebre di Lie $\mathfrak{sl}(n + 1, \mathbb{C})$, $\mathfrak{so}(2n + 1, \mathbb{C})$, $\mathfrak{sp}(2n, \mathbb{C})$ e $\mathfrak{so}(2n, \mathbb{C})$ hanno questi sistemi di radici. Per i tipi eccezionali si usa il teorema di Serre, che A9 enuncia senza dimostrazione (@thm:dynk-serre). Per $G_2$ si può usare l'algebra del @thm:ccls-g2 in alternativa, la cui dimostrazione non richiede questa sezione. La somma diretta di queste algebre è un'algebra di Lie semisemplice con sistema di radici $\Phi$.
 
-*Il gruppo rivestente.* Per il @cor:ccls-compact-group esiste un gruppo compatto e semplicemente connesso $\widetilde S$ con questa algebra di Lie complessa. Sia $T_S$ il suo toro massimo con radici $\Phi$. Sia $V = X^\vee \otimes \mathbb{R} = V_0 \oplus V_1$ come nel @lem:ccls-datum-space. Lo spazio $V_1$ è duale di $E$, quindi lo si può identificare con $i\mathfrak{t}_S$ in modo che gli elementi $\alpha^\vee \in \Phi^\vee$ siano le coroots. Allora $\widehat G = iV_0 \times \widetilde S$ è un gruppo di Lie con algebra di Lie $iV_0 \oplus \mathfrak{s}$, e $iV$ è una sottoalgebra abeliana massima di essa. Sia $\Gamma = \{ \widehat{\exp}(2\pi iv) : v \in X^\vee \}$.
+*Il gruppo rivestente.* Per il @cor:ccls-compact-group esiste un gruppo compatto e semplicemente connesso $\widetilde S$ con questa algebra di Lie complessa. Sia $T_S$ il suo toro massimale con radici $\Phi$. Sia $V = X^\vee \otimes \mathbb{R} = V_0 \oplus V_1$ come nel @lem:ccls-datum-space. Lo spazio $V_1$ è duale di $E$, quindi lo si può identificare con $i\mathfrak{t}_S$ in modo che gli elementi $\alpha^\vee \in \Phi^\vee$ siano le coroots. Allora $\widehat G = iV_0 \times \widetilde S$ è un gruppo di Lie con algebra di Lie $iV_0 \oplus \mathfrak{s}$, e $iV$ è una sottoalgebra abeliana massima di essa. Sia $\Gamma = \{ \widehat{\exp}(2\pi iv) : v \in X^\vee \}$.
 
-*$\Gamma$ è centrale e discreto.* Per $v = v_0 + v_1 \in X^\vee$ e $\alpha \in \Phi$ si ha $\alpha(v_1) = \alpha(v) \in \mathbb{Z}$, quindi $\exp(2\pi iv_1) \in Z(\widetilde S)$ per il @thm:ccls-center. Quindi $\Gamma$ è centrale. L'applicazione $v \mapsto \widehat{\exp}(2\pi iv)$ da $V$ al sottogruppo chiuso $iV_0 \times T_S$ è un rivestimento con nucleo $\{0\} \times X_*(T_S)$. Questo è $\mathbb{Z}\Phi^\vee$ per il @lem:ccls-simply-connected-lattice. Il reticolo $X^\vee$ contiene $\mathbb{Z}\Phi^\vee$ ed è discreto in $V$. Quindi la sua immagine $\Gamma$ è discreta.
+*$\Gamma$ è centrale e discreto.* Per $v = v_0 + v_1 \in X^\vee$ e $\alpha \in \Phi$ si ha $\alpha(v_1) = \alpha(v) \in \mathbb{Z}$, quindi $\exp(2\pi iv_1) \in Z(\widetilde S)$ per il @thm:ccls-center. Quindi $\Gamma$ è centrale. L'applicazione $v \mapsto \widehat{\exp}(2\pi iv)$ da $V$ al sottogruppo chiuso $iV_0 \times T_S$ è un rivestimento con nucleo $\{0\} \times X_*(T_S)$. Questo è $\mathbb{Z}\Phi^\vee$ per il @lem:ccls-simply-connected-lattice. Il reticolo $X^\vee$ contiene $\mathbb{Z}\Phi^\vee$ e è discreto in $V$. Quindi la sua immagine $\Gamma$ è discreta.
 
-*Il gruppo.* Sia $G = \widehat G/\Gamma$. È un gruppo di Lie connesso con algebra di Lie $iV_0 \oplus \mathfrak{s}$. L'immagine $T$ di $iV$ è isomorfa a $iV/2\pi iX^\vee$, quindi è un toro. $G$ è il prodotto di $T$ e dell'immagine di $\widetilde S$, tutti e due compatti. Quindi $G$ è compatto, e $T$ è un toro massimo. Per $H \in V$ si ha $\exp(2\pi iH) = e$ in $G$ esattamente quando $\widehat{\exp}(2\pi iH) \in \Gamma$. Questo significa che $H \in X^\vee + \mathbb{Z}\Phi^\vee = X^\vee$. Quindi $X_*(T) = X^\vee$, e $X^*(T) = X$. Le radici di $G$ sono quelle di $\widetilde S$, estese con $0$ su $V_0$. Sono gli elementi di $\Phi$, e le coroots sono quelle di $\Phi^\vee$.
+*Il gruppo.* Sia $G = \widehat G/\Gamma$. È un gruppo di Lie connesso con algebra di Lie $iV_0 \oplus \mathfrak{s}$. L'immagine $T$ di $iV$ è isomorfa a $iV/2\pi iX^\vee$, quindi è un toro. $G$ è il prodotto di $T$ e dell'immagine di $\widetilde S$, tutti e due compatti. Quindi $G$ è compatto, e $T$ è un toro massimale. Per $H \in V$ si ha $\exp(2\pi iH) = e$ in $G$ esattamente quando $\widehat{\exp}(2\pi iH) \in \Gamma$. Questo significa che $H \in X^\vee + \mathbb{Z}\Phi^\vee = X^\vee$. Quindi $X_*(T) = X^\vee$, e $X^*(T) = X$. Le radici di $G$ sono quelle di $\widetilde S$, estese con $0$ su $V_0$. Sono gli elementi di $\Phi$, e le coroots sono quelle di $\Phi^\vee$.
 :::
 
 ::: theorem thm:ccls-classification (Classificazione dei gruppi di Lie compatti e connessi) {lean="none: the proof needs the uniqueness and existence theorems for root data, which this library has not stated yet"}

@@ -12,7 +12,7 @@ reviewed_by: ""
 - $V_m \otimes V_n = V_{m+n} \oplus V_{m+n-2} \oplus \dots \oplus V_{|m-n|}$, con le applicazioni esplicite $T_r$ (@thm:sutw-clebsch-gordan).
 - $\mathcal{P}_l = \mathcal{H}_l \oplus |v|^2\mathcal{H}_{l-2} \oplus \cdots$ e $\mathcal{H}_l \cong V_{2l}$. La loro somma è ortogonale e densa in $L^2(S^2)$ (@thm:sutw-harmonics).
 - L'elemento di Casimir è $-\frac14m(m+2)$ su $V_m$. Sulle funzioni sulla sfera è l'operatore di Laplace-Beltrami, con valore $-l(l+1)$ su $\mathcal{H}_l$ (@prop:sutw-casimir).
-- Le matrici di Wigner hanno una formula esplicita (@thm:sutw-wigner-formula), e le loro voci centrali sono polinomi di Legendre (@prop:sutw-middle).
+- Le matrici di Wigner hanno una formula esplicita (@thm:sutw-wigner-formula), e le loro elementi centrali sono polinomi di Legendre (@prop:sutw-middle).
 - $V_m$ ha tipo reale per $m$ pari e tipo quaternionico per $m$ dispari. L'integrale di $\chi(g^2)$ è $1$, $0$ oppure $-1$ e indica il tipo (@thm:sutw-indicator).
 
 ## Simboli

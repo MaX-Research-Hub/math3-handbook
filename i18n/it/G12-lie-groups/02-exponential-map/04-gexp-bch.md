@@ -11,8 +11,8 @@ Cerchiamo $Z$ tale che $\exp Z = \exp X \exp Y$. Il piano è seguire la curva $\
 ## Una norma adatta alla parentesi
 
 Scegli una norma su $\mathfrak{g}$ e una costante $C > 0$ tale che
-$$ |[X, Y]| \le C \, |X| \, |Y| \qquad \text{for all } X, Y \in \mathfrak{g} . $$ {#eq:gexp-norm}
-Ogni norma ammette una costante di questo tipo, perché il parentesi è bilineare e $\mathfrak{g}$ ha dimensione finita. La norma $C|\cdot|$ ha costante $1$. Per l'@eq:gexp-norm l'operatore $\operatorname{ad} X$ ha norma al più $C|X|$.
+$$ |[X, Y]| \le C \, |X| \, |Y| \qquad \text{per ogni } X, Y \in \mathfrak{g} . $$ {#eq:gexp-norm}
+Ogni norma ammette una costante di questo tipo, perché la parentesi è bilineare e $\mathfrak{g}$ ha dimensione finita. La norma $C|\cdot|$ ha costante $1$. Per l'@eq:gexp-norm l'operatore $\operatorname{ad} X$ ha norma al più $C|X|$.
 
 ::: example ex:gexp-constants (Due costanti)
 1. Su $\mathfrak{so}(3) \cong \mathbb{R}^3$ con la lunghezza dei vettori, $|\mathbf{a} \times \mathbf{b}| \le |\mathbf{a}| \, |\mathbf{b}|$, quindi $C = 1$. Si ha uguaglianza per vettori perpendicolari, quindi nessuna costante minore funziona.
@@ -36,7 +36,7 @@ di $\mathfrak{g}$ soddisfa $\exp(X * Y) = \exp X \exp Y$.
 ::: proof
 Sia $r = C(|X| + |Y|)$ e $R(s) = X + e^{s \operatorname{ad} X} Y$. Se $r = 0$, allora $X = Y = 0$ e tutto è $0$. Quindi supponi $r > 0$.
 
-*Passo 1: serie di potenze.* Se sviluppiamo $W(s) - 1$ in potenze di $s$ e prendiamo le norme termine a termine, la somma è al più $e^{r|s|} - 1$. Questa è minore di $1$ per $|s| < \rho = \frac{\ln 2}{r}$, e $\rho > 1$. Quindi $\ell(W(s))$, $\log W(s)$ e $R(s)$ sono espressi su $(-\rho, \rho)$ mediante serie di potenze convergenti in $s$, e likewise per $Z(s) = \int_0^s \ell(W) R \, d\sigma$. Dobbiamo dimostrare che $\exp Z(1) = \exp X \exp Y$.
+*Passo 1: serie di potenze.* Se sviluppiamo $W(s) - 1$ in potenze di $s$ e prendiamo le norme termine a termine, la somma è al più $e^{r|s|} - 1$. Questa è minore di $1$ per $|s| < \rho = \frac{\ln 2}{r}$, e $\rho > 1$. Quindi $\ell(W(s))$, $\log W(s)$ e $R(s)$ sono espressi su $(-\rho, \rho)$ con serie di potenze convergenti in $s$, e likewise per $Z(s) = \int_0^s \ell(W) R \, d\sigma$. Dobbiamo dimostrare che $\exp Z(1) = \exp X \exp Y$.
 
 *Passo 2: $s$ piccolo.* Sia $g(s) = \exp(sX) \exp(sY)$. Per l'@eq:gexp-ad, $\operatorname{Ad}(g(s)) = W(s)$. La velocità sinistra di $g$ è $e^{-s \operatorname{ad} Y} X + Y$ per il @lem:gexp-left-velocity, e
 $$ W(s) \big( e^{-s \operatorname{ad} Y} X + Y \big) = e^{s \operatorname{ad} X} X + e^{s \operatorname{ad} X} e^{s \operatorname{ad} Y} Y = R(s) , $$ {#eq:gexp-velocity}

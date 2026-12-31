@@ -39,7 +39,7 @@ Siano i commutatori a generare il gruppo di Lie $G$. Dimostra che $G$ è unimodu
 :::
 
 ::: exercise exr:lhaa-unique-product {level=2}
-Sia $\mathfrak{g} \ne 0$ un algebra di Lie compatta i cui unici ideali sono $0$ e $\mathfrak{g}$. Dimostra che il prodotto scalare invariante è unico a meno di un fattore. Trova il fattore tra $-\kappa(X, Y)$ e $-\operatorname{tr}(XY)$ su $\mathfrak{su}(2)$.
+Sia $\mathfrak{g} \ne 0$ un'algebra di Lie compatta i cui unici ideali sono $0$ e $\mathfrak{g}$. Dimostra che il prodotto scalare invariante è unico a meno di un fattore. Trova il fattore tra $-\kappa(X, Y)$ e $-\operatorname{tr}(XY)$ su $\mathfrak{su}(2)$.
 :::
 
 ::: exercise exr:lhaa-su2-mass {level=2}
@@ -57,7 +57,7 @@ Sia un gruppo di Lie compatto $G$ che agisce continuamente su un compatto conves
 ::: exercise exr:lhaa-spheres {level=3}
 Dimostra che $S^n$ ha la struttura di gruppo di Lie solo per $n = 0, 1, 3$. Sia $n \ge 2$.
 
-1. Dimostra che $\mathfrak{g} = [\mathfrak{g}, \mathfrak{g}]$. Suggerimento: una $1$-forma left-invariante che è $0$ su tutti i commutatori è chiusa.
+1. Dimostra che $\mathfrak{g} = [\mathfrak{g}, \mathfrak{g}]$. Suggerimento: una $1$-forma invarianti a sinistra che è $0$ su tutte le parentesi è chiusa.
 2. Dimostra che $\langle [X, Y], Z \rangle$, con un prodotto scalare invariante, dà una $3$-forma $\varphi \ne 0$ invariante da tutti e due i lati.
 3. Dimostra che una forma invariante da tutti e due i lati è chiusa. Suggerimento: usa $g \mapsto g^{-1}$.
 4. Dimostra che $\varphi$ non è esatta, e concludi.

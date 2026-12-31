@@ -16,7 +16,7 @@ $$ (f * \chi_V)(g) = \int_G f(x)\,\chi_V(x^{-1}g) \, dx = \operatorname{tr}\big(
 ::: theorem thm:pewe-plancherel (Serie di Fourier e norma) {lean="none: the proof needs the Peter-Weyl theorem, which this library has not stated yet"}
 Sia $G$ un gruppo compatto.
 
-1. Le funzioni $\sqrt{d_V}\,\langle e_i, ge_j \rangle$, per ogni $V \in \widehat G$ e una base ortonormale $(e_i)$ di ciascun $V$, formano un sistema ortonormale completo di $L^2(G)$. L'insieme $\widehat G$ è finito o numerabile.
+1. Le funzioni $\sqrt{d_V}\,\langle e_i, ge_j \rangle$, per ogni $V \in \widehat G$ e una base ortonormale $(e_i)$ di ogni $V$, formano un sistema ortonormale completo di $L^2(G)$. L'insieme $\widehat G$ è finito o numerabile.
 2. Per ogni $V \in \widehat G$ l'applicazione $f \mapsto d_V \, f * \chi_V$ è la proiezione ortogonale di $L^2(G)$ su $\mathcal{M}(V)$. Per ogni $f \in L^2(G)$
 $$ f = \sum_{V \in \widehat G} d_V \, f * \chi_V , $$ {#eq:pewe-series}
 dove la serie converge in $L^2(G)$, in qualunque ordine.
@@ -58,14 +58,14 @@ Il coefficiente $c_0$ è l'angolo medio, $2{,}2074$ radianti o $126{,}48^\circ$.
 La convergenza in $L^2(G)$ non dice niente sui singoli punti. Per le funzioni lisce su un gruppo di Lie si ottiene di più.
 
 ::: proposition prop:pewe-smooth-series (Convergenza uniforme) {lean="none: the proof needs the Peter-Weyl theorem, which this library has not stated yet"}
-Sia $G$ un gruppo di Lie compatto e $f \in C^\infty(G)$. Allora la serie @eq:pewe-series converge uniformemente a $f$: per ogni $\varepsilon > 0$ esiste un insieme finito $F_0 \subseteq \widehat G$ tale che $\lVert f - S_Ff \rVert_\infty \le \varepsilon$ per $S_Ff = \sum_{V \in F} d_V \, f * \chi_V$ e per ogni $F \supseteq F_0$ finito. Lo stesso vale per tutte le derivate $X_1 \cdots X_mf$ con campi left-invarianti $X_1, \dots, X_m$.
+Sia $G$ un gruppo di Lie compatto e $f \in C^\infty(G)$. Allora la serie @eq:pewe-series converge uniformemente a $f$: per ogni $\varepsilon > 0$ esiste un insieme finito $F_0 \subseteq \widehat G$ tale che $\lVert f - S_Ff \rVert_\infty \le \varepsilon$ per $S_Ff = \sum_{V \in F} d_V \, f * \chi_V$ e per ogni $F \supseteq F_0$ finito. Lo stesso vale per tutte le derivate $X_1 \cdots X_mf$ con campi invarianti a sinistra $X_1, \dots, X_m$.
 :::
 
 ::: proof
-*Passo 1: derivate.* Un campo left-invariante agisce come $(Xf)(g) = \frac{d}{dt}f(g\exp tX)\big|_{t=0}$. Le funzioni in $\mathcal{M}(V)$ sono lisce, per il @thm:gexp-continuous-smooth. Poiché $\chi_V$ è una funzione di classe, $(f * \chi_V)(g) = (\chi_V * f)(g) = \int \chi_V(x)\,f(x^{-1}g) \, dx$. Sotto l'integrale $X$ agisce su $f$, quindi $X(f * \chi_V) = (Xf) * \chi_V$. Quindi $XS_Ff = S_FXf$, e lo stesso vale per un prodotto di più campi.
+*Passo 1: derivate.* Un campo invarianti a sinistra agisce come $(Xf)(g) = \frac{d}{dt}f(g\exp tX)\big|_{t=0}$. Le funzioni in $\mathcal{M}(V)$ sono lisce, per il @thm:gexp-continuous-smooth. Poiché $\chi_V$ è una funzione di classe, $(f * \chi_V)(g) = (\chi_V * f)(g) = \int \chi_V(x)\,f(x^{-1}g) \, dx$. Sotto l'integrale $X$ agisce su $f$, quindi $X(f * \chi_V) = (Xf) * \chi_V$. Quindi $XS_Ff = S_FXf$, e lo stesso vale per un prodotto di più campi.
 
 *Passo 2: una limitazione per il massimo.* Siano $Y_1, \dots, Y_d$ una base dei campi invarianti a sinistra, $d = \dim G$. Affermazione: esiste una costante $C$ tale che
-$$ \lVert u \rVert_\infty \le C\sum_{m=0}^d \sum_{i_1, \dots, i_m} \lVert Y_{i_1} \cdots Y_{i_m}u \rVert \qquad \text{for all } u \in C^\infty(G) . $$ {#eq:pewe-sobolev}
+$$ \lVert u \rVert_\infty \le C\sum_{m=0}^d \sum_{i_1, \dots, i_m} \lVert Y_{i_1} \cdots Y_{i_m}u \rVert \qquad \text{per ogni } u \in C^\infty(G) . $$ {#eq:pewe-sobolev}
 Copri $G$ con un numero finito di carte e prendi una [[smooth-partition-of-unity|partizione liscia dell'unità]] $\psi_1, \dots, \psi_r$ le cui funzioni hanno supporti compatti nelle carte (per il @thm:pou-partition-exists). In coordinate $w = \psi_au$ è una funzione liscia a supporto compatto su $\mathbb{R}^d$. Quindi $w(x)$ è l'integrale di $\partial_1 \cdots \partial_dw$ su tutti i $y$ con $y_i \le x_i$ per ogni $i$, e $|w(x)| \le \int_{\mathbb{R}^d} |\partial_1 \cdots \partial_dw| \, dy$.
 
 Nella carta ogni $\partial_i$ è una combinazione di $Y_1, \dots, Y_d$ con coefficienti lisci. Quindi $\partial_1 \cdots \partial_d(\psi_au)$ è una somma di termini $c\,Y_{i_1} \cdots Y_{i_m}u$ con $m \le d$ e funzioni lisce $c$ a supporto compatto nella carta. Lì $dy$ è una funzione liscia per $dg$. Quindi l'integrale è al più una costante per la somma degli integrali $\int |Y_{i_1} \cdots Y_{i_m}u| \, dg \le \lVert Y_{i_1} \cdots Y_{i_m}u \rVert$. Somma le stime per $\psi_1u, \dots, \psi_ru$.

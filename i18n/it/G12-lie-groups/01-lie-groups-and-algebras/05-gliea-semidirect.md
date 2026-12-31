@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-L'A3 ha costruito il [[semidirect-product|prodotto semidiretto]] di due gruppi astratti. Qui sono nuovi la versione liscia, la sua algebra di Lie e quattro gruppi che ricompaiono in tutto il libro.
+A3 ha costruito il [[semidirect-product|prodotto semidiretto]] di due gruppi astratti. Qui sono nuovi la versione liscia, la sua algebra di Lie e quattro gruppi che ricompaiono in tutto il libro.
 
 Un moto del piano è $x \mapsto Rx + b$ con $R \in O(2)$ e $b \in \mathbb{R}^2$. Prima $x \mapsto R'x + b'$ e poi $x \mapsto Rx + b$ dà $x \mapsto RR'x + (b + Rb')$. Le rotazioni agiscono sulle traslazioni (@fig:gliea-semidirect).
 
@@ -15,14 +15,14 @@ Siano $N$ e $H$ gruppi di Lie. Per ogni $h \in H$ sia $\alpha_h$ un automorfismo
 $$ (n, h)(n', h') = \big( n \, \alpha_h(n'), \, hh' \big) . $$ {#eq:gliea-semidirect}
 :::
 
-L'A3 ha verificato le leggi di gruppo (@thm:sdp-semidirect-group). Il prodotto è liscio, così come $(n, h)^{-1} = (\alpha_{h^{-1}}(n^{-1}), h^{-1})$. Gli elementi $(n, e)$ formano un sottogruppo normale chiuso, gli elementi $(e, h)$ un sottogruppo chiuso, e
+A3 ha verificato le leggi di gruppo (@thm:sdp-semidirect-group). Il prodotto è liscio, così come $(n, h)^{-1} = (\alpha_{h^{-1}}(n^{-1}), h^{-1})$. Gli elementi $(n, e)$ formano un sottogruppo normale chiuso, gli elementi $(e, h)$ formano un sottogruppo chiuso, e
 $$ (e, h)(n, e)(e, h)^{-1} = (\alpha_h(n), e) . $$ {#eq:gliea-conjugation}
 
 ::: figure fig:gliea-semidirect {fig=g12-gliea-semidirect width=0.95}
 Due moti del piano come coppie $(b, R)$ e il loro prodotto. Una bandiera nell'origine contrassegna l'identità. Il moto $(b, R)$ ruota la bandiera di $R$ e poi sposta il suo piede in $b$. Il prodotto $(b, R)(b', R')$ sposta il piede in $b + Rb'$: la seconda traslazione è ruotata di $R$.
 :::
 
-Le differenziali $a_h = d(\alpha_h)_e$ sono automorfismi dell'algebra di Lie $\mathfrak{n}$ di $N$, e $a_{hh'} = a_h a_{h'}$. L'applicazione $h \mapsto a_hY$ è liscia: $a_hY$ è il valore della differenziale di $(h, n) \mapsto \alpha_h(n)$ nel vettore $(0, Y)$ in $(h, e)$ (@prop:tgt-global-differential). Quindi $a \colon H \to GL(\mathfrak{n})$ è un omomorfismo di gruppi di Lie. Sia $\delta = da_e \colon \mathfrak{h} \to \mathfrak{gl}(\mathfrak{n})$.
+I differenziali $a_h = d(\alpha_h)_e$ sono automorfismi dell'algebra di Lie $\mathfrak{n}$ di $N$, e $a_{hh'} = a_h a_{h'}$. L'applicazione $h \mapsto a_hY$ è liscia: $a_hY$ è il valore del differenziale di $(h, n) \mapsto \alpha_h(n)$ nel vettore $(0, Y)$ in $(h, e)$ (@prop:tgt-global-differential). Quindi $a \colon H \to GL(\mathfrak{n})$ è un omomorfismo di gruppi di Lie. Sia $\delta = da_e \colon \mathfrak{h} \to \mathfrak{gl}(\mathfrak{n})$.
 
 ::: proposition prop:gliea-semidirect-algebra (L'algebra di Lie di un prodotto semidiretto) {lean="none: Mathlib has no semidirect product of Lie algebras"}
 Ogni $\delta(A)$ è una [[lie-derivation|derivazione]] di $\mathfrak{n}$. L'algebra di Lie di $N \rtimes H$ è $\mathfrak{n} \oplus \mathfrak{h}$ con la parentesi
@@ -42,15 +42,15 @@ Se $N$ è uno spazio vettoriale $V$ e $H$ agisce con un omomorfismo $H \to GL(V)
 
 ## Quattro gruppi
 
-**Moti di $\mathbb{R}^n$.** $E(n) = \mathbb{R}^n \rtimes O(n)$ ha dimensione $n + n(n-1)/2$. È il gruppo di tutte le applicazioni di $\mathbb{R}^n$ che conservano le distanze: una tale applicazione con $f(0) = 0$ conserva i prodotti scalari, quindi manda $\sum x_ie_i$ in $\sum x_if(e_i)$ ed è ortogonale. Per $n = 2$ siano $P_1, P_2$ le traslazioni e $\Theta$ il generatore delle rotazioni. Allora $[\Theta, P_1] = P_2$, $[\Theta, P_2] = -P_1$ e $[P_1, P_2] = 0$.
+**Moti di $\mathbb{R}^n$.** $E(n) = \mathbb{R}^n \rtimes O(n)$ ha dimensione $n + n(n-1)/2$. È il gruppo di tutte le applicazioni di $\mathbb{R}^n$ che conservano le distanze: un'applicazione di questo tipo con $f(0) = 0$ conserva i prodotti scalari, quindi manda $\sum x_ie_i$ in $\sum x_if(e_i)$ e è ortogonale. Per $n = 2$ siano $P_1, P_2$ le traslazioni e $\Theta$ il generatore delle rotazioni. Allora $[\Theta, P_1] = P_2$, $[\Theta, P_2] = -P_1$ e $[P_1, P_2] = 0$.
 
-**Le applicazioni $x \mapsto ax + b$ con $a > 0$.** Questo è $\mathbb{R} \rtimes \mathbb{R}_{>0}$, dove $a$ agisce su $\mathbb{R}$ come moltiplicazione per $a$. Scrivi $(a, b)$ con la scala prima, come in G4, dove $(a, b)$ è la matrice $\begin{pmatrix} a & b \\ 0 & 1 \end{pmatrix}$. L'algebra di Lie ha base $v_1$ (scala) e $v_2$ (shift) con $[v_1, v_2] = v_2$. La @fig:gliea-axb mostra i suoi campi.
+**Le applicazioni $x \mapsto ax + b$ con $a > 0$.** Questo è $\mathbb{R} \rtimes \mathbb{R}_{>0}$, dove $a$ agisce su $\mathbb{R}$ come moltiplicazione per $a$. Scrivi $(a, b)$ con la scala prima, come in G4, dove $(a, b)$ è la matrice $\begin{pmatrix} a & b \\ 0 & 1 \end{pmatrix}$. L'algebra di Lie ha base $v_1$ (scala) e $v_2$ (traslazione) con $[v_1, v_2] = v_2$. La @fig:gliea-axb mostra i suoi campi.
 
 ::: figure fig:gliea-axb {fig=g12-gliea-axb width=1.0}
 Il gruppo delle applicazioni $ax + b$ come semipiano $a > 0$, con $b$ a destra e $a$ verso l'alto. (a) I campi invarianti a sinistra $v_1^L = a \, \partial_a$ e $v_2^L = a \, \partial_b$ hanno lunghezze che crescono con $a$. (b) I campi invarianti a destra sono $v_1^R = a \, \partial_a + b \, \partial_b$ e $v_2^R = \partial_b$. In $e = (1, 0)$, il punto contrassegnato, le due coppie coincidono.
 :::
 
-**Il gruppo di Poincaré.** Sia $\mathbb{R}^{1,3}$ lo $\mathbb{R}^4$ con la forma $I_{1,3}$ e le coordinate $x_0$ (tempo), $x_1, x_2, x_3$. Il **gruppo di Poincaré** è $\mathbb{R}^{1,3} \rtimes O(1, 3)$, di dimensione $4 + 6 = 10$. Alcuni libri usano questo nome per la sua componente dell'identità.
+**Il gruppo di Poincaré.** Sia $\mathbb{R}^{1,3}$ $\mathbb{R}^4$ con la forma $I_{1,3}$ e le coordinate $x_0$ (tempo), $x_1, x_2, x_3$. Il **gruppo di Poincaré** è $\mathbb{R}^{1,3} \rtimes O(1, 3)$, di dimensione $4 + 6 = 10$. Alcuni libri usano questo nome per la sua componente dell'identità.
 
 **Il gruppo di Heisenberg.** Il **gruppo di Heisenberg** $\mathrm{Heis}$ è $\mathbb{R}^3$ con
 $$ (x, y, z)(x', y', z') = (x + x', \, y + y', \, z + z' + xy') , $$ {#eq:gliea-heisenberg}
@@ -59,7 +59,7 @@ che è il prodotto delle matrici $\begin{pmatrix} 1 & x & z \\ 0 & 1 & y \\ 0 & 
 ::: example ex:gliea-poincare (Un boost e una traslazione)
 Siano $P_0, \dots, P_3$ le traslazioni lungo gli assi di $\mathbb{R}^{1,3}$. Il boost $B_s$ ha $\cosh s$ sulla diagonale e $\sinh s$ fuori dalla diagonale nelle coordinate $x_0, x_1$. Il suo generatore $K_1$ manda $e_0$ in $e_1$ e $e_1$ in $e_0$. Quindi l'@eq:gliea-semidirect-bracket dà
 $$ [K_1, P_1] = P_0 , \qquad [K_1, P_0] = P_1 . $$
-Sia $T_c$ la traslazione di $c$. Nel gruppo, l'@eq:gliea-conjugation dà $B_sT_{e_1}B_s^{-1} = T_c$ con $c = (\sinh s, \cosh s, 0, 0)$. Il boost trasforma uno shift nello spazio in uno con una componente temporale. In fisica $P_1$ rappresenta la quantità di moto lungo $x_1$ e $P_0$ l'energia. Quindi la parentesi di un boost con la quantità di moto dà l'energia.
+Sia $T_c$ la traslazione di $c$. Nel gruppo, l'@eq:gliea-conjugation dà $B_sT_{e_1}B_s^{-1} = T_c$ con $c = (\sinh s, \cosh s, 0, 0)$. Il boost trasforma una traslazione nello spazio in una con una componente temporale. In fisica $P_1$ rappresenta la quantità di moto lungo $x_1$ e $P_0$ l'energia. Quindi la parentesi di un boost con la quantità di moto dà l'energia.
 :::
 
 ::: check chk:gliea-semidirect

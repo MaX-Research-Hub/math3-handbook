@@ -30,7 +30,7 @@ dove $K$ ha massa $1$. La base è $v_1 = y^{-1/2}k_1$, $v_2 = y^{-1/2}(xk_1 + yk
 
 Sia $\gamma = \begin{pmatrix} p & q \\ r & s \end{pmatrix} \in \Gamma$. Le colonne di $g\gamma$ sono $pv_1 + rv_2$ e $qv_1 + sv_2$, quindi
 $$ \tau(g\gamma) = \frac{s\,\tau(g) + q}{r\,\tau(g) + p} . $$ {#eq:mahl-moebius}
-Le orbite delle applicazioni $\tau \mapsto (s\tau + q)/(r\tau + p)$ sul semipiano sono quindi le forme dei reticoli $g\mathbb{Z}^2$. Ciascun $\Lambda$ di questo tipo ha un'orbita, e il problema è scegliere un punto in ogni orbita. La @fig:mahl-modular mostra la scelta.
+Le orbite delle applicazioni $\tau \mapsto (s\tau + q)/(r\tau + p)$ sul semipiano sono quindi le forme dei reticoli $g\mathbb{Z}^2$. Ogni $\Lambda$ di questo tipo ha un'orbita, e il problema è scegliere un punto in ogni orbita. La @fig:mahl-modular mostra la scelta.
 
 ::: theorem thm:mahl-modular (Il gruppo modulare è un reticolo) {lean="none: Mathlib has the fundamental domain, but not its finite measure"}
 Sia $\mathcal{F} = \{ \tau : \operatorname{Im}\tau > 0, \; |\tau| \ge 1, \; |\operatorname{Re}\tau| \le \frac12 \}$.

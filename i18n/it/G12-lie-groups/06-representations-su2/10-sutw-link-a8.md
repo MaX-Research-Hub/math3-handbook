@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Un gruppo finito $G$ di rotazioni agisce su ogni $V_{2l}$, e rispetto a $G$ questo spazio può decomporre. L'A8 ha il metodo: caratteri dei gruppi finiti. Le Sezioni da 6.1 a 6.9 non usano questa sezione.
+Un gruppo finito $G$ di rotazioni agisce su ogni $V_{2l}$, e rispetto a $G$ questo spazio può decomporre. A8 ha il metodo: caratteri dei gruppi finiti. Le Sezioni da 6.1 a 6.9 non usano questa sezione.
 
 ## Le rotazioni di un cubo {#sec:sutw-link-a8-cube link=A8}
 

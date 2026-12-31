@@ -9,7 +9,7 @@ reviewed_by: ""
 Un sottogruppo di $GL(n, \mathbb{R})$ che è un insieme chiuso è un gruppo di Lie. G4 dimostra questo [[closed-subgroup-theorem|teorema del sottogruppo chiuso]] (@thm:lgp-closed-subgroup) con prodotti di matrici $e^Xe^Y$. In un gruppo di Lie generale non ci sono matrici. L'applicazione esponenziale ne prende il posto, e un lemma sulle successioni fa il lavoro.
 
 Sia $G$ un gruppo di Lie con algebra di Lie $\mathfrak{g}$, e sia $H$ un sottogruppo chiuso. Fissa una norma su $\mathfrak{g}$. Se $H$ deve essere un gruppo di Lie, la sua algebra di Lie deve essere
-$$ \mathfrak{h} = \{ X \in \mathfrak{g} : \exp(tX) \in H \text{ for all } t \in \mathbb{R} \} . $$ {#eq:gsub-algebra}
+$$ \mathfrak{h} = \{ X \in \mathfrak{g} : \exp(tX) \in H \text{ per ogni } t \in \mathbb{R} \} . $$ {#eq:gsub-algebra}
 
 ## Limiti di direzioni
 
@@ -32,7 +32,7 @@ Il lemma sul limite. (a) Logaritmi $X_k$ di elementi di $H$, con i loro multipli
 ## Il teorema
 
 ::: theorem thm:gsub-closed-subgroup (I sottogruppi chiusi sono gruppi di Lie) {lean="none: the proof needs the exponential map of a Lie group, which Mathlib does not have"}
-Sia $H$ un sottogruppo chiuso di un gruppo di Lie $G$. Allora $H$ è una [[embedded-submanifold|sottovarietà immersa]] di $G$ e un gruppo di Lie con questa struttura liscia. La sua algebra di Lie è la subalgebra $\mathfrak{h}$ dell'@eq:gsub-algebra.
+Sia $H$ un sottogruppo chiuso di un gruppo di Lie $G$. Allora $H$ è una [[embedded-submanifold|sottovarietà regolare]] di $G$ e un gruppo di Lie con questa struttura liscia. La sua algebra di Lie è la subalgebra $\mathfrak{h}$ dell'@eq:gsub-algebra.
 :::
 
 ::: proof
@@ -47,7 +47,7 @@ $$ \Phi \colon \mathfrak{m} \times \mathfrak{h} \to G , \qquad \Phi(Y, X) = \exp
 Il suo differenziale in $(0, 0)$ è $(Y, X) \mapsto Y + X$, che è invertibile. Per il teorema della funzione inversa esistono palle $U_{\mathfrak{m}}$ e $U_{\mathfrak{h}}$ attorno a $0$ tali che $\Phi$ è un diffeomorfismo di $U_{\mathfrak{m}} \times U_{\mathfrak{h}}$ su un insieme aperto $W$. Scegli il raggio di $U_{\mathfrak{m}}$ minore di $\varepsilon$. Sia $\exp Y \exp X \in W \cap H$. Allora $\exp Y \in H$, e $Y = 0$ per il Passo 2. Quindi
 $$ H \cap W = \Phi(\{0\} \times U_{\mathfrak{h}}) = \exp U_{\mathfrak{h}} . $$ {#eq:gsub-slice}
 
-*Passo 4: tutto $H$.* Per l'@eq:gsub-slice, $\Phi^{-1}$ è una carta a fette per $H$ in $e$. Per $h \in H$ l'applicazione $L_h$ è un diffeomorfismo di $G$ con $L_h(H) = H$, quindi trasporta la carta a fette in una carta a fette in $h$. Per il @thm:sie-slice-chart, $H$ è una sottovarietà immersa con $T_eH = \mathfrak{h}$. Il prodotto $H \times H \to G$ e l'inverso $H \to G$ sono lisci a valori in $H$. Quindi sono lisci come applicazioni in $H$, per il @thm:sie-immersed-smooth, e $H$ è un gruppo di Lie. L'inclusione $H \to G$ è un omomorfismo di gruppi di Lie. Quindi per il @thm:lgp-homomorphism la parentesi di Lie e l'applicazione esponenziale di $\mathfrak{h}$ sono quelle di $\mathfrak{g}$.
+*Passo 4: tutto $H$.* Per l'@eq:gsub-slice, $\Phi^{-1}$ è una carta a fette per $H$ in $e$. Per $h \in H$ l'applicazione $L_h$ è un diffeomorfismo di $G$ con $L_h(H) = H$, quindi trasporta la carta a fette in una carta a fette in $h$. Per il @thm:sie-slice-chart, $H$ è una sottovarietà regolare con $T_eH = \mathfrak{h}$. Il prodotto $H \times H \to G$ e l'inverso $H \to G$ sono lisci a valori in $H$. Quindi sono lisci come applicazioni in $H$, per il @thm:sie-immersed-smooth, e $H$ è un gruppo di Lie. L'inclusione $H \to G$ è un omomorfismo di gruppi di Lie. Quindi per il @thm:lgp-homomorphism la parentesi di Lie e l'applicazione esponenziale di $\mathfrak{h}$ sono quelle di $\mathfrak{g}$.
 :::
 
 I casi $\mathfrak{h} = 0$ e $\mathfrak{h} = \mathfrak{g}$ sono ammessi. Nel primo, $H \cap W = \{e\}$ e $H$ è discreto. Nel secondo, $H$ è aperto. La @fig:gsub-chart mostra l'insieme $W$, tagliato in pezzi delle classi laterali $gH$ dalla coordinata $Y$.
@@ -63,7 +63,7 @@ Un sottogruppo definito da equazioni tra funzioni continue è chiuso. Quindi è 
 ::: corollary cor:gsub-centralizer (Centralizzatori, normalizzatori e stabilizzatori) {lean="none: the proof needs the closed subgroup theorem, which this library has not stated yet"}
 Sia $G$ un gruppo di Lie.
 
-1. Per un sottoinsieme $S$ di $G$ il [[centralizer|centralizzatore]] $Z_G(S) = \{ g : gs = sg \text{ for all } s \in S \}$ è un sottogruppo chiuso. La sua algebra di Lie è $\{ X : \operatorname{Ad}(s)X = X \text{ for all } s \in S \}$.
+1. Per un sottoinsieme $S$ di $G$ il [[centralizer|centralizzatore]] $Z_G(S) = \{ g : gs = sg \text{ per ogni } s \in S \}$ è un sottogruppo chiuso. La sua algebra di Lie è $\{ X : \operatorname{Ad}(s)X = X \text{ per ogni } s \in S \}$.
 2. Per un sottogruppo chiuso $H$ il [[normalizer|normalizzatore]] $N_G(H) = \{ g : gHg^{-1} = H \}$ è un sottogruppo chiuso. Se $H$ è connesso, la sua algebra di Lie è $\{ X : [X, \mathfrak{h}] \subseteq \mathfrak{h} \}$.
 3. Sia $G$ un gruppo di Lie che agisce in modo liscio su una varietà $M$, e sia $x \in M$. Lo [[stabilizer|stabilizzatore]] $G_x$ è un sottogruppo chiuso. La sua algebra di Lie è $\{ X : V_X(x) = 0 \}$, dove $V_X$ è il campo vettoriale dell'@eq:lgp-generator.
 :::

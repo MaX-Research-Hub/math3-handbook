@@ -43,7 +43,7 @@ Sia $G$ un gruppo di Lie con algebra di Lie $\mathfrak{g}$, sia $\mathfrak{h} \s
 
 1. $H$ ha una topologia e una struttura liscia per cui è un sottogruppo di Lie connesso di $G$ con algebra di Lie $\mathfrak{h}$.
 2. Ogni sottogruppo di Lie connesso di $G$ con algebra di Lie $\mathfrak{h}$ è $H$, con la stessa topologia e struttura liscia.
-3. $\mathfrak{h} = \{ X \in \mathfrak{g} : \exp tX \in H \text{ for all } t \in \mathbb{R} \}$.
+3. $\mathfrak{h} = \{ X \in \mathfrak{g} : \exp tX \in H \text{ per ogni } t \in \mathbb{R} \}$.
 
 Quindi $\mathfrak{h} \mapsto H$ è una biiezione dalle sottovettre di $\mathfrak{g}$ ai sottogruppi di Lie connessi di $G$.
 :::

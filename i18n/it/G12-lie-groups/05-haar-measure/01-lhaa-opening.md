@@ -11,7 +11,7 @@ Ogni rotazione di $\mathbb{R}^3$ è un giro $R(\mathbf{n}, \theta)$ attorno a un
 **Un primo tentativo.** Scegli $\mathbf{n}$ uniformemente sulla sfera $S^2$ e $\theta$ uniformemente su $[0, \pi]$. Un angolo al più di $10^\circ$ ha allora probabilità $1/18 \approx 0.0556$. Ora sia $h$ il giro di $90^\circ$ attorno all'asse verticale e considera i prodotti $hg$. Il prodotto $hg$ ha un angolo al più di $10^\circ$ esattamente quando $g$ è $h^{-1}$ volte un giro di angolo al più $10^\circ$. Allora $g$ ha un angolo compreso tra $80^\circ$ e $100^\circ$ e un asse in una piccola parte della sfera. La probabilità è soltanto di circa $0.00028$. Quindi la scelta non è equa.
 
 **Una scelta equa.** Passiamo ai quaternioni unitari. Per il @thm:lgp-su2-so3 esiste un omomorfismo $\rho$ da $S^3$ su $SO(3)$, e
-$$ \rho(q) = R(\mathbf{n}, \theta) \qquad \text{for } q = \cos\tfrac{\theta}{2} + \sin\tfrac{\theta}{2} \, \mathbf{n} . $$ {#eq:lhaa-quaternion}
+$$ \rho(q) = R(\mathbf{n}, \theta) \qquad \text{per } q = \cos\tfrac{\theta}{2} + \sin\tfrac{\theta}{2} \, \mathbf{n} . $$ {#eq:lhaa-quaternion}
 Scegli $q$ in modo uniforme su $S^3$, cioè secondo la misura superficiale $\sigma$ della sfera divisa per la sua massa totale $2\pi^2$. Per un quaternione unitario $p$ l'applicazione $q \mapsto pq$ è lineare su $\mathbb{R}^4$ e conserva la lunghezza. Quindi conserva $\sigma$ (per il @thm:cvar-polar). Quindi $pq$ ha la stessa legge di $q$, e $\rho(p)\rho(q)$ ha la stessa legge di $\rho(q)$. Ogni $h \in SO(3)$ è un opportuno $\rho(p)$, quindi questa scelta è equa.
 
 ::: example ex:lhaa-angle (L'angolo di una rotazione casuale)

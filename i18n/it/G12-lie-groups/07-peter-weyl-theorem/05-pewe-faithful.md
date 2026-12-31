@@ -32,7 +32,7 @@ Sia $H_1 \supseteq H_2 \supseteq H_3 \supseteq \cdots$ una catena di sottogruppi
 :::
 
 ::: proof
-Ogni $H_j$ è un gruppo di Lie compatto (@thm:gsub-closed-subgroup). Ha una dimensione e un numero finito di componenti. Le dimensioni non aumentano, quindi sono costanti per $j \ge j_0$. Allora gli algebi di Lie di questi $H_j$ sono uguali per l'@eq:gsub-algebra. Lo sono anche le componenti di $e$, che sono generate dalle esponenziali (@lem:lgp-generated). Sia $H^\circ$ questa componente comune. Per $j \ge j_0$ le componenti di $H_j$ sono le classes laterali di $H^\circ$ in $H_j$, e il loro numero non aumenta. Quando è costante, i gruppi sono uguali.
+Ogni $H_j$ è un gruppo di Lie compatto (@thm:gsub-closed-subgroup). Ha una dimensione e un numero finito di componenti. Le dimensioni non aumentano, quindi sono costanti per $j \ge j_0$. Allora gli algebi di Lie di questi $H_j$ sono uguali per l'@eq:gsub-algebra. Lo sono anche le componenti di $e$, che sono generate dalle esponenziali (@lem:lgp-generated). Sia $H^\circ$ questa componente comune. Per $j \ge j_0$ le componenti di $H_j$ sono le classi laterali di $H^\circ$ in $H_j$, e il loro numero non aumenta. Quando è costante, i gruppi sono uguali.
 :::
 
 ::: corollary cor:pewe-faithful (I gruppi di Lie compatti sono gruppi di matrici) {lean="none: the proof needs the Peter-Weyl theorem, which this library has not stated yet"}
@@ -40,7 +40,7 @@ Ogni gruppo di Lie compatto $G$ ammette una rappresentazione fedele. Quindi $G$ 
 :::
 
 ::: proof
-Sia $H_1 = G$, e si cominci dalla rappresentazione banale $V_0 = \mathbb{C}$. Se $H_j \ne \{e\}$, scegli $g \ne e$ in $H_j$ e una rappresentazione $V_j$ su cui $g$ non agisce come identità. Sia $H_{j+1}$ il nucleo di $V_j$ ristretta a $H_j$. Questo è un sottogruppo chiuso, ed è più piccolo di $H_j$. Per il @lem:pewe-chain il processo si arresta, e può arrestarsi solo in un qualche $H_{r+1} = \{e\}$. Allora $V = V_0 \oplus \dots \oplus V_r$ è fedele.
+Sia $H_1 = G$, e si cominci dalla rappresentazione banale $V_0 = \mathbb{C}$. Se $H_j \ne \{e\}$, scegli $g \ne e$ in $H_j$ e una rappresentazione $V_j$ su cui $g$ non agisce come identità. Sia $H_{j+1}$ il nucleo di $V_j$ ristretta a $H_j$. Questo è un sottogruppo chiuso, e è più piccolo di $H_j$. Per il @lem:pewe-chain il processo si arresta, e può arrestarsi solo in un qualche $H_{r+1} = \{e\}$. Allora $V = V_0 \oplus \dots \oplus V_r$ è fedele.
 
 Una base ortonormale di $V$ rispetto a un prodotto scalare invariante dà un omomorfismo continuo iniettivo $\rho \colon G \to U(n)$. La sua immagine è compatta, quindi è un sottogruppo chiuso e un gruppo di Lie. L'applicazione $\rho \colon G \to \rho(G)$ è una biiezione continua da uno spazio compatto a uno spazio metrico, quindi la sua inversa è continua. Tutti e due gli omomorfismi sono lisci per il @thm:gexp-continuous-smooth.
 :::

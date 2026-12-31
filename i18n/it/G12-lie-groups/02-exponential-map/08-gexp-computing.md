@@ -1,5 +1,5 @@
 ---
-title: Calcolo con i parentesi
+title: Calcolo con le parentesi
 source: content/G12-lie-groups/02-exponential-map/08-gexp-computing.md
 source_hash: "709700fc"
 translator: agent
@@ -23,12 +23,12 @@ che è l'@eq:gexp-ode. Poni $Z = \sum s^n Z_n$. Allora $T_{j, n}$ è il coeffici
 :::
 
 ::: algorithm alg:gexp-bch (Le parti di $X * Y$ per grado)
-Input: il parentesi di $\mathfrak{g}$, gli elementi $X$ e $Y$, un grado $N$.
+In ingresso: la parentesi di $\mathfrak{g}$, gli elementi $X$ e $Y$, un grado $N$.
 
 1. Calcola $b_0, b_2, \dots$ dividendo la serie di $\cosh \frac{z}{2}$ per quella di $\frac{2}{z} \sinh \frac{z}{2}$.
 2. Per $n = 1, \dots, N - 1$ calcola $T_{j, n}$ per $1 \le j \le n$, e poi $Z_{n + 1}$ con @eq:gexp-recursion.
 
-Output: $Z_1, \dots, Z_N$, dopo circa $N^3/6$ parentesi. Per $C(|X| + |Y|) < \ln 2$ l'errore della somma è al più il limite @eq:gexp-remainder.
+In uscita: $Z_1, \dots, Z_N$, dopo circa $N^3/6$ parentesi. Per $C(|X| + |Y|) < \ln 2$ l'errore della somma è al più il limite @eq:gexp-remainder.
 :::
 
 ```go file=examples/G12/bch/bch.go region=parts
@@ -57,16 +57,16 @@ func Parts(br Bracket, x, y Vec, n int) []Vec {
 }
 ```
 
-Il parentesi è un argomento, quindi lo stesso codice funziona sia per il prodotto vettoriale sia per matrici. I test confrontano $Z_2$, $Z_3$ e $Z_4$ con l'@eq:gexp-low per $200$ coppie di matrici casuali. Per due rotazioni di $90^\circ$ gli errori dopo i gradi $3$, $6$ e $12$ sono $0.0599$, $0.0040$ e $0.000020$, benché la somma degli angoli sia ben superiore a $\ln 2$.
+La parentesi è un argomento, quindi lo stesso codice funziona sia per il prodotto vettoriale sia per matrici. I test confrontano $Z_2$, $Z_3$ e $Z_4$ con l'@eq:gexp-low per $200$ coppie di matrici casuali. Per due rotazioni di $90^\circ$ gli errori dopo i gradi $3$, $6$ e $12$ sono $0.0599$, $0.0040$ e $0.000020$, benché la somma degli angoli sia ben superiore a $\ln 2$.
 
 ::: algorithm alg:gexp-dexp (La derivata di exp e la sua inversa)
-Input: la matrice $A$ di $\operatorname{ad} X$ in una base, e un vettore $v$.
+In ingresso: la matrice $A$ di $\operatorname{ad} X$ in una base, e un vettore $v$.
 
 1. Scegli il più piccolo $m \ge 0$ per cui $A/2^m$ ha norma riga al più $\frac{1}{2}$. Somma la serie di $\beta$ e di $e^{-z}$ in $A/2^m$ fino al grado $18$.
 2. Raddoppia $m$ volte: $\beta(2B) = \frac{1}{2}(I + e^{-B}) \beta(B)$ e $e^{-2B} = (e^{-B})^2$.
 3. Risolvi $\beta(A) x = v$ per eliminazione. Se un pivot è $0$ entro l'arrotondamento, segnala che $\exp$ non è un diffeomorfismo locale in $X$.
 
-Output: $\beta(A)$, e la velocità $x = X'$ per cui $\exp X(t)$ ha velocità a sinistra $v$.
+In uscita: $\beta(A)$, e la velocità $x = X'$ per cui $\exp X(t)$ ha velocità a sinistra $v$.
 :::
 
 La formula per $\beta(2B)$ è l'identità $1 - e^{-2z} = (1 + e^{-z})(1 - e^{-z})$. Su $100$ matrici casuali il risultato coincide con un rapporto incrementale di $e^{X(t)}$ a $10^{-8}$.

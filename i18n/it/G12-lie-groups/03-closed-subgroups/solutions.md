@@ -65,7 +65,7 @@ reviewed_by: ""
 ## Esercizi
 
 ::: solution exr:gsub-slopes
-Il punto $(t, t/2)$ sta in $\mathbb{Z}^2$ esattamente quando $t$ è un multiplo di $2$. Quindi la retta di pendenza $1/2$ è una circonferenza di lunghezza $\sqrt{4 + 1} = \sqrt 5$, ed è la propria chiusura. Il numero $\pi$ non è razionale, quindi le altezze $n\pi$ modulo $1$ sono tutte diverse. L'argomentazione dell'@ex:gsub-closures usava solo questo, quindi la chiusura della retta di pendenza $\pi$ è $T^2$.
+Il punto $(t, t/2)$ sta in $\mathbb{Z}^2$ esattamente quando $t$ è un multiplo di $2$. Quindi la retta di pendenza $1/2$ è una circonferenza di lunghezza $\sqrt{4 + 1} = \sqrt 5$, e è la propria chiusura. Il numero $\pi$ non è razionale, quindi le altezze $n\pi$ modulo $1$ sono tutte diverse. L'argomentazione dell'@ex:gsub-closures usava solo questo, quindi la chiusura della retta di pendenza $\pi$ è $T^2$.
 :::
 
 ::: solution exr:gsub-stiefel-dimensions
@@ -85,13 +85,13 @@ Se $H$ è chiuso, usa il @thm:gsub-quotient. Se $G/H$ è uno spazio di Hausdorff
 :::
 
 ::: solution exr:gsub-connected-quotient
-Supponi che $H$ e $G/H$ siano connessi. Nella successione $\pi_0(H) \to \pi_0(G) \to \pi_0(G/H)$ del @thm:gsub-exact-sequence il primo e l'ultimo insieme hanno un solo elemento. Quindi ogni elemento di $\pi_0(G)$ va al punto base e proviene da $\pi_0(H)$. Quindi $\pi_0(G)$ ha un solo elemento. La inversa è falsa per $H$: $\mathbb{Z} \subset \mathbb{R}$ non è connesso. Per $G/H$ è vera, poiché $G/H$ è l'immagine continua di $G$.
+Supponi che $H$ e $G/H$ siano connessi. Nella successione $\pi_0(H) \to \pi_0(G) \to \pi_0(G/H)$ del @thm:gsub-exact-sequence il primo e l'ultimo insieme hanno un solo elemento. Quindi ogni elemento di $\pi_0(G)$ va al punto base e viene da $\pi_0(H)$. Quindi $\pi_0(G)$ ha un solo elemento. La inversa è falsa per $H$: $\mathbb{Z} \subset \mathbb{R}$ non è connesso. Per $G/H$ è vera, poiché $G/H$ è l'immagine continua di $G$.
 :::
 
 ::: solution exr:gsub-complex-structures
 Sia $J$ ortogonale con $J^2 = -I$. Allora $J^{\mathsf{T}} = J^{-1} = -J$. Quindi $u = Je_1$ è un vettore unitario con $u \cdot e_1 = 0$, un punto della sfera $S^2$ in $e_1^\perp = \mathbb{R}^3$. $J$ manda il piano $E$ generato da $e_1$ e $u$ in se stesso, e quindi $E^\perp$ in se stesso. Su $E^\perp$ è una rotazione di $90^\circ$ in una delle due direzioni. La base $e_1, u, w, Jw$ con $w \in E^\perp$ ha l'orientazione di $\mathbb{R}^4$ esattamente per una direzione. Quindi per ogni $u \in S^2$ esiste esattamente un $J$ con l'orientazione giusta.
 
-Sia $\mathcal{J}$ l'insieme di queste matrici $J$. Il gruppo $SO(3)$ delle rotazioni di $\mathbb{R}^4$ che fissano $e_1$ agisce su $\mathcal{J}$ con $AJA^{-1}$, e l'applicazione $J \mapsto Je_1$ soddisfa $AJA^{-1}e_1 = A(Je_1)$. Poiché $SO(3)$ è transitiva su $S^2$ e l'applicazione è biiettiva, è transitiva su $\mathcal{J}$. Gli stabilizzatori di $J$ e di $Je_1$ sono uguali. Quindi per la @prop:gsub-orbit $\mathcal{J}$ è una sottovarietà immersa dello spazio delle matrici, come orbita compatta, e $\mathcal{J} \cong SO(3)/SO(2) \cong S^2$. Una riflessione di $\mathbb{R}^4$ trasforma $\mathcal{J}$ nell'insieme corrispondente all'altra orientazione. Lo spazio di tutte le matrici $J$ ortogonali è l'unione di due sfere disgiunte.
+Sia $\mathcal{J}$ l'insieme di queste matrici $J$. Il gruppo $SO(3)$ delle rotazioni di $\mathbb{R}^4$ che fissano $e_1$ agisce su $\mathcal{J}$ con $AJA^{-1}$, e l'applicazione $J \mapsto Je_1$ soddisfa $AJA^{-1}e_1 = A(Je_1)$. Poiché $SO(3)$ è transitiva su $S^2$ e l'applicazione è biiettiva, è transitiva su $\mathcal{J}$. Gli stabilizzatori di $J$ e di $Je_1$ sono uguali. Quindi per la @prop:gsub-orbit $\mathcal{J}$ è una sottovarietà regolare dello spazio delle matrici, come orbita compatta, e $\mathcal{J} \cong SO(3)/SO(2) \cong S^2$. Una riflessione di $\mathbb{R}^4$ trasforma $\mathcal{J}$ nell'insieme corrispondente all'altra orientazione. Lo spazio di tutte le matrici $J$ ortogonali è l'unione di due sfere disgiunte.
 :::
 
 ::: solution exr:gsub-opq-compact
@@ -99,7 +99,7 @@ Il gruppo $K = O(p) \times O(q)$ delle matrici $\operatorname{diag}(B, C)$ è un
 :::
 
 ::: solution exr:gsub-gl-pi1
-Per il @thm:gsub-polar, $GL(n, \mathbb{R}) \cong O(n) \times \mathfrak{p}$, dove $\mathfrak{p}$ è lo spazio delle matrici simmetriche. La componente identitaria è $SO(n) \times \mathfrak{p}$. Per il @thm:gsub-pi1-classical il suo gruppo fondamentale è banale per $n = 1$, $\mathbb{Z}$ per $n = 2$ e $\mathbb{Z}/2$ per $n \ge 3$.
+Per il @thm:gsub-polar, $GL(n, \mathbb{R}) \cong O(n) \times \mathfrak{p}$, dove $\mathfrak{p}$ è lo spazio delle matrici simmetriche. La componente dell'identità è $SO(n) \times \mathfrak{p}$. Per il @thm:gsub-pi1-classical il suo gruppo fondamentale è banale per $n = 1$, $\mathbb{Z}$ per $n = 2$ e $\mathbb{Z}/2$ per $n \ge 3$.
 :::
 
 ::: solution exr:gsub-frames
@@ -120,11 +120,11 @@ Il gruppo conserva $c = x_0^2 - x_1^2 - x_2^2$. Per il @thm:gsub-polar è genera
 
 La matrice $D$ scambia i due fogli e i due semi coni. Una matrice che fissa $(\sqrt c, 0, 0)$ manda il piano $x_0 = 0$ in se stessa, quindi è $\operatorname{diag}(1, B)$ con $B \in SO(2)$. Una matrice che fissa $(0, 0, \sqrt{-c})$ è $\operatorname{diag}(B, 1)$ con $B \in SO(1, 1)$. Sia $A$ una matrice che fissa $v = (1, 1, 0)$. Allora $A$ manda il piano $v^\perp$, generato da $v$ ed $e_2$, in se stesso, e $Ae_2 = \varepsilon e_2 + sv$ con $\varepsilon = \pm 1$. Sia $w = (1, -1, 0)$. I prodotti di $Aw$ con se stesso, con $v$ e con $Ae_2$ sono $0$, $2$ e $0$. Ponendo $Aw = \alpha v + \beta w + \gamma e_2$, il secondo dà $\beta = 1$, il terzo $\gamma = 2\varepsilon s$ e il primo $4\alpha = \gamma^2$. Quindi $\alpha = s^2$ e $\det A = \varepsilon$ dà $\varepsilon = 1$. Queste matrici formano un gruppo isomorfo a $\mathbb{R}$, parametrizzato da $s$.
 
-La componente identica non scambia i fogli. Le sue orbite sono $\{0\}$, i singoli fogli per $c > 0$, i due semi coni e gli iperboloidi con $c < 0$. Per questi ultimi lo stabilizzatore è la componente identica di $SO(1, 1)$, che è isomorfa a $\mathbb{R}$. Gli altri stabilizzatori nella tabella appartengono alla componente identica, tranne per $c = 0$ nel punto $0$.
+La componente dell'identità non scambia i fogli. Le sue orbite sono $\{0\}$, i singoli fogli per $c > 0$, i due semi coni e gli iperboloidi con $c < 0$. Per questi ultimi lo stabilizzatore è la componente dell'identità di $SO(1, 1)$, che è isomorfa a $\mathbb{R}$. Gli altri stabilizzatori nella tabella appartengono alla componente dell'identità, tranne per $c = 0$ nel punto $0$.
 :::
 
 ::: solution exr:gsub-sp-u
-Sia $A \in Sp(2n, \mathbb{R}) \cap O(2n)$. Da $A^{\mathsf{T}}J_nA = J_n$ e $A^{\mathsf{T}} = A^{-1}$ si ricava $J_nA = AJ_n$. Scrivi un vettore di $\mathbb{R}^{2n}$ come $(x, y)$ e identificalo con $x + iy \in \mathbb{C}^n$. Allora $J_n(x, y) = (y, -x)$ è il prodotto per $-i$. Quindi le matrici ortogonali che commutano con $J_n$ sono le applicazioni lineari complesse che conservano $|x|^2 + |y|^2$, cioè $U(n)$. Viceversa, ognuna di queste applicazioni soddisfa $A^{\mathsf{T}}J_nA = J_n$. Il gruppo $Sp(2n, \mathbb{R})$ è definito da equazioni polinomiali ed è stabile rispetto ad $A \mapsto A^{\mathsf{T}}$. Quindi per il @thm:gsub-polar $K = U(n)$ è un sottogruppo compatto massimale, e $Sp(2n, \mathbb{R}) \cong U(n) \times \mathfrak{p}$. Quindi è connesso con gruppo fondamentale $\pi_1(U(n)) \cong \mathbb{Z}$. Infine, $\dim \mathfrak{p} = n(2n + 1) - n^2 = n^2 + n$.
+Sia $A \in Sp(2n, \mathbb{R}) \cap O(2n)$. Da $A^{\mathsf{T}}J_nA = J_n$ e $A^{\mathsf{T}} = A^{-1}$ si ricava $J_nA = AJ_n$. Scrivi un vettore di $\mathbb{R}^{2n}$ come $(x, y)$ e identificalo con $x + iy \in \mathbb{C}^n$. Allora $J_n(x, y) = (y, -x)$ è il prodotto per $-i$. Quindi le matrici ortogonali che commutano con $J_n$ sono le applicazioni lineari complesse che conservano $|x|^2 + |y|^2$, cioè $U(n)$. Viceversa, ognuna di queste applicazioni soddisfa $A^{\mathsf{T}}J_nA = J_n$. Il gruppo $Sp(2n, \mathbb{R})$ è definito da equazioni polinomiali e è stabile rispetto ad $A \mapsto A^{\mathsf{T}}$. Quindi per il @thm:gsub-polar $K = U(n)$ è un sottogruppo compatto massimale, e $Sp(2n, \mathbb{R}) \cong U(n) \times \mathfrak{p}$. Quindi è connesso con gruppo fondamentale $\pi_1(U(n)) \cong \mathbb{Z}$. Infine, $\dim \mathfrak{p} = n(2n + 1) - n^2 = n^2 + n$.
 :::
 
 ::: solution exr:gsub-lagrangian
@@ -156,7 +156,7 @@ appartiene a $E$ con $x^2 + |y|^2 = (|a|^2 + |b|^2)^2 = 1$. Ogni vettore unitari
 
 3\. $G/H \cong S^m$ per la @prop:gsub-orbit. Per $m \ge 3$ il gruppo $\pi_1(S^m)$ è banale e ogni applicazione $S^2 \to S^m$ è omotopica a un'applicazione costante (@lem:gsub-sphere-maps). Quindi il @thm:gsub-exact-sequence fornisce le successioni esatte
 $$ 1 \to \pi_1(H) \to \pi_1(G) \to 1 , \qquad 1 \to \pi_0(H) \to \pi_0(G) = 1 . $$
-Quindi $H$ è connesso con $\pi_1(H) \cong \pi_1(G)$. Sia $G = T^n = \mathbb{R}^n/\mathbb{Z}^n$. Sia $\mathfrak{h} \subseteq \mathbb{R}^n$ l'algebra di Lie di $H$. L'applicazione $\exp \colon \mathfrak{h} \to H$ è un omomorfismo ed è suriettiva per il @thm:gexp-abelian. Quindi $H \cong \mathfrak{h}/\Lambda$ con $\Lambda = \mathfrak{h} \cap \mathbb{Z}^n$. Lo spazio $\mathfrak{h}$ è semplicemente connesso. Quindi la successione esatta di $\mathfrak{h} \to \mathfrak{h}/\Lambda$ dà $\Lambda \cong \pi_1(H) \cong \pi_1(T^n) \cong \mathbb{Z}^n$. Allora $\Lambda \subseteq \mathbb{Z}^n$ ha $n$ elementi che sono indipendenti su $\mathbb{Z}$. Sono anche indipendenti su $\mathbb{R}$, perché il loro determinante non è $0$. Quindi $\mathfrak{h} = \mathbb{R}^n$ e $H = G$, quindi $G/H$ è un punto e non $S^m$.
+Quindi $H$ è connesso con $\pi_1(H) \cong \pi_1(G)$. Sia $G = T^n = \mathbb{R}^n/\mathbb{Z}^n$. Sia $\mathfrak{h} \subseteq \mathbb{R}^n$ l'algebra di Lie di $H$. L'applicazione $\exp \colon \mathfrak{h} \to H$ è un omomorfismo e è suriettiva per il @thm:gexp-abelian. Quindi $H \cong \mathfrak{h}/\Lambda$ con $\Lambda = \mathfrak{h} \cap \mathbb{Z}^n$. Lo spazio $\mathfrak{h}$ è semplicemente connesso. Quindi la successione esatta di $\mathfrak{h} \to \mathfrak{h}/\Lambda$ dà $\Lambda \cong \pi_1(H) \cong \pi_1(T^n) \cong \mathbb{Z}^n$. Allora $\Lambda \subseteq \mathbb{Z}^n$ ha $n$ elementi che sono indipendenti su $\mathbb{Z}$. Sono anche indipendenti su $\mathbb{R}$, perché il loro determinante non è $0$. Quindi $\mathfrak{h} = \mathbb{R}^n$ e $H = G$, quindi $G/H$ è un punto e non $S^m$.
 :::
 
 ::: solution exr:gsub-arcwise

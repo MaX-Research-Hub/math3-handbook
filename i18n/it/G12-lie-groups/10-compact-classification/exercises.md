@@ -49,7 +49,7 @@ Dimostra che gli ottioni unitari sono chiusi rispetto al prodotto e hanno invers
 ::: exercise exr:ccls-spin7-s7 {level=2}
 Per $u \in S^6$ sia $L_u$ l'applicazione $x \mapsto ux$ su $\mathbb{O}$. Sia $H$ il gruppo generato dai prodotti $L_uL_v$. Dimostra:
 
-1. $L_uL_wL_u^{-1} = -L_{r_uw}$, dove $r_u$ è la riflessione di $\mathbb{R}^7$ con $r_uu = -u$. Un'applicazione in $O(8)$ che commute con tutti i $L_w$ è $\pm1$.
+1. $L_uL_wL_u^{-1} = -L_{r_uw}$, dove $r_u$ è la riflessione di $\mathbb{R}^7$ con $r_uu = -u$. Un'applicazione in $O(8)$ che commuta con tutti i $L_w$ è $\pm1$.
 2. $H \cong \mathrm{Spin}(7)$, e il sottogruppo di $H$ che fissa $1$ è $G_2$. Quindi $\mathrm{Spin}(7)/G_2$ è diffeomorfo a $S^7$.
 :::
 

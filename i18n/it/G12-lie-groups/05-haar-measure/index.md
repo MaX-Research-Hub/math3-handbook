@@ -24,9 +24,9 @@ Dopo questo capitolo potrai:
 - calcolare la funzione modulare e decidere se un gruppo è unimodulare;
 - decidere se $G/H$ ammette una misura invariante e integrare su $G$ in due passi;
 - rendere invariante un prodotto scalare rispetto a un gruppo compatto;
-- decidere se un algebra di Lie appartiene a un gruppo compatto;
+- decidere se un'algebra di Lie appartiene a un gruppo compatto;
 - generare una matrice ortogonale casuale e verificare il programma.
 
 ## Prerequisiti
 
-Dal Capitolo 1: la rappresentazione adjunta. Dal Capitolo 2: la derivata dell'applicazione esponenziale. Dal Capitolo 3: sottogruppi chiusi e la varietà $G/H$. Da N6: il teorema di Fubini, il cambio di variabili e il teorema di Riesz nel Capitolo 12. Da G4: le forme differenziali e i loro integrali. Dall'A9: la forma di Killing.
+Dal Capitolo 1: la rappresentazione aggiunta. Dal Capitolo 2: la derivata dell'applicazione esponenziale. Dal Capitolo 3: sottogruppi chiusi e la varietà $G/H$. Da N6: il teorema di Fubini, il cambio di variabili e il teorema di Riesz nel Capitolo 12. Da G4: le forme differenziali e i loro integrali. Dall'A9: la forma di Killing.

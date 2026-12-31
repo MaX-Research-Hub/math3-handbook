@@ -51,7 +51,7 @@ Pesi dominanti di $G_2$ con le dimensioni delle rappresentazioni. Il cono ombreg
 
 ## Due dimostrazioni di una formula
 
-L'A9 contiene la formula del carattere (@thm:wchf-character-formula) e la formula della dimensione (@thm:wchf-dimension) per un algebra di Lie complessa semisemplice.
+A9 contiene la formula del carattere (@thm:wchf-character-formula) e la formula della dimensione (@thm:wchf-dimension) per un'algebra di Lie complessa semisemplice.
 
 La dimostrazione in A9 è algebrica. Esprime il carattere di $L(\lambda)$ come combinazione di caratteri di moduli di Verma, che hanno dimensione infinita. L'elemento di Casimir e la simmetria rispetto a $W$ fissano i coefficienti. La dimostrazione non richiede gruppi, integrali né topologia. Costruisce anche $L(\lambda)$ per ogni $\lambda \in P$ dominante.
 

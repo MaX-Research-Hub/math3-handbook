@@ -11,7 +11,7 @@ Trova le dimensioni di $U(2)$, $SU(4)$, $Sp(3)$ e $SO(7)$. Due di esse coincidon
 :::
 
 ::: exercise exr:gliea-plane-motions {level=1}
-Dimostra che il gruppo $E(2)$ di tutte le isometrie del piano ha due componenti, e descrivile tutte e due.
+Dimostra che il gruppo $E(2)$ di tutte le isometrie del piano ha due componenti, e descrivile.
 :::
 
 ::: exercise exr:gliea-affine {level=1}
@@ -44,7 +44,7 @@ Considera $M(n, \mathbb{H})$ come sottoinsieme di $M(2n, \mathbb{C})$, come nell
 :::
 
 ::: exercise exr:gliea-heisenberg {level=2}
-Calcola il centro e la rappresentazione addiunta di $\mathrm{Heis}$ dall'@eq:gliea-heisenberg. Verifica l'@eq:gliea-ad, e verifica che $\ker \operatorname{Ad}$ è il centro.
+Calcola il centro e la rappresentazione aggiunta di $\mathrm{Heis}$ dall'@eq:gliea-heisenberg. Verifica l'@eq:gliea-ad, e verifica che $\ker \operatorname{Ad}$ è il centro.
 :::
 
 ::: exercise exr:gliea-ker-ad {level=2}
@@ -68,7 +68,7 @@ Sia $\mathfrak{g}$ una forma reale di $\mathfrak{sl}(2, \mathbb{C})$. Dimostra c
 :::
 
 ::: exercise exr:gliea-schur-commuting {level=4 source=schur1905b}
-Sia $\mathcal{A}$ uno spazio di matrici complesse $n \times n$ che commutano tra loro. Dimostra che $\dim \mathcal{A} \le \lfloor n^2/4 \rfloor + 1$, e trova un'algebra con questa dimensione. Suggerimento: prendi tutte le matrici triangolari superiori. Poi usa l'induzione con il blocco senza la prima riga e colonna, e con il blocco senza l'ultima riga e colonna.
+Sia $\mathcal{A}$ uno spazio di matrici complesse $n \times n$ che commutano tra loro. Dimostra che $\dim \mathcal{A} \le \lfloor n^2/4 \rfloor + 1$, e trova un'algebra con questa dimensione. Suggerimento: rendi tutte le matrici triangolari superiori. Poi usa l'induzione con il blocco senza la prima riga e colonna, e con il blocco senza l'ultima riga e colonna.
 :::
 
 ::: exercise exr:gliea-bianchi {level=4 source=bianchi1898}
@@ -76,11 +76,11 @@ Sia $\mathfrak{g}$ un'algebra di Lie reale di dimensione 3, con algebra derivata
 :::
 
 ::: exercise exr:gliea-cubic {level=2 compute=true}
-Una forma cubica $f$ su $\mathbb{R}^3$ ha il gruppo $\{ A \in GL(3, \mathbb{R}) : f(Av) = f(v) \text{ for all } v \}$. Scrivi un programma che trovi la dimensione della sua algebra di Lie con uno spazio nullo. Prova con $xyz$, $x^3 + y^3 + z^3$ e forme a coefficienti interi casuali.
+Una forma cubica $f$ su $\mathbb{R}^3$ ha il gruppo $\{ A \in GL(3, \mathbb{R}) : f(Av) = f(v) \text{ per ogni } v \}$. Scrivi un programma che trovi la dimensione della sua algebra di Lie come dimensione di un nucleo. Prova con $xyz$, $x^3 + y^3 + z^3$ e forme a coefficienti interi casuali.
 :::
 
 ::: exercise exr:gliea-lean {level=2 lean=true}
-Dimostra in Lean che la coniugio per una matrice invertibile rispetta il commutatore di matrici.
+Dimostra in Lean che il coniugio per una matrice invertibile rispetta il commutatore di matrici.
 
 ```lean
 import Mathlib.LinearAlgebra.Matrix.NonsingularInverse

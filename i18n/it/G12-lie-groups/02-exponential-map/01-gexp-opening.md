@@ -22,7 +22,7 @@ $$ \mathbf{c} = (0.29598, 0.39698, 0.06000) . $$
 La somma $(0.3, 0.4, 0)$ la scarta di $0.0602$. La parte principale dell'errore è la terza coordinata $0.06000$, che è metà di $\mathbf{a} \times \mathbf{b} = (0, 0, 0.12)$. Per la @prop:lgp-so3-cross il prodotto vettoriale è l'incrocio di $\mathfrak{so}(3)$. La somma $\mathbf{a} + \mathbf{b} + \frac{1}{2} \, \mathbf{a} \times \mathbf{b}$ scarta $\mathbf{c}$ di appena $0.00503$.
 :::
 
-Il resto dell'errore è di nuovo costituito da commutatori. Due commutatori di tre fattori sono $\frac{1}{12} \, \mathbf{a} \times (\mathbf{a} \times \mathbf{b}) = (0, -0.003, 0)$ e $\frac{1}{12} \, \mathbf{b} \times (\mathbf{b} \times \mathbf{a}) = (-0.004, 0, 0)$. Con essi la somma è $(0.296, 0.397, 0.06)$ e l'errore è $0.0000307$. Un quaternione appartiene alle rotazioni, ma un commutatore esiste in ogni algebra di Lie. Quindi poni tre domande per un gruppo di Lie $G$ con algebra di Lie $\mathfrak{g}$.
+Il resto dell'errore è di nuovo costituito da parentesi. Due parentesi di tre fattori sono $\frac{1}{12} \, \mathbf{a} \times (\mathbf{a} \times \mathbf{b}) = (0, -0.003, 0)$ e $\frac{1}{12} \, \mathbf{b} \times (\mathbf{b} \times \mathbf{a}) = (-0.004, 0, 0)$. Con essi la somma è $(0.296, 0.397, 0.06)$ e l'errore è $0.0000307$. Un quaternione appartiene alle rotazioni, ma una parentesi esiste in ogni algebra di Lie. Quindi poni tre domande per un gruppo di Lie $G$ con algebra di Lie $\mathfrak{g}$.
 
 1. Per quali $X$ e $Y$ vale $\exp X \exp Y = \exp(X + Y)$, e che cosa ciò dice sui gruppi abeliani?
 2. Come varia $\exp X$ quando $X$ si allontana da $0$? G4 ha trovato la derivata solo in $X = 0$.

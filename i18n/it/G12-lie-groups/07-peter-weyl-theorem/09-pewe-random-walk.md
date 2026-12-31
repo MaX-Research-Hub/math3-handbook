@@ -10,7 +10,7 @@ Sia $\mu$ una misura di probabilità sugli insiemi di Borel del gruppo compatto 
 $$ d_{TV}(\mu_n, \mu_G) = \sup_A |\mu_n(A) - \mu_G(A)| . $$ {#eq:pewe-tv}
 Se $\mu_n$ ha una densità $p$, il estremo superiore è raggiunto in $A = \{p > 1\}$. Poiché $\int (p - 1) \, dg = 0$, vale $\frac12\int_G |p - 1| \, dg$.
 
-Sia $\mu$ invariata per coniugio, come nel caso di un asse casuale con un angolo fissato. Su una rappresentazione irriducibile $V$ la media $\int g|_V \, d\mu(g)$ commute quindi con $G$. È quindi lo scalare
+Sia $\mu$ invariata per coniugio, come nel caso di un asse casuale con un angolo fissato. Su una rappresentazione irriducibile $V$ la media $\int g|_V \, d\mu(g)$ commuta quindi con $G$. È quindi lo scalare
 $$ r_V = \frac{1}{d_V}\int_G \chi_V \, d\mu , \qquad |r_V| \le 1 . $$ {#eq:pewe-factor}
 La media di un prodotto di matrici indipendenti è il prodotto delle medie. Quindi la media di $g_n \cdots g_1$ su $V$ è $r_V^n$.
 

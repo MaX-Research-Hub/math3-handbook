@@ -116,7 +116,7 @@ Il gruppo $SU(3)$ agisce sui polinomi con $(gp)(z) = p(g^{-1}z)$. Scrivi $D = \s
 Esistono $\binom{k+2}2$ monomi di grado $k$ in tre variabili, quindi $\dim\mathcal{P}_k = \binom{k+2}2^2$. La moltiplicazione per $|z|^2$ è iniettiva. Quindi
 $$ \dim\mathcal{H}_k = \tbinom{k+2}2^2 - \tbinom{k+1}2^2 = \tfrac{(k+1)^2}4\big( (k + 2)^2 - k^2 \big) = (k + 1)^3 . $$
 
-2\. Gli elementi di $H$ sono le matrici a blocchi con $A \in U(2)$ e voce $(\det A)^{-1}$ nella posizione $(3, 3)$. Fissa $p \in \mathcal{P}_k$ invariante per $H$. Scrivi $p = \sum_{j,l} p_{jl}\,z_3^j\bar z_3^l$, dove $p_{jl}$ è un polinomio in $z_1, z_2, \bar z_1, \bar z_2$ di grado $k - j$ in $z$ e $k - l$ in $\bar z$. L'elemento con $A = e^{it}I$ moltiplica il termine $(j, l)$ per $e^{-it((k-j) - (k-l))}e^{2it(j-l)} = e^{3it(j-l)}$. Quindi compaiono solo i termini con $j = l$. Gli elementi con $A \in SU(2)$ mostrano che $p_{jj}$ è invariante per $SU(2)$. Questo gruppo è transitivo su ogni sfera $|z_1|^2 + |z_2|^2 = r^2$. Quindi $p_{jj}$ dipende solo da $r$ ed è omogeneo di grado $2(k - j)$. Quindi $p_{jj} = c_j\,(|z_1|^2 + |z_2|^2)^{k-j}$. Viceversa, i $k + 1$ polinomi $|z_3|^{2j}(|z_1|^2 + |z_2|^2)^{k-j}$ con $0 \le j \le k$ sono fissati da $H$ e sono indipendenti.
+2\. Gli elementi di $H$ sono le matrici a blocchi con $A \in U(2)$ e elemento $(\det A)^{-1}$ nella posizione $(3, 3)$. Fissa $p \in \mathcal{P}_k$ invariante per $H$. Scrivi $p = \sum_{j,l} p_{jl}\,z_3^j\bar z_3^l$, dove $p_{jl}$ è un polinomio in $z_1, z_2, \bar z_1, \bar z_2$ di grado $k - j$ in $z$ e $k - l$ in $\bar z$. L'elemento con $A = e^{it}I$ moltiplica il termine $(j, l)$ per $e^{-it((k-j) - (k-l))}e^{2it(j-l)} = e^{3it(j-l)}$. Quindi compaiono solo i termini con $j = l$. Gli elementi con $A \in SU(2)$ mostrano che $p_{jj}$ è invariante per $SU(2)$. Questo gruppo è transitivo su ogni sfera $|z_1|^2 + |z_2|^2 = r^2$. Quindi $p_{jj}$ dipende solo da $r$ e è omogeneo di grado $2(k - j)$. Quindi $p_{jj} = c_j\,(|z_1|^2 + |z_2|^2)^{k-j}$. Viceversa, i $k + 1$ polinomi $|z_3|^{2j}(|z_1|^2 + |z_2|^2)^{k-j}$ con $0 \le j \le k$ sono fissati da $H$ e sono indipendenti.
 
 3\. Un polinomio $p \in \mathcal{P}_k$ soddisfa $p(e^{it}z) = p(z)$. Quindi i suoi valori sulla sfera unitaria $S^5$ sono una funzione su $\mathbb{CP}^2$, cioè la funzione $g \mapsto p(g\mathbf{e}_3)$ in $L^2(G/H)$. L'applicazione da $\mathcal{P}_k$ alle funzioni è un $G$-morfismo iniettivo, perché $p$ è omogeneo e un polinomio che si annulla su $\mathbb{C}^3$ è $0$. Su $S^5$ si ha $|z|^2 = 1$. Per la parte 1 le funzioni di $\mathcal{P}_k$ sono la somma di quelle di $\mathcal{H}_0, \dots, \mathcal{H}_k$.
 
@@ -140,7 +140,7 @@ Per il @thm:rmk-cc-dense $C(G)$ è denso in $L^2(G)$, quindi $Q$ è denso in $L^
 :::
 
 ::: solution exr:pewe-infinite-torus
-Un elemento di $G$ è una successione $z = (z_1, z_2, \dots)$ in $S^1$. Per $m = (m_1, \dots, m_r) \in \mathbb{Z}^r$ la funzione $\chi_m(z) = z_1^{m_1} \cdots z_r^{m_r}$ è un omomorfismo continuo $G \to U(1)$. I prodotti e i coniugati di queste funzioni sono ancora di questo tipo e separano i punti di $G$. Quindi il loro span è denso in $C(G)$ per il @thm:sw-complex, ed è denso in $L^2(G)$.
+Un elemento di $G$ è una successione $z = (z_1, z_2, \dots)$ in $S^1$. Per $m = (m_1, \dots, m_r) \in \mathbb{Z}^r$ la funzione $\chi_m(z) = z_1^{m_1} \cdots z_r^{m_r}$ è un omomorfismo continuo $G \to U(1)$. I prodotti e i coniugati di queste funzioni sono ancora di questo tipo e separano i punti di $G$. Quindi il loro span è denso in $C(G)$ per il @thm:sw-complex, e è denso in $L^2(G)$.
 
 $G$ è abeliano, quindi ogni rappresentazione irriducibile ha dimensione $1$. Se una di queste non fosse isomorfa a un $\chi_m$, il suo carattere sarebbe ortogonale a tutti i $\chi_m$ e sarebbe $0$. Questo è una contraddizione. Quindi $\widehat G$ è l'insieme dei $\chi_m$, per ogni $r$.
 
@@ -160,7 +160,7 @@ Per il @lem:pewe-small-kernel esiste per ogni $j \ge 1$ una rappresentazione $U_
 
 Sia $L$ il gruppo delle successioni nell'esercizio, come sottospazio del prodotto dei gruppi $G/N_j$. L'applicazione $\Phi(g) = (gN_1, gN_2, \dots)$ è un omomorfismo continuo in $L$. Il suo nucleo è $\bigcap_j N_j = \{e\}$, quindi $\Phi$ è iniettiva.
 
-$\Phi$ è surgettiva: sia $(x_j) \in L$. Ciascun $x_j$ è una classe laterale di $N_j$, quindi è un sottoinsieme non vuoto e compatto di $G$. Che $x_{j+1}$ vada in $x_j$ significa $x_{j+1} \subseteq x_j$. Quindi $x_1 \supseteq x_2 \supseteq \cdots$ sono insiemi non vuoti e compatti, e la loro intersezione contiene qualche $g$. Allora $gN_j = x_j$ per ogni $j$.
+$\Phi$ è surgettiva: sia $(x_j) \in L$. Ogni $x_j$ è una classe laterale di $N_j$, quindi è un sottoinsieme non vuoto e compatto di $G$. Che $x_{j+1}$ vada in $x_j$ significa $x_{j+1} \subseteq x_j$. Quindi $x_1 \supseteq x_2 \supseteq \cdots$ sono insiemi non vuoti e compatti, e la loro intersezione contiene qualche $g$. Allora $gN_j = x_j$ per ogni $j$.
 
 Quindi $\Phi$ è una biiezione continua da uno spazio compatto a uno spazio di Hausdorff. La sua inversa è continua.
 :::
@@ -184,22 +184,22 @@ Quindi per induzione tutti gli $(3 + 4i)^n - (3 + 4i)$ con $n \ge 1$ hanno coord
 
 Quindi $a = e^{i\alpha}$ non è una radice dell'unità. Per l'@exr:pewe-uniform le sue potenze sono distribuite uniformemente sulla circonferenza $C_i = \{\cos t + i\sin t\}$, e quindi sono dense in essa. Lo stesso calcolo con $j$ al posto di $i$ mostra che le potenze di $b$ sono dense in $C_j = \{\cos t + j\sin t\}$.
 
-Sia $H$ la chiusura dell'insieme di tutti i prodotti di potenze $a^n$ e $b^n$ con $n \in \mathbb{Z}$. Questo insieme è un sottogruppo, quindi $H$ è un sottogruppo chiuso, ed è un gruppo di Lie (@thm:gsub-closed-subgroup). Contiene $C_i$ e $C_j$. Quindi il suo algebra di Lie contiene $i$ e $j$ e anche $[i, j] = ij - ji = 2k$. Questo è tutto l'algebra di Lie di $SU(2)$, quindi $H$ contiene un intorno di $1$. Quindi $H$ è aperto. È anche chiuso, e $SU(2) = S^3$ è connesso. Quindi $H = SU(2)$. Le potenze negative non sono necessarie, perché $a^{-1}$ e $b^{-1}$ sono limiti di potenze positive.
+Sia $H$ la chiusura dell'insieme di tutti i prodotti di potenze $a^n$ e $b^n$ con $n \in \mathbb{Z}$. Questo insieme è un sottogruppo, quindi $H$ è un sottogruppo chiuso, e è un gruppo di Lie (@thm:gsub-closed-subgroup). Contiene $C_i$ e $C_j$. Quindi il suo algebra di Lie contiene $i$ e $j$ e anche $[i, j] = ij - ji = 2k$. Questo è tutto l'algebra di Lie di $SU(2)$, quindi $H$ contiene un intorno di $1$. Quindi $H$ è aperto. È anche chiuso, e $SU(2) = S^3$ è connesso. Quindi $H = SU(2)$. Le potenze negative non sono necessarie, perché $a^{-1}$ e $b^{-1}$ sono limiti di potenze positive.
 :::
 
 ::: solution exr:pewe-tannaka
 *Passo 1: somme e vettori fissi.* Gli inclusioni di $V$ e $V'$ in $V \oplus V'$ sono applica $G$-equivarianti. Quindi $u_{V \oplus V'} = u_V \oplus u_{V'}$. Se ogni $g \in G$ agisce come identità su $W$, allora ogni $w \in W$ definisce un'applicazione $G$-equivariante $\mathbb{C} \to W$, $c \mapsto cw$. Quindi $u_Ww = w$, e $u_W = I$.
 
-*Passo 2: $u_V$ è unitario.* Scegli un prodotto scalare invariante su $V$. L'applicazione $s \colon \overline V \otimes V \to \mathbb{C}$, $s(\bar v \otimes w) = \langle v, w \rangle$, è lineare ed è un'applicazione $G$-equivariante. Quindi
+*Passo 2: $u_V$ è unitario.* Scegli un prodotto scalare invariante su $V$. L'applicazione $s \colon \overline V \otimes V \to \mathbb{C}$, $s(\bar v \otimes w) = \langle v, w \rangle$, è lineare e è un'applicazione $G$-equivariante. Quindi
 $$ \langle u_Vv, u_Vw \rangle = s\big( u_{\overline V}\bar v \otimes u_Vw \big) = s\big( u_{\overline V \otimes V}(\bar v \otimes w) \big) = u_{\mathbb{C}}\,s(\bar v \otimes w) = \langle v, w \rangle . $$
 
-*Passo 3: $u_V = \rho(g)$ per qualche $g$.* Qui $\rho \colon G \to U(V)$ è la rappresentazione. Sia $K = \rho(G)$ e $u = u_V$, e supponi che $u \notin K$. Allora $K$ e $Ku$ sono sottoinsiemi compatti disgiunti di $U(V)$. La funzione che vale $0$ su $K$ e $1$ su $Ku$ è continua su $K \cup Ku$. Per il @thm:sw-complex esiste un polinomio $F$ nelle voci della matrice e nei loro coniugati tale che $|F| \le \frac14$ su $K$ e $|F - 1| \le \frac14$ su $Ku$.
+*Passo 3: $u_V = \rho(g)$ per qualche $g$.* Qui $\rho \colon G \to U(V)$ è la rappresentazione. Sia $K = \rho(G)$ e $u = u_V$, e supponi che $u \notin K$. Allora $K$ e $Ku$ sono sottoinsiemi compatti disgiunti di $U(V)$. La funzione che vale $0$ su $K$ e $1$ su $Ku$ è continua su $K \cup Ku$. Per il @thm:sw-complex esiste un polinomio $F$ negli elementi della matrice e nei loro coniugati tale che $|F| \le \frac14$ su $K$ e $|F - 1| \le \frac14$ su $Ku$.
 
 Come nella dimostrazione della @prop:pewe-algebra c'è una somma $W$ di prodotti tensoriali di copie di $V$ e $\overline V$ e di rappresentazioni banali $\mathbb{C}$, e ci sono $p, q \in W$ tali che
 $$ F(x) = \langle p, x_Wq \rangle \qquad \text{per ogni } x \in U(V) . $$
 Qui $x_W$ è l'applicazione su $W$ che si ottiene da $x$ su $V$, da $\bar x$ su $\overline V$ e da $1$ su $\mathbb{C}$. Per $x = \rho(g)$ questa è $g|_W$. Per $x = u$ è $u_W$, per le ipotesi e il Passo 1. Quindi per $x = \rho(g)u$ è $g|_Wu_W$.
 
-La media $P = \int_G g|_W \, dg$ è la proiezione sullo spazio $W^G$ dei vettori fissi, ed è un'applicazione $G$-equivariante. Quindi $Pu_W = u_WP$, e per il Passo 1 $u_WP = P$. Quindi
+La media $P = \int_G g|_W \, dg$ è la proiezione sullo spazio $W^G$ dei vettori fissi, e è un'applicazione $G$-equivariante. Quindi $Pu_W = u_WP$, e per il Passo 1 $u_WP = P$. Quindi
 $$ \int_G F(\rho(g)u) \, dg = \langle p, Pu_Wq \rangle = \langle p, Pq \rangle = \int_G F(\rho(g)) \, dg . $$
 Il primo membro dista al più $\frac14$ da $1$, mentre quello di destra dista al più $\frac14$ da $0$. Questa è una contraddizione. Quindi $u_V \in \rho(G)$.
 
@@ -211,11 +211,11 @@ Il primo membro dista al più $\frac14$ da $1$, mentre quello di destra dista al
 ::: solution exr:pewe-planes
 Sia $h$ un passo e sia $T = \operatorname{tr} h = n - 2a$. La legge di $h$ non cambia se coniughiamo $h$ con un elemento di $O(n)$. Poni $n \ge 10$.
 
-1\. La media di $h$ su $\mathbb{C}^n$ commute con $O(n)$. Una matrice che commute con tutte le matrici diagonali a elementi $\pm 1$ è diagonale. Se commuta anche con le matrici di permutazione, è scalare. Quindi la media è $r_1I$ con $r_1 = 1 - \frac{2a}n$. I passi sono indipendenti, quindi la media del prodotto è $r_1^mI$ e la sua traccia $nr_1^m$ è la media di $T_m$.
+1\. La media di $h$ su $\mathbb{C}^n$ commuta con $O(n)$. Una matrice che commuta con tutte le matrici diagonali a elementi $\pm 1$ è diagonale. Se commuta anche con le matrici di permutazione, è scalare. Quindi la media è $r_1I$ con $r_1 = 1 - \frac{2a}n$. I passi sono indipendenti, quindi la media del prodotto è $r_1^mI$ e la sua traccia $nr_1^m$ è la media di $T_m$.
 
 2\. Identifica $\mathbb{C}^n \otimes \mathbb{C}^n$ con le matrici $n \times n$ $X$, dove $h$ agisce con $hXh^{\top}$. La traccia di questa azione è $T^2$. Le tre parti invarianti sono $\mathbb{C}I$, le matrici antisimmetriche $\Lambda$ e le matrici simmetriche $S$ di traccia $0$. Sia $Q$ la media dell'azione di $h$.
 
-*$Q$ è uno scalare su $\Lambda$.* La matrice diagonale con entrate $\varepsilon_i = \pm 1$ moltiplica $E_{ij} - E_{ji}$ per $\varepsilon_i\varepsilon_j$. Queste funzioni di $\varepsilon$ sono diverse per coppie diverse $i < j$. Quindi $Q$ è diagonale in questa base. Le matrici di permutazione permutano la base a meno di segno, quindi tutte le entrate diagonali sono uguali.
+*$Q$ è uno scalare su $\Lambda$.* La matrice diagonale con elementi $\varepsilon_i = \pm 1$ moltiplica $E_{ij} - E_{ji}$ per $\varepsilon_i\varepsilon_j$. Queste funzioni di $\varepsilon$ sono diverse per coppie diverse $i < j$. Quindi $Q$ è diagonale in questa base. Le matrici di permutazione permutano la base a meno di segno, quindi tutti gli elementi diagonali sono uguali.
 
 *$Q$ è uno scalare su $S$.* Allo stesso modo $Q$ è uno scalare $s$ sull'ambiente generato dalle $E_{ij} + E_{ji}$ con $i < j$. La rotazione di $45^\circ$ nel piano delle prime due coordinate trasforma $E_{11} - E_{22}$ in $E_{12} + E_{21}$. Quindi $Q = s$ anche su $E_{11} - E_{22}$ e, per mutamento di indici, su ogni $E_{ii} - E_{jj}$. Queste matrici generano le matrici diagonali di traccia $0$.
 

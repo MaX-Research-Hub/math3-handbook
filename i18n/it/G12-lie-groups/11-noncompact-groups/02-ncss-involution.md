@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Una matrice reale è la somma di una parte antisimmetrica e di una parte simmetrica. L'applicazione $\theta X = -X^T$ vale $1$ sulla prima parte e $-1$ sulla seconda, ed è un automorfismo di $\mathfrak{sl}(n, \mathbb{R})$. Cerchiamo un'applicazione simile su ogni algebra semisemplice $\mathfrak{g}$. La forma di Killing ci dice che cosa significa «simmetrica».
+Una matrice reale è la somma di una parte antisimmetrica e di una parte simmetrica. L'applicazione $\theta X = -X^T$ vale $1$ sulla prima parte e $-1$ sulla seconda, e è un automorfismo di $\mathfrak{sl}(n, \mathbb{R})$. Cerchiamo un'applicazione simile su ogni algebra semisemplice $\mathfrak{g}$. La forma di Killing ci dice che cosa significa «simmetrica».
 
 ::: definition def:ncss-cartan-involution (Involuzione di Cartan)
 Un'**involuzione di Cartan** di $\mathfrak{g}$ è un automorfismo $\theta$ con $\theta^2 = 1$ per cui la forma simmetrica
@@ -29,7 +29,7 @@ Sia $\theta$ un'involuzione di Cartan di $\mathfrak{g}$.
 :::
 
 ::: proof
-1\. Scrivi $X = \frac12(X + \theta X) + \frac12(X - \theta X)$. Le relazioni tra i parentesi seguono da $\theta[X, Y] = [\theta X, \theta Y]$.
+1\. Scrivi $X = \frac12(X + \theta X) + \frac12(X - \theta X)$. Le relazioni tra le parentesi seguono da $\theta[X, Y] = [\theta X, \theta Y]$.
 
 2\. Su $\mathfrak{k}$ si ha $\kappa = -\kappa_\theta$, e su $\mathfrak{p}$ si ha $\kappa = \kappa_\theta$. Per $X \in \mathfrak{k}$ e $Y \in \mathfrak{p}$ il numero $\kappa(X, Y) = \kappa(\theta X, \theta Y) = -\kappa(X, Y)$ è $0$.
 
@@ -45,7 +45,7 @@ Sia $\mathfrak{g} \ne 0$ un'algebra di Lie reale di matrici complesse $n \times 
 :::
 
 ::: proof
-L'applicazione $\theta$ è un automorfismo di $\mathfrak{g}$, poiché $-[X, Y]^* = [X^*, Y^*]$. Su $\mathfrak{g}$ usa il prodotto scalare $\langle X, Y \rangle = \operatorname{Re}\operatorname{tr}(XY^*)$. Allora $\langle [X, Y], Z \rangle = \operatorname{Re}\operatorname{tr}(XYZ^* - YXZ^*) = \langle Y, [X^*, Z] \rangle$, quindi $\operatorname{ad} X^*$ è la trasposta di $\operatorname{ad} X$. Quindi $-\kappa(X, \theta X) = \operatorname{tr}(\operatorname{ad} X\,(\operatorname{ad} X)^T)$ è la somma dei quadrati delle voci di $\operatorname{ad} X$ in una base ortonormale. È positiva a meno che $X$ non appartenga al centro $0$. Quindi $\kappa$ non è degenere, $\mathfrak{g}$ è semisemplice (@thm:kill-cartan-semisimple) e $\kappa_\theta$ è definita positiva.
+L'applicazione $\theta$ è un automorfismo di $\mathfrak{g}$, poiché $-[X, Y]^* = [X^*, Y^*]$. Su $\mathfrak{g}$ usa il prodotto scalare $\langle X, Y \rangle = \operatorname{Re}\operatorname{tr}(XY^*)$. Allora $\langle [X, Y], Z \rangle = \operatorname{Re}\operatorname{tr}(XYZ^* - YXZ^*) = \langle Y, [X^*, Z] \rangle$, quindi $\operatorname{ad} X^*$ è la trasposta di $\operatorname{ad} X$. Quindi $-\kappa(X, \theta X) = \operatorname{tr}(\operatorname{ad} X\,(\operatorname{ad} X)^T)$ è la somma dei quadrati degli elementi di $\operatorname{ad} X$ in una base ortonormale. È positiva a meno che $X$ non appartenga al centro $0$. Quindi $\kappa$ non è degenere, $\mathfrak{g}$ è semisemplice (@thm:kill-cartan-semisimple) e $\kappa_\theta$ è definita positiva.
 :::
 
 ::: example ex:ncss-involutions (Due involuzioni)
@@ -67,10 +67,10 @@ La complessificazione di $\mathfrak{g}$ ha una [[compact-real-form|forma reale c
 Ogni algebra di Lie reale semisemplice $\mathfrak{g} \ne 0$ ammette un'involuzione di Cartan.
 :::
 
-*Traccia:* $\mathfrak{g}$ e la forma compatta forniscono due coniugazioni $\sigma$ e $\tau$ di $\mathfrak{g}_{\mathbb{C}}$. Se commutano, $\tau$ conserva $\mathfrak{g}$ ed è l'involuzione cercata. In caso contrario, il loro prodotto $N = \sigma\tau$ non è la propria inversa. È autoaggiunto, e una radice di $N^2$ corregge $\tau$.
+*Traccia:* $\mathfrak{g}$ e la forma compatta forniscono due coniugazioni $\sigma$ e $\tau$ di $\mathfrak{g}_{\mathbb{C}}$. Se commutano, $\tau$ conserva $\mathfrak{g}$ e è l'involuzione cercata. In caso contrario, il loro prodotto $N = \sigma\tau$ non è la propria inversa. È autoaggiunto, e una radice di $N^2$ corregge $\tau$.
 
 ::: proof
-*Le due coniugazioni.* Sia $\mathfrak{l} = \mathfrak{g}_{\mathbb{C}}$. La sua forma di Killing è l'estensione bilineare complessa di $\kappa$, e indichiamo ancora con $\kappa$ questa forma. Non è degenere, quindi $\mathfrak{l}$ è semisemplice. Sia $\sigma(X + iY) = X - iY$ per $X, Y \in \mathfrak{g}$. Per il @thm:ccls-compact-form esiste una sottoalgebra reale $\mathfrak{u}$ con $\mathfrak{l} = \mathfrak{u} \oplus i\mathfrak{u}$ su cui $\kappa$ è definita negativa. Sia $\tau(U + iV) = U - iV$ per $U, V \in \mathfrak{u}$. Tutte e due le applicazioni sono antilineari, conservano i parentesi di Lie e hanno quadrato uguale a $1$. Se $\omega$ è una delle due, allora $\operatorname{ad}\omega x = \omega\operatorname{ad} x\,\omega$, quindi $\kappa(\omega x, \omega y) = \overline{\kappa(x, y)}$. La forma $\langle x, y \rangle = -\kappa(x, \tau y)$ è hermitiana, e $\langle U + iV, U + iV \rangle = -\kappa(U, U) - \kappa(V, V)$. Quindi è definita positiva.
+*Le due coniugazioni.* Sia $\mathfrak{l} = \mathfrak{g}_{\mathbb{C}}$. La sua forma di Killing è l'estensione bilineare complessa di $\kappa$, e indichiamo ancora con $\kappa$ questa forma. Non è degenere, quindi $\mathfrak{l}$ è semisemplice. Sia $\sigma(X + iY) = X - iY$ per $X, Y \in \mathfrak{g}$. Per il @thm:ccls-compact-form esiste una sottoalgebra reale $\mathfrak{u}$ con $\mathfrak{l} = \mathfrak{u} \oplus i\mathfrak{u}$ su cui $\kappa$ è definita negativa. Sia $\tau(U + iV) = U - iV$ per $U, V \in \mathfrak{u}$. Tutte e due le applicazioni sono antilineari, conservano le parentesi di Lie e hanno quadrato uguale a $1$. Se $\omega$ è una delle due, allora $\operatorname{ad}\omega x = \omega\operatorname{ad} x\,\omega$, quindi $\kappa(\omega x, \omega y) = \overline{\kappa(x, y)}$. La forma $\langle x, y \rangle = -\kappa(x, \tau y)$ è hermitiana, e $\langle U + iV, U + iV \rangle = -\kappa(U, U) - \kappa(V, V)$. Quindi è definita positiva.
 
 *L'operatore $N$.* L'applicazione $N = \sigma\tau$ è un automorfismo lineare complesso di $\mathfrak{l}$, e $N^{-1} = \tau\sigma$. È autoaggiunto: $\langle Nx, y \rangle = -\kappa(Nx, \tau y) = -\kappa(x, \tau\sigma\tau y) = \langle x, Ny \rangle$. Esiste quindi una base $x_1, \dots, x_m$ di $\mathfrak{l}$ con $Nx_i = \lambda_ix_i$ e $\lambda_i \ne 0$ reali. Per $t \in \mathbb{R}$ sia $P^t$ l'applicazione lineare definita da $P^tx_i = |\lambda_i|^{2t}x_i$. Allora $P^sP^t = P^{s + t}$, $P^1 = N^2$ e $P^t$ commuta con $N$.
 
@@ -78,7 +78,7 @@ Ogni algebra di Lie reale semisemplice $\mathfrak{g} \ne 0$ ammette un'involuzio
 
 *Coniugazione con $\sigma$ e $\tau$.* Si ha $\tau N\tau = \tau\sigma = N^{-1}$ e $\sigma N\sigma = \tau\sigma = N^{-1}$. Quindi $\tau$ e $\sigma$ mandano l'autospazio di $N^2$ relativo al valore $\mu > 0$ in quello relativo a $\mu^{-1}$. Quindi $\tau P^t\tau = P^{-t}$ e $\sigma P^t\sigma = P^{-t}$.
 
-*La coniugazione corretta.* Sia $\tau' = P^{1/4}\tau P^{-1/4}$. Questa è il coniugio per la forma reale compatta $P^{1/4}\mathfrak{u}$. Poiché $\tau P^{-1/4} = P^{1/4}\tau$, si ha $\tau' = P^{1/2}\tau$. Quindi $\sigma\tau' = \sigma P^{1/2}\tau = P^{-1/2}N$ e $\tau'\sigma = P^{1/2}\tau\sigma = P^{1/2}N^{-1}$. I due sono uguali, perché $N^2 = P$. Quindi $\tau'$ commute con $\sigma$ e lascia invariante $\mathfrak{g} = \{x : \sigma x = x\}$. Sia $\theta$ la restrizione di $\tau'$ a $\mathfrak{g}$, un automorfismo con $\theta^2 = 1$. Per $X \ne 0$ in $\mathfrak{g}$ sia $y = P^{-1/4}X$. Allora $-\kappa(X, \theta X) = -\kappa(P^{1/4}y, P^{1/4}\tau y) = \langle y, y \rangle > 0$.
+*La coniugazione corretta.* Sia $\tau' = P^{1/4}\tau P^{-1/4}$. Questa è il coniugio per la forma reale compatta $P^{1/4}\mathfrak{u}$. Poiché $\tau P^{-1/4} = P^{1/4}\tau$, si ha $\tau' = P^{1/2}\tau$. Quindi $\sigma\tau' = \sigma P^{1/2}\tau = P^{-1/2}N$ e $\tau'\sigma = P^{1/2}\tau\sigma = P^{1/2}N^{-1}$. I due sono uguali, perché $N^2 = P$. Quindi $\tau'$ commuta con $\sigma$ e lascia invariante $\mathfrak{g} = \{x : \sigma x = x\}$. Sia $\theta$ la restrizione di $\tau'$ a $\mathfrak{g}$, un automorfismo con $\theta^2 = 1$. Per $X \ne 0$ in $\mathfrak{g}$ sia $y = P^{-1/4}X$. Allora $-\kappa(X, \theta X) = -\kappa(P^{1/4}y, P^{1/4}\tau y) = \langle y, y \rangle > 0$.
 :::
 
 ## Unicità {#sec:ncss-uniqueness}

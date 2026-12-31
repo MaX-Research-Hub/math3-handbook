@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-L'applicazione $\rho \colon SU(2) \to SO(3)$ è un [[covering-map|morfismo di rivestimento]] ed è un omomorfismo, e $SU(2)$ è semplicemente connesso. Mostriamo che ogni gruppo di Lie connesso $G$ ammette un simile rivestimento. Il [[universal-cover|rivestimento universale]] di G5 è uno spazio; qui diventa un gruppo.
+L'applicazione $\rho \colon SU(2) \to SO(3)$ è un [[covering-map|omomorfismo di rivestimento]] e è un omomorfismo, e $SU(2)$ è semplicemente connesso. Mostriamo che ogni gruppo di Lie connesso $G$ ammette un simile rivestimento. Il [[universal-cover|rivestimento universale]] di G5 è uno spazio; qui diventa un gruppo.
 
 ## Omomorfismi che sono rivestimenti
 
@@ -14,7 +14,7 @@ L'applicazione $\rho \colon SU(2) \to SO(3)$ è un [[covering-map|morfismo di ri
 Siano $G$ e $H$ gruppi di Lie connessi e sia $F \colon G \to H$ un omomorfismo di gruppi di Lie tale che $dF_e \colon \mathfrak{g} \to \mathfrak{h}$ sia biiettivo.
 
 1. $F$ è suriettiva e $\ker F$ è un sottogruppo discreto del centro di $G$.
-2. $F$ è un morfismo di rivestimento.
+2. $F$ è un omomorfismo di rivestimento.
 3. Se $H$ è semplicemente connesso, allora $F$ è un isomorfismo.
 :::
 
@@ -30,7 +30,7 @@ Questi insiemi aperti sono a due a due disgiunti: se $nxw = n'xw'$, allora $w^{-
 
 ## Il rivestimento come gruppo
 
-Sia $G$ un gruppo di Lie connesso. Come varietà è connesso per archi, localmente connesso per archi e [[semilocally-simply-connected|semilocalmente semplicemente connesso]]. Quindi ammette un rivestimento universale $p \colon \widetilde G \to G$ per il @thm:covr-universal: un morfismo di rivestimento con $\widetilde G$ semplicemente connesso.
+Sia $G$ un gruppo di Lie connesso. Come varietà è connesso per archi, localmente connesso per archi e [[semilocally-simply-connected|semilocalmente semplicemente connesso]]. Quindi ammette un rivestimento universale $p \colon \widetilde G \to G$ per il @thm:covr-universal: un omomorfismo di rivestimento con $\widetilde G$ semplicemente connesso.
 
 ::: theorem thm:lcor-universal-cover-group (Il gruppo di rivestimento universale) {lean="none: Mathlib has no universal cover of a space"}
 Sia $G$ un gruppo di Lie connesso, $p \colon \widetilde G \to G$ il suo rivestimento universale e $\tilde e$ un punto di $\widetilde G$ con $p(\tilde e) = e$.
@@ -48,11 +48,11 @@ Chiamiamo $\widetilde G$ con questa struttura il **gruppo di rivestimento univer
 
 *Passo 2: le leggi di gruppo.* Le applicazioni $(x, y, z) \mapsto \tilde m(\tilde m(x, y), z)$ e $(x, y, z) \mapsto \tilde m(x, \tilde m(y, z))$ sono sollevamenti della stessa applicazione $(x, y, z) \mapsto p(x)p(y)p(z)$ e coincidono in $(\tilde e, \tilde e, \tilde e)$. Due sollevamenti su uno spazio connesso che coincidono in un punto sono uguali (@prop:covr-unique-lift). Quindi $\tilde m$ è associativa. Le applicazioni $x \mapsto \tilde m(x, \tilde e)$, $x \mapsto \tilde m(\tilde e, x)$ e $x \mapsto x$ sono sollevamenti di $p$ che fissano $\tilde e$, quindi sono uguali. Le applicazioni $x \mapsto \tilde m(x, \tilde\iota(x))$ e $x \mapsto \tilde m(\tilde\iota(x), x)$ sono sollevamenti dell'applicazione costante $e$ con valore $\tilde e$ in $\tilde e$, quindi sono costanti. Quindi $\widetilde G$ è un gruppo con prodotto e inversi continui, e $p$ è un omomorfismo.
 
-*Passo 3: la struttura liscia.* Come rivestimento di uno spazio di Hausdorff, $\widetilde G$ è di Hausdorff. Ciascun punto ha un intorno aperto che $p$ manda omeomorphicamente sul dominio di una carta di $G$. Queste applicazioni, seguite dalle carte di $G$, sono carte di $\widetilde G$. Le loro funzioni di transizione sono funzioni di transizione di $G$, quindi sono lisce.
+*Passo 3: la struttura liscia.* Come rivestimento di uno spazio di Hausdorff, $\widetilde G$ è di Hausdorff. Ogni punto ha un intorno aperto che $p$ manda omeomorphicamente sul dominio di una carta di $G$. Queste applicazioni, seguite dalle carte di $G$, sono carte di $\widetilde G$. Le loro funzioni di transizione sono funzioni di transizione di $G$, quindi sono lisce.
 
-Serve una base numerabile. Sia $K$ un intorno compatto di $\tilde e$ con $K = K^{-1}$. L'unione degli insiemi $K^j$ dei prodotti di $j$ elementi di $K$ è un sottogruppo aperto, quindi è anche chiuso, ed è $\widetilde G$ perché $\widetilde G$ è connesso. Ciascun $K^j$ è compatto, quindi un numero finito di domini di carte lo copre. Quindi un numero numerabile di domini copre $\widetilde G$, e ognuno ha una base numerabile.
+Serve una base numerabile. Sia $K$ un intorno compatto di $\tilde e$ con $K = K^{-1}$. L'unione degli insiemi $K^j$ dei prodotti di $j$ elementi di $K$ è un sottogruppo aperto, quindi è anche chiuso, e è $\widetilde G$ perché $\widetilde G$ è connesso. Ogni $K^j$ è compatto, quindi un numero finito di domini di carte lo copre. Quindi un numero numerabile di domini copre $\widetilde G$, e ognuno ha una base numerabile.
 
-Con questa struttura $p$ è un diffeomorfismo locale. Vicino a ciascun punto $\tilde m$ è $(x, y) \mapsto p(x)p(y)$ seguito da un inverso locale di $p$. Quindi $\tilde m$ è liscia, e allo stesso modo $\tilde\iota$ lo è.
+Con questa struttura $p$ è un diffeomorfismo locale. Vicino a ogni punto $\tilde m$ è $(x, y) \mapsto p(x)p(y)$ seguito da un inverso locale di $p$. Quindi $\tilde m$ è liscia, e allo stesso modo $\tilde\iota$ lo è.
 
 *Passo 4: unicità.* In qualsiasi struttura come nella parte 1, il prodotto e l'inverso sono sollevamenti con valore $\tilde e$ in $\tilde e$, quindi sono $\tilde m$ e $\tilde\iota$. Le carte sono fissate perché $p$ è un diffeomorfismo locale. Questo dimostra la parte 1. La parte 2 è il @lem:lcor-covering-hom.
 

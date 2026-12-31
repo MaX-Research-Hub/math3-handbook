@@ -14,7 +14,7 @@ Tre reticoli casuali con celle di area $1$, e una regione di area $5$. I punti g
 
 I reticoli con celle di volume $1$ in $\mathbb{R}^n$ sono i punti dello spazio $X_n = SL(n, \mathbb{R})/SL(n, \mathbb{Z})$. Una legge uniforme su $X_n$ è una misura invariante di massa totale $1$. Esiste perché il gruppo discreto $SL(n, \mathbb{Z})$ è grande in $SL(n, \mathbb{R})$: è un reticolo in questo gruppo di Lie. Questo capitolo dimostra il teorema, e usa lo spazio $X_n$ per studiare vettori corti, forme quadratiche e approssimazione con frazioni.
 
-La Sezione 12.1 rende precisa la domanda. La Sezione 12.2 definisce un reticolo in un gruppo di Lie. Le Sezioni 12.3 e 12.4 dimostrano che $SL(2, \mathbb{Z})$ e $SL(n, \mathbb{Z})$ sono reticoli, mediante la riduzione di basi. La Sezione 12.5 determina gli underinsiemi compatti di $X_n$, e la Sezione 12.6 il numero medio di punti in una regione. La Sezione 12.7 costruisce un reticolo con quoziente compatto. Nella Sezione 12.8 le orbite di un flusso su $X_2$ misurano quanto bene un numero reale è approssimato da frazioni. La Sezione 12.9 contiene gli algoritmi.
+La Sezione 12.1 rende precisa la domanda. La Sezione 12.2 definisce un reticolo in un gruppo di Lie. Le Sezioni 12.3 e 12.4 dimostrano che $SL(2, \mathbb{Z})$ e $SL(n, \mathbb{Z})$ sono reticoli, con la riduzione di basi. La Sezione 12.5 determina gli underinsiemi compatti di $X_n$, e la Sezione 12.6 il numero medio di punti in una regione. La Sezione 12.7 costruisce un reticolo con quoziente compatto. Nella Sezione 12.8 le orbite di un flusso su $X_2$ misurano quanto bene un numero reale è approssimato da frazioni. La Sezione 12.9 contiene gli algoritmi.
 
 ## Obiettivi
 
@@ -22,7 +22,7 @@ Dopo questo capitolo potrai:
 
 - decidere nei casi semplici se un sottogruppo discreto è un reticolo, e calcolare il suo covolume;
 - ridurre una base di un reticolo piano e trovare il suo punto nel dominio modulare;
-- dimostrare che $SL(n, \mathbb{Z})$ è un reticolo in $SL(n, \mathbb{R})$ mediante un insieme di Siegel;
+- dimostrare che $SL(n, \mathbb{Z})$ è un reticolo in $SL(n, \mathbb{R})$ con un insieme di Siegel;
 - usare il criterio di Mahler per dimostrare che un insieme di reticoli ha chiusura compatta;
 - calcolare valori medi su reticoli casuali con la formula di Siegel;
 - tradurre una domanda su approssimazione con frazioni in una domanda su un'orbita in $X_2$.

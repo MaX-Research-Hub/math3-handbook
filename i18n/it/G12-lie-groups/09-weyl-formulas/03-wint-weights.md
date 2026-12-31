@@ -19,7 +19,7 @@ Il **reticolo dei coratteri** di $T$ è $X_*(T) = \{H \in i\mathfrak{t} : \exp(2
 
 ::: definition def:wint-integral-weights (Pesi interi)
 Un **peso analiticamente intero** di $T$ è un elemento di
-$$ X^*(T) = \{\lambda \in i\mathfrak{t}^* : \lambda(H) \in \mathbb{Z} \text{ for all } H \in X_*(T)\} . $$ {#eq:wint-integral}
+$$ X^*(T) = \{\lambda \in i\mathfrak{t}^* : \lambda(H) \in \mathbb{Z} \text{ per ogni } H \in X_*(T)\} . $$ {#eq:wint-integral}
 è dominante se $\lambda(\alpha^\vee) \ge 0$ per ogni $\alpha \in \Phi^+$.
 :::
 
@@ -27,7 +27,7 @@ $$ X^*(T) = \{\lambda \in i\mathfrak{t}^* : \lambda(H) \in \mathbb{Z} \text{ for
 :::
 
 Questi sono i reticoli dell'@eq:mtor-lattices, e tutti e due hanno rango $\dim T$. Nell'A9 un peso è intero se i suoi valori sulle coroot sono interi. Scrivi
-$$ P = \{\lambda \in i\mathfrak{t}^* : \lambda(\alpha^\vee) \in \mathbb{Z} \text{ for all } \alpha \in \Phi\} . $$ {#eq:wint-algebraic}
+$$ P = \{\lambda \in i\mathfrak{t}^* : \lambda(\alpha^\vee) \in \mathbb{Z} \text{ per ogni } \alpha \in \Phi\} . $$ {#eq:wint-algebraic}
 Se $G$ è semisemplice, questo è il [[weight-lattice|reticolo dei pesi]] di A9. dipende solo dall'algebra di Lie. Il reticolo $X^*(T)$ dipende dal gruppo.
 
 ::: proposition prop:wint-lattices (Tre reticoli) {lean="none: the statement uses the roots of a compact Lie group, which this library has not defined yet"}
@@ -40,7 +40,7 @@ Le radici sono pesi della rappresentazione $\operatorname{Ad}$, quindi $\Phi \su
 Poiché $G$ è semisemplice, $\mathfrak{z} = 0$, e la base $\alpha_1, \dots, \alpha_\ell$ è una base di $i\mathfrak{t}^*$ (@prop:mtor-roots-a9). Quindi $\mathbb{Z}\Phi$ è un reticolo di rango $\ell = \dim T$. Le riflessioni nei mirror degli $\alpha_i$ producono ogni radice dalla base (@thm:wgrp-generated), e $s_i\beta = \beta - \beta(\alpha_i^\vee)\alpha_i$. Le coroot $\alpha_1^\vee, \dots, \alpha_\ell^\vee$ formano una base di $i\mathfrak{t}$. Quindi i $\lambda$ con valori interi su di esse formano un reticolo di rango $\ell$, e $P$ vi è contenuto. Quindi $P$ è un reticolo, e un sottogruppo di $P$ con lo stesso rango ha indice finito in $P$.
 :::
 
-Se $G$ ha un centro di dimensione positiva, allora le due inclusioni valgono ancora, ma $\mathbb{Z}\Phi$ ha rango minore e $P$ non è un reticolo. Per $U(n)$ le radici generano solo uno spazio di dimensione $n - 1$. I multipli $c(\theta_1 + \dots + \theta_n)$ con $c$ reale stanno tutti in $P$. Il reticolo $X^*(T)$ consiste dei $\lambda = \lambda_1\theta_1 + \dots + \lambda_n\theta_n$ con $\lambda_j$ interi, e $\lambda$ è dominante esattamente se $\lambda_1 \ge \dots \ge \lambda_n$. Sono ammesse voci negative. Scrivi anche $\lambda = (\lambda_1, \dots, \lambda_n)$.
+Se $G$ ha un centro di dimensione positiva, allora le due inclusioni valgono ancora, ma $\mathbb{Z}\Phi$ ha rango minore e $P$ non è un reticolo. Per $U(n)$ le radici generano solo uno spazio di dimensione $n - 1$. I multipli $c(\theta_1 + \dots + \theta_n)$ con $c$ reale stanno tutti in $P$. Il reticolo $X^*(T)$ consiste dei $\lambda = \lambda_1\theta_1 + \dots + \lambda_n\theta_n$ con $\lambda_j$ interi, e $\lambda$ è dominante esattamente se $\lambda_1 \ge \dots \ge \lambda_n$. Sono ammessi elementi negative. Scrivi anche $\lambda = (\lambda_1, \dots, \lambda_n)$.
 
 ::: example ex:wint-lattices (Rango uno e rango due)
 *$SU(2)$ e $SO(3)$.* Tutti e due i gruppi hanno una coppia di radici $\pm\alpha$, e $P = \mathbb{Z}\frac\alpha2$. Per $SU(2)$ la coroot $\operatorname{diag}(1, -1)$ è una base di $X_*(T)$, quindi $X^*(T) = P$. Per $SO(3)$ la coroot è il doppio di un elemento di base, quindi $X^*(T) = \mathbb{Z}\alpha$. Qui $\rho = \frac\alpha2$, e per $SO(3)$ esso *non* sta in $X^*(T)$.
@@ -55,16 +55,16 @@ I pesi di $SU(3)$. I punti grandi sono i punti del reticolo delle radici $\mathb
 ## I pesi di una rappresentazione
 
 Sia $V$ una rappresentazione di $G$. Gli elementi di $T$ agiscono come operatori unitari che commutano tra loro, quindi $V$ è la somma ortogonale degli spazi
-$$ V_\mu = \{v \in V : tv = e^\mu(t)v \text{ for all } t \in T\} , \qquad \mu \in X^*(T) . $$ {#eq:wint-weight-spaces}
+$$ V_\mu = \{v \in V : tv = e^\mu(t)v \text{ per ogni } t \in T\} , \qquad \mu \in X^*(T) . $$ {#eq:wint-weight-spaces}
 I $\mu$ con $V_\mu \ne 0$ sono i pesi di $V$, e $\dim V_\mu$ è la moltiplicità di $\mu$. Quindi su $T$ il carattere è una somma finita con coefficienti interi,
-$$ \chi_V|_T = \sum_{\mu} (\dim V_\mu)\, e^\mu , \qquad \dim V_{w\mu} = \dim V_\mu \;\; \text{for } w \in W . $$ {#eq:wint-character-sum}
+$$ \chi_V|_T = \sum_{\mu} (\dim V_\mu)\, e^\mu , \qquad \dim V_{w\mu} = \dim V_\mu \;\; \text{per } w \in W . $$ {#eq:wint-character-sum}
 Per la seconda uguaglianza sia $w = nT$. Allora $nV_\mu = V_{w\mu}$, perché $tnv = n(n^{-1}tn)v = e^\mu(w^{-1}t)nv = e^{w\mu}(t)nv$.
 
 Per il @thm:mtor-conjugacy il carattere è noto su $G$ quando lo è su $T$. Quindi per il @cor:pewe-characters i pesi di $V$ con le loro moltiplicità determinano $V$ a meno di isomorfismo. I pesi di $\mathbb{C}^n$ sotto $U(n)$ sono $\theta_1, \dots, \theta_n$. I pesi di $\mathfrak{g}_{\mathbb{C}}$ sotto $\operatorname{Ad}$ sono le radici, ognuna una volta, e $0$ con moltiplicità $\dim T$.
 
 ## L'ordine
 
-Per $\mu, \lambda \in i\mathfrak{t}^*$ scriviamo $\mu \le \lambda$ se $\lambda - \mu = k_1\alpha_1 + \dots + k_\ell\alpha_\ell$ con interi $k_i \ge 0$. Questo è l'ordine parziale di A9. Per i pesi $\mu, \lambda \in X^*(T)$ di $U(n)$ questo significa che le somme di tutte le voci coincidono, e che $\mu_1 + \dots + \mu_j \le \lambda_1 + \dots + \lambda_j$ per ogni $j$. Se $G$ è un toro, allora $\mu \le \lambda$ solo se $\mu = \lambda$.
+Per $\mu, \lambda \in i\mathfrak{t}^*$ scriviamo $\mu \le \lambda$ se $\lambda - \mu = k_1\alpha_1 + \dots + k_\ell\alpha_\ell$ con interi $k_i \ge 0$. Questo è l'ordine parziale di A9. Per i pesi $\mu, \lambda \in X^*(T)$ di $U(n)$ questo significa che le somme di tutti gli elementi coincidono, e che $\mu_1 + \dots + \mu_j \le \lambda_1 + \dots + \lambda_j$ per ogni $j$. Se $G$ è un toro, allora $\mu \le \lambda$ solo se $\mu = \lambda$.
 
 ::: lemma lem:wint-dominant (Pesi dominanti e orbite) {lean="none: the statement uses dominant weights, which this library has not defined yet"}
 1. Ogni orbita di $W$ in $X^*(T)$ contiene esattamente un peso dominante.

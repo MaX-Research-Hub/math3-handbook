@@ -30,4 +30,4 @@ reviewed_by: ""
 | $\Phi$, $\mathfrak{g}_\alpha$ | le radici e lo spazio radice di $\alpha$ | @sec:mtor-roots |
 | $\alpha^\vee$, $s_\alpha$ | la corradice e la riflessione di $\alpha$ | @sec:mtor-roots |
 | $\varphi_\alpha$, $n_\alpha$ | l'omomorfismo $SU(2) \to G$ di $\alpha$ e l'immagine di $J$ | @sec:mtor-roots |
-| $U_\alpha$, $K_\alpha$ | il nucleo di $e^\alpha$ in $T$ e il centralizzatore della sua componente identica | @sec:mtor-classical |
+| $U_\alpha$, $K_\alpha$ | il nucleo di $e^\alpha$ in $T$ e il centralizzatore della sua componente dell'identità | @sec:mtor-classical |

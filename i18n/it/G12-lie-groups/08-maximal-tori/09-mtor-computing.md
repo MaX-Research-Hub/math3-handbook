@@ -13,7 +13,8 @@ $$ Qx = cx + sy , \qquad Qy = \tfrac1s\big( Q(Qx) - c\,Qx \big) = \tfrac1s\big( 
 Quindi $Q$ ruota questo piano dell'angolo $\theta$ con $\cos\theta = c$ e $\sin\theta = s$.
 
 ::: algorithm alg:mtor-torus-form (I piani e gli angoli di una rotazione)
-Input: $Q \in SO(m)$ con $m = 2n$ oppure $m = 2n + 1$. Output: $P \in SO(m)$ e angoli tali che $P^{\mathsf T}QP = R(\theta_1, \dots, \theta_n)$.
+In ingresso: $Q \in SO(m)$ con $m = 2n$ oppure $m = 2n + 1$.
+In uscita: $P \in SO(m)$ e angoli tali che $P^{\mathsf T}QP = R(\theta_1, \dots, \theta_n)$.
 
 1. Trova una base ortonormale di autovettori di $\frac12(Q + Q^{\mathsf T})$. Parti da un elenco vuota $L$ di vettori.
 2. Sottrai da ogni autovettore la sua proiezione sullo spazio generato da $L$. Sia $x$ il risultato più lungo, normalizzato a lunghezza $1$.
@@ -67,10 +68,11 @@ Fissa un toro massimale $T_0$ con algebra di Lie $\mathfrak{t}_0$. Per il @thm:m
 
 Scegli un prodotto scalare su $\mathfrak{g}$ invariante da $\operatorname{Ad}(G)$. Allora $\operatorname{ad} X$ è antisimmetrico e $(\operatorname{ad} X)^2$ è simmetrico. Per $X$ come nella @prop:mtor-random gli autospazi di $(\operatorname{ad} X)^2$ sono $\mathfrak{t}$ e un piano per ogni coppia $\pm\alpha$. Se $y, z$ è una base ortonormale del piano, allora per $H \in \mathfrak{t}$
 $$ [H, y] = a(H)z , \qquad [H, z] = -a(H)y , \qquad [H, y - iz] = ia(H)(y - iz) . $$ {#eq:mtor-real-plane}
-Quindi $y - iz$ genera lo spazio radicale della radice $\alpha$ con $\alpha(H) = ia(H)$, e $\alpha(-iH) = a(H)$.
+Quindi $y - iz$ genera lo spazio della radice della radice $\alpha$ con $\alpha(H) = ia(H)$, e $\alpha(-iH) = a(H)$.
 
 ::: algorithm alg:mtor-maximal-torus (Un toro massimale e le sue radici)
-Input: una base ortonormale di $\mathfrak{g}$ rispetto a un prodotto scalare invariante. Output: una base ortonormale $H_1, \dots, H_r$ di una sott'algebra abeliana massimale $\mathfrak{t}$, e i numeri $\alpha(-iH_j)$ per tutte le radici.
+In ingresso: una base ortonormale di $\mathfrak{g}$ rispetto a un prodotto scalare invariante.
+In uscita: una base ortonormale $H_1, \dots, H_r$ di una sott'algebra abeliana massimale $\mathfrak{t}$, e i numeri $\alpha(-iH_j)$ per tutte le radici.
 
 1. Scegli le coordinate di $X$ come numeri normali indipendenti. Calcola la matrice $A$ di $\operatorname{ad} X$ e gli autovettori di $A^2$.
 2. Gli autovettori con autovalore $0$ sono la base $H_1, \dots, H_r$ di $\mathfrak{t}$.

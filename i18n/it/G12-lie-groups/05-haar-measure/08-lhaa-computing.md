@@ -83,7 +83,7 @@ Un test con numeri casuali deve tenere conto del caso. La media di $N$ risultati
 | $4$ | $0.2493$ | $0.2500$ | $0.1240$ | $0.1250$ |
 | $5$ | $0.2010$ | $0.2000$ | $0.0858$ | $0.0857$ |
 
-Tutti e sei i valori differiscono dai numeri esatti per meno di $2$ errori standard. Le voci di $Q^{\mathsf{T}}Q - I$ sono in valore assoluto al più $10^{-12}$, e circa la metà dei determinanti è $1$.
+Tutti e sei i valori differiscono dai numeri esatti per meno di $2$ errori standard. Gli elementi di $Q^{\mathsf{T}}Q - I$ sono in valore assoluto al più $10^{-12}$, e circa la metà dei determinanti è $1$.
 :::
 
 ::: check chk:lhaa-computing

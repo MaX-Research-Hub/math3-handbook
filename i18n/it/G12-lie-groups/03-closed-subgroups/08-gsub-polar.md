@@ -9,7 +9,7 @@ reviewed_by: ""
 A2 scrive ogni matrice invertibile in un unico modo come $A = UP$ con $U$ unitaria e $P$ definita positiva (@thm:spec-polar). Per molti gruppi di matrici tutti e due i fattori restano nel gruppo. Allora la topologia del gruppo è quella di un gruppo compatto.
 
 ::: theorem thm:gsub-polar (Decomposizione polare di un gruppo di matrici) {lean="none: Mathlib has no polar decomposition of matrices"}
-Sia $S$ un insieme di polinomi a coefficienti reali nelle parti reale e immaginaria delle entrate di una matrice $n \times n$. Supponi che $G = \{ A \in GL(n, \mathbb{C}) : p(A) = 0 \text{ for all } p \in S \}$ sia un gruppo e che $A^* \in G$ per ogni $A \in G$. Sia
+Sia $S$ un insieme di polinomi a coefficienti reali nelle parti reale e immaginaria degli elementi di una matrice $n \times n$. Supponi che $G = \{ A \in GL(n, \mathbb{C}) : p(A) = 0 \text{ per ogni } p \in S \}$ sia un gruppo e che $A^* \in G$ per ogni $A \in G$. Sia
 $$ K = G \cap U(n) , \qquad \mathfrak{p} = \{ X \in \mathfrak{g} : X^* = X \} . $$ {#eq:gsub-kp}
 
 1. L'applicazione $K \times \mathfrak{p} \to G$, $(k, X) \mapsto k \, e^X$, è un diffeomorfismo.
@@ -21,9 +21,9 @@ $G$ è chiuso in $GL(n, \mathbb{C})$, quindi è un gruppo di Lie. Sia $\operator
 
 *Passo 1: $G = GL(n, \mathbb{C})$.* Una matrice hermitiana $X$ è $V\operatorname{diag}(a_1, \dots, a_n)V^{-1}$ con $V$ unitaria e $a_i$ reali. Quindi $e^X$ è definita positiva, e ogni $P$ definita positiva è $e^X$ per un unico $X$ hermitiano. Il differenziale di $X \mapsto e^X$ in $X$ manda $Y$ in
 $$ \int_0^1 e^{uX} \, Y \, e^{(1-u)X} \, du , $$
-come si vede integrando la derivata di $e^{(1-u)X}e^{u(X + sY)}$ rispetto a $u$, dividendo per $s$ e passando al limite per $s \to 0$. Nella base delle colonne di $V$, moltiplica l'entrata $Y_{ij}$ per $\int_0^1 e^{ua_i + (1-u)a_j} \, du > 0$. Quindi è iniettivo. Quindi $X \mapsto e^X$ è un diffeomorfismo da $\operatorname{Herm}(n)$ all'aperto delle matrici definite positive in $\operatorname{Herm}(n)$. L'applicazione $(U, X) \mapsto Ue^X$ è una biiezione $U(n) \times \operatorname{Herm}(n) \to GL(n, \mathbb{C})$ per il @thm:spec-polar. La sua inversa è liscia: da $A = Ue^X$ si ha $A^*A = e^{2X}$, quindi $X$ è una funzione liscia di $A$, e $U = Ae^{-X}$.
+come si vede integrando la derivata di $e^{(1-u)X}e^{u(X + sY)}$ rispetto a $u$, dividendo per $s$ e passando al limite per $s \to 0$. Nella base delle colonne di $V$, moltiplica l'elemento $Y_{ij}$ per $\int_0^1 e^{ua_i + (1-u)a_j} \, du > 0$. Quindi è iniettivo. Quindi $X \mapsto e^X$ è un diffeomorfismo da $\operatorname{Herm}(n)$ all'aperto delle matrici definite positive in $\operatorname{Herm}(n)$. L'applicazione $(U, X) \mapsto Ue^X$ è una biiezione $U(n) \times \operatorname{Herm}(n) \to GL(n, \mathbb{C})$ per il @thm:spec-polar. La sua inversa è liscia: da $A = Ue^X$ si ha $A^*A = e^{2X}$, quindi $X$ è una funzione liscia di $A$, e $U = Ae^{-X}$.
 
-*Passo 2: $e^{2X} \in G$ implica $e^{sX} \in G$ per ogni $s$ reale.* Sia $X$ hermitiana, con $V$ e $a_i$ come sopra. Per $p \in S$ le entrate di $e^{2sX} = V\operatorname{diag}(e^{2sa_i})V^{-1}$ sono combinazioni lineari degli $e^{2sa_i}$, e quindi
+*Passo 2: $e^{2X} \in G$ implica $e^{sX} \in G$ per ogni $s$ reale.* Sia $X$ hermitiana, con $V$ e $a_i$ come sopra. Per $p \in S$ gli elementi di $e^{2sX} = V\operatorname{diag}(e^{2sa_i})V^{-1}$ sono combinazioni lineari degli $e^{2sa_i}$, e quindi
 $$ p(e^{2sX}) = \sum_j c_j e^{b_js} $$ {#eq:gsub-exp-poly}
 con numeri reali distinti $b_1 > b_2 > \cdots$ e coefficienti reali $c_j$. Se $e^{2X} \in G$, allora $e^{2sX} \in G$ per $s = 1, 2, 3, \dots$, e la somma è $0$ per questi valori di $s$. Dividi per $e^{b_1s}$ e fai $s \to \infty$ tra gli interi: $c_1 = 0$. Allo stesso modo tutti i $c_j$ sono $0$. Quindi $p(e^{2sX}) = 0$ per ogni $s$ reale.
 
@@ -34,7 +34,7 @@ con numeri reali distinti $b_1 > b_2 > \cdots$ e coefficienti reali $c_j$. Se $e
 
 Chiamiamo $A = ke^X$ la **decomposizione polare di un gruppo di matrici**. Il gruppo $K$ è un sottogruppo compatto massimale. Lo spazio $\mathfrak{p}$ è uno spazio vettoriale, quindi si può contrarre a $0$. Per il @thm:fgrp-homotopy-invariance i gruppi $G$ e $K$ hanno le stesse componenti e lo stesso gruppo fondamentale.
 
-**Le ipotesi.** Per $GL(n, \mathbb{C})$ prendi $S = \emptyset$. La condizione $\det A \ne 0$ non è un'equazione polinomiale, ma il teorema verifica i polinomi solo su matrici invertibili. Per $GL(n, \mathbb{R})$ l'insieme $S$ contiene le parti immaginarie delle entrate. Se $A^{\mathsf{T}}I_{p,q}A = I_{p,q}$, prendendo gli inversi ottieni $AI_{p,q}A^{\mathsf{T}} = I_{p,q}$. Quindi $O(p, q)$ è chiuso rispetto ad $A \mapsto A^{\mathsf{T}}$. Per $Sp(2n, \mathbb{R})$ vale lo stesso con $J_n^{-1} = -J_n$.
+**Le ipotesi.** Per $GL(n, \mathbb{C})$ prendi $S = \emptyset$. La condizione $\det A \ne 0$ non è un'equazione polinomiale, ma il teorema verifica i polinomi solo su matrici invertibili. Per $GL(n, \mathbb{R})$ l'insieme $S$ contiene le parti immaginarie degli elementi. Se $A^{\mathsf{T}}I_{p,q}A = I_{p,q}$, prendendo gli inversi ottieni $AI_{p,q}A^{\mathsf{T}} = I_{p,q}$. Quindi $O(p, q)$ è chiuso rispetto ad $A \mapsto A^{\mathsf{T}}$. Per $Sp(2n, \mathbb{R})$ vale lo stesso con $J_n^{-1} = -J_n$.
 
 ::: example ex:gsub-polar-hypotheses (Gruppi per cui la conclusione non vale)
 Il gruppo $\{ 2^mI : m \in \mathbb{Z} \}$ è chiuso e stabile rispetto ad $A \mapsto A^*$. Non è dato da equazioni polinomiali. Qui $K = \{I\}$ e $\mathfrak{p} = 0$, quindi $K \times \mathfrak{p}$ è un singolo punto e la conclusione non vale.
@@ -66,7 +66,7 @@ $SL(2, \mathbb{R})$ come circonferenza per un disco. (a) La matrice $R(\theta)e^
 :::
 
 ::: example ex:gsub-lorentz (Il gruppo di Lorentz)
-$SO(1, 3)$ ha $2$ componenti. Il suo sottogruppo compatto massimale è $S(O(1) \times O(3))$, il gruppo delle matrici $\operatorname{diag}(\varepsilon, B)$ con $B \in O(3)$ e $\varepsilon = \det B = \pm 1$. Quindi $B \mapsto \operatorname{diag}(\det B, B)$ è un isomorfismo da $O(3)$ su di esso. Per $B = -I$ l'elemento è $-I$, che inverte tempo e spazio. La componente identica di $SO(1, 3)$ ha gruppo fondamentale $SO(3)$, che è $\mathbb{Z}/2$. Lo spazio $\mathfrak{p}$ ha dimensione $3$. È formato dai generatori dei boost, uno per ogni direzione.
+$SO(1, 3)$ ha $2$ componenti. Il suo sottogruppo compatto massimale è $S(O(1) \times O(3))$, il gruppo delle matrici $\operatorname{diag}(\varepsilon, B)$ con $B \in O(3)$ e $\varepsilon = \det B = \pm 1$. Quindi $B \mapsto \operatorname{diag}(\det B, B)$ è un isomorfismo da $O(3)$ su di esso. Per $B = -I$ l'elemento è $-I$, che inverte tempo e spazio. La componente dell'identità di $SO(1, 3)$ ha gruppo fondamentale $SO(3)$, che è $\mathbb{Z}/2$. Lo spazio $\mathfrak{p}$ ha dimensione $3$. È formato dai generatori dei boost, uno per ogni direzione.
 :::
 
 ::: check chk:gsub-polar

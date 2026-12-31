@@ -11,7 +11,7 @@ Per toro intendiamo un gruppo di Lie isomorfo a $U(1)^r$ per un qualche $r \ge 0
 ## Retinati e caratteri
 
 Sia $T$ un toro con algebra di Lie $\mathfrak{t}$ di dimensione $r$. Per il @thm:gexp-abelian l'applicazione $\exp \colon \mathfrak{t} \to T$ è un omomorfismo suriettivo su $T$ con nucleo discreto. Per un gruppo di matrici unitarie gli elementi di $\mathfrak{t}$ hanno autovalori immaginari. È quindi meglio lavorare con lo spazio vettoriale reale $i\mathfrak{t} \subset \mathfrak{t}_{\mathbb{C}}$, dove gli autovalori sono reali. Poni
-$$ X_*(T) = \{ H \in i\mathfrak{t} : \exp(2\pi iH) = e \} , \qquad X^*(T) = \{ \lambda \in i\mathfrak{t}^* : \lambda(H) \in \mathbb{Z} \text{ for all } H \in X_*(T) \} . $$ {#eq:mtor-lattices}
+$$ X_*(T) = \{ H \in i\mathfrak{t} : \exp(2\pi iH) = e \} , \qquad X^*(T) = \{ \lambda \in i\mathfrak{t}^* : \lambda(H) \in \mathbb{Z} \text{ per ogni } H \in X_*(T) \} . $$ {#eq:mtor-lattices}
 Qui $i\mathfrak{t}^*$ è lo spazio delle applicazioni lineari $\lambda \colon \mathfrak{t}_{\mathbb{C}} \to \mathbb{C}$ a valori reali su $i\mathfrak{t}$. Per $T = U(1)^r$ il primo insieme è formato dalle matrici diagonali a elementi interi. Quindi $X_*(T)$ ha una base $H_1, \dots, H_r$ che è anche una base di $i\mathfrak{t}$, e $X^*(T)$ è l'insieme dei $\lambda$ con valori interi $m_j = \lambda(H_j)$. Gli elementi di $X_*(T)$ sono i [coratteri]{.idx} di $T$: un $H$ di questo tipo dà l'omomorfismo $e^{is} \mapsto \exp(isH)$ da $U(1)$ a $T$.
 
 Sia $\chi \colon T \to U(1)$ un omomorfismo continuo. È liscio per il @thm:gexp-continuous-smooth, quindi $\chi(\exp H) = e^{\lambda(H)}$ per $H \in \mathfrak{t}$, con un'applicazione lineare $\lambda$ che ha valori immaginari su $\mathfrak{t}$. Estendiamo $\lambda$ a un'applicazione lineare complessa su $\mathfrak{t}_{\mathbb{C}}$. Allora $\lambda$ è reale su $i\mathfrak{t}$. Per $H \in X_*(T)$ otteniamo $e^{2\pi i\lambda(H)} = \chi(e) = 1$, quindi $\lambda \in X^*(T)$. Viceversa ogni $\lambda \in X^*(T)$ dà un omomorfismo in questo modo. Lo scriviamo come $e^\lambda$. Quindi
@@ -67,18 +67,18 @@ Un **toro massimale di un gruppo compatto** $G$ è un toro $T \subseteq G$ tale 
 ::: lean def:mtor-maximal-torus
 :::
 
-::: proposition prop:mtor-maximal (Tori massimali e sottalgebre abeliane massimali) {lean="none: the proof needs the exponential map of a Lie group, which Mathlib does not have"}
+::: proposition prop:mtor-maximal (Tori massimali e sottoalgebre abeliane massimali) {lean="none: the proof needs the exponential map of a Lie group, which Mathlib does not have"}
 Sia $G$ un gruppo di Lie compatto.
 
-1. Se $\mathfrak{a}$ è una sottalgebra abeliana massimale di $\mathfrak{g}$, allora $\exp\mathfrak{a}$ è un toro massimale di $G$ con algebra di Lie $\mathfrak{a}$.
-2. Un toro $T \subseteq G$ è massimale esattamente quando $\mathfrak{t}$ è una sottalgebra abeliana massimale di $\mathfrak{g}$.
+1. Se $\mathfrak{a}$ è una sottoalgebra abeliana massimale di $\mathfrak{g}$, allora $\exp\mathfrak{a}$ è un toro massimale di $G$ con algebra di Lie $\mathfrak{a}$.
+2. Un toro $T \subseteq G$ è massimale esattamente quando $\mathfrak{t}$ è una sottoalgebra abeliana massimale di $\mathfrak{g}$.
 3. Ogni toro in $G$ è contenuto in un toro massimale, e ogni $X \in \mathfrak{g}$ è contenuto nell'algebra di Lie di un toro massimale.
 :::
 
 ::: proof
-*Parte 1.* Per il @lem:gexp-commuting l'insieme $\exp\mathfrak{a}$ è un sottogruppo abeliano, ed è connesso. La sua chiusura $A$ è un gruppo abeliano compatto e connesso, ed è un gruppo di Lie per il @thm:gsub-closed-subgroup. Quindi $A$ è un toro. La sua algebra di Lie è abeliana e contiene $\mathfrak{a}$. Poiché $\mathfrak{a}$ è massimale, le due sono uguali. Ora $A = \exp\mathfrak{a}$ per il @thm:gexp-abelian, quindi l'insieme $\exp\mathfrak{a}$ era chiuso. Se un toro $T'$ contiene $A$, la sua algebra di Lie è abeliana e contiene $\mathfrak{a}$, quindi è $\mathfrak{a}$. Quindi $T' = \exp\mathfrak{a} = A$.
+*Parte 1.* Per il @lem:gexp-commuting l'insieme $\exp\mathfrak{a}$ è un sottogruppo abeliano, e è connesso. La sua chiusura $A$ è un gruppo abeliano compatto e connesso, e è un gruppo di Lie per il @thm:gsub-closed-subgroup. Quindi $A$ è un toro. La sua algebra di Lie è abeliana e contiene $\mathfrak{a}$. Poiché $\mathfrak{a}$ è massimale, le due sono uguali. Ora $A = \exp\mathfrak{a}$ per il @thm:gexp-abelian, quindi l'insieme $\exp\mathfrak{a}$ era chiuso. Se un toro $T'$ contiene $A$, la sua algebra di Lie è abeliana e contiene $\mathfrak{a}$, quindi è $\mathfrak{a}$. Quindi $T' = \exp\mathfrak{a} = A$.
 
-*Parti 2 e 3.* Se $\mathfrak{t}$ è abeliana massimale, allora $T = \exp\mathfrak{t}$ è un toro massimale per la parte 1. Sia $T$ un toro in $G$. Tra le sottalgebre abeliane che contengono $\mathfrak{t}$, prendine una di dimensione massima, $\mathfrak{a}$. È abeliana massimale, e $T = \exp\mathfrak{t} \subseteq \exp\mathfrak{a}$. Questa è un toro massimale. Se $T$ stesso è massimale, allora $T = \exp\mathfrak{a}$ e $\mathfrak{t} = \mathfrak{a}$. Per $X \in \mathfrak{g}$ si usa la sottalgebra abeliana $\mathbb{R}X$ al posto di $\mathfrak{t}$.
+*Parti 2 e 3.* Se $\mathfrak{t}$ è abeliana massimale, allora $T = \exp\mathfrak{t}$ è un toro massimale per la parte 1. Sia $T$ un toro in $G$. Tra le sottoalgebre abeliane che contengono $\mathfrak{t}$, prendine una di dimensione massima, $\mathfrak{a}$. È abeliana massimale, e $T = \exp\mathfrak{t} \subseteq \exp\mathfrak{a}$. Questa è un toro massimale. Se $T$ stesso è massimale, allora $T = \exp\mathfrak{a}$ e $\mathfrak{t} = \mathfrak{a}$. Per $X \in \mathfrak{g}$ si usa la sottoalgebra abeliana $\mathbb{R}X$ al posto di $\mathfrak{t}$.
 :::
 
 ::: example ex:mtor-classical-tori (Tori dei gruppi classici)
@@ -91,7 +91,7 @@ Questi gruppi sono tori massimali:
 Per la @prop:mtor-maximal basta mostrare che una matrice $X \in \mathfrak{g}$ che commuta con $\mathfrak{t}$ appartiene a $\mathfrak{t}$. Per $U(n)$ e $SU(n)$ sia $D \in \mathfrak{t}$ con elementi diversi a due a due. Una matrice che commuta con $D$ lascia invarianti i suoi autospazi, quindi è diagonale. Per $SO(m)$ sia $D \in \mathfrak{t}$ con rotazioni nei piani coordinati a velocità diverse $\theta_j > 0$. Allora $X$ lascia invarianti gli autospazi di $D^2$, che sono i piani coordinati e, per $m$ dispari, l'ultimo asse. Una matrice antisimmetrica $2 \times 2$ è un multiplo della derivata di $R(\theta)$, e una matrice antisimmetrica $1 \times 1$ è $0$. Quindi $X \in \mathfrak{t}$. Per $Sp(n)$ sia $D$ con elementi $i\theta_j$ con $\theta_j > 0$ diversi a due a due. L'elemento di $X$ nella riga $p$ e colonna $q$ è $a + b\mathbf{j}$ con $a, b \in \mathbb{C}$. Poiché $\mathbf{j}i = -i\mathbf{j}$, l'equazione $DX = XD$ dà $\theta_pa = \theta_qa$ e $\theta_pb = -\theta_qb$. Quindi $b = 0$, e $a = 0$ per $p \ne q$.
 :::
 
-Il prodotto di Lie di $\mathfrak{so}(3)$ è il prodotto vettoriale, quindi due elementi commutano esattamente quando sono paralleli. Quindi le sottalgebre abeliane massimali sono le rette, e i tori massimali di $SO(3)$ sono i gruppi delle rotazioni attorno a un asse. La @fig:mtor-tori ne mostra tre.
+Il prodotto di Lie di $\mathfrak{so}(3)$ è il prodotto vettoriale, quindi due elementi commutano esattamente quando sono paralleli. Quindi le sottoalgebre abeliane massimali sono le rette, e i tori massimali di $SO(3)$ sono i gruppi delle rotazioni attorno a un asse. La @fig:mtor-tori ne mostra tre.
 
 ::: figure fig:mtor-tori {fig=g12-mtor-tori width=0.75}
 Tre tori massimali di $SO(3)$. Una rotazione di angolo $\theta$ attorno al versore $u$ è rappresentata dal punto $\theta u$ di una palla di raggio $\pi$. I punti antipodali della sfera sono la stessa rotazione, quindi ogni diametro è una curva chiusa. Una rotazione $g$ trasforma il toro dell'asse $u$ nel toro dell'asse $gu$.

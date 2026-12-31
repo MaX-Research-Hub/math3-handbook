@@ -11,7 +11,7 @@ Trova il punto di $\mathcal{F}$ per i reticoli con le basi (a) $(1, 0)$, $(0, 1)
 :::
 
 ::: exercise exr:mahl-reduce {level=1}
-Riduci la base $(13, 5)$, $(8, 3)$ mediante @alg:mahl-reduce. Quale reticolo è, e come si può riconoscere senza l'algoritmo?
+Riduci la base $(13, 5)$, $(8, 3)$ con @alg:mahl-reduce. Quale reticolo è, e come si può riconoscere senza l'algoritmo?
 :::
 
 ::: exercise exr:mahl-not-lattice {level=1}
@@ -21,7 +21,7 @@ Sia $\Gamma \subset SL(2, \mathbb{R})$ il gruppo delle matrici $\begin{pmatrix} 
 ::: exercise exr:mahl-hexagonal {level=1}
 Sia $\tau \in \mathcal{F}$.
 
-1. Dimostra che il reticolo $\mathbb{Z} + \mathbb{Z}\tau$ ha $2$, $4$ o $6$ vettori minimi, e trova quando si verifica ciascun caso.
+1. Dimostra che il reticolo $\mathbb{Z} + \mathbb{Z}\tau$ ha $2$, $4$ o $6$ vettori minimi, e trova quando si verifica ogni caso.
 2. Dimostra che un elemento di $SL(2, \mathbb{Z})$ diverso da $\pm I$ fissa $\tau$ solo se $\tau = i$ oppure $\tau$ è un vertice di $\mathcal{F}$.
 3. Quanti vettori minimi hanno i reticoli in $X_2$ con il più grande $\ell$?
 :::

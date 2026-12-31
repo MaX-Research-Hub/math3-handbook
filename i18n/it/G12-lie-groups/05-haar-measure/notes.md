@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Storia
 
-Nel 1897 Hurwitz costruì invarianti di un gruppo continuo mediante integrazione sul gruppo, prendendo come esempio principale i gruppi di rotazione [@hurwitz1897]. Weyl usò questi integrali per le rappresentazioni dei gruppi semisemplici [@weyl1925]. Haar costruì una misura invariante su ogni gruppo localmente compatto con base numerabile [@haar1933]. Weil dimostrò esistenza e unicità per tutti i gruppi localmente compatti [@weil1940].
+Nel 1897 Hurwitz costruì invarianti di un gruppo continuo con integrazione sul gruppo, prendendo come esempio principale i gruppi di rotazione [@hurwitz1897]. Weyl usò questi integrali per le rappresentazioni dei gruppi semisemplici [@weyl1925]. Haar costruì una misura invariante su ogni gruppo localmente compatto con base numerabile [@haar1933]. Weil dimostrò esistenza e unicità per tutti i gruppi localmente compatti [@weil1940].
 
 Crofton studiò rette tratteggiate a caso in un piano [@crofton1868]. Stewart scrisse matrici ortogonali casuali come prodotti di riflessioni di Householder [@stewart1980]. Diaconis e Shahshahani diedero un algoritmo che usa una catena di sottogruppi di un gruppo compatto [@diaconisshahshahani1987]. Per $n$ grande, Weingarten confrontò le medie di prodotti di elementi con quelle di numeri normali indipendenti [@weingarten1978]. Collins e Śniady hanno formule esatte per polinomi negli elementi di una matrice unitaria casuale, per ogni $n$ [@collinssniady2006].
 

@@ -30,10 +30,10 @@ Possiamo prendere $H' = [X, H]$, che sta in $\mathfrak{t}$. Quindi $[X, H] = 0$ 
 Quindi $T$ è un sottogruppo connesso di $N(T)$ della stessa dimensione, quindi $T$ è aperto in $N(T)$. Le sue classi laterali sono aperte, disgiunte e coprono il gruppo compatto $N(T)$. Quindi sono in numero finito.
 :::
 
-C'è una seconda ragione. Per l'@eq:mtor-weyl-action ogni $w$ lascia invariante il reticolo $X_*(T)$. In una base del reticolo è una matrice a enteri, e una tale matrice non può cambiare in modo piccolo. Quindi un gruppo connesso non può spostare gli elementi di un toro mediante automorfismi.
+C'è una seconda ragione. Per l'@eq:mtor-weyl-action ogni $w$ lascia invariante il reticolo $X_*(T)$. In una base del reticolo è una matrice a enteri, e una tale matrice non può cambiare in modo piccolo. Quindi un gruppo connesso non può spostare gli elementi di un toro con automorfismi.
 
 ::: example ex:mtor-weyl-unitary (Permutazioni)
-Sia $G = U(n)$ e sia $T$ il toro diagonale. Prendi $t \in T$ con $n$ voci distinte. Le rette $\mathbb{C}\mathbf{e}_j$ sono gli autospazi di $t$. Per $n_0 \in N(T)$ gli autospazi di $n_0tn_0^{-1}$ sono le rette $n_0\mathbb{C}\mathbf{e}_j$. Questa matrice è diagonale con voci distinte, quindi i suoi autospazi sono le stesse $n$ rette in qualche ordine. Quindi $n_0$ permuta le rette $\mathbb{C}\mathbf{e}_j$. Viceversa ogni tale matrice unitaria sta in $N(T)$. Ha una voce di valore assoluto $1$ in ogni riga e in ogni colonna. Quindi $W$ è isomorfo al gruppo simmetrico $S_n$. Permuta le voci diagonali degli elementi di $T$. Per $SU(n)$ il risultato è lo stesso: se una matrice di permutazione ha determinante $-1$, cambia il segno di una colonna.
+Sia $G = U(n)$ e sia $T$ il toro diagonale. Prendi $t \in T$ con $n$ elementi distinti. Le rette $\mathbb{C}\mathbf{e}_j$ sono gli autospazi di $t$. Per $n_0 \in N(T)$ gli autospazi di $n_0tn_0^{-1}$ sono le rette $n_0\mathbb{C}\mathbf{e}_j$. Questa matrice è diagonale con elementi distinti, quindi i suoi autospazi sono le stesse $n$ rette in qualche ordine. Quindi $n_0$ permuta le rette $\mathbb{C}\mathbf{e}_j$. Viceversa ogni tale matrice unitaria sta in $N(T)$. Ha un elemento di valore assoluto $1$ in ogni riga e in ogni colonna. Quindi $W$ è isomorfo al gruppo simmetrico $S_n$. Permuta gli elementi diagonali degli elementi di $T$. Per $SU(n)$ il risultato è lo stesso: se una matrice di permutazione ha determinante $-1$, cambia il segno di una colonna.
 :::
 
 ::: example ex:mtor-weyl-su2 (La circonferenza in $SU(2)$ e in $SO(3)$)
@@ -41,7 +41,7 @@ Sia $T$ il gruppo delle $d(t) = \operatorname{diag}(e^{it}, e^{-it})$ in $SU(2)$
 $$ J = \begin{pmatrix} 0 & 1 \\ -1 & 0 \end{pmatrix} , \qquad J\,d(t)\,J^{-1} = d(-t) , \qquad J^2 = -I . $$ {#eq:mtor-j}
 Con l'argomento dell'esempio precedente $N(T) = T \cup TJ$. Quindi $W$ ha due elementi, e quello non banale è $t \mapsto t^{-1}$ su $T$.
 
-In $SO(3)$ sia $T$ il gruppo delle rotazioni attorno all'asse $z$. Una rotazione in $N(T)$ manda l'asse di $T$ in se stesso. Se lascia fisso il vettore $(0, 0, 1)$, allora sta in $T$. Se cambia il segno di questo vettore, essa agisce sul piano $z = 0$ con determinante $-1$, quindi è una riflessione. Allora è la rotazione di $180^\circ$ attorno a un asse orizzontale. Quindi $N(T)$ è composto da $T$ e da un'altra circonferenza (@fig:mtor-normalizer). È isomorfo a $O(2)$, mediante l'azione sul piano $z = 0$.
+In $SO(3)$ sia $T$ il gruppo delle rotazioni attorno all'asse $z$. Una rotazione in $N(T)$ manda l'asse di $T$ in se stesso. Se lascia fisso il vettore $(0, 0, 1)$, allora sta in $T$. Se cambia il segno di questo vettore, essa agisce sul piano $z = 0$ con determinante $-1$, quindi è una riflessione. Allora è la rotazione di $180^\circ$ attorno a un asse orizzontale. Quindi $N(T)$ è composto da $T$ e da un'altra circonferenza (@fig:mtor-normalizer). È isomorfo a $O(2)$, con l'azione sul piano $z = 0$.
 :::
 
 ::: figure fig:mtor-normalizer {fig=g12-mtor-normalizer width=0.7}
@@ -55,5 +55,5 @@ $W$ in generale non è un sottogruppo di $G$. In $SU(2)$ ogni elemento di $TJ$ h
 ::: check chk:mtor-weyl-group
 1. Cos'è $W$ se $G$ è un toro?
 2. Trova un toro massimale di $O(2)$ e il suo gruppo di Weyl.
-3. Dai una matrice in $N(T) \subset SU(3)$ che scambia le prime due voci degli elementi di $T$.
+3. Dai una matrice in $N(T) \subset SU(3)$ che scambia le prime due elementi degli elementi di $T$.
 :::

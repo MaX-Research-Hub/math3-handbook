@@ -24,7 +24,7 @@ Per $g \in G$ siano $N_g$ e $\sigma_g$ come nella dimostrazione del @thm:gsub-qu
 :::
 
 ::: example ex:gsub-frames (Le trame della sfera)
-Sia $\pi \colon SO(3) \to S^2$, $\pi(A) = Ae_3$. La fibra sopra $p$ è l'insieme delle matrici $(v, w, p)$ con $v, w$ base ortonormale orientata del piano tangente in $p$, ed è una circonferenza. Sopra una circonferenza di latitudine le trame formano un toro (@fig:gsub-bundle). Ma $SO(3)$ non è il prodotto $S^2 \times SO(2)$ (@exr:gsub-frames).
+Sia $\pi \colon SO(3) \to S^2$, $\pi(A) = Ae_3$. La fibra sopra $p$ è l'insieme delle matrici $(v, w, p)$ con $v, w$ base ortonormale orientata del piano tangente in $p$, e è una circonferenza. Sopra una circonferenza di latitudine le trame formano un toro (@fig:gsub-bundle). Ma $SO(3)$ non è il prodotto $S^2 \times SO(2)$ (@exr:gsub-frames).
 :::
 
 ::: figure fig:gsub-bundle {fig=g12-gsub-bundle width=1.0}
@@ -61,7 +61,7 @@ $$ \pi_1(H) \xrightarrow{i_*} \pi_1(G) \xrightarrow{\pi_*} \pi_1(G/H) \xrightarr
 :::
 
 ::: proof
-*L'applicazione $\partial$.* Sia $F$ un'omotopia di lacci in $o$ da $\gamma$ a $\gamma'$ e siano $g, g'$ dei sollevamenti da $e$. Scrivi $F(s, t)$ con $t$ lungo i lacci. Solleviamo $F$ mediante il lemma con $n = 1$, dove i ruoli sono: il lato inferiore $t = 0$ con il sollevamento costante $e$, e i lati $s = 0$ e $s = 1$ con $g$ e $g'$. Sul lato superiore $t = 1$ il sollevamento è un cammino in $H$ da $g(1)$ a $g'(1)$. Quindi $\partial$ è ben definita. Siano $g_1, g_2$ dei sollevamenti di $\gamma_1, \gamma_2$ e sia $h_1 = g_1(1)$. Il cammino $t \mapsto g_2(t)h_1$ solleva $\gamma_2$ e parte da $h_1$. Quindi prima $g_1$ e poi questo cammino sollevano $\gamma_1 \cdot \gamma_2$. L'estremo è $g_2(1)g_1(1)$, con l'inverso $g_1(1)^{-1}g_2(1)^{-1}$. Quindi $\partial$ è un omomorfismo.
+*L'applicazione $\partial$.* Sia $F$ un'omotopia di lacci in $o$ da $\gamma$ a $\gamma'$ e siano $g, g'$ dei sollevamenti da $e$. Scrivi $F(s, t)$ con $t$ lungo i lacci. Solleviamo $F$ con il lemma con $n = 1$, dove i ruoli sono: il lato inferiore $t = 0$ con il sollevamento costante $e$, e i lati $s = 0$ e $s = 1$ con $g$ e $g'$. Sul lato superiore $t = 1$ il sollevamento è un cammino in $H$ da $g(1)$ a $g'(1)$. Quindi $\partial$ è ben definita. Siano $g_1, g_2$ dei sollevamenti di $\gamma_1, \gamma_2$ e sia $h_1 = g_1(1)$. Il cammino $t \mapsto g_2(t)h_1$ solleva $\gamma_2$ e parte da $h_1$. Quindi prima $g_1$ e poi questo cammino sollevano $\gamma_1 \cdot \gamma_2$. L'estremo è $g_2(1)g_1(1)$, con l'inverso $g_1(1)^{-1}g_2(1)^{-1}$. Quindi $\partial$ è un omomorfismo.
 
 *In $\pi_1(G)$.* Un laccio in $H$ va in un laccio costante. Sia $g$ un laccio in $G$ in $e$ tale che $\pi \circ g$ sia omotopo al laccio costante per un'omotopia di lacci $F(t, s)$. Solleviamo $F$ con $g$ sulla base $s = 0$ e $e$ sui lati. Sulla faccia superiore $s = 1$ il sollevamento è un laccio in $H$. Quindi $[g] \in i_*\pi_1(H)$.
 
@@ -71,7 +71,7 @@ $$ \pi_1(H) \xrightarrow{i_*} \pi_1(G) \xrightarrow{\pi_*} \pi_1(G/H) \xrightarr
 
 *In $\pi_0(G)$.* Se $g \in G$ sta in una componente che contiene un $h \in H$, allora $gH$ sta nella componente di $hH = o$. Viceversa, sia $\gamma$ un cammino in $G/H$ da $gH$ a $o$. Un sollevamento che parte da $g$ arriva in $H$. Quindi la componente di $g$ contiene un elemento di $H$. L'ultima applicazione è suriettiva perché $\pi$ lo è.
 
-*Iniettività.* Sia $c$ un laccio in $H$ omotopo al laccio costante in $G$. L'omotopia è un'applicazione $F \colon I^2 \to G$ con $c$ sulla base e $e$ sugli altri tre lati. Quindi $\pi \circ F$ è costante su $\partial I^2$, ed è $\hat f \circ q$ per l'applicazione quoziente $q \colon I^2 \to I^2/\partial I^2 = S^2$ e un'applicazione continua $\hat f \colon S^2 \to G/H$. Se $\hat f$ è omotopa a un'applicazione costante, si estende a un'applicazione continua $\hat F$ della palla $D^3$: sulla sfera di raggio $r$ si usa l'omotopia al tempo $1 - r$. Sia $b = q(\partial I^2)$. L'applicazione
+*Iniettività.* Sia $c$ un laccio in $H$ omotopo al laccio costante in $G$. L'omotopia è un'applicazione $F \colon I^2 \to G$ con $c$ sulla base e $e$ sugli altri tre lati. Quindi $\pi \circ F$ è costante su $\partial I^2$, e è $\hat f \circ q$ per l'applicazione quoziente $q \colon I^2 \to I^2/\partial I^2 = S^2$ e un'applicazione continua $\hat f \colon S^2 \to G/H$. Se $\hat f$ è omotopa a un'applicazione costante, si estende a un'applicazione continua $\hat F$ della palla $D^3$: sulla sfera di raggio $r$ si usa l'omotopia al tempo $1 - r$. Sia $b = q(\partial I^2)$. L'applicazione
 $$ I^2 \times I \to G/H , \qquad (x, s) \mapsto \hat F((1 - s)q(x) + sb) $$
 è $\pi \circ F$ per $s = 0$. È $o$ per $s = 1$ e per $x \in \partial I^2$. Solleviamola con il lemma con $n = 2$, dove il sollevamento è $F(x)$ per $s = 0$ e, sui lati, $F(x)$ per ogni $s$. Per $s = 1$ il sollevamento è un'applicazione $I^2 \to H$ con gli stessi valori di $F$ su $\partial I^2$. Quindi $c$ è omotopo al laccio costante in $H$.
 :::

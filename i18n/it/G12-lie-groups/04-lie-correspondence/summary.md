@@ -20,7 +20,7 @@ reviewed_by: ""
 
 | Simbolo | Significato | Sezione |
 | --- | --- | --- |
-| $\mathcal{D}^{\mathfrak{h}}$ | la distribuzione left-invariante della sottoalgebra $\mathfrak{h}$ | @sec:lcor-subgroups |
+| $\mathcal{D}^{\mathfrak{h}}$ | la distribuzione invarianti a sinistra della sottoalgebra $\mathfrak{h}$ | @sec:lcor-subgroups |
 | $\widetilde{G}$ | il gruppo di rivestimento universale di $G$ | @sec:lcor-universal-cover |
 | $\widetilde{F}$ | l'integrale di un omomorfismo sul gruppo di rivestimento universale | @sec:lcor-integrate |
 | $\operatorname{Aut}(G)$ | il gruppo degli automorfismi di $G$ | @sec:lcor-third |

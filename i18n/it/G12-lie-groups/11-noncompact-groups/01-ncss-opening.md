@@ -28,7 +28,7 @@ Ogni fattorizzazione dice qualcosa di diverso sul moto $\tau \mapsto \frac{2\tau
 
 ## Il contesto {#sec:ncss-setting}
 
-In questo capitolo $\mathfrak{g} \ne 0$ è un algebra di Lie reale semisemplice di dimensione finita con la forma di Killing $\kappa$. La lettera $G$ denota un gruppo di Lie connesso con algebra di Lie $\mathfrak{g}$. Noi *non* supponi che $G$ sia un gruppo di matrici, né che il suo centro $Z(G)$ sia finito. Se un enunciato richiede una di queste ipotesi, lo dice. Il centro è discreto, poiché il centro di $\mathfrak{g}$ è $0$. L'applicazione $\operatorname{Ad} \colon G \to \operatorname{Aut}(\mathfrak{g})$ ha nucleo $Z(G)$ (@cor:gliea-center).
+In questo capitolo $\mathfrak{g} \ne 0$ è un'algebra di Lie reale semisemplice di dimensione finita con la forma di Killing $\kappa$. La lettera $G$ denota un gruppo di Lie connesso con algebra di Lie $\mathfrak{g}$. Noi *non* supponi che $G$ sia un gruppo di matrici, né che il suo centro $Z(G)$ sia finito. Se un enunciato richiede una di queste ipotesi, lo dice. Il centro è discreto, poiché il centro di $\mathfrak{g}$ è $0$. L'applicazione $\operatorname{Ad} \colon G \to \operatorname{Aut}(\mathfrak{g})$ ha nucleo $Z(G)$ (@cor:gliea-center).
 
 Tre gruppi mettono alla prova ogni teorema.
 

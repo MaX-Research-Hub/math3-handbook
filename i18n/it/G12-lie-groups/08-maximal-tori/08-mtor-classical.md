@@ -25,7 +25,7 @@ $W$ agisce sugli angoli con tutte le permutazioni per $U(n)$ e $SU(n)$. Per $SO(
 :::
 
 ::: proof
-*Le radici.* Per $U(n)$ e $SU(n)$ vedi l'@ex:mtor-su3-roots. Per gli altri gruppi consideriamo i pesi di $T$ sullo spazio $V = \mathbb{C}^N$ su cui agiscono le matrici. L'applicazione $R(\theta)$ manda $\mathbf{e}_1 - i\mathbf{e}_2$ in $e^{i\theta}(\mathbf{e}_1 - i\mathbf{e}_2)$ e $\mathbf{e}_1 + i\mathbf{e}_2$ in $e^{-i\theta}(\mathbf{e}_1 + i\mathbf{e}_2)$. Quindi i pesi su $\mathbb{C}^{2n}$ sono $\theta_1, -\theta_1, \dots, \theta_n, -\theta_n$ per $SO(2n)$, e per $SO(2n+1)$ su $\mathbb{C}^{2n+1}$ c'è anche il peso $0$. Per l'@eq:gliea-quaternionic $Sp(n)$ agisce su $\mathbb{C}^{2n}$, e $\operatorname{diag}(e^{i\theta_1}, \dots, e^{i\theta_n})$ diventa la matrice diagonale con le voci $e^{i\theta_j}$ e $e^{-i\theta_j}$. Quindi anche qui i pesi sono $\pm\theta_1, \dots, \pm\theta_n$.
+*Le radici.* Per $U(n)$ e $SU(n)$ vedi l'@ex:mtor-su3-roots. Per gli altri gruppi consideriamo i pesi di $T$ sullo spazio $V = \mathbb{C}^N$ su cui agiscono le matrici. L'applicazione $R(\theta)$ manda $\mathbf{e}_1 - i\mathbf{e}_2$ in $e^{i\theta}(\mathbf{e}_1 - i\mathbf{e}_2)$ e $\mathbf{e}_1 + i\mathbf{e}_2$ in $e^{-i\theta}(\mathbf{e}_1 + i\mathbf{e}_2)$. Quindi i pesi su $\mathbb{C}^{2n}$ sono $\theta_1, -\theta_1, \dots, \theta_n, -\theta_n$ per $SO(2n)$, e per $SO(2n+1)$ su $\mathbb{C}^{2n+1}$ c'è anche il peso $0$. Per l'@eq:gliea-quaternionic $Sp(n)$ agisce su $\mathbb{C}^{2n}$, e $\operatorname{diag}(e^{i\theta_1}, \dots, e^{i\theta_n})$ diventa la matrice diagonale con gli elementi $e^{i\theta_j}$ e $e^{-i\theta_j}$. Quindi anche qui i pesi sono $\pm\theta_1, \dots, \pm\theta_n$.
 
 La complessificazione di $\mathfrak{so}(N)$ è lo spazio delle matrici antisimmetriche complesse. Per $u, v \in \mathbb{C}^N$ la matrice $uv^{\mathsf T} - vu^{\mathsf T}$ è antisimmetrica, e $g \in SO(N)$ la manda in $(gu)(gv)^{\mathsf T} - (gv)(gu)^{\mathsf T}$ per coniugio. Siano $u_1, \dots, u_N$ una base di vettori di peso. Le matrici $u_pu_q^{\mathsf T} - u_qu_p^{\mathsf T}$ con $p < q$ sono linearmente indipendenti, e il loro numero è $\dim\mathfrak{so}(N)$. Quindi formano una base di vettori di peso, e i pesi di $\operatorname{Ad}$ sono le somme dei pesi di due vettori della base diversi. La somma $\theta_j + (-\theta_j) = 0$ si presenta $n$ volte. Le altre somme sono le radici nella tabella.
 
@@ -48,11 +48,11 @@ Un **elemento regolare di un gruppo compatto** $G$, con $G$ gruppo di Lie connes
 :::
 
 ::: lemma lem:mtor-regular (Elementi regolari di un toro) {lean="none: the statement uses the roots of a compact Lie group, which this library has not defined yet"}
-Per $x \in T$ sono equivalenti: $x$ è regolare; $e^\alpha(x) \ne 1$ per ogni $\alpha \in \Phi$; la componente identitaria di $Z_G(x)$ è $T$.
+Per $x \in T$ sono equivalenti: $x$ è regolare; $e^\alpha(x) \ne 1$ per ogni $\alpha \in \Phi$; la componente dell'identità di $Z_G(x)$ è $T$.
 :::
 
 ::: proof
-Sia $K$ la componente identitaria di $Z_G(x)$. Per il @cor:gsub-centralizer l'algebra di Lie di $Z_G(x)$ è formata dalle $X$ con $\operatorname{Ad}(x)X = X$. Per l'@eq:mtor-root-spaces la sua complessificazione è la somma di $\mathfrak{t}_{\mathbb{C}}$ e delle $\mathfrak{g}_\alpha$ con $e^\alpha(x) = 1$. Poiché $T \subseteq K$, la seconda e la terza affermazione sono equivalenti. Un toro massimale di $G$ che contiene $x$ sta in $K$, ed è un toro massimale di $K$. Se $K = T$, ce n'è solo uno. Ora sia $x$ regolare. Ogni coniugato $hTh^{-1}$ con $h \in K$ contiene $x$, quindi è $T$. Per il @thm:mtor-conjugacy questi coniugati riempiono $K$. Quindi $K = T$.
+Sia $K$ la componente dell'identità di $Z_G(x)$. Per il @cor:gsub-centralizer l'algebra di Lie di $Z_G(x)$ è formata dalle $X$ con $\operatorname{Ad}(x)X = X$. Per l'@eq:mtor-root-spaces la sua complessificazione è la somma di $\mathfrak{t}_{\mathbb{C}}$ e delle $\mathfrak{g}_\alpha$ con $e^\alpha(x) = 1$. Poiché $T \subseteq K$, la seconda e la terza affermazione sono equivalenti. Un toro massimale di $G$ che contiene $x$ sta in $K$, e è un toro massimale di $K$. Se $K = T$, ce n'è solo uno. Ora sia $x$ regolare. Ogni coniugato $hTh^{-1}$ con $h \in K$ contiene $x$, quindi è $T$. Per il @thm:mtor-conjugacy questi coniugati riempiono $K$. Quindi $K = T$.
 :::
 
 ::: pitfall pit:mtor-regular (Regolare non significa che il centralizzatore è $T$)
@@ -60,15 +60,15 @@ La rotazione di $180^\circ$ attorno all'asse $z$ in $SO(3)$ è regolare, perché
 :::
 
 ::: proposition prop:mtor-singular-codimension (L'insieme singolare ha codimensione almeno 3) {lean="none: the proof is long and is left to a later pass"}
-Sia $G$ un gruppo di Lie compatto e connesso. L'insieme degli elementi singolari è un'unione finita di immagini di varietà compatte di dimensione $\dim G - 3$ mediante applicazioni lisce. Quindi è chiuso e ha misura $0$. Se $G$ è un toro, l'insieme è vuoto.
+Sia $G$ un gruppo di Lie compatto e connesso. L'insieme degli elementi singolari è un'unione finita di immagini di varietà compatte di dimensione $\dim G - 3$ con applicazioni lisce. Quindi è chiuso e ha misura $0$. Se $G$ è un toro, l'insieme è vuoto.
 :::
 
 ::: proof
-Sia $r = \dim T$ e sia $\alpha \in \Phi$. Il gruppo $U_\alpha = \{ t \in T : e^\alpha(t) = 1 \}$ è chiuso e ha dimensione $r - 1$. Non deve essere connesso. La sua componente identitaria $S_\alpha$ è un toro con algebra di Lie $\{ H \in \mathfrak{t} : \alpha(H) = 0 \}$. Sia $K_\alpha = Z_G(S_\alpha)$. Per il @thm:mtor-centralizer è connesso. Una radice è $0$ sull'algebra di Lie di $S_\alpha$ esattamente quando è un multiplo di $\alpha$, e per la @prop:mtor-roots-a9 queste sono $\pm\alpha$. Quindi l'algebra di Lie complessificata di $K_\alpha$ è $\mathfrak{t}_{\mathbb{C}} \oplus \mathfrak{g}_\alpha \oplus \mathfrak{g}_{-\alpha}$, e $\dim K_\alpha = r + 2$.
+Sia $r = \dim T$ e sia $\alpha \in \Phi$. Il gruppo $U_\alpha = \{ t \in T : e^\alpha(t) = 1 \}$ è chiuso e ha dimensione $r - 1$. Non deve essere connesso. La sua componente dell'identità $S_\alpha$ è un toro con algebra di Lie $\{ H \in \mathfrak{t} : \alpha(H) = 0 \}$. Sia $K_\alpha = Z_G(S_\alpha)$. Per il @thm:mtor-centralizer è connesso. Una radice è $0$ sull'algebra di Lie di $S_\alpha$ esattamente quando è un multiplo di $\alpha$, e per la @prop:mtor-roots-a9 queste sono $\pm\alpha$. Quindi l'algebra di Lie complessificata di $K_\alpha$ è $\mathfrak{t}_{\mathbb{C}} \oplus \mathfrak{g}_\alpha \oplus \mathfrak{g}_{-\alpha}$, e $\dim K_\alpha = r + 2$.
 
-Sia $s \in U_\alpha$. Allora $\operatorname{Ad}(s)$ è l'identità su questa algebra di Lie. Quindi $s$ commute con $\exp X$ per ogni $X$ in essa, e quindi con il gruppo connesso $K_\alpha$ (@lem:lgp-generated). Quindi l'applicazione
+Sia $s \in U_\alpha$. Allora $\operatorname{Ad}(s)$ è l'identità su questa algebra di Lie. Quindi $s$ commuta con $\exp X$ per ogni $X$ in essa, e quindi con il gruppo connesso $K_\alpha$ (@lem:lgp-generated). Quindi l'applicazione
 $$ G/K_\alpha \times U_\alpha \to G , \qquad (gK_\alpha, s) \mapsto gsg^{-1} $$ {#eq:mtor-singular-map}
-è ben definita ed è liscia. Lo spazio a sinistra è compatto di dimensione
+è ben definita e è liscia. Lo spazio a sinistra è compatto di dimensione
 $$ (\dim G - r - 2) + (r - 1) = \dim G - 3 . $$
 Per il @thm:mtor-conjugacy ogni elemento singolare è $gsg^{-1}$ con $s \in T$, e $s$ è anch'esso singolare. Per il @lem:mtor-regular $s \in U_\alpha$ per qualche $\alpha$. Viceversa tutti i punti delle immagini sono singolari. Quindi l'insieme singolare è l'unione delle immagini per $\alpha \in \Phi$. Le immagini di insiemi compatti sono chiuse, e un'immagine da una dimensione inferiore ha misura $0$ (@prop:pou-mini-sard).
 :::

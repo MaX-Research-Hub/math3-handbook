@@ -18,7 +18,7 @@ Contano pezzi di rappresentazioni. Per trovarli ci servono tutte le rappresentaz
 
 La Sezione 9.4 dimostra la formula di Weyl: ogni carattere irriducibile è un quoziente di due somme alterne sul gruppo di Weyl. La Sezione 9.5 elenca le rappresentazioni irriducibili con i loro pesi massimi, e la Sezione 9.6 calcola le loro dimensioni. Per $U(n)$ i caratteri sono polinomi di Schur, e possiamo leggere una rappresentazione riga per riga da un triangolo di numeri interi. La Sezione 9.8 trova gli autovalori dell'operatore di Laplace su $G$ e costruisce le rappresentazioni come spazi di funzioni su $G$. Nella Sezione 9.9 un computer scompone i prodotti tensoriali.
 
-L'A9 contiene le formule per caratteri e dimensioni con una dimostrazione algebrica. Qui esse vengono dal gruppo. La Sezione 9.6 confronta le due dimostrazioni.
+A9 contiene le formule per caratteri e dimensioni con una dimostrazione algebrica. Qui esse vengono dal gruppo. La Sezione 9.6 confronta le due dimostrazioni.
 
 ## Obiettivi
 

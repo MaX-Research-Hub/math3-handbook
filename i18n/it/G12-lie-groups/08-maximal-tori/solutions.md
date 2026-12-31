@@ -28,7 +28,7 @@ reviewed_by: ""
 
 ::: answer chk:mtor-conjugacy
 1. $2 + 2 = 4$.
-2. Sia $s$ questo elemento. Se $q(gT, t) = s$, allora $t = g^{-1}sg \in T$ ha ordine $2$. Quindi $t = s$ e $g$ commute con $s$. Per l'@ex:mtor-weyl-su2 e l'@ex:mtor-centralizer-so3 si ha $g \in N(T)$. Quindi ci sono due preimmagini, $(T, s)$ e $(nT, s)$. L'applicazione $\operatorname{Ad}(s^{-1})$ è $-1$ su $\mathfrak{m}$, che ha dimensione $2$. Quindi il determinante è $(-2)^2 = 4$.
+2. Sia $s$ questo elemento. Se $q(gT, t) = s$, allora $t = g^{-1}sg \in T$ ha ordine $2$. Quindi $t = s$ e $g$ commuta con $s$. Per l'@ex:mtor-weyl-su2 e l'@ex:mtor-centralizer-so3 si ha $g \in N(T)$. Quindi ci sono due preimmagini, $(T, s)$ e $(nT, s)$. L'applicazione $\operatorname{Ad}(s^{-1})$ è $-1$ su $\mathfrak{m}$, che ha dimensione $2$. Quindi il determinante è $(-2)^2 = 4$.
 3. Le matrici scalari sono centrali. Viceversa, una matrice centrale appartiene al toro diagonale, quindi è $\operatorname{diag}(a, b)$. Appartiene anche al toro delle matrici unitarie con autovettori $(1, 1)$ e $(1, -1)$. Allora $(a, b)$ è un multiplo di $(1, 1)$, quindi $a = b$.
 :::
 
@@ -59,7 +59,7 @@ reviewed_by: ""
 ::: answer chk:mtor-computing
 1. $Q(v_1, v_2, v_3) = (v_3, v_1, v_2)$, quindi $Qx = x$ e $x$ genera una retta. Un autovettore perpendicolare ad esso è $x' = \frac{1}{\sqrt2}(1, -1, 0)$. Allora $Qx' = \frac{1}{\sqrt2}(0, 1, -1)$ e $c = -\frac12$. Quindi $Qx' + \frac12x' = \frac{1}{2\sqrt2}(1, 1, -2)$. La sua lunghezza è $\frac{\sqrt3}2$ e $y = \frac{1}{\sqrt6}(1, 1, -2)$. L'angolo è di $120^\circ$. Le colonne $x', y, x$ di $P$ hanno determinante $1$.
 2. Gli angoli in $[0, 2\pi)$ sono $\pi, \pi, 0$ con somma $2\pi$. Quindi $k = 1$ e il punto è $(\pi, 0, -\pi)$. È il punto medio di uno spigolo, dove $\theta_3 = \theta_1 - 2\pi$.
-3. Lo spazio nullo di $\operatorname{ad} X$ è costituito dalle matrici in $\mathfrak{su}(3)$ con un blocco di dimensione $2$ e un blocco di dimensione $1$. Ha dimensione $4$ e non è abeliano. Il controllo nel passo 6 lo rivela. La radice $\theta_1 - \theta_2$ è $0$ in $X$.
+3. Il nucleo di $\operatorname{ad} X$ è costituito dalle matrici in $\mathfrak{su}(3)$ con un blocco di dimensione $2$ e un blocco di dimensione $1$. Ha dimensione $4$ e non è abeliano. Il controllo nel passo 6 lo rivela. La radice $\theta_1 - \theta_2$ è $0$ in $X$.
 :::
 
 ## Esercizi
@@ -85,7 +85,7 @@ Sia $\lambda \in X^*(T)$ e $c = e^\lambda(t)$, quindi $e^\lambda(t^n) = c^n$. Pe
 $$ \Big| \frac1N\sum_{n=1}^N c^n \Big| = \frac1N\Big| \frac{c(c^N - 1)}{c - 1} \Big| \le \frac{2}{N|c - 1|} \to 0 . $$
 Anche l'integrale di $e^\lambda$ è $0$: scegli $s \in T$ tale che $e^\lambda(s) \ne 1$. Poiché la misura è invariante, $\int e^\lambda = e^\lambda(s)\int e^\lambda$. Quindi l'enunciato vale per le somme finite dei $e^\lambda$ e per loro parti reali e immaginarie.
 
-Le funzioni reali tra le somme finite delle $e^\lambda$ formano un'algèbra, perché $e^\lambda e^\mu = e^{\lambda + \mu}$. Contiene le costanti e separa i punti: due punti diversi di $U(1)^r$ differiscono in una coordinata, e la sua parte reale o immaginaria è diversa. Per il @thm:sw-stone-weierstrass l'algèbra è densa nelle funzioni continue reali. Sia $|f - g| \le \varepsilon$ con $g$ nell'algèbra. Allora le medie di $f$ e $g$ differiscono al più di $\varepsilon$, e likewise gli integrali. Così le medie di $f$ sono entro $3\varepsilon$ da $\int_T f$ per $N$ sufficientemente grande. Per $f$ complessa prendi le due parti.
+Le funzioni reali tra le somme finite delle $e^\lambda$ formano un'algebra, perché $e^\lambda e^\mu = e^{\lambda + \mu}$. Contiene le costanti e separa i punti: due punti diversi di $U(1)^r$ differiscono in una coordinata, e la sua parte reale o immaginaria è diversa. Per il @thm:sw-stone-weierstrass l'algebra è densa nelle funzioni continue reali. Sia $|f - g| \le \varepsilon$ con $g$ nell'algebra. Allora le medie di $f$ e $g$ differiscono al più di $\varepsilon$, e likewise gli integrali. Così le medie di $f$ sono entro $3\varepsilon$ da $\int_T f$ per $N$ sufficientemente grande. Per $f$ complessa prendi le due parti.
 
 Se le potenze di $t$ non incontrassero un insieme aperto non vuoto $U$, prendi una funzione continua $f \ge 0$ che è $0$ fuori da $U$ e non identicamente nulla. Tutte le medie sarebbero $0$, ma $\int_T f > 0$. Quindi le potenze sono dense.
 :::
@@ -93,15 +93,15 @@ Se le potenze di $t$ non incontrassero un insieme aperto non vuoto $U$, prendi u
 ::: solution exr:mtor-powers
 Per il @cor:mtor-exp-onto $x = \exp X$ con $X \in \mathfrak{g}$. Poni $y = \exp(\frac1kX)$. Allora $y^k = \exp X = x$.
 
-Sia $y \in SL(2, \mathbb{R})$ con $y^2 = \operatorname{diag}(-2, -\frac12)$. Allora $y$ commute con $y^2$, che ha due autovalori distinti. Quindi $y$ è diagonale a coefficienti reali, e i coefficienti di $y^2$ non sono negativi. Questa è una contraddizione.
+Sia $y \in SL(2, \mathbb{R})$ con $y^2 = \operatorname{diag}(-2, -\frac12)$. Allora $y$ commuta con $y^2$, che ha due autovalori distinti. Quindi $y$ è diagonale a coefficienti reali, e i coefficienti di $y^2$ non sono negativi. Questa è una contraddizione.
 :::
 
 ::: solution exr:mtor-abelian-so3
 La risposta è: i gruppi $T_u$ di tutte le rotazioni attorno a un asse $u$, e i gruppi formati da $I$ e dalle rotazioni di $180^\circ$ attorno a tre assi perpendicolari.
 
-Sia $A$ un sottogruppo abeliano massimale. *Caso 1: qualche $a \in A$ ha un angolo diverso da $0$ o $180^\circ$.* Sia $u$ il suo asse e $\theta$ il suo angolo, e sia $g \in A$. Poiché $g$ commute con $a$, esso lascia invariante la retta dei vettori fissi di $a$, quindi $gu = \pm u$. Se $gu = -u$, allora $a = gag^{-1}$ è la rotazione di angolo $\theta$ attorno a $-u$. Questa è $a^{-1}$, e $a \ne a^{-1}$. Quindi $gu = u$ e $g \in T_u$. Quindi $A \subseteq T_u$, e $A = T_u$ perché $A$ è massimale.
+Sia $A$ un sottogruppo abeliano massimale. *Caso 1: qualche $a \in A$ ha un angolo diverso da $0$ o $180^\circ$.* Sia $u$ il suo asse e $\theta$ il suo angolo, e sia $g \in A$. Poiché $g$ commuta con $a$, esso lascia invariante la retta dei vettori fissi di $a$, quindi $gu = \pm u$. Se $gu = -u$, allora $a = gag^{-1}$ è la rotazione di angolo $\theta$ attorno a $-u$. Questa è $a^{-1}$, e $a \ne a^{-1}$. Quindi $gu = u$ e $g \in T_u$. Quindi $A \subseteq T_u$, e $A = T_u$ perché $A$ è massimale.
 
-*Caso 2: tutti gli elementi di $A$ tranne $I$ sono rotazioni di $180^\circ$.* Il gruppo $\{I\}$ non è massimale. Sia $a \in A$ la rotazione di $180^\circ$ attorno a $u$. Il gruppo $\{I, a\}$ è contenuto in $T_u$, quindi non è massimale. Quindi $A$ contiene una rotazione $b \ne a$ di $180^\circ$ attorno a un asse $v$. Poiché $b$ lascia invariata la retta $\mathbb{R}u$ e $v \ne \pm u$, si ha $bu = -u$, quindi $v$ è perpendicolare a $u$. Nella base $u, v, u \times v$ si ha $a = \operatorname{diag}(1, -1, -1)$ e $b = \operatorname{diag}(-1, 1, -1)$. Una rotazione che commute con $a$ e $b$ lascia fissi tutti gli autospazi comuni, cioè i tre assi. È quindi diagonale con elementi $\pm 1$, e $A$ è contenuta nel gruppo delle quattro matrici di questo tipo con determinante $1$. Questo gruppo è abeliano, quindi $A$ vi coincide.
+*Caso 2: tutti gli elementi di $A$ tranne $I$ sono rotazioni di $180^\circ$.* Il gruppo $\{I\}$ non è massimale. Sia $a \in A$ la rotazione di $180^\circ$ attorno a $u$. Il gruppo $\{I, a\}$ è contenuto in $T_u$, quindi non è massimale. Quindi $A$ contiene una rotazione $b \ne a$ di $180^\circ$ attorno a un asse $v$. Poiché $b$ lascia invariata la retta $\mathbb{R}u$ e $v \ne \pm u$, si ha $bu = -u$, quindi $v$ è perpendicolare a $u$. Nella base $u, v, u \times v$ si ha $a = \operatorname{diag}(1, -1, -1)$ e $b = \operatorname{diag}(-1, 1, -1)$. Una rotazione che commuta con $a$ e $b$ lascia fissi tutti gli autospazi comuni, cioè i tre assi. È quindi diagonale con elementi $\pm 1$, e $A$ è contenuta nel gruppo delle quattro matrici di questo tipo con determinante $1$. Questo gruppo è abeliano, quindi $A$ vi coincide.
 
 Tutti e due i tipi di gruppi sono massimali: per $T_u$ per l'argomento del caso 1, e per il gruppo di Klein per l'ultimo argomento del caso 2.
 :::
@@ -113,7 +113,7 @@ Lo scambio di due piani di coordinate è il prodotto di due scambi di vettori di
 :::
 
 ::: solution exr:mtor-trivial-weyl
-Sia $G_0$ la componente identitaria di $G$. È un gruppo di Lie compatto e connesso, e $T \subseteq G_0$ è un toro massimo di esso. Il suo gruppo di Weyl è contenuto in $N(T)/T$, quindi è banale. Per la parte 3 del @thm:mtor-weyl-roots si ha $G_0 = T$. La componente identitaria è un sottogruppo normale di $G$. Quindi $G = N(G_0) = N(T) = T$.
+Sia $G_0$ la componente dell'identità di $G$. È un gruppo di Lie compatto e connesso, e $T \subseteq G_0$ è un toro massimale di esso. Il suo gruppo di Weyl è contenuto in $N(T)/T$, quindi è banale. Per la parte 3 del @thm:mtor-weyl-roots si ha $G_0 = T$. La componente dell'identità è un sottogruppo normale di $G$. Quindi $G = N(G_0) = N(T) = T$.
 :::
 
 ::: solution exr:mtor-fixed-points
@@ -131,13 +131,13 @@ Sia $T'$ un toro massimale di $H$. È un toro di $G$ di dimensione $\operatornam
 :::
 
 ::: solution exr:mtor-hunt
-*Parte 1.* Sia $T = \exp\mathfrak{t}$ (@prop:mtor-maximal) e sia $H_0 \in \mathfrak{t}$ tale che $\exp H_0$ sia un generatore topologico di $T$. Se $[H_0, Y] = 0$, allora $\operatorname{Ad}(\exp H_0)Y = Y$. Quindi $\operatorname{Ad}(s)Y = Y$ per ogni $s \in T$, e $Y$ commute con $\mathfrak{t}$. Poiché $\mathfrak{t}$ è massimale, $Y \in \mathfrak{t}$.
+*Parte 1.* Sia $T = \exp\mathfrak{t}$ (@prop:mtor-maximal) e sia $H_0 \in \mathfrak{t}$ tale che $\exp H_0$ sia un generatore topologico di $T$. Se $[H_0, Y] = 0$, allora $\operatorname{Ad}(\exp H_0)Y = Y$. Quindi $\operatorname{Ad}(s)Y = Y$ per ogni $s \in T$, e $Y$ commuta con $\mathfrak{t}$. Poiché $\mathfrak{t}$ è massimale, $Y \in \mathfrak{t}$.
 
 *Parte 2.* Usa un prodotto scalare che $\operatorname{Ad}(G)$ lascia invariante. L'orbita è compatta, quindi esiste un punto più vicino $X'$. Tutti i punti dell'orbita hanno la stessa lunghezza, quindi $\langle X', H_0 \rangle$ è il valore massimo di $\langle \cdot, H_0 \rangle$ sull'orbita. Per $Y \in \mathfrak{g}$ la funzione $s \mapsto \langle \operatorname{Ad}(\exp sY)X', H_0 \rangle$ ha un massimo in $s = 0$. Quindi la sua derivata in quel punto è $0$:
 $$ 0 = \langle [Y, X'], H_0 \rangle = -\langle [X', Y], H_0 \rangle = \langle Y, [X', H_0] \rangle . $$
 Questo vale per ogni $Y$, quindi $[X', H_0] = 0$. Per la parte 1, $X' \in \mathfrak{t}$.
 
-*Parte 3.* Sia $H'_0 \in \mathfrak{t}'$ come nella parte 1 per $\mathfrak{t}'$. Per la parte 2 esiste un $g \in G$ tale che $\operatorname{Ad}(g)H'_0 \in \mathfrak{t}$. Quindi ogni elemento di $\mathfrak{t}$ commute con $\operatorname{Ad}(g)H'_0$. Gli elementi che commutano con esso formano $\operatorname{Ad}(g)\mathfrak{t}'$. Quindi $\mathfrak{t} \subseteq \operatorname{Ad}(g)\mathfrak{t}'$. Lo spazio a destra è abeliano e $\mathfrak{t}$ è massimale, quindi sono uguali. Con $\exp$ si ottiene lo stesso per i tori massimali.
+*Parte 3.* Sia $H'_0 \in \mathfrak{t}'$ come nella parte 1 per $\mathfrak{t}'$. Per la parte 2 esiste un $g \in G$ tale che $\operatorname{Ad}(g)H'_0 \in \mathfrak{t}$. Quindi ogni elemento di $\mathfrak{t}$ commuta con $\operatorname{Ad}(g)H'_0$. Gli elementi che commutano con esso formano $\operatorname{Ad}(g)\mathfrak{t}'$. Quindi $\mathfrak{t} \subseteq \operatorname{Ad}(g)\mathfrak{t}'$. Lo spazio a destra è abeliano e $\mathfrak{t}$ è massimale, quindi sono uguali. Con $\exp$ si ottiene lo stesso per i tori massimali.
 
 Questa dimostrazione non usa il grado. Non dimostra che ogni elemento di $G$ appartiene a un toro. Per questo serve inoltre che $\exp$ sia suriettiva.
 :::
@@ -147,7 +147,7 @@ Questa dimostrazione non usa il grado. Non dimostra che ogni elemento di $G$ app
 $$ tn\exp(sX)T = nt'\exp(sX)T = n\exp\big( s\operatorname{Ad}(t')X \big)T , \qquad t' = n^{-1}tn . $$
 Quindi $df_t = \operatorname{Ad}(t')|_{\mathfrak{m}}$ in questa identificazione. Poiché $t'$ è un generatore topologico di $T$, gli autovalori non sono reali e vengono a coppie $\mu, \bar\mu$, come nella dimostrazione del @thm:mtor-conjugacy. Quindi $\det(1 - df_t) = \prod|1 - \mu|^2 > 0$.
 
-*Parte 2.* Se $x = hyh^{-1}$, allora $gT \mapsto hgT$ manda i punti fissi di $f_y$ in quelli di $f_x$. Quindi possiamo supporre $x \in T$. Il punto $gT$ è fisso esattamente quando $x \in gTg^{-1}$. Se $x$ è regolare, questo significa $gTg^{-1} = T$, e ci sono $|W|$ punti fissi. Se $x$ è singolare, la componente identica $K$ di $Z_G(x)$ è più grande di $T$ (@lem:mtor-regular). Per $k \in K$ si ha $xkT = kxT = kT$. Quindi tutti i punti di $K/T$ sono fissi. Questa è una varietà di dimensione positiva, quindi ce ne sono infiniti.
+*Parte 2.* Se $x = hyh^{-1}$, allora $gT \mapsto hgT$ manda i punti fissi di $f_y$ in quelli di $f_x$. Quindi possiamo supporre $x \in T$. Il punto $gT$ è fisso esattamente quando $x \in gTg^{-1}$. Se $x$ è regolare, questo significa $gTg^{-1} = T$, e ci sono $|W|$ punti fissi. Se $x$ è singolare, la componente dell'identità $K$ di $Z_G(x)$ è più grande di $T$ (@lem:mtor-regular). Per $k \in K$ si ha $xkT = kxT = kT$. Quindi tutti i punti di $K/T$ sono fissi. Questa è una varietà di dimensione positiva, quindi ce ne sono infiniti.
 :::
 
 ::: solution exr:mtor-commutator
@@ -163,7 +163,7 @@ Sia $H$ un sottogruppo di tale tipo. Un toro massimale di $H$ è un toro massima
 
 *$SU(n)$.* Scrivi $j \sim k$ se $j = k$ oppure $\theta_j - \theta_k \in \Psi$. Per le due proprietà di $\Psi$ questa è una relazione di equivalenza. Dopo una permutazione delle coordinate, le classi sono intervalli di lunghezze $n_1, \dots, n_m$. Quindi l'algebra di Lie di $H$ è formata dalle matrici in $\mathfrak{su}(n)$ con blocchi di queste dimensioni. Il gruppo $S(U(n_1) \times \dots \times U(n_m))$ delle matrici a blocchi con determinante $1$ ha questa algebra di Lie. È connesso, perché ogni suo elemento è coniugato in esso a un elemento di $T$. Quindi $H$ è questo gruppo. Per $m = 1$ è $SU(n)$, e per $m = n$ è $T$.
 
-*$Sp(2)$.* Le radici sono quelle corte $\pm\theta_1 \pm \theta_2$ e quelle lunghe $\pm2\theta_1$, $\pm2\theta_2$. Supponi dapprima che $\Psi$ non abbia radici corte. Allora $\Psi$ è vuota, oppure ha una coppia di radici lunghe, oppure tutte e due le coppie. Possiamo scambiare gli angoli, quindi nel secondo caso essa è $\pm2\theta_1$. Ora supponi che $\Psi$ abbia una radice corta. Dopo un cambio di segno di $\theta_2$, se necessario, è $\pm(\theta_1 - \theta_2)$. Se $\Psi$ contiene anche $\theta_1 + \theta_2$, allora le somme e le differenze $2\theta_1$ e $2\theta_2$ appartengono a $\Psi$, quindi $\Psi = \Phi$. Se contiene $2\theta_2$ oppure $2\theta_1$, allora contiene $(\theta_1 - \theta_2) + 2\theta_2 = 2\theta_1 - (\theta_1 - \theta_2) = \theta_1 + \theta_2$, e di nuovo $\Psi = \Phi$. Quindi a meno di coniugio esistono al massimo cinque gruppi, e tutti esistono:
+*$Sp(2)$.* Le radici sono quelle corte $\pm\theta_1 \pm \theta_2$ e quelle lunghe $\pm2\theta_1$, $\pm2\theta_2$. Supponi dapprima che $\Psi$ non abbia radici corte. Allora $\Psi$ è vuota, oppure ha una coppia di radici lunghe, oppure tutte e due le coppie. Possiamo scambiare gli angoli, quindi nel secondo caso essa è $\pm2\theta_1$. Ora supponi che $\Psi$ abbia una radice corta. Dopo un cambio di segno di $\theta_2$, se necessario, è $\pm(\theta_1 - \theta_2)$. Se $\Psi$ contiene anche $\theta_1 + \theta_2$, allora le somme e le differenze $2\theta_1$ e $2\theta_2$ appartengono a $\Psi$, quindi $\Psi = \Phi$. Se contiene $2\theta_2$ oppure $2\theta_1$, allora contiene $(\theta_1 - \theta_2) + 2\theta_2 = 2\theta_1 - (\theta_1 - \theta_2) = \theta_1 + \theta_2$, e di nuovo $\Psi = \Phi$. Quindi a meno di coniugio esistono al più cinque gruppi, e tutti esistono:
 
 | $\Psi$ | $H$ | $\dim H$ |
 | --- | --- | --- |
@@ -185,7 +185,7 @@ Il terzo spigolo $\theta_1 = \pi$ non è di questo tipo. Lì $e^{\theta_1} = -1$
 :::
 
 ::: solution exr:mtor-lean
-Sia $t = gsg^{-1}$ e sia $C$ il centralizzatore di $s$ in $G$. Poiché $P$ è abeliano e contiene $s$ e $t$, sia $P$ sia $g^{-1}Pg$ stanno in $C$. Sono sottogruppi di Sylow di $G$, quindi sono sottogruppi di Sylow di $C$. Per il teorema di Sylow in $C$ esiste un $h \in C$ tale che $h(g^{-1}Pg)h^{-1} = P$. Poni $n = gh^{-1}$. Allora $nPn^{-1} = P$ e $nsn^{-1} = gsg^{-1} = t$. Nella @prop:mtor-conjugate-in-t i tori massimi prendono il posto dei sottogruppi di Sylow, e nel @thm:mtor-conjugacy il posto del teorema di Sylow.
+Sia $t = gsg^{-1}$ e sia $C$ il centralizzatore di $s$ in $G$. Poiché $P$ è abeliano e contiene $s$ e $t$, sia $P$ sia $g^{-1}Pg$ stanno in $C$. Sono sottogruppi di Sylow di $G$, quindi sono sottogruppi di Sylow di $C$. Per il teorema di Sylow in $C$ esiste un $h \in C$ tale che $h(g^{-1}Pg)h^{-1} = P$. Poni $n = gh^{-1}$. Allora $nPn^{-1} = P$ e $nsn^{-1} = gsg^{-1} = t$. Nella @prop:mtor-conjugate-in-t i tori massimali prendono il posto dei sottogruppi di Sylow, e nel @thm:mtor-conjugacy il posto del teorema di Sylow.
 
 Mathlib ha questo risultato come lemma, per $g^{-1}sg$ al posto di $gsg^{-1}$.
 

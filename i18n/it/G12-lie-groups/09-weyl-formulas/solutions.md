@@ -16,7 +16,7 @@ reviewed_by: ""
 
 ::: answer chk:wint-integration
 1. $J = |e^{i\theta_1} - e^{i\theta_2}|^2\,|e^{i\theta_1} - e^{i\theta_3}|^2\,|e^{i\theta_2} - e^{i\theta_3}|^2$. La condizione sulla somma degli angoli cambia solo il toro.
-2. Vale $|\operatorname{tr} g|^2 = 2 + 2\cos\psi$. Scrivi $c = \cos\psi$. La media è la media di $4(1 + c)^2(1 - c) = 4(1 + c - c^2 - c^3)$ sulla circonferenza, ed è $4(1 - \frac12) = 2$.
+2. Vale $|\operatorname{tr} g|^2 = 2 + 2\cos\psi$. Scrivi $c = \cos\psi$. La media è la media di $4(1 + c)^2(1 - c) = 4(1 + c - c^2 - c^3)$ sulla circonferenza, e è $4(1 - \frac12) = 2$.
 3. Allora $G/T$ è un punto, $|W| = 1$ e il prodotto è vuoto. La formula dice $\int_G f = \int_T f$.
 :::
 
@@ -45,7 +45,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:wint-unitary
-1. La seconda riga $(p, q)$ soddisfa $1 \ge p \ge 0 \ge q \ge -1$. Questo dà $V(1, 0)$, $V(1, -1)$, $V(0, 0)$ e $V(0, -1)$ con le dimensioni $2, 3, 1, 2$. Poiché $V(1, 0, -1) = V(2, 1, 0) \otimes \det^{-1}$, tutte le voci degli schemi sono minori di $1$.
+1. La seconda riga $(p, q)$ soddisfa $1 \ge p \ge 0 \ge q \ge -1$. Questo dà $V(1, 0)$, $V(1, -1)$, $V(0, 0)$ e $V(0, -1)$ con le dimensioni $2, 3, 1, 2$. Poiché $V(1, 0, -1) = V(2, 1, 0) \otimes \det^{-1}$, tutti gli elementi degli schemi sono minori di $1$.
 2. La seconda riga è $(1, 1, 0)$ oppure $(1, 0, 0)$. Ognuna di esse ha $3$ schemi, quindi ce ne sono $6$. La rappresentazione è $\Lambda^2\mathbb{C}^4$, che ha peso massimo $\theta_1 + \theta_2$ e dimensione $6$.
 3. I pesi dominanti con $|\lambda| = 3$ e $\lambda_2 \ge 0$ sono $(3, 0)$ con $f = 1$ e $(2, 1)$ con $f = 2$. Quindi $M_3(2) = 1 + 4 = 5$.
 :::
@@ -113,7 +113,7 @@ Sia $e_1, \dots, e_n$ la base standard.
 
 *$\Lambda^k\mathbb{C}^n$ con $1 \le k \le n$.* I prodotti $e_{i_1} \wedge \dots \wedge e_{i_k}$ hanno pesi $\theta_{i_1} + \dots + \theta_{i_k}$ con indici diversi, ognuno una sola volta. Il gruppo $S_n$ li permuta transitivamente, quindi solo uno di essi è dominante, $\theta_1 + \dots + \theta_k$. Ogni parte irriducibile ha un peso dominante. Questo peso compare una sola volta, quindi c'è una sola parte.
 
-*$S^k\mathbb{C}^n$.* I monomi di grado $k$ negli $e_i$ hanno pesi $m_1\theta_1 + \dots + m_n\theta_n$ con $m_i \ge 0$ e $m_1 + \dots + m_n = k$, ognuno una volta sola. Quello massimale è $k\theta_1$. Quindi $S^k\mathbb{C}^n$ contiene $V(k\theta_1)$. In uno schema con la riga superiore $(k, 0, \dots, 0)$ ogni riga è $(p, 0, \dots, 0)$, e le prime voci soddisfano $k \ge p_{n-1} \ge \dots \ge p_1 \ge 0$. Le differenze tra voci consecutive sono $n$ numeri $\ge 0$ con somma $k$. Quindi ci sono $\binom{n + k - 1}k$ schemi. Questo è il numero dei monomi, quindi $S^k\mathbb{C}^n = V(k\theta_1)$.
+*$S^k\mathbb{C}^n$.* I monomi di grado $k$ negli $e_i$ hanno pesi $m_1\theta_1 + \dots + m_n\theta_n$ con $m_i \ge 0$ e $m_1 + \dots + m_n = k$, ognuno una volta sola. Quello massimale è $k\theta_1$. Quindi $S^k\mathbb{C}^n$ contiene $V(k\theta_1)$. In uno schema con la riga superiore $(k, 0, \dots, 0)$ ogni riga è $(p, 0, \dots, 0)$, e i primi elementi soddisfano $k \ge p_{n-1} \ge \dots \ge p_1 \ge 0$. Le differenze tra elementi consecutivi sono $n$ numeri $\ge 0$ con somma $k$. Quindi ci sono $\binom{n + k - 1}k$ schemi. Questo è il numero dei monomi, quindi $S^k\mathbb{C}^n = V(k\theta_1)$.
 :::
 
 ::: solution exr:wint-sp2

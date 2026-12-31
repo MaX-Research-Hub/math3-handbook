@@ -25,7 +25,7 @@ Sia $H \ne \{0\}$ una rappresentazione unitaria di un gruppo compatto $G$. Allor
 
 ::: proof
 Per $k \in C(G)$ e $v \in H$ sia $\pi(k)v \in H$ il vettore tale che
-$$ \langle u, \pi(k)v \rangle = \int_G k(g)\,\langle u, gv \rangle \, dg \qquad \text{for all } u \in H . $$ {#eq:pewe-integrated}
+$$ \langle u, \pi(k)v \rangle = \int_G k(g)\,\langle u, gv \rangle \, dg \qquad \text{per ogni } u \in H . $$ {#eq:pewe-integrated}
 Esiste per il @thm:hilb-riesz-frechet, poiché l'integrale è lineare in $u$ dopo coniugio e ha in valore assoluto a più $\lVert k \rVert_\infty\lVert u \rVert\,\lVert v \rVert$. Quindi $\lVert \pi(k)v \rVert \le \lVert k \rVert_\infty\lVert v \rVert$. La sostituzione $g \to a^{-1}g$ dà $a\,\pi(k)v = \pi(L_ak)v$.
 
 Fissa $v$ con $\lVert v \rVert = 1$. Esiste un intorno di $e$ su cui $\operatorname{Re}\langle v, gv \rangle > \frac12$. Prendi una funzione continua $k \ge 0$ di integrale $1$ che si annulla all'esterno. Allora $\operatorname{Re}\langle v, \pi(k)v \rangle \ge \frac12$, quindi $\pi(k)v \ne 0$. Per il @thm:pewe-peter-weyl esiste $\varphi \in \mathcal{R}(G)$ con $\lVert k - \varphi \rVert_\infty < \frac12$. Allora $\lVert \pi(k)v - \pi(\varphi)v \rVert < \frac12$, e $\pi(\varphi)v \ne 0$.
@@ -43,7 +43,7 @@ Sia $H$ una rappresentazione unitaria di un gruppo compatto $G$ su uno spazio di
 ::: proof
 1\. Sia $S$ la somma di tutti i sottospazi invarianti di dimensione finita di $H$. La chiusura di $S$ è invariante, così come il suo complementare ortogonale. Se questo complementare non fosse $\{0\}$, conterrebbe un sottospazio invariante di dimensione finita $\ne \{0\}$ per il @lem:pewe-subspace. Questa è una contraddizione, quindi $S$ è denso.
 
-$H$ è separabile, quindi esiste una successione $s_1, s_2, \dots$ in $S$ densa in $H$. Ciascun $s_n$ appartiene a un sottospazio invariante di dimensione finita $F_n$. Sia $E_0 = \{0\}$ e $E_n = F_1 + \dots + F_n$. Il complementare ortogonale di $E_{n-1}$ in $E_n$ è un sottospazio invariante di dimensione finita, quindi è una somma ortogonale di sottospazi irriducibili (@sec:pewe-orthogonality). Tutti questi sottospazi per $n = 1, 2, \dots$ sono a due a due ortogonali, e le loro somme finite contengono ogni $s_n$.
+$H$ è separabile, quindi esiste una successione $s_1, s_2, \dots$ in $S$ densa in $H$. Ogni $s_n$ appartiene a un sottospazio invariante di dimensione finita $F_n$. Sia $E_0 = \{0\}$ e $E_n = F_1 + \dots + F_n$. Il complementare ortogonale di $E_{n-1}$ in $E_n$ è un sottospazio invariante di dimensione finita, quindi è una somma ortogonale di sottospazi irriducibili (@sec:pewe-orthogonality). Tutti questi sottospazi per $n = 1, 2, \dots$ sono a due a due ortogonali, e le loro somme finite contengono ogni $s_n$.
 
 2\. Siano $H_1, H_2, \dots$ i sottospazi, e sia $T \colon V \to H$ un'applicazione $G$-equivariante. La sua composizione con la proiezione su $H_j$ è un'applicazione $G$-equivariante. Per il lemma di Schur essa è $0$ se $H_j \not\cong V$, e un multiplo $c_jS_j$ di un isometria fissata $S_j \colon V \to H_j$ se $H_j \cong V$. Quindi $\lVert Tv \rVert^2 = \sum_j |c_j|^2\lVert v \rVert^2$. Se ci sono solo un numero finito di tali $j$, i numeri $c_j$ sono arbitrari, e la dimensione è il loro numero. Se ce ne sono infiniti, allora le $S_j$ sono indipendenti, e la dimensione è infinita.
 :::

@@ -20,7 +20,7 @@ per ogni insieme di Borel $A$. Il gruppo $G$ è **unimodulare** se $\Delta_G = 1
 Per la funzione indicatrice di $A$ si ha $1_A(xg^{-1}) = 1_{Ag}(x)$. Quindi per ogni funzione di Borel $f \ge 0$
 $$ \int_G f(xg) \, d\mu_G(x) = \Delta_G(g)^{-1} \int_G f(x) \, d\mu_G(x) . $$ {#eq:lhaa-right-translate}
 
-::: proposition prop:lhaa-modular (La funzione modulare e la rappresentazione adjunta) {lean="none: the statement uses the adjoint representation of a Lie group, which Mathlib does not have"}
+::: proposition prop:lhaa-modular (La funzione modulare e la rappresentazione aggiunta) {lean="none: the statement uses the adjoint representation of a Lie group, which Mathlib does not have"}
 Sia $G$ un gruppo di Lie.
 
 1. $\Delta_G$ è un omomorfismo liscio, e $\Delta_G(g) = |\det\operatorname{Ad}(g^{-1})|$.
@@ -31,9 +31,9 @@ Questo integrale è una misura di Haar a destra su $G$, e ogni misura di Haar a 
 :::
 
 ::: proof
-1\. Sia $\omega$ una $n$-forma invariante a sinistra, $\omega \ne 0$, e $\mu_G = |\omega|$. La forma $R_g^*\omega$ è anch'essa invariante a sinistra, perché $R_g$ commute con le traslazioni a sinistra. Quindi è un multiplo di $\omega$, e calcoliamo il fattore in $e$. Per $X_1, \dots, X_n \in \mathfrak{g}$
+1\. Sia $\omega$ una $n$-forma invariante a sinistra, $\omega \ne 0$, e $\mu_G = |\omega|$. La forma $R_g^*\omega$ è anch'essa invariante a sinistra, perché $R_g$ commuta con le traslazioni a sinistra. Quindi è un multiplo di $\omega$, e calcoliamo il fattore in $e$. Per $X_1, \dots, X_n \in \mathfrak{g}$
 $$ (R_g^*\omega)_e(X_1, \dots, X_n) = \omega_g(dR_gX_1, \dots, dR_gX_n) = \omega_e(\operatorname{Ad}(g^{-1})X_1, \dots, \operatorname{Ad}(g^{-1})X_n) , $$
-perché $\omega_g = (L_{g^{-1}})^*\omega_e$ e $dL_{g^{-1}}dR_g = \operatorname{Ad}(g^{-1})$ su $\mathfrak{g}$. Quindi $R_g^*\omega = \det\operatorname{Ad}(g^{-1}) \, \omega$. La Parte 2 del @lem:lhaa-density dà la formula. $\operatorname{Ad}$ è un omomorfismo liscio per il @thm:gliea-ad, e il determinante non è $0$. Quindi $\Delta_G$ è liscio ed è un omomorfismo nel gruppo commutativo $(0, \infty)$.
+perché $\omega_g = (L_{g^{-1}})^*\omega_e$ e $dL_{g^{-1}}dR_g = \operatorname{Ad}(g^{-1})$ su $\mathfrak{g}$. Quindi $R_g^*\omega = \det\operatorname{Ad}(g^{-1}) \, \omega$. La Parte 2 del @lem:lhaa-density dà la formula. $\operatorname{Ad}$ è un omomorfismo liscio per il @thm:gliea-ad, e il determinante non è $0$. Quindi $\Delta_G$ è liscio e è un omomorfismo nel gruppo commutativo $(0, \infty)$.
 
 2\. Sia $\lambda(A) = \int_A \Delta_G^{-1} \, d\mu_G$. È invariante a destra:
 $$ \lambda(Ag) = \int_G 1_A(xg^{-1})\Delta_G(x)^{-1} \, d\mu_G(x) = \Delta_G(g)^{-1} \int_G (1_A\Delta_G^{-1})(xg^{-1}) \, d\mu_G(x) = \lambda(A) . $$

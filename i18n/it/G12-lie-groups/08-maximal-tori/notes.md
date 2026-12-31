@@ -18,4 +18,4 @@ Il lungo articolo di Samelson sulla topologia delle varietà di gruppi è dello 
 
 Mathlib contiene sistemi di radici e i loro gruppi di Weyl, ma non i tori massimali dei gruppi compatti [@mathlib2026].
 
-Il Capitolo 9 trasforma l'integrale su $G$ in uno integrale su $T$ mediante l'applicazione $q$. Questo fornisce i caratteri delle rappresentazioni irriducibili.
+Il Capitolo 9 trasforma l'integrale su $G$ in uno integrale su $T$ con l'applicazione $q$. Questo fornisce i caratteri delle rappresentazioni irriducibili.

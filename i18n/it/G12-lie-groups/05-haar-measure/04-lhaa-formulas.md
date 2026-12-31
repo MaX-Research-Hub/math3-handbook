@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Sia $\Phi \colon V \to G$ un diffeomorfismo da un insieme aperto $V \subseteq \mathbb{R}^n$ su un insieme aperto di $G$. La [velocità sinistra]{.idx} della $i$-esima curva coordinata è $\Phi^{-1}\partial_i\Phi = d(L_{\Phi^{-1}})\partial_i\Phi \in \mathfrak{g}$. Per un gruppo di matrici è un prodotto di matrici. Sia $\omega$ una $n$-forma left-invariante il cui valore su una base fissata di $\mathfrak{g}$ è $1$. Allora $\omega(\partial_1\Phi, \dots, \partial_n\Phi) = \det(\Phi^{-1}\partial_1\Phi, \dots, \Phi^{-1}\partial_n\Phi)$ in questa base. Quindi per il @lem:lhaa-density
+Sia $\Phi \colon V \to G$ un diffeomorfismo da un insieme aperto $V \subseteq \mathbb{R}^n$ su un insieme aperto di $G$. La [velocità sinistra]{.idx} della $i$-esima curva coordinata è $\Phi^{-1}\partial_i\Phi = d(L_{\Phi^{-1}})\partial_i\Phi \in \mathfrak{g}$. Per un gruppo di matrici è un prodotto di matrici. Sia $\omega$ una $n$-forma invarianti a sinistra il cui valore su una base fissata di $\mathfrak{g}$ è $1$. Allora $\omega(\partial_1\Phi, \dots, \partial_n\Phi) = \det(\Phi^{-1}\partial_1\Phi, \dots, \Phi^{-1}\partial_n\Phi)$ in questa base. Quindi per il @lem:lhaa-density
 $$ \int_{\Phi(V)} f \, d|\omega| = \int_V f(\Phi(t)) \, \big| \det(\Phi^{-1}\partial_1\Phi, \dots, \Phi^{-1}\partial_n\Phi) \big| \, dt . $$ {#eq:lhaa-velocities}
 A volte non è necessario alcun calcolo.
 
@@ -32,7 +32,7 @@ Misura di Haar di $SO(3)$ in angoli di Eulero. (a) La densità $\frac12\sin\beta
 
 ## Coordinate del primo tipo
 
-Scegli una base di $\mathfrak{g}$, sia $dX$ la misura di Lebesgue nelle sue coordinate, e sia $\omega$ la $n$-forma left-invariante con valore $1$ su questa base.
+Scegli una base di $\mathfrak{g}$, sia $dX$ la misura di Lebesgue nelle sue coordinate, e sia $\omega$ la $n$-forma invarianti a sinistra con valore $1$ su questa base.
 
 ::: proposition prop:lhaa-exp-density (Misura di Haar nelle coordinate di primo tipo) {lean="none: the statement uses the exponential map of a Lie group, which Mathlib does not have"}
 Sia $V \subseteq \mathfrak{g}$ un insieme aperto su cui $\exp$ è iniettiva, tale che nessun autovalore di $\operatorname{ad} X$ per $X \in V$ sia $2\pi ik$ con $k \ne 0$ intero. Allora $\exp$ è un diffeomorfismo da $V$ su un insieme aperto e per ogni funzione di Borel $f \ge 0$
@@ -42,7 +42,7 @@ $$ j(X) = j(-X) = \prod_\lambda \Big| \frac{\sinh(\lambda/2)}{\lambda/2} \Big| .
 :::
 
 ::: proof
-Per il @cor:gexp-regular $\exp$ è un diffeomorfismo locale in ogni punto di $V$, ed è iniettiva. Quindi è un diffeomorfismo su un insieme aperto. Per il @thm:gexp-derivative le velocità sinistre delle curve coordinata sono le colonne della matrice di $\beta(\operatorname{ad} X)$. Qui $\beta$ non è un angolo ma la funzione $\beta(z) = (1 - e^{-z})/z$ del Capitolo 2. Ora @eq:lhaa-velocities dà l'integrale con $j(X) = |\det\beta(\operatorname{ad} X)|$. Su $\mathbb{C}$ possiamo scrivere $\operatorname{ad} X$ come una matrice triangolare. Allora $\beta(\operatorname{ad} X)$ è triangolare con i numeri $\beta(\lambda)$ sulla diagonale.
+Per il @cor:gexp-regular $\exp$ è un diffeomorfismo locale in ogni punto di $V$, e è iniettiva. Quindi è un diffeomorfismo su un insieme aperto. Per il @thm:gexp-derivative le velocità sinistre delle curve coordinata sono le colonne della matrice di $\beta(\operatorname{ad} X)$. Qui $\beta$ non è un angolo ma la funzione $\beta(z) = (1 - e^{-z})/z$ del Capitolo 2. Ora @eq:lhaa-velocities dà l'integrale con $j(X) = |\det\beta(\operatorname{ad} X)|$. Su $\mathbb{C}$ possiamo scrivere $\operatorname{ad} X$ come una matrice triangolare. Allora $\beta(\operatorname{ad} X)$ è triangolare con i numeri $\beta(\lambda)$ sulla diagonale.
 
 Per la parte 2 della @prop:lhaa-modular la misura di Haar a destra ha densità $\Delta_G(\exp X)^{-1}j(X)$. Questa è $|\det e^{\operatorname{ad} X}| \, j(X)$, e $e^z\beta(z) = \beta(-z)$, quindi è $j(-X)$. Per un gruppo connesso unimodulare la somma dei $\lambda$ è $\operatorname{tr}\operatorname{ad} X = 0$, perché $1 = \det\operatorname{Ad}(\exp tX) = e^{t\operatorname{tr}\operatorname{ad} X}$ per ogni $t$. Quindi possiamo moltiplicare il prodotto per $\prod_\lambda e^{\lambda/2} = 1$.
 :::

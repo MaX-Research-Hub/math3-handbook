@@ -1,0 +1,4 @@
+'(a)~no kernel': '(a)~nessun nucleo'
+'(b)~the kernel $\{1, 3, 5\}$': '(b)~il nucleo $\{1, 3, 5\}$'
+alt:
+  d3-lcol-kernel: 'Due riquadri. (a) Tre punti con frecce disposte lungo un triangolo in un verso, nessuno pieno. (b) Sei punti su un esagono con frecce che lo percorrono in un verso e una freccia che attraversa il centro; tre punti, uno sì e uno no, sono pieni, e ogni punto vuoto ha una freccia verso un punto pieno.'

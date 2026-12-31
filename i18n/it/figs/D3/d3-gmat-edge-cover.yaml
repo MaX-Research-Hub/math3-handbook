@@ -1,0 +1,2 @@
+alt:
+  d3-gmat-edge-cover: 'Un pentagono 0, 1, 2, 3, 4 con un punto 5 sopra 0 e un punto 6 in basso a destra di 2. Le linee spesse 05, 26 e 34 formano un accoppiamento massimo. L''arco 12 è spesso in un secondo colore: copre il punto 1, che l''accoppiamento non copre.'

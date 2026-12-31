@@ -1,0 +1,4 @@
+'(a)~two copies of $K_4$': '(a)~due copie di $K_4$'
+'(b)~the Hajós join': '(b)~l''unione di Hajós'
+alt:
+  d3-vcol-hajos: 'Due riquadri. (a) Due copie di K4 che condividono il vertice inferiore x: a sinistra x, a, b, y1 e a destra x, c, d, y2; gli archi da x verso y1 e verso y2 sono tratteggiati. (b) Lo stesso disegno senza gli archi tratteggiati e con un nuovo arco spesso che unisce y1 e y2 in cima: il fuso di Moser.'

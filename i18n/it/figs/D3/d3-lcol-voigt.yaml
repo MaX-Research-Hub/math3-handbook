@@ -1,0 +1,2 @@
+alt:
+  d3-lcol-voigt: 'Un grafo piano con nove punti: u in alto, v in basso, w al centro, x2 all''estrema sinistra e y2 all''estrema destra, con x1 e x3 fra x2 e w, e y1 e y3 fra w e y2. I triangoli x1 x2 x3 e y1 y2 y3 sono disegnati con linee spesse. Le liste sono w {a,b,1,2}, x1 {a,1,3,4}, x2 {a,b,3,4}, x3 {b,1,3,4}, y1 {a,2,5,6}, y2 {a,b,5,6} e y3 {b,2,5,6}.'

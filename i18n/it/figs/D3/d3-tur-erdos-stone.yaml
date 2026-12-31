@@ -1,0 +1,2 @@
+alt:
+  d3-tur-erdos-stone: 'Un grafico con n da 4 a 40 sull''asse orizzontale e la densità da 0 a 1 sull''asse verticale. Una curva relativa a K4 decresce verso una linea tratteggiata a 2/3, una curva relativa a K3 decresce verso una linea tratteggiata a 1/2 e una curva relativa a C4 decresce verso 0, con tre punti sotto di essa in n = 7, 13 e 31.'

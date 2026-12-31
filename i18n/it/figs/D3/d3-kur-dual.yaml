@@ -1,0 +1,2 @@
+alt:
+  d3-kur-dual: 'Un rombo di quattro punti con la sua diagonale verticale, e un quinto punto unito all''angolo destro. Piccoli anelli contrassegnano i vertici duali: uno in ciascuno dei due triangoli e uno sopra il rombo per la faccia esterna. Curve tratteggiate uniscono gli anelli: una attraverso la diagonale, due dall''anello superiore a ciascun anello del triangolo, e un laccio dall''anello superiore attorno al quinto punto, che attraversa l''arco pendente.'

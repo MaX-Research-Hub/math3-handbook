@@ -1,0 +1,2 @@
+alt:
+  d3-ecol-tait: 'Un prisma triangolare disegnato sul piano: un triangolo piccolo dentro uno grande, con tre raggi che uniscono i rispettivi vertici. Le facce portano coppie di bit: 00 nel triangolo piccolo e nella faccia esterna, e 01, 10, 11 nelle tre facce a quattro lati. Ogni arco ha il colore della somma delle due facce ai suoi due lati, e i tre colori si incontrano in ogni punto.'

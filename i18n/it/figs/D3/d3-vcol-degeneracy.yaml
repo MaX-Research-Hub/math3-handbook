@@ -1,0 +1,4 @@
+'(a)~the graph, greedy colors': '(a)~il grafo, colori golosi'
+'(b)~the order: at most two arcs to the left': '(b)~l''ordine: al più due archi a sinistra'
+alt:
+  d3-vcol-degeneracy: 'Due riquadri. (a) Un esagono con tre corde e un settimo vertice sotto, collegato ai due vertici più bassi dell''esagono; ogni vertice è un disco colorato 1, 2 o 3, con la sua posizione nell''ordine scritto accanto. (b) Gli stessi sette vertici su una retta in quell''ordine, gli archi disegnati sopra la retta; nessun vertice ha più di due archi che vanno a sinistra.'

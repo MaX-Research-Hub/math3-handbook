@@ -1,0 +1,4 @@
+'(a)~$K_{3,3}$ with a coloring': '(a)~$K_{3,3}$ con una colorazione'
+'(b)~$L(K_{3,3})$ oriented, a kernel': '(b)~$L(K_{3,3})$ orientato, un nucleo'
+alt:
+  d3-lcol-galvin: 'Due riquadri. (a) Il grafo bipartito completo con x1, x2, x3 a sinistra e y1, y2, y3 a destra, i cui nove archi sono in tre colori con tre tratteggi diversi. (b) Nove punti disposti su tre righe e tre colonne, uno per ogni arco, etichettati con il rispettivo colore. In ogni riga le frecce vanno dal colore minore a quello maggiore, e in ogni colonna dal colore maggiore a quello minore; ogni punto ha due frecce in uscita. I tre punti di colore 3 sono pieni, e ogni altro punto ha una freccia verso uno di essi.'

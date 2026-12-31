@@ -1,0 +1,4 @@
+'(a)~$K_{2,4}$: no coloring': '(a)~$K_{2,4}$: nessuna colorazione'
+'(b)~$\theta_{2,2,4}$ and a coloring': '(b)~$\theta_{2,2,4}$ e una colorazione'
+alt:
+  d3-lcol-theta: 'Due riquadri. (a) Due punti x e y a sinistra e a destra, ciascuno unito a quattro punti in una colonna tra loro. x ha la lista {1,2} e y la lista {3,4}; i punti centrali hanno {1,3}, {1,4}, {2,3}, {2,4}. (b) Due punti x e y uniti da due cammini di due archi e da un cammino di quattro archi, ogni punto con una lista di due colori; i colori scelti sono in grassetto e riempiono i punti.'

@@ -1,0 +1,4 @@
+'(a)~$v_k$ and its neighbours': '(a)~$v_k$ e i suoi vicini'
+'(b)~$G - v_k$ and its outer cycle': '(b)~$G - v_k$ e il suo ciclo esterno'
+alt:
+  d3-lcol-thomassen-no-chord: 'Due riquadri con una quasi-triangolazione dentro un esagono v1, v2, v3, v4, v(k-1), v(k), con v(k) a sinistra. (a) Il ciclo esterno è spesso; v(k) è unito a v1, a tre punti interni u1, u2, u3 e a v(k-1), e questi archi sono disegnati con linee spesse. (b) v(k) e i suoi archi sono grigi, e il nuovo ciclo esterno v1, v2, v3, v4, v(k-1), u3, u2, u1 è spesso; i punti u1, u2, u3 ora stanno sul ciclo esterno.'

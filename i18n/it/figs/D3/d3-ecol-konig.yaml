@@ -1,0 +1,4 @@
+'(a)~the path from $v$ in colors 1 and 2': '(a)~il cammino da $v$ nei colori 1 e 2'
+'(b)~after the swap, $uv$ gets color 1': '(b)~dopo lo scambio, $uv$ riceve 1'
+alt:
+  d3-ecol-konig: 'Due riquadri con gli stessi otto punti, quattro in alto (u, p1, p3, s) e quattro in basso (q, v, p2, t). (a) L''arco uv è grigio tratteggiato, senza colore, mentre gli altri archi hanno tre colori; il cammino v, p1, p2, p3, t usa alternati i primi due colori ed è disegnato con linee spesse. (b) I primi due colori sono scambiati lungo quel cammino e ora uv ha il primo colore.'

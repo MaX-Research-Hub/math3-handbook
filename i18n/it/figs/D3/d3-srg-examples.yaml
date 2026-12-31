@@ -1,0 +1,2 @@
+alt:
+  d3-srg-examples: 'Tre grafi affiancati, con i rispettivi parametri sotto ciascuno. A sinistra: un pentagono, (5, 2, 0, 1). Al centro: nove punti disposti su una griglia 3 per 3, ciascuno unito a tutti i punti della sua riga e della sua colonna, (9, 4, 1, 2). A destra: dieci punti su una circonferenza etichettati con le coppie da 12 a 45, due coppie sono unite quando condividono un elemento, (10, 6, 3, 4).'

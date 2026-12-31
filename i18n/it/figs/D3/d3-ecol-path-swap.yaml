@@ -1,0 +1,4 @@
+'(a)~the path in colors $d = 1$ and $c = 3$': '(a)~il cammino nei colori $d = 1$, $c = 3$'
+'(b)~after the swap, $uv_0$ gets color 1': '(b)~dopo lo scambio, $uv_0$ riceve 1'
+alt:
+  d3-ecol-path-swap: 'Due riquadri con il ventaglio di u. (a) Il cammino da u a v1, y e z nel primo e nel terzo colore, disegnato con linee spesse; uv0 è tratteggiato in grigio. (b) I due colori sono scambiati lungo il cammino e uv0 ha il primo colore; i colori liberi tra parentesi graffe vengono aggiornati.'

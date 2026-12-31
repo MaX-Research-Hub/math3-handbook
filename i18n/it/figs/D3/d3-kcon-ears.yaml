@@ -1,0 +1,2 @@
+alt:
+  d3-kcon-ears: 'Il grafo di Petersen: un pentagono esterno da 0 a 4, una stella interna a cinque punte da 5 a 9 e cinque raggi. Il pentagono esterno è nero e numerato 0. Gli altri archi sono colorati con cinque colori e numerati da 1 a 5: il cammino 0, 5, 7, 2 è 1, il cammino 1, 6, 8, 3 è 2, il cammino 4, 9, 7 è 3, l''arco 9, 6 è 4 e l''arco 8, 5 è 5.'

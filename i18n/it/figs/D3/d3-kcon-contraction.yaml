@@ -1,0 +1,5 @@
+'(a)~the prism': '(a)~il prisma'
+'(b)~contract $aa''$: the wheel $W_4$': '(b)~contrai $aa''$: la ruota $W_4$'
+'(c)~contract $ab$: $c$ has degree 2': '(c)~contrai $ab$: $c$ ha grado 2'
+alt:
+  d3-kcon-contraction: 'Tre disegni. A sinistra: un triangolo a, b, c con dentro un triangolo più piccolo a'', b'', c'', uniti dai segmenti aa'', bb'' e cc''; il segmento aa'' è colorato e ab è tratteggiato. Al centro: il risultato della contrazione di aa'' in un punto w, una cornice a quattro lati b, c, c'', b'' con w unito a tutti e quattro i vertici. A destra: il risultato della contrazione di ab in un punto w, dove c ha soltanto due segmenti, verso w e verso c'', ed è disegnato vuoto.'

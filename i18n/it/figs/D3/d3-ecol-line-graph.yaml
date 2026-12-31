@@ -1,0 +1,4 @@
+'(a)~the bull $G$': '(a)~il grafo toro $G$'
+'(b)~the line graph $L(G)$': '(b)~il grafo delle linee $L(G)$'
+alt:
+  d3-ecol-line-graph: 'Due riquadri. (a) Il grafo toro: un triangolo con i vertici a e b in basso e c in alto, un arco pendente da a a d, verso il basso a sinistra, e uno da b a e, verso il basso a destra; i suoi cinque archi hanno tre colori. (b) Il suo grafo delle linee, cinque punti denominati ab, bc, ac, ad e be, ognuno del colore dell''arco corrispondente in (a); i punti ab, bc e ac formano un triangolo, ad è unito ad ab e ac, e be è unito ad ab e bc.'

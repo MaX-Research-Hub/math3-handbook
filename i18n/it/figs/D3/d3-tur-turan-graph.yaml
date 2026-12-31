@@ -1,0 +1,5 @@
+'(a)~$T_2(10)$, 25 edges': '(a)~$T_2(10)$, 25 archi'
+'(b)~$T_3(10)$, 33 edges': '(b)~$T_3(10)$, 33 archi'
+'(c)~$T_4(10)$, 37 edges': '(c)~$T_4(10)$, 37 archi'
+alt:
+  d3-tur-turan-graph: 'Tre riquadri. (a) Due colonne di cinque punti, ogni punto unito a tutti e cinque i punti dell''altra colonna. (b) Tre gruppi di quattro, tre e tre punti, ogni punto unito a tutti i punti degli altri gruppi. (c) Quattro gruppi di tre, tre, due e due punti, uniti nello stesso modo.'

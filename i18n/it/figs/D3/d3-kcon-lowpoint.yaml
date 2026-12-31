@@ -1,0 +1,2 @@
+alt:
+  d3-kcon-lowpoint: 'Un albero disegnato verso il basso a partire da a in cima: a, b, c, d, e in una colonna; poi il punto e ha tre figli f, g e k; g porta in basso a h, i, j e k a l. Ogni punto ha il proprio nome e due numeri, il suo passo nella ricerca e il suo punto basso. Curve tratteggiate collegano c ad a, i punti e ed f a c, j a g e l al punto e.'

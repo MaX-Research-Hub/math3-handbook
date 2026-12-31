@@ -1,0 +1,4 @@
+'(a)~short cycles, one vertex each': '(a)~cicli corti, un vertice ciascuno'
+'(b)~girth 5 after the deletion': '(b)~calibro 5 dopo l''eliminazione'
+alt:
+  d3-vcol-girth: 'Due disegni degli stessi quattordici vertici su una circonferenza. (a) Un grafo casuale; gli archi dei suoi pochi cicli di lunghezza tre o quattro sono spessi e colorati, e un vertice di ciascuno di questi cicli è vuoto. (b) Il grafo dopo aver rimosso i vertici vuoti e i loro archi: ogni ciclo rimasto ha lunghezza cinque o maggiore.'

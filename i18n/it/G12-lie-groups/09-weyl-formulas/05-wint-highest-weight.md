@@ -27,7 +27,7 @@ Per l'@eq:wint-class e l'@eq:wint-a-rho la media di $|F|_T A_\rho|^2$ su $T$ è 
 
 Considera ora la somma sul gruppo di Weyl
 $$ S_\lambda = \sum_{u \in W} e^{u\lambda} . $$ {#eq:wint-orbit-sum}
-È una funzione continua su $T$ invariante per $W$. Per il @cor:mtor-classes è una funzione continua sullo spazio delle classi di coniugio, quindi si estende a una funzione di classe continua $F$ su $G$. La funzione $S_\lambda A_\rho$ è alternante con coefficienti interi. Calcola il coefficiente di $e^{\lambda + \rho}$. Un prodotto $e^{u\lambda}e^{w\rho}$ dà questo termine se $u\lambda = \lambda + (\rho - w\rho) \ge \lambda$. Ma $u\lambda \le \lambda$. Quindi $u\lambda = \lambda$ e $w = e$. Il coefficiente è il numero $k$ degli $u \in W$ con $u\lambda = \lambda$, e $k \ge 1$. Per il @lem:wint-alternating $\Lambda(F) = k \ne 0$. Questa è una contraddizione.
+È una funzione continua su $T$ invariante per $W$. Per il @cor:mtor-classes è una funzione continua sullo spazio delle classi di coniugio, quindi si estende a una funzione di classe continua $F$ su $G$. La funzione $S_\lambda A_\rho$ è alternante con coefficienti interi. Calcola il coefficiente di $e^{\lambda + \rho}$. Un prodotto $e^{u\lambda}e^{w\rho}$ dà questo termine se $u\lambda = \lambda + (\rho - w\rho) \ge \lambda$. Ma $u\lambda \le \lambda$. Quindi $u\lambda = \lambda$ e $w = e$. Il coefficiente è il numero $k$ degli $u \in W$ con $u\lambda = \lambda$, e $k \ge 1$. Per il @lem:wint-alternating $\Lambda(F) = k \ne 0$. Questa è e questa è e questa è una contraddizione.
 :::
 
 La dimostrazione non costruisce $V(\lambda)$. Mostra che i caratteri non costituirebbero un sistema completo senza di essa. La Sezione 9.8 trova $V(\lambda)$ come spazio di funzioni su $G$.

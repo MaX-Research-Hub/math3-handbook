@@ -18,7 +18,7 @@ La Sezione 7.2 dimostra che gli elementi sono ortogonali, e le Sezioni 7.3 e 7.4
 
 ## Obiettivi
 
-Dopo questo capitolo potrai:
+Dopo questo capitolo saprai:
 
 - usare l'ortogonalità dei coefficienti matriciali e dei caratteri per decomporre una rappresentazione;
 - spiegare perché un operatore di convoluzione è compatto, e come i suoi autospazi dimostrano il teorema di Peter e Weyl;

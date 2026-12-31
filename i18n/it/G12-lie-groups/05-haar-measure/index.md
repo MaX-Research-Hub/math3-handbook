@@ -18,7 +18,7 @@ Le Sezioni 5.1 e 5.2 costruiscono la misura invariante e dimostrano che è unica
 
 ## Obiettivi
 
-Dopo questo capitolo potrai:
+Dopo questo capitolo saprai:
 
 - scrivere la misura di Haar a sinistra e a destra di un gruppo di Lie in coordinate;
 - calcolare la funzione modulare e decidere se un gruppo è unimodulare;

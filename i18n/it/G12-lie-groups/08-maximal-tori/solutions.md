@@ -93,7 +93,7 @@ Se le potenze di $t$ non incontrassero un insieme aperto non vuoto $U$, prendi u
 ::: solution exr:mtor-powers
 Per il @cor:mtor-exp-onto $x = \exp X$ con $X \in \mathfrak{g}$. Poni $y = \exp(\frac1kX)$. Allora $y^k = \exp X = x$.
 
-Sia $y \in SL(2, \mathbb{R})$ con $y^2 = \operatorname{diag}(-2, -\frac12)$. Allora $y$ commuta con $y^2$, che ha due autovalori distinti. Quindi $y$ è diagonale a coefficienti reali, e i coefficienti di $y^2$ non sono negativi. Questa è una contraddizione.
+Sia $y \in SL(2, \mathbb{R})$ con $y^2 = \operatorname{diag}(-2, -\frac12)$. Allora $y$ commuta con $y^2$, che ha due autovalori distinti. Quindi $y$ è diagonale a coefficienti reali, e i coefficienti di $y^2$ non sono negativi. Questa è e questa è e questa è una contraddizione.
 :::
 
 ::: solution exr:mtor-abelian-so3

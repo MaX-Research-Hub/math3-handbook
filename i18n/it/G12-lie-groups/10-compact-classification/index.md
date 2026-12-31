@@ -22,7 +22,7 @@ Il Capitolo 11 usa la forma compatta della Sezione 10.4 per studiare i gruppi ch
 
 ## Obiettivi
 
-Dopo questo capitolo potrai:
+Dopo questo capitolo saprai:
 
 - scrivere un gruppo compatto connesso come un toro per un gruppo semplicemente connesso, diviso per un gruppo finito;
 - calcolare il gruppo fondamentale e il centro dalle radici e dalle coradici;

@@ -131,7 +131,7 @@ Intorno a $X$ l'applicazione non è iniettiva: ogni intorno di $X$ contiene infi
 ::: solution exr:gexp-closed-rn
 Sia $V = \{ v \in \mathbb{R}^n : \mathbb{R}v \subseteq H \}$. Per $v, w \in V$ si ha $t(v + w) = tv + tw \in H$, quindi $V$ è uno spazio vettoriale. Sia $v_1, \dots, v_p$ una base di $V$ e sia $H' = H \cap V^\perp$. Scrivi $h \in H$ come $v + w$ con $v \in V$ e $w \in V^\perp$. Allora $w = h - v \in H$, quindi $H = V \oplus H'$.
 
-*$H'$ è discreto.* In caso contrario esistono $h_m \in H'$ con $h_m \ne 0$ e $h_m \to 0$. Passa a una sottosuccessione tale che $h_m/|h_m| \to u$, quindi $|u| = 1$ e $u \in V^\perp$. Sia $t \in \mathbb{R}$ e sia $k_m$ il più grande intero tale che $k_m |h_m| \le t$. Allora $k_m |h_m| \to t$, quindi $k_m h_m \to tu$. L'insieme $H'$ è chiuso, quindi $tu \in H'$. Poiché questo vale per ogni $t$, si ha $u \in V$. Ma $V \cap V^\perp = \{0\}$, e questa è una contraddizione.
+*$H'$ è discreto.* In caso contrario esistono $h_m \in H'$ con $h_m \ne 0$ e $h_m \to 0$. Passa a una sottosuccessione tale che $h_m/|h_m| \to u$, quindi $|u| = 1$ e $u \in V^\perp$. Sia $t \in \mathbb{R}$ e sia $k_m$ il più grande intero tale che $k_m |h_m| \le t$. Allora $k_m |h_m| \to t$, quindi $k_m h_m \to tu$. L'insieme $H'$ è chiuso, quindi $tu \in H'$. Poiché questo vale per ogni $t$, si ha $u \in V$. Ma $V \cap V^\perp = \{0\}$, e questa è e questa è una contraddizione.
 
 Per il @lem:gexp-discrete $H' = \mathbb{Z} v_{p + 1} + \dots + \mathbb{Z} v_{p + q}$ con vettori indipendenti di $V^\perp$. Insieme a $v_1, \dots, v_p$ sono indipendenti.
 :::

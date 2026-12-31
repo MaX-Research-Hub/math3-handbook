@@ -20,7 +20,7 @@ Il Capitolo 9 scrive l'integrale su $G$ come integrale su $T$ e ne ricava tutti 
 
 ## Obiettivi
 
-Dopo questo capitolo potrai:
+Dopo questo capitolo saprai:
 
 - trovare i piani e gli angoli di una rotazione;
 - decidere se un elemento di un toro genera un sottogruppo denso;

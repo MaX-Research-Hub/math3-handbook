@@ -18,7 +18,7 @@ La Sezione 1.1 calcola le quattro rotazioni. La Sezione 1.2 elenca i gruppi clas
 
 ## Obiettivi
 
-Dopo questo capitolo potrai:
+Dopo questo capitolo saprai:
 
 - determinare la dimensione e l'algebra di Lie di un gruppo che conserva una forma, e dire se è compatto;
 - determinare la componente dell'identità di un gruppo di Lie, e dimostrare che un gruppo è connesso;

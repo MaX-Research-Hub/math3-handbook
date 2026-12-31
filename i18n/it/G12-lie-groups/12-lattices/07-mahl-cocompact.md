@@ -13,7 +13,7 @@ Se $x, y, z$ sono interi con $x^2 + y^2 = 3z^2$, allora $x = y = z = 0$.
 :::
 
 ::: proof
-Supponi che esista una soluzione diversa da $(0, 0, 0)$ e prendine una con $\max(|x|, |y|, |z|)$ il più piccolo possibile. Un quadrato dà resto $0$ o $1$ nella divisione per $3$. Quindi $3 \mid x^2 + y^2$ è possibile solo se $3 \mid x$ e $3 \mid y$. Allora $9 \mid 3z^2$, quindi $3 \mid z$. Ora $(x/3, y/3, z/3)$ è una soluzione più piccola, una contraddizione.
+Supponi che esista una soluzione diversa da $(0, 0, 0)$ e prendine una con $\max(|x|, |y|, |z|)$ il più piccolo possibile. Un quadrato dà resto $0$ o $1$ nella divisione per $3$. Quindi $3 \mid x^2 + y^2$ è possibile solo se $3 \mid x$ e $3 \mid y$. Allora $9 \mid 3z^2$, quindi $3 \mid z$. Ora $(x/3, y/3, z/3)$ è una soluzione più piccola, e questa è e questa è una contraddizione.
 :::
 
 ::: lean lem:mahl-no-zero

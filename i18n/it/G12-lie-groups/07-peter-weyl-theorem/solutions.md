@@ -142,7 +142,7 @@ Per il @thm:rmk-cc-dense $C(G)$ è denso in $L^2(G)$, quindi $Q$ è denso in $L^
 ::: solution exr:pewe-infinite-torus
 Un elemento di $G$ è una successione $z = (z_1, z_2, \dots)$ in $S^1$. Per $m = (m_1, \dots, m_r) \in \mathbb{Z}^r$ la funzione $\chi_m(z) = z_1^{m_1} \cdots z_r^{m_r}$ è un omomorfismo continuo $G \to U(1)$. I prodotti e i coniugati di queste funzioni sono ancora di questo tipo e separano i punti di $G$. Quindi il loro span è denso in $C(G)$ per il @thm:sw-complex, ed è denso in $L^2(G)$.
 
-$G$ è abeliano, quindi ogni rappresentazione irriducibile ha dimensione $1$. Se una di queste non fosse isomorfa a un $\chi_m$, il suo carattere sarebbe ortogonale a tutti i $\chi_m$ e sarebbe $0$. Questo è una contraddizione. Quindi $\widehat G$ è l'insieme dei $\chi_m$, per ogni $r$.
+$G$ è abeliano, quindi ogni rappresentazione irriducibile ha dimensione $1$. Se una di queste non fosse isomorfa a un $\chi_m$, il suo carattere sarebbe ortogonale a tutti i $\chi_m$ e sarebbe $0$. Questo è e questa è e questa è una contraddizione. Quindi $\widehat G$ è l'insieme dei $\chi_m$, per ogni $r$.
 
 Una rappresentazione $V$ di dimensione finita è una somma di un numero finito di $\chi_m$. Quindi esiste $r$ tale che solo le coordinate $z_1, \dots, z_r$ agiscono su $V$. L'elemento con $z_{r+1} = -1$ e tutte le altre coordinate uguali a $1$ agisce come l'identità. Quindi $V$ non è alimentata.
 :::
@@ -201,7 +201,7 @@ Qui $x_W$ è l'applicazione su $W$ che si ottiene da $x$ su $V$, da $\bar x$ su 
 
 La media $P = \int_G g|_W \, dg$ è la proiezione sullo spazio $W^G$ dei vettori fissi, ed è un'applicazione $G$-equivariante. Quindi $Pu_W = u_WP$, e per il Passo 1 $u_WP = P$. Quindi
 $$ \int_G F(\rho(g)u) \, dg = \langle p, Pu_Wq \rangle = \langle p, Pq \rangle = \int_G F(\rho(g)) \, dg . $$
-Il primo membro dista al più $\frac14$ da $1$, mentre quello di destra dista al più $\frac14$ da $0$. Questa è una contraddizione. Quindi $u_V \in \rho(G)$.
+Il primo membro dista al più $\frac14$ da $1$, mentre quello di destra dista al più $\frac14$ da $0$. Questa è e questa è e questa è una contraddizione. Quindi $u_V \in \rho(G)$.
 
 *Passo 4: un unico $g$ per tutti i $V$.* Per ogni $V$ sia $K_V$ l'insieme di tutti i $g \in G$ tali che $g|_V = u_V$. È chiuso e non è vuoto per il Passo 3. Per il Passo 1 vale $K_{V_1} \cap \dots \cap K_{V_r} = K_{V_1 \oplus \dots \oplus V_r}$, quindi un numero finito di questi insiemi ha un punto comune. Poiché $G$ è compatto, tutti essi hanno un punto comune $g$. Allora $u_V = g|_V$ per ogni $V$.
 

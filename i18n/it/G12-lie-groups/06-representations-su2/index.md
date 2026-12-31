@@ -18,7 +18,7 @@ La Sezione 6.3 elenca tutte le rappresentazioni irriducibili di $SU(2)$ e $SO(3)
 
 ## Obiettivi
 
-Dopo questo capitolo potrai:
+Dopo questo capitolo saprai:
 
 - calcolare un carattere e ricavarne le parti irriducibili;
 - spezzare un prodotto tensoriale;

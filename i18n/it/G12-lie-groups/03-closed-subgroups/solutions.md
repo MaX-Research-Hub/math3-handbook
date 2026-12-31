@@ -105,7 +105,7 @@ Per il @thm:gsub-polar, $GL(n, \mathbb{R}) \cong O(n) \times \mathfrak{p}$, dove
 ::: solution exr:gsub-frames
 $T^1S^2$ è la varietà di Stiefel $V_2(\mathbb{R}^3)$, l'insieme delle coppie $(p, v)$ di vettori ortonormali. Il gruppo $SO(3)$ agisce transitivamente. Se $A$ fissa $p$ e $v$, allora fissa $p \times v$, e $A = I$. Quindi $A \mapsto (Ae_1, Ae_2)$ è un diffeomorfismo $SO(3) \to T^1S^2$ per la @prop:gsub-orbit.
 
-L'applicazione $(p, v) \mapsto p$ è $A \mapsto Ae_1$, un fibrato principale con gruppo $SO(2)$. Sia $s$ un'inversa destra continua. Allora $(p, h) \mapsto s(p)h$ è un omeomorfismo $S^2 \times SO(2) \to SO(3)$, con inverso $A \mapsto (Ae_1, s(Ae_1)^{-1}A)$. Ma $\pi_1(S^2 \times SO(2)) \cong \mathbb{Z}$ e $\pi_1(SO(3)) \cong \mathbb{Z}/2$, e questa è una contraddizione. Se un campo vettoriale continuo $X$ su $S^2$ non avesse zeri, allora $p \mapsto (p, X(p)/|X(p)|)$ sarebbe un'inversa destra continua. Quindi ogni campo vettoriale continuo su $S^2$ ha uno zero.
+L'applicazione $(p, v) \mapsto p$ è $A \mapsto Ae_1$, un fibrato principale con gruppo $SO(2)$. Sia $s$ un'inversa destra continua. Allora $(p, h) \mapsto s(p)h$ è un omeomorfismo $S^2 \times SO(2) \to SO(3)$, con inverso $A \mapsto (Ae_1, s(Ae_1)^{-1}A)$. Ma $\pi_1(S^2 \times SO(2)) \cong \mathbb{Z}$ e $\pi_1(SO(3)) \cong \mathbb{Z}/2$, e questa è e questa è una contraddizione. Se un campo vettoriale continuo $X$ su $S^2$ non avesse zeri, allora $p \mapsto (p, X(p)/|X(p)|)$ sarebbe un'inversa destra continua. Quindi ogni campo vettoriale continuo su $S^2$ ha uno zero.
 :::
 
 ::: solution exr:gsub-so12

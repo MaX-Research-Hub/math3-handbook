@@ -22,7 +22,7 @@ A9 contiene le formule per caratteri e dimensioni con una dimostrazione algebric
 
 ## Obiettivi
 
-Dopo questo capitolo potrai:
+Dopo questo capitolo saprai:
 
 - scrivere l'integrale di una funzione di classe come integrale su un toro massimale;
 - trovare la densità degli autovalori di una matrice casuale in un gruppo classico;

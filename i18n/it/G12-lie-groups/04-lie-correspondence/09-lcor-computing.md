@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Un computer ha un cammino solo in un numero finito di punti. Lo solleviamo passo per passo, e ogni passo deve essere abbastanza piccolo. Il pacchetto è `examples/G12/lifting`.
+Un computer conosce un cammino solo in un numero finito di punti. Lo solleviamo passo per passo, e ogni passo deve essere abbastanza piccolo. Il pacchetto è `examples/G12/lifting`.
 
 ## Il sollevamento di un cammino di rotazioni
 
@@ -28,7 +28,7 @@ Sia $A \colon [0, 1] \to SO(3)$ un cammino continuo con $A(0) = I$, e sia $\tild
 :::
 
 ::: proof
-Supponi che $q_{k-1} = \tilde A(t_{k-1})$. Su $[t_{k-1}, t_k]$ il cammino $q_{k-1}\sigma(A(t_{k-1})^TA(t))$ è continuo, parte da $q_{k-1}$ e $\rho$ lo manda in $A(t_{k-1})A(t_{k-1})^TA(t) = A(t)$. Quindi lì coincide con $\tilde A$, perché i sollevamenti sono unici (@prop:covr-unique-lift). La funzione $(s, t) \mapsto \operatorname{tr}(A(s)^TA(t))$ è uniformemente continua e vale $3$ per $s = t$. Quindi tutti passi abbastanza piccoli sono ammissibili.
+Supponi che $q_{k-1} = \tilde A(t_{k-1})$. Su $[t_{k-1}, t_k]$ il cammino $q_{k-1}\sigma(A(t_{k-1})^TA(t))$ è continuo, parte da $q_{k-1}$ e $\rho$ lo manda in $A(t_{k-1})A(t_{k-1})^TA(t) = A(t)$. Quindi lì coincide con $\tilde A$, perché i sollevamenti sono unici (@prop:covr-unique-lift). La funzione $(s, t) \mapsto \operatorname{tr}(A(s)^TA(t))$ è uniformemente continua e vale $3$ per $s = t$. Quindi tutti i passi abbastanza piccoli sono ammissibili.
 :::
 
 ```go file=examples/G12/lifting/lifting.go region=lift
@@ -61,12 +61,12 @@ Prendi le rotazioni attorno all'asse $\mathbf{e}_3$ in passi di $30°$. Ogni pas
 :::
 
 ::: pitfall pit:lcor-coarse (Passi troppo lunghi)
-L'algoritmo non riesce a vedere un passo troppo lungo. Prendi un giro in due passi di $180°$: allora $\operatorname{tr} = -1$ e $\sigma$ non è definito. Prendi un giro di $450°$ in un solo passo: l'algoritmo vede un giro di $90°$ e dà $\cos 45° + \sin 45° \, k$. Il sollevamento termina in $\cos 225° + \sin 225° \, k$, che è l'opposto.
+L'algoritmo non riesce a vedere un passo troppo lungo. Con un giro in due passi di $180°$ si ha $\operatorname{tr} = -1$ e $\sigma$ non è definito. Con un giro di $450°$ in un solo passo l'algoritmo vede un giro di $90°$ e dà $\cos 45° + \sin 45° \, k$. Il sollevamento termina in $\cos 225° + \sin 225° \, k$, che è l'opposto.
 :::
 
 ## Il numero di avvolgimento in $SL(2, \mathbb{R})$
 
-Sia $g = \begin{pmatrix} a & b \\ c & d \end{pmatrix} \in SL(2, \mathbb{R})$ e sia $g = R(\theta)P$ con $P$ simmetrica e definita positiva. Per $P = \begin{pmatrix} x & y \\ y & z \end{pmatrix}$ una moltiplicazione dà
+Sia $g = \begin{pmatrix} a & b \\ c & d \end{pmatrix} \in SL(2, \mathbb{R})$ e sia $g = R(\theta)P$ con $P$ simmetrica e definita positiva. Per $P = \begin{pmatrix} x & y \\ y & z \end{pmatrix}$ moltiplicando ottieni
 $$ a + d = (x + z)\cos\theta , \qquad c - b = (x + z)\sin\theta . $$ {#eq:lcor-polar-angle}
 Poiché $x + z > 0$, l'angolo $\theta$ del fattore polare è l'angolo del vettore $(a + d, c - b)$, che non è mai $0$. Un cammino chiuso $\gamma$ in $SL(2, \mathbb{R})$ dà allora un cammino chiuso nel piano privato dell'origine. Sia $w(\gamma)$ il [[winding-number|numero di avvolgimento]] di questo cammino attorno all'origine.
 
@@ -78,7 +78,7 @@ In ingresso: matrici $g_0, g_1, \dots, g_m = g_0$ in $SL(2, \mathbb{R})$, tali c
 In uscita: il numero di avvolgimento.
 
 1. Per ogni $k$ calcola $z_k = (a + d) + i(c - b)$ dagli elementi di $g_k$.
-2. Sia $\delta_k$ il ragionamento di $z_k\bar z_{k-1}$ in $(-\pi, \pi)$.
+2. Sia $\delta_k$ il argomento di $z_k\bar z_{k-1}$ in $(-\pi, \pi)$.
 3. Restituisci $(\delta_1 + \dots + \delta_m)/(2\pi)$.
 :::
 
@@ -102,15 +102,15 @@ func Winding(path []Mat2) (int, error) {
 ```
 
 ::: example ex:lcor-winding (Un cammino con due fattori)
-Sia $D = \operatorname{diag}(3, \frac13)$ e $\gamma(t) = R(4\pi t) \, D R(-2\pi t)D^{-1}$ per $0 \le t \le 1$. Il secondo fattore si può deformare in $R(-2\pi t)$, se spostiamo $D$ in $I$ attraverso $\operatorname{diag}(s, 1/s)$. Quindi l'@eq:lcor-winding-sum dà $w(\gamma) = 2 - 1 = 1$. La @fig:lcor-winding mostra il cammino. L'algoritmo con $24$ passi dà $1$ anch'esso.
+Sia $D = \operatorname{diag}(3, \frac13)$ e $\gamma(t) = R(4\pi t) \, D R(-2\pi t)D^{-1}$ per $0 \le t \le 1$. Il secondo fattore si può deformare in $R(-2\pi t)$, se spostiamo $D$ in $I$ attraverso $\operatorname{diag}(s, 1/s)$. Quindi l'@eq:lcor-winding-sum dà $w(\gamma) = 2 - 1 = 1$. La @fig:lcor-winding mostra il cammino. Anche l'algoritmo con $24$ passi dà $1$.
 :::
 
 ::: figure fig:lcor-winding {fig=g12-lcor-winding width=1.0}
-(a) I punti $\frac12(a + d, c - b)$ per il cammino chiuso dell'@ex:lcor-winding. Restano all'esterno del disco aperto unitario, perché $(a + d)^2 + (c - b)^2 = (a - d)^2 + (b + c)^2 + 4$. (b) L'angolo $\theta$ lungo il cammino, sollevato a $\mathbb{R}$. Va da $0$ a $2\pi$, quindi il numero di avvolgimento è $1$, benché l'angolo prima decresca.
+(a) I punti $\frac12(a + d, c - b)$ per il cammino chiuso dell'@ex:lcor-winding. Restano fuori dal disco unitario aperto, perché $(a + d)^2 + (c - b)^2 = (a - d)^2 + (b + c)^2 + 4$. (b) L'angolo $\theta$ lungo il cammino, sollevato a $\mathbb{R}$. Va da $0$ a $2\pi$, quindi il numero di avvolgimento è $1$, benché l'angolo prima decresca.
 :::
 
 ::: check chk:lcor-computing
 1. Un cammino di rotazioni va da $0°$ a $1080°$ attorno a un asse. Dove termina il suo sollevamento?
 2. Trova l'angolo $\theta$ del fattore polare di $\begin{pmatrix} 1 & 2 \\ 0 & 1 \end{pmatrix}$.
-3. Sia $\gamma$ un cammino chiuso in $SL(2, \mathbb{R})$ composto di matrici simmetriche definite positive. Qual è il suo numero di avvolgimento?
+3. Sia $\gamma$ un cammino chiuso in $SL(2, \mathbb{R})$ formato da matrici simmetriche definite positive. Qual è il suo numero di avvolgimento?
 :::

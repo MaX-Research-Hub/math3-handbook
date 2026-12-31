@@ -18,7 +18,7 @@ La Sezione 11.1 fattorizza una matrice. Le Sezioni 11.2 e 11.3 costruiscono $K$,
 
 ## Obiettivi
 
-Dopo questo capitolo potrai:
+Dopo questo capitolo saprai:
 
 - trovare un'involution di Cartan di un'algebra di Lie reale semisemplice e i suoi due autospazi;
 - decidere se il gruppo $K$ di un gruppo semisemplice connesso è compatto, e coniugare un sottogruppo compatto in $K$;

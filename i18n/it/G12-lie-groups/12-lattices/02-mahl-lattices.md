@@ -22,7 +22,7 @@ Se $G$ ha un reticolo, allora $\Delta_G = 1$.
 :::
 
 ::: proof
-Sia $\Gamma$ un reticolo con la misura $\lambda$. Allora $\Delta_G = 1$ su $\Gamma$, quindi $D(g\Gamma) = \Delta_G(g)$ è una funzione continua su $G/\Gamma$. Supponi che $c = \Delta_G(h) > 1$ per un qualche $h \in G$. Per $k \in \mathbb{Z}$ poni $E_k = \{ x \in G/\Gamma : c^k \le D(x) < c^{k + 1} \}$. Questi insiemi sono disgiunti e coprono $G/\Gamma$. Poiché $D(hx) = c\,D(x)$, si ha $hE_k = E_{k + 1}$ e tutti gli $E_k$ hanno la stessa misura. Dato che $\lambda(G/\Gamma)$ è finita, questa misura è $0$. Allora $\lambda(G/\Gamma) = 0$, e questa è una contraddizione.
+Sia $\Gamma$ un reticolo con la misura $\lambda$. Allora $\Delta_G = 1$ su $\Gamma$, quindi $D(g\Gamma) = \Delta_G(g)$ è una funzione continua su $G/\Gamma$. Supponi che $c = \Delta_G(h) > 1$ per un qualche $h \in G$. Per $k \in \mathbb{Z}$ poni $E_k = \{ x \in G/\Gamma : c^k \le D(x) < c^{k + 1} \}$. Questi insiemi sono disgiunti e coprono $G/\Gamma$. Poiché $D(hx) = c\,D(x)$, si ha $hE_k = E_{k + 1}$ e tutti gli $E_k$ hanno la stessa misura. Dato che $\lambda(G/\Gamma)$ è finita, questa misura è $0$. Allora $\lambda(G/\Gamma) = 0$, e questa è e questa è una contraddizione.
 :::
 
 Sia ora $G$ unimodulare con una misura di Haar $\mu_G$. Per un sottogruppo discreto $\Gamma$ si scala $\lambda$ con la formula di Weil @eq:lhaa-weil con la misura di conteggio su $\Gamma$. Per ogni funzione di Borel $f \ge 0$ su $G$

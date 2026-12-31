@@ -18,7 +18,7 @@ La Sezione 12.1 rende precisa la domanda. La Sezione 12.2 definisce un reticolo 
 
 ## Obiettivi
 
-Dopo questo capitolo potrai:
+Dopo questo capitolo saprai:
 
 - decidere nei casi semplici se un sottogruppo discreto è un reticolo, e calcolare il suo covolume;
 - ridurre una base di un reticolo piano e trovare il suo punto nel dominio modulare;

@@ -35,10 +35,10 @@ Siano $x, y, z$ la base dell'algebra $\mathfrak{n}_3$ di $\mathrm{Heis}$ con $[x
 :::
 
 ::: exercise exr:lcor-light-cone {level=2}
-Sia $SL(2, \mathbb{C})$ che agisce sulle matrici dell'@eq:lcor-hermitian.
+$SL(2, \mathbb{C})$ agisce sulle matrici dell'@eq:lcor-hermitian.
 
 1. Dimostra che le matrici con $\det X = 0$ e $\operatorname{tr} X > 0$ sono le matrici $vv^*$ con $v \in \mathbb{C}^2$, $v \ne 0$. Quando si ha $vv^* = ww^*$?
-2. Descrivi l'azione di $A$ sulle rette luce $\mathbb{R}X$ con $\det X = 0$, $X \ne 0$, con il numero $\zeta = v_1/v_2 \in \mathbb{C} \cup \{\infty\}$.
+2. Descrivi l'azione di $A$ sulle rette isotrope $\mathbb{R}X$ con $\det X = 0$, $X \ne 0$, con il numero $\zeta = v_1/v_2 \in \mathbb{C} \cup \{\infty\}$.
 3. Dimostra di nuovo che il nucleo di $SL(2, \mathbb{C}) \to SO(1, 3)_0$ è $\{I, -I\}$.
 :::
 
@@ -50,7 +50,7 @@ Su $\Lambda^2\mathbb{C}^4$ sia $\omega \wedge \eta = B(\omega, \eta) \, e_1 \wed
 :::
 
 ::: exercise exr:lcor-un-characters {level=2}
-Sia $n \ge 1$. Trova tutti gli omomorfismi di algebre di Lie $\mathfrak{u}(n) \to \mathfrak{u}(1) = i\mathbb{R}$. Dimostra per essi, senza usare il gruppo di rivestimento universale, che una applicazione di questo tipo si integra a $U(n) \to U(1)$ esattamente quando lo fa sul laccio $t \mapsto \operatorname{diag}(e^{2\pi it}, 1, \dots, 1)$. Quali omomorfismi ottieni?
+Sia $n \ge 1$. Trova tutti gli omomorfismi di algebre di Lie $\mathfrak{u}(n) \to \mathfrak{u}(1) = i\mathbb{R}$. Dimostra per questi, senza usare il gruppo di rivestimento universale, che un'applicazione di questo tipo si integra in $U(n) \to U(1)$ esattamente quando si integra sul laccio $t \mapsto \operatorname{diag}(e^{2\pi it}, 1, \dots, 1)$. Quali omomorfismi ottieni?
 :::
 
 ::: exercise exr:lcor-su2-gl2r {level=2}
@@ -66,11 +66,11 @@ Sia $G$ un gruppo di Lie semplicemente connesso. Dimostra che $\operatorname{Aut
 :::
 
 ::: exercise exr:lcor-ideal-closed {level=3}
-Sia $G$ un gruppo di Lie semplicemente connesso e $\mathfrak{n}$ un ideale di $\mathfrak{g}$. Dimostra che il sottogruppo di Lie connesso con algebra $\mathfrak{n}$ è chiuso e normale. Dimostra con un esempio che ciò può fallire se $G$ è solo connesso.
+Sia $G$ un gruppo di Lie semplicemente connesso e $\mathfrak{n}$ un ideale di $\mathfrak{g}$. Dimostra che il sottogruppo di Lie connesso con algebra $\mathfrak{n}$ è chiuso e normale. Dimostra con un esempio che può essere falso se $G$ è solo connesso.
 :::
 
 ::: exercise exr:lcor-heisenberg-not-matrix {level=4 source=birkhoff1936}
-Sia $\Gamma$ un sottogruppo discreto non banale del centro di $\mathrm{Heis}$. Dimostra che $\mathrm{Heis}/\Gamma$ non è isomorfo a un sottogruppo di $GL(n, \mathbb{C})$ per alcun $n$, benché $\mathrm{Heis}$ sia un gruppo di matrici.
+Sia $\Gamma$ un sottogruppo discreto non banale del centro di $\mathrm{Heis}$. Dimostra che $\mathrm{Heis}/\Gamma$ non è isomorfo a un sottogruppo di $GL(n, \mathbb{C})$ per nessun $n$, benché $\mathrm{Heis}$ sia un gruppo di matrici.
 :::
 
 ::: exercise exr:lcor-solvable-subgroups {level=4 source=witte2001}

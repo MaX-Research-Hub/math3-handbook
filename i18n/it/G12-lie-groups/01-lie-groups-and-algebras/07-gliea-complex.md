@@ -22,7 +22,7 @@ Allora $\mathfrak{g} = T_eG$ è uno spazio vettoriale complesso. Ogni $C_g$ è o
 I gruppi $GL(n, \mathbb{C})$, $SL(n, \mathbb{C})$, $O(n, \mathbb{C})$ e $Sp(2n, \mathbb{C})$ sono complessi. Più in generale, sia $G$ un sottogruppo chiuso di $GL(n, \mathbb{C})$ la cui algebra di Lie $\mathfrak{g}$ sia un sottospazio vettoriale complesso di $M(n, \mathbb{C})$. Le applicazioni $X \mapsto he^X$, per $h \in G$ e $X$ vicino a $0$ in $\mathfrak{g}$, sono inverse di carte. Un cambio di carta è $X \mapsto \log(h'^{-1}he^X)$. È olomorfo, perché $\exp$ è una serie di potenze e $\log$ è la sua inversa vicino a $I$. Lo stesso ragionamento vale per il prodotto e per l'inversa. Per $U(n)$ l'algebra di Lie non è un sottospazio vettoriale complesso: se $X$ e $iX$ sono tutti e due antihermitiani, allora $X = 0$.
 
 ::: definition def:gliea-real-form (Forma reale)
-Sia $\mathfrak{h}$ un'algebra di Lie complessa. Una **forma reale** di $\mathfrak{h}$ è un sott'algebra di Lie reale $\mathfrak{g}$ tale che $\mathfrak{h} = \mathfrak{g} \oplus i\mathfrak{g}$ come spazio vettoriale reale.
+Sia $\mathfrak{h}$ un'algebra di Lie complessa. Una **forma reale** di $\mathfrak{h}$ è un sottoalgebra di Lie reale $\mathfrak{g}$ tale che $\mathfrak{h} = \mathfrak{g} \oplus i\mathfrak{g}$ come spazio vettoriale reale.
 :::
 
 ::: lean def:gliea-real-form

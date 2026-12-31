@@ -35,7 +35,7 @@ Sia $\theta$ un'involuzione di Cartan di $\mathfrak{g}$.
 
 3\. Per l'invarianza di $\kappa$ ottieni $\kappa_\theta([X, Y], Z) = -\kappa([X, Y], \theta Z) = \kappa(Y, [X, \theta Z]) = \kappa(Y, \theta[\theta X, Z]) = \kappa_\theta(Y, -[\theta X, Z])$.
 
-4\. Sia $\mathfrak{s}$ un ideale semplice. Allora $\theta\mathfrak{s}$ è un ideale semplice. Se non coincide con $\mathfrak{s}$, allora $\kappa(\mathfrak{s}, \theta\mathfrak{s}) = 0$ (@thm:kill-simple-ideals), quindi $\kappa_\theta = 0$ su $\mathfrak{s}$, una contraddizione. Se $\theta = 1$ su $\mathfrak{s}$, allora $\kappa$ è definita negativa lì. Viceversa, supponi che $\kappa$ sia definita negativa su $\mathfrak{s}$. Per la parte 2 nessun $X \ne 0$ in $\mathfrak{s}$ soddisfa $\theta X = -X$, quindi $\theta = 1$ su $\mathfrak{s}$.
+4\. Sia $\mathfrak{s}$ un ideale semplice. Allora $\theta\mathfrak{s}$ è un ideale semplice. Se non coincide con $\mathfrak{s}$, allora $\kappa(\mathfrak{s}, \theta\mathfrak{s}) = 0$ (@thm:kill-simple-ideals), quindi $\kappa_\theta = 0$ su $\mathfrak{s}$, e questa è e questa è una contraddizione. Se $\theta = 1$ su $\mathfrak{s}$, allora $\kappa$ è definita negativa lì. Viceversa, supponi che $\kappa$ sia definita negativa su $\mathfrak{s}$. Per la parte 2 nessun $X \ne 0$ in $\mathfrak{s}$ soddisfa $\theta X = -X$, quindi $\theta = 1$ su $\mathfrak{s}$.
 :::
 
 Per le matrici esiste una formula per $\theta$.

@@ -30,7 +30,7 @@ Siano $g$ e $h$ curve lisce in $G$, definite sullo stesso intervallo.
 
 Sia $\beta$ la serie di potenze
 $$ \beta(z) = \frac{1 - e^{-z}}{z} = \sum_{k \ge 0} \frac{(-1)^k z^k}{(k + 1)!} = 1 - \frac{z}{2} + \frac{z^2}{6} - \frac{z^3}{24} + \cdots . $$ {#eq:gexp-beta}
-Converge per ogni $z \in \mathbb{C}$, con $\beta(0) = 1$. Per un'applicazione lineare $A \colon \mathfrak{g} \to \mathfrak{g}$ scriviamo $\beta(A)$ per la somma della serie in $A$. Il quoziente $(1 - e^{-A})/A$ è un modo di indicarla, e $A$ non deve essere invertibile.
+Converge per ogni $z \in \mathbb{C}$, con $\beta(0) = 1$. Per un'applicazione lineare $A \colon \mathfrak{g} \to \mathfrak{g}$ scriviamo $\beta(A)$ per la somma della serie in $A$. Il quoziente $(1 - e^{-A})/A$ è un modo di indicarla, e $A$ non è per forza invertibile.
 
 ::: theorem thm:gexp-derivative (La derivata dell'applicazione esponenziale) {lean="none: Mathlib has no exponential map of a Lie group"}
 Sia $X(t)$ una curva liscia in $\mathfrak{g}$. La velocità a sinistra di $\exp X(t)$ è

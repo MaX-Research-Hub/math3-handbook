@@ -8,7 +8,7 @@ reviewed_by: ""
 
 A9 calcola con un'algebra di Lie che è data con una base (@alg:lalg-structure-constants). Qui è nuovo il passo che viene prima: un programma trova la base dalle equazioni del gruppo.
 
-Siano $S_1, \dots, S_r$ matrici reali $n \times n$ e sia $G$ il gruppo di tutte le $A \in GL(n, \mathbb{R})$ tali che $A^{\mathsf{T}} S_i A = S_i$ per ogni $i$. Le $S_i$ non devono essere per forza invertibili. $G$ è un sottogruppo chiuso, quindi è un gruppo di Lie di matrici (@thm:lgp-closed-subgroup).
+Siano $S_1, \dots, S_r$ matrici reali $n \times n$ e sia $G$ il gruppo di tutte le $A \in GL(n, \mathbb{R})$ tali che $A^{\mathsf{T}} S_i A = S_i$ per ogni $i$. Le $S_i$ non sono per forza per forza invertibili. $G$ è un sottogruppo chiuso, quindi è un gruppo di Lie di matrici (@thm:lgp-closed-subgroup).
 
 ::: proposition prop:gliea-null-space (L'algebra di Lie è un nucleo) {lean="none: the statement uses the Lie algebra of a matrix group, which this library has not defined yet"}
 L'algebra di Lie di $G$ è $\mathfrak{g} = \{ X \in M(n, \mathbb{R}) : X^{\mathsf{T}} S_i + S_i X = 0 \text{ per } i = 1, \dots, r \}$.

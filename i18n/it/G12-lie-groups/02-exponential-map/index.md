@@ -18,7 +18,7 @@ La Sezione 2.5 usa la formula per dare a ogni gruppo di Lie coordinate analitich
 
 ## Obiettivi
 
-Dopo questo capitolo potrai:
+Dopo questo capitolo saprai:
 
 - trovare i sottogruppi discreti di $\mathbb{R}^n$ e i gruppi di Lie abeliani connessi;
 - derivare $\exp X(t)$, e trovare i punti in cui $\exp$ non è un diffeomorfismo locale;

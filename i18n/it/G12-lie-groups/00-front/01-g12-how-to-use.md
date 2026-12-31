@@ -26,7 +26,7 @@ La prima domanda del libro è quanto sa l'algebra di Lie. Conosce il prodotto vi
 
 La seconda domanda è come un gruppo agisce sui vettori. Per un gruppo compatto si possono prendere medie su tutto il gruppo. Allora ogni rappresentazione si spezza in irriducibili, e ogni funzione continua sul gruppo è limite di somme delle suoi coefficienti matriciali. È di nuovo la serie di Fourier, con matrici al posto dei numeri $e^{int}$.
 
-Quando avrai finito il libro potrai:
+Quando avrai finito il libro saprai:
 
 - trovare l'algebra di Lie, la dimensione, le componenti e il centro di un gruppo di matrici;
 - moltiplicare due esponenziali con la formula di Baker-Campbell-Hausdorff, e dire quanto è grande l'errore;
@@ -63,7 +63,7 @@ La catena dei prerequisiti comprende anche A1, A3, F1, F3, G1, N1 e N2, e volumi
 Ogni capitolo ha le stesse parti.
 
 1. Una figura e un problema che il capitolo risolve. La maggior parte di questi problemi riguarda rotazioni, matrici piccole o numeri che si possono calcolare.
-2. Obiettivi: che cosa potrai fare dopo il capitolo.
+2. Obiettivi: che cosa saprai fare dopo il capitolo.
 3. Prerequisiti: i capitoli di questo libro e di libri precedenti che il capitolo usa.
 4. Le sezioni. Un'idea si vede prima sulla circonferenza, su $SU(2)$ e $SO(3)$, o sul gruppo delle applicazioni $x \mapsto ax + b$. Poi vengono $U(n)$ e gli altri gruppi classici, e il gruppo generale arriva per ultimo. I teoremi hanno dimostrazioni complete, e una dimostrazione lunga inizia con il suo piano in parole. Un riquadro con il titolo «Attenzione» segnala un errore facile da commettere.
 5. Algoritmi. Ogni capitolo dà algoritmi con programmi nel linguaggio Go. Esempi sono la serie di parentesi di Lie per un prodotto, una rotazione casuale, i caratteri di un gruppo compatto e il vettore più corto di un reticolo. I programmi si trovano nella cartella `examples/G12` del codice sorgente del libro, con test che confrontano i loro valori con valori esatti.

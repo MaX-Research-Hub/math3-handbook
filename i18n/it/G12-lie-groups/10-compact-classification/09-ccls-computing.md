@@ -9,8 +9,7 @@ reviewed_by: ""
 Un dato radicale è un elenco finito di interi. Quindi un programma può trovare il gruppo fondamentale e il centro senza nessun gruppo di matrici. Scegli una base di $X$ e la base duale di $X^\vee$. Allora radici e coradici sono vettori in $\mathbb{Z}^r$, e l'accoppiamento è il prodotto scalare standard.
 
 ::: algorithm alg:ccls-lattice-invariants (Gruppo fondamentale e centro da un dato radicale)
-In ingresso: il rango $r$, le radici semplici $\alpha_1, \dots, \alpha_\ell$ e i loro coradici, come vettori in $\mathbb{Z}^r$.
-In uscita: $\pi_1(G)$, $Z(G)$ e il dato duale.
+In ingresso: il rango $r$, le radici semplici $\alpha_1, \dots, \alpha_\ell$ e le loro coradici, come vettori in $\mathbb{Z}^r$. In uscita: $\pi_1(G)$, $Z(G)$ e il dato duale.
 
 1. Scrivi le coradici nelle righe di una matrice $\ell \times r$. Trova gli elementi diagonali $d_1 \mid d_2 \mid \dots \mid d_\ell$ della sua [[smith-normal-form|forma normale di Smith]].
 2. Allora $\pi_1(G) \cong \mathbb{Z}/d_1 \times \dots \times \mathbb{Z}/d_\ell \times \mathbb{Z}^{r - \ell}$.
@@ -54,8 +53,7 @@ Per il gruppo semplicemente connesso di un tipo usiamo la base $\alpha_1^\vee, \
 Il passo da $\mathbb{H}$ a $\mathbb{O}$ è lo stesso di quello da $\mathbb{R}$ a $\mathbb{C}$ e da $\mathbb{C}$ a $\mathbb{H}$. Quindi una breve funzione moltiplica in tutte e quattro le algebre.
 
 ::: algorithm alg:ccls-octonion (Ottonioni e le loro derivazioni)
-In ingresso: $x, y \in \mathbb{R}^n$ con $n = 1, 2, 4$ oppure $8$.
-In uscita: il prodotto $xy$, e la dimensione dell'algebra di Lie di $\operatorname{Aut}(\mathbb{R}^n)$.
+In ingresso: $x, y \in \mathbb{R}^n$ con $n = 1, 2, 4$ oppure $8$. In uscita: il prodotto $xy$, e la dimensione dell'algebra di Lie di $\operatorname{Aut}(\mathbb{R}^n)$.
 
 1. Se $n = 1$, moltiplica i numeri. Altrimenti spezza $x = (a, b)$ e $y = (c, d)$ in metà, e calcola $(ac - \bar db, da + b\bar c)$ con la stessa regola per $n/2$.
 2. Prendi gli $n^2$ elementi di una matrice $D$ come incognite. Per tutte le coppie di unità scrivi le $n$ equazioni lineari in $D(e_ie_j) = D(e_i)e_j + e_iD(e_j)$.

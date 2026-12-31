@@ -1,6 +1,6 @@
 ---
 title: Involuzioni di Cartan
-source: content/G12-lie-groups/11-noncompact-groups/02-ncss-involuzione.md
+source: content/G12-lie-groups/11-noncompact-groups/02-ncss-involution.md
 source_hash: "3ac210f5"
 translator: agent
 reviewed_by: ""
@@ -8,13 +8,13 @@ reviewed_by: ""
 
 Una matrice reale è la somma di una parte antisimmetrica e di una parte simmetrica. L'applicazione $\theta X = -X^T$ vale $1$ sulla prima parte e $-1$ sulla seconda, ed è un automorfismo di $\mathfrak{sl}(n, \mathbb{R})$. Cerchiamo un'applicazione simile su ogni algebra semisemplice $\mathfrak{g}$. La forma di Killing ci dice che cosa significa «simmetrica».
 
-::: definition def:ncss-cartan-involuzione (Involuzione di Cartan)
+::: definition def:ncss-cartan-involution (Involuzione di Cartan)
 Un'**involuzione di Cartan** di $\mathfrak{g}$ è un automorfismo $\theta$ con $\theta^2 = 1$ per cui la forma simmetrica
 $$ \kappa_\theta(X, Y) = -\kappa(X, \theta Y) $$ {#eq:ncss-kappa-theta}
 è definita positiva. I suoi autospazi sono $\mathfrak{k} = \{X : \theta X = X\}$ e $\mathfrak{p} = \{X : \theta X = -X\}$.
 :::
 
-::: lean def:ncss-cartan-involuzione
+::: lean def:ncss-cartan-involution
 :::
 
 La forma $\kappa_\theta$ è simmetrica perché gli automorfismi conservano $\kappa$ (@prop:kill-iso). L'identità è un'involuzione di Cartan esattamente quando $\kappa$ è definita negativa. Allora $\mathfrak{p} = 0$. Per il @thm:lhaa-compact-algebra questo è il caso di un'algebra di Lie compatta.
@@ -51,11 +51,11 @@ L'applicazione $\theta$ è un automorfismo di $\mathfrak{g}$, poiché $-[X, Y]^*
 ::: example ex:ncss-involutions (Due involuzioni)
 1. In $\mathfrak{sl}(2, \mathbb{R})$ scrivi $X = \begin{pmatrix} x & y + z \\ y - z & -x \end{pmatrix}$. Per la @prop:kill-sl-n
 $$ \kappa(X, X) = 4\operatorname{tr}(X^2) = 8(x^2 + y^2 - z^2) . $$ {#eq:ncss-kappa-sl2}
-Qui $\mathfrak{k}$ è l'asse $z$ e $\mathfrak{p}$ è il piano $z = 0$ (@fig:ncss-involuzione). Qualsiasi altra retta interna al cono $\kappa = 0$, con il suo piano ortogonale rispetto a $\kappa$, corrisponde a un'involuzione di Cartan diversa.
+Qui $\mathfrak{k}$ è l'asse $z$ e $\mathfrak{p}$ è il piano $z = 0$ (@fig:ncss-involution). Qualsiasi altra retta interna al cono $\kappa = 0$, con il suo piano ortogonale rispetto a $\kappa$, corrisponde a un'involuzione di Cartan diversa.
 2. L'algebra complessa $\mathfrak{sl}(n, \mathbb{C})$ è anche un'algebra reale. Lì $\mathfrak{k} = \mathfrak{su}(n)$, e $\mathfrak{p} = i\,\mathfrak{su}(n)$ è lo spazio delle matrici hermitiane di traccia $0$.
 :::
 
-::: figure fig:ncss-involuzione {fig=g12-ncss-involuzione width=0.62}
+::: figure fig:ncss-involution {fig=g12-ncss-involution width=0.62}
 L'algebra $\mathfrak{sl}(2, \mathbb{R})$ nelle coordinate dell'@eq:ncss-kappa-sl2, con il cono $\kappa(X, X) = 0$. La retta $\mathfrak{k}$ sta dentro il cono, dove $\kappa < 0$. Il piano $\mathfrak{p}$ lo incontra solo in $0$.
 :::
 
@@ -107,7 +107,7 @@ Siano $\mathfrak{u}_1$ e $\mathfrak{u}_2$ forme reali compatte di un'algebra di 
 Sia $\mathfrak{l}_{\mathbb{R}}$ l'algebra $\mathfrak{l}$ vista come algebra di Lie reale. La traccia di un'applicazione lineare complessa vista su $\mathbb{R}$ è il doppio della parte reale della sua traccia su $\mathbb{C}$. Quindi la forma di Killing di $\mathfrak{l}_{\mathbb{R}}$ è $2\operatorname{Re}\kappa$. Non è degenere. L'algebra $\mathfrak{u}_j$ è compatta con centro $0$, quindi lì $\kappa$ è definita negativa (@thm:lhaa-compact-algebra). Sia $\tau_j$ la coniugazione di $\mathfrak{l}$ associata a $\mathfrak{u}_j$. È un automorfismo di $\mathfrak{l}_{\mathbb{R}}$ con $\tau_j^2 = 1$, e $-2\operatorname{Re}\kappa(x, \tau_jx) > 0$ per $x \ne 0$, come nella dimostrazione del @thm:ncss-exists. Quindi $\tau_1$ e $\tau_2$ sono involuzioni di Cartan di $\mathfrak{l}_{\mathbb{R}}$. Per il @thm:ncss-conjugate $\tau_2 = \varphi\tau_1\varphi^{-1}$ con $\varphi = e^{\operatorname{ad} x}$, e $\mathfrak{u}_2$, l'insieme dei punti fissi di $\tau_2$, è $\varphi\mathfrak{u}_1$.
 :::
 
-::: check chk:ncss-involuzione
+::: check chk:ncss-involution
 1. Trova $\mathfrak{k}$ e $\mathfrak{p}$ per $\mathfrak{su}(2) \oplus \mathfrak{sl}(2, \mathbb{R})$.
 2. Dimostra che $X \mapsto DXD$ con $D = \operatorname{diag}(1, -1)$ è un'involuzione di $\mathfrak{sl}(2, \mathbb{R})$ ma non un'involuzione di Cartan.
 :::

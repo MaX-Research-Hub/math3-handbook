@@ -17,7 +17,7 @@ L'applicazione $a \mapsto R_ah$ è continua rispetto alla norma suprema, quindi 
 $$ f(g) = (R_gf)(e) = \langle v, R_gf \rangle . $$ {#eq:pewe-evaluation}
 :::
 
-Per un gruppo compatto il **teorema di Peter-Weyl** è formato da tre parti.
+Per un gruppo compatto il **teorema di Peter e Weyl** è formato da tre parti.
 
 ::: theorem thm:pewe-peter-weyl (Peter e Weyl) {lean="none: the proof needs the spectral theorem for compact self-adjoint operators, which Mathlib does not have"}
 Sia $G$ un gruppo compatto.

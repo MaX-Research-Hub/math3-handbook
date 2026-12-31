@@ -89,7 +89,7 @@ Supponi che $H$ e $G/H$ siano connessi. Nella successione $\pi_0(H) \to \pi_0(G)
 :::
 
 ::: solution exr:gsub-complex-structures
-Sia $J$ ortogonale con $J^2 = -I$. Allora $J^{\mathsf{T}} = J^{-1} = -J$. Quindi $u = Je_1$ è un versore con $u \cdot e_1 = 0$, un punto della sfera $S^2$ in $e_1^\perp = \mathbb{R}^3$. $J$ manda il piano $E$ generato da $e_1$ e $u$ in se stesso, e quindi $E^\perp$ in se stesso. Su $E^\perp$ è una rotazione di $90^\circ$ in una delle due direzioni. La base $e_1, u, w, Jw$ con $w \in E^\perp$ ha l'orientamento di $\mathbb{R}^4$ esattamente per una direzione. Quindi per ogni $u \in S^2$ esiste esattamente un $J$ con l'orientazione giusta.
+Sia $J$ ortogonale con $J^2 = -I$. Allora $J^{\mathsf{T}} = J^{-1} = -J$. Quindi $u = Je_1$ è un versore con $u \cdot e_1 = 0$, un punto della sfera $S^2$ in $e_1^\perp = \mathbb{R}^3$. $J$ manda il piano $E$ generato da $e_1$ e $u$ in se stesso, e quindi $E^\perp$ in se stesso. Su $E^\perp$ è una rotazione di $90^\circ$ in una delle due direzioni. La base $e_1, u, w, Jw$ con $w \in E^\perp$ ha l'orientamento di $\mathbb{R}^4$ esattamente per una direzione. Quindi per ogni $u \in S^2$ esiste esattamente un $J$ con l'orientamento giusta.
 
 Sia $\mathcal{J}$ l'insieme di queste matrici $J$. Il gruppo $SO(3)$ delle rotazioni di $\mathbb{R}^4$ che fissano $e_1$ agisce su $\mathcal{J}$ con $AJA^{-1}$, e l'applicazione $J \mapsto Je_1$ soddisfa $AJA^{-1}e_1 = A(Je_1)$. Poiché $SO(3)$ è transitiva su $S^2$ e l'applicazione è biiettiva, è transitiva su $\mathcal{J}$. Gli stabilizzatori di $J$ e di $Je_1$ sono uguali. Quindi per la @prop:gsub-orbit $\mathcal{J}$ è una sottovarietà regolare dello spazio delle matrici, come orbita compatta, e $\mathcal{J} \cong SO(3)/SO(2) \cong S^2$. Una riflessione di $\mathbb{R}^4$ trasforma $\mathcal{J}$ nell'insieme che corrisponde all'altro orientamento. Lo spazio di tutte le matrici $J$ ortogonali è l'unione di due sfere disgiunte.
 :::
@@ -206,6 +206,5 @@ example {G : Type*} [Group G] [TopologicalSpace G] [IsTopologicalGroup G]
     (h.preimage (by fun_prop)).mem_nhds (by simp [H.one_mem])
   filter_upwards [h1] with x hx hxH
   exact hg (by simpa using H.mul_mem hxH (H.inv_mem hx))
-```
 ```
 :::

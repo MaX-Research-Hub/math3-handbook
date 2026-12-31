@@ -12,7 +12,7 @@ reviewed_by: ""
 - $G/H$ ha una misura invariante esattamente quando $\Delta_G = \Delta_H$ su $H$. Allora $\int_G = \int_{G/H}\int_H$ (@thm:lhaa-quotient-measure).
 - Una rappresentazione di un gruppo compatto ha un prodotto scalare invariante (@thm:lhaa-averaging), ed è somma di rappresentazioni irriducibili (@cor:lhaa-complete-reducibility). Un gruppo compatto di matrici è coniugato a un gruppo di matrici ortogonali (@prop:lhaa-orthogonal).
 - Le algebre dei gruppi compatti sono quelle dotate di un prodotto scalare invariante: un centro più un ideale con forma di Killing definita negativa (@thm:lhaa-compact-algebra).
-- Il processo di Gram-Schmidt applicato a elementi normali dà $\mu_{O(n)}$ (@prop:lhaa-qr), e lo fa anche una catena di riflessioni (@alg:lhaa-subgroup). Un vettore normale in $\mathbb{R}^4$ dà una rotazione casuale (@alg:lhaa-random-rotation).
+- Il processo di Gram e Schmidt applicato a elementi normali dà $\mu_{O(n)}$ (@prop:lhaa-qr), e lo fa anche una catena di riflessioni (@alg:lhaa-subgroup). Un vettore normale in $\mathbb{R}^4$ dà una rotazione casuale (@alg:lhaa-random-rotation).
 
 ## Simboli
 

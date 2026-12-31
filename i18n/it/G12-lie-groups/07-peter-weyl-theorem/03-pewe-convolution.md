@@ -28,7 +28,7 @@ $$ (f * h)(g) = \int_G f(x)\,h(x^{-1}g) \, dx = \int_G f(gy^{-1})\,h(y) \, dy . 
 
 La seconda forma viene da $x = gy^{-1}$, e questa sostituzione lascia invariata $\mu_G$. Se $f, h \ge 0$ sono le densità di due elementi casuali indipendenti $g_2$ e $g_1$ di $G$, allora $f * h$ è la densità di $g_2g_1$.
 
-::: proposition prop:pewe-convolution (Regole della convoluzione) {lean="none: this library has the convoluzione, but not these rules"}
+::: proposition prop:pewe-convolution (Regole della convoluzione) {lean="none: this library has the convolution, but not these rules"}
 Siano $f, h, k \in L^2(G)$.
 
 1. L'integrale esiste per ogni $g$, la funzione $f * h$ è continua, e $\lVert f * h \rVert_\infty \le \lVert f \rVert\,\lVert h \rVert$.
@@ -75,7 +75,7 @@ L'applicazione $x \mapsto L_xh$ è continua nella norma suprema. Quindi esiste $
 
 Per $k \in C(G)$ sia $T_k \colon L^2(G) \to L^2(G)$ l'operatore $T_kh = k * h$. Un [[compact-operator|operatore compatto]] manda ogni successione limitata in una successione con una sottosuccessione convergente.
 
-::: lemma lem:pewe-compact (Gli operatori di convoluzione sono compatti) {lean="none: Mathlib has compact operators, but not the compactness of convoluzione operators on a compact group"}
+::: lemma lem:pewe-compact (Gli operatori di convoluzione sono compatti) {lean="none: Mathlib has compact operators, but not the compactness of convolution operators on a compact group"}
 Sia $k \in C(G)$. Allora i valori di $T_k$ sono funzioni continue, $T_kR_a = R_aT_k$ per ogni $a \in G$, e $T_k$ è un operatore compatto. Se $k(g^{-1}) = \overline{k(g)}$, allora $T_k$ è autoaggiunto.
 :::
 

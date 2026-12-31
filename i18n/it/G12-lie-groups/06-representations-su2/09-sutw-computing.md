@@ -21,8 +21,7 @@ Per l'@eq:sutw-basis $W$ è l'applicazione $p \mapsto \frac{1}{\sqrt m}\big( w_1
 :::
 
 ::: algorithm alg:sutw-wigner-d (Matrice di Wigner per ricorsione)
-In ingresso: $m \ge 0$ e $g$ con elementi $a$, $b$ come nell'@eq:sutw-element.
-In uscita: $D^m(g)$.
+In ingresso: $m \ge 0$ e $g$ con elementi $a$, $b$ come nell'@eq:sutw-element. In uscita: $D^m(g)$.
 
 1. Sia $D = (1)$, una matrice $1 \times 1$.
 2. Per $n = 1, \dots, m$ sia $D'$ la matrice $(n+1) \times (n+1)$ nulla. Per ogni elemento $D_{jk}$ poni $x = D_{jk}/n$ e aggiungi
@@ -66,8 +65,7 @@ $$ \sqrt{(i+1)(a-i)} \; c_{i+1} = -\sqrt{(r-i)(b-r+i+1)} \; c_i , \qquad 0 \le i
 Quindi $q_0$ è unico a meno di un fattore. Scegli $c_0 > 0$.
 
 ::: algorithm alg:sutw-cg-coefficient (Coefficienti con gli operatori a scala)
-In ingresso: $a$, $b$, $r$.
-In uscita: i coefficienti di $q_0, \dots, q_M$.
+In ingresso: $a$, $b$, $r$. In uscita: i coefficienti di $q_0, \dots, q_M$.
 
 1. Poni $c_0 = 1$, calcola $c_1, \dots, c_r$ dall'@eq:sutw-highest e dividi per la norma. Questo è $q_0$.
 2. Per $j = 0, \dots, M - 1$ poni $q_{j+1} = Fq_j/\sqrt{(j+1)(M-j)}$, dove $F(p_i \otimes p_k) = Fp_i \otimes p_k + p_i \otimes Fp_k$.

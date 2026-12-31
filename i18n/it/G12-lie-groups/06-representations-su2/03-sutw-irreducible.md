@@ -60,7 +60,7 @@ Per il @cor:lhaa-complete-reducibility ogni rappresentazione $V$ di $SU(2)$ di d
 Fissa l'applicazione $\rho$. Al punto $(x, y, z) \in \mathbb{R}^3$ corrisponde la matrice
 $$ M(x, y, z) = \begin{pmatrix} iz & -y + ix \\ y + ix & -iz \end{pmatrix} \in \mathfrak{su}(2) , \qquad M(\rho(g)v) = g\,M(v)\,g^{-1} . $$ {#eq:sutw-rotation}
 Questa è l'applicazione del @thm:lgp-su2-so3 per la base ortonormale destrorsa $-k, j, i$ dei quaternioni immaginari: $M(x, y, z)$ è la matrice del quaternione $-xk + yj + zi$ nell'@eq:lgp-quaternion-matrix. Quindi $\cos\frac\theta2 + \sin\frac\theta2\,\mathbf{n}$ va nella rotazione di angolo $\theta$ attorno a $\mathbf{n}$. In particolare
-$$ d(t) \mapsto \text{la rotazione di angolo } 2t \text{ attorno all'asse } z , \qquad r(\beta) = \begin{pmatrix} \cos\frac\beta2 & -\sin\frac\beta2 \\ \sin\frac\beta2 & \cos\frac\beta2 \end{pmatrix} \mapsto \text{la rotazione di angolo } \beta \text{ attorno all'asse } y . $$ {#eq:sutw-turns}
+$$ d(t) \mapsto \text{la rotazione di angolo } 2t \text{ attorno all'asse } z \text{} , \qquad r(\beta) = \begin{pmatrix} \cos\frac\beta2 & -\sin\frac\beta2 \\ \sin\frac\beta2 & \cos\frac\beta2 \end{pmatrix} \mapsto \text{la rotazione di angolo } \beta \text{ attorno all'asse } y \text{} . $$ {#eq:sutw-turns}
 
 ::: pitfall pit:sutw-half-angle (Il fattore 2)
 Il parametro $t$ di $d(t)$ è la metà dell'angolo $\theta = 2t$ della rotazione. Quindi $d(t)$ agisce su $p_j$ con $e^{i(m - 2j)t} = e^{i(m/2 - j)\theta}$, e $m/2 - j$ è un intero esattamente quando $m$ è pari.

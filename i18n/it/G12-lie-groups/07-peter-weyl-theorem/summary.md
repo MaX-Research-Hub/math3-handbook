@@ -11,7 +11,7 @@ reviewed_by: ""
 - L'operatore $h \mapsto k * h$ con $k$ continua è compatto e commuta con le traslazioni $R_a$ (@lem:pewe-compact). I suoi autospazi per autovalori $\ne 0$ sono formati da coefficienti matriciali.
 - I coefficienti matriciali generano un sottospazio denso di $C(G)$ e di $L^2(G)$ (@thm:pewe-peter-weyl).
 - Un gruppo di Lie compatto è un gruppo chiuso di matrici unitarie (@cor:pewe-faithful). Un gruppo compatto senza sottogruppi piccoli è un gruppo di Lie (@cor:pewe-compact-lie).
-- $f = \sum_V d_V \, f * \chi_V$ in $L^2(G)$ (@thm:pewe-plancherel), e uniformemente per $f$ liscia su un gruppo di Lie (@prop:pewe-smooth-series). I caratteri costituiscono una base ortonormale delle funzioni di classe (@cor:pewe-class-functions).
+- $f = \sum_V d_V \, f * \chi_V$ in $L^2(G)$ (@thm:pewe-plancherel), e uniformemente per $f$ liscia su un gruppo di Lie (@prop:pewe-smooth-series). I caratteri formano una base ortonormale delle funzioni di classe (@cor:pewe-class-functions).
 - Una rappresentazione unitaria di un gruppo compatto è una somma ortogonale di rappresentazioni irriducibili di dimensione finita (@thm:pewe-unitary).
 - $V$ compare in $L^2(G/H)$ tante volte quanto la dimensione di $V^H$ (@thm:pewe-frobenius).
 - Dopo $n$ passi di una passeggiata invariante per coniugio la distanza dalla misura di Haar è al più $\frac12\big( \sum_{V \ne 1} d_V^2|r_V|^{2n} \big)^{1/2}$ (@thm:pewe-random-walk).

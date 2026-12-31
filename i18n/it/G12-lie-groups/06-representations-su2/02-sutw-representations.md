@@ -54,7 +54,7 @@ Sia $V$ una rappresentazione continua complessa di $G$ di dimensione finita. Il 
 ::: lean def:sutw-character
 :::
 
-Il carattere è continuo, $\chi_V(e) = \dim V$, e $\chi_V(hgh^{-1}) = \chi_V(g)$. Una funzione con quest'ultima proprietà si chiama [funzione di classe]{.idx}. Rappresentazioni isomorfe hanno lo stesso carattere. Dalle tracce delle matrici a blocchi si ottiene
+Il carattere è continuo, $\chi_V(e) = \dim V$, e $\chi_V(hgh^{-1}) = \chi_V(g)$. Una funzione con quest'ultima proprietà si chiama [funzione di classe]{.idx}. Rappresentazioni isomorfe hanno lo stesso carattere. Dalle tracce delle matrici a blocchi ottieni
 $$ \chi_{V \oplus W} = \chi_V + \chi_W , \qquad \chi_{V \otimes W} = \chi_V\chi_W , \qquad \chi_{V^*}(g) = \chi_V(g^{-1}) . $$ {#eq:sutw-character-rules}
 
 Sia $G$ compatto. In una base ortonormale rispetto a un prodotto scalare invariante ogni $g$ è una matrice unitaria, quindi è diagonalizzabile, con autovalori $\lambda_1, \dots, \lambda_n$ di valore assoluto $1$. Quindi $\chi_{V^*} = \overline{\chi_V}$. Gli autovalori di $g$ sono $\lambda_i\lambda_j$ con $i \le j$ su $\operatorname{Sym}^2 V$, e con $i < j$ su $\Lambda^2 V$. Quindi

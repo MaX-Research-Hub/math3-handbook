@@ -21,8 +21,7 @@ Per il @thm:lgp-closed-subgroup, $X \in \mathfrak{g}$ esattamente quando $e^{tX^
 Queste sono equazioni lineari nelle $n^2$ componenti di $X$, a coefficienti razionali se le $S_i$ sono razionali.
 
 ::: algorithm alg:gliea-lie-algebra (L'algebra di Lie del gruppo delle forme date)
-In ingresso: matrici razionali $n \times n$ $S_1, \dots, S_r$.
-In uscita: una base di $\mathfrak{g}$, le sue costanti strutturali, il suo centro e la sua forma di Killing con la segnatura.
+In ingresso: matrici razionali $n \times n$ $S_1, \dots, S_r$. In uscita: una base di $\mathfrak{g}$, le sue costanti strutturali, il suo centro e la sua forma di Killing con la segnatura.
 
 1. Per ogni $i$ e ogni posizione $(j, l)$ scrivi l'equazione $\sum_k (S_i)_{kl} X_{kj} + \sum_k (S_i)_{jk} X_{kl} = 0$.
 2. Trova una base $B_1, \dots, B_d$ del nucleo con la riduzione per righe su $\mathbb{Q}$.

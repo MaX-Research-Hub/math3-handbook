@@ -32,7 +32,7 @@ reviewed_by: ""
 3. È $\dim_{\mathbb{C}}L = 2 + 12 = 14$.
 :::
 
-::: answer chk:ccls-root-dato
+::: answer chk:ccls-root-datum
 1. $SU(2)$ ha radici $\pm2$ e coradici $\pm1$. $SO(3)$ ha radici $\pm1$ e coradici $\pm2$. Quindi sono duali tra loro.
 2. $(\mathbb{Z}^r, \varnothing, \mathbb{Z}^r, \varnothing)$.
 3. La condizione 3, perché $2$ è un multiplo razionale di $1$ e non è $\pm1$. Con le coradici $\pm2$ per $\pm1$ e $\pm1$ per $\pm2$ valgono le condizioni 1 e 2.
@@ -246,7 +246,6 @@ open Quaternion
 example (a b : ℍ[ℝ]) : normSq (a * b) = normSq a * normSq b := by
   simp only [normSq_def', re_mul, imI_mul, imJ_mul, imK_mul]
   ring
-```
 ```
 
 Mathlib definisce `normSq` come un'applicazione moltiplicativa, quindi `map_mul normSq a b` è anch'essa una dimostrazione.

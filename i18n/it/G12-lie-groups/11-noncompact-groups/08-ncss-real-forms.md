@@ -75,7 +75,7 @@ Sia $G$ connesso, e sia $\mathfrak{g}$ semplice e non compatta. Allora ogni omom
 :::
 
 ::: proof
-Per il @thm:gexp-continuous-smooth $\pi$ è liscio. Il nucleo di $d\pi$ è un ideale, quindi è $\mathfrak{g}$ oppure $0$. Supponi che sia $0$ e poni $b(X, Y) = -\operatorname{tr}(d\pi(X)d\pi(Y))$. Per $X \ne 0$ la matrice $d\pi(X)$ è antihermitiana e non è $0$, quindi $b(X, X)$ è la somma dei quadrati dei valori assoluti dei suoi elementi. Quindi $b$ è un prodotto scalare su $\mathfrak{g}$ e $b([X, Y], Z) = -b(Y, [X, Z])$. Così $\operatorname{ad} X$ è antihermitiano rispetto a $b$ e $\kappa(X, X) = \operatorname{tr}((\operatorname{ad} X)^2) \le 0$ per ogni $X$. Ma $\mathfrak{p} \ne 0$ e lì $\kappa > 0$. Quindi $d\pi = 0$ e $\pi = 1$ sul gruppo generato da $\exp\mathfrak{g}$, che è $G$.
+Per il @thm:gexp-continuous-smooth $\pi$ è liscio. Il nucleo di $d\pi$ è un ideale, quindi è $\mathfrak{g}$ oppure $0$. Supponi che sia $0$ e poni $b(X, Y) = -\operatorname{tr}(d\pi(X)d\pi(Y))$. Per $X \ne 0$ la matrice $d\pi(X)$ è antihermitiana e non è $0$, quindi $b(X, X)$ è la somma dei quadrati dei valori assoluti dei suoi elementi. Quindi $b$ è un prodotto scalare su $\mathfrak{g}$ e $b([X, Y], Z) = -b(Y, [X, Z])$. Quindi $\operatorname{ad} X$ è antisimmetrico rispetto a $b$ e $\kappa(X, X) = \operatorname{tr}((\operatorname{ad} X)^2) \le 0$ per ogni $X$. Ma $\mathfrak{p} \ne 0$ e lì $\kappa > 0$. Quindi $d\pi = 0$ e $\pi = 1$ sul gruppo generato da $\exp\mathfrak{g}$, che è $G$.
 :::
 
 Quindi la rappresentazione di $SL(2, \mathbb{R})$ su $\mathbb{C}^2$ non è unitaria rispetto a nessun prodotto scalare. Esistono rappresentazioni unitarie non banali di $G$, per esempio su $L^2(G)$, ma hanno dimensione infinita. Il Volume N26 le studia.

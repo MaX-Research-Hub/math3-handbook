@@ -10,16 +10,16 @@ Come scegli un elemento casuale di $O(n)$ con legge $\mu_{O(n)}$? Le $n^2$ eleme
 
 Un numero normale standard ha densità $\frac{1}{\sqrt{2\pi}}e^{-x^2/2}$ su $\mathbb{R}$. Sia $M$ una matrice reale casuale $n \times n$ i cui elementi sono numeri normali standard indipendenti. Il prodotto delle densità è
 $$ (2\pi)^{-n^2/2} \, e^{-|M|^2/2} , \qquad |M|^2 = \sum_{i,j} m_{ij}^2 . $$ {#eq:lhaa-normal}
-Dipende solo dalla lunghezza di $M$ in $\mathbb{R}^{n^2}$. La [[qr-factorization|fattorizzazione]] $M = QR$ di una matrice invertibile, con $Q \in O(n)$ e $R$ triangolare superiore con diagonale *positiva*, è il risultato del [[gram-schmidt|processo di Gram-Schmidt]] sulle colonne.
+Dipende solo dalla lunghezza di $M$ in $\mathbb{R}^{n^2}$. La [[qr-factorization|fattorizzazione]] $M = QR$ di una matrice invertibile, con $Q \in O(n)$ e $R$ triangolare superiore con diagonale *positiva*, è il risultato del [[gram-schmidt|processo di Gram e Schmidt]] sulle colonne.
 
-::: proposition prop:lhaa-qr (Gram-Schmidt con elementi normali) {lean="none: Mathlib has the Gram-Schmidt process, but not the law of the factor Q of a random matrix"}
+::: proposition prop:lhaa-qr (Gram e Schmidt con elementi normali) {lean="none: Mathlib has the Gram-Schmidt process, but not the law of the factor Q of a random matrix"}
 Sia $M$ una matrice casuale $n \times n$ con elementi normali standard indipendenti. Allora $M$ è invertibile con probabilità $1$, e il fattore $Q$ di $M = QR$ con $R$ triangolare superiore con diagonale positiva ha legge $\mu_{O(n)}$.
 :::
 
 ::: proof
 *Invertibile.* Fissa le prime $k - 1$ colonne. Generano un sottospazio di dimensione minore di $n$, un insieme di misura di Lebesgue $0$ in $\mathbb{R}^n$. Quindi la $k$-esima colonna sta in questo sottospazio con probabilità $0$. Per il @thm:fub-tonelli le colonne sono linearmente dipendenti con probabilità $0$.
 
-*Unicità.* Se $QR = Q'R'$, allora $Q'^{-1}Q = R'R^{-1}$ è ortogonale e triangolare superiore con diagonale positiva. La sua inversa è la sua trasposta, quindi è diagonale, e quindi è $I$. Il processo di Gram-Schmidt dà $Q(M)$ con formule continue.
+*Unicità.* Se $QR = Q'R'$, allora $Q'^{-1}Q = R'R^{-1}$ è ortogonale e triangolare superiore con diagonale positiva. La sua inversa è la sua trasposta, quindi è diagonale, e quindi è $I$. Il processo di Gram e Schmidt dà $Q(M)$ con formule continue.
 
 *Invarianza.* Sia $A \in O(n)$. L'applicazione $M \mapsto AM$ conserva la lunghezza di ogni colonna, quindi è ortogonale su $\mathbb{R}^{n^2}$. Conserva la densità dell'@eq:lhaa-normal e la misura di Lebesgue. Quindi $AM$ ha la stessa legge di $M$. Ma $AM = (AQ)R$, quindi $Q(AM) = AQ(M)$ per l'unicità. Quindi $AQ(M)$ ha la stessa legge di $Q(M)$. Questa legge è una misura invariante a sinistra di massa totale $1$ su $O(n)$, quindi è $\mu_{O(n)}$ per il @thm:lhaa-haar.
 :::

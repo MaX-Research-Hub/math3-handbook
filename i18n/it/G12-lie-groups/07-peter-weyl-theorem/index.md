@@ -1,5 +1,5 @@
 ---
-title: Gruppi compatti e il teorema di Peter-Weyl
+title: Gruppi compatti e il teorema di Peter e Weyl
 source: content/G12-lie-groups/07-peter-weyl-theorem/index.md
 source_hash: "f0f4e76c"
 translator: agent

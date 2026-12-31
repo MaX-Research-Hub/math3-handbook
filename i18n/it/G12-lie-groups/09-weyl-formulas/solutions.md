@@ -144,7 +144,7 @@ Una rappresentazione di $G/Z$ è la stessa cosa di una rappresentazione di $G$ i
 *Parte 2.* La molteplicità della rappresentazione banale è $\int \chi_\lambda\chi_\mu \, dg = \int \overline{\chi_{V(\lambda)^*}}\,\chi_\mu \, dg$. Per il @cor:pewe-characters vale $1$ se $V(\mu) \cong V(\lambda)^*$ e $0$ altrimenti. Per la Sezione 9.5 il primo caso significa che $\mu$ è l'elemento dominante dell'orbita di $-\lambda$.
 :::
 
-::: solution exr:wint-molteplicità
+::: solution exr:wint-multiplicity
 Scrivi $m(\kappa) = \dim V(\lambda)_\kappa$. La funzione $\chi_\lambda A_{\mu + \rho} = \sum_\nu n_\nu A_{\nu + \rho}$ è alternante e per il @lem:wint-alternating $n_\nu$ è il suo coefficiente in $e^{\nu + \rho}$. Il prodotto è $\sum_{w, \kappa} \det(w)\,m(\kappa)\,e^{\kappa + w(\mu + \rho)}$. Quindi
 $$ n_\nu = \sum_{w \in W} \det(w)\,m\big( \nu + \rho - w(\mu + \rho) \big) = \sum_{w \in W} \det(w)\,m\big( w^{-1}(\nu + \rho) - (\mu + \rho) \big) , $$
 perché $W$ conserva le molteplicità. Ora scrivi $w$ al posto di $w^{-1}$, che ha lo stesso determinante.
@@ -189,6 +189,5 @@ example (a b : ℕ) : Even ((a + 1) * (b + 1) * (a + b + 2)) := by
   have h : Even 2 := ⟨1, rfl⟩
   simp only [Nat.even_mul, Nat.even_add, Nat.not_even_one, h]
   tauto
-```
 ```
 :::

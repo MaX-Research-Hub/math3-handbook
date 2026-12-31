@@ -15,8 +15,7 @@ $$ a = \tfrac12\sqrt{1 + \operatorname{tr} A} , \qquad (b, c, d) = \frac{1}{4a}(
 Ãˆ quello dei due quaternioni sopra $A$ con parte reale positiva.
 
 ::: algorithm alg:lcor-lift (Sollevamento di un cammino di rotazioni)
-In ingresso: rotazioni $A_0 = I, A_1, \dots, A_m$ tali che ogni $A_{k-1}^TA_k$ abbia traccia maggiore di $-1$.
-In uscita: quaternioni unitari $q_0, \dots, q_m$ con $\rho(q_k) = A_k$.
+In ingresso: rotazioni $A_0 = I, A_1, \dots, A_m$ tali che ogni $A_{k-1}^TA_k$ abbia traccia maggiore di $-1$. In uscita: quaternioni unitari $q_0, \dots, q_m$ con $\rho(q_k) = A_k$.
 
 1. Poni $q_0 = 1$.
 2. Per $k = 1, \dots, m$ calcola $s = \sigma(A_{k-1}^TA_k)$ e poni $q_k = q_{k-1}s$.
@@ -74,8 +73,7 @@ Per il @thm:gsub-polar e il @cor:gsub-components, $[\gamma] \mapsto w(\gamma)$ Ã
 $$ w(t \mapsto \gamma(t)\delta(t)) = w(\gamma) + w(\delta) . $$ {#eq:lcor-winding-sum}
 
 ::: algorithm alg:lcor-winding (Numero di avvolgimento di un cammino chiuso)
-In ingresso: matrici $g_0, g_1, \dots, g_m = g_0$ in $SL(2, \mathbb{R})$, tali che l'angolo $\theta$ cambi di meno di $\pi$ da ognuna alla successiva.
-In uscita: il numero di avvolgimento.
+In ingresso: matrici $g_0, g_1, \dots, g_m = g_0$ in $SL(2, \mathbb{R})$, tali che l'angolo $\theta$ cambi di meno di $\pi$ da ognuna alla successiva. In uscita: il numero di avvolgimento.
 
 1. Per ogni $k$ calcola $z_k = (a + d) + i(c - b)$ dagli elementi di $g_k$.
 2. Sia $\delta_k$ il argomento di $z_k\bar z_{k-1}$ in $(-\pi, \pi)$.

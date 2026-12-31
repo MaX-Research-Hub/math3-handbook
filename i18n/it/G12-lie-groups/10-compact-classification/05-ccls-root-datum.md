@@ -1,6 +1,6 @@
 ---
 title: Il dato radicale
-source: content/G12-lie-groups/10-compact-classification/05-ccls-root-dato.md
+source: content/G12-lie-groups/10-compact-classification/05-ccls-root-datum.md
 source_hash: "8820fc17"
 translator: agent
 reviewed_by: ""
@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Nella Sezione 10.1 le coradici di $SO(4)$ e di $SO(3) \times SU(2)$ erano gli stessi vettori, ma avevano posizioni diverse nel reticolo. Ora raccogliamo i reticoli, le radici e le coradici in un solo oggetto. Per definirlo bastano interi e insiemi finiti.
 
-::: definition def:ccls-root-dato (Dato radicale)
+::: definition def:ccls-root-datum (Dato radicale)
 Siano $X$ e $X^\vee$ gruppi abeliani liberi di rango finito. Sia $\langle\ , \ \rangle \colon X \times X^\vee \to \mathbb{Z}$ un'applicazione bilineare che rende ogni gruppo il duale dell'altro. Siano $\Phi \subseteq X$ e $\Phi^\vee \subseteq X^\vee$ insiemi finiti con una biiezione $\alpha \mapsto \alpha^\vee$. Allora $(X, \Phi, X^\vee, \Phi^\vee)$ è un dato radicale se per ogni $\alpha \in \Phi$:
 
 1. $\langle\alpha, \alpha^\vee\rangle = 2$;
@@ -18,12 +18,12 @@ Siano $X$ e $X^\vee$ gruppi abeliani liberi di rango finito. Sia $\langle\ , \ \
 Sia $T$ un toro massimale di un gruppo di Lie compatto connesso $G$. Il **dato radicale di un gruppo compatto** $G$ rispetto a $T$ è $(X^*(T), \Phi, X_*(T), \Phi^\vee)$, dove $\Phi^\vee$ è l'insieme delle coradici.
 :::
 
-::: lean def:ccls-root-dato
+::: lean def:ccls-root-datum
 :::
 
 Un isomorfismo da $(X, \Phi, X^\vee, \Phi^\vee)$ a $(X_1, \Phi_1, X_1^\vee, \Phi_1^\vee)$ è un isomorfismo di gruppi $f \colon X^\vee \to X_1^\vee$ con la seguente proprietà. Sia $f_* \colon X \to X_1$ l'applicazione tale che $\langle f_*\lambda, f(y)\rangle = \langle\lambda, y\rangle$. Allora $f_*\Phi = \Phi_1$, e $f(\alpha^\vee) = (f_*\alpha)^\vee$ per ogni $\alpha \in \Phi$.
 
-::: proposition prop:ccls-dato-of-group (Il dato di un gruppo) {lean="none: the statement uses the roots of a compact Lie group, which this library has not defined yet"}
+::: proposition prop:ccls-datum-of-group (Il dato di un gruppo) {lean="none: the statement uses the roots of a compact Lie group, which this library has not defined yet"}
 Siano $G$ e $G_1$ gruppi di Lie compatti connessi con tori massimali $T$ e $T_1$.
 
 1. $(X^*(T), \Phi, X_*(T), \Phi^\vee)$ è un dato radicale.
@@ -38,7 +38,7 @@ Siano $G$ e $G_1$ gruppi di Lie compatti connessi con tori massimali $T$ e $T_1$
 
 Ci serve un fatto sui dati radicali astratti.
 
-::: lemma lem:ccls-dato-space (Radici in un dato radicale) {lean="none: the proof is long and is left to a later pass"}
+::: lemma lem:ccls-datum-space (Radici in un dato radicale) {lean="none: the proof is long and is left to a later pass"}
 Sia $(X, \Phi, X^\vee, \Phi^\vee)$ un dato radicale con $\Phi \ne \emptyset$. Allora $\Phi$ è un sistema di radici nello spazio reale $E$ che genera, e i $\langle\beta, \alpha^\vee\rangle$ sono i suoi interi. Lo spazio $V = X^\vee \otimes \mathbb{R}$ è la somma diretta di $V_0 = \{v : \langle\alpha, v\rangle = 0 \text{ per ogni } \alpha \in \Phi\}$ e dello spazio $V_1$ generato da $\Phi^\vee$.
 :::
 
@@ -48,7 +48,7 @@ Le riflessioni $s_\alpha$ mandano $E$ in sé e permutano l'insieme finito $\Phi$
 Per una base $\{\alpha_1, \dots, \alpha_\ell\}$ la matrice $(\langle\alpha_i, \alpha_j^\vee\rangle)$ ha determinante $\ne 0$ (@prop:dynk-det). Quindi $\dim V_1 \ge \dim E$. Su $E$ la funzione $\langle\,\cdot\,, \alpha^\vee\rangle$ determina $\alpha$, quindi anche $\Phi^\vee$ soddisfa la condizione 3. Quindi possiamo scambiare $\Phi$ e $\Phi^\vee$, e ottenere $\dim V_1 = \dim E$. Quindi $\alpha_1^\vee, \dots, \alpha_\ell^\vee$ è una base di $V_1$. Un elemento di $V_0 \cap V_1$ è $0$ per lo stesso determinante. E $\dim V_0 = \dim V - \dim E$.
 :::
 
-::: pitfall pit:ccls-coradici-needed (Le radici non determinano le coradici)
+::: pitfall pit:ccls-coroots-needed (Le radici non determinano le coradici)
 Per un gruppo semisemplice il reticolo $X$ con le radici determina il dato. In generale non è così. La radice di $U(2)$ è $\alpha = (1, -1) \in \mathbb{Z}^2$, e la radice di $SO(3) \times U(1)$ è $(1, 0) \in \mathbb{Z}^2$. In tutti e due i casi $\alpha$ fa parte di una base di $X$, quindi un isomorfismo di reticoli porta una coppia $(X, \Phi)$ nell'altra. Ma la coradice di $U(2)$ è $(1, -1)$, che fa parte di una base di $X^\vee$. La coradice di $SO(3) \times U(1)$ è $(2, 0)$, che non ne fa parte.
 :::
 
@@ -66,11 +66,11 @@ Per i gruppi classici i reticoli sono $\mathbb{Z}^n$, tranne per $SU(n)$. La tab
 
 Le righe di $SO(2n + 1)$ e $Sp(n)$ differiscono per uno scambio delle due metà. La definizione di un dato radicale consente questo scambio in generale.
 
-::: definition def:ccls-dual-dato (Dato radicale duale)
+::: definition def:ccls-dual-datum (Dato radicale duale)
 Il **dato duale di un gruppo compatto** con dato radicale $(X, \Phi, X^\vee, \Phi^\vee)$ è $(X^\vee, \Phi^\vee, X, \Phi)$.
 :::
 
-::: lean def:ccls-dual-dato
+::: lean def:ccls-dual-datum
 :::
 
 Quindi il dato di $Sp(n)$ è il duale del dato di $SO(2n + 1)$. I dati di $U(n)$ e $SO(2n)$ sono duali di se stessi. La @fig:ccls-dual mostra il caso $n = 2$.
@@ -89,7 +89,7 @@ Per il @thm:ccls-center si ha $Z(G^\vee) \cong \operatorname{Hom}(X^\vee/\mathbb
 
 Ad esempio $Sp(n)$ è semplicemente connesso, e il suo duale $SO(2n + 1)$ ha centro banale. Il gruppo $Sp(2) \cong \mathrm{Spin}(5)$ e il suo duale $SO(5)$ hanno la stessa algebra di Lie. Per $n \ge 3$ i due gruppi duali hanno algebre di Lie diverse.
 
-::: check chk:ccls-root-dato
+::: check chk:ccls-root-datum
 1. Scrivi il dato radicale di $SU(2)$ e di $SO(3)$, con $X = X^\vee = \mathbb{Z}$. Sono duali tra loro?
 2. Qual è il dato radicale di un toro di dimensione $r$?
 3. Quale condizione della @def:ccls-root-datum esclude l'insieme $\{\pm1, \pm2\} \subset \mathbb{Z}$ come insieme di radici?

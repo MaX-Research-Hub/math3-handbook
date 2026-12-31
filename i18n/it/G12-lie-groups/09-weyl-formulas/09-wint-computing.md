@@ -14,8 +14,7 @@ Sia $n$ la tabella di $e^{-\rho}A_{\lambda + \rho}$. Per l'@eq:wint-a-rho dobbia
 $$ q(\mu) = \sum_{j \ge 0} n(\mu + j\alpha) . $$ {#eq:wint-division}
 
 ::: algorithm alg:wint-character (I pesi con le loro molteplicità)
-In ingresso: una base del sistema di radici e un peso dominante $\lambda$.
-In uscita: la tabella di $\chi_\lambda$.
+In ingresso: una base del sistema di radici e un peso dominante $\lambda$. In uscita: la tabella di $\chi_\lambda$.
 
 1. Trova i punti $w(\lambda + \rho)$ con i segni $\det(w)$: parti da $\lambda + \rho$ e applica gli $s_i$ finché non compare niente di nuovo. Ogni passo cambia il segno.
 2. Sia $n$ la tabella con valore $\det(w)$ in $w(\lambda + \rho) - \rho$.
@@ -63,8 +62,7 @@ $$ \chi_\lambda\,A_{\mu + \rho} = \sum_\nu (\dim V(\lambda)_\nu)\,A_{\mu + \nu +
 perché $W$ permuta i pesi $\nu$ di $V(\lambda)$ e conserva le molteplicità. Questo è il @lem:wchf-tensor per il gruppo. Il primo membro è $\sum_\kappa n_\kappa A_{\kappa + \rho}$, dove $n_\kappa$ è la molteplicità di $V(\kappa)$ nel prodotto.
 
 ::: algorithm alg:wint-tensor (Le parti di un prodotto tensoriale)
-In ingresso: pesi dominanti $\lambda$ e $\mu$.
-In uscita: le molteplicità $n_\kappa$ delle $V(\kappa)$ in $V(\lambda) \otimes V(\mu)$.
+In ingresso: pesi dominanti $\lambda$ e $\mu$. In uscita: le molteplicità $n_\kappa$ delle $V(\kappa)$ in $V(\lambda) \otimes V(\mu)$.
 
 1. Calcola i pesi $\nu$ di $V(\lambda)$ con le loro molteplicità $m$.
 2. Per ogni $\nu$ sia $x = \mu + \nu + \rho$. Applica un $s_i$ con $x(\alpha_i^\vee) < 0$ finché non ce ne sono più, e cambia il segno ogni volta. Se qualche $x(\alpha_i^\vee)$ è $0$, allora $A_x = 0$ e $\nu$ non dà contributo.

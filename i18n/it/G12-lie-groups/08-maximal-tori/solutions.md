@@ -201,5 +201,4 @@ example {G : Type*} [Group G] [Finite G] {p : ℕ} [Fact p.Prime] (P : Sylow p G
   obtain ⟨n, hn, e⟩ := P.conj_eq_normalizer_conj_of_mem s g⁻¹ hs (by simpa [← h] using ht)
   exact ⟨n⁻¹, inv_mem hn, by simpa [h] using e⟩
 ```
-```
 :::

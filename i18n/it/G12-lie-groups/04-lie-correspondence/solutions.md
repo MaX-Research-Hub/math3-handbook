@@ -212,5 +212,4 @@ theorem kernel_conj (q : ℍ[ℝ]) (hq : normSq q = 1)
     have h4 : q.re = -1 := by linarith
     ext <;> simp [h4, hb', hc', hd']
 ```
-```
 :::

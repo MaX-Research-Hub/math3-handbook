@@ -227,5 +227,4 @@ example (x y z : ℤ) (h : x ^ 2 + y ^ 2 = 3 * z ^ 2) : x = 0 ∧ y = 0 ∧ z = 
   have hy : y ^ 2 = 0 := by linarith [sq_nonneg x, sq_nonneg y]
   exact ⟨pow_eq_zero_iff (two_ne_zero) |>.mp hx, pow_eq_zero_iff (two_ne_zero) |>.mp hy, rfl⟩
 ```
-```
 :::

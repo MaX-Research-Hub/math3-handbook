@@ -19,8 +19,8 @@ reviewed_by: ""
 
 | Simbolo | Significato | Sezione |
 | --- | --- | --- |
-| $\theta$, $\kappa_\theta$ | un'involuzione di Cartan, e $-\kappa(X, \theta Y)$ | @sec:ncss-involuzione |
-| $\mathfrak{k}$, $\mathfrak{p}$ | gli autospazi di $\theta$ relativi a $1$ e $-1$ | @sec:ncss-involuzione |
+| $\theta$, $\kappa_\theta$ | un'involuzione di Cartan, e $-\kappa(X, \theta Y)$ | @sec:ncss-involution |
+| $\mathfrak{k}$, $\mathfrak{p}$ | gli autospazi di $\theta$ relativi a $1$ e $-1$ | @sec:ncss-involution |
 | $K$ | il sottogruppo connesso di $\mathfrak{k}$ | @sec:ncss-cartan |
 | $\mathfrak{a}$, $\Phi$ | uno spazio abeliano massimale di $\mathfrak{p}$, e le sue radici ristrette | @sec:ncss-restricted |
 | $m_\alpha$ | la molteplicità di $\alpha$ | @sec:ncss-restricted |

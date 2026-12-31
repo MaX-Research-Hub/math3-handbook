@@ -231,5 +231,4 @@ example (m : ℕ) (t : ℝ) (ht : sin t ≠ 0) :
   field_simp
   ring
 ```
-```
 :::

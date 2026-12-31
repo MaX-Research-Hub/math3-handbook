@@ -205,7 +205,7 @@ con una costante $K$. Scegli $\varepsilon \le \varepsilon_0$ con $K\varepsilon \
 
 *Un numero finito di elementi.* Sia $\Gamma$ discreto e generato da elementi di $U$, e sia $S = \Gamma \cap U$. Se $S$ fosse infinito, i suoi elementi si accumulerebbero in un punto dell'insieme compatto $\exp \overline{B_\varepsilon}$. Allora esisterebbero $g \ne h$ in $S$ con $g^{-1} h$ tanto vicino a $e$ quanto vogliamo, e il gruppo non sarebbe discreto. Quindi $S$ è finito. Il commutatore di due elementi di $S$ sta in $S$.
 
-*Commutatori lunghi.* Sia $S_1 = S$ e $S_{i + 1} = \{ [g, h] : g \in S, h \in S_i \}$. Da $S_2 \subseteq S_1$ si ottiene per induzione $S_{i + 1} \subseteq S_i$. Gli elementi di $S_{i + 1}$ hanno lunghezza al più $2^{-i} \varepsilon$. Poiché $S$ è finito, esiste un $c$ tale che $S_{c + 1} = \{e\}$.
+*Commutatori lunghi.* Sia $S_1 = S$ e $S_{i + 1} = \{ [g, h] : g \in S, h \in S_i \}$. Da $S_2 \subseteq S_1$ ottieni per induzione $S_{i + 1} \subseteq S_i$. Gli elementi di $S_{i + 1}$ hanno lunghezza al più $2^{-i} \varepsilon$. Poiché $S$ è finito, esiste un $c$ tale che $S_{c + 1} = \{e\}$.
 
 *Una serie centrale.* Sia $\Gamma_i$ il sottogruppo generato da $S_i$. Quindi $\Gamma_1 = \Gamma$, $\Gamma_{i + 1} \subseteq \Gamma_i$ e $\Gamma_{c + 1} = \{e\}$. Affermazione: $\Gamma_i$ è normale e $[\Gamma, \Gamma_i] \subseteq \Gamma_{i + 1}$ per $i \le c$. Scendi da $i = c$ e supponi che $\Gamma_{i + 1}$ sia normale in $\Gamma$. In $\Gamma/\Gamma_{i + 1}$ le immagini di $S_i$ commutano con le immagini di $S$, perché $[g, h] \in S_{i + 1}$ per $g \in S$ e $h \in S_i$. L'insieme $S$ genera $\Gamma$, quindi l'immagine di $\Gamma_i$ è centrale in $\Gamma/\Gamma_{i + 1}$. Questa è l'affermazione per $i$. Quindi $\Gamma_1 \supseteq \Gamma_2 \supseteq \dots \supseteq \Gamma_{c + 1} = \{e\}$ è una serie centrale e $\Gamma$ è nilpotente (@def:solv-nilpotent).
 :::
@@ -238,7 +238,6 @@ theorem exp_add_of_commuting {n : Type*} [Fintype n] [DecidableEq n]
     (A B : Matrix n n ℂ) (h : A * B = B * A) :
     exp (A + B) = exp A * exp B :=
   Matrix.exp_add_of_commute A B h
-```
 ```
 
 L'ipotesi `h` è un termine di tipo `Commute A B`. Il file è stato verificato con Mathlib.

@@ -18,6 +18,6 @@ Il Capitolo 2 trova il prodotto vicino a $e$ dalla parentesi di Lie. Il Capitolo
 
 ## Altri libri
 
-[@hall2015, Capitoli 1 e 3] tratta i gruppi classici e le loro algebre di Lie per i gruppi di matrici. [@lee2013, Capitoli 7 e 8] tratta i gruppi di Lie generali. [@knapp2023, Capitolo I] tratta i prodotti semidiretti e le forme reali. [@broeckertomdieck1985, Sezioni I.1–I.3] è un breve inizio che mira ai gruppi compatti.
+[@hall2015, Capitoli 1 e 3] tratta i gruppi classici e le loro algebre di Lie per i gruppi di matrici. [@lee2013, Capitoli 7 e 8] tratta i gruppi di Lie generali. [@knapp2023, Capitolo I] tratta i prodotti semidiretti e le forme reali. [@broeckertomdieck1985, Sezioni I.1-I.3] è un breve inizio che mira ai gruppi compatti.
 
 Mathlib contiene la parentesi di Lie dei campi invarianti a sinistra come `GroupLieAlgebra.bracket_def` [@mathlib2026]. Per i gruppi topologici contiene `Subgroup.isOpen_of_mem_nhds`: un sottogruppo che è un intorno di uno dei suoi punti è aperto. Le somme semidirette di algebre di Lie si trovano nel file `Algebra/Lie/SemiDirect.lean`.

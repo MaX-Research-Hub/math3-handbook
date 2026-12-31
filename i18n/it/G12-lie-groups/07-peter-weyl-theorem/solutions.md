@@ -267,5 +267,4 @@ example {G V : Type*} [Group G] [Fintype G] [AddCommGroup V] [Module ℂ V]
     simp [map_mul]
   rw [← map_sum, h, map_zero]
 ```
-```
 :::

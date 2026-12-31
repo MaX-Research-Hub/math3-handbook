@@ -10,7 +10,7 @@ Sulla circonferenza $f = \sum_m c_me^{imt}$ con $c_m = \int f(t)\,e^{-imt} \, \f
 
 Per $f \in L^2(G)$ e $V \in \widehat G$ il coefficiente di Fourier non è un numero ma un'applicazione lineare,
 $$ \hat f(V) = \int_G f(g)\,g^{-1}|_V \, dg \colon V \to V . $$ {#eq:pewe-fourier-coefficient}
-Poiché $\operatorname{tr}\big( x^{-1}g|_V \big) = \chi_V(x^{-1}g)$, si ottiene la convoluzione con il carattere:
+Poiché $\operatorname{tr}\big( x^{-1}g|_V \big) = \chi_V(x^{-1}g)$, ottieni la convoluzione con il carattere:
 $$ (f * \chi_V)(g) = \int_G f(x)\,\chi_V(x^{-1}g) \, dx = \operatorname{tr}\big( \hat f(V)\,g|_V \big) . $$ {#eq:pewe-part}
 
 ::: theorem thm:pewe-plancherel (Serie di Fourier e norma) {lean="none: the proof needs the Peter-Weyl theorem, which this library has not stated yet"}
@@ -55,7 +55,7 @@ Il coefficiente $c_0$ è l'angolo medio, $2.2074$ radianti o $126.48^\circ$. La 
 
 ## Funzioni lisce
 
-La convergenza in $L^2(G)$ non dice niente sui singoli punti. Per le funzioni lisce su un gruppo di Lie si ottiene di più.
+La convergenza in $L^2(G)$ non dice niente sui singoli punti. Per le funzioni lisce su un gruppo di Lie ottieni di più.
 
 ::: proposition prop:pewe-smooth-series (Convergenza uniforme) {lean="none: the proof needs the Peter-Weyl theorem, which this library has not stated yet"}
 Sia $G$ un gruppo di Lie compatto e $f \in C^\infty(G)$. Allora la serie dell'@eq:pewe-series converge uniformemente a $f$: per ogni $\varepsilon > 0$ esiste un insieme finito $F_0 \subseteq \widehat G$ tale che $\lVert f - S_Ff \rVert_\infty \le \varepsilon$ per $S_Ff = \sum_{V \in F} d_V \, f * \chi_V$ e per ogni $F \supseteq F_0$ finito. Lo stesso vale per tutte le derivate $X_1 \cdots X_mf$ con campi invarianti a sinistra $X_1, \dots, X_m$.

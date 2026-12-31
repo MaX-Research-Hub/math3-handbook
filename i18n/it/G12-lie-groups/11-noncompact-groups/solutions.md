@@ -14,7 +14,7 @@ reviewed_by: ""
 3. Porta $i$ in $e^{2t}i$. La distanza è $\int dy/y = 2|t|$.
 :::
 
-::: answer chk:ncss-involuzione
+::: answer chk:ncss-involution
 1. Per il @lem:ncss-brackets $\theta$ vale $1$ su $\mathfrak{su}(2)$. Quindi $\mathfrak{k} = \mathfrak{su}(2) \oplus \mathfrak{so}(2)$ e $\mathfrak{p}$ è lo spazio delle matrici simmetriche di traccia $0$ nel secondo fattore.
 2. Poiché $D^2 = 1$, è un automorfismo il cui quadrato è $1$. Vale $1$ sulle matrici $X = \operatorname{diag}(x, -x)$ e lì $-\kappa(X, X) = -8x^2 < 0$. Quindi $\kappa_\theta$ non è definita positiva.
 :::
@@ -161,7 +161,7 @@ Poiché $BQB = Q$, il gruppo $Q$ è unione di insiemi $BwB$. Sia $V$ l'insieme d
 
 Sia $w \in V$ e $i < j$ con $w(i) > w(j)$. Allora $\dot w(1 + xE_{ij})\dot w^{-1} = 1 \pm xE_{w(i)w(j)}$ sta in $Q$ per ogni $x$. Questa è una matrice triangolare inferiore.
 
-Se $V$ contiene $w = 321$, ottieni gli elementi $(3, 2)$, $(3, 1)$ e $(2, 1)$. Se $V$ contiene un 3-ciclo, contiene $231$ e $312$. Il primo dà $(2, 1)$ e $(3, 1)$, e il secondo dà $(3, 1)$ e $(3, 2)$. In tutti e due i casi $Q$ contiene tutte le matrici $1 + xE_{ij}$ con $i \ne j$. Generano $SL(3, \mathbb{R})$, quindi $Q = G$.
+Se $V$ contiene $w = 321$, ottieni gli elementi $(3, 2)$, $(3, 1)$ e $(2, 1)$. Se $V$ contiene un $3$-ciclo, contiene $231$ e $312$. Il primo dà $(2, 1)$ e $(3, 1)$, e il secondo dà $(3, 1)$ e $(3, 2)$. In tutti e due i casi $Q$ contiene tutte le matrici $1 + xE_{ij}$ con $i \ne j$. Generano $SL(3, \mathbb{R})$, quindi $Q = G$.
 
 Gli altri sottogruppi di $S_3$ sono $\{1\}$, $\{1, 213\}$ e $\{1, 132\}$. Per il primo $Q = B$. Per il secondo $Q = B \cup B\dot wB$ con $w = 213$. Il gruppo delle matrici a blocchi triangolari superiori con i blocchi $2, 1$ contiene $B$, e le sue uniche matrici di permutazione sono, a meno di segni, quelle di $1$ e $213$. Quindi è anche $B \cup B\dot wB$, e $Q = P_I$ con $I = \{t_1 - t_2\}$. Allo stesso modo il terzo sottogruppo dà i blocchi $1, 2$. Quindi non abbiamo avuto bisogno che $Q$ fosse chiuso.
 :::
@@ -229,6 +229,5 @@ example {F : Type*} [Field F] (g : Matrix (Fin 2) (Fin 2) F) (hg : g.det = 1) :
         linear_combination -h
       · simp [Matrix.mul_apply, Fin.sum_univ_two]
       · simp [Matrix.mul_apply, Fin.sum_univ_two]
-```
 ```
 :::

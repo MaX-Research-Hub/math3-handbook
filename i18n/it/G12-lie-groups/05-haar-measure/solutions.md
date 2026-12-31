@@ -98,6 +98,7 @@ La misura $|p| \, dp \, d\varphi$ non è invariante. Le rette con $|p| \le 1$ ha
 $\Delta_G$ è un omomorfismo in un gruppo commutativo. Quindi vale $1$ su ogni commutatore $xyx^{-1}y^{-1}$, e quindi sul gruppo che i commutatori generano.
 
 Se $\mathfrak{g} = [\mathfrak{g}, \mathfrak{g}]$, allora ogni $\operatorname{ad} X$ è una somma di applicazioni $\operatorname{ad}[Y, Z] = \operatorname{ad} Y\operatorname{ad} Z - \operatorname{ad} Z\operatorname{ad} Y$, e queste hanno traccia $0$. Quindi $\det\operatorname{Ad}(\exp X) = e^{\operatorname{tr}\operatorname{ad} X} = 1$. Gli elementi $\exp X$ generano il gruppo connesso $G$, e $\Delta_G = 1$.
+:::
 
 ::: solution exr:lhaa-unique-product
 Siano $\langle\ ,\ \rangle$ e $\langle\ ,\ \rangle'$ prodotti scalari invarianti. Esiste un'applicazione $S$ di $\mathfrak{g}$, simmetrica rispetto al primo, tale che $\langle X, Y \rangle' = \langle SX, Y \rangle$. Per ogni $X, Y, Z$
@@ -136,7 +137,7 @@ $S^0 = \{1, -1\}$, $S^1$ e $S^3 = SU(2)$ sono gruppi di Lie. Sia $G$ un gruppo d
 1. Sia $\alpha$ una forma lineare su $\mathfrak{g}$ che vale $0$ su tutti i commutatori. Come $1$-forma invariante a sinistra è chiusa per l'@eq:lgp-maurer-cartan, che dice $d\alpha(X, Y) = -\alpha([X, Y])$. Poiché $H^1(S^n) = 0$ (@thm:drc-spheres), $\alpha = df$ per una funzione $f$. In un massimo di $f$ la forma $\alpha$ vale $0$, ed essendo invariante a sinistra, $\alpha = 0$. Quindi $[\mathfrak{g}, \mathfrak{g}] = \mathfrak{g}$.
 2. Prendi un prodotto scalare invariante rispetto a $\operatorname{Ad}(G)$ e poni $\varphi(X, Y, Z) = \langle [X, Y], Z \rangle$. Cambia segno se si scambiano $X$ e $Y$. Per l'@eq:lhaa-invariant si ha $\varphi(X, Y, Z) = -\langle Y, [X, Z] \rangle = -\varphi(X, Z, Y)$. Quindi $\varphi$ è alternante. Non vale $0$, perché qualche $[X, Y]$ non è $0$, e si può prendere $Z = [X, Y]$. Indica ancora con $\varphi$ la $3$-forma invariante a sinistra che assume questo valore in $e$. Per la dimostrazione della @prop:lhaa-modular $R_g^*\varphi$ è la forma invariante a sinistra che assume il valore $\varphi(\operatorname{Ad}(g^{-1})X, \operatorname{Ad}(g^{-1})Y, \operatorname{Ad}(g^{-1})Z)$ in $e$. Questo coincide con $\varphi(X, Y, Z)$, poiché $\operatorname{Ad}(g^{-1})$ conserva la parentesi e il prodotto scalare.
 3. Sia $\omega$ una $k$-forma invariante da tutte e due le parti e sia $\iota(g) = g^{-1}$. Poiché $\iota \circ L_g = R_{g^{-1}} \circ \iota$ e $\iota \circ R_g = L_{g^{-1}} \circ \iota$, la forma $\iota^*\omega$ è ancora invariante da tutte e due le parti. Il differenziale di $\iota$ in $e$ è $-1$. Quindi $\iota^*\omega = (-1)^k\omega$ in $e$, e quindi dappertutto. La forma $d\omega$ è una $(k + 1)$-forma invariante da tutte e due le parti. Quindi $(-1)^{k+1}d\omega = \iota^*d\omega = d\iota^*\omega = (-1)^kd\omega$, e $d\omega = 0$.
-4. Supponi che $\varphi = d\eta$. Poni $\bar\eta = \int_G\int_G L_g^*R_h^*\eta \, dg \, dh$, con l'integrale fatto punto per punto. La funzione integranda è liscia e $G$ è compatto, quindi si può derivare sotto il segno di integrale. Si ottiene $d\bar\eta = \int_G\int_G L_g^*R_h^*\varphi \, dg \, dh = \varphi$. La forma $\bar\eta$ è invariante da tutte e due le parti, perché lo sono $dg$ e $dh$. Per la parte 3 è chiusa, quindi $\varphi = 0$, e questa è una contraddizione.
+4. Supponi che $\varphi = d\eta$. Poni $\bar\eta = \int_G\int_G L_g^*R_h^*\eta \, dg \, dh$, con l'integrale fatto punto per punto. La funzione integranda è liscia e $G$ è compatto, quindi si può derivare sotto il segno di integrale. Ottieni $d\bar\eta = \int_G\int_G L_g^*R_h^*\varphi \, dg \, dh = \varphi$. La forma $\bar\eta$ è invariante da tutte e due le parti, perché lo sono $dg$ e $dh$. Per la parte 3 è chiusa, quindi $\varphi = 0$, e questa è una contraddizione.
 
 Quindi $\varphi$ è una forma chiusa che non è esatta, e $H^3(S^n) \ne 0$. Per il @thm:drc-spheres si ha $n = 3$.
 :::
@@ -167,10 +168,10 @@ $$ \int_0^\pi\int_{\mathbb{R}} n(p, \varphi) \, dp \, d\varphi = \int_0^L\int_0^
 ::: solution exr:lhaa-unitary-moments
 Le medie non cambiano se moltiplichiamo $u$ a sinistra o a destra per una matrice unitaria fissa. Con le matrici di permutazione questo significa che possiamo permutare le righe e le colonne.
 
-1. Moltiplica per $e^{it}I$. La media di $u_{ij}$ viene moltiplicata per $e^{it}$ per ogni $t$, quindi è $0$. Moltiplica a sinistra per $\operatorname{diag}(e^{it_1}, \dots, e^{it_n})$. La media di $u_{ij}\overline{u_{kl}}$ viene moltiplicata per $e^{i(t_i - t_k)}$, quindi è $0$ per $i \ne k$. A destra si ottiene lo stesso per $j \ne l$. Le medie di $|u_{ij}|^2$ sono tutte uguali, e la somma su $j$ è $1$. Quindi la media di $u_{ij}\overline{u_{kl}}$ è $\frac1n$ per $(i, j) = (k, l)$ e $0$ altrimenti.
+1. Moltiplica per $e^{it}I$. La media di $u_{ij}$ viene moltiplicata per $e^{it}$ per ogni $t$, quindi è $0$. Moltiplica a sinistra per $\operatorname{diag}(e^{it_1}, \dots, e^{it_n})$. La media di $u_{ij}\overline{u_{kl}}$ viene moltiplicata per $e^{i(t_i - t_k)}$, quindi è $0$ per $i \ne k$. A destra ottieni lo stesso per $j \ne l$. Le medie di $|u_{ij}|^2$ sono tutte uguali, e la somma su $j$ è $1$. Quindi la media di $u_{ij}\overline{u_{kl}}$ è $\frac1n$ per $(i, j) = (k, l)$ e $0$ altrimenti.
 2. Siano $a$ e $b$ le medie di $|u_{11}|^4$ e, per $n \ge 2$, di $|u_{11}|^2|u_{12}|^2$. Ruotando le prime due colonne di $45^\circ$ si sostituisce $u_{11}$ con $(x + y)/\sqrt2$ con $x = u_{11}$, $y = u_{12}$. Quindi $4a$ è la media di
 $$ |x + y|^4 = |x|^4 + |y|^4 + 2|x|^2|y|^2 + 4(\operatorname{Re} x\bar y)^2 + 4(|x|^2 + |y|^2)\operatorname{Re} x\bar y . $$
-Possiamo moltiplicare $x$ per $e^{it}$ senza cambiare le medie. Quindi l'ultimo termine ha media $0$, e $4(\operatorname{Re} x\bar y)^2 = 2|x|^2|y|^2 + 2\operatorname{Re}(x^2\bar y^2)$ ha media $2b$. Si ottiene $4a = 2a + 4b$, cioè $a = 2b$. La media di $|u_{11}|^2\sum_j |u_{1j}|^2 = |u_{11}|^2$ è $a + (n - 1)b = \frac1n$. Quindi $b = \frac{1}{n(n + 1)}$ e $a = \frac{2}{n(n + 1)}$. Per $n = 1$ la seconda formula dà $a = 1$, che è giusto.
+Possiamo moltiplicare $x$ per $e^{it}$ senza cambiare le medie. Quindi l'ultimo termine ha media $0$, e $4(\operatorname{Re} x\bar y)^2 = 2|x|^2|y|^2 + 2\operatorname{Re}(x^2\bar y^2)$ ha media $2b$. Ottieni $4a = 2a + 4b$, cioè $a = 2b$. La media di $|u_{11}|^2\sum_j |u_{1j}|^2 = |u_{11}|^2$ è $a + (n - 1)b = \frac1n$. Quindi $b = \frac{1}{n(n + 1)}$ e $a = \frac{2}{n(n + 1)}$. Per $n = 1$ la seconda formula dà $a = 1$, che è giusto.
 3. Gli stessi passaggi con righe e colonne scambiate mostrano che la media di $|u_{11}|^2|u_{21}|^2$ è ancora $b$. Sia $e$ la media di $|u_{11}|^2|u_{22}|^2$. La media di $|u_{11}|^2\sum_j |u_{2j}|^2 = |u_{11}|^2$ è $b + (n - 1)e = \frac1n$. Quindi $e = \frac{1}{n^2 - 1}$. Le prime due righe sono ortogonali, quindi $\sum_j u_{1j}\overline{u_{2j}} = 0$. Moltiplica questa somma per $u_{22}\overline{u_{12}}$ e prendi la media. Il termine con $j = 2$ dà $b$. Ognuno degli altri $n - 1$ termini dà la stessa media $f$ del termine con $j = 1$, che è il prodotto in questione. Quindi $b + (n - 1)f = 0$ e $f = -\frac{1}{n(n^2 - 1)}$.
 :::
 
@@ -202,6 +203,5 @@ example (f : ℝ → ℝ) {c : ℝ} (hc : 0 < c) :
     ring
   simp only [e, integral_const_mul, mul_zero, smul_eq_mul] at h
   exact mul_left_cancel₀ (inv_ne_zero hc.ne') h
-```
 ```
 :::

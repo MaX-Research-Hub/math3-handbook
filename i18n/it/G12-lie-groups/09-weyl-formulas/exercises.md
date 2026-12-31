@@ -59,7 +59,7 @@ Sia $Z$ un sottogruppo finito del centro di $G$. Dimostra che le rappresentazion
 2. Quando $V(\lambda) \otimes V(\mu)$ contiene la rappresentazione banale, e quante volte?
 :::
 
-::: exercise exr:wint-molteplicità {level=3}
+::: exercise exr:wint-multiplicity {level=3}
 Dimostra che $V(\nu)$ compare in $V(\lambda) \otimes V(\mu)$ esattamente
 $$ n_\nu = \sum_{w \in W} \det(w) \, \dim V(\lambda)_{w(\nu + \rho) - (\mu + \rho)} $$
 volte. Concludi che $n_\nu = \dim V(\lambda)_{\nu - \mu}$ se $\mu + \kappa$ è dominante per tutti i pesi $\kappa$ di $V(\lambda)$.

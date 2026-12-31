@@ -48,7 +48,7 @@ In ingresso: $n \ge 1$. In uscita: un elemento casuale di $O(n)$ con legge $\mu_
 
 *Perché funziona.* Per $n = 1$ il segno ha legge $\mu_{O(1)}$. Sia $n \ge 2$ e per induzione sia $Q$ con legge $\mu_H$ e indipendente dal punto uniforme $v$. La classe laterale in $O(n)/H = S^{n-1}$ del punto $v$ è $A(v)H$, perché $A(v)\mathbf{e}_1 = v$. L'applicazione $A$ è continua tranne in $\mathbf{e}_1$. Quindi per l'@eq:lhaa-weil la media di $f(A(v)Q)$ è $\int_{S^{n-1}}\int_H f(A(v)h) \, d\mu_H(h) \, d\lambda(v) = \int_{O(n)} f \, d\mu_{O(n)}$ per ogni funzione di Borel $f \ge 0$ su $O(n)$. Qui $\lambda$ è $\sigma$ divisa per la sua massa totale.
 
-Il segno casuale è necessario. Con probabilità $1$ ogni $A(v)$ è una riflessione, quindi il risultato ha determinante $\varepsilon(-1)^{n-1}$. Con $\varepsilon = 1$ otterremmo solo una componente di $O(n)$. Con $\varepsilon = (-1)^{n-1}$ al posto del segno casuale si ottiene la legge di $Q$ sotto la condizione $\det Q = 1$. È invariante rispetto a $SO(n)$, quindi è $\mu_{SO(n)}$.
+Il segno casuale è necessario. Con probabilità $1$ ogni $A(v)$ è una riflessione, quindi il risultato ha determinante $\varepsilon(-1)^{n-1}$. Con $\varepsilon = 1$ otterremmo solo una componente di $O(n)$. Con $\varepsilon = (-1)^{n-1}$ al posto del segno casuale ottieni la legge di $Q$ sotto la condizione $\det Q = 1$. È invariante rispetto a $SO(n)$, quindi è $\mu_{SO(n)}$.
 
 ```go file=examples/G12/haar/orthogonal.go region=orthogonal
 func RandomOrthogonal(r *rand.Rand, n int) [][]float64 {

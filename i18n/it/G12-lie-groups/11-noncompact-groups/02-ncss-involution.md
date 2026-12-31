@@ -1,6 +1,6 @@
 ---
 title: Involuzioni di Cartan
-source: content/G12-lie-groups/11-noncompact-groups/02-ncss-involution.md
+source: content/G12-lie-groups/11-noncompact-groups/02-ncss-involuzione.md
 source_hash: "3ac210f5"
 translator: agent
 reviewed_by: ""
@@ -8,13 +8,13 @@ reviewed_by: ""
 
 Una matrice reale è la somma di una parte antisimmetrica e di una parte simmetrica. L'applicazione $\theta X = -X^T$ vale $1$ sulla prima parte e $-1$ sulla seconda, ed è un automorfismo di $\mathfrak{sl}(n, \mathbb{R})$. Cerchiamo un'applicazione simile su ogni algebra semisemplice $\mathfrak{g}$. La forma di Killing ci dice che cosa significa «simmetrica».
 
-::: definition def:ncss-cartan-involution (Involuzione di Cartan)
+::: definition def:ncss-cartan-involuzione (Involuzione di Cartan)
 Un'**involuzione di Cartan** di $\mathfrak{g}$ è un automorfismo $\theta$ con $\theta^2 = 1$ per cui la forma simmetrica
 $$ \kappa_\theta(X, Y) = -\kappa(X, \theta Y) $$ {#eq:ncss-kappa-theta}
 è definita positiva. I suoi autospazi sono $\mathfrak{k} = \{X : \theta X = X\}$ e $\mathfrak{p} = \{X : \theta X = -X\}$.
 :::
 
-::: lean def:ncss-cartan-involution
+::: lean def:ncss-cartan-involuzione
 :::
 
 La forma $\kappa_\theta$ è simmetrica perché gli automorfismi conservano $\kappa$ (@prop:kill-iso). L'identità è un'involuzione di Cartan esattamente quando $\kappa$ è definita negativa. Allora $\mathfrak{p} = 0$. Per il @thm:lhaa-compact-algebra questo è il caso di un'algebra di Lie compatta.
@@ -25,11 +25,11 @@ Sia $\theta$ un'involuzione di Cartan di $\mathfrak{g}$.
 1. $\mathfrak{g} = \mathfrak{k} \oplus \mathfrak{p}$, con $[\mathfrak{k}, \mathfrak{k}] \subseteq \mathfrak{k}$, $[\mathfrak{k}, \mathfrak{p}] \subseteq \mathfrak{p}$ e $[\mathfrak{p}, \mathfrak{p}] \subseteq \mathfrak{k}$.
 2. $\kappa$ è definita negativa su $\mathfrak{k}$ e definita positiva su $\mathfrak{p}$, e $\kappa(\mathfrak{k}, \mathfrak{p}) = 0$.
 3. La trasposta di $\operatorname{ad} X$ rispetto a $\kappa_\theta$ è $-\operatorname{ad}\theta X$. Quindi $\operatorname{ad} X$ è antisimmetrica per $X \in \mathfrak{k}$ e simmetrica per $X \in \mathfrak{p}$.
-4. $\theta$ conserva ogni ideale semplice di $\mathfrak{g}$, e vale $1$ su un ideale esattamente quando tale ideale è compatto.
+4. $\theta$ conserva ogni ideale semplice di $\mathfrak{g}$, e vale $1$ su un ideale esattamente quando questo ideale è compatto.
 :::
 
 ::: proof
-1\. Scrivi $X = \frac12(X + \theta X) + \frac12(X - \theta X)$. Le relazioni tra le parentesi seguono da $\theta[X, Y] = [\theta X, \theta Y]$.
+1\. Scrivi $X = \frac12(X + \theta X) + \frac12(X - \theta X)$. Le relazioni tra le parentesi vengono da $\theta[X, Y] = [\theta X, \theta Y]$.
 
 2\. Su $\mathfrak{k}$ si ha $\kappa = -\kappa_\theta$, e su $\mathfrak{p}$ si ha $\kappa = \kappa_\theta$. Per $X \in \mathfrak{k}$ e $Y \in \mathfrak{p}$ il numero $\kappa(X, Y) = \kappa(\theta X, \theta Y) = -\kappa(X, Y)$ è $0$.
 
@@ -45,17 +45,17 @@ Sia $\mathfrak{g} \ne 0$ un'algebra di Lie reale di matrici complesse $n \times 
 :::
 
 ::: proof
-L'applicazione $\theta$ è un automorfismo di $\mathfrak{g}$, poiché $-[X, Y]^* = [X^*, Y^*]$. Su $\mathfrak{g}$ usa il prodotto scalare $\langle X, Y \rangle = \operatorname{Re}\operatorname{tr}(XY^*)$. Allora $\langle [X, Y], Z \rangle = \operatorname{Re}\operatorname{tr}(XYZ^* - YXZ^*) = \langle Y, [X^*, Z] \rangle$, quindi $\operatorname{ad} X^*$ è la trasposta di $\operatorname{ad} X$. Quindi $-\kappa(X, \theta X) = \operatorname{tr}(\operatorname{ad} X\,(\operatorname{ad} X)^T)$ è la somma dei quadrati degli elementi di $\operatorname{ad} X$ in una base ortonormale. È positiva a meno che $X$ non appartenga al centro $0$. Quindi $\kappa$ non è degenere, $\mathfrak{g}$ è semisemplice (@thm:kill-cartan-semisimple) e $\kappa_\theta$ è definita positiva.
+L'applicazione $\theta$ è un automorfismo di $\mathfrak{g}$, poiché $-[X, Y]^* = [X^*, Y^*]$. Su $\mathfrak{g}$ usa il prodotto scalare $\langle X, Y \rangle = \operatorname{Re}\operatorname{tr}(XY^*)$. Allora $\langle [X, Y], Z \rangle = \operatorname{Re}\operatorname{tr}(XYZ^* - YXZ^*) = \langle Y, [X^*, Z] \rangle$, quindi $\operatorname{ad} X^*$ è la trasposta di $\operatorname{ad} X$. Quindi $-\kappa(X, \theta X) = \operatorname{tr}(\operatorname{ad} X\,(\operatorname{ad} X)^T)$ è la somma dei quadrati degli elementi di $\operatorname{ad} X$ in una base ortonormale. È positiva a meno che $X$ non stia nel centro, che è $0$. Quindi $\kappa$ non è degenere, $\mathfrak{g}$ è semisemplice (@thm:kill-cartan-semisimple) e $\kappa_\theta$ è definita positiva.
 :::
 
 ::: example ex:ncss-involutions (Due involuzioni)
 1. In $\mathfrak{sl}(2, \mathbb{R})$ scrivi $X = \begin{pmatrix} x & y + z \\ y - z & -x \end{pmatrix}$. Per la @prop:kill-sl-n
 $$ \kappa(X, X) = 4\operatorname{tr}(X^2) = 8(x^2 + y^2 - z^2) . $$ {#eq:ncss-kappa-sl2}
-Qui $\mathfrak{k}$ è l'asse $z$ e $\mathfrak{p}$ è il piano $z = 0$ (@fig:ncss-involution). Qualsiasi altra retta interna al cono $\kappa = 0$, con il suo piano ortogonale rispetto a $\kappa$, appartiene a un'involuzione di Cartan diversa.
+Qui $\mathfrak{k}$ è l'asse $z$ e $\mathfrak{p}$ è il piano $z = 0$ (@fig:ncss-involuzione). Qualsiasi altra retta interna al cono $\kappa = 0$, con il suo piano ortogonale rispetto a $\kappa$, corrisponde a un'involuzione di Cartan diversa.
 2. L'algebra complessa $\mathfrak{sl}(n, \mathbb{C})$ è anche un'algebra reale. Lì $\mathfrak{k} = \mathfrak{su}(n)$, e $\mathfrak{p} = i\,\mathfrak{su}(n)$ è lo spazio delle matrici hermitiane di traccia $0$.
 :::
 
-::: figure fig:ncss-involution {fig=g12-ncss-involution width=0.62}
+::: figure fig:ncss-involuzione {fig=g12-ncss-involuzione width=0.62}
 L'algebra $\mathfrak{sl}(2, \mathbb{R})$ nelle coordinate dell'@eq:ncss-kappa-sl2, con il cono $\kappa(X, X) = 0$. La retta $\mathfrak{k}$ sta dentro il cono, dove $\kappa < 0$. Il piano $\mathfrak{p}$ lo incontra solo in $0$.
 :::
 
@@ -78,7 +78,7 @@ Ogni algebra di Lie reale semisemplice $\mathfrak{g} \ne 0$ ha un'involuzione di
 
 *Coniugazione con $\sigma$ e $\tau$.* Si ha $\tau N\tau = \tau\sigma = N^{-1}$ e $\sigma N\sigma = \tau\sigma = N^{-1}$. Quindi $\tau$ e $\sigma$ mandano l'autospazio di $N^2$ relativo al valore $\mu > 0$ in quello relativo a $\mu^{-1}$. Quindi $\tau P^t\tau = P^{-t}$ e $\sigma P^t\sigma = P^{-t}$.
 
-*La coniugazione corretta.* Sia $\tau' = P^{1/4}\tau P^{-1/4}$. Questa è il coniugio per la forma reale compatta $P^{1/4}\mathfrak{u}$. Poiché $\tau P^{-1/4} = P^{1/4}\tau$, si ha $\tau' = P^{1/2}\tau$. Quindi $\sigma\tau' = \sigma P^{1/2}\tau = P^{-1/2}N$ e $\tau'\sigma = P^{1/2}\tau\sigma = P^{1/2}N^{-1}$. I due sono uguali, perché $N^2 = P$. Quindi $\tau'$ commuta con $\sigma$ e lascia invariante $\mathfrak{g} = \{x : \sigma x = x\}$. Sia $\theta$ la restrizione di $\tau'$ a $\mathfrak{g}$, un automorfismo con $\theta^2 = 1$. Per $X \ne 0$ in $\mathfrak{g}$ sia $y = P^{-1/4}X$. Allora $-\kappa(X, \theta X) = -\kappa(P^{1/4}y, P^{1/4}\tau y) = \langle y, y \rangle > 0$.
+*La coniugazione corretta.* Sia $\tau' = P^{1/4}\tau P^{-1/4}$. Questa è la coniugazione per la forma reale compatta $P^{1/4}\mathfrak{u}$. Poiché $\tau P^{-1/4} = P^{1/4}\tau$, si ha $\tau' = P^{1/2}\tau$. Quindi $\sigma\tau' = \sigma P^{1/2}\tau = P^{-1/2}N$ e $\tau'\sigma = P^{1/2}\tau\sigma = P^{1/2}N^{-1}$. Le due composizioni sono uguali, perché $N^2 = P$. Quindi $\tau'$ commuta con $\sigma$ e lascia invariante $\mathfrak{g} = \{x : \sigma x = x\}$. Sia $\theta$ la restrizione di $\tau'$ a $\mathfrak{g}$, un automorfismo con $\theta^2 = 1$. Per $X \ne 0$ in $\mathfrak{g}$ sia $y = P^{-1/4}X$. Allora $-\kappa(X, \theta X) = -\kappa(P^{1/4}y, P^{1/4}\tau y) = \langle y, y \rangle > 0$.
 :::
 
 ## Unicità {#sec:ncss-uniqueness}
@@ -90,11 +90,11 @@ Siano $\theta$ e $\theta'$ involuzioni di Cartan di $\mathfrak{g}$. Esiste un $X
 :::
 
 ::: proof
-*L'operatore.* Sia $N = \theta'\theta$, quindi $N^{-1} = \theta\theta'$. Come sopra, $\kappa_\theta(NY, Z) = -\kappa(Y, \theta\theta'\theta Z) = \kappa_\theta(Y, NZ)$. Quindi $N$ ha una base di autovettori in $\mathfrak{g}$, e come sopra si ottengono automorfismi $P^t$ di $\mathfrak{g}$ con $P^1 = N^2$. La derivata $D$ di $P^t$ in $t = 0$ è una derivazione di Lie, quindi $D = \operatorname{ad} Z$ con $Z \in \mathfrak{g}$ (@thm:kill-derivations-inner), e $P^t = e^{t\operatorname{ad} Z}$. Sia $X = \frac14Z$ e $\varphi = P^{1/4} = e^{\operatorname{ad} X}$.
+*L'operatore.* Sia $N = \theta'\theta$, quindi $N^{-1} = \theta\theta'$. Come sopra, $\kappa_\theta(NY, Z) = -\kappa(Y, \theta\theta'\theta Z) = \kappa_\theta(Y, NZ)$. Quindi $N$ ha una base di autovettori in $\mathfrak{g}$, e come sopra ottieni automorfismi $P^t$ di $\mathfrak{g}$ con $P^1 = N^2$. La derivata $D$ di $P^t$ in $t = 0$ è una derivazione di Lie, quindi $D = \operatorname{ad} Z$ con $Z \in \mathfrak{g}$ (@thm:kill-derivations-inner), e $P^t = e^{t\operatorname{ad} Z}$. Sia $X = \frac14Z$ e $\varphi = P^{1/4} = e^{\operatorname{ad} X}$.
 
-*Involuzioni che commutano.* Sia $\theta$ sia $\theta'$ coniugano $N$ in $N^{-1}$, e quindi $P^t$ in $P^{-t}$. Quindi $\theta'' = \varphi\theta\varphi^{-1} = P^{1/2}\theta$. Ora $\theta'\theta'' = P^{-1/2}N$ e $\theta''\theta' = P^{1/2}N^{-1}$ sono uguali. Quindi $\theta''$ e $\theta'$ commutano, e tutte e due sono involuzioni di Cartan.
+*Involuzioni che commutano.* Tutte e due le involuzioni $\theta$ e $\theta'$ coniugano $N$ in $N^{-1}$, e quindi $P^t$ in $P^{-t}$. Quindi $\theta'' = \varphi\theta\varphi^{-1} = P^{1/2}\theta$. Ora $\theta'\theta'' = P^{-1/2}N$ e $\theta''\theta' = P^{1/2}N^{-1}$ sono uguali. Quindi $\theta''$ e $\theta'$ commutano, e tutte e due sono involuzioni di Cartan.
 
-*Sono uguali.* In caso contrario esisterebbe un vettore $Y \ne 0$ su cui una delle due vale $1$ e l'altra vale $-1$. La prima dice che $\kappa(Y, Y) < 0$, e la seconda dice che $\kappa(Y, Y) > 0$. Questa è una contraddizione, quindi $\theta' = \theta''$.
+*Sono uguali.* Altrimenti esisterebbe un vettore $Y \ne 0$ su cui una delle due vale $1$ e l'altra vale $-1$. La prima dice che $\kappa(Y, Y) < 0$, e la seconda dice che $\kappa(Y, Y) > 0$. Questa è una contraddizione, quindi $\theta' = \theta''$.
 :::
 
 Quindi i numeri $\dim\mathfrak{k}$ e $\dim\mathfrak{p}$ dipendono solo da $\mathfrak{g}$ e, per il @lem:ncss-brackets, sono la segnatura di $\kappa$.
@@ -104,10 +104,10 @@ Siano $\mathfrak{u}_1$ e $\mathfrak{u}_2$ forme reali compatte di un'algebra di 
 :::
 
 ::: proof
-Sia $\mathfrak{l}_{\mathbb{R}}$ l'algebra $\mathfrak{l}$ vista come algebra di Lie reale. La traccia di un'applicazione lineare complessa vista su $\mathbb{R}$ è il doppio della parte reale della sua traccia su $\mathbb{C}$. Quindi la forma di Killing di $\mathfrak{l}_{\mathbb{R}}$ è $2\operatorname{Re}\kappa$. Non è degenere. L'algebra $\mathfrak{u}_j$ è compatta con centro $0$, quindi $\kappa$ è definita negativa su di essa (@thm:lhaa-compact-algebra). Sia $\tau_j$ la coniugazione di $\mathfrak{l}$ associata a $\mathfrak{u}_j$. È un automorfismo di $\mathfrak{l}_{\mathbb{R}}$ con $\tau_j^2 = 1$, e $-2\operatorname{Re}\kappa(x, \tau_jx) > 0$ per $x \ne 0$, come nella dimostrazione del @thm:ncss-exists. Quindi $\tau_1$ e $\tau_2$ sono involuzioni di Cartan di $\mathfrak{l}_{\mathbb{R}}$. Per il @thm:ncss-conjugate $\tau_2 = \varphi\tau_1\varphi^{-1}$ con $\varphi = e^{\operatorname{ad} x}$, e $\mathfrak{u}_2$, l'insieme dei punti fissi di $\tau_2$, è $\varphi\mathfrak{u}_1$.
+Sia $\mathfrak{l}_{\mathbb{R}}$ l'algebra $\mathfrak{l}$ vista come algebra di Lie reale. La traccia di un'applicazione lineare complessa vista su $\mathbb{R}$ è il doppio della parte reale della sua traccia su $\mathbb{C}$. Quindi la forma di Killing di $\mathfrak{l}_{\mathbb{R}}$ è $2\operatorname{Re}\kappa$. Non è degenere. L'algebra $\mathfrak{u}_j$ è compatta con centro $0$, quindi lì $\kappa$ è definita negativa (@thm:lhaa-compact-algebra). Sia $\tau_j$ la coniugazione di $\mathfrak{l}$ associata a $\mathfrak{u}_j$. È un automorfismo di $\mathfrak{l}_{\mathbb{R}}$ con $\tau_j^2 = 1$, e $-2\operatorname{Re}\kappa(x, \tau_jx) > 0$ per $x \ne 0$, come nella dimostrazione del @thm:ncss-exists. Quindi $\tau_1$ e $\tau_2$ sono involuzioni di Cartan di $\mathfrak{l}_{\mathbb{R}}$. Per il @thm:ncss-conjugate $\tau_2 = \varphi\tau_1\varphi^{-1}$ con $\varphi = e^{\operatorname{ad} x}$, e $\mathfrak{u}_2$, l'insieme dei punti fissi di $\tau_2$, è $\varphi\mathfrak{u}_1$.
 :::
 
-::: check chk:ncss-involution
+::: check chk:ncss-involuzione
 1. Trova $\mathfrak{k}$ e $\mathfrak{p}$ per $\mathfrak{su}(2) \oplus \mathfrak{sl}(2, \mathbb{R})$.
 2. Dimostra che $X \mapsto DXD$ con $D = \operatorname{diag}(1, -1)$ è un'involuzione di $\mathfrak{sl}(2, \mathbb{R})$ ma non un'involuzione di Cartan.
 :::

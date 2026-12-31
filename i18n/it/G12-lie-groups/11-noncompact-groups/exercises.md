@@ -11,7 +11,7 @@ Trova le fattorizzazioni $kan$, $kp$ e $k_1Dk_2$ di $\begin{pmatrix} 1 & 1 \\ 0 
 :::
 
 ::: exercise exr:ncss-sopq {level=1}
-Siano $p, q \ge 1$, $p + q \ge 3$ e $S = \operatorname{diag}(1, \dots, 1, -1, \dots, -1)$ con $p$ segni $+$. Dimostra che $\theta X = SXS$ è un'involution di Cartan di $\mathfrak{so}(p, q)$. Trova $\mathfrak{k}$, $\mathfrak{p}$ e le loro dimensioni.
+Siano $p, q \ge 1$, $p + q \ge 3$ e $S = \operatorname{diag}(1, \dots, 1, -1, \dots, -1)$ con $p$ segni $+$. Dimostra che $\theta X = SXS$ è un'involuzione di Cartan di $\mathfrak{so}(p, q)$. Trova $\mathfrak{k}$, $\mathfrak{p}$ e le loro dimensioni.
 :::
 
 ::: exercise exr:ncss-ranks {level=1}
@@ -19,21 +19,21 @@ Trova un sottospazio abeliano massimale di $\mathfrak{p}$ e il rango reale per $
 :::
 
 ::: exercise exr:ncss-permutation {level=1}
-Trova il $w$ tale che $g \in BwB$ per $g = \begin{pmatrix} 1 & 0 & 1 \\ 2 & 2 & 1 \\ 1 & 1 & 1 \end{pmatrix}$, usando i ranghi degli angoli e anche con operazioni sulle colonne. Qual è la dimensione della sua cella?
+Trova la $w$ tale che $g \in BwB$ per $g = \begin{pmatrix} 1 & 0 & 1 \\ 2 & 2 & 1 \\ 1 & 1 & 1 \end{pmatrix}$, usando i ranghi degli angoli e anche con operazioni sulle colonne. Qual è la dimensione della sua cella?
 :::
 
 ::: exercise exr:ncss-so12 {level=2}
 Sia $G = SO(1, 2)_0$ con le coordinate $x_0, x_1, x_2$ e $v = e_0 + e_1$. Sia $a_s$ il boost tale che $a_sv = e^sv$ e $a_se_2 = e_2$, e sia
 $$ n_x = \begin{pmatrix} 1 + \frac{x^2}{2} & -\frac{x^2}{2} & x \\ \frac{x^2}{2} & 1 - \frac{x^2}{2} & x \\ x & -x & 1 \end{pmatrix} . $$
 
-1. Dimostra che i $n_x$ formano un sottogruppo di $G$, che $n_xv = v$ e che $a_sn_xa_s^{-1} = n_{e^sx}$. Perché $G = KAN$ con questi gruppi?
-2. Per $g = ka_sn_x$ mostra che $e^s$ è la prima coordinata di $gv$. Trova i fattori del boost per $u$ nel piano di $e_0$ ed $e_2$.
+1. Dimostra che gli $n_x$ formano un sottogruppo di $G$, che $n_xv = v$ e che $a_sn_xa_s^{-1} = n_{e^sx}$. Perché $G = KAN$ con questi gruppi?
+2. Per $g = ka_sn_x$ mostra che $e^s$ è la prima coordinata di $gv$. Trova i fattori del boost con $u$ nel piano di $e_0$ ed $e_2$.
 :::
 
 ::: exercise exr:ncss-half-plane {level=2}
 Sia $G = SL(2, \mathbb{R})$ che agisce sul semipiano e su $\mathbb{R} \cup \{\infty\}$ con $\tau \mapsto \frac{a\tau + b}{c\tau + d}$.
 
-1. Dimostra che $B$ è lo stabilizzatore di $\infty$ e che $K$ agisce transitivamente su $\mathbb{R} \cup \{\infty\}$. Quindi $G/B$ è una circonferenza.
+1. Dimostra che $B$ è lo stabilizzatore di $\infty$ e che $K$ agisce in modo transitivo su $\mathbb{R} \cup \{\infty\}$. Quindi $G/B$ è una circonferenza.
 2. Dimostra che per ogni $\tau$ nel semipiano esattamente un elemento di $AN$ porta $i$ in $\tau$. Trovalo per $\tau = 3 + 4i$.
 :::
 
@@ -80,7 +80,7 @@ Kostant dimostra che i $y(k)$ riempiono tutto l'inviluppo convesso, e questo val
 :::
 
 ::: exercise exr:ncss-self-adjoint {level=4 source=mostow1955}
-Sia $G \subseteq GL(n, \mathbb{R})$ un sottogruppo di Lie connesso con algebra di Lie semisemplice $\mathfrak{g} \ne 0$. Dimostra che esiste un $h \in GL(n, \mathbb{R})$ tale che $hGh^{-1}$ contiene $g^T$ per ogni $g$. (Considera $\mathfrak{k} \oplus i\mathfrak{p}$. Usa il @thm:ccls-weyl-finite.) Mostova dimostra questo risultato per tutti i gruppi algebrici di matrici reali che sono completamente riducibili.
+Sia $G \subseteq GL(n, \mathbb{R})$ un sottogruppo di Lie connesso con algebra di Lie semisemplice $\mathfrak{g} \ne 0$. Dimostra che esiste un $h \in GL(n, \mathbb{R})$ tale che $hGh^{-1}$ contiene $g^T$ per ogni $g$. (Considera $\mathfrak{k} \oplus i\mathfrak{p}$. Usa il @thm:ccls-weyl-finite.) Mostow dimostra questo risultato per tutti i gruppi algebrici di matrici reali che sono completamente riducibili.
 :::
 
 ::: exercise exr:ncss-hexagon {level=2 compute=true}

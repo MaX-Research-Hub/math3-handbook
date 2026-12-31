@@ -9,7 +9,7 @@ reviewed_by: ""
 Questa sezione trasforma in programmi due risultati del capitolo: la riduzione di una base e la scelta di un reticolo casuale. Per $n = 2$ la riduzione è facile da fare. Sembra l'algoritmo di Euclide, con vettori al posto di numeri.
 
 ::: algorithm alg:mahl-reduce (Riduzione di Lagrange)
-**Input:** una base $v, w$ di un reticolo del piano. **Output:** una base $v, w$ con $|v| \le |w|$ e $|\langle v, w \rangle| \le \frac12|v|^2$.
+In ingresso: una base $v, w$ di un reticolo del piano. In uscita: una base $v, w$ con $|v| \le |w|$ e $|\langle v, w \rangle| \le \frac12|v|^2$.
 
 1. Se $|w| < |v|$, scambia $v$ e $w$.
 2. Sia $m$ un intero più vicino a $\langle v, w \rangle/|v|^2$ e sia $u = w - mv$.
@@ -48,7 +48,7 @@ func Reduce(v, w Vec) (Vec, Vec) {
 Ora scegli un reticolo casuale. Per la Sezione 12.3 la forma ha densità $\frac3\pi \, dx \, dy/y^2$ su $\mathcal{F}$, e la direzione è uniforme. Scegli prima $x$ e poi $y$. Il calcolo nell'@eq:mahl-area mostra che $x$ ha densità $\frac3\pi(1 - x^2)^{-1/2}$. Quindi $x = \sin s$ con $s$ uniforme in $[-\frac\pi6, \frac\pi6]$. Per un $x$ fissato, la probabilità che $y$ sia maggiore di $c \ge \sqrt{1 - x^2}$ è $\sqrt{1 - x^2}/c$. Quindi $\sqrt{1 - x^2}/y$ è uniforme in $(0, 1]$.
 
 ::: algorithm alg:mahl-sample (Un reticolo casuale del piano)
-**Input:** numeri casuali uniformi indipendenti. **Output:** una base ridotta di un reticolo casuale con legge $\lambda_1$ su $X_2$.
+In ingresso: numeri casuali uniformi indipendenti. In uscita: una base ridotta di un reticolo casuale con legge $\lambda_1$ su $X_2$.
 
 1. Scegli $s$ in $[-\frac\pi6, \frac\pi6]$ e $u$ in $(0, 1]$. Sia $x = \sin s$ e $y = \sqrt{1 - x^2}/u$.
 2. Scegli $\theta$ in $[0, 2\pi)$ e sia $v = y^{-1/2}(\cos\theta, \sin\theta)$.

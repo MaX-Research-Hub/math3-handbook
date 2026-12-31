@@ -6,14 +6,14 @@ translator: agent
 reviewed_by: ""
 ---
 
-Il processo di Gram-Schmidt scrive una matrice di $SL(n, \mathbb{R})$ come $kan$ con $k$ ortogonale, $a$ diagonale e positiva, e $n$ triangolare superiore con tutti uno sulla diagonale (@lem:mahl-kan). I tre gruppi hanno un significato in ogni $G$. Manteniamo la scelta di $\theta$, $\mathfrak{a}$ e $\mathfrak{a}^+$ dalla Sezione 11.4, e poni $A = \exp\mathfrak{a}$ e $N = \exp\mathfrak{n}$.
+Il procedimento di Gram e Schmidt scrive una matrice di $SL(n, \mathbb{R})$ come $kan$ con $k$ ortogonale, $a$ diagonale e positiva, e $n$ triangolare superiore con tutti uno sulla diagonale (@lem:mahl-kan). I tre gruppi hanno un significato in ogni $G$. Teniamo la scelta di $\theta$, $\mathfrak{a}$ e $\mathfrak{a}^+$ della Sezione 11.4, e poniamo $A = \exp\mathfrak{a}$ e $N = \exp\mathfrak{n}$.
 
 ::: lemma lem:ncss-triangular (Una base adattata) {lean="none: the proof is long and is left to a later pass"}
 Esiste una base di $\mathfrak{g}$, ortogonale rispetto a $\kappa_\theta$, in cui $\operatorname{ad} U$ è antisimmetrica per $U \in \mathfrak{k}$, $\operatorname{ad} H$ è diagonale per $H \in \mathfrak{a}$, e $\operatorname{ad} X$ è strettamente triangolare superiore per $X \in \mathfrak{n}$.
 :::
 
 ::: proof
-Fissa $H_0 \in \mathfrak{a}^+$. Prendi basi ortogonali degli spazi $\mathfrak{g}_\beta$ con $\beta \in \Phi \cup \{0\}$, e ordina tutti i vettori in modo che i numeri $\beta(H_0)$ non crescano. Se $X \in \mathfrak{g}_\alpha$ con $\alpha \in \Phi^+$, allora $\operatorname{ad} X$ manda $\mathfrak{g}_\beta$ in $\mathfrak{g}_{\alpha + \beta}$, e $(\alpha + \beta)(H_0) > \beta(H_0)$. Quindi $\operatorname{ad} X$ manda ogni vettore della base in una combinazione di vettori precedenti. Il resto è @lem:ncss-brackets.
+Fissa $H_0 \in \mathfrak{a}^+$. Prendi basi ortogonali degli spazi $\mathfrak{g}_\beta$ con $\beta \in \Phi \cup \{0\}$, e ordina tutti i vettori in modo che i numeri $\beta(H_0)$ non crescano. Se $X \in \mathfrak{g}_\alpha$ con $\alpha \in \Phi^+$, allora $\operatorname{ad} X$ manda $\mathfrak{g}_\beta$ in $\mathfrak{g}_{\alpha + \beta}$, e $(\alpha + \beta)(H_0) > \beta(H_0)$. Quindi $\operatorname{ad} X$ manda ogni vettore della base in una combinazione di vettori precedenti. Il resto è il @lem:ncss-brackets.
 :::
 
 ::: theorem thm:ncss-iwasawa (Decomposizione di Iwasawa) {lean="none: the proof needs the exponential map of a Lie group, which Mathlib does not have"}
@@ -33,7 +33,7 @@ Usiamo la base del @lem:ncss-triangular.
 
 *Parte 2, il gruppo $N$.* L'algebra di Lie $\mathfrak{n}$ è nilpotente, poiché un prodotto di molte matrici strettamente triangolari è $0$. Per la @prop:gexp-nilpotent $\exp\mathfrak{n}$ è il sottogruppo di Lie connesso con algebra di Lie $\mathfrak{n}$, e $\exp \colon \mathfrak{n} \to N$ è un diffeomorfismo locale. La matrice $\operatorname{Ad}(\exp X) = e^{\operatorname{ad} X}$ determina $\operatorname{ad} X$, con la serie finita del logaritmo, e quindi determina $X$. Quindi $\exp$ è iniettiva su $\mathfrak{n}$. Sia $\exp X_i \to g$ in $G$. Allora le matrici $\operatorname{ad} X_i = \log\operatorname{Ad}(\exp X_i)$ convergono, quindi $X_i \to X \in \mathfrak{n}$ e $g = \exp X$. Quindi $N$ è chiuso, e $\exp \colon \mathfrak{n} \to N$ è un diffeomorfismo.
 
-*I gruppi $A$ e $AN$.* Lo stesso ragionamento funziona per $A$, con il logaritmo delle matrici diagonali positive. Un limite di tali matrici che è invertibile è di nuovo positivo. Da $\operatorname{Ad}(a)\mathfrak{n} = \mathfrak{n}$ si ricava $aNa^{-1} = N$, quindi $AN$ è un gruppo. Sia $a_in_i \to g$. La parte diagonale di $\operatorname{Ad}(a_in_i)$ è $\operatorname{Ad}(a_i)$. Converge alla diagonale di $\operatorname{Ad}(g)$, che è triangolare superiore e invertibile. Quindi $\log a_i$ converge, $a_i \to a \in A$ e $n_i \to a^{-1}g \in N$. Quindi $AN$ è chiuso, e $A \times N \to AN$ è un omeomorfismo. Quindi tutti e tre i gruppi sono omeomorfi a spazi vettoriali.
+*I gruppi $A$ e $AN$.* Lo stesso ragionamento funziona per $A$, con il logaritmo delle matrici diagonali positive. Un limite invertibile di matrici così è ancora positivo. Da $\operatorname{Ad}(a)\mathfrak{n} = \mathfrak{n}$ si ricava $aNa^{-1} = N$, quindi $AN$ è un gruppo. Sia $a_in_i \to g$. La parte diagonale di $\operatorname{Ad}(a_in_i)$ è $\operatorname{Ad}(a_i)$. Converge alla diagonale di $\operatorname{Ad}(g)$, che è triangolare superiore e invertibile. Quindi $\log a_i$ converge, $a_i \to a \in A$ e $n_i \to a^{-1}g \in N$. Quindi $AN$ è chiuso, e $A \times N \to AN$ è un omeomorfismo. Quindi tutti e tre i gruppi sono omeomorfi a spazi vettoriali.
 
 *Parte 3, iniettività.* Sia $g \in K \cap AN$. Allora $\operatorname{Ad}(g)$ è ortogonale e triangolare superiore con diagonale positiva, quindi è $1$. Per $g = an$ questo dà $\operatorname{Ad}(a) = 1$, $a = e$, e poi $n = e$. Quindi $K \cap AN = \{e\}$. Se $kan = k'a'n'$, allora $k = k'$ e $an = a'n'$, e inoltre $a = a'$ e $n = n'$.
 
@@ -41,10 +41,10 @@ Usiamo la base del @lem:ncss-triangular.
 $$ k \cdot \exp(sU)\exp(sH)\exp(s\operatorname{Ad}(a)X) \cdot an . $$ {#eq:ncss-moved}
 La sua derivata in $s = 0$ è l'immagine di $U + H + \operatorname{Ad}(a)X$ con una traslazione a sinistra e una a destra. Per la parte 1 questo vettore è $0$ solo per $U = H = X = 0$. Quindi l'applicazione è un diffeomorfismo locale e la sua immagine è aperta.
 
-*Suriettività.* Sia $k_ia_in_i \to g$. Il gruppo $\operatorname{Ad}(K)$ è compatto, quindi dopo aver scelto una sottosuccessione $\operatorname{Ad}(k_i) \to \operatorname{Ad}(k)$ con $k \in K$. Allora $\operatorname{Ad}(a_in_i)$ converge. Come sopra $a_i \to a \in A$ e $n_i \to n \in N$. Quindi anche $k_i = g_i(a_in_i)^{-1}$ con $g_i = k_ia_in_i$ converge, e il suo limite sta nel gruppo chiuso $K$. Quindi $g \in KAN$. L'immagine è aperta e chiusa, e $G$ è connesso.
+*Suriettività.* Sia $k_ia_in_i \to g$. Il gruppo $\operatorname{Ad}(K)$ è compatto, quindi per una sottosuccessione vale $\operatorname{Ad}(k_i) \to \operatorname{Ad}(k)$ con $k \in K$. Allora $\operatorname{Ad}(a_in_i)$ converge. Come sopra $a_i \to a \in A$ e $n_i \to n \in N$. Quindi anche $k_i = g_i(a_in_i)^{-1}$ con $g_i = k_ia_in_i$ converge, e il suo limite sta nel gruppo chiuso $K$. Quindi $g \in KAN$. L'immagine è aperta e chiusa, e $G$ è connesso.
 :::
 
-Quindi $AN$ agisce su $G/K$ semplicemente transitivamente: per ogni punto esiste esattamente un elemento che porta $eK$ in esso. Per $SL(2, \mathbb{R})$ lo spazio $G/K$ è il semipiano, e
+Quindi $AN$ agisce su $G/K$ in modo semplicemente transitivo: per ogni punto esiste esattamente un elemento che ci porta $eK$. Per $SL(2, \mathbb{R})$ lo spazio $G/K$ è il semipiano, e
 $$ \begin{pmatrix} 1 & x \\ 0 & 1 \end{pmatrix} \operatorname{diag}(\sqrt y, 1/\sqrt y) \cdot i = x + iy . $$ {#eq:ncss-half-plane}
 Le orbite dei tre gruppi sono nella @fig:ncss-iwasawa.
 
@@ -53,7 +53,7 @@ Le orbite di $K$, $A$ e $N$ nel semipiano superiore. $K$ ruota attorno a $i$. $A
 :::
 
 ::: pitfall pit:ncss-orders (L'ordine dei fattori)
-L'inversa di $kan$ è $n^{-1}a^{-1}k^{-1}$, quindi anche $G = NAK$, con fattori diversi. Per $g = \begin{pmatrix} 2 & 1 \\ 1 & 1 \end{pmatrix}$ il fattore diagonale è $\operatorname{diag}(2.2361, 0.4472)$ per $kan$ e $\operatorname{diag}(0.7071, 1.4142)$ per $nak$. Il secondo segue da $g(i) = \frac{3 + i}{2}$ e dall'@eq:ncss-half-plane. Questo capitolo usa $kan$. I libri qui differiscono.
+L'inversa di $kan$ è $n^{-1}a^{-1}k^{-1}$, quindi anche $G = NAK$, con fattori diversi. Per $g = \begin{pmatrix} 2 & 1 \\ 1 & 1 \end{pmatrix}$ il fattore diagonale è $\operatorname{diag}(2.2361, 0.4472)$ per $kan$ e $\operatorname{diag}(0.7071, 1.4142)$ per $nak$. Il secondo viene da $g(i) = \frac{3 + i}{2}$ e dall'@eq:ncss-half-plane. Questo capitolo usa $kan$. Altri libri scelgono un ordine diverso.
 :::
 
 ::: corollary cor:ncss-kak (La decomposizione $K\overline{A^+}K$) {lean="none: the proof needs the Cartan decomposition of a group, which this library has not stated yet"}

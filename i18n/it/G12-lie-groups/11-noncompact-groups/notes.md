@@ -8,9 +8,9 @@ reviewed_by: ""
 
 ## Storia
 
-Nel 1914 Élie Cartan elencò i gruppi semplici reali [@cartan1914]. In un lungo articolo del 1927 studiò gli spazi con un gruppo semplice di moti [@cartan1927]. La sua involuzione appartiene a tutti e due gli argomenti. Il Volume G8 racconta la storia degli spazi.
+Nel 1914 Élie Cartan elencò i gruppi semplici reali [@cartan1914]. In un lungo articolo del 1927 studiò gli spazi con un gruppo semplice di moti [@cartan1927]. La sua involuzione serve in tutti e due gli argomenti. Il Volume G8 racconta la storia degli spazi.
 
-Iwasawa pubblicò la decomposizione $G = KAN$ nel 1949, in un articolo sui gruppi topologici generali [@iwasawa1949]. Harish-Chandra usò l'algebra involvente per studiare le rappresentazioni di questi gruppi [@harishchandra1951]. L'articolo di Mostow del 1955 riguarda i gruppi di matrici chiusi rispetto alla trasposizione [@mostow1955], come nell'@exr:ncss-self-adjoint. Nello stesso anno Chevalley definì i gruppi semplici su un campo qualsiasi [@chevalley1955c]. La decomposizione di Bruhat prende il nome dal suo articolo sulle rappresentazioni indotte [@bruhat1956]. Tits ridusse una larga parte della classificazione su un campo generale ai gruppi senza toro scisso [@tits1966]. Il teorema di convessità di Kostant risale al 1973 [@kostant1973], e l'@exr:ncss-kostant ne dimostra una parte.
+Iwasawa pubblicò la decomposizione $G = KAN$ nel 1949, in un articolo sui gruppi topologici generali [@iwasawa1949]. Harish-Chandra usò l'algebra inviluppante per studiare le rappresentazioni di questi gruppi [@harishchandra1951]. L'articolo di Mostow del 1955 riguarda i gruppi di matrici chiusi rispetto alla trasposizione [@mostow1955], come nell'@exr:ncss-self-adjoint. Nello stesso anno Chevalley definì i gruppi semplici su un campo qualsiasi [@chevalley1955c]. La decomposizione di Bruhat prende il nome dal suo articolo sulle rappresentazioni indotte [@bruhat1956]. Tits ridusse gran parte della classificazione su un campo generale ai gruppi senza toro spezzato [@tits1966]. Il teorema di convessità di Kostant è del 1973 [@kostant1973], e l'@exr:ncss-kostant ne dimostra una parte.
 
 ## Altri libri
 

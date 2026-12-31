@@ -34,7 +34,7 @@ $$ \sqrt{\bar E \bar G - \bar F^2} = \big( \sqrt{EG - F^2} \circ \boldsymbol{\ph
 Il teorema del cambio di variabili (@thm:change-of-variables) trasforma l'integrale del secondo membro su $\bar Q$ nell'integrale di $\sqrt{EG - F^2}$ su $Q$.
 :::
 
-Questo è il @thm:surface-area-reparametrization di N2 nel linguaggio di questo capitolo. Una regione che non sta in una sola carta si divide in pezzi che stanno ognuno in una carta, e i bordi comuni sono curve. I bordi hanno area $0$, quindi la somma delle aree dei pezzi non dipende dalla suddivisione.
+Questo è il @thm:surface-area-reparametrization nel linguaggio di questo capitolo. Una regione che non sta in una sola carta si divide in pezzi che stanno ognuno in una carta, e i bordi comuni sono curve. I bordi hanno area $0$, quindi la somma delle aree dei pezzi non dipende dalla suddivisione.
 
 ::: example ex:ffm-torus-area (Il toro e il catenoide)
 1. Il toro della @prop:ffm-revolution ha $EG - F^2 = R^2 (A + R\cos v)^2$. Una carta lo copre tutto tranne due circonferenze, che hanno area $0$. Quindi la sua area è $\int_0^{2\pi}\!\int_0^{2\pi} R(A + R\cos v)\,du\,dv = 4\pi^2 AR$.

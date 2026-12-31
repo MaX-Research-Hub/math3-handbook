@@ -12,7 +12,7 @@ Per quasi tutte le funzioni $\kappa$ e $\tau$ le equazioni di Frenet non hanno s
 
 Mettiamo il punto e il triedro in un unico stato $\mathbf{x} = (\mathbf{P}, \mathbf{T}, \mathbf{N}, \mathbf{B}) \in \mathbb{R}^{12}$. La curva e il suo triedro soddisfano
 $$ \mathbf{P}' = \mathbf{T} , \quad \mathbf{T}' = \kappa\mathbf{N} , \quad \mathbf{N}' = -\kappa\mathbf{T} + \tau\mathbf{B} , \quad \mathbf{B}' = -\tau\mathbf{N} , $$ {#eq:scv-state}
-un sistema lineare $\mathbf{x}' = A(s)\mathbf{x}$ al quale si applica il @thm:scv-linear-ode. Lo risolviamo con il metodo classico di Runge-Kutta (@alg:foe-rk4 di N4), che commette un errore dell'ordine di $h^4$ con passo $h$. Un passo numerico non mantiene il triedro esattamente ortonormale. Quindi dopo ogni passo lo correggiamo con il procedimento di Gram-Schmidt (@alg:gram-schmidt) e poniamo $\mathbf{B} = \mathbf{T} \times \mathbf{N}$.
+un sistema lineare $\mathbf{x}' = A(s)\mathbf{x}$ al quale si applica il @thm:scv-linear-ode. Lo risolviamo con il metodo classico di Runge-Kutta (@alg:foe-rk4), che commette un errore dell'ordine di $h^4$ con passo $h$. Un passo numerico non mantiene il triedro esattamente ortonormale. Quindi dopo ogni passo lo correggiamo con il procedimento di Gram-Schmidt (@alg:gram-schmidt) e poniamo $\mathbf{B} = \mathbf{T} \times \mathbf{N}$.
 
 ::: algorithm alg:scv-rebuild (Ricostruire una curva dalla sua curvatura e torsione)
 Input: funzioni continue $\kappa > 0$ e $\tau$ su $[0, L]$, un punto $\mathbf{P}_0$, un triedro ortonormale positivo $\mathbf{T}_0, \mathbf{N}_0, \mathbf{B}_0$ e il numero $n$ di passi.

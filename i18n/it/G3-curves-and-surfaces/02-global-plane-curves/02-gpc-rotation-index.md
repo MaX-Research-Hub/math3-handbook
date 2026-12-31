@@ -57,7 +57,7 @@ $$ w(\boldsymbol{\gamma}', \mathbf{0}) = \frac{1}{2\pi} \int_a^b \frac{x'y'' - y
 per l'@eq:gpc-signed-formula. Con $ds = \lVert \boldsymbol{\gamma}' \rVert\,dt$, l'ultimo integrale è $\int_0^L \kappa_s\,ds$, e l'@eq:gpc-index-integral completa la dimostrazione.
 :::
 
-La dimostrazione del @thm:winding-integer in N2 costruiva una funzione angolo di $\boldsymbol{\gamma}(t) - \mathbf{p}$ per integrazione. Quel metodo richiede una curva di classe $C^1$ lungo la quale integrare, ed è per questo che la proposizione chiede una $\boldsymbol{\gamma}$ di classe $C^2$. Il teorema di sollevamento richiede solo la continuità.
+La dimostrazione del @thm:winding-integer costruiva una funzione angolo di $\boldsymbol{\gamma}(t) - \mathbf{p}$ per integrazione. Quel metodo richiede una curva di classe $C^1$ lungo la quale integrare, ed è per questo che la proposizione chiede una $\boldsymbol{\gamma}$ di classe $C^2$. Il teorema di sollevamento richiede solo la continuità.
 
 ::: example ex:gpc-index-examples (Circonferenze, la figura a otto e la limaçon)
 La circonferenza $(\cos kt, \sin kt)$, $0 \le t \le 2\pi$, compie $k$ giri. La sua funzione angolo è $kt + \pi/2$, quindi il suo indice è $k$, per ogni intero $k \ne 0$.

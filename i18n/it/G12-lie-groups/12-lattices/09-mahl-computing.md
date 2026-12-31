@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Questa sezione trasforma in programmi due risultati del capitolo: la riduzione di una base e la scelta di un reticolo casuale. Per $n = 2$ la riduzione è facile da fare. Sembra l'algoritmo di Euclide, con vettori al posto di numeri.
+Questa sezione trasforma in programmi due risultati del capitolo: la riduzione di una base e la scelta di un reticolo casuale. Per $n = 2$ la riduzione è facile. Somiglia all'algoritmo di Euclide, con vettori al posto di numeri.
 
 ::: algorithm alg:mahl-reduce (Riduzione di Lagrange)
 In ingresso: una base $v, w$ di un reticolo del piano. In uscita: una base $v, w$ con $|v| \le |w|$ e $|\langle v, w \rangle| \le \frac12|v|^2$.
@@ -16,10 +16,10 @@ In ingresso: una base $v, w$ di un reticolo del piano. In uscita: una base $v, w
 3. Se $|u| \ge |w|$, fermati. Altrimenti sostituisci $w$ con $u$ e torna al passo 1.
 :::
 
-L'algoritmo si ferma, perché ogni nuovo ciclo rende il numero $|v|^2 + |w|^2$ più piccolo, e un reticolo ha solo un numero finito di vettori di lunghezza limitata. Alla fine $m = 0$ è una scelta possibile nel passo 2, quindi l'output è come promesso. Il primo vettore è allora un vettore minimo, per il calcolo nell'@eq:mahl-form-bound.
+L'algoritmo si ferma, perché ogni nuovo ciclo rende il numero $|v|^2 + |w|^2$ più piccolo, e un reticolo ha solo un numero finito di vettori di lunghezza limitata. Alla fine $m = 0$ è una scelta possibile nel passo 2, quindi il risultato è quello promesso. Il primo vettore è un vettore minimo, per il calcolo nell'@eq:mahl-form-bound.
 
 ::: example ex:mahl-reduce (Due riduzioni)
-Sia $v = (7, 1)$ e $w = (5, 1)$, così il covolume è $2$. Scambiali e sottrai una volta: la base è $(5, 1)$, $(2, 0)$. Scambia di nuovo. Ora $\langle v, w \rangle/|v|^2 = \frac{10}{4}$, e sia $2$ che $3$ sono interi più vicini. Con $m = 2$ la base è $(2, 0)$, $(1, 1)$. Dopo un altro scambio sottraiamo $(1, 1)$ da $(2, 0)$ e otteniamo
+Sia $v = (7, 1)$ e $w = (5, 1)$, quindi il covolume è $2$. Scambiali e sottrai una volta: la base è $(5, 1)$, $(2, 0)$. Scambia di nuovo. Ora $\langle v, w \rangle/|v|^2 = \frac{10}{4}$, e $2$ e $3$ sono tutti e due interi più vicini. Con $m = 2$ la base è $(2, 0)$, $(1, 1)$. Dopo un altro scambio sottraiamo $(1, 1)$ da $(2, 0)$ e otteniamo
 $$ v = (1, 1) , \qquad w = (1, -1) . $$ {#eq:mahl-reduced}
 I due vettori sono ortogonali. Quindi questo è un reticolo quadrato di covolume $2$, e la sua forma è $\tau = i$.
 :::
@@ -65,9 +65,9 @@ func Random(r *rand.Rand) (Vec, Vec) {
 }
 ```
 
-I test del pacchetto confrontano un campione di $100000$ reticoli con i teoremi della Sezione 12.6. Il numero medio di punti primitivi in un disco di area $5$ e in un semidisco di area $5$ deve essere vicino a $30/\pi^2 = 3.0396$. La parte dei reticoli con $\ell < \frac12$ deve essere vicina a $0.2387$. In tutti i casi la differenza deve essere inferiore a quattro errori standard.
+Le prove del pacchetto confrontano un campione di $100000$ reticoli con i teoremi della Sezione 12.6. Il numero medio di punti primitivi in un disco di area $5$ e in un semidisco di area $5$ deve essere vicino a $30/\pi^2 = 3.0396$. La parte dei reticoli con $\ell < \frac12$ deve essere vicina a $0.2387$. In tutti i casi la differenza deve essere minore di quattro errori standard.
 
-Il terzo compito è seguire un'orbita di $g_t$. Per ogni $t$ riduciamo la base $g_t(1, 0)$, $g_t(\alpha, 1)$ e prendiamo la lunghezza del primo vettore. Ecco come è stata fatta la @fig:mahl-dani. La base $e^t(1, 0)$, $(e^t\alpha, e^{-t})$ ha vettori lunghi e quasi paralleli per $t$ grande, e allora la sottrazione perde cifre. L'errore di arrotondamento di $e^t\alpha$ viene moltiplicato per un coefficiente di grandezza circa $e^t$. Quindi con i soliti $16$ cifre e $\alpha$ vicino a $1$ la lunghezza ha un errore di circa $e^{2t} \cdot 10^{-16}$. Per $t \le 10$ questo è sotto $10^{-7}$, ma per $t = 14$ è circa $10^{-4}$.
+Il terzo compito è seguire un'orbita di $g_t$. Per ogni $t$ riduciamo la base $g_t(1, 0)$, $g_t(\alpha, 1)$ e prendiamo la lunghezza del primo vettore. Così è fatta la @fig:mahl-dani. La base $e^t(1, 0)$, $(e^t\alpha, e^{-t})$ ha vettori lunghi e quasi paralleli per $t$ grande, e allora la sottrazione perde cifre. L'errore di arrotondamento di $e^t\alpha$ viene moltiplicato per un coefficiente di grandezza circa $e^t$. Quindi con le solite $16$ cifre e $\alpha$ vicino a $1$ la lunghezza ha un errore di circa $e^{2t} \cdot 10^{-16}$. Per $t \le 10$ questo è sotto $10^{-7}$, ma per $t = 14$ è circa $10^{-4}$.
 
 ::: example ex:mahl-orbit-table (L'orbita di $\frac27$)
 Per $\alpha = \frac27$ e $t = 0, 1, 2, 3, 4$ il programma dà le lunghezze $1$, $0.8594$, $0.9473$, $0.3485$ e $0.1282$. Gli ultimi tre numeri sono $7e^{-2}$, $7e^{-3}$ e $7e^{-4}$. Da $t = 2$ in poi il vettore $(0, 7)$ di $\Lambda_\alpha$ è quello minimo.
@@ -75,6 +75,6 @@ Per $\alpha = \frac27$ e $t = 0, 1, 2, 3, 4$ il programma dà le lunghezze $1$, 
 
 ::: check chk:mahl-computing
 1. Riduci la base $(4, 1)$, $(7, 2)$.
-2. Nell'@alg:mahl-sample dimostra che $\ell(\Lambda) = y^{-1/2}$ per il risultato, e trova il valore massimo che può assumere.
-3. Come si può ottenere un reticolo casuale di covolume $5$?
+2. Nell'@alg:mahl-sample dimostra che per il risultato vale $\ell(\Lambda) = y^{-1/2}$, e trova il valore massimo che può assumere.
+3. Come puoi ottenere un reticolo casuale di covolume $5$?
 :::

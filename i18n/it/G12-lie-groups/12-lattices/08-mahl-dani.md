@@ -6,18 +6,18 @@ translator: agent
 reviewed_by: ""
 ---
 
-Con quanta precisione si può approssimare un numero reale $\alpha$ con frazioni $p/q$? Una buona misura è $q\,|q\alpha - p| = q^2\,|\alpha - p/q|$. Sia $\lVert x \rVert$ la distanza dal numero reale $x$ all'intero più vicino, e sia
+Con quanta precisione puoi approssimare un numero reale $\alpha$ con frazioni $p/q$? Una buona misura è $q\,|q\alpha - p| = q^2\,|\alpha - p/q|$. Sia $\lVert x \rVert$ la distanza del numero reale $x$ dall'intero più vicino, e sia
 $$ c(\alpha) = \inf_{q \ge 1} q\,\lVert q\alpha \rVert . $$ {#eq:mahl-bad}
-Il numero $\alpha$ si dice *mal approssimabile* se $c(\alpha) > 0$. Un numero razionale ha $c(\alpha) = 0$, poiché $\lVert q\alpha \rVert = 0$ per il suo denominatore $q$. Questa sezione trasforma la domanda in una questione relativa a un'orbita in $X_2$. Sia
+Il numero $\alpha$ si chiama *mal approssimabile* se $c(\alpha) > 0$. Un numero razionale ha $c(\alpha) = 0$, poiché $\lVert q\alpha \rVert = 0$ per il suo denominatore $q$. Questa sezione trasforma la domanda in una domanda su un'orbita in $X_2$. Sia
 $$ \Lambda_\alpha = \begin{pmatrix} 1 & \alpha \\ 0 & 1 \end{pmatrix}\mathbb{Z}^2 = \{ (q\alpha - p, \, q) : p, q \in \mathbb{Z} \} , \qquad g_t = \begin{pmatrix} e^t & 0 \\ 0 & e^{-t} \end{pmatrix} . $$ {#eq:mahl-alpha-lattice}
-Al crescere di $t$, la matrice $g_t$ rende più lunga la prima coordinata, cioè l'errore della frazione. Rende più corta la seconda coordinata, cioè il denominatore. Una buona frazione $p/q$ è un vettore che è corto in un certo istante.
+Al crescere di $t$, la matrice $g_t$ rende più lunga la prima coordinata, cioè l'errore della frazione. Rende più corta la seconda coordinata, cioè il denominatore. Una buona frazione $p/q$ è un vettore che in un certo istante è corto.
 
 ::: proposition prop:mahl-dirichlet (Teorema di Dirichlet)
 Per ogni numero irrazionale $\alpha$ esistono infiniti $q \ge 1$ tali che $q\,\lVert q\alpha \rVert \le 1/\sqrt3$.
 :::
 
 ::: proof
-Sia $t > 1$. Per il @cor:mahl-hermite, il reticolo $g_t\Lambda_\alpha$ ha un vettore non nullo $(e^tx, e^{-t}q)$ con $x = q\alpha - p$ e $e^{2t}x^2 + e^{-2t}q^2 \le 2/\sqrt3$. Se $q = 0$, allora $|x| \ge 1$, il che è falso perché $e^2 > 2/\sqrt3$. Quindi possiamo assumere $q \ge 1$. Per la disuguaglianza tra media aritmetica e media geometrica, $2q|x| \le 2/\sqrt3$. Inoltre, $0 < |x| < 2e^{-t}$. Se $t$ è grande, questo $|x|$ è minore dei finiti numeri $\lVert q'\alpha \rVert$ di qualsiasi insieme finito di $q'$. Così troviamo numeri $q$ nuovi ancora e ancora.
+Sia $t > 1$. Per il @cor:mahl-hermite, il reticolo $g_t\Lambda_\alpha$ ha un vettore non nullo $(e^tx, e^{-t}q)$ con $x = q\alpha - p$ e $e^{2t}x^2 + e^{-2t}q^2 \le 2/\sqrt3$. Se $q = 0$, allora $|x| \ge 1$, e questo è falso perché $e^2 > 2/\sqrt3$. Quindi possiamo supporre $q \ge 1$. Per la disuguaglianza tra media aritmetica e media geometrica, $2q|x| \le 2/\sqrt3$. Inoltre, $0 < |x| < 2e^{-t}$. Se $t$ è grande, questo $|x|$ è minore dei numeri $\lVert q'\alpha \rVert$ per ogni insieme finito fissato di $q'$. Quindi troviamo sempre nuovi numeri $q$.
 :::
 
 ::: lean prop:mahl-dirichlet
@@ -27,8 +27,8 @@ Sia $t > 1$. Per il @cor:mahl-hermite, il reticolo $g_t\Lambda_\alpha$ ha un vet
 Sia $\alpha$ un numero reale.
 
 1. $\inf_{t \ge 0} \ell(g_t\Lambda_\alpha) = \sqrt{2c(\alpha)}$.
-2. L'orbita $\{ g_t\Lambda_\alpha : t \ge 0 \}$ ha chiusura compatta in $X_2$ se e solo se $\alpha$ è mal approssimabile.
-3. Se $\alpha$ è razionale, allora $\ell(g_t\Lambda_\alpha) \to 0$ per $t \to \infty$. Se $\alpha$ è irrazionale, allora $\ell(g_t\Lambda_\alpha) \ge 1$ per infiniti valori di $t$ arbitrariamente grandi.
+2. L'orbita $\{ g_t\Lambda_\alpha : t \ge 0 \}$ ha chiusura compatta in $X_2$ esattamente quando $\alpha$ è mal approssimabile.
+3. Se $\alpha$ è razionale, allora $\ell(g_t\Lambda_\alpha) \to 0$ per $t \to \infty$. Se $\alpha$ è irrazionale, allora $\ell(g_t\Lambda_\alpha) \ge 1$ per valori di $t$ grandi a piacere.
 :::
 
 ::: proof
@@ -38,12 +38,12 @@ Inoltre $2c(\alpha) \le 2\lVert \alpha \rVert \le 1$. Quindi $\ell(g_t\Lambda_\a
 
 Viceversa, sia $q \ge 1$ e scegli $p$ tale che $|x| = \lVert q\alpha \rVert$. Se $x = 0$, allora $|g_tv| = e^{-t}q \to 0$ e $c(\alpha) = 0$. Se $x \ne 0$, allora $|x| \le \frac12 < q$, quindi esiste $t > 0$ con $e^{2t} = q/|x|$. Per questo $t$, la prima disuguaglianza dell'@eq:mahl-am-gm è un'uguaglianza, e $|g_tv|^2 = 2q\,\lVert q\alpha \rVert$. L'estremo inferiore rispetto a $q$ dà la parte 1.
 
-2\. Per il @thm:mahl-mahler, la chiusura è compatta se e solo se l'estremo inferiore nella parte 1 è positivo.
+2\. Per il @thm:mahl-mahler, la chiusura è compatta esattamente quando l'estremo inferiore nella parte 1 è positivo.
 
-3\. La prima frase è il caso $x = 0$ della parte 1. Sia $\alpha$ irrazionale. Nessun vettore non nullo di $\Lambda_\alpha$ ha $x = 0$, quindi $|g_tv| \to \infty$ per ognuno di essi. Quindi il vettore più corto deve cambiare ancora e ancora. In un istante di cambiamento due vettori indipendenti $v, w$ sono tutti e due i più corti, quindi $\ell(g_t\Lambda_\alpha)^2 = |g_tv||g_tw| \ge |\det(v, w)| \ge 1$.
+3\. La prima frase è il caso $x = 0$ della parte 1. Sia $\alpha$ irrazionale. Nessun vettore non nullo di $\Lambda_\alpha$ ha $x = 0$, quindi $|g_tv| \to \infty$ per ogni vettore così. Quindi il vettore più corto deve cambiare infinite volte. In un istante di cambiamento due vettori indipendenti $v, w$ sono tutti e due i più corti, quindi $\ell(g_t\Lambda_\alpha)^2 = |g_tv||g_tw| \ge |\det(v, w)| \ge 1$.
 :::
 
-La parte 2 è dovuta a Dani [@dani1985], che tratta matrici al posto del numero $\alpha$. A parole, l'approssimazione di $\alpha$ è un'escursione dell'orbita nella cuspide, e una frazione con $q\,\lVert q\alpha \rVert$ piccolo corrisponde a un'escursione.
+La parte 2 è dovuta a Dani [@dani1985], che tratta matrici al posto del numero $\alpha$. A parole, una buona approssimazione di $\alpha$ è un'escursione dell'orbita nella cuspide, e una frazione con $q\,\lVert q\alpha \rVert$ piccolo corrisponde a un'escursione.
 
 ::: example ex:mahl-golden (Il numero aureo)
 Sia $\varphi = \frac{1 + \sqrt5}{2}$ e sia $p$ l'intero più vicino a $q\varphi$, con $x = q\varphi - p$. L'intero $p^2 - pq - q^2 = (p - q\varphi)(p + q/\varphi)$ non è $0$. Poiché $\varphi + 1/\varphi = \sqrt5$, il secondo fattore è $q\sqrt5 - x$. Quindi
@@ -58,13 +58,13 @@ Per $\alpha = \frac27$, il vettore con $q = 7$ e $x = 0$ ha lunghezza $7e^{-t}$.
 :::
 
 ::: figure fig:mahl-dani {fig=g12-mahl-dani width=0.95}
-(La lunghezza del vettore più corto di $g_t\Lambda_\alpha$ per tre numeri $\alpha$. Per il numero aureo resta sopra $0.874$ (tratteggiata). Per $\pi$ le frazioni $22/7$ e $355/113$ danno i due minimi bassi. Per $2/7$ la lunghezza tende a $0$.)
+La lunghezza del vettore più corto di $g_t\Lambda_\alpha$ per tre numeri $\alpha$. Per il numero aureo resta sopra $0.874$ (tratteggiata). Per $\pi$ le frazioni $22/7$ e $355/113$ danno i due minimi bassi. Per $2/7$ la lunghezza tende a $0$.
 :::
 
-La figura non permette di stabilire se $\pi$ sia mal approssimabile, perché mostra solo una parte finita dell'orbita. Un numero irrazionale quadratico come $\sqrt2$ è mal approssimabile, e la ragione è un'orbita compatta (@exr:mahl-quadratic).
+La figura non può dire se $\pi$ sia mal approssimabile, perché mostra solo una parte finita dell'orbita. Un numero irrazionale quadratico come $\sqrt2$ è mal approssimabile, e la ragione è un'orbita compatta (@exr:mahl-quadratic).
 
 ::: check chk:mahl-dani
 1. Calcola $\ell(\Lambda_{1/2})$ e trova il limite di $e^t\,\ell(g_t\Lambda_{1/2})$ per $t \to \infty$.
-2. Dimostra che $\alpha$ è mal approssimabile se e solo se lo è $\alpha + 1$, e che in tal caso $c(\alpha + 1) = c(\alpha)$.
+2. Dimostra che $\alpha$ è mal approssimabile esattamente quando lo è $\alpha + 1$, e che in tal caso $c(\alpha + 1) = c(\alpha)$.
 3. Perché l'orbita per $t \to -\infty$ non dà informazioni su $\alpha$?
 :::

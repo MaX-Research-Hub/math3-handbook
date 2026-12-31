@@ -1,0 +1,3 @@
+'$U_{\mathrm{eff}}$': '$U_{\mathrm{eff}}$'
+alt:
+  c8-nwtn-effective-potential: 'Grafici in funzione di r da 0 a 6. La curva tratteggiata -1/r sale da valori molto bassi verso 0. La curva colorata, il potenziale effettivo, scende da valori elevati vicino a r = 0, ha un minimo in r = 1.44 e poi risale verso 0. Una retta orizzontale a -0.28 interseca la curva colorata in r = 1 e r = 2.571, dove il moto torna indietro.'

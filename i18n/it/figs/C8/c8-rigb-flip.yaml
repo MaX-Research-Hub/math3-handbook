@@ -1,0 +1,2 @@
+alt:
+  c8-rigb-flip: 'Tre curve in funzione del tempo da 0 a 90. La seconda componente resta vicina a 1, scende rapidamente a -1 a t = 14, vi resta, e risale a t = 43, per poi tornare a -1 a t = 72. La prima componente ha un picco positivo di altezza 1 a ogni salto. La terza componente ha picchi di altezza 0.58 con segni alterni. Una freccia indica il tempo T_f tra due ribaltamenti.'

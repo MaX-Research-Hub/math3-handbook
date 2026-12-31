@@ -1,0 +1,3 @@
+'(b)~$Z_1^2 + Z_2^2 + Z_3^2$, 20000 samples': '(b)~$Z_1^2 + Z_2^2 + Z_3^2$, 20\,000 campioni'
+alt:
+  p1-chi-squared: 'Due riquadri. (a) Quattro curve su 0 a 12: una che cala da infinito in 0, una esponenziale decrescente che parte da un mezzo, una gobba con il suo massimo in 1 e una gobba più bassa con il suo massimo in 4. (b) Le barre di un istogramma di somme simulate di tre normali al quadrato, che seguono da vicino una curva a forma di gobba.'

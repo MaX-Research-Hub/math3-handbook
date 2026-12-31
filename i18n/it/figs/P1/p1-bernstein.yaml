@@ -1,0 +1,4 @@
+'(a)~$B_n f$ for $n = 5, 20, 100$': '(a)~$B_n f$ per $n = 5, 20, 100$'
+'(b)~weights at $x = 0.3$': '(b)~pesi in $x = 0.3$'
+alt:
+  p1-bernstein: 'Due riquadri. (a) Un periodo di una sinusoide in grigio, da 0 a 1, fino a meno 1 e di nuovo a 0, con tre curve lisce dalla stessa forma ma con picchi più piccoli; quella per n = 100 è vicina alla sinusoide. (b) Due insiemi di pesi a forma di campana centrati in 0,3: barre larghe per n = 20 e una fila di punti più stretta per n = 100.'

@@ -1,0 +1,2 @@
+alt:
+  p1-cdf-mixed: 'Grafico su assi da -1 a 3. È 0 a sinistra di 0, salta a 1/3 in 0 (pallino vuoto sotto, pallino pieno sopra), cresce linearmente fino a 1 in w = 2 e resta a 1. Una graffa sul salto è etichettata 1/3.'

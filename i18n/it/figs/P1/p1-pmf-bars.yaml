@@ -1,0 +1,4 @@
+'(a)~heads in four tosses': '(a)~teste in quattro lanci'
+'(b)~toss of the first head': '(b)~lancio della prima testa'
+alt:
+  p1-pmf-bars: 'Due istogrammi. A sinistra barre sopra 0 a 4 con altezze 1/16, 4/16, 6/16, 4/16, 1/16. A destra barre sopra 1 a 8 con altezze 1/2, 1/4, 1/8 e così via, ognuna la metà della precedente, seguite da punti.'

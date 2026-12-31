@@ -1,0 +1,5 @@
+'(a)~endpoints: $\frac13$': '(a)~estremi: $\frac13$'
+'(b)~distance: $\frac12$': '(b)~distanza: $\frac12$'
+'(c)~midpoint: $\frac14$': '(c)~punto medio: $\frac14$'
+alt:
+  p1-bertrand-chords: 'Tre circonferenze unitarie, ognuna con 40 corde. Le corde lunghe sono scure, le corde corte sono chiare. (a) Corde fra due punti a caso della circonferenza; circa un terzo è scura. (b) Corde a distanza uniforme dal centro; circa la metà è scura. (c) Corde con punto medio uniforme nel disco; circa un quarto è scura e molte corde corte stanno vicino alla circonferenza.'

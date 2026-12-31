@@ -1,0 +1,4 @@
+'(a)~distribution function $F$': '(a)~funzione di ripartizione $F$'
+'(b)~quantile function $F^{-1}$': '(b)~funzione quantile $F^{-1}$'
+alt:
+  p1-quantile: 'Due riquadri. A sinistra una funzione di ripartizione su [-0,5, 4,5]: un tratto crescente da 0 a 0,3, un salto a 0,6 in x = 1, un tratto crescente fino a 0,8 in x = 2, un tratto piatto a 0,8 fino a x = 3, e un tratto crescente fino a 1 in x = 4. Il salto e il tratto piatto sono in evidenza. A destra la sua funzione quantile su (0, 1): un tratto crescente fino a 1 in u = 0,3, un tratto piatto a 1 fino a u = 0,6, un tratto crescente fino a 2 in u = 0,8, un salto a 3, e un tratto crescente fino a 4 in u = 1. Il tratto piatto e il salto sono in evidenza.'

@@ -1,0 +1,4 @@
+'(a)~ruin probability $r_i$': '(a)~probabilità di rovina $r_i$'
+'(b)~mean length $k_i$': '(b)~durata media $k_i$'
+alt:
+  p1-gamblers-ruin: 'Due riquadri con l''indice i che va da 0 a 10 in orizzontale. (a) Tre curve discendenti di punti da 1 a i = 0 fino a 0 a i = 10: una retta per p = 1/2, e curve arcuate più in basso per p = 0,45 e 0,4. (b) Tre gobbe di punti, nulle a entrambe le estremità; la più alta, per p = 1/2, raggiunge 25 al centro.'

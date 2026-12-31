@@ -1,0 +1,4 @@
+'(a)~vertices in black, degrees in grey': '(a)~vertici in nero, gradi in grigio'
+'(b)~time at each vertex, $10^5$ steps': '(b)~tempo in ogni vertice, $10^5$ passi'
+alt:
+  p1-random-walk-graph: 'Due riquadri. (a) Un grafo con sei vertici numerati e otto lati; il vertice 2 ha quattro lati, i vertici 3 e 4 ne hanno tre, e gli altri due. (b) Sei barre del tempo passato in ogni vertice, ognuna accanto a un trattino che indica il suo grado su 16; le barre raggiungono i trattini.'

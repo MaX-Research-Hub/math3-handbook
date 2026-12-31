@@ -1,0 +1,4 @@
+'(a)~1000 points': '(a)~1000 punti'
+'(b)~the estimate': '(b)~la stima'
+alt:
+  p1-monte-carlo-pi: 'Due riquadri. (a) Un quadrato unitario pieno di punti, con un quarto di circonferenza che va dall''angolo in alto a sinistra all''angolo in basso a destra; i punti interni sono scuri e quelli esterni sono grigi. (b) Una curva irregolare rispetto al logaritmo di n da 100 a 100000, che si assesta su una linea orizzontale a pi, con una banda colorata attorno che si stringe e copre sempre la linea.'

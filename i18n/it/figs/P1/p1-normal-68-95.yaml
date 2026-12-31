@@ -1,0 +1,5 @@
+'(a)~within $\sigma$ of $\mu$': '(a)~entro $\sigma$ da $\mu$'
+'(b)~within $2\sigma$ of $\mu$': '(b)~entro $2\sigma$ da $\mu$'
+'(c)~within $3\sigma$ of $\mu$': '(c)~entro $3\sigma$ da $\mu$'
+alt:
+  p1-normal-68-95: 'Tre campane. Nella prima è colorata la parte centrale tra meno una e più una deviazione standard, con area 0,683. Nella seconda è colorata la parte entro due deviazioni standard, con 0,954. Nella terza è colorata quasi tutta la campana, entro tre deviazioni standard, con 0,997.'

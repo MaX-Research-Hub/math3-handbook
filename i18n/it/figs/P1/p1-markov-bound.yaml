@@ -1,0 +1,4 @@
+'(a)~the density and a tail': '(a)~la densità e una coda'
+'(b)~the tail and the bound': '(b)~la coda e la maggiorazione'
+alt:
+  p1-markov-bound: 'Due riquadri. (a) La densità esponenziale che decresce da 1, con l''area a destra di 2 colorata. (b) Due curve in funzione di a: la coda e alla meno a, che decresce da 1, e la maggiorazione 1 su a, che scende dall''alto e resta sopra la coda; una linea tratteggiata indica l''altezza 1.'

@@ -1,0 +1,4 @@
+'(a)~heights $5\,p(i)$': '(a)~altezze $5\,p(i)$'
+'(b)~the alias table': '(b)~la tabella dell''alias'
+alt:
+  p1-alias-table: 'Due riquadri, ognuno con cinque colonne. (a) Barre di altezze 1,5, 1,25, 1, 0,75 e 0,5 in cinque colori, con una linea tratteggiata ad altezza 1. (b) Cinque colonne di altezza 1. La colonna 0 ha un solo colore; le altre hanno una parte inferiore nel loro colore e una parte superiore nel colore del valore che le riempie, contrassegnato 0, 1 oppure 2.'

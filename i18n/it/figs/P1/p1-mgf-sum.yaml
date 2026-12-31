@@ -1,0 +1,4 @@
+'(a)~densities of $X_1$ and $X_1 + X_2$': '(a)~densità di $X_1$ e $X_1 + X_2$'
+'(b)~their mgfs': '(b)~le loro fgm'
+alt:
+  p1-mgf-sum: 'Due riquadri. (a) Una densità che decresce da 1 nell''origine, e una densità che parte da 0, cresce fino a un massimo in 1 e poi decresce. (b) Due curve crescenti per il punto (0, 1); quella inferiore è la funzione generatrice dei momenti di una variabile esponenziale e quella superiore, che è il suo quadrato, è la funzione generatrice dei momenti della somma.'

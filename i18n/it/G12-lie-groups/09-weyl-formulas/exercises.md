@@ -11,7 +11,7 @@ Scrivi l'@eq:wint-class per $SO(3)$. Calcola le medie di $\operatorname{tr} g$, 
 :::
 
 ::: exercise exr:wint-torus {level=1}
-Che cosa dicono @thm:wint-character-formula, @thm:wint-highest-weight e il @cor:wint-dimension se $G$ è un toro?
+Che cosa dicono il @thm:wint-character-formula, il @thm:wint-highest-weight e il @cor:wint-dimension se $G$ è un toro?
 :::
 
 ::: exercise exr:wint-su3-dimensions {level=1}
@@ -39,7 +39,7 @@ Trova i pesi di $\Lambda^k\mathbb{C}^n$ e $S^k\mathbb{C}^n$ rispetto a $U(n)$, e
 :::
 
 ::: exercise exr:wint-sp2 {level=2}
-Dimostra la formula dimensionale per $Sp(2)$ nell'@ex:wint-dimensions. Trova rappresentazioni di dimensione $4$, $5$, $10$, $14$ e $16$.
+Dimostra la formula per la dimensione di $Sp(2)$ nell'@ex:wint-dimensions. Trova rappresentazioni di dimensione $4$, $5$, $10$, $14$ e $16$.
 :::
 
 ::: exercise exr:wint-so5-so4 {level=2}
@@ -59,14 +59,14 @@ Sia $Z$ un sottogruppo finito del centro di $G$. Dimostra che le rappresentazion
 2. Quando $V(\lambda) \otimes V(\mu)$ contiene la rappresentazione banale, e quante volte?
 :::
 
-::: exercise exr:wint-multiplicity {level=3}
+::: exercise exr:wint-molteplicità {level=3}
 Dimostra che $V(\nu)$ compare in $V(\lambda) \otimes V(\mu)$ esattamente
 $$ n_\nu = \sum_{w \in W} \det(w) \, \dim V(\lambda)_{w(\nu + \rho) - (\mu + \rho)} $$
 volte. Concludi che $n_\nu = \dim V(\lambda)_{\nu - \mu}$ se $\mu + \kappa$ è dominante per tutti i pesi $\kappa$ di $V(\lambda)$.
 :::
 
 ::: exercise exr:wint-permutations {level=4 source=rains1998}
-Rains [@rains1998] ha dimostrato che $M_k(n)$ è il numero delle permutazioni di $1, \dots, k$ senza nessuna sottosuccessione crescente più lunga di $n$. Dimostra questi casi.
+Rains [@rains1998] ha dimostrato che $M_k(n)$ è il numero delle permutazioni di $1, \dots, k$ senza una sottosuccessione crescente più lunga di $n$. Dimostra questi casi.
 
 1. $M_k(n) = k!$ per $k \le n$. Per le somme formali di partizioni, sia $U$ l'operatore che aggiunge $1$ a una parte in tutti i modi possibili, e sia $D$ l'operatore che sottrae $1$. Dimostra che $DU - UD = 1$.
 2. $M_{n+1}(n) = (n + 1)! - 1$.

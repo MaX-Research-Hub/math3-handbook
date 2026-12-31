@@ -31,7 +31,7 @@ Sia $H$ un sottogruppo chiuso di $G$. Dimostra che $G$ è connesso se $H$ e $G/H
 :::
 
 ::: exercise exr:gsub-complex-structures {level=2}
-Una struttura complessa su $\mathbb{R}^4$ è un'applicazione lineare $J$ con $J^2 = -I$. Richiediamo che $J$ sia ortogonale. Per ogni $J$ di questo tipo esiste una base $v, Jv, w, Jw$ di $\mathbb{R}^4$, che fissa un'orientazione. Dimostra che lo spazio delle $J$ con l'orientazione di $\mathbb{R}^4$ è diffeomorfo a $S^2$. Qual è lo spazio di tutte le $J$ ortogonali? Suggerimento: considera $J \mapsto Je_1$.
+Una struttura complessa su $\mathbb{R}^4$ è un'applicazione lineare $J$ con $J^2 = -I$. Richiediamo che $J$ sia ortogonale. Per ogni $J$ di questo tipo esiste una base $v, Jv, w, Jw$ di $\mathbb{R}^4$, che fissa un orientamento. Dimostra che lo spazio delle $J$ con l'orientazione di $\mathbb{R}^4$ è diffeomorfo a $S^2$. Qual è lo spazio di tutte le $J$ ortogonali? Suggerimento: considera $J \mapsto Je_1$.
 :::
 
 ::: exercise exr:gsub-opq-compact {level=2}

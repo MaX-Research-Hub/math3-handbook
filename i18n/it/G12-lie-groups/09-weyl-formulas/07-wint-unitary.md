@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Per $U(n)$ i caratteri sono polinomi simmetrici, e ogni spazio di peso si scinde ulteriormente finché restano solo rette.
+Per $U(n)$ i caratteri sono polinomi simmetrici, e ogni spazio di peso si scompone ancora, finché restano solo rette.
 
 ## I caratteri
 
@@ -22,14 +22,14 @@ $$ \chi_\lambda(\operatorname{diag}(z_1, \dots, z_n)) = \frac{\det\big( z_j^{\la
 :::
 
 ::: proof
-*Parte 1.* Il peso $\rho$ ha componenti $\frac{n + 1}2 - k$. Sia $\delta = (n - 1, \dots, 1, 0)$. Allora $\delta - \rho = \frac{n - 1}2(1, \dots, 1)$, e $W$ fissa questo vettore. Quindi $A_{\lambda + \delta}$ e $A_\delta$ sono rispettivamente $A_{\lambda + \rho}$ e $A_\rho$ moltiplicate per la stessa funzione priva di zeri, e il quoziente non cambia. Qui $W$ è il gruppo di tutte le permutazioni delle componenti, e una trasposizione è una riflessione. Quindi $\det(w)$ è il segno della permutazione, e la somma alternata $A_{\lambda + \delta}$ è la somma che definisce $\det(z_j^{\lambda_k + n - k})$.
+*Parte 1.* Il peso $\rho$ ha componenti $\frac{n + 1}2 - k$. Sia $\delta = (n - 1, \dots, 1, 0)$. Allora $\delta - \rho = \frac{n - 1}2(1, \dots, 1)$, e $W$ fissa questo vettore. Quindi $A_{\lambda + \delta}$ e $A_\delta$ sono rispettivamente $A_{\lambda + \rho}$ e $A_\rho$ moltiplicate per la stessa funzione senza zeri, e il quoziente non cambia. Qui $W$ è il gruppo di tutte le permutazioni delle componenti, e una trasposizione è una riflessione. Quindi $\det(w)$ è il segno della permutazione, e la somma alternata $A_{\lambda + \delta}$ è la somma che definisce $\det(z_j^{\lambda_k + n - k})$.
 
-*Parte 2.* Sostituisci $z_j$ con $cz_j$. Il numeratore acquisisce il fattore $c^{|\lambda| + |\delta|}$ e il denominatore il fattore $c^{|\delta|}$. Se si aggiunge $k$ a tutti i $\lambda_j$, il numeratore acquisisce il fattore $(z_1 \cdots z_n)^k$.
+*Parte 2.* Sostituisci $z_j$ con $cz_j$. Il numeratore prende il fattore $c^{|\lambda| + |\delta|}$ e il denominatore il fattore $c^{|\delta|}$. Se aggiungi $k$ a tutti i $\lambda_j$, il numeratore prende il fattore $(z_1 \cdots z_n)^k$.
 
-*Parte 3.* Sia $\mu$ un peso dominante di $V(\lambda)$. Allora $\mu \le \lambda$, quindi $|\mu| = |\lambda|$ e $\mu_1 + \dots + \mu_{n-1} \le \lambda_1 + \dots + \lambda_{n-1}$. Quindi $\mu_n \ge \lambda_n \ge 0$. Quindi tutte le componenti di $\mu$ sono $\ge 0$, e questo vale per tutta l'orbita di $\mu$. Il resto segue dall'@eq:wint-character-sum.
+*Parte 3.* Sia $\mu$ un peso dominante di $V(\lambda)$. Allora $\mu \le \lambda$, quindi $|\mu| = |\lambda|$ e $\mu_1 + \dots + \mu_{n-1} \le \lambda_1 + \dots + \lambda_{n-1}$. Quindi $\mu_n \ge \lambda_n \ge 0$. Quindi tutte le componenti di $\mu$ sono $\ge 0$, e questo vale per tutta l'orbita di $\mu$. Il resto viene dall'@eq:wint-character-sum.
 :::
 
-Per $\lambda_n \ge 0$ questi polinomi sono detti polinomi di Schur. Per esempio, per $n = 3$
+Per $\lambda_n \ge 0$ questi polinomi si chiamano [polinomi di Schur]{.idx}. Per esempio, per $n = 3$
 $$ \chi_{(2,1,0)} = z_1^2z_2 + z_1^2z_3 + z_2^2z_1 + z_2^2z_3 + z_3^2z_1 + z_3^2z_2 + 2z_1z_2z_3 . $$
 
 ## Da $U(n)$ a $U(n-1)$
@@ -55,7 +55,7 @@ Tutti e due i membri sono continui, quindi la relazione vale sull'intero toro di
 Per ogni $z \in U(1)^n$, la seconda parte della @prop:wint-schur, con $c = z_n$, dà allora
 $$ \chi_\lambda(z_1, \dots, z_n) = \sum_\mu z_n^{|\lambda| - |\mu|}\,\chi_\mu(z_1, \dots, z_{n-1}) . $$ {#eq:wint-branch-weight}
 
-Restringiamo di nuovo a $U(n - 2)$ e così via fino a $U(1)$, dove tutte le rappresentazioni irriducibili sono rette.
+Restringiamo poi a $U(n - 2)$, e così via fino a $U(1)$, dove tutte le rappresentazioni irriducibili sono rette.
 
 ::: definition def:wint-gelfand-tsetlin (Schema)
 Uno **schema di Gelfand-Tsetlin** con prima riga $\lambda = (\lambda_1, \dots, \lambda_n)$ è un triangolo di interi con righe di lunghezza $n, n - 1, \dots, 1$ e con $\lambda$ come prima riga, in cui due righe consecutive qualsiasi soddisfano l'@eq:wint-interlace.
@@ -64,16 +64,16 @@ Uno **schema di Gelfand-Tsetlin** con prima riga $\lambda = (\lambda_1, \dots, \
 ::: lean def:wint-gelfand-tsetlin
 :::
 
-Quindi la dimensione di $V(\lambda)$ è il numero degli schemi con prima riga $\lambda$. Per l'@eq:wint-branch-weight, lo schema con righe $r_n = \lambda, r_{n-1}, \dots, r_1$ sta in un vettore di peso $\mu$ con
+Quindi la dimensione di $V(\lambda)$ è il numero degli schemi con prima riga $\lambda$. Per l'@eq:wint-branch-weight, allo schema con righe $r_n = \lambda, r_{n-1}, \dots, r_1$ corrisponde un vettore di peso $\mu$ con
 $$ \mu_k = |r_k| - |r_{k-1}| , \qquad |r_0| = 0 . $$ {#eq:wint-pattern-weight}
-Quindi la molteplicità di $\mu$ è il numero degli schemi con questo peso. Le $V(\mu)$ nel @thm:wint-branching sono a due a due diverse. Quindi la catena $U(1) \subset \dots \subset U(n)$ determina le rette, e $V(\lambda)$ ha una base ortogonale con un vettore per ogni schema, unico a meno di fattori.
+Quindi la molteplicità di $\mu$ è il numero degli schemi con questo peso. Le $V(\mu)$ nel @thm:wint-branching sono a due a due diverse. Quindi la catena $U(1) \subset \dots \subset U(n)$ determina le rette, e $V(\lambda)$ ha una base ortogonale con un vettore per ogni schema, determinato a meno di fattori.
 
 ::: example ex:wint-patterns (La rappresentazione di dimensione 8)
 Per $\lambda = (2, 1, 0)$ la seconda riga $(p, q)$ soddisfa $2 \ge p \ge 1 \ge q \ge 0$. Questo dà $V(2, 1)$, $V(2, 0)$, $V(1, 1)$ e $V(1, 0)$, e $8 = 2 + 3 + 1 + 2$ (@fig:wint-pattern). Su $SU(3)$ il peso $(1, 1, 1)$ è $0$, quindi questa è la rappresentazione di dimensione $8$ dell'@ex:wint-characters.
 :::
 
 ::: figure fig:wint-pattern {fig=g12-wint-pattern width=1.0}
-Gli otto schemi con prima riga $(2, 1, 0)$, in quattro gruppi secondo la seconda riga. I gruppi sono le parti di $V(2, 1, 0)$ rispetto a $U(2)$, e hanno dimensioni $2$, $3$, $1$ e $2$. Sotto ogni schema è indicato il suo peso. Il peso $(1, 1, 1)$ compare due volte.
+Gli otto schemi con prima riga $(2, 1, 0)$, in quattro gruppi in base alla seconda riga. I gruppi sono le parti di $V(2, 1, 0)$ rispetto a $U(2)$, e hanno dimensioni $2$, $3$, $1$ e $2$. Sotto ogni schema c'è il suo peso. Il peso $(1, 1, 1)$ compare due volte.
 :::
 
 ## Le parti delle potenze tensoriali
@@ -81,8 +81,8 @@ Gli otto schemi con prima riga $(2, 1, 0)$, in quattro gruppi secondo la seconda
 Il gruppo $W$ permuta $\theta_1, \dots, \theta_n$, quindi
 $$ (e^{\theta_1} + \dots + e^{\theta_n})\,A_{\lambda + \rho} = \sum_{w, j} \det(w)\,e^{w(\lambda + \rho) + w\theta_j} = \sum_{j=1}^n A_{\lambda + \theta_j + \rho} . $$ {#eq:wint-add-box}
 Se $\lambda + \theta_j$ non è dominante, allora $\lambda_{j-1} = \lambda_j$. In questo caso una trasposizione fissa $\lambda + \theta_j + \rho$ e il termine è $0$. Quindi
-$$ V(\lambda) \otimes \mathbb{C}^n \cong \bigoplus_j V(\lambda + \theta_j) , \qquad \text{per ogni } j \text{ con } \lambda + \theta_j \text{ dominant} . $$ {#eq:wint-pieri}
-Si comincia con $\lambda = 0$ e si ripete questa operazione $k$ volte. La molteplicità di $V(\lambda)$ in $(\mathbb{C}^n)^{\otimes k}$ è il numero $f^\lambda$ dei modi da $0$ a $\lambda$ che aggiungono $1$ a una componente in ogni passo e passano solo per pesi dominanti. Per l'@eq:wint-squares
+$$ V(\lambda) \otimes \mathbb{C}^n \cong \bigoplus_j V(\lambda + \theta_j) , \qquad \text{per ogni } j \text{ con } \lambda + \theta_j \text{ dominante} . $$ {#eq:wint-pieri}
+Comincia con $\lambda = 0$ e ripeti questa operazione $k$ volte. La molteplicità di $V(\lambda)$ in $(\mathbb{C}^n)^{\otimes k}$ è il numero $f^\lambda$ dei modi da $0$ a $\lambda$ che aggiungono $1$ a una componente in ogni passo e passano solo per pesi dominanti. Per l'@eq:wint-squares
 $$ M_k(n) = \sum_{|\lambda| = k, \, \lambda_n \ge 0} (f^\lambda)^2 . $$ {#eq:wint-paths}
 Per $n = 3$ e $k = 4$ i numeri $f^\lambda$ sono $1$, $3$, $2$ e $3$ per $\lambda = (4, 0, 0)$, $(3, 1, 0)$, $(2, 2, 0)$ e $(2, 1, 1)$. Quindi $M_4(3) = 1 + 9 + 4 + 9 = 23$. Questo è ciò che contano le medie.
 

@@ -11,7 +11,7 @@ reviewed_by: ""
 - Un carattere irriducibile è $A_{\lambda + \rho}/A_\rho$ (@thm:wint-character-formula).
 - Le rappresentazioni irriducibili corrispondono ai pesi dominanti in $X^*(T)$ (@thm:wint-highest-weight).
 - La dimensione è un prodotto sulle radici positive (@cor:wint-dimension).
-- Sotto $U(n - 1)$ la rappresentazione $V(\lambda)$ si scompone nelle $V(\mu)$ che stanno tra le componenti di $\lambda$ (@thm:wint-branching). La sua dimensione è il numero degli schemi.
+- Rispetto a $U(n - 1)$ la rappresentazione $V(\lambda)$ si scompone nelle $V(\mu)$ i cui pesi stanno tra le componenti di $\lambda$ (@thm:wint-branching). La sua dimensione è il numero degli schemi.
 - I coefficienti matriciali di $V(\lambda)$ sono autofunzioni di $-\Omega$ con autovalore $c_\lambda$ (@prop:wint-laplacian). $V(\lambda)$ è lo spazio $\Gamma(\lambda)$ delle funzioni su $G$ (@thm:wint-borel-weil).
 - Caratteri e prodotti tensoriali si calcolano con numeri interi (@alg:wint-character, @alg:wint-tensor).
 

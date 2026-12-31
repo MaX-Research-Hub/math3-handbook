@@ -13,16 +13,16 @@ Un programma può memorizzare un carattere come una tabella da pesi a interi, se
 Sia $n$ la tabella di $e^{-\rho}A_{\lambda + \rho}$. Per l'@eq:wint-a-rho dobbiamo dividere per $1 - e^{-\alpha}$ per ogni $\alpha \in \Phi^+$. Se $q$ è il quoziente, allora $q(\mu) - q(\mu + \alpha) = n(\mu)$. Quindi
 $$ q(\mu) = \sum_{j \ge 0} n(\mu + j\alpha) . $$ {#eq:wint-division}
 
-::: algorithm alg:wint-character (I pesi con le loro multiplicity)
+::: algorithm alg:wint-character (I pesi con le loro molteplicità)
 In ingresso: una base del sistema di radici e un peso dominante $\lambda$.
 In uscita: la tabella di $\chi_\lambda$.
 
-1. Trova i punti $w(\lambda + \rho)$ con i segni $\det(w)$: parti da $\lambda + \rho$ e applica gli $s_i$ finché non appare nulla di nuovo. Ogni passo cambia il segno.
+1. Trova i punti $w(\lambda + \rho)$ con i segni $\det(w)$: parti da $\lambda + \rho$ e applica gli $s_i$ finché non compare niente di nuovo. Ogni passo cambia il segno.
 2. Sia $n$ la tabella con valore $\det(w)$ in $w(\lambda + \rho) - \rho$.
-3. Per ogni radice positiva $\alpha$ sostituisci $n$ con le somme @eq:wint-division.
+3. Per ogni radice positiva $\alpha$ sostituisci $n$ con le somme dell'@eq:wint-division.
 :::
 
-Per il @lem:wint-dominant i punti nel passo 1 sono tutti distinti, quindi i segni sono ben definiti. Dopo ogni divisione la tabella è finita: il prodotto del carattere con i fattori rimasti è una somma finita, e un quoziente per $1 - e^{-\alpha}$ con un numero finito di termini è unico. Nell'elenco `Orbit` esegue il passo 1.
+Per il @lem:wint-dominant i punti nel passo 1 sono tutti distinti, quindi i segni sono ben definiti. Dopo ogni divisione la tabella è finita: il prodotto del carattere con i fattori rimasti è una somma finita, e un quoziente per $1 - e^{-\alpha}$ con un numero finito di termini è unico. Nel codice `Orbit` esegue il passo 1.
 
 ```go file=examples/G12/weyl/weyl.go region=character
 func (g Group) Character(lambda Weight) map[Weight]int {
@@ -54,20 +54,20 @@ func (g Group) divide(n map[Weight]int, alpha Weight) map[Weight]int {
 }
 ```
 
-Le chiavi sono in ordine decrescente, quindi una somma parte dall'inizio della sua riga nella direzione $\alpha$. I test confrontano la somma delle multiplicity con il @cor:wint-dimension per $SU(n)$ con $n \le 5$, $Sp(n)$ con $n \le 4$, $SO(m)$ con $m \le 9$ e $G_2$. Per $SO(m)$ il programma verifica anche quali pesi stanno in $X^*(T)$.
+Le chiavi sono in ordine decrescente, quindi una somma parte dall'inizio della sua riga nella direzione $\alpha$. I test confrontano la somma delle molteplicità con il @cor:wint-dimension per $SU(n)$ con $n \le 5$, $Sp(n)$ con $n \le 4$, $SO(m)$ con $m \le 9$ e $G_2$. Per $SO(m)$ il programma verifica anche quali pesi stanno in $X^*(T)$.
 
 ## Prodotti tensoriali
 
-Un modo di scomporsi $V(\lambda) \otimes V(\mu)$ consiste nel togliere i pesi massimi: trova un peso massimo nel prodotto dei due caratteri, sottrai il carattere della sua rappresentazione e ripeti. C'è un modo più veloce. Come nell'@eq:wint-add-box
+Un modo di scomporre $V(\lambda) \otimes V(\mu)$ è togliere i pesi massimi: trova un peso massimo nel prodotto dei due caratteri, sottrai il carattere della sua rappresentazione e ripeti. C'è un modo più veloce. Come nell'@eq:wint-add-box
 $$ \chi_\lambda\,A_{\mu + \rho} = \sum_\nu (\dim V(\lambda)_\nu)\,A_{\mu + \nu + \rho} , $$ {#eq:wint-tensor}
-perché $W$ permuta i pesi $\nu$ di $V(\lambda)$ e mantiene le multiplicity. Questa è @lem:wchf-tensor per il gruppo. Il primo membro è $\sum_\kappa n_\kappa A_{\kappa + \rho}$, dove $n_\kappa$ è la multiplicity di $V(\kappa)$ nel prodotto.
+perché $W$ permuta i pesi $\nu$ di $V(\lambda)$ e conserva le molteplicità. Questo è il @lem:wchf-tensor per il gruppo. Il primo membro è $\sum_\kappa n_\kappa A_{\kappa + \rho}$, dove $n_\kappa$ è la molteplicità di $V(\kappa)$ nel prodotto.
 
 ::: algorithm alg:wint-tensor (Le parti di un prodotto tensoriale)
 In ingresso: pesi dominanti $\lambda$ e $\mu$.
-In uscita: le multiplicity $n_\kappa$ delle $V(\kappa)$ in $V(\lambda) \otimes V(\mu)$.
+In uscita: le molteplicità $n_\kappa$ delle $V(\kappa)$ in $V(\lambda) \otimes V(\mu)$.
 
-1. Calcola i pesi $\nu$ di $V(\lambda)$ con le loro multiplicity $m$.
-2. Per ogni $\nu$ sia $x = \mu + \nu + \rho$. Applica un $s_i$ con $x(\alpha_i^\vee) < 0$ finché non ce ne sono più, e cambia il segno ogni volta. Se qualche $x(\alpha_i^\vee)$ è $0$, allora $A_x = 0$ e $\nu$ non contribuisce.
+1. Calcola i pesi $\nu$ di $V(\lambda)$ con le loro molteplicità $m$.
+2. Per ogni $\nu$ sia $x = \mu + \nu + \rho$. Applica un $s_i$ con $x(\alpha_i^\vee) < 0$ finché non ce ne sono più, e cambia il segno ogni volta. Se qualche $x(\alpha_i^\vee)$ è $0$, allora $A_x = 0$ e $\nu$ non dà contributo.
 3. Altrimenti aggiungi $\pm m$ a $n_{x - \rho}$.
 :::
 
@@ -104,7 +104,7 @@ func (g Group) toChamber(x *Weight) int {
 }
 ```
 
-Il passo 2 termina, perché ogni $s_i$ rende $x$ maggiore nell'ordine e l'orbita è finita. Nei test tutti e due i metodi concordano per tutti i gruppi di grado al più $3$ nell'elenco e per pesi piccoli. Alcuni risultati, con le rappresentazioni denominate per le loro dimensioni:
+Il passo 2 termina, perché ogni $s_i$ rende $x$ maggiore nell'ordine e l'orbita è finita. Nei test tutti e due i metodi concordano per tutti i gruppi di rango al più $3$ nell'elenco e per pesi piccoli. Alcuni risultati, con le rappresentazioni indicate dalle loro dimensioni:
 
 | Gruppo | Prodotto | Parti |
 | --- | --- | --- |
@@ -116,10 +116,10 @@ Il passo 2 termina, perché ogni $s_i$ rende $x$ maggiore nell'ordine e l'orbita
 
 ## Schemi e medie
 
-Il file `unitary.go` elenca gli schemi con una data prima riga. Per tutte le $66$ partizioni $\lambda$ di numeri fino a $6$ in al più $n$ parti, con $n = 2, 3, 4$, danno le stesse multiplicity dell'@alg:wint-character. La funzione `Moment` calcola $M_k(n)$ dall'@eq:wint-paths e i suoi valori riempiono la tabella della Sezione 9.1. Il test conta anche le permutazioni di $k$ elementi che non hanno una sottosuccessione crescente più lunga di $n$. Le due tabelle coincidono e l'Esercizio 15 spiega il perché.
+Il file `unitary.go` elenca gli schemi con una data prima riga. Per tutte le $66$ partizioni $\lambda$ di numeri fino a $6$ in al più $n$ parti, con $n = 2, 3, 4$, danno le stesse molteplicità dell'@alg:wint-character. La funzione `Moment` calcola $M_k(n)$ dall'@eq:wint-paths e i suoi valori riempiono la tabella della Sezione 9.1. Il test conta anche le permutazioni di $k$ elementi che non hanno una sottosuccessione crescente più lunga di $n$. Le due tabelle coincidono e l'Esercizio 15 spiega perché.
 
 ::: check chk:wint-computing
-1. Esegui @alg:wint-character a mano per $SU(2)$ e $\lambda = m\frac\alpha2$.
-2. Esegui @alg:wint-tensor per $SU(3)$ e $V(1, 0) \otimes V(1, 0)$.
+1. Esegui a mano l'@alg:wint-character per $SU(2)$ e $\lambda = m\frac\alpha2$.
+2. Esegui l'@alg:wint-tensor per $SU(3)$ e $V(1, 0) \otimes V(1, 0)$.
 3. Perché conviene prendere i pesi della rappresentazione più piccola nell'@alg:wint-tensor?
 :::

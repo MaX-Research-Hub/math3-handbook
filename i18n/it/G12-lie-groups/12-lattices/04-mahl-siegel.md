@@ -31,7 +31,7 @@ Quindi gli elementi non nulli di $\Lambda' = p(\Lambda)$ hanno lunghezza almeno 
 
 Scegli $v_j \in \Lambda$ con $p(v_j) = v_j'$ per $j \ge 2$. Gli elementi di $\Lambda$ nel nucleo di $p$ sono i multipli di $v_1$, perché $v_1$ è un vettore di lunghezza minima. Quindi $v_1, \dots, v_n$ è una base di $\Lambda$. Possiamo ancora aggiungere multipli di $v_1$ a $v_j$, e lo facciamo in modo che $|n_{1j}| \le \frac12$. Gli altri numeri $a_i$, $n_{ij}$ con $i \ge 2$ sono quelli della base $v_2', \dots, v_n'$. Questo conclude l'induzione.
 
-Se la base ha l'orientazione sbagliata, sostituisci $v_n$ con $-v_n$. Allora cambiano solo $k_n$ e i segni degli $n_{in}$. Per covolume $1$ la matrice $g$ con queste colonne sta in $SL(n, \mathbb{R})$ e in $\mathfrak{S}$.
+Se la base ha l'orientamento sbagliato, sostituisci $v_n$ con $-v_n$. Allora cambiano solo $k_n$ e i segni degli $n_{in}$. Per covolume $1$ la matrice $g$ con queste colonne sta in $SL(n, \mathbb{R})$ e in $\mathfrak{S}$.
 :::
 
 ::: corollary cor:mahl-hermite (Limite di Hermite) {lean="none: the proof needs the reduction to a Siegel set, which this library has not stated yet"}

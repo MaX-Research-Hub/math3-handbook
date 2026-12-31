@@ -1,0 +1,5 @@
+'line': 'retta'
+'circle': 'arco'
+'cycloid': 'cicloide'
+alt:
+  c8-varp-opening: 'Tre guide scendono dall''origine in alto a sinistra fino a un punto comune in basso a destra: una retta, sotto una cicloide che termina in modo orizzontale, e più in basso un arco di circonferenza. Due punti su ogni guida indicano la posizione della perlina dopo 0.4 e 0.8 secondi. In tutti e due i momenti la perlina sulla retta è ben più indietro delle altre due.'

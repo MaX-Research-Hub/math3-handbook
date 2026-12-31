@@ -1,0 +1,6 @@
+'$\text{distance from the axis}$': '$\text{distanza dall''asse}$'
+'$\text{middle axis}$': '$\text{asse medio}$'
+'$\text{first axis}$': '$\text{primo asse}$'
+'$\text{third axis}$': '$\text{terzo asse}$'
+alt:
+  c8-rigb-stability: 'Distanze su scala logaritmica nel tempo, da 0 a 20. La curva per l''asse medio parte da 10^-3 e subito cresce lungo una retta, parallela a una retta tratteggiata di pendenza sigma, finché non si appiattisce intorno a 2 per t = 15. Le curve per il primo e il terzo asse restano comprese tra 0.8 e 1.5 volte 10^-3.'

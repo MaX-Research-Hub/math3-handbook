@@ -1,0 +1,3 @@
+'$\text{distance}$': '$\text{distanza}$'
+alt:
+  c8-lagm-chaos: 'Due riquadri in funzione del tempo, da 0 a 40. Nel primo, due curve per l''angolo theta due coincidono fino a circa tempo 25 e poi si separano. Nel secondo, la distanza tra i due moti cresce, su scala logaritmica, da dieci alla meno otto a più di uno, e attraversa una linea tratteggiata a dieci alla meno due vicino al tempo 20.5.'

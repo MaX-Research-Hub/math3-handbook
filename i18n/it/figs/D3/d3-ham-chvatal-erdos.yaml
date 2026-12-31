@@ -1,0 +1,2 @@
+alt:
+  d3-ham-chvatal-erdos: 'Una circonferenza con quattordici punti rappresenta il ciclo C. Un punto x a sinistra, fuori dalla circonferenza, invia tre cammini a tre punti colorati u1, u2, u3 sulla circonferenza. Il punto successivo a ciascuno di essi lungo la circonferenza è vuoto. Una linea tratteggiata unisce i punti vuoti successivi a u1 e a u2.'

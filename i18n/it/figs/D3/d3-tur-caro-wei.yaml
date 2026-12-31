@@ -1,0 +1,2 @@
+alt:
+  d3-tur-caro-wei: 'Un grafo con otto vertici disposti in una fila di triangolini e un vertice pendente a sinistra. Ogni vertice porta un numero da 1 a 8, il suo posto in un ordine casuale. Tre vertici, numerati 1, 2 e 3, sono colorati: ciascuno di loro ha un numero minore di tutti i suoi vicini.'

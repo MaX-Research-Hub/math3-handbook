@@ -1,0 +1,2 @@
+alt:
+  d3-srg-friendship-proof: 'Quattro file. Il vertice superiore u è unito a tre vertici x1, x2, x3. Ciascun x_i è unito al vertice immagine di x_i immediatamente sotto di esso, e i tre vertici immagine di x_i sono uniti al vertice inferiore v. Gli archi che collegano gli x_i alle loro immagini sono colorati.'

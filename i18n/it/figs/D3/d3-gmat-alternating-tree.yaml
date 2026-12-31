@@ -1,0 +1,2 @@
+alt:
+  d3-gmat-alternating-tree: 'Due alberi disegnati dall''alto verso il basso. L''albero di sinistra ha radice r con figli a1 e a2; a1 ha come figlio b1, a2 ha come figlio b2, b2 ha come figlio a3 e a3 ha come figlio b3. L''albero di destra ha radice r'' con figlio a4 e nipote b4. Le linee spesse sono gli archi dell''accoppiamento a1b1, a2b2, a3b3 e a4b4. I vertici pari sono punti pieni, quelli dispari sono cerchi vuoti. Una linea tratteggiata b3b4 unisce i due alberi, e una linea tratteggiata b1b3 si trova all''interno dell''albero di sinistra.'

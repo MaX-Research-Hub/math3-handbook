@@ -1,0 +1,2 @@
+alt:
+  d3-ham-held-karp: 'A sinistra: un grafo su cinque punti da 0 a 4, un pentagono con le corde 1 3 e 2 4. A destra: una tabella con quindici righe, una per ogni insieme che contiene 0, da {0, 1} a {0, 1, 2, 3, 4}, e quattro colonne per l''ultimo vertice, da 1 a 4. I punti contrassegnano le coppie raggiungibili. Nell''ultima riga i punti in corrispondenza di 1 e 4 sono colorati, poiché 1 e 4 sono vicini di 0.'

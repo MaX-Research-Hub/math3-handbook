@@ -1,0 +1,5 @@
+'(a)~the first path': '(a)~il primo cammino'
+'(b)~the residual graph': '(b)~il grafo residuo'
+'(c)~two disjoint paths': '(c)~due cammini disgiunti'
+alt:
+  d3-kcon-augment: 'Tre disegni di sei punti s, a, c, d, b, t con frecce. A sinistra: le frecce da s a a, da s a c, da a a b, da a a d, da c a b, da b a t e da d a t, con il cammino s, a, b, t con linee spesse. Al centro: il grafo residuo, in cui le frecce di quel cammino puntano all''indietro; il cammino s, c, b, a, d, t è con linee spesse e usa la freccia da b a a. A destra: due cammini con linee spesse, s, a, d, t e s, c, b, t, e la freccia da a a b ora è sottile.'

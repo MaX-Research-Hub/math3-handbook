@@ -1,0 +1,4 @@
+'(a)~a perfect elimination order': '(a)~ordine di eliminazione perfetta'
+'(b)~$\omega(G) = 4$ colors': '(b)~$\omega(G) = 4$ colori'
+alt:
+  d3-vcol-chordal: 'Due disegni di un grafo con otto vertici: un triangolo a sinistra, quattro vertici uniti a due a due al centro, un triangolo a destra, e un arco aggiuntivo dal vertice superiore centrale al triangolo di destra. (a) Ogni vertice indica la sua posizione da 1 a 8 in un ordine di eliminazione perfetta. (b) Ogni vertice indica il suo colore, da 1 a 4.'

@@ -1,0 +1,2 @@
+alt:
+  d3-vcol-mycielski: 'Tre file. La riga inferiore è un cammino di cinque dischi da v1 a v5 colorati 1, 2, 1, 2, 3, con un arco sotto che riporta da v5 a v1. La riga centrale ha cinque dischi da u1 a u5 con gli stessi colori; ogni u_i ha archi verso i due vicini di v_i. Il disco superiore w, di colore 4, è unito a tutti e cinque i dischi della riga centrale.'

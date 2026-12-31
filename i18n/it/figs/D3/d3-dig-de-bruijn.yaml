@@ -1,0 +1,2 @@
+alt:
+  d3-dig-de-bruijn: 'Quattro punti etichettati 00, 01, 10 e 11 disposti a rombo, con 00 a sinistra e 11 a destra, e un laccio su ciascuno di questi due. Le frecce vanno da 00 a 01, da 01 a 11, da 11 a 10, da 10 a 00, e in entrambe le direzioni tra 01 e 10. Ogni freccia e ogni laccio porta un numero da 1 a 8.'

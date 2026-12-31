@@ -1,0 +1,4 @@
+'(a)~$G$, with $\deg u < \deg v$': '(a)~$G$, con $\deg u < \deg v$'
+'(b)~$u$ made a copy of $v$': '(b)~$u$ diventa una copia di $v$'
+alt:
+  d3-tur-symmetrization: 'Due riquadri con sei punti. (a) Un punto v a sinistra è unito a tre punti a, b, c in una colonna centrale; un punto u a destra è unito solo a un punto d sopra di esso, e d è unito a a e b. (b) L''arco da u a d è disegnato tratteggiato e grigio, e ora u è unito a a, b e c con archi colorati, come v.'

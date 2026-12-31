@@ -1,0 +1,2 @@
+alt:
+  d3-gmx-tutte-matrix: 'A sinistra: una matrice quattro per quattro T con zeri sulla diagonale, x12, x13, x14, x23, x24, x34 sopra di essa e gli stessi elementi con il segno meno sotto di essa. A destra: tre quadrati con vertici 1, 2, 3, 4, ciascuno con due archi colorati che coprono i quattro vertici, etichettati x12 x34, meno x13 x24, e x14 x23.'

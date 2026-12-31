@@ -1,0 +1,4 @@
+'(a)~the order': '(a)~l''ordine'
+'(b)~greedy in the order': '(b)~algoritmo goloso'
+alt:
+  d3-vcol-brooks: 'Due disegni del grafo di Petersen. (a) Tre vertici esterni hanno un nome: x in alto e i suoi vicini esterni y e z, che occupano i posti 1 e 2; gli altri archi di un albero di ricerca da x sono spessi, il resto è sottile e tratteggiato, e ogni vertice mostra il suo posto nell''ordine, con x per ultimo, con il 10. (b) I colori golosi in quell''ordine: y e z ricevono entrambi il colore 1, e bastano tre colori.'

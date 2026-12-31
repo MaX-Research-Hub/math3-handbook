@@ -1,0 +1,2 @@
+alt:
+  d3-fctr-euler-split: 'A sinistra: sei punti da 0 a 5 disposti su un esagono, ognuno unito a tutti tranne che a quello opposto, e ogni linea porta una freccia secondo un circuito euleriano. A destra: una fila superiore di punti da 0+ a 5+ e una fila inferiore da 0- a 5-, con una linea da u+ a v- per ogni freccia da u a v. Sei di queste linee sono spesse e formano un accoppiamento perfetto.'

@@ -1,0 +1,4 @@
+'(a)~six stars with centre $v$': '(a)~sei stelle con centro $v$'
+'(b)~two stars with leaves $x, y$': '(b)~due stelle con foglie $x, y$'
+alt:
+  d3-tur-kst: 'Due riquadri. (a) Un punto v sopra una fila di quattro punti, unito a tutti e quattro; gli archi verso il primo e il terzo punto sono spessi e colorati, una stella con due foglie. (b) Due punti x e y sotto tre punti c1, c2, c3. I punti c1 e c2 sono uniti sia a x sia a y con archi spessi colorati; c3 è unito solo a x.'

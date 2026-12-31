@@ -1,0 +1,2 @@
+alt:
+  d3-gmat-gallai-edmonds: 'Undici punti in tre colori. Nel primo colore, l''insieme D: un triangolo d1, d2, d3 e due punti singoli d4 e d5. Nel secondo colore, l''insieme A: i punti a1 e a2. Nel terzo colore, l''insieme C: un quadrato c1, c2, c3, c4. Il punto a1 è unito a d1, d4 e c1; il punto a2 è unito a d4, d5 e c4.'

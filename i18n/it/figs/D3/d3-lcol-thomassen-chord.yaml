@@ -1,0 +1,4 @@
+'(a)~first $G_1$, from $v_1$ and $v_2$': '(a)~prima $G_1$, da $v_1$ e $v_2$'
+'(b)~then $G_2$, from $v_3$ and $v_6$': '(b)~poi $G_2$, da $v_3$ e $v_6$'
+alt:
+  d3-lcol-thomassen-chord: 'Due riquadri con la quasi-triangolazione della figura precedente. (a) La parte sotto la corda da v3 a v6, con il ciclo esterno v1, v2, v3, v6, v7 disegnato con linee spesse, il punto a all''interno e v1, v2 riempiti; la parte superiore è in grigio. (b) La parte sopra la corda, con il ciclo esterno v3, v4, v5, v6 disegnato con linee spesse e b, c all''interno; v3 e v6 sono ora riempiti con i colori che hanno ricevuto in (a), e la parte inferiore è in grigio.'

@@ -1,0 +1,4 @@
+'(a)~before': '(a)~prima'
+'(b)~after the rotation': '(b)~dopo la rotazione'
+alt:
+  d3-ecol-rotation: 'Due riquadri con il ventaglio di u: archi da u a v0, v1, v2 e corti tratti in v0, v1, v2, con i colori liberi tra parentesi graffe. (a) Prima: uv0 è tratteggiato grigio, uv1 ha il primo colore e uv2 il secondo. (b) Dopo: uv0 ha il primo colore, uv1 il secondo e uv2 il quarto; i tre archi del ventaglio sono spessi.'

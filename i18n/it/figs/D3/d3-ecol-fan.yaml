@@ -1,0 +1,2 @@
+alt:
+  d3-ecol-fan: 'Un punto u in basso con archi verso v1 e v2, nel primo e nel secondo colore, e un arco grigio tratteggiato verso v0 a sinistra. Corti tratti di altri colori partono da v0, v1 e v2. Piccole graffe indicano i colori liberi: 3 e 4 in u, 1 e 4 in v0, 2 in v1, 1 in v2. Un cammino parte da v1 e sale fino a y e poi a z.'

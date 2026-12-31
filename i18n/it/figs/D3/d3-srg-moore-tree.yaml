@@ -1,0 +1,2 @@
+alt:
+  d3-srg-moore-tree: 'Un albero disegnato verso il basso: in alto il vertice v, sotto di esso tre vertici, e sotto ciascuno di questi due vertici, sei in tutto nella riga inferiore. Sei curve tratteggiate sotto la riga inferiore uniscono i sei vertici inferiori in un unico ciclo; i due figli di ciascun vertice centrale sono opposti su tale ciclo.'

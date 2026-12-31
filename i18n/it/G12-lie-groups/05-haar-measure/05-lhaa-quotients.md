@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Le rotazioni muovono la sfera $S^2$, e i moti muovono le rette del piano. Tutti e due sono spazi $G/H$. Quando $G/H$ ammette una misura preservata da $G$, e come si relaziona con $\mu_G$ e $\mu_H$?
+Le rotazioni muovono la sfera $S^2$, e i moti muovono le rette del piano. Tutti e due sono spazi $G/H$. Quando $G/H$ ha una misura preservata da $G$, e come si relaziona con $\mu_G$ e $\mu_H$?
 
 Sia $H$ un sottogruppo chiuso di $G$ e $\pi \colon G \to G/H$ l'applicazione verso le [[coset|cosets]]. Per il @thm:gsub-quotient $G/H$ è una varietà. Una misura di Radon $\lambda$ su $G/H$ è $G$-invariante se $\lambda(gA) = \lambda(A)$ per ogni $g \in G$ e ogni insieme di Borel $A$. Sia $C_c(M)$ lo spazio delle funzioni reali continue a supporto compatto su $M$.
 
@@ -48,7 +48,7 @@ L'ultimo passaggio è @eq:lhaa-right-translate. Scambiamo di nuovo. Per la condi
 
 Quindi $f^H \mapsto \int f \, d\mu_G$ è una funzionale lineare su $C_c(G/H)$. È positiva per il @lem:lhaa-fiber, e $G$ la conserva. La misura $\lambda$ del @thm:rmk-riesz è invariante per l'unicità ivi, e l'@eq:lhaa-weil vale per $f \in C_c(G)$.
 
-*Funzioni di Borel.* Sia $A \subseteq G$ un insieme di Borel. Per il @thm:fub-tonelli su $G \times H$ la funzione $g \mapsto \int_H 1_A(gh) \, dh$ è di Borel. È costante sui classe laterale e $\pi$ ha sezioni locali lisce per il @thm:gsub-bundle, quindi è una funzione di Borel su $G/H$. Quindi il secondo membro dell'@eq:lhaa-weil con $f = 1_A$ è una misura in $A$. Per $A$ compatta essa è finita, poiché $1_A \le f$ per qualche $f \in C_c(G)$. Quindi è una misura di Radon (@thm:rmk-regular) con le stesse integrali su $C_c(G)$ di $\mu_G$, e è $\mu_G$. Questo dà la formula per somme di funzioni indicatrici con fattori $\ge 0$, e per limiti monotoni per tutte le funzioni di Borel $f \ge 0$.
+*Funzioni di Borel.* Sia $A \subseteq G$ un insieme di Borel. Per il @thm:fub-tonelli su $G \times H$ la funzione $g \mapsto \int_H 1_A(gh) \, dh$ è di Borel. È costante sui classe laterale e $\pi$ ha sezioni locali lisce per il @thm:gsub-bundle, quindi è una funzione di Borel su $G/H$. Quindi il secondo membro dell'@eq:lhaa-weil con $f = 1_A$ è una misura in $A$. Per $A$ compatta essa è finita, poiché $1_A \le f$ per qualche $f \in C_c(G)$. Quindi è una misura di Radon (@thm:rmk-regular) con le stesse integrali su $C_c(G)$ di $\mu_G$, ed è $\mu_G$. Questo dà la formula per somme di funzioni indicatrici con fattori $\ge 0$, e per limiti monotoni per tutte le funzioni di Borel $f \ge 0$.
 :::
 
 ::: figure fig:lhaa-fibres {fig=g12-lhaa-fibres width=1.0}
@@ -77,6 +77,6 @@ Sessanta rette casuali che incontrano il disco di raggio $1$. L'angolo $\varphi$
 
 ::: check chk:lhaa-quotients
 1. Sia $G = \mathbb{R}^2$ e $H = \mathbb{Z}^2$. Qual è $\lambda$ sul toro $G/H$, e che cosa dice l'@eq:lhaa-weil?
-2. Sia $H$ un sottogruppo normale chiuso di $G$. Dimostra che $G/H$ ammette una misura invariante, quindi $\Delta_G = \Delta_H$ su $H$.
+2. Sia $H$ un sottogruppo normale chiuso di $G$. Dimostra che $G/H$ ha una misura invariante, quindi $\Delta_G = \Delta_H$ su $H$.
 3. Scegli due punti uniformi e indipendenti sulla circonferenza di raggio $r$ e uniscili con una retta. Questa è la legge dell'@ex:lhaa-lines?
 :::

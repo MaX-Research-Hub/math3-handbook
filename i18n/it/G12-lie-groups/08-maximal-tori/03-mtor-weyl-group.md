@@ -25,7 +25,7 @@ Sia $T$ un toro massimale di un gruppo di Lie compatto $G$. Allora l'algebra di 
 ::: proof
 Per il @cor:gsub-centralizer il gruppo $N(T)$ è chiuso, e la sua algebra di Lie è composta dagli $X \in \mathfrak{g}$ tali che $[X, \mathfrak{t}] \subseteq \mathfrak{t}$. Sia $X$ un tale elemento. Per il @thm:lhaa-averaging esiste un prodotto scalare su $\mathfrak{g}$ che $\operatorname{Ad}(G)$ lascia invariante, e che soddisfa l'@eq:lhaa-invariant. Per $H, H' \in \mathfrak{t}$
 $$ \langle [X, H], H' \rangle = -\langle [H, X], H' \rangle = \langle X, [H, H'] \rangle = 0 . $$
-Possiamo prendere $H' = [X, H]$, che sta in $\mathfrak{t}$. Quindi $[X, H] = 0$ per ogni $H \in \mathfrak{t}$, e $\mathfrak{t} + \mathbb{R}X$ è una sott'algebra abeliana. Per la @prop:mtor-maximal $\mathfrak{t}$ è abeliana massimale, quindi $X \in \mathfrak{t}$.
+Possiamo prendere $H' = [X, H]$, che sta in $\mathfrak{t}$. Quindi $[X, H] = 0$ per ogni $H \in \mathfrak{t}$, e $\mathfrak{t} + \mathbb{R}X$ è una sottoalgebra abeliana. Per la @prop:mtor-maximal $\mathfrak{t}$ è abeliana massimale, quindi $X \in \mathfrak{t}$.
 
 Quindi $T$ è un sottogruppo connesso di $N(T)$ della stessa dimensione, quindi $T$ è aperto in $N(T)$. Le sue classi laterali sono aperte, disgiunte e coprono il gruppo compatto $N(T)$. Quindi sono in numero finito.
 :::
@@ -39,7 +39,7 @@ Sia $G = U(n)$ e sia $T$ il toro diagonale. Prendi $t \in T$ con $n$ elementi di
 ::: example ex:mtor-weyl-su2 (La circonferenza in $SU(2)$ e in $SO(3)$)
 Sia $T$ il gruppo delle $d(t) = \operatorname{diag}(e^{it}, e^{-it})$ in $SU(2)$, e sia
 $$ J = \begin{pmatrix} 0 & 1 \\ -1 & 0 \end{pmatrix} , \qquad J\,d(t)\,J^{-1} = d(-t) , \qquad J^2 = -I . $$ {#eq:mtor-j}
-Con l'argomento dell'esempio precedente $N(T) = T \cup TJ$. Quindi $W$ ha due elementi, e quello non banale è $t \mapsto t^{-1}$ su $T$.
+Con il ragionamento dell'esempio precedente $N(T) = T \cup TJ$. Quindi $W$ ha due elementi, e quello non banale è $t \mapsto t^{-1}$ su $T$.
 
 In $SO(3)$ sia $T$ il gruppo delle rotazioni attorno all'asse $z$. Una rotazione in $N(T)$ manda l'asse di $T$ in se stesso. Se lascia fisso il vettore $(0, 0, 1)$, allora sta in $T$. Se cambia il segno di questo vettore, essa agisce sul piano $z = 0$ con determinante $-1$, quindi è una riflessione. Allora è la rotazione di $180^\circ$ attorno a un asse orizzontale. Quindi $N(T)$ è composto da $T$ e da un'altra circonferenza (@fig:mtor-normalizer). È isomorfo a $O(2)$, con l'azione sul piano $z = 0$.
 :::

@@ -28,7 +28,7 @@ Possiamo supporre $U$ aperto. Per ogni $x \in G \setminus U$ esiste una rapprese
 Per un gruppo di Lie possiamo arrivare al nucleo $\{e\}$, perché una catena discendente di sottogruppi si arresta.
 
 ::: lemma lem:pewe-chain (Catene discendenti) {lean="none: the proof needs the closed subgroup theorem, which this library has not stated yet"}
-Sia $H_1 \supseteq H_2 \supseteq H_3 \supseteq \cdots$ una catena di sottogruppi chiusi di un gruppo di Lie compatto. Allora $H_j = H_{j+1}$ per ogni $j$ sufficientemente grande.
+Sia $H_1 \supseteq H_2 \supseteq H_3 \supseteq \cdots$ una catena di sottogruppi chiusi di un gruppo di Lie compatto. Allora $H_j = H_{j+1}$ per ogni $j$ abbastanza grande.
 :::
 
 ::: proof
@@ -36,11 +36,11 @@ Ogni $H_j$ è un gruppo di Lie compatto (@thm:gsub-closed-subgroup). Ha una dime
 :::
 
 ::: corollary cor:pewe-faithful (I gruppi di Lie compatti sono gruppi di matrici) {lean="none: the proof needs the Peter-Weyl theorem, which this library has not stated yet"}
-Ogni gruppo di Lie compatto $G$ ammette una rappresentazione fedele. Quindi $G$ è isomorfo a un sottogruppo chiuso di un qualche $U(n)$.
+Ogni gruppo di Lie compatto $G$ ha una rappresentazione fedele. Quindi $G$ è isomorfo a un sottogruppo chiuso di un qualche $U(n)$.
 :::
 
 ::: proof
-Sia $H_1 = G$, e si cominci dalla rappresentazione banale $V_0 = \mathbb{C}$. Se $H_j \ne \{e\}$, scegli $g \ne e$ in $H_j$ e una rappresentazione $V_j$ su cui $g$ non agisce come identità. Sia $H_{j+1}$ il nucleo di $V_j$ ristretta a $H_j$. Questo è un sottogruppo chiuso, e è più piccolo di $H_j$. Per il @lem:pewe-chain il processo si arresta, e può arrestarsi solo in un qualche $H_{r+1} = \{e\}$. Allora $V = V_0 \oplus \dots \oplus V_r$ è fedele.
+Sia $H_1 = G$, e si cominci dalla rappresentazione banale $V_0 = \mathbb{C}$. Se $H_j \ne \{e\}$, scegli $g \ne e$ in $H_j$ e una rappresentazione $V_j$ su cui $g$ non agisce come identità. Sia $H_{j+1}$ il nucleo di $V_j$ ristretta a $H_j$. Questo è un sottogruppo chiuso, ed è più piccolo di $H_j$. Per il @lem:pewe-chain il processo si arresta, e può arrestarsi solo in un qualche $H_{r+1} = \{e\}$. Allora $V = V_0 \oplus \dots \oplus V_r$ è fedele.
 
 Una base ortonormale di $V$ rispetto a un prodotto scalare invariante dà un omomorfismo continuo iniettivo $\rho \colon G \to U(n)$. La sua immagine è compatta, quindi è un sottogruppo chiuso e un gruppo di Lie. L'applicazione $\rho \colon G \to \rho(G)$ è una biiezione continua da uno spazio compatto a uno spazio metrico, quindi la sua inversa è continua. Tutti e due gli omomorfismi sono lisci per il @thm:gexp-continuous-smooth.
 :::

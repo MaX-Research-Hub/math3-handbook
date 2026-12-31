@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Il reticolo $SL(n, \mathbb{Z})$ non è cocompatto. L'aritmetica fornisce anche reticoli cocompatti, e il criterio di Mahler dimostra la compattezza in poche righe. Il dato di partenza è un'equazione senza soluzioni.
+Il reticolo $SL(n, \mathbb{Z})$ non è cocompatto. L'aritmetica dà anche reticoli cocompatti, e il criterio di Mahler dimostra la compattezza in poche righe. Il dato di partenza è un'equazione senza soluzioni.
 
 ::: lemma lem:mahl-no-zero (Un'equazione senza soluzioni)
 Se $x, y, z$ sono interi con $x^2 + y^2 = 3z^2$, allora $x = y = z = 0$.
@@ -48,7 +48,7 @@ Per il @lem:mahl-no-zero il teorema si applica a $Q = x^2 + y^2 - 3z^2$. Possiam
 
 Possiamo vedere questo quoziente. Le rette per $0$ su cui $Q$ è negativa sono i punti $(x, y, 1)$ con $x^2 + y^2 < 3$. Questo disco è un modello del piano iperbolico, e $H$ vi agisce per isometrie. Per un vettore $e$ con $Q(e) > 0$ la riflessione
 $$ s_e(v) = v - \frac{2B(v, e)}{Q(e)}e , \qquad B(v, w) = v_1w_1 + v_2w_2 - 3v_3w_3 , $$ {#eq:mahl-reflection}
-conserva $Q$, e $-s_e$ sta in $H$. Per $e = (1, -1, 0)$, $(0, 1, 0)$ e $(3, 0, 1)$ la matrice di $s_e$ ha entry intere. I tre specchi sono le rette $x = y$, $y = 0$ e $x = 1$ nel disco. Delimitano un triangolo con angoli $\frac\pi4$, $\frac\pi6$ e $\frac\pi2$ (@fig:mahl-anisotropic). Le sue immagini secondo $H_{\mathbb{Z}}$ ricoprono il disco senza sovrapposizioni, e ora lo dimostriamo. Il triangolo sta lontano dal bordo del disco, e è questa la compattezza del teorema.
+conserva $Q$, e $-s_e$ sta in $H$. Per $e = (1, -1, 0)$, $(0, 1, 0)$ e $(3, 0, 1)$ la matrice di $s_e$ ha entry intere. I tre specchi sono le rette $x = y$, $y = 0$ e $x = 1$ nel disco. Delimitano un triangolo con angoli $\frac\pi4$, $\frac\pi6$ e $\frac\pi2$ (@fig:mahl-anisotropic). Le sue immagini secondo $H_{\mathbb{Z}}$ ricoprono il disco senza sovrapposizioni, e ora lo dimostriamo. Il triangolo sta lontano dal bordo del disco, ed è questa la compattezza del teorema.
 
 Sia $o = (0, 0, 1)$, e sia $V$ l'insieme dei vettori $\pm ho$ con $h \in H_{\mathbb{Z}}$ la cui ultima coordinata è positiva. Per $p = (x, y, 1)$ nel disco e $v = (a, b, c)$ in $V$ si ha $-B(p, v) = 3c - ax - by$. Poiché $a^2 + b^2 = 3c^2 - 3$ e $x^2 + y^2 < 3$, questa quantità è positiva, e solo un numero finito di $v \in V$ danno un valore sotto un dato limite. Quindi qualche $v \in V$ dà il valore minimo.
 

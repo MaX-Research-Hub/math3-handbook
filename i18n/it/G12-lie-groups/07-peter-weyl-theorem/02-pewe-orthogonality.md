@@ -12,9 +12,9 @@ In questo capitolo un gruppo compatto è uno spazio metrico [[metric-space|metri
 - Un sottogruppo chiuso di un gruppo compatto è un gruppo compatto.
 - Il prodotto di infiniti contabili cerchi, con la metrica $\sum_i 2^{-i}|z_i - w_i|$, e gli interi $p$-adici $\mathbb{Z}_p$ sono gruppi compatti, e non sono gruppi di Lie (@ex:gexp-small-subgroups).
 
-Un tale gruppo ammette una misura di Haar a sinistra. Per un gruppo di Lie questa è il @thm:lhaa-haar. Per gli altri gruppi compatti prendiamo esistenza e unicità dal @thm:rmk-haar, che N6 enuncia senza dimostrazione. Normalizziamo la misura alla massa totale $1$, la chiamiamo $\mu_G$, e scriviamo $dg$ per essa. Quindi $\int_G f \, dg$ è la media di $f$. Un numero finito di traslazioni di un insieme aperto non vuoto copre $G$, quindi un tale insieme ha misura positiva.
+Un tale gruppo ha una misura di Haar a sinistra. Per un gruppo di Lie questa è il @thm:lhaa-haar. Per gli altri gruppi compatti prendiamo esistenza e unicità dal @thm:rmk-haar, che N6 enuncia senza dimostrazione. Normalizziamo la misura alla massa totale $1$, la chiamiamo $\mu_G$, e scriviamo $dg$ per essa. Quindi $\int_G f \, dg$ è la media di $f$. Un numero finito di traslazioni di un insieme aperto non vuoto copre $G$, quindi un tale insieme ha misura positiva.
 
-Questa misura non cambia sotto $g \mapsto ga$ né sotto $g \mapsto g^{-1}$. Per $a \in G$ la misura $A \mapsto \mu_G(Aa)$ è invariante a sinistra di massa totale $1$, quindi è $\mu_G$ per unicità. Quindi $A \mapsto \mu_G(A^{-1})$ è anch'essa invariante a sinistra, e è $\mu_G$ per lo stesso motivo.
+Questa misura non cambia sotto $g \mapsto ga$ né sotto $g \mapsto g^{-1}$. Per $a \in G$ la misura $A \mapsto \mu_G(Aa)$ è invariante a sinistra di massa totale $1$, quindi è $\mu_G$ per unicità. Quindi $A \mapsto \mu_G(A^{-1})$ è anch'essa invariante a sinistra, ed è $\mu_G$ per lo stesso motivo.
 
 Una rappresentazione di $G$ su $V$ è un omomorfismo continuo $\rho \colon G \to GL(V)$, come nella @def:sutw-representation. Qui $V$ è uno spazio vettoriale complesso di dimensione finita $d_V > 0$. Scrivi $gv$ per $\rho(g)v$. Un'applicazione lineare $S \colon V \to V'$ tra due rappresentazioni è una $G$-applicazione se $S(gv) = gS(v)$, e $V \cong V'$ significa che esiste una $G$-applicazione biiettiva. La media di un prodotto scalare su $G$ è un prodotto scalare invariante, per la dimostrazione del @thm:lhaa-averaging, che usa solo $\mu_G$. Scegli sempre un [[inner-product|prodotto scalare]] invariante su $V$, lineare nel secondo argomento. Come nel @cor:lhaa-complete-reducibility, $V$ è una somma ortogonale di rappresentazioni irriducibili.
 
@@ -102,7 +102,7 @@ $SU(2)$ agisce sulla complessificazione $\mathfrak{sl}(2, \mathbb{C})$ della sua
 Sui numeri reali la parte 4 è falsa. Il gruppo $SO(2)$ agisce su $\mathbb{R}^2$ senza una retta invariante, ma la media di $(2\cos t)^2$ è $2$. Su $\mathbb{C}$ lo spazio è una somma di due rette, con i caratteri $e^{it}$ e $e^{-it}$.
 :::
 
-Dal Capitolo 6 usiamo l'elenco per i gruppi di rotazione. Per il @thm:sutw-irreducible $SU(2)$ ha, per ogni $m \ge 0$, una rappresentazione irriducibile $V_m$ di dimensione $m + 1$, e nessuna altra. Consta dei polinomi omogenei di grado $m$, quindi $-I$ vi agisce come $(-1)^m$. Quindi $\widehat{SO(3)}$ consta delle $V_{2l}$ con $l \ge 0$, di dimensione $2l + 1$. Una rotazione di angolo $\theta$ ha lì il carattere
+Dal Capitolo 6 usiamo l'elenco per i gruppi di rotazione. Per il @thm:sutw-irreducible $SU(2)$ ha, per ogni $m \ge 0$, una rappresentazione irriducibile $V_m$ di dimensione $m + 1$, e nessuna altra. Consta dei polinomi omogenei di grado $m$, quindi $-I$ vi agisce come $(-1)^m$. Quindi $\widehat{SO(3)}$ è formato dalle $V_{2l}$ con $l \ge 0$, di dimensione $2l + 1$. Una rotazione di angolo $\theta$ ha lì il carattere
 $$ \chi_{2l}(\theta) = 1 + 2\cos\theta + \dots + 2\cos l\theta = \frac{\sin(2l + 1)\frac\theta2}{\sin\frac\theta2} . $$ {#eq:pewe-chi}
 
 ::: check chk:pewe-orthogonality

@@ -6,10 +6,10 @@ translator: agent
 reviewed_by: ""
 ---
 
-Sia $\Gamma$ un sottogruppo discreto di un gruppo di Lie $G$. È chiuso. Infatti se gli elementi di $\Gamma$ convergono in $G$, i quozienti dei vicini tendono a $e$, quindi sono infine $e$. La misura di conteggio è una misura di Haar sia a sinistra sia a destra su $\Gamma$, quindi $\Delta_\Gamma = 1$. Per il @thm:lhaa-quotient-measure lo spazio $G/\Gamma$ ammette una misura di Radon invariante diversa da $0$ esattamente quando $\Delta_G = 1$ su $\Gamma$.
+Sia $\Gamma$ un sottogruppo discreto di un gruppo di Lie $G$. È chiuso. Infatti se gli elementi di $\Gamma$ convergono in $G$, i quozienti dei vicini tendono a $e$, quindi sono infine $e$. La misura di conteggio è una misura di Haar sia a sinistra sia a destra su $\Gamma$, quindi $\Delta_\Gamma = 1$. Per il @thm:lhaa-quotient-measure lo spazio $G/\Gamma$ ha una misura di Radon invariante diversa da $0$ esattamente quando $\Delta_G = 1$ su $\Gamma$.
 
 ::: definition def:mahl-lattice (Reticolo in un gruppo di Lie)
-Un sottogruppo discreto $\Gamma$ di un gruppo di Lie $G$ è un **reticolo in $G$** se $G/\Gamma$ ammette una misura di Radon $G$-invariante $\lambda$ con $0 < \lambda(G/\Gamma) < \infty$. Il reticolo è *cocompatto* se $G/\Gamma$ è compatto.
+Un sottogruppo discreto $\Gamma$ di un gruppo di Lie $G$ è un **reticolo in $G$** se $G/\Gamma$ ha una misura di Radon $G$-invariante $\lambda$ con $0 < \lambda(G/\Gamma) < \infty$. Il reticolo è *cocompatto* se $G/\Gamma$ è compatto.
 :::
 
 ::: lean def:mahl-lattice
@@ -18,7 +18,7 @@ Un sottogruppo discreto $\Gamma$ di un gruppo di Lie $G$ è un **reticolo in $G$
 In parole, un [[lattice-in-lie-group|reticolo in un gruppo di Lie]] è un sottogruppo discreto il cui quoziente ha volume finito.
 
 ::: proposition prop:mahl-unimodular (Un gruppo con un reticolo è unimodulare) {lean="none: Mathlib has the modular function, but not this result for groups with a lattice"}
-Se $G$ ammette un reticolo, allora $\Delta_G = 1$.
+Se $G$ ha un reticolo, allora $\Delta_G = 1$.
 :::
 
 ::: proof
@@ -50,7 +50,7 @@ In $\mathrm{Heis}$ con il prodotto @eq:gliea-heisenberg sia $\Gamma$ il sottogru
 $$ (x, y, z)(a, b, c) = (x + a, \, y + b, \, z + c + xb) . $$ {#eq:mahl-heis-coset}
 Scegli gli interi $a$ e $b$ con $0 \le x + a < 1$ e $0 \le y + b < 1$, e poi $c$ con $0 \le z + c + xb < 1$. Tutte e tre le scelte sono univoche. Quindi la scatola $[0, 1)^3$ incontra ogni classe laterale una volta. Per l'@ex:lhaa-three-groups la misura $dx \, dy \, dz$ è una misura di Haar, quindi $\operatorname{covol}(\Gamma) = 1$. La scatola chiusa è compatta e si proietta su $\mathrm{Heis}/\Gamma$, quindi $\Gamma$ è cocompatto.
 
-La scatola assomiglia alla cellula di $\mathbb{Z}^3$, ma le sue facce sono incollate in modo diverso (@fig:mahl-heisenberg). Per l'@eq:mahl-heis-coset il punto $(x, 0, z)$ appartiene alla stessa classe laterale di $(x, 1, z + x)$.
+La scatola assomiglia alla cellula di $\mathbb{Z}^3$, ma le sue facce sono incollate in modo diverso (@fig:mahl-heisenberg). Per l'@eq:mahl-heis-coset il punto $(x, 0, z)$ sta nella stessa classe laterale di $(x, 1, z + x)$.
 :::
 
 ::: figure fig:mahl-heisenberg {fig=g12-mahl-heisenberg width=0.62}
@@ -62,7 +62,7 @@ Il gruppo delle applicazioni $x \mapsto ax + b$ con $a > 0$ non è unimodulare (
 :::
 
 ::: pitfall pit:mahl-finite-not-compact
-Un sottogruppo discreto cocompatto è un reticolo (@exr:mahl-cocompact), ma un reticolo non è necessariamente cocompatto. Nella sezione successiva $SL(2, \mathbb{Z})$ è un reticolo in $SL(2, \mathbb{R})$ e il quoziente non è compatto.
+Un sottogruppo discreto cocompatto è un reticolo (@exr:mahl-cocompact), ma un reticolo non è per forza cocompatto. Nella sezione successiva $SL(2, \mathbb{Z})$ è un reticolo in $SL(2, \mathbb{R})$ e il quoziente non è compatto.
 :::
 
 ::: check chk:mahl-lattices

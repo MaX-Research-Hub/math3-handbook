@@ -16,13 +16,13 @@ reviewed_by: ""
 
 ::: answer chk:wint-integration
 1. $J = |e^{i\theta_1} - e^{i\theta_2}|^2\,|e^{i\theta_1} - e^{i\theta_3}|^2\,|e^{i\theta_2} - e^{i\theta_3}|^2$. La condizione sulla somma degli angoli cambia solo il toro.
-2. Vale $|\operatorname{tr} g|^2 = 2 + 2\cos\psi$. Scrivi $c = \cos\psi$. La media è la media di $4(1 + c)^2(1 - c) = 4(1 + c - c^2 - c^3)$ sulla circonferenza, e è $4(1 - \frac12) = 2$.
+2. Vale $|\operatorname{tr} g|^2 = 2 + 2\cos\psi$. Scrivi $c = \cos\psi$. La media è la media di $4(1 + c)^2(1 - c) = 4(1 + c - c^2 - c^3)$ sulla circonferenza, ed è $4(1 - \frac12) = 2$.
 3. Allora $G/T$ è un punto, $|W| = 1$ e il prodotto è vuoto. La formula dice $\int_G f = \int_T f$.
 :::
 
 ::: answer chk:wint-weights
 1. I prodotti $e_ie_j$ con $i \le j$ hanno pesi $\theta_i + \theta_j$. Tutti e sei sono distinti. Il più grande è $2\theta_1$.
-2. Per $U(2)$ si ha $\rho = \frac12(\theta_1 - \theta_2)$, che non appartiene a $X^*(T)$. Per $U(3)$ si ha $\rho = \theta_1 - \theta_3 \in X^*(T)$.
+2. Per $U(2)$ si ha $\rho = \frac12(\theta_1 - \theta_2)$, che non sta in $X^*(T)$. Per $U(3)$ si ha $\rho = \theta_1 - \theta_3 \in X^*(T)$.
 3. Il centro è formato dalle matrici $cI$ con $c^3 = 1$. Lì $e^{\omega_1} = c$ e $e^{\omega_2} = c^2 = c^{-1}$. Quindi la condizione è $c^{a - b} = 1$, il che significa che $a - b$ è divisibile per $3$. Questi sono i pesi in $\mathbb{Z}\Phi$.
 :::
 
@@ -81,7 +81,7 @@ Dall'@eq:wint-su3-dimension: $\frac12 \cdot 4 \cdot 1 \cdot 5 = 10$, $\frac12 \c
 ::: solution exr:wint-dominant-lists
 *$SO(3)$.* $\lambda = l\alpha$ con interi $l \ge 0$ (@ex:wint-lattices), e $\dim = (l + \frac12)/\frac12 = 2l + 1$.
 
-*$SO(4)$.* Le radici positive sono $\theta_1 - \theta_2$ e $\theta_1 + \theta_2$ (@prop:mtor-classical), e $X^*(T)$ è costituito dagli $m_1\theta_1 + m_2\theta_2$ con $m_1, m_2 \in \mathbb{Z}$. I valori sui due coradici sono $m_1 - m_2$ e $m_1 + m_2$. Quindi la condizione è $m_1 \ge |m_2|$, e $\dim = (m_1 - m_2 + 1)(m_1 + m_2 + 1)$, poiché $\rho = \theta_1$ ha valori $1$ e $1$.
+*$SO(4)$.* Le radici positive sono $\theta_1 - \theta_2$ e $\theta_1 + \theta_2$ (@prop:mtor-classical), e $X^*(T)$ è formato dagli $m_1\theta_1 + m_2\theta_2$ con $m_1, m_2 \in \mathbb{Z}$. I valori sui due coradici sono $m_1 - m_2$ e $m_1 + m_2$. Quindi la condizione è $m_1 \ge |m_2|$, e $\dim = (m_1 - m_2 + 1)(m_1 + m_2 + 1)$, poiché $\rho = \theta_1$ ha valori $1$ e $1$.
 
 *$U(2)$.* Gli interi $m_1 \ge m_2$, con $\dim = m_1 - m_2 + 1$.
 :::
@@ -139,7 +139,7 @@ Una rappresentazione di $G/Z$ è la stessa cosa di una rappresentazione di $G$ i
 :::
 
 ::: solution exr:wint-cartan-product
-*Parte 1.* I pesi del prodotto sono le somme $\kappa + \kappa'$ di un peso $\kappa \le \lambda$ e un peso $\kappa' \le \mu$. Quindi tutti sono $\le \lambda + \mu$, e $\lambda + \mu$ compare solo per $\kappa = \lambda$ e $\kappa' = \mu$, con molteplicità $1 \cdot 1$. Il peso massimo $\nu$ di una parte è un peso del prodotto, quindi $\nu \le \lambda + \mu$. Il vettore di peso $\lambda + \mu$ appartiene a una sola parte. Il peso massimo di questa parte è $\ge \lambda + \mu$, quindi è $\lambda + \mu$. Ogni parte $V(\lambda + \mu)$ usa questo peso, quindi ce n'è una sola.
+*Parte 1.* I pesi del prodotto sono le somme $\kappa + \kappa'$ di un peso $\kappa \le \lambda$ e un peso $\kappa' \le \mu$. Quindi tutti sono $\le \lambda + \mu$, e $\lambda + \mu$ compare solo per $\kappa = \lambda$ e $\kappa' = \mu$, con molteplicità $1 \cdot 1$. Il peso massimo $\nu$ di una parte è un peso del prodotto, quindi $\nu \le \lambda + \mu$. Il vettore di peso $\lambda + \mu$ sta in una sola parte. Il peso massimo di questa parte è $\ge \lambda + \mu$, quindi è $\lambda + \mu$. Ogni parte $V(\lambda + \mu)$ usa questo peso, quindi ce n'è una sola.
 
 *Parte 2.* La molteplicità della rappresentazione banale è $\int \chi_\lambda\chi_\mu \, dg = \int \overline{\chi_{V(\lambda)^*}}\,\chi_\mu \, dg$. Per il @cor:pewe-characters essa vale $1$ se $V(\mu) \cong V(\lambda)^*$ e $0$ altrimenti. Per la Sezione 9.5 il primo caso significa che $\mu$ è l'elemento dominante dell'orbita di $-\lambda$.
 :::
@@ -149,7 +149,7 @@ Scrivi $m(\kappa) = \dim V(\lambda)_\kappa$. La funzione $\chi_\lambda A_{\mu + 
 $$ n_\nu = \sum_{w \in W} \det(w)\,m\big( \nu + \rho - w(\mu + \rho) \big) = \sum_{w \in W} \det(w)\,m\big( w^{-1}(\nu + \rho) - (\mu + \rho) \big) , $$
 perché $W$ conserva le multiplicabilità. Ora scrivi $w$ al posto di $w^{-1}$, che ha lo stesso determinante.
 
-Se tutti i $\mu + \kappa$ sono dominanti, allora nell'@eq:wint-tensor ogni termine $A_{\mu + \kappa + \rho}$ appartiene a un peso dominante, e $\kappa$ diversi danno pesi diversi. Quindi $n_{\mu + \kappa} = m(\kappa)$.
+Se tutti i $\mu + \kappa$ sono dominanti, allora nell'@eq:wint-tensor ogni termine $A_{\mu + \kappa + \rho}$ sta in un peso dominante, e $\kappa$ diversi danno pesi diversi. Quindi $n_{\mu + \kappa} = m(\kappa)$.
 :::
 
 ::: solution exr:wint-permutations

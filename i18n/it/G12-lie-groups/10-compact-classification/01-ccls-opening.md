@@ -38,7 +38,7 @@ Le coradici di $G_0$ sono $(\pm1, 0)$ e $(0, \pm1)$, e anch'esse non cambiano: i
 $$ \pi_1(G) \cong X_*(T)/\mathbb{Z}\Phi^\vee , $$ {#eq:ccls-first-pi1}
 dove $\mathbb{Z}\Phi^\vee$ è il reticolo generato dalle coradici. Nella Sezione 10.3 questo diventa un teorema per tutti i gruppi compatti connessi.
 
-La tabella mostra anche come distinguere $SO(4)$ da $SO(3) \times SU(2)$. In tutti e due i casi $X_*(T)$ consta di $\mathbb{Z}\Phi^\vee$ e di un'altra classe modulo $\mathbb{Z}\Phi^\vee$. Per $SO(3) \times SU(2)$ la nuova classe contiene una coradice dimezzata. Per $SO(4)$ no. Quindi serve il reticolo insieme alla posizione delle coradici in esso.
+La tabella mostra anche come distinguere $SO(4)$ da $SO(3) \times SU(2)$. In tutti e due i casi $X_*(T)$ è formato da $\mathbb{Z}\Phi^\vee$ e di un'altra classe modulo $\mathbb{Z}\Phi^\vee$. Per $SO(3) \times SU(2)$ la nuova classe contiene una coradice dimezzata. Per $SO(4)$ no. Quindi serve il reticolo insieme alla posizione delle coradici in esso.
 
 ::: pitfall pit:ccls-same-invariants (Gruppi con gli stessi invarianti)
 Due gruppi compatti connessi possono avere algebre di Lie isomorfe, centri isomorfi e gruppi fondamentali isomorfi, e nondimeno essere diversi. Un esempio è la coppia $SO(4)$ e $SO(3) \times SU(2)$.
@@ -47,5 +47,5 @@ Due gruppi compatti connessi possono avere algebre di Lie isomorfe, centri isomo
 ::: check chk:ccls-opening
 1. Quale dei quattro gruppi è il quoziente di $SU(2) \times SU(2)$ per il sottogruppo generato da $(1, -1)$?
 2. Trova un elemento di $X_*(T)$ per $SO(4)$ che non sia una somma di coradici.
-3. Il punto $(\tfrac{1}{2}, 0)$ appartiene al reticolo di $SO(3) \times SU(2)$. Quale elemento di $SU(2) \times SU(2)$ è $\exp(2\pi iH)$ per questo $H$?
+3. Il punto $(\tfrac{1}{2}, 0)$ sta nel reticolo di $SO(3) \times SU(2)$. Quale elemento di $SU(2) \times SU(2)$ è $\exp(2\pi iH)$ per questo $H$?
 :::

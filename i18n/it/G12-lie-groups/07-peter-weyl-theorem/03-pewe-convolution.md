@@ -82,17 +82,17 @@ Sia $k \in C(G)$. Allora i valori di $T_k$ sono funzioni continue, $T_kR_a = R_a
 ::: proof
 Le prime due affermazioni e l'ultima sono le parti 1, 3 e 4 della @prop:pewe-convolution. Per la compattezza scrivi $(T_kh)(g) = \int K(g, y)\,h(y) \, dy$ con $K(g, y) = k(gy^{-1})$. Questo nucleo è continuo sullo spazio metrico compatto $G \times G$. Le somme finite $\sum_i u_i(g)\,v_i(y)$ con $u_i, v_i \in C(G)$ formano un'algebra. Contiene le costanti e il coniugato di ogni elemento. Separa i punti, perché $C(G)$ separa i punti di $G$. Quindi per il teorema di Stone e Weierstrass (@thm:sw-complex) esistono somme $K_n$ di questo tipo con $\lVert K_n - K \rVert_\infty \to 0$.
 
-L'operatore con nucleo $K_n = \sum_i u_iv_i$ manda $h$ in $\sum_i \big( \int v_ih \, dy \big)u_i$. Ha immagine a dimensione finita, quindi è compatto. La sua distanza da $T_k$ nella norma operatore è al più $\lVert K_n - K \rVert_\infty$. Quindi $T_k$ è limite di operatori compatti, e è compatto per la @prop:fred-ideal.
+L'operatore con nucleo $K_n = \sum_i u_iv_i$ manda $h$ in $\sum_i \big( \int v_ih \, dy \big)u_i$. Ha immagine a dimensione finita, quindi è compatto. La sua distanza da $T_k$ nella norma operatore è al più $\lVert K_n - K \rVert_\infty$. Quindi $T_k$ è limite di operatori compatti, ed è compatto per la @prop:fred-ideal.
 :::
 
 Il teorema spettrale per gli operatori compatti autoaggiunti (@thm:cst-spectral) si applica a $T_k$. Quindi $L^2(G)$ è la somma ortogonale del nucleo di $T_k$ e degli autospazi per gli autovalori $\lambda \ne 0$, che hanno dimensione finita. Ogni autospazio è invariante per tutte le $R_a$, perché $T_k$ commuta con esse.
 
 Se $k$ è inoltre una funzione di classe, conosciamo gli autovalori. Per $\varphi = \varphi_{v,w} \in \mathcal{M}(V)$ si ha $(k * \varphi)(g) = \int k(x)\,\langle xv, gw \rangle \, dx = \langle Bv, gw \rangle$, dove $B = \int \overline{k(x)}\,x|_V \, dx$. Questo $B$ commuta con $G$. Per una $V$ irriducibile è uno scalare di traccia $\int \overline{k}\,\chi_V \, dg$. Quindi
 $$ k * \varphi = \lambda_V\,\varphi \quad (\varphi \in \mathcal{M}(V)) , \qquad \lambda_V = \frac{1}{d_V}\int_G k\,\overline{\chi_V} \, dg . $$ {#eq:pewe-eigenvalue}
-Lo spazio $\mathcal{M}(V)$ di dimensione $d_V^2$ appartiene all'autovalore $\lambda_V$.
+Lo spazio $\mathcal{M}(V)$ di dimensione $d_V^2$ sta nell'autovalore $\lambda_V$.
 
 ::: example ex:pewe-eigenvalues (Autovalori su $SO(3)$)
-Su $SO(3)$ prendiamo la funzione di classe $k = c\cos^{2m}\frac\theta2$, dove $\theta$ è l'angolo della rotazione e $c$ rende l'integrale $1$. Su $SU(2)$ la funzione $(2\cos\frac\theta2)^{2m}$ è il carattere del prodotto tensoriale di $2m$ copie di $V_1 = \mathbb{C}^2$. La matrice diagonale con gli elementi $e^{\pm i\theta/2}$ ha lì l'autovalore $e^{ij\theta}$ esattamente $\binom{2m}{m-j}$ volte. Così per $l \le m$ lo spazio $V_{2l}$ compare $\binom{2m}{m-l} - \binom{2m}{m-l-1} = \frac{2l+1}{m+l+1}\binom{2m}{m-l}$ volte. Dividi per $2l + 1$, e poi per il valore per $l = 0$, che appartiene a $\int k = 1$. Quindi
+Su $SO(3)$ prendiamo la funzione di classe $k = c\cos^{2m}\frac\theta2$, dove $\theta$ è l'angolo della rotazione e $c$ rende l'integrale $1$. Su $SU(2)$ la funzione $(2\cos\frac\theta2)^{2m}$ è il carattere del prodotto tensoriale di $2m$ copie di $V_1 = \mathbb{C}^2$. La matrice diagonale con gli elementi $e^{\pm i\theta/2}$ ha lì l'autovalore $e^{ij\theta}$ esattamente $\binom{2m}{m-j}$ volte. Così per $l \le m$ lo spazio $V_{2l}$ compare $\binom{2m}{m-l} - \binom{2m}{m-l-1} = \frac{2l+1}{m+l+1}\binom{2m}{m-l}$ volte. Dividi per $2l + 1$, e poi per il valore per $l = 0$, che sta in $\int k = 1$. Quindi
 $$ \lambda_{2l} = \frac{m!\,(m + 1)!}{(m - l)!\,(m + l + 1)!} \quad (l \le m) , \qquad \lambda_{2l} = 0 \quad (l > m) . $$ {#eq:pewe-lambda}
 Per $m = 4$ gli autovalori sono $1$, $\frac23$, $\frac27$, $\frac1{14}$ e $\frac1{126}$, con le molteplicità $1$, $9$, $25$, $49$ e $81$ (@fig:pewe-eigen). L'immagine di $T_k$ ha dimensione $165$. Per un $m$ più grande la funzione $k$ è più stretta, e $\lambda_{2l} \to 1$ per $m \to \infty$ con $l$ fisso.
 :::

@@ -9,7 +9,7 @@ reviewed_by: ""
 Un programma al computer deve ruotare una sfera in modo casuale, in modo che nessuna posizione sia preferita. Potresti scegliere l'asse in modo casuale sulla sfera e poi un angolo tra $0^\circ$ e $180^\circ$ in modo casuale. Sembra equo, ma non lo è. Le rotazioni piccole escono troppo spesso. Per una scelta equa l'angolo ha densità $(1 - \cos\theta)/\pi$ su $[0, \pi]$ e la sua media è circa $126.48^\circ$ (@fig:lhaa-opening).
 
 ::: figure fig:lhaa-opening {fig=g12-lhaa-opening width=1.0}
-La densità dell'angolo $\theta$ di una rotazione casuale, per due leggi. La tratteggiata è la legge con angolo uniforme, con media $90^\circ$. La curva piena $(1 - \cos\theta)/\pi$ appartiene all'unica legge che non preferisce nessuna rotazione e la sua media è $126.48^\circ$.
+La densità dell'angolo $\theta$ di una rotazione casuale, per due leggi. La tratteggiata è la legge con angolo uniforme, con media $90^\circ$. La curva piena $(1 - \cos\theta)/\pi$ sta nell'unica legge che non preferisce nessuna rotazione e la sua media è $126.48^\circ$.
 :::
 
 La scelta equa è una misura sul gruppo $SO(3)$ che non cambia se moltiplichiamo per una rotazione fissa. Ogni gruppo di Lie ha una simile misura, ed essa è unica a meno di un fattore. Con essa possiamo prendere medie su un gruppo compatto. Una media trasforma qualsiasi prodotto scalare in uno che il gruppo conserva. Questo è lo strumento per i prossimi capitoli.
@@ -22,9 +22,9 @@ Dopo questo capitolo potrai:
 
 - scrivere la misura di Haar a sinistra e a destra di un gruppo di Lie in coordinate;
 - calcolare la funzione modulare e decidere se un gruppo è unimodulare;
-- decidere se $G/H$ ammette una misura invariante e integrare su $G$ in due passi;
+- decidere se $G/H$ ha una misura invariante e integrare su $G$ in due passi;
 - rendere invariante un prodotto scalare rispetto a un gruppo compatto;
-- decidere se un'algebra di Lie appartiene a un gruppo compatto;
+- decidere se un'algebra di Lie sta in un gruppo compatto;
 - generare una matrice ortogonale casuale e verificare il programma.
 
 ## Prerequisiti

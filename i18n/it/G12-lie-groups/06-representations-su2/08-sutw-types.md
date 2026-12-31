@@ -65,7 +65,7 @@ Per l'@eq:sutw-squares si ha $\chi_V(g^2) = \chi_{\operatorname{Sym}^2 V}(g) - \
 Il teorema include i gruppi finiti, per i quali l'integrale è una media. Per $V_m$ si ha $\chi_m(d(t)^2) = \sum_j e^{2i(m-2j)t}$, e l'@eq:sutw-integration con $\sin^2 t = \frac12(1 - \cos 2t)$ dà $(-1)^m$, come deve essere.
 
 ::: example ex:sutw-types (Il valore $0$)
-Tutti gli $V_m$ sono auto-duali, quindi per ottenere il valore $0$ serve un altro gruppo. Per $G = U(1)$ e $V = \mathbb{C}$ con l'azione di $e^{it}$ l'integrale è $\frac{1}{2\pi}\int_0^{2\pi} e^{2it}dt = 0$. Per $G = SU(3)$ e $V = \mathbb{C}^3$ lo scalare $\omega = e^{2\pi i/3}$ appartiene a $G$. Moltiplica ogni forma bilineare per $\omega^2 \ne 1$, quindi nessuna forma $b \ne 0$ è invariante. La @fig:sutw-types raccoglie i tre casi.
+Tutti gli $V_m$ sono auto-duali, quindi per ottenere il valore $0$ serve un altro gruppo. Per $G = U(1)$ e $V = \mathbb{C}$ con l'azione di $e^{it}$ l'integrale è $\frac{1}{2\pi}\int_0^{2\pi} e^{2it}dt = 0$. Per $G = SU(3)$ e $V = \mathbb{C}^3$ lo scalare $\omega = e^{2\pi i/3}$ sta in $G$. Moltiplica ogni forma bilineare per $\omega^2 \ne 1$, quindi nessuna forma $b \ne 0$ è invariante. La @fig:sutw-types raccoglie i tre casi.
 :::
 
 ::: figure fig:sutw-types {fig=g12-sutw-types width=1.0}
@@ -74,6 +74,6 @@ I tre tipi con la loro forma invariante, l'applicazione $J$, il valore dell'inte
 
 ::: check chk:sutw-types
 1. Quale tipo ha la rappresentazione di $SU(2)$ di dimensione $4$, e quale quella di dimensione $5$?
-2. Sia $V$ di tipo quaternionico. $V \oplus V$ ammette una base in cui tutte le $g$ sono matrici reali?
+2. Sia $V$ di tipo quaternionico. $V \oplus V$ ha una base in cui tutte le $g$ sono matrici reali?
 3. Determina il tipo della rappresentazione $e^{it} \mapsto e^{ikt}$ di $U(1)$ per ogni $k \in \mathbb{Z}$.
 :::

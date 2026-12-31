@@ -78,7 +78,7 @@ In ingresso: matrici $g_0, g_1, \dots, g_m = g_0$ in $SL(2, \mathbb{R})$, tali c
 In uscita: il numero di avvolgimento.
 
 1. Per ogni $k$ calcola $z_k = (a + d) + i(c - b)$ dagli elementi di $g_k$.
-2. Sia $\delta_k$ l'argomento di $z_k\bar z_{k-1}$ in $(-\pi, \pi)$.
+2. Sia $\delta_k$ il ragionamento di $z_k\bar z_{k-1}$ in $(-\pi, \pi)$.
 3. Restituisci $(\delta_1 + \dots + \delta_m)/(2\pi)$.
 :::
 

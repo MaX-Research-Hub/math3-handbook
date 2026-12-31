@@ -20,7 +20,7 @@ La continuità nella norma operativa sarebbe troppo chiedere. Nella rappresentaz
 $H$ è la somma ortogonale degli sottospazi chiusi $H_1, H_2, \dots$ se questi sono a due a due ortogonali e le somme finite dei loro elementi sono densi in $H$. Allora ogni $v \in H$ è una somma convergente $\sum_j v_j$, dove $v_j$ è la proiezione ortogonale di $v$ su $H_j$.
 
 ::: lemma lem:pewe-subspace (Sottospazi di dimensione finita) {lean="none: the proof needs the spectral theorem for compact self-adjoint operators, which Mathlib does not have"}
-Sia $H \ne \{0\}$ una rappresentazione unitaria di un gruppo compatto $G$. Allora $H$ ammette un sottospazio invariante di dimensione finita diverso da $\{0\}$.
+Sia $H \ne \{0\}$ una rappresentazione unitaria di un gruppo compatto $G$. Allora $H$ ha un sottospazio invariante di dimensione finita diverso da $\{0\}$.
 :::
 
 ::: proof
@@ -43,7 +43,7 @@ Sia $H$ una rappresentazione unitaria di un gruppo compatto $G$ su uno spazio di
 ::: proof
 1\. Sia $S$ la somma di tutti i sottospazi invarianti di dimensione finita di $H$. La chiusura di $S$ è invariante, così come il suo complementare ortogonale. Se questo complementare non fosse $\{0\}$, conterrebbe un sottospazio invariante di dimensione finita $\ne \{0\}$ per il @lem:pewe-subspace. Questa è una contraddizione, quindi $S$ è denso.
 
-$H$ è separabile, quindi esiste una successione $s_1, s_2, \dots$ in $S$ densa in $H$. Ogni $s_n$ appartiene a un sottospazio invariante di dimensione finita $F_n$. Sia $E_0 = \{0\}$ e $E_n = F_1 + \dots + F_n$. Il complementare ortogonale di $E_{n-1}$ in $E_n$ è un sottospazio invariante di dimensione finita, quindi è una somma ortogonale di sottospazi irriducibili (@sec:pewe-orthogonality). Tutti questi sottospazi per $n = 1, 2, \dots$ sono a due a due ortogonali, e le loro somme finite contengono ogni $s_n$.
+$H$ è separabile, quindi esiste una successione $s_1, s_2, \dots$ in $S$ densa in $H$. Ogni $s_n$ sta in un sottospazio invariante di dimensione finita $F_n$. Sia $E_0 = \{0\}$ e $E_n = F_1 + \dots + F_n$. Il complementare ortogonale di $E_{n-1}$ in $E_n$ è un sottospazio invariante di dimensione finita, quindi è una somma ortogonale di sottospazi irriducibili (@sec:pewe-orthogonality). Tutti questi sottospazi per $n = 1, 2, \dots$ sono a due a due ortogonali, e le loro somme finite contengono ogni $s_n$.
 
 2\. Siano $H_1, H_2, \dots$ i sottospazi, e sia $T \colon V \to H$ un'applicazione $G$-equivariante. La sua composizione con la proiezione su $H_j$ è un'applicazione $G$-equivariante. Per il lemma di Schur essa è $0$ se $H_j \not\cong V$, e un multiplo $c_jS_j$ di un isometria fissata $S_j \colon V \to H_j$ se $H_j \cong V$. Quindi $\lVert Tv \rVert^2 = \sum_j |c_j|^2\lVert v \rVert^2$. Se ci sono solo un numero finito di tali $j$, i numeri $c_j$ sono arbitrari, e la dimensione è il loro numero. Se ce ne sono infiniti, allora le $S_j$ sono indipendenti, e la dimensione è infinita.
 :::
@@ -54,7 +54,7 @@ Chiamiamo questo numero la moltiplicità di $V$ in $H$.
 Fissa $V \in \widehat G$ e $v \in V$. La funzione $\varphi_{v,w}$ soddisfa $R_a\varphi_{v,w} = \varphi_{v,aw}$. Quindi $w \mapsto \varphi_{v,w}$ è un'applicazione $G$-equivariante da $V$ a $L^2(G)$. Per una base ortonormale $e_1, \dots, e_d$ di $V$, le immagini per $v = e_1, \dots, e_d$ sono le righe del blocco di $V$ nella @fig:pewe-blocks. Sono ortogonali, e ognuna è isomorfa a $V$. Quindi $V$ ha moltiplicità $d_V$ nella rappresentazione regolare.
 :::
 
-Per i gruppi che non sono compatti il teorema è falso. Il gruppo $\mathbb{R}$ agisce su $L^2(\mathbb{R})$ con $(R_ah)(x) = h(x + a)$. Un sottospazio invariante di dimensione finita $\ne \{0\}$ conterrebbe un autovettore comune $h$ degli $R_a$, poiché questi operatori commutano. Gli autovalori di un operatore unitario hanno valore assoluto $1$, quindi $|h|$ sarebbe costante quasi dappertutto. Ma una costante diversa da $0$ non appartiene a $L^2(\mathbb{R})$.
+Per i gruppi che non sono compatti il teorema è falso. Il gruppo $\mathbb{R}$ agisce su $L^2(\mathbb{R})$ con $(R_ah)(x) = h(x + a)$. Un sottospazio invariante di dimensione finita $\ne \{0\}$ conterrebbe un autovettore comune $h$ degli $R_a$, poiché questi operatori commutano. Gli autovalori di un operatore unitario hanno valore assoluto $1$, quindi $|h|$ sarebbe costante quasi dappertutto. Ma una costante diversa da $0$ non sta in $L^2(\mathbb{R})$.
 
 ::: check chk:pewe-unitary
 1. Quante volte compare la rappresentazione banale in $L^2(G)$, e dove?

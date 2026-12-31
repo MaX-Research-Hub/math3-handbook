@@ -38,7 +38,7 @@ Sia $B$ un insieme di area $5$. Il numero medio di punti non nulli in $B$ è $5$
 (il numero di punti primitivi di un reticolo casuale in tre regioni di area $5$, da $20000$ reticoli ognuna. Le distribuzioni sono diverse, ma la media è $30/\pi^2 \approx 3.04$ in tutti e tre i casi (tratteggiata).)
 :::
 
-Il teorema fornisce anche la misura della cuspide, e qui la legge è esatta.
+Il teorema dà anche la misura della cuspide, e qui la legge è esatta.
 
 ::: example ex:mahl-short-probability (Quante volte c'è un vettore breve?)
 Sia $n = 2$ e $0 < r \le 1$, e sia $B$ il disco aperto di raggio $r$. Due vettori linearmente indipendenti $v, w$ di un reticolo di covolume $1$ soddisfano $|v||w| \ge |\det(v, w)| \ge 1$. Quindi i vettori primitivi di $\Lambda$ in $B$ formano una coppia $\pm v$ oppure non ce ne sono. Il loro numero medio è $2\lambda_1(\ell < r)$, e

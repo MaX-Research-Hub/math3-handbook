@@ -84,7 +84,7 @@ Siano $G$ e $G^\vee$ gruppi di Lie compatti connessi i cui datum delle radici so
 :::
 
 ::: proof
-Per il @thm:ccls-center si ha $Z(G^\vee) \cong \operatorname{Hom}(X^\vee/\mathbb{Z}\Phi^\vee, U(1))$, e $X^\vee/\mathbb{Z}\Phi^\vee \cong \pi_1(G)$ per il @thm:ccls-fundamental-group. La seconda affermazione è la prima applicata a $G^\vee$. Un gruppo abeliano finitamente generato $A \ne 0$ ammette un omomorfismo non banale in $U(1)$, perché è somma di gruppi ciclici.
+Per il @thm:ccls-center si ha $Z(G^\vee) \cong \operatorname{Hom}(X^\vee/\mathbb{Z}\Phi^\vee, U(1))$, e $X^\vee/\mathbb{Z}\Phi^\vee \cong \pi_1(G)$ per il @thm:ccls-fundamental-group. La seconda affermazione è la prima applicata a $G^\vee$. Un gruppo abeliano finitamente generato $A \ne 0$ ha un omomorfismo non banale in $U(1)$, perché è somma di gruppi ciclici.
 :::
 
 Ad esempio $Sp(n)$ è semplicemente connesso, e il suo partner duale $SO(2n + 1)$ ha centro banale. Il gruppo $Sp(2) \cong \mathrm{Spin}(5)$ e il suo partner $SO(5)$ hanno la stessa algebra di Lie. Per $n \ge 3$ i partner hanno algebre di Lie diverse.

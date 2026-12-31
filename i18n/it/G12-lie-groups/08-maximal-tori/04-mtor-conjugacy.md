@@ -15,9 +15,9 @@ Sia $G$ un gruppo di Lie compatto e connesso e sia $T$ un toro massimale di $G$.
 2. Se $T'$ è un altro toro massimale di $G$, allora $T' = gTg^{-1}$ per qualche $g \in G$.
 :::
 
-Per $U(n)$ la parte 1 è il teorema spettrale: ogni matrice unitaria ammette una base ortonormale di autovettori. Per $SO(m)$ è la @prop:mtor-angles. Nel caso generale abbiamo bisogno di una dimostrazione senza autovettori. Consideriamo tutti i coniugati insieme, con l'applicazione
+Per $U(n)$ la parte 1 è il teorema spettrale: ogni matrice unitaria ha una base ortonormale di autovettori. Per $SO(m)$ è la @prop:mtor-angles. Nel caso generale abbiamo bisogno di una dimostrazione senza autovettori. Consideriamo tutti i coniugati insieme, con l'applicazione
 $$ q \colon G/T \times T \to G , \qquad q(gT, t) = gtg^{-1} . $$ {#eq:mtor-q}
-Tutti e due i membri hanno dimensione $\dim G$. Mostriamo che $q$ ha grado $|W|$. Un'applicazione il cui grado non è $0$ è surgettiva.
+Tutti e due i membri hanno dimensione $\dim G$. Mostriamo che $q$ ha grado $|W|$. Un'applicazione il cui grado non è $0$ è suriettiva.
 
 ::: proof
 Se $T = G$, allora la parte 1 vale e un toro massimale $T'$ è contenuto in $T$, quindi $T' = T$. Questo copre anche il gruppo banale. Quindi supponi $T \ne G$.
@@ -28,13 +28,13 @@ Se $T = G$, allora la parte 1 vale e un toro massimale $T'$ è contenuto in $T$,
 $$ g\big( t^{-1}\exp(sX)t \cdot \exp(sH) \cdot \exp(-sX) \big)g^{-1} . $$
 La derivata in $s = 0$ è
 $$ \operatorname{Ad}(g)\big( (\operatorname{Ad}(t^{-1}) - 1)X + H \big) . $$ {#eq:mtor-dq}
-Quindi in queste identificazioni $dq$ è un'applicazione lineare di $\mathfrak{m} \oplus \mathfrak{t} = \mathfrak{g}$ in sé. L'applicazione $\operatorname{Ad}(g)$ è ortogonale, e $\det\operatorname{Ad}(g)$ è continua sul gruppo connesso $G$, quindi vale $1$. Il resto lascia invariante $\mathfrak{m}$ e è l'identità su $\mathfrak{t}$. Quindi
+Quindi in queste identificazioni $dq$ è un'applicazione lineare di $\mathfrak{m} \oplus \mathfrak{t} = \mathfrak{g}$ in sé. L'applicazione $\operatorname{Ad}(g)$ è ortogonale, e $\det\operatorname{Ad}(g)$ è continua sul gruppo connesso $G$, quindi vale $1$. Il resto lascia invariante $\mathfrak{m}$ ed è l'identità su $\mathfrak{t}$. Quindi
 $$ \det dq_{(gT, t)} = \det\big( (\operatorname{Ad}(t^{-1}) - 1)|_{\mathfrak{m}} \big) . $$ {#eq:mtor-jacobian}
 Non dipende da $g$.
 
 *Le orientazioni.* Scegli orientazioni di $\mathfrak{m}$ e di $\mathfrak{t}$, e diamo a $\mathfrak{g} = \mathfrak{m} \oplus \mathfrak{t}$ l'orientazione della somma. Le traslazioni a sinistra le trasportano su $T$ e su $G$. Su $G/T$ usiamo l'isomorfismo di $\mathfrak{m}$ con lo spazio tangente in $gT$. Dipende da $g$. Se sostituiamo $g$ con $gs$ con $s \in T$, allora
 $$ gs\exp(uX)T = g\exp(u\operatorname{Ad}(s)X)T , $$
-quindi l'isomorfismo cambia di $\operatorname{Ad}(s)|_{\mathfrak{m}}$. Il suo determinante è $1$ oppure $-1$ e è continuo in $s$. Poiché $T$ è connesso, vale $1$. Quindi l'orientazione dello spazio tangente in $gT$ è ben definita e varia in modo continuo perché $G \to G/T$ ha sezioni locali lisci. Con queste orientazioni il segno di $dq$ è il segno dell'@eq:mtor-jacobian.
+quindi l'isomorfismo cambia di $\operatorname{Ad}(s)|_{\mathfrak{m}}$. Il suo determinante è $1$ oppure $-1$ ed è continuo in $s$. Poiché $T$ è connesso, vale $1$. Quindi l'orientazione dello spazio tangente in $gT$ è ben definita e varia in modo continuo perché $G \to G/T$ ha sezioni locali lisci. Con queste orientazioni il segno di $dq$ è il segno dell'@eq:mtor-jacobian.
 
 *Il segno in un generatore.* Sia $t$ un generatore topologico di $T$ (il @thm:mtor-kronecker). L'applicazione $\operatorname{Ad}(t^{-1})|_{\mathfrak{m}}$ è ortogonale, quindi i suoi autovalori hanno valore assoluto $1$. Supponi che abbia autovalore $1$, con $X \in \mathfrak{m}$. Allora $\operatorname{Ad}(t^k)X = X$ per ogni $k$, quindi $\operatorname{Ad}(s)X = X$ per ogni $s \in T$, e $[H, X] = 0$ per ogni $H \in \mathfrak{t}$. Poiché $\mathfrak{t}$ è abeliano massimale (la @prop:mtor-maximal), $X \in \mathfrak{t} \cap \mathfrak{m} = 0$. Supponi che abbia autovalore $-1$. Allora $\operatorname{Ad}(t^{-2})$ ha autovalore $1$ su $\mathfrak{m}$. Ma anche $t^2$ è un generatore topologico, quindi questo non è possibile. Quindi tutti gli autovalori non sono reali e vengono a coppie $\mu, \bar\mu$. Quindi $\dim G/T$ è pari, e
 $$ \det dq_{(gT, t)} = \prod (\mu - 1)(\bar\mu - 1) = \prod |\mu - 1|^2 > 0 , $$ {#eq:mtor-positive}
@@ -61,8 +61,8 @@ L'applicazione $q \colon S^2 \times S^1 \to S^3$. A sinistra: un punto $u$ di $S
 
 ## Prime conseguenze
 
-::: corollary cor:mtor-exp-onto (L'applicazione esponenziale è surgettiva) {lean="none: Mathlib has no exponential map of a Lie group"}
-Sia $G$ un gruppo di Lie compatto e connesso. Allora $\exp \colon \mathfrak{g} \to G$ è surgettiva.
+::: corollary cor:mtor-exp-onto (L'applicazione esponenziale è suriettiva) {lean="none: Mathlib has no exponential map of a Lie group"}
+Sia $G$ un gruppo di Lie compatto e connesso. Allora $\exp \colon \mathfrak{g} \to G$ è suriettiva.
 :::
 
 ::: proof
@@ -74,7 +74,7 @@ Sia $G$ un gruppo di Lie compatto e connesso. Il [[center-of-group|centro]] $Z(G
 :::
 
 ::: proof (Dimostrazione)
-Sia $z \in Z(G)$ e sia $T$ un toro massimale. Per il @thm:mtor-conjugacy si ha $z = gtg^{-1}$ con $t \in T$. Poiché $z$ è centrale, $t = g^{-1}zg = z$. Quindi $z \in T$. Viceversa, sia $x$ elemento di tutti i tori massimali e sia $y \in G$. Allora $y$ appartiene a un toro massimale. Questo gruppo è abeliano e contiene $x$, quindi $xy = yx$.
+Sia $z \in Z(G)$ e sia $T$ un toro massimale. Per il @thm:mtor-conjugacy si ha $z = gtg^{-1}$ con $t \in T$. Poiché $z$ è centrale, $t = g^{-1}zg = z$. Quindi $z \in T$. Viceversa, sia $x$ elemento di tutti i tori massimali e sia $y \in G$. Allora $y$ sta in un toro massimale. Questo gruppo è abeliano e contiene $x$, quindi $xy = yx$.
 :::
 
 Per la parte 2 del teorema tutti i tori massimali di $G$ hanno la stessa dimensione.

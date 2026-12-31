@@ -33,7 +33,7 @@ Allora l'applicazione $\ell \mapsto S_\ell$ è una biiezione lineare da $\operat
 
 *Ogni applicazione $G$-equivariante ha valori continui.* Sia $S \colon V \to \operatorname{Ind}_H^G E$ un'applicazione $G$-equivariante. La media $\int \overline{\chi_V(a)}\,av \, da$ è $v/d_V$, perché per il lemma di Schur essa vale $cv$ con $c \, d_V = \int |\chi_V|^2 dg = 1$. Si applica $S$: se ne deduce che $Sv = d_V\int \overline{\chi_V(a)}\,L_a(Sv) \, da = d_V \, \overline{\chi_V} * Sv$, per ogni coordinata di $Sv$ in $E$. Per il teorema di Fubini l'integrale coincide con la convoluzione quasi dappertutto. Per la @prop:pewe-convolution la convoluzione è una funzione continua. Quindi d'ora in poi $Sv$ è questa funzione continua. La relazione $(Sv)(gh) = h^{-1}(Sv)(g)$ vale per quasi ogni $g$ e, per continuità, per ogni $g$.
 
-*Ogni applicazione $G$-equivariante è un $S_\ell$.* Si ponga $\ell(v) = (Sv)(e)$. Allora $\ell(hv) = (L_hSv)(e) = (Sv)(h^{-1}) = h\,\ell(v)$, quindi $\ell$ è un'applicazione $H$-equivariante. Inoltre $(Sv)(g) = (L_{g^{-1}}Sv)(e) = (S(g^{-1}v))(e) = \ell(g^{-1}v)$.
+*Ogni applicazione $G$-equivariante è un $S_\ell$.* Poni $\ell(v) = (Sv)(e)$. Allora $\ell(hv) = (L_hSv)(e) = (Sv)(h^{-1}) = h\,\ell(v)$, quindi $\ell$ è un'applicazione $H$-equivariante. Inoltre $(Sv)(g) = (L_{g^{-1}}Sv)(e) = (S(g^{-1}v))(e) = \ell(g^{-1}v)$.
 
 *La molteplicità.* Essa è $\dim\operatorname{Hom}_G(V, \operatorname{Ind}_H^G E)$ per il @thm:pewe-unitary. Per $E = \mathbb{C}$ lo spazio $\operatorname{Hom}_H(V, \mathbb{C})$ è formato dalle forme $v \mapsto \langle w, v \rangle$ con $w \in V^H$.
 :::
@@ -49,7 +49,7 @@ Sia $E_s = \mathbb{C}$ con azione di $SO(2)$ data da $e^{is\theta}$, $s \in \mat
 :::
 
 ::: figure fig:pewe-frobenius {fig=g12-pewe-frobenius width=1.0}
-Reciprocità di Frobenius per $S^2$. A sinistra: i pesi di $V_4$ per le rotazioni attorno all'asse $z$; solo il peso $0$ appartiene a un vettore fisso $v_0$. A destra: la funzione che $v_0$ determina sulla sfera. È $P_2(z)$, positiva nella parte tratteggiata.
+Reciprocità di Frobenius per $S^2$. A sinistra: i pesi di $V_4$ per le rotazioni attorno all'asse $z$; solo il peso $0$ sta in un vettore fisso $v_0$. A destra: la funzione che $v_0$ determina sulla sfera. È $P_2(z)$, positiva nella parte tratteggiata.
 :::
 
 ::: example ex:pewe-projective (Spazi proiettivi)

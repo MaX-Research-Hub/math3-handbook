@@ -17,7 +17,7 @@ reviewed_by: ""
 ::: answer chk:lcor-subgroups
 1. Il gruppo $SL(n, \mathbb{R})$. È un sottogruppo di Lie connesso (@prop:gliea-connected) con l'algebra $\mathfrak{sl}(n, \mathbb{R})$ e per la parte 2 del @thm:lcor-subgroup ce n'è solo uno.
 2. $H_1 \subseteq H_2$, poiché $\exp \mathfrak{h}_1 \subseteq \exp \mathfrak{h}_2$. L'applicazione esponenziale di $H_2$ è la restrizione di $\exp$. Quindi $H_1$ è anche il sottogruppo di Lie connesso di $H_2$ con l'algebra $\mathfrak{h}_1$.
-3. Nel passo 1, dove $X * Y$ è una serie di parentesi di $X$ e $Y$ e quindi appartiene a $\mathfrak{h}$. Le applicazioni di transizione e il prodotto usano questo fatto. Il passo 4 lo usa di nuovo per $\operatorname{Ad}(\exp Z)\mathfrak{h} = \mathfrak{h}$.
+3. Nel passo 1, dove $X * Y$ è una serie di parentesi di $X$ e $Y$ e quindi sta in $\mathfrak{h}$. Le cambi di carta e il prodotto usano questo fatto. Il passo 4 lo usa di nuovo per $\operatorname{Ad}(\exp Z)\mathfrak{h} = \mathfrak{h}$.
 :::
 
 ::: answer chk:lcor-universal-cover
@@ -29,7 +29,7 @@ reviewed_by: ""
 ::: answer chk:lcor-integrate
 1. Solo quella banale. Il differenziale $\varphi$ soddisfa $\varphi([X, Y]) = [\varphi(X), \varphi(Y)] = 0$, perché $\mathfrak{h}$ è abeliano. Poiché $\mathfrak{g} = [\mathfrak{g}, \mathfrak{g}]$, si ha $\varphi = 0$.
 2. Sia $G = H = \mathbb{R}/\mathbb{Z}$ e $\varphi(x) = \sqrt2 \, x$. Allora $K$ è la retta di pendenza $\sqrt2$ passante per $(0, 0)$ sul toro $G \times H$. È densa e non chiusa.
-3. La velocità sinistra di $\gamma$ è $2\pi i$. Quindi $h^{-1}h' = 2\pi ic$ e $h(t) = e^{2\pi ict}$. Il laccio $\gamma$ genera $\pi_1(U(1))$. Quindi $\varphi$ si integra esattamente se $h(1) = e^{2\pi ic} = 1$, cioè $c \in \mathbb{Z}$.
+3. La velocità a sinistra di $\gamma$ è $2\pi i$. Quindi $h^{-1}h' = 2\pi ic$ e $h(t) = e^{2\pi ict}$. Il laccio $\gamma$ genera $\pi_1(U(1))$. Quindi $\varphi$ si integra esattamente quando $h(1) = e^{2\pi ic} = 1$, cioè $c \in \mathbb{Z}$.
 :::
 
 ::: answer chk:lcor-third
@@ -71,7 +71,7 @@ Il gruppo semplicemente connesso è $SU(2)$ e il suo centro è $\{1, -1\}$ (@ex:
 ::: solution exr:lcor-spin4-kernel
 Due coppie danno la stessa applicazione esattamente quando differiscono per il fattore $(1, 1)$ oppure $(-1, -1)$. Quindi basta trovare una coppia per ogni applicazione.
 
-La coppia $(1, -1)$ dà $x \mapsto -x$, e lo fa anche $(-1, 1)$. Poiché $\overline{(\bar p)} = p$, la coppia $(\bar p, \bar p)$ dà $x \mapsto \bar pxp$, e lo fa anche $(-\bar p, -\bar p)$. La coppia $(p, q)$ fissa $1$ esattamente se $p\bar q = 1$, cioè $p = q$.
+La coppia $(1, -1)$ dà $x \mapsto -x$, e lo fa anche $(-1, 1)$. Poiché $\overline{(\bar p)} = p$, la coppia $(\bar p, \bar p)$ dà $x \mapsto \bar pxp$, e lo fa anche $(-\bar p, -\bar p)$. La coppia $(p, q)$ fissa $1$ esattamente quando $p\bar q = 1$, cioè $p = q$.
 :::
 
 ::: solution exr:lcor-abelian-groups
@@ -91,7 +91,7 @@ Supponi che il nucleo sia $0$. Allora $dF_I$ è biiettiva, perché tutte e due l
 :::
 
 ::: solution exr:lcor-heisenberg-groups
-La varietà di $\mathrm{Heis}$ è $\mathbb{R}^3$, quindi $\mathrm{Heis}$ è il gruppo semplicemente connesso. Per l'@eq:gliea-heisenberg gli elementi $(x, y, z)$ e $(x', y', z')$ commutano esattamente se $xy' = x'y$. Quindi il centro è $\{(0, 0, z)\} \cong \mathbb{R}$. I suoi sottogruppi discreti sono $\{0\}$ e $\Gamma_c = \{(0, 0, cm) : m \in \mathbb{Z}\}$ con $c > 0$ (@lem:gexp-discrete).
+La varietà di $\mathrm{Heis}$ è $\mathbb{R}^3$, quindi $\mathrm{Heis}$ è il gruppo semplicemente connesso. Per l'@eq:gliea-heisenberg gli elementi $(x, y, z)$ e $(x', y', z')$ commutano esattamente quando $xy' = x'y$. Quindi il centro è $\{(0, 0, z)\} \cong \mathbb{R}$. I suoi sottogruppi discreti sono $\{0\}$ e $\Gamma_c = \{(0, 0, cm) : m \in \mathbb{Z}\}$ con $c > 0$ (@lem:gexp-discrete).
 
 Per $s \ne 0$ l'applicazione $(x, y, z) \mapsto (x, sy, sz)$ è un automorfismo di $\mathrm{Heis}$, perché $s(z + z' + xy') = sz + sz' + x(sy')$. Per $s = 1/c$ essa manda $\Gamma_c$ in $\Gamma_1$. Quindi per il @cor:lcor-equivalence ci sono due gruppi a meno di isomorfismo, $\mathrm{Heis}$ e $\mathrm{Heis}/\Gamma_1$. I loro gruppi fondamentali sono il gruppo banale e $\mathbb{Z}$.
 :::
@@ -109,7 +109,7 @@ In $\mathrm{Heis} \rtimes \mathbb{R}$ sia $(h, s)$ un elemento del centro. Commu
 $$ \zeta \mapsto \frac{a\zeta + b}{c\zeta + d} , \qquad \infty \mapsto \frac{a}{c} , $$
 dove una frazione con denominatore $0$ è $\infty$.
 
-3\. Un elemento $A$ del nucleo fissa ogni retta luminosa, quindi manda ogni retta complessa in $\mathbb{C}^2$ in se stessa. Quindi $A = cI$ e $c^2 = \det A = 1$. Sia $I$ che $-I$ appartengono al nucleo.
+3\. Un elemento $A$ del nucleo fissa ogni retta luminosa, quindi manda ogni retta complessa in $\mathbb{C}^2$ in se stessa. Quindi $A = cI$ e $c^2 = \det A = 1$. Sia $I$ che $-I$ stanno nel nucleo.
 :::
 
 ::: solution exr:lcor-wedge
@@ -123,7 +123,7 @@ e tutti gli altri prodotti di due elementi basis distinti, e tutti i $B(e_{ij}, 
 ::: solution exr:lcor-un-characters
 L'algebra $\mathfrak{u}(1)$ è abeliana, quindi $\varphi$ è $0$ su tutti i commutatori. Mostriamo che $\varphi$ è $0$ su $\mathfrak{su}(n)$. Per $n = 1$ questa algebra è $0$. Per $n \ge 2$ l'algebra $\mathfrak{sl}(n, \mathbb{C})$ è semisemplice (@ex:kill-semisimple), quindi è generata dai suoi commutatori (@cor:kill-ideals). È $\mathfrak{su}(n) + i \, \mathfrak{su}(n)$ (@eq:gliea-skew-hermitian), e i suoi commutatori stanno nella somma di $[\mathfrak{su}(n), \mathfrak{su}(n)]$ e $i[\mathfrak{su}(n), \mathfrak{su}(n)]$. Quindi $\mathfrak{su}(n) = [\mathfrak{su}(n), \mathfrak{su}(n)]$, e $\varphi$ è $0$ lì. La traccia manda $\mathfrak{u}(n)$ su $i\mathbb{R}$ con nucleo $\mathfrak{su}(n)$. Quindi $\varphi = c \operatorname{tr}$ con $c \in \mathbb{R}$, e ognuna di queste applicazioni è un omomorfismo.
 
-Il laccio $\gamma(t) = \operatorname{diag}(e^{2\pi it}, 1, \dots, 1)$ è $\exp(tX)$ con $X = \operatorname{diag}(2\pi i, 0, \dots, 0)$. Se $F$ è un omomorfismo con differenziale $\varphi$, allora $F(\gamma(t)) = e^{t\varphi(X)} = e^{2\pi ict}$. Per $t = 1$ ottieni $e^{2\pi ic} = 1$. Quindi $\varphi$ si integra sul laccio esattamente se $c \in \mathbb{Z}$, e questa condizione è necessaria. È anche sufficiente: per $c \in \mathbb{Z}$ l'omomorfismo $F(A) = (\det A)^c$ ha differenziale $c \operatorname{tr}$. Gli omomorfismi $U(n) \to U(1)$ sono quindi le potenze $\det^c$ con $c \in \mathbb{Z}$.
+Il laccio $\gamma(t) = \operatorname{diag}(e^{2\pi it}, 1, \dots, 1)$ è $\exp(tX)$ con $X = \operatorname{diag}(2\pi i, 0, \dots, 0)$. Se $F$ è un omomorfismo con differenziale $\varphi$, allora $F(\gamma(t)) = e^{t\varphi(X)} = e^{2\pi ict}$. Per $t = 1$ ottieni $e^{2\pi ic} = 1$. Quindi $\varphi$ si integra sul laccio esattamente quando $c \in \mathbb{Z}$, e questa condizione è necessaria. È anche sufficiente: per $c \in \mathbb{Z}$ l'omomorfismo $F(A) = (\det A)^c$ ha differenziale $c \operatorname{tr}$. Gli omomorfismi $U(n) \to U(1)$ sono quindi le potenze $\det^c$ con $c \in \mathbb{Z}$.
 :::
 
 ::: solution exr:lcor-su2-gl2r
@@ -137,7 +137,7 @@ Sia $r \colon \mathbb{R} \to \widetilde G$ il sollevamento di $\theta \mapsto R(
 :::
 
 ::: solution exr:lcor-automorphisms
-*Il gruppo $\operatorname{Aut}(\mathfrak{g})$.* Esso è l'insieme dei $a \in GL(\mathfrak{g})$ con $a[X, Y] = [aX, aY]$ per ogni $X$ e $Y$, quindi è un sottogruppo chiuso. Per il @thm:gsub-closed-subgroup è un gruppo di Lie, e la sua algebra è costituita dai $D \in \mathfrak{gl}(\mathfrak{g})$ con $e^{tD} \in \operatorname{Aut}(\mathfrak{g})$ per ogni $t$. Se $D$ è una tale applicazione, allora la derivata di $e^{tD}[X, Y] = [e^{tD}X, e^{tD}Y]$ in $t = 0$ mostra che $D$ è una derivazione. Viceversa, per una derivazione $D$ ogni $e^{tD}$ è un automorfismo, per il passo 1 della dimostrazione del @lem:lcor-semidirect. Quindi l'algebra è $\operatorname{Der}(\mathfrak{g})$.
+*Il gruppo $\operatorname{Aut}(\mathfrak{g})$.* Esso è l'insieme dei $a \in GL(\mathfrak{g})$ con $a[X, Y] = [aX, aY]$ per ogni $X$ e $Y$, quindi è un sottogruppo chiuso. Per il @thm:gsub-closed-subgroup è un gruppo di Lie, e la sua algebra è formata dai $D \in \mathfrak{gl}(\mathfrak{g})$ con $e^{tD} \in \operatorname{Aut}(\mathfrak{g})$ per ogni $t$. Se $D$ è una tale applicazione, allora la derivata di $e^{tD}[X, Y] = [e^{tD}X, e^{tD}Y]$ in $t = 0$ mostra che $D$ è una derivazione. Viceversa, per una derivazione $D$ ogni $e^{tD}$ è un automorfismo, per il passo 1 della dimostrazione del @lem:lcor-semidirect. Quindi l'algebra è $\operatorname{Der}(\mathfrak{g})$.
 
 *Il gruppo $\operatorname{Aut}(G)$.* Per la parte 3 del @cor:lcor-equivalence l'applicazione $f \mapsto df_e$ è un isomorfismo di gruppi da $\operatorname{Aut}(G)$ a $\operatorname{Aut}(\mathfrak{g})$. Dotiamo $\operatorname{Aut}(G)$ della struttura liscia per cui è un isomorfismo di gruppi di Lie. Allora $df_e$ è una funzione liscia di $f$. Il Passo 3 della dimostrazione del @lem:lcor-semidirect, con $\operatorname{Aut}(G)$ al posto di $H$ e $G$ al posto di $N$, mostra che $(f, g) \mapsto f(g)$ è liscia. Quel passo usa solo che $a_h$ è una funzione liscia di $h$ e che $N$ è connesso.
 :::
@@ -175,7 +175,7 @@ L'insieme $H''$ è un sottogruppo: $\operatorname{Ad}(\exp ty) = e^{t \operatorn
 :::
 
 ::: solution exr:lcor-ten-paths
-Il programma fornisce
+Il programma dà
 $$ 0, \; -2, \; -6, \; -12, \; -20, \; -30, \; -42, \; -56, \; -72, \; -90 , $$
 con $4000$ passi uguali per ogni cammino. Questi numeri sono $j - j^2$. Infatti il primo fattore percorre $j$ volte la circonferenza in senso positivo. Il secondo fattore può essere deformato in $R(-2\pi j^2t)$, e ha numero di avvolgimento $-j^2$. Per l'@eq:lcor-winding-sum il numero di avvolgimento del prodotto è $j - j^2$.
 
@@ -183,7 +183,7 @@ Con $100$ passi uguali l'algoritmo dà $10$ per $\gamma_{10}$. In un passo il se
 :::
 
 ::: solution exr:lcor-lean-kernel
-Sia $q = a + bi + cj + dk$ con $a^2 + b^2 + c^2 + d^2 = 1$. Il coefficiente di $i$ in $qi\bar q$ è $a^2 + b^2 - c^2 - d^2$, e è $1$ per ipotesi. Quindi $c = d = 0$. Il coefficiente di $j$ in $qj\bar q$ è $a^2 - b^2 + c^2 - d^2 = 1$, quindi $b = 0$. Allora $a^2 = 1$.
+Sia $q = a + bi + cj + dk$ con $a^2 + b^2 + c^2 + d^2 = 1$. Il coefficiente di $i$ in $qi\bar q$ è $a^2 + b^2 - c^2 - d^2$, ed è $1$ per ipotesi. Quindi $c = d = 0$. Il coefficiente di $j$ in $qj\bar q$ è $a^2 - b^2 + c^2 - d^2 = 1$, quindi $b = 0$. Allora $a^2 = 1$.
 
 ```lean
 import Mathlib.Algebra.Quaternion

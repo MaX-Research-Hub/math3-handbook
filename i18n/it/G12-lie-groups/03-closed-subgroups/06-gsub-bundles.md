@@ -24,7 +24,7 @@ Per $g \in G$ siano $N_g$ e $\sigma_g$ come nella dimostrazione del @thm:gsub-qu
 :::
 
 ::: example ex:gsub-frames (Le trame della sfera)
-Sia $\pi \colon SO(3) \to S^2$, $\pi(A) = Ae_3$. La fibra sopra $p$ è l'insieme delle matrici $(v, w, p)$ con $v, w$ base ortonormale orientata del piano tangente in $p$, e è una circonferenza. Sopra una circonferenza di latitudine le trame formano un toro (@fig:gsub-bundle). Ma $SO(3)$ non è il prodotto $S^2 \times SO(2)$ (@exr:gsub-frames).
+Sia $\pi \colon SO(3) \to S^2$, $\pi(A) = Ae_3$. La fibra sopra $p$ è l'insieme delle matrici $(v, w, p)$ con $v, w$ base ortonormale orientata del piano tangente in $p$, ed è una circonferenza. Sopra una circonferenza di latitudine le trame formano un toro (@fig:gsub-bundle). Ma $SO(3)$ non è il prodotto $S^2 \times SO(2)$ (@exr:gsub-frames).
 :::
 
 ::: figure fig:gsub-bundle {fig=g12-gsub-bundle width=1.0}
@@ -42,7 +42,7 @@ Sia $p \colon P \to M$ un fibrato principale. Sia $F \colon I^n \times I \to M$ 
 ::: proof
 Supponi prima che $P = N \times H$. Allora $f = (F, f_2)$ con $f_2 \colon \Pi_n \to H$. La proiezione del cubo da un punto sopra il centro della faccia superiore è una retrazione $r \colon I^n \times I \to \Pi_n$. L'applicazione $\tilde F = (F, f_2 \circ r)$ è un sollevamento.
 
-In generale, per il @thm:cpt-lebesgue-number esiste un $m$ tale che $F$ manda ogni cubo di lato $1/m$ della griglia in $I^n \times I$ in un insieme aperto $N$ con una banalizzazione locale. Costruiamo $\tilde F$ sugli strati $I^n \times [i/m, (i+1)/m]$ uno dopo l'altro, partendo dal fondo. All'interno di uno strato trattiamo le facce $D$ della griglia di $I^n$ secondo l'ordine delle loro dimensioni, a partire dai punti. Se $D$ appartiene a $\partial I^n$, allora $f$ definisce $\tilde F$ su $D \times [i/m, (i+1)/m]$. Altrimenti $\tilde F$ è già noto sulla base di questa scatola e sui suoi lati, che stanno sopra facce di dimensione minore. Il primo caso lo estende alla scatola. Le parti coincidono dove si incontrano, quindi formano un'applicazione continua.
+In generale, per il @thm:cpt-lebesgue-number esiste un $m$ tale che $F$ manda ogni cubo di lato $1/m$ della griglia in $I^n \times I$ in un insieme aperto $N$ con una banalizzazione locale. Costruiamo $\tilde F$ sugli strati $I^n \times [i/m, (i+1)/m]$ uno dopo l'altro, partendo dal fondo. All'interno di uno strato trattiamo le facce $D$ della griglia di $I^n$ secondo l'ordine delle loro dimensioni, a partire dai punti. Se $D$ sta in $\partial I^n$, allora $f$ definisce $\tilde F$ su $D \times [i/m, (i+1)/m]$. Altrimenti $\tilde F$ è già noto sulla base di questa scatola e sui suoi lati, che stanno sopra facce di dimensione minore. Il primo caso lo estende alla scatola. Le parti coincidono dove si incontrano, quindi formano un'applicazione continua.
 :::
 
 Per $n = 0$ il lemma solleva cammini. Il sollevamento non è unico se $\dim H > 0$.
@@ -71,7 +71,7 @@ $$ \pi_1(H) \xrightarrow{i_*} \pi_1(G) \xrightarrow{\pi_*} \pi_1(G/H) \xrightarr
 
 *In $\pi_0(G)$.* Se $g \in G$ sta in una componente che contiene un $h \in H$, allora $gH$ sta nella componente di $hH = o$. Viceversa, sia $\gamma$ un cammino in $G/H$ da $gH$ a $o$. Un sollevamento che parte da $g$ arriva in $H$. Quindi la componente di $g$ contiene un elemento di $H$. L'ultima applicazione è suriettiva perché $\pi$ lo è.
 
-*Iniettività.* Sia $c$ un laccio in $H$ omotopo al laccio costante in $G$. L'omotopia è un'applicazione $F \colon I^2 \to G$ con $c$ sulla base e $e$ sugli altri tre lati. Quindi $\pi \circ F$ è costante su $\partial I^2$, e è $\hat f \circ q$ per l'applicazione quoziente $q \colon I^2 \to I^2/\partial I^2 = S^2$ e un'applicazione continua $\hat f \colon S^2 \to G/H$. Se $\hat f$ è omotopa a un'applicazione costante, si estende a un'applicazione continua $\hat F$ della palla $D^3$: sulla sfera di raggio $r$ si usa l'omotopia al tempo $1 - r$. Sia $b = q(\partial I^2)$. L'applicazione
+*Iniettività.* Sia $c$ un laccio in $H$ omotopo al laccio costante in $G$. L'omotopia è un'applicazione $F \colon I^2 \to G$ con $c$ sulla base e $e$ sugli altri tre lati. Quindi $\pi \circ F$ è costante su $\partial I^2$, ed è $\hat f \circ q$ per l'applicazione quoziente $q \colon I^2 \to I^2/\partial I^2 = S^2$ e un'applicazione continua $\hat f \colon S^2 \to G/H$. Se $\hat f$ è omotopa a un'applicazione costante, si estende a un'applicazione continua $\hat F$ della palla $D^3$: sulla sfera di raggio $r$ si usa l'omotopia al tempo $1 - r$. Sia $b = q(\partial I^2)$. L'applicazione
 $$ I^2 \times I \to G/H , \qquad (x, s) \mapsto \hat F((1 - s)q(x) + sb) $$
 è $\pi \circ F$ per $s = 0$. È $o$ per $s = 1$ e per $x \in \partial I^2$. Solleviamola con il lemma con $n = 2$, dove il sollevamento è $F(x)$ per $s = 0$ e, sui lati, $F(x)$ per ogni $s$. Per $s = 1$ il sollevamento è un'applicazione $I^2 \to H$ con gli stessi valori di $F$ su $\partial I^2$. Quindi $c$ è omotopo al laccio costante in $H$.
 :::

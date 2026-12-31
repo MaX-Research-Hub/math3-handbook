@@ -56,13 +56,13 @@ Il gruppo delle matrici $\begin{pmatrix} 1 & x \\ 0 & 1 \end{pmatrix}$ con $x \i
 :::
 
 ::: proof
-1\. Sia $A \in O(p, q) \cap O(p + q)$. Da $A^{\mathsf{T}}I_{p,q}A = I_{p,q}$ e $A^{\mathsf{T}} = A^{-1}$ ottieni $I_{p,q}A = AI_{p,q}$. Quindi $A = \operatorname{diag}(B, C)$ con $B \in O(p)$ e $C \in O(q)$, e ogni tale matrice appartiene a $K$. $O(p)$ e $O(q)$ hanno ognuna due componenti, determinate dal determinante. Quindi $O(p) \times O(q)$ ne ha quattro, e il sottogruppo con $\det B\det C = 1$ ne ha due.
+1\. Sia $A \in O(p, q) \cap O(p + q)$. Da $A^{\mathsf{T}}I_{p,q}A = I_{p,q}$ e $A^{\mathsf{T}} = A^{-1}$ ottieni $I_{p,q}A = AI_{p,q}$. Quindi $A = \operatorname{diag}(B, C)$ con $B \in O(p)$ e $C \in O(q)$, e ogni tale matrice sta in $K$. $O(p)$ e $O(q)$ hanno ognuna due componenti, determinate dal determinante. Quindi $O(p) \times O(q)$ ne ha quattro, e il sottogruppo con $\det B\det C = 1$ ne ha due.
 
 2\. $K = SO(2)$ è una circonferenza, e $\mathfrak{p}$ è lo spazio delle matrici simmetriche $2 \times 2$ di traccia $0$, che ha dimensione $2$ (@fig:gsub-polar).
 :::
 
 ::: figure fig:gsub-polar {fig=g12-gsub-polar width=1.0}
-$SL(2, \mathbb{R})$ come circonferenza per un disco. (a) La matrice $R(\theta)e^X$ è il punto di angolo $\theta$ con $X \in \mathfrak{p}$ disegnato nel disco. Il piano $\mathfrak{p}$ è contratto a un disco aperto, quindi il bordo non appartiene al gruppo. La circonferenza centrale è $K = SO(2)$. (b) Un disco: $\mathfrak{p}$ con le coordinate $x, y$ di $X = \begin{pmatrix} x & y \\ y & -x \end{pmatrix}$, e le curve $\operatorname{tr} e^X = 2\cosh\sqrt{x^2 + y^2} = 3$, $6$ e $12$.
+$SL(2, \mathbb{R})$ come circonferenza per un disco. (a) La matrice $R(\theta)e^X$ è il punto di angolo $\theta$ con $X \in \mathfrak{p}$ disegnato nel disco. Il piano $\mathfrak{p}$ è contratto a un disco aperto, quindi il bordo non sta nel gruppo. La circonferenza centrale è $K = SO(2)$. (b) Un disco: $\mathfrak{p}$ con le coordinate $x, y$ di $X = \begin{pmatrix} x & y \\ y & -x \end{pmatrix}$, e le curve $\operatorname{tr} e^X = 2\cosh\sqrt{x^2 + y^2} = 3$, $6$ e $12$.
 :::
 
 ::: example ex:gsub-lorentz (Il gruppo di Lorentz)

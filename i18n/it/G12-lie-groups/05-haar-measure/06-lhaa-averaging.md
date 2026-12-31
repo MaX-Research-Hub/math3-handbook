@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Un gruppo compatto ha una misura di Haar di massa totale $1$, e è invariante da tutte e due le parti. Possiamo quindi prendere la media di una funzione sul gruppo. Per un gruppo finito si tratta di una somma finita divisa per il numero di elementi.
+Un gruppo compatto ha una misura di Haar di massa totale $1$, ed è invariante da tutte e due le parti. Possiamo quindi prendere la media di una funzione sul gruppo. Per un gruppo finito si tratta di una somma finita divisa per il numero di elementi.
 
 Sia $V$ uno spazio vettoriale reale o complesso di dimensione finita, e sia $\rho \colon G \to GL(V)$ un omomorfismo continuo. Per il @thm:gexp-continuous-smooth è liscio. Lo chiamiamo una rappresentazione di $G$ su $V$. Un sottospazio $W$ è invariante se $\rho(g)W \subseteq W$ per ogni $g \in G$. L'integrale di una funzione continua a valori in $V$ si prende coordinata per coordinata. Nel caso complesso il prodotto scalare è hermitiano.
 
@@ -22,7 +22,7 @@ La funzione integranda è continuo sul compatto $G$. L'integrale è lineare nell
 :::
 
 ::: corollary cor:lhaa-complete-reducibility (Riducibilità completa) {lean="none: the proof needs the invariant scalar product, which this library has not stated yet"}
-Sia $\rho$ una rappresentazione di un gruppo di Lie compatto su $V$. Ogni sottospazio invariante $W$ ammette un complementare invariante. Quindi $V$ è una somma diretta di sottospazi invarianti irriducibili, cioè sottospazi diversi da $0$ che non contengono sottospazi invarianti diversi da $0$ e da se stessi.
+Sia $\rho$ una rappresentazione di un gruppo di Lie compatto su $V$. Ogni sottospazio invariante $W$ ha un complementare invariante. Quindi $V$ è una somma diretta di sottospazi invarianti irriducibili, cioè sottospazi diversi da $0$ che non contengono sottospazi invarianti diversi da $0$ e da se stessi.
 :::
 
 ::: proof
@@ -54,10 +54,10 @@ Sia $SO(3)$ che agisce sulle matrici reali $3 \times 3$ con $\rho(g)B = gBg^{-1}
 
 ## L'algebra di Lie di un gruppo compatto
 
-La rappresentazione aggiunta di un gruppo compatto ammette un prodotto scalare invariante.
+La rappresentazione aggiunta di un gruppo compatto ha un prodotto scalare invariante.
 
 ::: definition def:lhaa-compact-algebra (Algebra di Lie compatta)
-Un'algebra di Lie reale $\mathfrak{g}$ di dimensione finita è un'**algebra di Lie compatta** se ammette un prodotto scalare tale che
+Un'algebra di Lie reale $\mathfrak{g}$ di dimensione finita è un'**algebra di Lie compatta** se ha un prodotto scalare tale che
 $$ \langle [X, Y], Z \rangle = -\langle Y, [X, Z] \rangle \qquad \text{per ogni } X, Y, Z \in \mathfrak{g} . $$ {#eq:lhaa-invariant}
 :::
 
@@ -81,9 +81,9 @@ In questo caso $\mathfrak{s} = [\mathfrak{g}, \mathfrak{g}]$.
 
 *Dalla 1 alla 2.* Sia $\mathfrak{s}$ il complementare ortogonale di $\mathfrak{z}(\mathfrak{g})$. È un ideale: per $Y \in \mathfrak{s}$ e $Z$ nel centro $\langle [X, Y], Z \rangle = -\langle Y, [X, Z] \rangle = 0$. Sia $X \in \mathfrak{g}$ e sia $e_1, \dots, e_n$ una base ortonormale di $\mathfrak{g}$. Poiché $\operatorname{ad} X$ è antisimmetrico,
 $$ \kappa(X, X) = \operatorname{tr}(\operatorname{ad} X)^2 = -\sum_i |[X, e_i]|^2 \le 0 , $$ {#eq:lhaa-killing-negative}
-e questa è $0$ solo se $X$ appartiene al centro. Quindi $\kappa$ è definita negativa su $\mathfrak{s}$. Per $X \in \mathfrak{s}$ l'applicazione $\operatorname{ad} X$ è $0$ sul centro e conserva $\mathfrak{s}$. Quindi $\kappa$ su $\mathfrak{s}$ è la forma di Killing di $\mathfrak{s}$.
+e questa è $0$ solo se $X$ sta nel centro. Quindi $\kappa$ è definita negativa su $\mathfrak{s}$. Per $X \in \mathfrak{s}$ l'applicazione $\operatorname{ad} X$ è $0$ sul centro e conserva $\mathfrak{s}$. Quindi $\kappa$ su $\mathfrak{s}$ è la forma di Killing di $\mathfrak{s}$.
 
-*Dalla 2 alla 3.* Sia $k = \dim\mathfrak{z}(\mathfrak{g})$. Il toro $T^k$ è compatto con algebra di Lie $\mathbb{R}^k$. Sia $\kappa$ la forma di Killing di $\mathfrak{s}$ e sia $K = \operatorname{Aut}(\mathfrak{s})$ il gruppo degli automorfismi dell'algebra di Lie $\mathfrak{s}$. È un sottogruppo chiuso di $GL(\mathfrak{s})$. Per la @prop:kill-iso appartiene al gruppo ortogonale del prodotto scalare $-\kappa$, quindi è compatto. Per l'@eq:gsub-algebra la sua algebra di Lie è costituita dalle applicazioni lineari $D$ di $\mathfrak{s}$ tali che $e^{tD} \in K$ per ogni $t$. La derivata di $e^{tD}[Y, Z] = [e^{tD}Y, e^{tD}Z]$ in $t = 0$ mostra che una tale $D$ è una [[lie-derivation|derivazione]]. Se $\mathfrak{s} \ne 0$, allora è semisemplice per il @thm:kill-cartan-semisimple. Quindi $D = \operatorname{ad} X$ con $X \in \mathfrak{s}$ per il @thm:kill-derivations-inner. Viceversa, se $D$ è una derivazione, allora $e^{-tD}[e^{tD}Y, e^{tD}Z]$ ha derivata $0$, quindi è $[Y, Z]$ e $e^{tD} \in K$. Il centro di $\mathfrak{s}$ è $0$, quindi l'algebra di Lie di $K$ è $\operatorname{ad}\mathfrak{s} \cong \mathfrak{s}$. Quindi $T^k \times K$ è un gruppo compatto con algebra di Lie $\mathfrak{g}$.
+*Dalla 2 alla 3.* Sia $k = \dim\mathfrak{z}(\mathfrak{g})$. Il toro $T^k$ è compatto con algebra di Lie $\mathbb{R}^k$. Sia $\kappa$ la forma di Killing di $\mathfrak{s}$ e sia $K = \operatorname{Aut}(\mathfrak{s})$ il gruppo degli automorfismi dell'algebra di Lie $\mathfrak{s}$. È un sottogruppo chiuso di $GL(\mathfrak{s})$. Per la @prop:kill-iso sta nel gruppo ortogonale del prodotto scalare $-\kappa$, quindi è compatto. Per l'@eq:gsub-algebra la sua algebra di Lie è formata dalle applicazioni lineari $D$ di $\mathfrak{s}$ tali che $e^{tD} \in K$ per ogni $t$. La derivata di $e^{tD}[Y, Z] = [e^{tD}Y, e^{tD}Z]$ in $t = 0$ mostra che una tale $D$ è una [[lie-derivation|derivazione]]. Se $\mathfrak{s} \ne 0$, allora è semisemplice per il @thm:kill-cartan-semisimple. Quindi $D = \operatorname{ad} X$ con $X \in \mathfrak{s}$ per il @thm:kill-derivations-inner. Viceversa, se $D$ è una derivazione, allora $e^{-tD}[e^{tD}Y, e^{tD}Z]$ ha derivata $0$, quindi è $[Y, Z]$ e $e^{tD} \in K$. Il centro di $\mathfrak{s}$ è $0$, quindi l'algebra di Lie di $K$ è $\operatorname{ad}\mathfrak{s} \cong \mathfrak{s}$. Quindi $T^k \times K$ è un gruppo compatto con algebra di Lie $\mathfrak{g}$.
 
 *L'ultima affermazione.* $[\mathfrak{g}, \mathfrak{g}] = [\mathfrak{s}, \mathfrak{s}]$, e questo è $\mathfrak{s}$, perché $\mathfrak{s}$ è una somma di ideali semplici $L_i = [L_i, L_i]$ (@thm:kill-simple-ideals).
 :::
@@ -91,7 +91,7 @@ e questa è $0$ solo se $X$ appartiene al centro. Quindi $\kappa$ è definita ne
 Quindi $\mathfrak{u}(n)$ è compatta, con centro $i\mathbb{R}I$ e $\mathfrak{s} = \mathfrak{su}(n)$. L'algebra $\mathfrak{sl}(2, \mathbb{R})$ non è compatta, perché la sua forma di Killing assume tutti e due i segni.
 
 ::: pitfall pit:lhaa-compact-algebra
-Un gruppo di Lie con algebra di Lie compatta non è necessariamente compatto. Il gruppo $\mathbb{R}$ ha la stessa algebra della circonferenza.
+Un gruppo di Lie con algebra di Lie compatta non è per forza compatto. Il gruppo $\mathbb{R}$ ha la stessa algebra della circonferenza.
 :::
 
 ::: check chk:lhaa-averaging

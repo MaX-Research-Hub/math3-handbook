@@ -11,7 +11,7 @@ Sia $G$ il gruppo delle applicazioni $x \mapsto ax + b$ con $a > 0$. Calcola $\e
 :::
 
 ::: exercise exr:gexp-right-angles {level=1}
-Trova il vettore rotazione di $\exp\hat{\mathbf{b}} \exp\hat{\mathbf{a}}$ per $\mathbf{a} = (\frac{\pi}{2}, 0, 0)$ e $\mathbf{b} = (0, \frac{\pi}{2}, 0)$. Qual è l'angolo tra questa rotazione e $\exp\hat{\mathbf{a}} \exp\hat{\mathbf{b}}$?
+Trova il vettore di rotazione di $\exp\hat{\mathbf{b}} \exp\hat{\mathbf{a}}$ per $\mathbf{a} = (\frac{\pi}{2}, 0, 0)$ e $\mathbf{b} = (0, \frac{\pi}{2}, 0)$. Qual è l'angolo tra questa rotazione e $\exp\hat{\mathbf{a}} \exp\hat{\mathbf{b}}$?
 :::
 
 ::: exercise exr:gexp-degree-two {level=1}
@@ -19,11 +19,11 @@ Siano $X$ e $Y$ matrici. Moltiplica le serie di potenze di $e^X$ e $e^Y$ e inser
 :::
 
 ::: exercise exr:gexp-heisenberg {level=1}
-Siano $X$ e $Y$ matrici $3 \times 3$ strettamente triangolari superiori. Calcola $e^X e^Y$ e $e^{X + Y + \frac{1}{2}[X, Y]}$, e confrontale. Dimostra che $\exp$ è una biiezione da questa algebra di Lie sul gruppo $\mathrm{Heis}$ delle matrici triangolari superiori con uni sulla diagonale.
+Siano $X$ e $Y$ matrici $3 \times 3$ strettamente triangolari superiori. Calcola $e^X e^Y$ e $e^{X + Y + \frac{1}{2}[X, Y]}$, e confrontale. Dimostra che $\exp$ è una biiezione da questa algebra di Lie sul gruppo $\mathrm{Heis}$ delle matrici triangolari superiori con tutti uno sulla diagonale.
 :::
 
 ::: exercise exr:gexp-unitary {level=2}
-Dimostra che $\exp$ applicazione $\mathfrak{u}(n)$ su $U(n)$, e $\mathfrak{su}(n)$ su $SU(n)$.
+Dimostra che $\exp$ manda $\mathfrak{u}(n)$ su $U(n)$, e $\mathfrak{su}(n)$ su $SU(n)$.
 :::
 
 ::: exercise exr:gexp-sl2 {level=2}
@@ -33,11 +33,11 @@ Dimostra che l'immagine di $\exp \colon \mathfrak{sl}(2, \mathbb{R}) \to SL(2, \
 ::: exercise exr:gexp-so3-dexp {level=2}
 Sia $\mathbf{a} \in \mathbb{R}^3$ con $\theta = |\mathbf{a}| > 0$. Dimostra che
 $$ \beta(\operatorname{ad} \hat{\mathbf{a}}) = I - \frac{1 - \cos\theta}{\theta^2} \, \hat{\mathbf{a}} + \frac{\theta - \sin\theta}{\theta^3} \, \hat{\mathbf{a}}^2 , $$
-se si identifica $\mathfrak{so}(3)$ con $\mathbb{R}^3$. Trova l'inversa nella stessa forma, e indica per quali $\theta$ essa esiste.
+se si identifica $\mathfrak{so}(3)$ con $\mathbb{R}^3$. Trova l'inversa nella stessa forma, e di' per quali $\theta$ esiste.
 :::
 
 ::: exercise exr:gexp-su2-singular {level=2}
-Dimostra che $\det \beta(\operatorname{ad} X) = \big( \frac{2}{\theta} \sin\frac{\theta}{2} \big)^2$ per $X \in \mathfrak{su}(2)$ con $\theta = |\mathbf{a}| > 0$ come nell'@ex:gexp-su2. Trova tutti i punti in cui $\exp \colon \mathfrak{su}(2) \to SU(2)$ non è un diffeomorfismo locale, e il nucleo e l'immagine di $d\exp_X$ in questi punti. $\exp$ è iniettiva vicino a un tale punto?
+Dimostra che $\det \beta(\operatorname{ad} X) = \big( \frac{2}{\theta} \sin\frac{\theta}{2} \big)^2$ per $X \in \mathfrak{su}(2)$ con $\theta = |\mathbf{a}| > 0$ come nell'@ex:gexp-su2. Trova tutti i punti in cui $\exp \colon \mathfrak{su}(2) \to SU(2)$ non è un diffeomorfismo locale, e il nucleo e l'immagine di $d\exp_X$ in questi punti. L'applicazione $\exp$ è iniettiva vicino a un punto di questo tipo?
 :::
 
 ::: exercise exr:gexp-closed-rn {level=2}
@@ -53,7 +53,7 @@ Dimostra che $\log\big( \exp(\frac{1}{2} X) \exp(Y) \exp(\frac{1}{2} X) \big)$ n
 :::
 
 ::: exercise exr:gexp-unipotent {level=3}
-Sia $N$ il gruppo delle matrici reali $n \times n$ triangolari superiori con uni sulla diagonale, e $\mathfrak{n}$ la sua algebra di Lie. Dimostra che $\exp \colon \mathfrak{n} \to N$ è un diffeomorfismo, e che $\exp$ e $\log$ sono applicazioni polinomiali. Deduci che $\exp \mathfrak{h}$ è un sottogruppo chiuso per ogni sottoalgebra $\mathfrak{h} \subseteq \mathfrak{n}$.
+Sia $N$ il gruppo delle matrici reali $n \times n$ triangolari superiori con tutti uno sulla diagonale, e $\mathfrak{n}$ la sua algebra di Lie. Dimostra che $\exp \colon \mathfrak{n} \to N$ è un diffeomorfismo, e che $\exp$ e $\log$ sono applicazioni polinomiali. Deduci che $\exp \mathfrak{h}$ è un sottogruppo chiuso per ogni sottoalgebra $\mathfrak{h} \subseteq \mathfrak{n}$.
 :::
 
 ::: exercise exr:gexp-borel {level=3}
@@ -71,15 +71,15 @@ Che cosa cambia se $w$ inizia con $y$? Trova $c_w$ per $xy$, $xxy$, $xyx$ e $xyx
 :::
 
 ::: exercise exr:gexp-zassenhaus {level=4 source=zassenhaus1938}
-Dimostra che ogni gruppo di Lie $G$ ammette un intorno $U$ dell'identità $e$ con la seguente proprietà: se un sottogruppo discreto $\Gamma$ di $G$ è generato da elementi di $U$, allora $\Gamma$ è nilpotente. Suggerimento: vicino a $e$ il commutatore di due elementi è molto più breve di ognuno di essi.
+Dimostra che ogni gruppo di Lie $G$ ha un intorno $U$ di $e$ con la seguente proprietà: se un sottogruppo discreto $\Gamma$ di $G$ è generato da elementi di $U$, allora $\Gamma$ è nilpotente. Suggerimento: vicino a $e$ il commutatore di due elementi è molto più corto di ognuno dei due.
 :::
 
 ::: exercise exr:gexp-radius {level=2 compute=true}
-Sia $X = \theta\hat{\mathbf{e}}_1$ e $Y = \theta\hat{\mathbf{e}}_2$ in $\mathfrak{so}(3)$, così che $e^X$ e $e^Y$ siano le rotazioni attorno all'asse $x$ e all'asse $y$ dello stesso angolo $\theta$. Sia $Z_n(\theta) = \theta^n Z_n(1)$ le parti di $X * Y$. Stima il valore massimo di $\theta$ per cui $\sum Z_n(\theta)$ converge a partire dai numeri $|Z_n(1)|^{-1/n}$ fino a $n = 60$. Poi usa l'@eq:gexp-quaternion per $\theta$ complesso per trovare esattamente questo raggio.
+Sia $X = \theta\hat{\mathbf{e}}_1$ e $Y = \theta\hat{\mathbf{e}}_2$ in $\mathfrak{so}(3)$, così che $e^X$ e $e^Y$ siano le rotazioni attorno all'asse $x$ e all'asse $y$ dello stesso angolo $\theta$. Siano $Z_n(\theta) = \theta^n Z_n(1)$ le parti di $X * Y$. Stima il più grande valore di $\theta$ per cui $\sum Z_n(\theta)$ converge a partire dai numeri $|Z_n(1)|^{-1/n}$ fino a $n = 60$. Poi usa l'@eq:gexp-quaternion per $\theta$ complesso per trovare esattamente questo raggio.
 :::
 
 ::: exercise exr:gexp-lean {level=2 lean=true}
-Dimostra che $e^{A + B} = e^A e^B$ per due matrici complesse $n \times n$ che commutano. Formalizza la dimostrazione in Lean con Mathlib.
+Dimostra che $e^{A + B} = e^A e^B$ per due matrici complesse $n \times n$ che commutano. Scrivi la dimostrazione in Lean con Mathlib.
 
 ```lean
 import Mathlib.Analysis.Normed.Algebra.MatrixExponential

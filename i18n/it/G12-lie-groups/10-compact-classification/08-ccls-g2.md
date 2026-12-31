@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Il più piccolo gruppo eccezionale ha dimensione $14$. Possiamo costruirlo senza algebre di Lie: è il gruppo delle simmetrie di un prodotto su $\mathbb{R}^8$. I numeri complessi sono coppie di numeri reali, e i quaternioni sono coppie di numeri complessi. Raddoppiamo ancora una volta.
+Il più piccolo gruppo eccezionale ha dimensione $14$. Possiamo costruirlo senza algebre di Lie: è il gruppo delle simmetrie di un prodotto su $\mathbb{R}^8$. I numeri complessi sono coppie di numeri reali, e i quaternioni sono coppie di numeri complessi. Raddoppia ancora una volta.
 
 ::: definition def:ccls-octonions (Ottonioni)
 Gli **ottonioni** sono lo spazio vettoriale reale $\mathbb{O} = \mathbb{H} \times \mathbb{H}$ con il prodotto
@@ -72,7 +72,7 @@ Il gruppo $\operatorname{Aut}(\mathbb{O})$ è un gruppo di Lie compatto, conness
 ::: proof
 Il piano è il seguente. Mostriamo che il gruppo è chiuso in $O(7)$, troviamo il sottogruppo di un punto, e deduciamo tutto il resto dalla sfera $S^6$.
 
-*Un sottogruppo chiuso di $O(7)$.* Sia $x = r + y$ con $r$ reale e $y$ immaginario. Allora $x^2 = r^2 - N(y) + 2ry$. Quindi $x$ è immaginario esattamente quando $x^2$ è un numero reale $\le 0$. Un automorfismo $g$ fissa $1$, quindi conserva lo spazio degli ottonioni immaginari, e lì $N(y) = -y^2$. Quindi $g$ agisce su $\mathbb{R}^7$ come un'applicazione ortogonale. Le equazioni $g(xy) = g(x)g(y)$ sono condizioni chiuse. Quindi $G = \operatorname{Aut}(\mathbb{O})$ è un gruppo di Lie compatto (@thm:gsub-closed-subgroup). Ogni vettore unità $u \in S^6$ appartiene a una terna base, quindi $G$ agisce transitivamente su $S^6$.
+*Un sottogruppo chiuso di $O(7)$.* Sia $x = r + y$ con $r$ reale e $y$ immaginario. Allora $x^2 = r^2 - N(y) + 2ry$. Quindi $x$ è immaginario esattamente quando $x^2$ è un numero reale $\le 0$. Un automorfismo $g$ fissa $1$, quindi conserva lo spazio degli ottonioni immaginari, e lì $N(y) = -y^2$. Quindi $g$ agisce su $\mathbb{R}^7$ come un'applicazione ortogonale. Le equazioni $g(xy) = g(x)g(y)$ sono condizioni chiuse. Quindi $G = \operatorname{Aut}(\mathbb{O})$ è un gruppo di Lie compatto (@thm:gsub-closed-subgroup). Ogni vettore unità $u \in S^6$ sta in una terna base, quindi $G$ agisce transitivamente su $S^6$.
 
 *Il sottogruppo $G_u$ che fissa $u$.* Sia $E$ lo spazio ortogonale a $1$ e $u$, di dimensione $6$. Per il @lem:ccls-octonion-rules l'applicazione $x \mapsto ux$ conserva le lunghezze, manda $E$ in se stesso e ha quadrato $-1$. Quindi $E$ è uno spazio vettoriale complesso di dimensione $3$, in cui $i$ agisce con $u$. Ha il prodotto scalare hermitiano $h(x, y) = \langle x, y\rangle + i\langle x, uy\rangle$, lineare in $x$. Un elemento di $G_u$ conserva $h$. Affermazione: il suo determinante è $1$. Per $v, w \in E$ sia $v \times w$ la proiezione ortogonale di $vw$ su $E$. Allora $v \times w = -w \times v$, e $u(vw) = -v(uw)$ mostra che questo prodotto è semilineare coniugato in $w$, e quindi anche in $v$. Così $\omega(z, v, w) = h(z, v \times w)$ è lineare complessa in tutte e tre le variabili. È $0$ per $v = w$. Per $z = v$ è $0$ anche, perché $\langle v, vw\rangle = N(v)\langle 1, w\rangle = 0$ e $\langle v, u(vw)\rangle = -N(v)\langle 1, uw\rangle = 0$. Quindi $\omega$ è una forma alternante di grado $3$ su $E \cong \mathbb{C}^3$. Non è $0$: per una terna base $(u, v, w)$ il prodotto $vw$ sta in $E$, e $\omega(vw, v, w) = N(vw) = 1$. Un elemento $g \in G_u$ conserva $\omega$ e lo moltiplica per $\det g$. Quindi $\det g = 1$, e $G_u$ è un sottogruppo di $SU(E)$.
 
@@ -89,7 +89,7 @@ Le radici sono facili da scrivere. Sei di esse sono le radici $\theta_j - \theta
 A sinistra: le $12$ radici di $G_2$. Le sei radici lunghe sono le radici del sottogruppo $SU(3)$ che fissa $u$. Le sei radici corte sono i pesi sullo spazio tangente di $S^6$. A destra: i sette pesi $0, \pm\theta_j$ sugli ottonioni immaginari.
 :::
 
-Questo dimostra senza il teorema di Serre che esiste un'algebra di Lie complessa semplice di tipo $G_2$: è $\mathfrak{g}_{\mathbb{C}}$. L'algebra di Lie $\mathfrak{g}$ di $\operatorname{Aut}(\mathbb{O})$ è costituita dalle derivazioni di $\mathbb{O}$, ovvero le applicazioni lineari $D$ tali che $D(xy) = D(x)y + xD(y)$. Anche gli altri gruppi eccezionali sono legati agli ottoni, ma in modo meno diretto [@baez2002].
+Questo dimostra senza il teorema di Serre che esiste un'algebra di Lie complessa semplice di tipo $G_2$: è $\mathfrak{g}_{\mathbb{C}}$. L'algebra di Lie $\mathfrak{g}$ di $\operatorname{Aut}(\mathbb{O})$ è formata dalle derivazioni di $\mathbb{O}$, ovvero le applicazioni lineari $D$ tali che $D(xy) = D(x)y + xD(y)$. Anche gli altri gruppi eccezionali sono legati agli ottoni, ma in modo meno diretto [@baez2002].
 
 ::: check chk:ccls-g2
 1. Calcola $(e_2e_5)e_3$ e $e_2(e_5e_3)$.

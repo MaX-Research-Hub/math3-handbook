@@ -75,7 +75,7 @@ In uscita: approssimazioni di $k \in K$ e $P = e^X$ con $A = ke^X$.
 4. Restituisci $k = Y$ e $P = k^*A$.
 :::
 
-La norma di Frobenius è almeno la norma operatore, quindi il criterio è prudente. La matrice $X$ è il logaritmo di $P$, ricavato dagli autovalori di $P$. Per il @thm:gsub-polar il limite $k$ appartiene a $K$. Le iterate $X_1, X_2, \dots$ non devono appartenere a $G$.
+La norma di Frobenius è almeno la norma operatore, quindi il criterio è prudente. La matrice $X$ è il logaritmo di $P$, ricavato dagli autovalori di $P$. Per il @thm:gsub-polar il limite $k$ sta in $K$. Le iterate $X_1, X_2, \dots$ non devono appartenere a $G$.
 
 ```go file=examples/G12/subgroups/polar.go region=polar
 func Polar(a Mat, tol float64) (Mat, int, error) {

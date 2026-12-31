@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Il processo di Gram-Schmidt scrive una matrice di $SL(n, \mathbb{R})$ come $kan$ con $k$ ortogonale, $a$ diagonale e positiva, e $n$ triangolare superiore con uni sulla diagonale (@lem:mahl-kan). I tre gruppi hanno un significato in ogni $G$. Manteniamo la scelta di $\theta$, $\mathfrak{a}$ e $\mathfrak{a}^+$ dalla Sezione 11.4, e poni $A = \exp\mathfrak{a}$ e $N = \exp\mathfrak{n}$.
+Il processo di Gram-Schmidt scrive una matrice di $SL(n, \mathbb{R})$ come $kan$ con $k$ ortogonale, $a$ diagonale e positiva, e $n$ triangolare superiore con tutti uno sulla diagonale (@lem:mahl-kan). I tre gruppi hanno un significato in ogni $G$. Manteniamo la scelta di $\theta$, $\mathfrak{a}$ e $\mathfrak{a}^+$ dalla Sezione 11.4, e poni $A = \exp\mathfrak{a}$ e $N = \exp\mathfrak{n}$.
 
 ::: lemma lem:ncss-triangular (Una base adattata) {lean="none: the proof is long and is left to a later pass"}
 Esiste una base di $\mathfrak{g}$, ortogonale rispetto a $\kappa_\theta$, in cui $\operatorname{ad} U$ è antisimmetrica per $U \in \mathfrak{k}$, $\operatorname{ad} H$ è diagonale per $H \in \mathfrak{a}$, e $\operatorname{ad} X$ è strettamente triangolare superiore per $X \in \mathfrak{n}$.
@@ -41,7 +41,7 @@ Usiamo la base del @lem:ncss-triangular.
 $$ k \cdot \exp(sU)\exp(sH)\exp(s\operatorname{Ad}(a)X) \cdot an . $$ {#eq:ncss-moved}
 La sua derivata in $s = 0$ è l'immagine di $U + H + \operatorname{Ad}(a)X$ con una traslazione a sinistra e una a destra. Per la parte 1 questo vettore è $0$ solo per $U = H = X = 0$. Quindi l'applicazione è un diffeomorfismo locale e la sua immagine è aperta.
 
-*Suriettività.* Sia $k_ia_in_i \to g$. Il gruppo $\operatorname{Ad}(K)$ è compatto, quindi dopo aver scelto una sottosuccessione $\operatorname{Ad}(k_i) \to \operatorname{Ad}(k)$ con $k \in K$. Allora $\operatorname{Ad}(a_in_i)$ converge. Come sopra $a_i \to a \in A$ e $n_i \to n \in N$. Quindi anche $k_i = g_i(a_in_i)^{-1}$ con $g_i = k_ia_in_i$ converge, e il suo limite appartiene al gruppo chiuso $K$. Quindi $g \in KAN$. L'immagine è aperta e chiusa, e $G$ è connesso.
+*Suriettività.* Sia $k_ia_in_i \to g$. Il gruppo $\operatorname{Ad}(K)$ è compatto, quindi dopo aver scelto una sottosuccessione $\operatorname{Ad}(k_i) \to \operatorname{Ad}(k)$ con $k \in K$. Allora $\operatorname{Ad}(a_in_i)$ converge. Come sopra $a_i \to a \in A$ e $n_i \to n \in N$. Quindi anche $k_i = g_i(a_in_i)^{-1}$ con $g_i = k_ia_in_i$ converge, e il suo limite sta nel gruppo chiuso $K$. Quindi $g \in KAN$. L'immagine è aperta e chiusa, e $G$ è connesso.
 :::
 
 Quindi $AN$ agisce su $G/K$ semplicemente transitivamente: per ogni punto esiste esattamente un elemento che porta $eK$ in esso. Per $SL(2, \mathbb{R})$ lo spazio $G/K$ è il semipiano, e
@@ -65,7 +65,7 @@ Scrivi $\overline{A^+} = \exp\overline{\mathfrak{a}^+}$. Per $SL(n, \mathbb{R})$
 ::: proof
 Sia $g = k\exp X$ con $X \in \mathfrak{p}$. Per il @thm:ncss-a-conjugate $X = \operatorname{Ad}(k')H$ con $H \in \mathfrak{a}$. L'orbita $WH$ incontra $\overline{\mathfrak{a}^+}$ (@prop:wgrp-fundamental-domain). Poiché $W$ è l'immagine di $N_K(\mathfrak{a})$, possiamo cambiare $k'$ in modo che $H \in \overline{\mathfrak{a}^+}$. Allora $g = kk'\exp(H)k'^{-1}$.
 
-Sia $g = k_1\exp(H)k_2$. Con $\Theta$ del @thm:ncss-cartan ottieni $\Theta(g)^{-1}g = k_2^{-1}\exp(2H)k_2 = \exp(2\operatorname{Ad}(k_2^{-1})H)$. Quindi $g$ determina $\operatorname{Ad}(k_2^{-1})H \in \mathfrak{p}$. Se $H'$ è un'altra scelta, allora $H$ e $H'$ sono coniugati con $\operatorname{Ad}(K)$, quindi appartengono a una stessa orbita di $W$ (@cor:ncss-orbits). Questa orbita contiene un solo punto in $\overline{\mathfrak{a}^+}$.
+Sia $g = k_1\exp(H)k_2$. Con $\Theta$ del @thm:ncss-cartan ottieni $\Theta(g)^{-1}g = k_2^{-1}\exp(2H)k_2 = \exp(2\operatorname{Ad}(k_2^{-1})H)$. Quindi $g$ determina $\operatorname{Ad}(k_2^{-1})H \in \mathfrak{p}$. Se $H'$ è un'altra scelta, allora $H$ e $H'$ sono coniugati con $\operatorname{Ad}(K)$, quindi stanno in una stessa orbita di $W$ (@cor:ncss-orbits). Questa orbita contiene un solo punto in $\overline{\mathfrak{a}^+}$.
 :::
 
 I fattori esterni non sono unici. Se $m \in K$ commuta con $\exp H$, allora anche $k_1m$ e $m^{-1}k_2$ vanno bene. Nel disco iperbolico queste sono coordinate polari: $k_1$ è la direzione e $H$ la distanza dal centro (@fig:ncss-kak). Al centro non c'è direzione.
@@ -75,6 +75,6 @@ Coordinate polari nel disco iperbolico. Il punto $k\exp(H) \cdot 0$ per $H = \op
 :::
 
 ::: check chk:ncss-iwasawa
-1. Quali tre gruppi fornisce il teorema per $SL(n, \mathbb{C})$, e quali per un gruppo compatto?
+1. Quali tre gruppi dà il teorema per $SL(n, \mathbb{C})$, e quali per un gruppo compatto?
 2. Scrivi $\begin{pmatrix} 1 & 0 \\ 1 & 1 \end{pmatrix}$ come $kan$.
 :::

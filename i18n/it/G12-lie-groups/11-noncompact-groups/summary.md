@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-- Un'algebra di Lie reale semisemplice ammette un'involuzione di Cartan $\theta$ (@thm:ncss-exists), e due qualsiasi sono coniugate (@thm:ncss-conjugate).
+- Un'algebra di Lie reale semisemplice ha un'involuzione di Cartan $\theta$ (@thm:ncss-exists), e due qualsiasi sono coniugate (@thm:ncss-conjugate).
 - $K \times \mathfrak{p} \to G$, $(k, X) \mapsto k\exp X$, è un diffeomorfismo, e $K$ è compatta esattamente quando $Z(G)$ è finita (@thm:ncss-cartan).
 - Ogni sottogruppo compatto di $G$ è coniugato a un sottogruppo di $K$ (@thm:ncss-maximal-compact).
 - Gli spazi abeliani massimali di $\mathfrak{p}$ sono coniugati rispetto a $K$ (@thm:ncss-a-conjugate). Le radici ristrette formano un sistema di radici, che non deve essere ridotto, e $N_K(\mathfrak{a})/Z_K(\mathfrak{a})$ è il suo gruppo di Weyl (@thm:ncss-restricted-system).

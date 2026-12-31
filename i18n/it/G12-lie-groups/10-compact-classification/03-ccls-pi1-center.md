@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Quali lacci in un gruppo compatto si possono restringere a un punto? Guarda $SO(3)$, dove le rotazioni attorno a un asse formano un toro massimale $T$. Un giro completo, come cammino di rotazioni da $I$ a $I$, è un laccio che non si può restringere. Invece due giri completi formano un laccio che si può restringere. Il motivo è che il doppio giro è l'immagine di un laccio in $SU(2)$, e $SU(2)$ è semplicemente connesso. Il doppio giro appartiene a un coroot. Ora mostriamo che i coroot danno tutte le relazioni tra i lacci in $T$.
+Quali lacci in un gruppo compatto si possono restringere a un punto? Guarda $SO(3)$, dove le rotazioni attorno a un asse formano un toro massimale $T$. Un giro completo, come cammino di rotazioni da $I$ a $I$, è un laccio che non si può restringere. Invece due giri completi formano un laccio che si può restringere. Il motivo è che il doppio giro è l'immagine di un laccio in $SU(2)$, e $SU(2)$ è semplicemente connesso. Il doppio giro sta in un coroot. Ora mostriamo che i coroot danno tutte le relazioni tra i lacci in $T$.
 
 Per $H \in X_*(T)$ sia $\ell_H$ il laccio $\ell_H(s) = \exp(isH)$ con $0 \le s \le 2\pi$. Per un coroot, $\ell_{\alpha^\vee}(s) = \varphi_\alpha(d(s))$ per l'@eq:mtor-phi-torus. Questa è l'immagine di un laccio in $SU(2)$, quindi si restringe a un punto in $G$ (@fig:ccls-loop).
 
@@ -36,7 +36,7 @@ Sia $\mathfrak{g} = \mathfrak{z} \oplus \mathfrak{s}$, e sia $p \colon \widetild
 
 *I sollevamento di $\ell_H$.* Il cammino $s \mapsto \widehat{\exp}(isH)$ è il sollevamento di $\ell_H$ che parte da $e$. Per il @thm:lcor-universal-cover-group l'applicazione che manda una classe di lacci all'estremità del sollevamento è un isomorfismo da $\pi_1(G, e)$ a $\ker q$. Quindi dobbiamo studiare l'applicazione $H \mapsto \widehat{\exp}(2\pi iH)$ da $X_*(T)$ a $\ker q$. È un omomorfismo, perché $\mathfrak{t}$ è abeliano.
 
-*Il nucleo.* Scrivi $H = H_1 + H_2$ con $H_1 \in i\mathfrak{z}$ e $H_2 \in i\mathfrak{t}_{\mathfrak{s}}$. Allora $\widehat{\exp}(2\pi iH)$ è la coppia $2\pi iH_1$ e $\exp(2\pi iH_2) \in \widetilde S$. È l'elemento neutro esattamente se $H_1 = 0$ e $H_2 \in X_*(T_S)$. Per il @lem:ccls-simply-connected-lattice questo significa che $H \in \mathbb{Z}\Phi^\vee$.
+*Il nucleo.* Scrivi $H = H_1 + H_2$ con $H_1 \in i\mathfrak{z}$ e $H_2 \in i\mathfrak{t}_{\mathfrak{s}}$. Allora $\widehat{\exp}(2\pi iH)$ è la coppia $2\pi iH_1$ e $\exp(2\pi iH_2) \in \widetilde S$. È l'elemento neutro esattamente quando $H_1 = 0$ e $H_2 \in X_*(T_S)$. Per il @lem:ccls-simply-connected-lattice questo significa che $H \in \mathbb{Z}\Phi^\vee$.
 
 *Suriettività.* Un elemento di $\ker q$ è centrale in $\widehat G$. Il centro di $\widehat G$ è $\mathfrak{z} \times Z(\widetilde S)$, e $Z(\widetilde S) \subseteq T_S$ per il @cor:mtor-center. Quindi ogni elemento di $\ker q$ è $\widehat{\exp}(2\pi iH)$ con un $H \in i\mathfrak{t}$. Poiché $q$ lo manda in $e$, si ha $\exp(2\pi iH) = e$ in $G$, quindi $H \in X_*(T)$.
 :::
@@ -74,7 +74,7 @@ Sia $T$ un toro massimale di un gruppo di Lie compatto connesso $G$.
 :::
 
 ::: proof
-*Parte 1.* Il primo enunciato è il @lem:ccls-center-bound. Per $t = \exp(2\pi iH)$ si ha $e^\alpha(t) = e^{2\pi i\alpha(H)}$. Quindi $t$ è centrale esattamente se $H \in P^\vee$, e $t = e$ esattamente se $H \in X_*(T)$.
+*Parte 1.* Il primo enunciato è il @lem:ccls-center-bound. Per $t = \exp(2\pi iH)$ si ha $e^\alpha(t) = e^{2\pi i\alpha(H)}$. Quindi $t$ è centrale esattamente quando $H \in P^\vee$, e $t = e$ esattamente quando $H \in X_*(T)$.
 
 *Parte 2.* Per due reticoli $M \subseteq N$ dello stesso rango esiste una base $n_1, \dots, n_r$ di $N$ e interi $d_j \ge 1$ tali che $d_1n_1, \dots, d_rn_r$ sia una base di $M$ (@prop:snf-stacked). Quindi $N/M$ e il quoziente $M^*/N^*$ dei reticoli duali sono tutti e due isomorfi a $\bigoplus_j \mathbb{Z}/d_j$. Con $M = \mathbb{Z}\Phi^\vee$ e $N = X_*(T)$ ottieni $|\pi_1(G)| = [P : X^*(T)]$. Poiché $|Z(G)| = [X^*(T) : \mathbb{Z}\Phi]$, il prodotto è $[P : \mathbb{Z}\Phi]`. Questo indice è il determinante per la @prop:hwm-index.
 
@@ -84,11 +84,11 @@ Sia $T$ un toro massimale di un gruppo di Lie compatto connesso $G$.
 Il reticolo più grande $L = P$ dà $\widetilde S$, e quello più piccolo $L = \mathbb{Z}\Phi$ dà $\widetilde S/Z(\widetilde S)$, che ha centro banale. Reticoli diversi possono dare gruppi isomorfi, come mostra la @prop:ccls-four-groups.
 
 ::: proposition prop:ccls-centers (Centri dei gruppi semplicemente connessi) {lean="none: the proof is long and is left to a later pass"}
-Sia $\Phi$ irriducibile. Il gruppo $P/\mathbb{Z}\Phi$ è ciclico di ordine $n + 1$ per il tipo $A_n$, e di ordine $2$ per $B_n$ e $C_n$. Per $D_n$ è $\mathbb{Z}/4$ se $n$ è dispari, e $\mathbb{Z}/2 \times \mathbb{Z}/2$ se $n$ è pari. Ha ordine $3$ per $E_6$ e $2$ per $E_7$, e è banale per $E_8$, $F_4$ e $G_2$.
+Sia $\Phi$ irriducibile. Il gruppo $P/\mathbb{Z}\Phi$ è ciclico di ordine $n + 1$ per il tipo $A_n$, e di ordine $2$ per $B_n$ e $C_n$. Per $D_n$ è $\mathbb{Z}/4$ se $n$ è dispari, e $\mathbb{Z}/2 \times \mathbb{Z}/2$ se $n$ è pari. Ha ordine $3$ per $E_6$ e $2$ per $E_7$, ed è banale per $E_8$, $F_4$ e $G_2$.
 :::
 
 ::: proof
-Gli ordini sono i determinanti della @prop:dynk-det. Un gruppo di ordine $1$, $2$ o $3$ è ciclico. Per $A_n$ il gruppo è duale del centro di $SU(n + 1)$, che è ciclico (@prop:mtor-classical). Sia il tipo $D_n$ con $n \ge 4$. Il reticolo $\mathbb{Z}\Phi$ consiste dei $m \in \mathbb{Z}^n$ con somma pari. Un vettore $\lambda$ sta in $P$ esattamente se tutti i $\lambda_j \pm \lambda_k$ con $j \ne k$ sono interi. Quindi o tutti i $\lambda_j$ sono interi, o tutti stanno in $\tfrac{1}{2} + \mathbb{Z}$. Con $\mathbf{s} = \tfrac{1}{2}(1, \dots, 1)$ le quattro classi sono quelle di $0$, $\mathbf{e}_1$, $\mathbf{s}$ e $\mathbf{s} + \mathbf{e}_1$. Qui $2\mathbf{e}_1 \in \mathbb{Z}\Phi$. Il vettore $2\mathbf{s} = (1, \dots, 1)$ ha somma $n$, quindi sta in $\mathbb{Z}\Phi$ esattamente se $n$ è pari. Se $n$ è dispari, allora la classe di $\mathbf{s}$ ha ordine $4$. Se $n$ è pari, allora tutte le classi hanno ordine al più $2$.
+Gli ordini sono i determinanti della @prop:dynk-det. Un gruppo di ordine $1$, $2$ o $3$ è ciclico. Per $A_n$ il gruppo è duale del centro di $SU(n + 1)$, che è ciclico (@prop:mtor-classical). Sia il tipo $D_n$ con $n \ge 4$. Il reticolo $\mathbb{Z}\Phi$ consiste dei $m \in \mathbb{Z}^n$ con somma pari. Un vettore $\lambda$ sta in $P$ esattamente quando tutti i $\lambda_j \pm \lambda_k$ con $j \ne k$ sono interi. Quindi o tutti i $\lambda_j$ sono interi, o tutti stanno in $\tfrac{1}{2} + \mathbb{Z}$. Con $\mathbf{s} = \tfrac{1}{2}(1, \dots, 1)$ le quattro classi sono quelle di $0$, $\mathbf{e}_1$, $\mathbf{s}$ e $\mathbf{s} + \mathbf{e}_1$. Qui $2\mathbf{e}_1 \in \mathbb{Z}\Phi$. Il vettore $2\mathbf{s} = (1, \dots, 1)$ ha somma $n$, quindi sta in $\mathbb{Z}\Phi$ esattamente quando $n$ è pari. Se $n$ è dispari, allora la classe di $\mathbf{s}$ ha ordine $4$. Se $n$ è pari, allora tutte le classi hanno ordine al più $2$.
 :::
 
 ::: example ex:ccls-su4 (I tre gruppi di $\mathfrak{su}(4)$)

@@ -23,7 +23,7 @@ e $A^*$ corrisponde a $B^*$.
 ::: proof
 Un'applicazione lineare reale di $\mathbb{H}^n$ è il prodotto per una matrice a coefficienti in $\mathbb{H}$ esattamente quando commuta con le moltiplicazioni a destra per $i$ e per $j$. La prima condizione dice che si tratta di una matrice complessa $B$, la seconda che $BJ = JB$. Da $Pj = j\bar P$ e $jQj = -\bar Q$ ricaviamo
 $$ (P + jQ)(z + jw) = (Pz - \bar Q w) + j(Qz + \bar P w) , $$
-che è l'@eq:gliea-quaternionic. Infine $(P + jQ)^* = P^* - Q^*j = P^* - jQ^{\mathsf{T}}$. La sua matrice complessa ha righe $(P^*, Q^*)$ e $(-Q^{\mathsf{T}}, P^{\mathsf{T}})$, e è proprio $B^*$.
+che è l'@eq:gliea-quaternionic. Infine $(P + jQ)^* = P^* - Q^*j = P^* - jQ^{\mathsf{T}}$. La sua matrice complessa ha righe $(P^*, Q^*)$ e $(-Q^{\mathsf{T}}, P^{\mathsf{T}})$, ed è proprio $B^*$.
 :::
 
 Per $n = 1$ e $|P|^2 + |Q|^2 = 1$ queste sono le matrici di $SU(2)$. I quaternioni unitari sono il primo caso di una nuova famiglia.
@@ -73,7 +73,7 @@ Sia $F(A) = S$ e $C \in W$. Allora $A^\tau S$ è invertibile, quindi esiste un $
 
 *Compattezza.* Tutti i gruppi tranne $GL$ sono insiemi chiusi di matrici, quindi ognuno è compatto esattamente quando è limitato. Se $A^*A = I$, tutti gli elementi hanno valore assoluto al più $1$. Questo vale per $Sp(n)$ e per i casi $pq = 0$. Per $n = 1$, $SL$ è $\{1\}$ e $O(1, \mathbb{C})$ è $\{1, -1\}$. I gruppi $GL$ contengono $tI$ per ogni $t > 0$. Negli altri casi prendi
 $$ \begin{pmatrix} \cosh t & \sinh t \\ \sinh t & \cosh t \end{pmatrix} , \qquad \begin{pmatrix} \cosh t & i\sinh t \\ -i\sinh t & \cosh t \end{pmatrix} , \qquad \begin{pmatrix} e^t & 0 \\ 0 & e^{-t} \end{pmatrix} . $$
-La prima, in una coordinata positiva e una negativa, appartiene a $SO(p, q)$ e a $SU(p, q)$. La seconda appartiene a $SO(2, \mathbb{C})$. La terza, nelle coordinate $1, 2$ oppure nelle coordinate $k, n + k$, appartiene a $SL(2)$ e a $Sp(2n)$. Tutte sono illimitate per $t \to \infty$.
+La prima, in una coordinata positiva e una negativa, sta in $SO(p, q)$ e a $SU(p, q)$. La seconda sta in $SO(2, \mathbb{C})$. La terza, nelle coordinate $1, 2$ oppure nelle coordinate $k, n + k$, sta in $SL(2)$ e a $Sp(2n)$. Tutte sono illimitate per $t \to \infty$.
 :::
 
 ::: example ex:gliea-dimensions (Quattro dimensioni)

@@ -15,7 +15,7 @@ Gli unici sottospazi di $S_0$ invarianti per tutte le rotazioni sono $0$ e $S_0$
 :::
 
 ::: proof
-Sia $W \ne 0$ un tale sottospazio e sia $S \ne 0$ un elemento di $W$. Esiste una base ortonormale di autovettori di $S$ e possiamo cambiare il segno di uno di essi. Esiste quindi una rotazione $R$ tale che $RSR^{\mathsf{T}} = \operatorname{diag}(a, b, c)$ appartiene a $W$. Poiché $a + b + c = 0$ e $S \ne 0$, i tre numeri non sono tutti uguali.
+Sia $W \ne 0$ un tale sottospazio e sia $S \ne 0$ un elemento di $W$. Esiste una base ortonormale di autovettori di $S$ e possiamo cambiare il segno di uno di essi. Esiste quindi una rotazione $R$ tale che $RSR^{\mathsf{T}} = \operatorname{diag}(a, b, c)$ sta in $W$. Poiché $a + b + c = 0$ e $S \ne 0$, i tre numeri non sono tutti uguali.
 
 Una rotazione di $90^\circ$ attorno a un asse coordinato scambia due elementi diagonali di una matrice diagonale. Possiamo quindi supporre che $a \ne b$. Allora $W$ contiene $\operatorname{diag}(a, b, c) - \operatorname{diag}(b, a, c) = (a - b)\operatorname{diag}(1, -1, 0)$, il che significa che contiene la forma $x^2 - y^2$. Rotazioni di $90^\circ$ portano anche a $y^2 - z^2$. La rotazione di $45^\circ$ attorno all'asse $z$ trasforma $x^2 - y^2$ in $2xy$ oppure in $-2xy$. Allo stesso modo $W$ contiene $yz$ e $zx$. Le forme $x^2 - y^2$, $y^2 - z^2$, $xy$, $yz$, $zx$ sono linearmente indipendenti, quindi $\dim W \ge 5$.
 :::

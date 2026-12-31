@@ -12,7 +12,7 @@ I coefficienti matriciali di $V(\lambda)$ sono autofunzioni di un operatore diff
 
 Scegli su $\mathfrak{g}$ un prodotto scalare invariante rispetto a $\operatorname{Ad}(G)$ e una base ortonormale $X_1, \dots, X_d$. Le traslations del prodotto scalare definiscono su $G$ una metrica riemanniana invariante a sinistra e a destra. Un vettore $X \in \mathfrak{g}$ agisce sulle funzioni lisce come campo invariante a sinistra, $(Xf)(g) = \frac{d}{ds}f(g\exp sX)$ in $s = 0$. L'operatore di Casimir è
 $$ \Omega f = \sum_{k=1}^d X_k(X_kf) . $$ {#eq:wint-omega}
-Non dipende dalla base, perché il passaggio da una base ortonormale all'altra è ortogonale. È l'[[laplace-beltrami|operatore di Laplace-Beltrami]] della metrica: il flusso di $X_k$ consta di traslazioni a destra, che lasciano invariata la misura di Haar, quindi $\operatorname{div} X_k = 0$, e la dimostrazione della @prop:sutw-casimir si applica. Con l'@eq:mtor-form il prodotto scalare induce prodotti scalari su $i\mathfrak{t}$ e su $i\mathfrak{t}^*$. In questa sezione scriviamo $|\mu|^2 = (\mu, \mu)$.
+Non dipende dalla base, perché il passaggio da una base ortonormale all'altra è ortogonale. È l'[[laplace-beltrami|operatore di Laplace-Beltrami]] della metrica: il flusso di $X_k$ è formato da traslazioni a destra, che lasciano invariata la misura di Haar, quindi $\operatorname{div} X_k = 0$, e la dimostrazione della @prop:sutw-casimir si applica. Con l'@eq:mtor-form il prodotto scalare induce prodotti scalari su $i\mathfrak{t}$ e su $i\mathfrak{t}^*$. In questa sezione scriviamo $|\mu|^2 = (\mu, \mu)$.
 
 ::: proposition prop:wint-laplacian (Autovalori dell'operatore di Laplace) {lean="none: the statement uses the Laplace operator of a compact Lie group, which Mathlib does not have"}
 Ogni coefficiente matriciale $\varphi$ di $V(\lambda)$ soddisfa
@@ -21,7 +21,7 @@ Inoltre $c_\lambda > 0$ per $\lambda \ne 0$.
 :::
 
 ::: proof
-Per $\varphi(g) = \langle v, gw \rangle$ si ha $X\varphi(g) = \langle v, gXw \rangle$. Quindi $\Omega\varphi$ è il coefficiente di $v$ e $Cw$ con $C = \sum_k X_k^2$ su $V(\lambda)$. Per $g \in G$ gli elementi $\operatorname{Ad}(g)X_k$ formano ancora una base ortonormale, quindi $gCg^{-1} = C$. Per il lemma di Schur $C$ è un numero. Lo calcoliamo su un vettore $v_\lambda \ne 0$ di peso $\lambda$.
+Per $\varphi(g) = \langle v, gw \rangle$ si ha $X\varphi(g) = \langle v, gXw \rangle$. Quindi $\Omega\varphi$ è il coefficiente di $v$ e $Cw$ con $C = \sum_k X_k^2$ su $V(\lambda)$. Per $g \in G$ gli elementi $\operatorname{Ad}(g)X_k$ formano ancora una base ortonormale, quindi $gCg^{-1} = C$. Per il lemma di Schur $C$ è un numero. Lo calcola su un vettore $v_\lambda \ne 0$ di peso $\lambda$.
 
 *Toro.* Siano $H_1, \dots, H_r$ una base ortonormale di $i\mathfrak{t}$. I $iH_j$ formano una base ortonormale di $\mathfrak{t}$, e $\sum_j (iH_j)^2v_\lambda = -\sum_j \lambda(H_j)^2v_\lambda = -|\lambda|^2v_\lambda$.
 

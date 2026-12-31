@@ -45,7 +45,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:pewe-unitary
-1. Una volta, per l'@ex:pewe-regular con $d_V = 1$. Il sottospazio è costituito dalle funzioni costanti.
+1. Una volta, per l'@ex:pewe-regular con $d_V = 1$. Il sottospazio è formato dalle funzioni costanti.
 2. In coordinate polari $f(r, \varphi - t) = e^{imt}f(r, \varphi)$. Quindi queste sono le funzioni $f = h(r)\,e^{-im\varphi}$ con $\int_0^\infty |h(r)|^2 \, r \, dr < \infty$.
 3. Nell'integrale su $G$ nell'@eq:pewe-integrated, che richiede la massa totale finita di $\mu_G$, e nell'approssimazione di $k$ con una funzione rappresentante.
 :::
@@ -75,7 +75,7 @@ Per l'@ex:pewe-circle-coefficients le rappresentazioni irriducibili sono $e^{imt
 :::
 
 ::: solution exr:pewe-su2-entries
-Calcoliamo la media di $\overline{\varphi}\,\psi$ per due elementi $\varphi$, $\psi$ della matrice. Per due elementi diversi il prodotto è, a meno del segno, $\cos^2\eta$, $\sin^2\eta$ oppure $\cos\eta\sin\eta$ moltiplicato per una delle funzioni $e^{\pm 2i\xi}$, $e^{\pm 2i\zeta}$, $e^{\pm i\xi \pm i\zeta}$. Per esempio, $\bar a \cdot \bar a = \cos^2\eta \, e^{-2i\xi}$ per gli elementi $a$ e $\bar a$, e $\bar a b = \cos\eta\sin\eta \, e^{i(\zeta - \xi)}$. L'integrale rispetto a $\xi$ o rispetto a $\zeta$ è $0$. Questo è coerente con l'@eq:pewe-orthogonality, perché per elementi diversi $\langle v', v \rangle\langle w, w' \rangle = 0$.
+Calcola la media di $\overline{\varphi}\,\psi$ per due elementi $\varphi$, $\psi$ della matrice. Per due elementi diversi il prodotto è, a meno del segno, $\cos^2\eta$, $\sin^2\eta$ oppure $\cos\eta\sin\eta$ moltiplicato per una delle funzioni $e^{\pm 2i\xi}$, $e^{\pm 2i\zeta}$, $e^{\pm i\xi \pm i\zeta}$. Per esempio, $\bar a \cdot \bar a = \cos^2\eta \, e^{-2i\xi}$ per gli elementi $a$ e $\bar a$, e $\bar a b = \cos\eta\sin\eta \, e^{i(\zeta - \xi)}$. L'integrale rispetto a $\xi$ o rispetto a $\zeta$ è $0$. Questo è coerente con l'@eq:pewe-orthogonality, perché per elementi diversi $\langle v', v \rangle\langle w, w' \rangle = 0$.
 
 Per valori uguali la media è
 $$ \int_0^{\pi/2} \cos^2\eta\,\sin 2\eta \, d\eta = \int_0^{\pi/2} 2\cos^3\eta\,\sin\eta \, d\eta = \tfrac12 , \qquad \int_0^{\pi/2} \sin^2\eta\,\sin 2\eta \, d\eta = \tfrac12 . $$
@@ -83,11 +83,11 @@ Questo è $1/d_V$ con $d_V = 2$.
 :::
 
 ::: solution exr:pewe-tensor
-I tensori $v \otimes w$ generano $V \otimes W$. Quindi i coefficienti $\langle v \otimes w, g(v' \otimes w') \rangle = \langle v, gv' \rangle\langle w, gw' \rangle$ generano $\mathcal{M}(V \otimes W)$. Si tratta di prodotti $\varphi\psi$ di coefficienti di $V$ e $W$. Le funzioni $\varphi \in \mathcal{M}(V)$ e $\psi \in \mathcal{M}(W)$ sono somme di questi coefficienti, quindi ogni prodotto $\varphi\psi$ appartiene allo spazio generato.
+I tensori $v \otimes w$ generano $V \otimes W$. Quindi i coefficienti $\langle v \otimes w, g(v' \otimes w') \rangle = \langle v, gv' \rangle\langle w, gw' \rangle$ generano $\mathcal{M}(V \otimes W)$. Si tratta di prodotti $\varphi\psi$ di coefficienti di $V$ e $W$. Le funzioni $\varphi \in \mathcal{M}(V)$ e $\psi \in \mathcal{M}(W)$ sono somme di questi coefficienti, quindi ogni prodotto $\varphi\psi$ sta nello spazio generato.
 
 Per $V = W = \mathbb{C}^2$ lo spazio è l'ingresso dei prodotti di due tra gli elementi $a$, $b$, $-\bar b$, $\bar a$. Questi sono, a meno del segno, le dieci funzioni
 $$ a^2, \; b^2, \; \bar a^2, \; \bar b^2, \; ab, \; a\bar b, \; \bar ab, \; \bar a\bar b, \; a\bar a, \; b\bar b . $$
-Per l'@eq:pewe-chi il carattere di $V_1 \otimes V_1$ è $(2\cos\frac\theta2)^2 = 2 + 2\cos\theta = \chi_2 + \chi_0$. Quindi $V_1 \otimes V_1 \cong V_2 \oplus V_0$ e $\mathcal{M}(V_1 \otimes V_1)$ ha dimensione $9 + 1 = 10$. Quindi le dieci funzioni costituiscono una base. La costante $1 = a\bar a + b\bar b$ appartiene all'ingresso, come deve essere.
+Per l'@eq:pewe-chi il carattere di $V_1 \otimes V_1$ è $(2\cos\frac\theta2)^2 = 2 + 2\cos\theta = \chi_2 + \chi_0$. Quindi $V_1 \otimes V_1 \cong V_2 \oplus V_0$ e $\mathcal{M}(V_1 \otimes V_1)$ ha dimensione $9 + 1 = 10$. Quindi le dieci funzioni costituiscono una base. La costante $1 = a\bar a + b\bar b$ sta nell'ingresso, come deve essere.
 :::
 
 ::: solution exr:pewe-character-convolution
@@ -101,7 +101,7 @@ Siano $x, y \in G$ e $c = xyx^{-1}y^{-1}$. Su uno spazio di dimensione $1$ gli e
 :::
 
 ::: solution exr:pewe-finite
-Ogni punto ha misura $\frac1N$ e $L^2(G)$ è lo spazio di tutte le funzioni su $G$. La sua dimensione è $N$. Per il @thm:pewe-plancherel esso ammette una base con $d_V^2$ elementi per ogni $V \in \widehat G$. Quindi $\sum_V d_V^2 = N$.
+Ogni punto ha misura $\frac1N$ e $L^2(G)$ è lo spazio di tutte le funzioni su $G$. La sua dimensione è $N$. Per il @thm:pewe-plancherel esso ha una base con $d_V^2$ elementi per ogni $V \in \widehat G$. Quindi $\sum_V d_V^2 = N$.
 
 Una funzione di classe è una funzione costante su ogni classe di coniugio. Quindi lo spazio delle funzioni di classe ha dimensione $c$. Per il @cor:pewe-class-functions i caratteri $\chi_V$ con $V \in \widehat G$ ne costituiscono una base. Quindi $\widehat G$ ha $c$ elementi.
 
@@ -116,7 +116,7 @@ Il gruppo $SU(3)$ agisce sui polinomi con $(gp)(z) = p(g^{-1}z)$. Scrivi $D = \s
 Esistono $\binom{k+2}2$ monomi di grado $k$ in tre variabili, quindi $\dim\mathcal{P}_k = \binom{k+2}2^2$. La moltiplicazione per $|z|^2$ è iniettiva. Quindi
 $$ \dim\mathcal{H}_k = \tbinom{k+2}2^2 - \tbinom{k+1}2^2 = \tfrac{(k+1)^2}4\big( (k + 2)^2 - k^2 \big) = (k + 1)^3 . $$
 
-2\. Gli elementi di $H$ sono le matrici a blocchi con $A \in U(2)$ e elemento $(\det A)^{-1}$ nella posizione $(3, 3)$. Fissa $p \in \mathcal{P}_k$ invariante per $H$. Scrivi $p = \sum_{j,l} p_{jl}\,z_3^j\bar z_3^l$, dove $p_{jl}$ è un polinomio in $z_1, z_2, \bar z_1, \bar z_2$ di grado $k - j$ in $z$ e $k - l$ in $\bar z$. L'elemento con $A = e^{it}I$ moltiplica il termine $(j, l)$ per $e^{-it((k-j) - (k-l))}e^{2it(j-l)} = e^{3it(j-l)}$. Quindi compaiono solo i termini con $j = l$. Gli elementi con $A \in SU(2)$ mostrano che $p_{jj}$ è invariante per $SU(2)$. Questo gruppo è transitivo su ogni sfera $|z_1|^2 + |z_2|^2 = r^2$. Quindi $p_{jj}$ dipende solo da $r$ e è omogeneo di grado $2(k - j)$. Quindi $p_{jj} = c_j\,(|z_1|^2 + |z_2|^2)^{k-j}$. Viceversa, i $k + 1$ polinomi $|z_3|^{2j}(|z_1|^2 + |z_2|^2)^{k-j}$ con $0 \le j \le k$ sono fissati da $H$ e sono indipendenti.
+2\. Gli elementi di $H$ sono le matrici a blocchi con $A \in U(2)$ e elemento $(\det A)^{-1}$ nella posizione $(3, 3)$. Fissa $p \in \mathcal{P}_k$ invariante per $H$. Scrivi $p = \sum_{j,l} p_{jl}\,z_3^j\bar z_3^l$, dove $p_{jl}$ è un polinomio in $z_1, z_2, \bar z_1, \bar z_2$ di grado $k - j$ in $z$ e $k - l$ in $\bar z$. L'elemento con $A = e^{it}I$ moltiplica il termine $(j, l)$ per $e^{-it((k-j) - (k-l))}e^{2it(j-l)} = e^{3it(j-l)}$. Quindi compaiono solo i termini con $j = l$. Gli elementi con $A \in SU(2)$ mostrano che $p_{jj}$ è invariante per $SU(2)$. Questo gruppo è transitivo su ogni sfera $|z_1|^2 + |z_2|^2 = r^2$. Quindi $p_{jj}$ dipende solo da $r$ ed è omogeneo di grado $2(k - j)$. Quindi $p_{jj} = c_j\,(|z_1|^2 + |z_2|^2)^{k-j}$. Viceversa, i $k + 1$ polinomi $|z_3|^{2j}(|z_1|^2 + |z_2|^2)^{k-j}$ con $0 \le j \le k$ sono fissati da $H$ e sono indipendenti.
 
 3\. Un polinomio $p \in \mathcal{P}_k$ soddisfa $p(e^{it}z) = p(z)$. Quindi i suoi valori sulla sfera unitaria $S^5$ sono una funzione su $\mathbb{CP}^2$, cioè la funzione $g \mapsto p(g\mathbf{e}_3)$ in $L^2(G/H)$. L'applicazione da $\mathcal{P}_k$ alle funzioni è un $G$-morfismo iniettivo, perché $p$ è omogeneo e un polinomio che si annulla su $\mathbb{C}^3$ è $0$. Su $S^5$ si ha $|z|^2 = 1$. Per la parte 1 le funzioni di $\mathcal{P}_k$ sono la somma di quelle di $\mathcal{H}_0, \dots, \mathcal{H}_k$.
 
@@ -130,7 +130,7 @@ La legge di un passo è invariante per coniugio. La media di $\chi_{2l}$ è la m
 $$ r_l = \frac1{2l + 1}\int_0^\pi \chi_{2l}(\theta)\,w(\theta) \, d\theta . $$
 Per $w = \frac1\pi$ tutti i termini $2\cos j\theta$ di $\chi_{2l}$ hanno integrale $0$. Quindi $r_l = \frac1{2l + 1}$. Questi sono i valori assoluti dei fattori per rotazioni di $90^\circ$. Quindi $B_n$ e la limitazione coincidono.
 
-Sia $r_l = 0$ per ogni $l \ge 1$. Anche la funzione $w_0 = (1 - \cos\theta)/\pi$ ha questa proprietà, perché appartiene alla misura di Haar. Quindi $\int \chi_{2l}w \, d\theta = \int \chi_{2l}w_0 \, d\theta$ per ogni $l \ge 0$. Le funzioni $\chi_0$ e $\chi_{2l} - \chi_{2l-2} = 2\cos l\theta$ generano tutti i polinomi in $\cos\theta$ e per il @cor:sw-trigonometric questi sono densi nelle funzioni continue su $[0, \pi]$. Quindi $w$ e $w_0$ danno a ogni funzione continua lo stesso integrale, e $w = w_0$ quasi dappertutto. Solo per la densità $(1 - \cos\theta)/\pi$ tutti i fattori con $l \ge 1$ sono uguali a $0$. Allora un solo passo ha già la legge $\mu_G$.
+Sia $r_l = 0$ per ogni $l \ge 1$. Anche la funzione $w_0 = (1 - \cos\theta)/\pi$ ha questa proprietà, perché sta nella misura di Haar. Quindi $\int \chi_{2l}w \, d\theta = \int \chi_{2l}w_0 \, d\theta$ per ogni $l \ge 0$. Le funzioni $\chi_0$ e $\chi_{2l} - \chi_{2l-2} = 2\cos l\theta$ generano tutti i polinomi in $\cos\theta$ e per il @cor:sw-trigonometric questi sono densi nelle funzioni continue su $[0, \pi]$. Quindi $w$ e $w_0$ danno a ogni funzione continua lo stesso integrale, e $w = w_0$ quasi dappertutto. Solo per la densità $(1 - \cos\theta)/\pi$ tutti i fattori con $l \ge 1$ sono uguali a $0$. Allora un solo passo ha già la legge $\mu_G$.
 :::
 
 ::: solution exr:pewe-countable
@@ -140,7 +140,7 @@ Per il @thm:rmk-cc-dense $C(G)$ è denso in $L^2(G)$, quindi $Q$ è denso in $L^
 :::
 
 ::: solution exr:pewe-infinite-torus
-Un elemento di $G$ è una successione $z = (z_1, z_2, \dots)$ in $S^1$. Per $m = (m_1, \dots, m_r) \in \mathbb{Z}^r$ la funzione $\chi_m(z) = z_1^{m_1} \cdots z_r^{m_r}$ è un omomorfismo continuo $G \to U(1)$. I prodotti e i coniugati di queste funzioni sono ancora di questo tipo e separano i punti di $G$. Quindi il loro span è denso in $C(G)$ per il @thm:sw-complex, e è denso in $L^2(G)$.
+Un elemento di $G$ è una successione $z = (z_1, z_2, \dots)$ in $S^1$. Per $m = (m_1, \dots, m_r) \in \mathbb{Z}^r$ la funzione $\chi_m(z) = z_1^{m_1} \cdots z_r^{m_r}$ è un omomorfismo continuo $G \to U(1)$. I prodotti e i coniugati di queste funzioni sono ancora di questo tipo e separano i punti di $G$. Quindi il loro span è denso in $C(G)$ per il @thm:sw-complex, ed è denso in $L^2(G)$.
 
 $G$ è abeliano, quindi ogni rappresentazione irriducibile ha dimensione $1$. Se una di queste non fosse isomorfa a un $\chi_m$, il suo carattere sarebbe ortogonale a tutti i $\chi_m$ e sarebbe $0$. Questo è una contraddizione. Quindi $\widehat G$ è l'insieme dei $\chi_m$, per ogni $r$.
 
@@ -160,7 +160,7 @@ Per il @lem:pewe-small-kernel esiste per ogni $j \ge 1$ una rappresentazione $U_
 
 Sia $L$ il gruppo delle successioni nell'esercizio, come sottospazio del prodotto dei gruppi $G/N_j$. L'applicazione $\Phi(g) = (gN_1, gN_2, \dots)$ è un omomorfismo continuo in $L$. Il suo nucleo è $\bigcap_j N_j = \{e\}$, quindi $\Phi$ è iniettiva.
 
-$\Phi$ è surgettiva: sia $(x_j) \in L$. Ogni $x_j$ è una classe laterale di $N_j$, quindi è un sottoinsieme non vuoto e compatto di $G$. Che $x_{j+1}$ vada in $x_j$ significa $x_{j+1} \subseteq x_j$. Quindi $x_1 \supseteq x_2 \supseteq \cdots$ sono insiemi non vuoti e compatti, e la loro intersezione contiene qualche $g$. Allora $gN_j = x_j$ per ogni $j$.
+$\Phi$ è suriettiva: sia $(x_j) \in L$. Ogni $x_j$ è una classe laterale di $N_j$, quindi è un sottoinsieme non vuoto e compatto di $G$. Che $x_{j+1}$ vada in $x_j$ significa $x_{j+1} \subseteq x_j$. Quindi $x_1 \supseteq x_2 \supseteq \cdots$ sono insiemi non vuoti e compatti, e la loro intersezione contiene qualche $g$. Allora $gN_j = x_j$ per ogni $j$.
 
 Quindi $\Phi$ è una biiezione continua da uno spazio compatto a uno spazio di Hausdorff. La sua inversa è continua.
 :::
@@ -170,7 +170,7 @@ Supponi che la successione sia uniformemente distribuita e sia $\varphi$ un coef
 
 Viceversa, supponi che le medie tendano a $0$ per tutte queste $\varphi$. Per la costante $1$ tutte le medie valgono $1$. Ognuna $\psi \in \mathcal{R}(G)$ è una combinazione lineare di $1$ e di funzioni $\varphi$ di questo tipo, quindi $\frac1N\sum_{n \le N} \psi(x_n) \to \int_G \psi \, dg$. Per $f \in C(G)$ e $\varepsilon > 0$ scegli $\psi \in \mathcal{R}(G)$ con $\lVert f - \psi \rVert_\infty \le \varepsilon$ (@thm:pewe-peter-weyl). Allora
 $$ \Big| \frac1N\sum_{n \le N} f(x_n) - \int_G f \, dg \Big| \le 2\varepsilon + \Big| \frac1N\sum_{n \le N} \psi(x_n) - \int_G \psi \, dg \Big| , $$
-e il secondo membro è minore di $3\varepsilon$ per $N$ sufficientemente grande.
+e il secondo membro è minore di $3\varepsilon$ per $N$ abbastanza grande.
 
 Per $x = e^{i\alpha} \in U(1)$ e $m \ne 0$ dobbiamo considerare le medie di $x^{mn}$. Se $x^m \ne 1$, allora $\big| \sum_{n \le N} x^{mn} \big| \le 2/|x^m - 1|$ e le medie tendono a $0$. Se $x^m = 1$, allora tutte le medie valgono $1$. Quindi la successione $x, x^2, x^3, \dots$ è uniformemente distribuita esattamente quando $x$ non è una radice dell'unità, cioè quando $\frac\alpha{2\pi}$ è irrazionale.
 :::
@@ -184,13 +184,13 @@ Quindi per induzione tutti gli $(3 + 4i)^n - (3 + 4i)$ con $n \ge 1$ hanno coord
 
 Quindi $a = e^{i\alpha}$ non è una radice dell'unità. Per l'@exr:pewe-uniform le sue potenze sono distribuite uniformemente sulla circonferenza $C_i = \{\cos t + i\sin t\}$, e quindi sono dense in essa. Lo stesso calcolo con $j$ al posto di $i$ mostra che le potenze di $b$ sono dense in $C_j = \{\cos t + j\sin t\}$.
 
-Sia $H$ la chiusura dell'insieme di tutti i prodotti di potenze $a^n$ e $b^n$ con $n \in \mathbb{Z}$. Questo insieme è un sottogruppo, quindi $H$ è un sottogruppo chiuso, e è un gruppo di Lie (@thm:gsub-closed-subgroup). Contiene $C_i$ e $C_j$. Quindi il suo algebra di Lie contiene $i$ e $j$ e anche $[i, j] = ij - ji = 2k$. Questo è tutto l'algebra di Lie di $SU(2)$, quindi $H$ contiene un intorno di $1$. Quindi $H$ è aperto. È anche chiuso, e $SU(2) = S^3$ è connesso. Quindi $H = SU(2)$. Le potenze negative non sono necessarie, perché $a^{-1}$ e $b^{-1}$ sono limiti di potenze positive.
+Sia $H$ la chiusura dell'insieme di tutti i prodotti di potenze $a^n$ e $b^n$ con $n \in \mathbb{Z}$. Questo insieme è un sottogruppo, quindi $H$ è un sottogruppo chiuso, ed è un gruppo di Lie (@thm:gsub-closed-subgroup). Contiene $C_i$ e $C_j$. Quindi il suo algebra di Lie contiene $i$ e $j$ e anche $[i, j] = ij - ji = 2k$. Questo è tutto l'algebra di Lie di $SU(2)$, quindi $H$ contiene un intorno di $1$. Quindi $H$ è aperto. È anche chiuso, e $SU(2) = S^3$ è connesso. Quindi $H = SU(2)$. Le potenze negative non sono necessarie, perché $a^{-1}$ e $b^{-1}$ sono limiti di potenze positive.
 :::
 
 ::: solution exr:pewe-tannaka
 *Passo 1: somme e vettori fissi.* Gli inclusioni di $V$ e $V'$ in $V \oplus V'$ sono applica $G$-equivarianti. Quindi $u_{V \oplus V'} = u_V \oplus u_{V'}$. Se ogni $g \in G$ agisce come identità su $W$, allora ogni $w \in W$ definisce un'applicazione $G$-equivariante $\mathbb{C} \to W$, $c \mapsto cw$. Quindi $u_Ww = w$, e $u_W = I$.
 
-*Passo 2: $u_V$ è unitario.* Scegli un prodotto scalare invariante su $V$. L'applicazione $s \colon \overline V \otimes V \to \mathbb{C}$, $s(\bar v \otimes w) = \langle v, w \rangle$, è lineare e è un'applicazione $G$-equivariante. Quindi
+*Passo 2: $u_V$ è unitario.* Scegli un prodotto scalare invariante su $V$. L'applicazione $s \colon \overline V \otimes V \to \mathbb{C}$, $s(\bar v \otimes w) = \langle v, w \rangle$, è lineare ed è un'applicazione $G$-equivariante. Quindi
 $$ \langle u_Vv, u_Vw \rangle = s\big( u_{\overline V}\bar v \otimes u_Vw \big) = s\big( u_{\overline V \otimes V}(\bar v \otimes w) \big) = u_{\mathbb{C}}\,s(\bar v \otimes w) = \langle v, w \rangle . $$
 
 *Passo 3: $u_V = \rho(g)$ per qualche $g$.* Qui $\rho \colon G \to U(V)$ è la rappresentazione. Sia $K = \rho(G)$ e $u = u_V$, e supponi che $u \notin K$. Allora $K$ e $Ku$ sono sottoinsiemi compatti disgiunti di $U(V)$. La funzione che vale $0$ su $K$ e $1$ su $Ku$ è continua su $K \cup Ku$. Per il @thm:sw-complex esiste un polinomio $F$ negli elementi della matrice e nei loro coniugati tale che $|F| \le \frac14$ su $K$ e $|F - 1| \le \frac14$ su $Ku$.
@@ -199,7 +199,7 @@ Come nella dimostrazione della @prop:pewe-algebra c'è una somma $W$ di prodotti
 $$ F(x) = \langle p, x_Wq \rangle \qquad \text{per ogni } x \in U(V) . $$
 Qui $x_W$ è l'applicazione su $W$ che si ottiene da $x$ su $V$, da $\bar x$ su $\overline V$ e da $1$ su $\mathbb{C}$. Per $x = \rho(g)$ questa è $g|_W$. Per $x = u$ è $u_W$, per le ipotesi e il Passo 1. Quindi per $x = \rho(g)u$ è $g|_Wu_W$.
 
-La media $P = \int_G g|_W \, dg$ è la proiezione sullo spazio $W^G$ dei vettori fissi, e è un'applicazione $G$-equivariante. Quindi $Pu_W = u_WP$, e per il Passo 1 $u_WP = P$. Quindi
+La media $P = \int_G g|_W \, dg$ è la proiezione sullo spazio $W^G$ dei vettori fissi, ed è un'applicazione $G$-equivariante. Quindi $Pu_W = u_WP$, e per il Passo 1 $u_WP = P$. Quindi
 $$ \int_G F(\rho(g)u) \, dg = \langle p, Pu_Wq \rangle = \langle p, Pq \rangle = \int_G F(\rho(g)) \, dg . $$
 Il primo membro dista al più $\frac14$ da $1$, mentre quello di destra dista al più $\frac14$ da $0$. Questa è una contraddizione. Quindi $u_V \in \rho(G)$.
 

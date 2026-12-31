@@ -66,7 +66,7 @@ Ogni capitolo ha le stesse parti.
 2. Obiettivi: che cosa potrai fare dopo il capitolo.
 3. Prerequisiti: i capitoli di questo libro e di libri precedenti che il capitolo usa.
 4. Le sezioni. Un'idea si vede prima sulla circonferenza, su $SU(2)$ e $SO(3)$, o sul gruppo delle applicazioni $x \mapsto ax + b$. Poi vengono $U(n)$ e gli altri gruppi classici, e il gruppo generale arriva per ultimo. I teoremi hanno dimostrazioni complete, e una dimostrazione lunga inizia con il suo piano in parole. Un riquadro con il titolo «Attenzione» segnala un errore facile da commettere.
-5. Algoritmi. Ogni capitolo fornisce algoritmi con programmi nel linguaggio Go. Esempi sono la serie di parentesi di Lie per un prodotto, una rotazione casuale, i caratteri di un gruppo compatto e il vettore più corto di un reticolo. I programmi si trovano nella cartella `examples/G12` del codice sorgente del libro, con test che confrontano i loro valori con valori esatti.
+5. Algoritmi. Ogni capitolo dà algoritmi con programmi nel linguaggio Go. Esempi sono la serie di parentesi di Lie per un prodotto, una rotazione casuale, i caratteri di un gruppo compatto e il vettore più corto di un reticolo. I programmi si trovano nella cartella `examples/G12` del codice sorgente del libro, con test che confrontano i loro valori con valori esatti.
 6. Lean. Lean è un programma al computer che controlla ogni passo di una dimostrazione. La sua libreria Mathlib contiene l'algebra di Lie di un gruppo di Lie, la misura di Haar con la funzione modulare e i sistemi di radici. Non contiene l'applicazione esponenziale di un gruppo di Lie né il teorema di Peter-Weyl, così la maggior parte dei teoremi di questo libro attende ancora una dimostrazione formale. Ogni capitolo ha un esercizio in Lean. F1, Capitolo 12 insegna a leggere Lean.
 7. «Verifica se hai capito» alla fine di ogni sezione: domande brevi, con le risposte alla fine del capitolo.
 8. Note: la storia delle idee, dove portano nella matematica successiva, e altri libri.
@@ -120,7 +120,7 @@ Parte IV, capitoli 11 e 12, lascia i gruppi compatti. Il Capitolo 11 fattorizza 
 
 ## Percorsi di lettura
 
-Puoi leggere il libro in ordine. I percorsi seguenti sono più brevi. Ogni percorso contiene ogni sezione che le sue sezioni usano, e il programma della @fig:g12-chapter-graph lo verifica sezione per sezione. Due dimostrazioni usano inoltre il risultato di un esercizio. La dimostrazione nella Sezione 3.7 usa l'@exr:gliea-un-quotient, e quella nella Sezione 12.7 usa l'@exr:mahl-cocompact.
+Puoi leggere il libro in ordine. I percorsi seguenti sono più corti. Ogni percorso contiene ogni sezione che le sue sezioni usano, e il programma della @fig:g12-chapter-graph lo verifica sezione per sezione. Due dimostrazioni usano inoltre il risultato di un esercizio. La dimostrazione nella Sezione 3.7 usa l'@exr:gliea-un-quotient, e quella nella Sezione 12.7 usa l'@exr:mahl-cocompact.
 
 - Il traguardo. Per le parti I e II leggi le Sezioni 1.1-1.7, 2.1-2.6, 3.1-3.8, 4.1-4.6 e 4.8. Prosegui con le Sezioni 5.1-5.3, 5.5, 5.6, 6.1-6.3, 7.1-7.4 e 7.6. Per la Parte III leggi le Sezioni 8.1-8.8, 9.1-9.6 e 10.1-10.7.
 - Analisi armonica sui gruppi compatti, senza radici. Leggi le Sezioni 1.1-1.7, 2.1-2.7, 3.1-3.8, 4.1-4.4 e 4.8. Poi leggi le Sezioni 5.1-5.4, 5.6, 6.1-6.4, 7.1-7.6 e 7.9.

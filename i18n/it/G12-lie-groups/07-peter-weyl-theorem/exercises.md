@@ -11,7 +11,7 @@ Scrivi il @thm:pewe-peter-weyl, il @thm:pewe-plancherel e il @cor:pewe-class-fun
 :::
 
 ::: exercise exr:pewe-su2-entries {level=1}
-Su $SU(2)$ poni $a = \cos\eta \, e^{i\xi}$ e $b = \sin\eta \, e^{i\zeta}$ con $0 \le \eta \le \frac\pi2$. Allora $\mu_G$ è $\frac1{4\pi^2}\sin 2\eta \, d\eta \, d\xi \, d\zeta$. Verifica l'@eq:pewe-orthogonality per le quattro entries $a$, $-\bar b$, $b$, $\bar a$ con questi integrali.
+Su $SU(2)$ poni $a = \cos\eta \, e^{i\xi}$ e $b = \sin\eta \, e^{i\zeta}$ con $0 \le \eta \le \frac\pi2$. Allora $\mu_G$ è $\frac1{4\pi^2}\sin 2\eta \, d\eta \, d\xi \, d\zeta$. Verifica l'@eq:pewe-orthogonality per le quattro elementi $a$, $-\bar b$, $b$, $\bar a$ con questi integrali.
 :::
 
 ::: exercise exr:pewe-tensor {level=1}
@@ -73,11 +73,11 @@ Le rappresentazioni di un gruppo compatto $G$ determinano $G$. Per ogni rapprese
 - $Su_V = u_{V'}S$ per ogni applicazione $G$-equivariante $S \colon V \to V'$,
 - $u_{V \otimes V'} = u_V \otimes u_{V'}$, $u_{\overline V} = \overline{u_V}$, e $u_{\mathbb{C}} = 1$ per la rappresentazione banale.
 
-Dimostra che esiste un unico $g \in G$ tale che $u_V = g|_V$ per ogni $V$. Inizia con una sola $V$: se $u_V$ non appartiene all'immagine $\rho(G)$ di $G$, separa $\rho(G)$ da $\rho(G)u_V$ con un polinomio nelle entries e nei loro coniugati.
+Dimostra che esiste un unico $g \in G$ tale che $u_V = g|_V$ per ogni $V$. Inizia con una sola $V$: se $u_V$ non sta nell'immagine $\rho(G)$ di $G$, separa $\rho(G)$ da $\rho(G)u_V$ con un polinomio nelle elementi e nei loro coniugati.
 :::
 
 ::: exercise exr:pewe-planes {level=4 source=rosenthal1994}
-In $\mathbb{R}^n$ scegli un piano casuale uniforme e ruota di un angolo fisso $\theta \in (0, \pi]$ in tale piano, con probabilità $\frac12$ in ognuna delle due direzioni. Ripeti l'operazione in modo indipendente. Sia $T_m$ la traccia del prodotto dopo $m$ passi e sia $a = 1 - \cos\theta$.
+In $\mathbb{R}^n$ scegli un piano casuale uniforme e ruota di un angolo fisso $\theta \in (0, \pi]$ in questo piano, con probabilità $\frac12$ in ognuna delle due direzioni. Ripeti l'operazione in modo indipendente. Sia $T_m$ la traccia del prodotto dopo $m$ passi e sia $a = 1 - \cos\theta$.
 
 1. Dimostra che la media di $T_m$ è $n(1 - \frac{2a}n)^m$.
 2. Trova la media di $T_m^2$ a partire dalle parti $\mathbb{C}$, $\Lambda^2$ e le matrici simmetriche di traccia $0$ di $\mathbb{C}^n \otimes \mathbb{C}^n$.

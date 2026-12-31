@@ -64,7 +64,7 @@ Uno **schema di Gelfand-Tsetlin** con prima riga $\lambda = (\lambda_1, \dots, \
 ::: lean def:wint-gelfand-tsetlin
 :::
 
-Quindi la dimensione di $V(\lambda)$ è il numero degli schemi con prima riga $\lambda$. Per l'@eq:wint-branch-weight, lo schema con righe $r_n = \lambda, r_{n-1}, \dots, r_1$ appartiene a un vettore di peso $\mu$ con
+Quindi la dimensione di $V(\lambda)$ è il numero degli schemi con prima riga $\lambda$. Per l'@eq:wint-branch-weight, lo schema con righe $r_n = \lambda, r_{n-1}, \dots, r_1$ sta in un vettore di peso $\mu$ con
 $$ \mu_k = |r_k| - |r_{k-1}| , \qquad |r_0| = 0 . $$ {#eq:wint-pattern-weight}
 Quindi la moltiplicità di $\mu$ è il numero degli schemi con questo peso. Le $V(\mu)$ nel @thm:wint-branching sono a due a due diverse. Quindi la catena $U(1) \subset \dots \subset U(n)$ determina le rette, e $V(\lambda)$ ha una base ortogonale con un vettore per ogni schema, unico a meno di fattori.
 

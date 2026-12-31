@@ -19,7 +19,7 @@ Se $V$ è uno spazio di Hilbert di dimensione infinita, allora ogni $g$ deve agi
 
 In dimensione finita la condizione per ogni $v$ equivale alla prima: applicatela ai vettori di una base. In questo capitolo ogni rappresentazione ha dimensione finita, tranne gli spazi di funzioni nelle Sezioni 6.6 e 6.7.
 
-Un'applicazione lineare $A \colon V \to W$ tra due rappresentazioni è una [$G$-applicazione]{.idx} se $A(gv) = g(Av)$ per ogni $g$ e $v$. Le rappresentazioni sono isomorfe se esiste una $G$-applicazione biiettiva. Gli sottospazi invarianti e le rappresentazioni irriducibili sono definiti nella @sec:lhaa-averaging. Se $G$ è compatto, allora $V$ ammette un prodotto scalare invariante (@thm:lhaa-averaging), e $V$ è una somma diretta di rappresentazioni irriducibili (@cor:lhaa-complete-reducibility).
+Un'applicazione lineare $A \colon V \to W$ tra due rappresentazioni è una [$G$-applicazione]{.idx} se $A(gv) = g(Av)$ per ogni $g$ e $v$. Le rappresentazioni sono isomorfe se esiste una $G$-applicazione biiettiva. Gli sottospazi invarianti e le rappresentazioni irriducibili sono definiti nella @sec:lhaa-averaging. Se $G$ è compatto, allora $V$ ha un prodotto scalare invariante (@thm:lhaa-averaging), e $V$ è una somma diretta di rappresentazioni irriducibili (@cor:lhaa-complete-reducibility).
 
 Da $V$ e $W$ costruiamo nuove rappresentazioni. Su $V \oplus W$ il gruppo agisce in tutte e due le parti. Sul [[tensor-product|prodotto tensoriale]] e sullo [[dual-space|spazio duale]] agisce con $g(v \otimes w) = gv \otimes gw$ e $(g\varphi)(v) = \varphi(g^{-1}v)$, e sulle applicazioni lineari $A \colon V \to W$ con $gAg^{-1}$. L'inverso rende la seconda regola un omomorfismo. La [[symmetric-power|potenza simmetrica]] $\operatorname{Sym}^2 V$ e la [[exterior-power|potenza esterna]] $\Lambda^2 V$ sono le immagini delle due proiezioni $\frac12(1 \pm s)$ di $V \otimes V$, dove $s(v \otimes w) = w \otimes v$. Allo stesso modo $\operatorname{Sym}^n V$ è la parte di $V^{\otimes n}$ fissata da tutte le permutazioni. Poiché $s$ è una $G$-applicazione, $V \otimes V = \operatorname{Sym}^2 V \oplus \Lambda^2 V$ come rappresentazione.
 
@@ -61,7 +61,7 @@ Sia $G$ compatto. In una base ortonormale rispetto a un prodotto scalare invaria
 $$ \chi_{\operatorname{Sym}^2 V}(g) = \tfrac12\big( \chi_V(g)^2 + \chi_V(g^2) \big) , \qquad \chi_{\Lambda^2 V}(g) = \tfrac12\big( \chi_V(g)^2 - \chi_V(g^2) \big) . $$ {#eq:sutw-squares}
 
 ::: example ex:sutw-circle (La circonferenza)
-Sia $G = U(1)$ il gruppo della circonferenza. Se $V$ è irriducibile, allora ogni $g$ è esso stesso una $G$-applicazione, perché $G$ è abeliano. Quindi $g$ agisce come uno scalare, e $\dim V = 1$. Gli omomorfismi continui $U(1) \to \mathbb{C}^\times$ sono $e^{it} \mapsto e^{ikt}$ con $k \in \mathbb{Z}$: un gruppo a un parametro $t \mapsto e^{ct}$ ha periodo $2\pi$ esattamente se $c \in i\mathbb{Z}$.
+Sia $G = U(1)$ il gruppo della circonferenza. Se $V$ è irriducibile, allora ogni $g$ è esso stesso una $G$-applicazione, perché $G$ è abeliano. Quindi $g$ agisce come uno scalare, e $\dim V = 1$. Gli omomorfismi continui $U(1) \to \mathbb{C}^\times$ sono $e^{it} \mapsto e^{ikt}$ con $k \in \mathbb{Z}$: un gruppo a un parametro $t \mapsto e^{ct}$ ha periodo $2\pi$ esattamente quando $c \in i\mathbb{Z}$.
 :::
 
 ::: pitfall pit:sutw-real (Spazi reali)

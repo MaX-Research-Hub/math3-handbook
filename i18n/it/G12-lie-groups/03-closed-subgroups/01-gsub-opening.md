@@ -31,7 +31,7 @@ Questo capitolo risponde a due domande su un sottogruppo $H$ di un gruppo di Lie
 1. Quando $H$ è esso stesso un gruppo di Lie, con la struttura liscia che ha come sottoinsieme di $G$?
 2. Quando l'insieme $G/H$ delle classi laterali è una varietà su cui $G$ agisce in modo liscio?
 
-La risposta a tutte e due è: esattamente quando $H$ è chiuso. L'algebra $\mathfrak{g}$ non vede la differenza. Le rette $L_{2/3}$ e $L_{\sqrt 2}$ appartengono alle sott/algebre $\mathbb{R}(1, 2/3)$ e $\mathbb{R}(1, \sqrt 2)$ di $\mathbb{R}^2$, e un automorfismo dell'algebra di Lie $\mathbb{R}^2$ manda una nell'altra.
+La risposta a tutte e due è: esattamente quando $H$ è chiuso. L'algebra $\mathfrak{g}$ non vede la differenza. Le rette $L_{2/3}$ e $L_{\sqrt 2}$ stanno nel le sott/algebre $\mathbb{R}(1, 2/3)$ e $\mathbb{R}(1, \sqrt 2)$ di $\mathbb{R}^2$, e un automorfismo dell'algebra di Lie $\mathbb{R}^2$ manda una nell'altra.
 
 ::: check chk:gsub-opening
 1. Quante volte la retta di pendenza $3/5$ gira attorno al toro in ogni direzione prima di chiudersi?

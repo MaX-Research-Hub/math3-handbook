@@ -55,7 +55,7 @@ Dimostra che $\mu_G(B_r)/(\pi e^{2r}) \to 1$ per le palle dell'@ex:ncss-ball. Po
 :::
 
 ::: exercise exr:ncss-big-cell {level=2}
-Sia $w_0$ la permutazione $j \mapsto n + 1 - j$. Dimostra che $g \in SL(n, \mathbb{R})$ appartiene a $Bw_0B$ esattamente quando per ogni $j < n$ il determinante dell'angolo in basso a sinistra $j \times j$ non è $0$.
+Sia $w_0$ la permutazione $j \mapsto n + 1 - j$. Dimostra che $g \in SL(n, \mathbb{R})$ sta in $Bw_0B$ esattamente quando per ogni $j < n$ il determinante dell'angolo in basso a sinistra $j \times j$ non è $0$.
 :::
 
 ::: exercise exr:ncss-p-generates {level=3}
@@ -74,7 +74,7 @@ Dimostra che $K$ è il proprio normalizzatore in $G$.
 Sia $a = \exp H$ con $H = \operatorname{diag}(t_1, \dots, t_n)$ e $t_1 \ge \dots \ge t_n$ in $SL(n, \mathbb{R})$. Per $k \in K$ sia $y(k) \in \mathfrak{a}$ il logaritmo della parte $A$ di $ak$.
 
 1. Per $n = 2$ mostra che i $y(k)$ riempiono esattamente il segmento tra $\operatorname{diag}(t_1, t_2)$ e $\operatorname{diag}(t_2, t_1)$.
-2. Per ogni $n$ mostra che $y(k)$ appartiene all'inviluppo convesso dei punti $wH$ con $w \in W$.
+2. Per ogni $n$ mostra che $y(k)$ sta nell'inviluppo convesso dei punti $wH$ con $w \in W$.
 
 Kostant dimostra che i $y(k)$ riempiono tutto l'inviluppo convesso, e questo vale per ogni $G$ semisemplice.
 :::

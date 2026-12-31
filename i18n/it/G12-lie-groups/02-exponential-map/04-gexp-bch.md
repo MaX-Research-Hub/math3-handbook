@@ -12,11 +12,11 @@ Cerchiamo $Z$ tale che $\exp Z = \exp X \exp Y$. Il piano è seguire la curva $\
 
 Scegli una norma su $\mathfrak{g}$ e una costante $C > 0$ tale che
 $$ |[X, Y]| \le C \, |X| \, |Y| \qquad \text{per ogni } X, Y \in \mathfrak{g} . $$ {#eq:gexp-norm}
-Ogni norma ammette una costante di questo tipo, perché la parentesi è bilineare e $\mathfrak{g}$ ha dimensione finita. La norma $C|\cdot|$ ha costante $1$. Per l'@eq:gexp-norm l'operatore $\operatorname{ad} X$ ha norma al più $C|X|$.
+Ogni norma ha una costante di questo tipo, perché la parentesi è bilineare e $\mathfrak{g}$ ha dimensione finita. La norma $C|\cdot|$ ha costante $1$. Per l'@eq:gexp-norm l'operatore $\operatorname{ad} X$ ha norma al più $C|X|$.
 
 ::: example ex:gexp-constants (Due costanti)
-1. Su $\mathfrak{so}(3) \cong \mathbb{R}^3$ con la lunghezza dei vettori, $|\mathbf{a} \times \mathbf{b}| \le |\mathbf{a}| \, |\mathbf{b}|$, quindi $C = 1$. Si ha uguaglianza per vettori perpendicolari, quindi nessuna costante minore funziona.
-2. Sia $\mathfrak{g}$ una algebra di Lie di matrici con una norma che soddisfa $|AB| \le |A| |B|$. Allora $|AB - BA| \le 2|A||B|$, quindi $C = 2$ funziona. Per la norma operatore su $M(2, \mathbb{R})$ nessuna costante minore funziona. Le matrici $S = \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}$ e $D = \operatorname{diag}(1, -1)$ hanno norma $1$, e $SD - DS = 2\begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}$ ha norma $2$.
+1. Su $\mathfrak{so}(3) \cong \mathbb{R}^3$ con la lunghezza dei vettori, $|\mathbf{a} \times \mathbf{b}| \le |\mathbf{a}| \, |\mathbf{b}|$, quindi $C = 1$. Vale l'uguaglianza per vettori perpendicolari, quindi nessuna costante minore funziona.
+2. Sia $\mathfrak{g}$ un'algebra di Lie di matrici con una norma che soddisfa $|AB| \le |A| |B|$. Allora $|AB - BA| \le 2|A||B|$, quindi $C = 2$ funziona. Per la norma operatore su $M(2, \mathbb{R})$ nessuna costante minore funziona. Le matrici $S = \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}$ e $D = \operatorname{diag}(1, -1)$ hanno norma $1$, e $SD - DS = 2\begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}$ ha norma $2$.
 :::
 
 ## L'integrale
@@ -36,26 +36,26 @@ di $\mathfrak{g}$ soddisfa $\exp(X * Y) = \exp X \exp Y$.
 ::: proof
 Sia $r = C(|X| + |Y|)$ e $R(s) = X + e^{s \operatorname{ad} X} Y$. Se $r = 0$, allora $X = Y = 0$ e tutto è $0$. Quindi supponi $r > 0$.
 
-*Passo 1: serie di potenze.* Se sviluppiamo $W(s) - 1$ in potenze di $s$ e prendiamo le norme termine a termine, la somma è al più $e^{r|s|} - 1$. Questa è minore di $1$ per $|s| < \rho = \frac{\ln 2}{r}$, e $\rho > 1$. Quindi $\ell(W(s))$, $\log W(s)$ e $R(s)$ sono espressi su $(-\rho, \rho)$ con serie di potenze convergenti in $s$, e likewise per $Z(s) = \int_0^s \ell(W) R \, d\sigma$. Dobbiamo dimostrare che $\exp Z(1) = \exp X \exp Y$.
+*Passo 1: serie di potenze.* Se sviluppiamo $W(s) - 1$ in potenze di $s$ e prendiamo le norme termine a termine, la somma è al più $e^{r|s|} - 1$. Questa è minore di $1$ per $|s| < \rho = \frac{\ln 2}{r}$, e $\rho > 1$. Quindi $\ell(W(s))$, $\log W(s)$ e $R(s)$ sono dati su $(-\rho, \rho)$ da serie di potenze convergenti in $s$, e così anche $Z(s) = \int_0^s \ell(W) R \, d\sigma$. Dobbiamo dimostrare che $\exp Z(1) = \exp X \exp Y$.
 
-*Passo 2: $s$ piccolo.* Sia $g(s) = \exp(sX) \exp(sY)$. Per l'@eq:gexp-ad, $\operatorname{Ad}(g(s)) = W(s)$. La velocità sinistra di $g$ è $e^{-s \operatorname{ad} Y} X + Y$ per il @lem:gexp-left-velocity, e
+*Passo 2: $s$ piccolo.* Sia $g(s) = \exp(sX) \exp(sY)$. Per l'@eq:gexp-ad, $\operatorname{Ad}(g(s)) = W(s)$. La velocità a sinistra di $g$ è $e^{-s \operatorname{ad} Y} X + Y$ per il @lem:gexp-left-velocity, e
 $$ W(s) \big( e^{-s \operatorname{ad} Y} X + Y \big) = e^{s \operatorname{ad} X} X + e^{s \operatorname{ad} X} e^{s \operatorname{ad} Y} Y = R(s) , $$ {#eq:gexp-velocity}
-poiché $[X, X] = [Y, Y] = 0$. Per $s$ piccolo esiste una curva liscia $Z_1(s)$ in $\mathfrak{g}$ con $Z_1(0) = 0$ e $\exp Z_1(s) = g(s)$. Allora $e^{\operatorname{ad} Z_1} = \operatorname{Ad}(g) = W$, e quindi $\operatorname{ad} Z_1 = \log W$ per $s$ piccolo. La velocità sinistra di $\exp Z_1$ è $\beta(\operatorname{ad} Z_1) Z_1'$. Applica $W = e^{\operatorname{ad} Z_1}$ e confronta con l'@eq:gexp-velocity. Si ottiene $\frac{e^{\operatorname{ad} Z_1} - 1}{\operatorname{ad} Z_1} \, Z_1' = R$. Per l'@eq:gexp-inverse-series, $Z_1' = \ell(W) R = Z'$. Quindi $Z = Z_1$ per $s$ piccolo.
+poiché $[X, X] = [Y, Y] = 0$. Per $s$ piccolo esiste una curva liscia $Z_1(s)$ in $\mathfrak{g}$ con $Z_1(0) = 0$ e $\exp Z_1(s) = g(s)$. Allora $e^{\operatorname{ad} Z_1} = \operatorname{Ad}(g) = W$, e quindi $\operatorname{ad} Z_1 = \log W$ per $s$ piccolo. La velocità a sinistra di $\exp Z_1$ è $\beta(\operatorname{ad} Z_1) Z_1'$. Applica $W = e^{\operatorname{ad} Z_1}$ e confronta con l'@eq:gexp-velocity. Si ottiene $\frac{e^{\operatorname{ad} Z_1} - 1}{\operatorname{ad} Z_1} \, Z_1' = R$. Per l'@eq:gexp-inverse-series, $Z_1' = \ell(W) R = Z'$. Quindi $Z = Z_1$ per $s$ piccolo.
 
 *Passo 3: ogni $s$.* Per il Passo 2, $\operatorname{ad} Z(s) = \log W(s)$ per $s$ piccolo. Tutti e due i membri sono serie di potenze in $s$ convergenti su $(-\rho, \rho)$, quindi coincidono lì, e $e^{\operatorname{ad} Z(s)} = W(s)$. Per la definizione di $Z$ e l'@eq:gexp-inverse-series,
 $$ W \beta(\operatorname{ad} Z) Z' = \frac{e^{\operatorname{ad} Z} - 1}{\operatorname{ad} Z} \, \ell(W) R = R . $$
-Qui si usa $\ell(w) \cdot (w - 1)/\log w = 1$ come identità tra serie di potenze in $w - 1$. Quindi $\exp Z(s)$ e $g(s)$ hanno la stessa velocità sinistra $W^{-1} R$ su $(-\rho, \rho)$, e tutti e due valgono $e$ per $s = 0$. Per il @lem:gexp-left-velocity sono uguali. Poni $s = 1$.
+Qui si usa $\ell(w) \cdot (w - 1)/\log w = 1$ come identità tra serie di potenze in $w - 1$. Quindi $\exp Z(s)$ e $g(s)$ hanno la stessa velocità a sinistra $W^{-1} R$ su $(-\rho, \rho)$, e tutti e due valgono $e$ per $s = 0$. Per il @lem:gexp-left-velocity sono uguali. Poni $s = 1$.
 :::
 
 L'integrale contiene $X$, $Y$ e $\operatorname{ad}$, e nient'altro del gruppo. La condizione è sufficiente, non necessaria. Per $\mathfrak{so}(3)$ afferma che i due angoli insieme sono minori di $\ln 2$, cioè $39.7^\circ$. Per matrici con la norma operatore è $|X| + |Y| < \frac{1}{2} \ln 2$ (@fig:gexp-domain).
 
 ::: figure fig:gexp-domain {fig=g12-gexp-domain width=0.8}
-Le norme $(|X|, |Y|)$ per cui il testo dimostra la convergenza: sotto la linea esterna per una norma con $C = 1$, e sotto la linea interna per una norma con $C = 2$. La tratteggiata e quella punteggiata sono le coppie per cui la stima del @thm:gexp-dynkin sull'errore dopo il grado $10$ è $0.1$ e $0.01$, per $C = 1$. Il punto contrassegnato è la coppia dell'@ex:gexp-small-turns.
+Le norme $(|X|, |Y|)$ per cui il testo dimostra la convergenza: sotto la retta esterna per una norma con $C = 1$, e sotto la retta interna per una norma con $C = 2$. La retta tratteggiata e quella punteggiata danno le coppie per cui la stima del @thm:gexp-dynkin sull'errore dopo il grado $10$ è $0.1$ e $0.01$, per $C = 1$. Il punto contrassegnato è la coppia dell'@ex:gexp-small-turns.
 :::
 
 ## La serie di Dynkin
 
-Per una parola nelle lettere $X$ e $Y$ si definisce la parentesi della parola annidata a destra. Così $[XYX] = [X, [Y, X]]$, una parola di una lettera è la sua stessa parentesi, e $[X^p Y^q]$ indica la parola con $p$ lettere $X$ seguite da $q$ lettere $Y$.
+Per una parola nelle lettere $X$ e $Y$ definiamo la parentesi della parola annidandola a destra. Così $[XYX] = [X, [Y, X]]$, una parola di una lettera è la parentesi di se stessa, e $[X^p Y^q]$ indica la parola con $p$ lettere $X$ seguite da $q$ lettere $Y$.
 
 ::: theorem thm:gexp-dynkin (La serie di Dynkin) {lean="none: the statement uses the local product X * Y of the Baker, Campbell and Hausdorff formula, which this library has not defined yet"}
 Sia $r = C(|X| + |Y|) < \ln 2$. Allora
@@ -79,11 +79,11 @@ $$ Z_1 = X + Y , \quad Z_2 = \tfrac{1}{2} [X, Y] , \quad Z_3 = \tfrac{1}{12} \bi
 L'@exr:gexp-degree-two e l'@exr:gexp-degree-four le trovano.
 
 ::: example ex:gexp-rotation-series (Di nuovo le due piccole rotazioni)
-Nell'@ex:gexp-small-turns le parti sono $Z_1 = (0.3, 0.4, 0)$, $Z_2 = (0, 0, 0.06)$ e $Z_3 = (-0.004, -0.003, 0)$, e le somme parziali hanno errori $0.0602$, $0.00503$ e $0.0000307$. Qui $C = 1$ e $|X| + |Y| = 0.7$, e $\ln 2 = 0.6931$. Quindi il punto si trova leggermente all'esterno del dominio del teorema (@fig:gexp-domain). La serie converge comunque lì: la soluzione dell'@exr:gexp-radius lo mostra con un argomento per le rotazioni. La @fig:gexp-bch mostra gli errori fino al grado $12$.
+Nell'@ex:gexp-small-turns le parti sono $Z_1 = (0.3, 0.4, 0)$, $Z_2 = (0, 0, 0.06)$ e $Z_3 = (-0.004, -0.003, 0)$, e le somme parziali hanno errori $0.0602$, $0.00503$ e $0.0000307$. Qui $C = 1$ e $|X| + |Y| = 0.7$, e $\ln 2 = 0.6931$. Quindi il punto è un po' fuori dal dominio del teorema (@fig:gexp-domain). La serie converge anche lì: la soluzione dell'@exr:gexp-radius lo mostra con un ragionamento per le rotazioni. La @fig:gexp-bch mostra gli errori fino al grado $12$.
 :::
 
 ::: figure fig:gexp-bch {fig=g12-gexp-bch width=0.9}
-L'errore delle somme parziali di $X * Y$ per grado, su scala logaritmica. Curva inferiore: le rotazioni di $0.3$ e $0.4$ radianti dell'@ex:gexp-small-turns. Curva superiore: due rotazioni di $90^\circ$.
+L'errore delle somme parziali di $X * Y$ per grado, su scala logaritmica. Curva in basso: le rotazioni di $0.3$ e $0.4$ radianti dell'@ex:gexp-small-turns. Curva in alto: due rotazioni di $90^\circ$.
 :::
 
 ## Serie finite
@@ -94,12 +94,12 @@ Il limite $\ln 2$ non è necessario se le parentesi lunghe si annullano. Il Capi
 Sia $\mathfrak{g}$ una [[nilpotent-lie-algebra|algebra di Lie nilpotente]], e siano tutte le parentesi $[X_1, [X_2, \dots, [X_c, X_{c + 1}] \dots ]]$ di $c + 1$ elementi uguali a $0$.
 
 1. $Z_n = 0$ per $n > c$, quindi $X * Y = Z_1 + \dots + Z_c$ è un'applicazione polinomiale, e $\exp(X * Y) = \exp X \exp Y$ per ogni $X, Y \in \mathfrak{g}$.
-2. Con il prodotto $*$ lo spazio vettoriale $\mathfrak{g}$ è un gruppo di Lie, e $\exp \colon (\mathfrak{g}, *) \to G$ è un omomorfismo e un diffeomorfismo locale in ogni punto. È surgettivo se $G$ è connesso.
+2. Con il prodotto $*$ lo spazio vettoriale $\mathfrak{g}$ è un gruppo di Lie, e $\exp \colon (\mathfrak{g}, *) \to G$ è un omomorfismo e un diffeomorfismo locale in ogni punto. È suriettivo se $G$ è connesso.
 :::
 
 ::: proof
 1. Un termine dell'@eq:gexp-dynkin con $n > c$ lettere è $0$. Fissati $X$ e $Y$, sia $Z(s) = \sum_{n \le c} s^n Z_n$. Per $s$ piccolo il teorema dà $\operatorname{ad} Z(s) = \log W(s)$ e $Z' = \ell(W) R$, come nella dimostrazione del @thm:gexp-bch-integral. Tutti i prodotti di $c$ applicazioni $\operatorname{ad} X$ e $\operatorname{ad} Y$ sono $0$. Quindi $(W - 1)^c = 0$, e $\log W$, $\ell(W)$ e $R$ sono polinomi in $s$. Due polinomi che coincidono per $s$ piccolo coincidono per ogni $s$. Quindi il Passo 3 di quella dimostrazione vale per ogni $s \in \mathbb{R}$.
-2. I prodotti $(X * Y) * Z$ e $X * (Y * Z)$ sono polinomi. Per $X$, $Y$, $Z$ piccoli sono piccoli e hanno la stessa immagine con $\exp$, quindi sono uguali. Allora i polinomi sono uguali. L'elemento $0$ è neutro, e $-X$ è l'inverso di $X$. Quindi $(\mathfrak{g}, *)$ è un gruppo di Lie, e $\exp$ è un omomorfismo per la parte 1. L'applicazione $\operatorname{ad} X$ è nilpotente, e tutti i suoi autovalori sono $0$. Quindi $\exp$ è un diffeomorfismo locale per il @cor:gexp-regular. La sua immagine contiene un intorno di $e$. Per il @lem:lgp-generated essa è $G$ se $G$ è connesso.
+2. I prodotti $(X * Y) * Z$ e $X * (Y * Z)$ sono polinomi. Per $X$, $Y$, $Z$ piccoli sono piccoli e hanno la stessa immagine con $\exp$, quindi sono uguali. Allora i polinomi sono uguali. L'elemento $0$ è neutro, e $-X$ è l'inverso di $X$. Quindi $(\mathfrak{g}, *)$ è un gruppo di Lie, e $\exp$ è un omomorfismo per la parte 1. L'applicazione $\operatorname{ad} X$ è nilpotente, e tutti i suoi autovalori sono $0$. Quindi $\exp$ è un diffeomorfismo locale per il @cor:gexp-regular. La sua immagine contiene un intorno di $e$. Per il @lem:lgp-generated è tutto $G$ se $G$ è connesso.
 :::
 
 Per l'algebra di Heisenberg (@eq:gliea-heisenberg) si ha $c = 2$, e $X * Y = X + Y + \frac{1}{2} [X, Y]$ esattamente.
@@ -118,12 +118,12 @@ Due gruppi di Lie sono localmente isomorfi esattamente quando le loro algebre di
 :::
 
 ::: proof
-Sia $\varphi \colon \mathfrak{g} \to \mathfrak{h}$ un isomorfismo. Scegli una norma su $\mathfrak{g}$ e trasportala su $\mathfrak{h}$ con $\varphi$, in modo che tutte e due abbiano la stessa costante $C$. Scegli una palla $B'$ intorno a $0$ in $\mathfrak{g}$ abbastanza piccola perché le applicazioni esponenziali di $G$ su $B'$ e di $H$ su $\varphi(B')$ siano diffeomorfismi su insiemi aperti. Scegli poi una palla più piccola $B$ con $C(|X| + |Y|) < \ln 2$ e $X * Y \in B'$ per $X, Y \in B$. Sia $U = \exp B$ e $f(\exp X) = \exp \varphi(X)$. Supponi che $g = \exp X$, $h = \exp Y$ e $gh = \exp Z$ con $X, Y, Z \in B$. Allora $\exp(X * Y) = \exp Z$, e sia $X * Y$ che $Z$ appartengono a $B'$, quindi $Z = X * Y$. La serie contiene solo parentesi di Lie, quindi $\varphi(X * Y) = \varphi(X) * \varphi(Y)$, e $f(gh) = f(g) f(h)$.
+Sia $\varphi \colon \mathfrak{g} \to \mathfrak{h}$ un isomorfismo. Scegli una norma su $\mathfrak{g}$ e trasportala su $\mathfrak{h}$ con $\varphi$, in modo che tutte e due abbiano la stessa costante $C$. Scegli una palla $B'$ intorno a $0$ in $\mathfrak{g}$ abbastanza piccola perché le applicazioni esponenziali di $G$ su $B'$ e di $H$ su $\varphi(B')$ siano diffeomorfismi su insiemi aperti. Scegli poi una palla più piccola $B$ con $C(|X| + |Y|) < \ln 2$ e $X * Y \in B'$ per $X, Y \in B$. Sia $U = \exp B$ e $f(\exp X) = \exp \varphi(X)$. Supponi che $g = \exp X$, $h = \exp Y$ e $gh = \exp Z$ con $X, Y, Z \in B$. Allora $\exp(X * Y) = \exp Z$, e sia $X * Y$ sia $Z$ stanno in $B'$, quindi $Z = X * Y$. La serie contiene solo parentesi di Lie, quindi $\varphi(X * Y) = \varphi(X) * \varphi(Y)$, e $f(gh) = f(g) f(h)$.
 
 Viceversa, sia $f \colon U \to V$ come nella definizione. Allora $f(e) = f(e)^2$, quindi $f(e) = e$. Per $g \in U$ si ha $f \circ L_g = L_{f(g)} \circ f$ vicino a $e$. Quindi con $\varphi = df_e$ il campo $X^L$ su $U$ è $f$-correlato a $\varphi(X)^L$. Per la parte 4 del @thm:vff-bracket-jacobi, $\varphi([X, Y]) = [\varphi(X), \varphi(Y)]$, e $\varphi$ è biiettiva perché $f$ è un diffeomorfismo.
 :::
 
-Quindi $SU(2)$ e $SO(3)$ sono localmente isomorfi, e likewise $T^n$ e $\mathbb{R}^n$. Per $n \ge 1$ i gruppi di ogni coppia non sono isomorfi. Il Capitolo 4 si chiede quali gruppi appartengono a una data algebra di Lie.
+Quindi $SU(2)$ e $SO(3)$ sono localmente isomorfi, e così anche $T^n$ e $\mathbb{R}^n$. Per $n \ge 1$ i gruppi di ogni coppia non sono isomorfi. Il Capitolo 4 chiede quali gruppi hanno una data algebra di Lie.
 
 ::: check chk:gexp-bch
 1. Calcola $X * Y$ fino al grado $2$ per $X = tE$ e $Y = tF$ in $\mathfrak{sl}(2, \mathbb{R})$.

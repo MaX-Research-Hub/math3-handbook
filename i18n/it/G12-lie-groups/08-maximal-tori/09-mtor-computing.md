@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Gli angoli di una rotazione
 
-La dimostrazione della @prop:mtor-angles prende una forma normale da A2. Per un programma c'è un modo più breve. La matrice $S = \frac12(Q + Q^{\mathsf T})$ è simmetrica e commuta con $Q$. Sia $Sx = cx$ con $|x| = 1$. Poiché $Q^{\mathsf T} = Q^{-1}$, ciò dice $Qx + Q^{-1}x = 2cx$, e quindi $Q(Qx) = 2c\,Qx - x$. Così $Q$ lascia invariante lo spazio generato da $x$ e $Qx$. Se questo spazio è un piano, poni $s\,y = Qx - cx$ con $|y| = 1$ e $s > 0$. Poiché $c = \langle x, Qx \rangle$, il vettore $y$ è perpendicolare a $x$, e $c^2 + s^2 = 1$. Allora
+La dimostrazione della @prop:mtor-angles prende una forma normale da A2. Per un programma c'è un modo più corto. La matrice $S = \frac12(Q + Q^{\mathsf T})$ è simmetrica e commuta con $Q$. Sia $Sx = cx$ con $|x| = 1$. Poiché $Q^{\mathsf T} = Q^{-1}$, ciò dice $Qx + Q^{-1}x = 2cx$, e quindi $Q(Qx) = 2c\,Qx - x$. Così $Q$ lascia invariante lo spazio generato da $x$ e $Qx$. Se questo spazio è un piano, poni $s\,y = Qx - cx$ con $|y| = 1$ e $s > 0$. Poiché $c = \langle x, Qx \rangle$, il vettore $y$ è perpendicolare a $x$, e $c^2 + s^2 = 1$. Allora
 $$ Qx = cx + sy , \qquad Qy = \tfrac1s\big( Q(Qx) - c\,Qx \big) = \tfrac1s\big( c\,Qx - x \big) = -sx + cy . $$ {#eq:mtor-plane}
 Quindi $Q$ ruota questo piano dell'angolo $\theta$ con $\cos\theta = c$ e $\sin\theta = s$.
 
@@ -56,10 +56,10 @@ Per $U \in SU(n)$ una base ortonormale di autovettori dà gli angoli, ma solo a 
 
 ## Un toro massimale di un'algebra di Lie
 
-Ora sia $G$ dato solo con una base della sua algebra di Lie. Per la @prop:mtor-maximal ogni $X \in \mathfrak{g}$ appartiene a una sott'algebra abeliana massimale $\mathfrak{t}$. Per la (@eq:mtor-root-spaces) il nucleo di $\operatorname{ad} X$ è $\mathfrak{t}$ se nessuna radice è $0$ in $X$. Quasi ogni elemento ha questa proprietà.
+Ora sia $G$ dato solo con una base della sua algebra di Lie. Per la @prop:mtor-maximal ogni $X \in \mathfrak{g}$ sta in una sottoalgebra abeliana massimale $\mathfrak{t}$. Per la (@eq:mtor-root-spaces) il nucleo di $\operatorname{ad} X$ è $\mathfrak{t}$ se nessuna radice è $0$ in $X$. Quasi ogni elemento ha questa proprietà.
 
 ::: proposition prop:mtor-random (Un elemento casuale trova il toro) {lean="none: the proof needs the conjugacy of maximal tori, which this library has not stated yet"}
-Sia $G$ un gruppo di Lie compatto e connesso. Per ogni $X \in \mathfrak{g}$ esterno a un insieme di misura $0$ vale quanto segue. Il nucleo $\mathfrak{t}$ di $\operatorname{ad} X$ è una sott'algebra abeliana massimale, e le radici rispetto a $\mathfrak{t}$ soddisfano $\alpha(X) \ne 0$, e $\alpha(X) \ne \pm\beta(X)$ per $\beta \ne \pm\alpha$.
+Sia $G$ un gruppo di Lie compatto e connesso. Per ogni $X \in \mathfrak{g}$ esterno a un insieme di misura $0$ vale quanto segue. Il nucleo $\mathfrak{t}$ di $\operatorname{ad} X$ è una sottoalgebra abeliana massimale, e le radici rispetto a $\mathfrak{t}$ soddisfano $\alpha(X) \ne 0$, e $\alpha(X) \ne \pm\beta(X)$ per $\beta \ne \pm\alpha$.
 :::
 
 ::: proof
@@ -72,7 +72,7 @@ Quindi $y - iz$ genera lo spazio della radice della radice $\alpha$ con $\alpha(
 
 ::: algorithm alg:mtor-maximal-torus (Un toro massimale e le sue radici)
 In ingresso: una base ortonormale di $\mathfrak{g}$ rispetto a un prodotto scalare invariante.
-In uscita: una base ortonormale $H_1, \dots, H_r$ di una sott'algebra abeliana massimale $\mathfrak{t}$, e i numeri $\alpha(-iH_j)$ per tutte le radici.
+In uscita: una base ortonormale $H_1, \dots, H_r$ di una sottoalgebra abeliana massimale $\mathfrak{t}$, e i numeri $\alpha(-iH_j)$ per tutte le radici.
 
 1. Scegli le coordinate di $X$ come numeri normali indipendenti. Calcola la matrice $A$ di $\operatorname{ad} X$ e gli autovettori di $A^2$.
 2. Gli autovettori con autovalore $0$ sono la base $H_1, \dots, H_r$ di $\mathfrak{t}$.
@@ -118,7 +118,7 @@ I numeri $a_j$ dipendono dal $X$ casuale. I numeri $\beta(\alpha^\vee) = 2(\beta
 | $\mathfrak{sp}(2)$ | $10$ | $2$ | $8$ | $8$ |
 | $\mathfrak{sp}(3)$ | $21$ | $3$ | $18$ | $48$ |
 
-Le righe di $\mathfrak{su}(4)$ e $\mathfrak{so}(6)$ coincidono, e likewise quelle di $\mathfrak{so}(5)$ e $\mathfrak{sp}(2)$. Per il @thm:lcor-low-rank queste coppie di algebre di Lie sono isomorfe.
+Le righe di $\mathfrak{su}(4)$ e $\mathfrak{so}(6)$ coincidono, e così anche quelle di $\mathfrak{so}(5)$ e $\mathfrak{sp}(2)$. Per il @thm:lcor-low-rank queste coppie di algebre di Lie sono isomorfe.
 
 ::: check chk:mtor-computing
 1. Esegui a mano l'@alg:mtor-torus-form per la permutazione ciclica di $\mathbb{R}^3$. Parti da $x = \frac{1}{\sqrt3}(1, 1, 1)$.

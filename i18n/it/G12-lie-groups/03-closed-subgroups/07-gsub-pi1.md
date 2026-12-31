@@ -13,7 +13,7 @@ Sia $m \ge 3$. Ogni applicazione continua $S^2 \to S^m$ è omotopica a un'applic
 :::
 
 ::: proof
-L'applicazione è omotopica a un'applicazione liscia $f$ (@prop:pou-approximation, che G4 enuncia senza dimostrazione). Poiché $2 < m$, l'immagine $f(S^2)$ ha misura nulla in $S^m$, per il caso semplice @prop:pou-mini-sard del [[sard-theorem|teorema di Sard]]. Quindi esiste un punto $q \in S^m$ che non appartiene all'immagine. Lo spazio $S^m \setminus \{q\}$ è omeomorfo a $\mathbb{R}^m$ per proiezione stereografica. In $\mathbb{R}^m$ ogni applicazione è omotopica a un'applicazione costante, con $(x, s) \mapsto (1 - s)f(x)$.
+L'applicazione è omotopica a un'applicazione liscia $f$ (@prop:pou-approximation, che G4 enuncia senza dimostrazione). Poiché $2 < m$, l'immagine $f(S^2)$ ha misura nulla in $S^m$, per il caso semplice @prop:pou-mini-sard del [[sard-theorem|teorema di Sard]]. Quindi esiste un punto $q \in S^m$ che non sta nell'immagine. Lo spazio $S^m \setminus \{q\}$ è omeomorfo a $\mathbb{R}^m$ per proiezione stereografica. In $\mathbb{R}^m$ ogni applicazione è omotopica a un'applicazione costante, con $(x, s) \mapsto (1 - s)f(x)$.
 :::
 
 ::: theorem thm:gsub-pi1-classical (Gruppi fondamentali dei gruppi classici compatti) {lean="none: the proof needs the long exact sequence of a fibration, which Mathlib does not have"}

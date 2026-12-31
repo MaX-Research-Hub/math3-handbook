@@ -17,11 +17,11 @@ Sia $G$ un gruppo di Lie compatto e connesso, e sia $S \subseteq G$ un toro.
 :::
 
 ::: proof
-*Parte 1.* Sia $A$ la chiusura del gruppo generato da $S$ e $x$. È un gruppo di Lie abeliano compatto, ma non necessariamente connesso. La sua componente dell'identità $A_0$ è un toro e contiene $S$. Il quoziente $A/A_0$ è finito, perché le classi laterali di $A_0$ sono aperte. L'unione delle classi laterali $x^kA_0$ è un'unione finita di insiemi chiusi, quindi è chiusa. Contiene $S$ e $x$, quindi coincide con $A$. Quindi $A/A_0$ è ciclico e la classe di $x$ lo genera. Sia $m$ il suo ordine. Allora $x^m \in A_0$.
+*Parte 1.* Sia $A$ la chiusura del gruppo generato da $S$ e $x$. È un gruppo di Lie abeliano compatto, ma non per forza connesso. La sua componente dell'identità $A_0$ è un toro e contiene $S$. Il quoziente $A/A_0$ è finito, perché le classi laterali di $A_0$ sono aperte. L'unione delle classi laterali $x^kA_0$ è un'unione finita di insiemi chiusi, quindi è chiusa. Contiene $S$ e $x$, quindi coincide con $A$. Quindi $A/A_0$ è ciclico e la classe di $x$ lo genera. Sia $m$ il suo ordine. Allora $x^m \in A_0$.
 
-Sia $t_0$ un generatore topologico di $A_0$. L'elemento $t_0x^{-m}$ sta nel toro $A_0$. Poiché $\exp$ applica l'algebra di Lie di $A_0$ su $A_0$, esiste $a \in A_0$ con $a^m = t_0x^{-m}$. Poni $y = xa$. Allora $y^m = x^ma^m = t_0$. Sia $B$ la chiusura dell'insieme delle potenze di $y$. Contiene le potenze di $t_0$, quindi contiene $A_0$. In particolare $a \in B$, e così $x = ya^{-1} \in B$. Per il @thm:mtor-conjugacy l'elemento $y$ appartiene a un toro massimale di $G$. Questo toro è chiuso, quindi contiene $B$ e con esso $S$ e $x$.
+Sia $t_0$ un generatore topologico di $A_0$. L'elemento $t_0x^{-m}$ sta nel toro $A_0$. Poiché $\exp$ applica l'algebra di Lie di $A_0$ su $A_0$, esiste $a \in A_0$ con $a^m = t_0x^{-m}$. Poni $y = xa$. Allora $y^m = x^ma^m = t_0$. Sia $B$ la chiusura dell'insieme delle potenze di $y$. Contiene le potenze di $t_0$, quindi contiene $A_0$. In particolare $a \in B$, e così $x = ya^{-1} \in B$. Per il @thm:mtor-conjugacy l'elemento $y$ sta in un toro massimale di $G$. Questo toro è chiuso, quindi contiene $B$ e con esso $S$ e $x$.
 
-*Parte 2.* Per la parte 1 ogni $x \in Z_G(S)$ appartiene a un toro massimale che contiene $S$. Un toro massimale che contiene $S$ è abeliano, quindi sta in $Z_G(S)$. È connesso e contiene $e$. L'unione di insiemi connessi con un punto in comune è connessa.
+*Parte 2.* Per la parte 1 ogni $x \in Z_G(S)$ sta in un toro massimale che contiene $S$. Un toro massimale che contiene $S$ è abeliano, quindi sta in $Z_G(S)$. È connesso e contiene $e$. L'unione di insiemi connessi con un punto in comune è connessa.
 
 *Parte 3.* L'unico toro massimale che contiene $T$ è $T$. Se $nT \in W$ fissa ogni elemento di $T$, allora $n \in Z_G(T) = T$.
 :::
@@ -29,7 +29,7 @@ Sia $t_0$ un generatore topologico di $A_0$. L'elemento $t_0x^{-m}$ sta nel toro
 Per un solo elemento di $G$ il centralizzatore può avere più di una componente.
 
 ::: example ex:mtor-centralizer-so3 (Un centralizzatore non connesso)
-Sia $s = \operatorname{diag}(-1, -1, 1) \in SO(3)$, la rotazione di $180^\circ$ attorno all'asse $z$. Una rotazione commuta con $s$ esattamente se lascia invarianti gli autospazi di $s$, il piano $z = 0$ e l'asse $z$. Quindi $Z_G(s)$ è il gruppo $N(T)$ dell'@ex:mtor-weyl-su2. È isomorfo a $O(2)$ e ha due componenti. Nel teorema $S$ è un toro, e il gruppo $\{I, s\}$ non lo è.
+Sia $s = \operatorname{diag}(-1, -1, 1) \in SO(3)$, la rotazione di $180^\circ$ attorno all'asse $z$. Una rotazione commuta con $s$ esattamente quando lascia invarianti gli autospazi di $s$, il piano $z = 0$ e l'asse $z$. Quindi $Z_G(s)$ è il gruppo $N(T)$ dell'@ex:mtor-weyl-su2. È isomorfo a $O(2)$ e ha due componenti. Nel teorema $S$ è un toro, e il gruppo $\{I, s\}$ non lo è.
 :::
 
 ## Elementi coniugati del toro
@@ -63,7 +63,7 @@ Scrivi tutti i numeri reali $\theta$ per cui $e^{i\theta}$ è un elemento di $t$
 
 Le condizioni @eq:mtor-alcove descrivono un triangolo nel piano $\theta_1 + \theta_2 + \theta_3 = 0$. In un vertice due delle tre disuguaglianze diventano uguaglianze. I vertici sono
 $$ (0, 0, 0) , \qquad \big( \tfrac{2\pi}3, \tfrac{2\pi}3, -\tfrac{4\pi}3 \big) , \qquad \big( \tfrac{4\pi}3, -\tfrac{2\pi}3, -\tfrac{2\pi}3 \big) . $$ {#eq:mtor-corners}
-Con $\omega = e^{2\pi i/3}$ essi appartengono a $I$, $\omega I$ e $\omega^2I$. Quindi per $SU(3)$ i vertici sono gli elementi del centro (@fig:mtor-su3). L'esempio di $SO(3)$ mostra che questa non è una regola per tutti i gruppi.
+Con $\omega = e^{2\pi i/3}$ essi stanno in $I$, $\omega I$ e $\omega^2I$. Quindi per $SU(3)$ i vertici sono gli elementi del centro (@fig:mtor-su3). L'esempio di $SO(3)$ mostra che questa non è una regola per tutti i gruppi.
 :::
 
 ::: figure fig:mtor-su3 {fig=g12-mtor-su3 width=0.95}

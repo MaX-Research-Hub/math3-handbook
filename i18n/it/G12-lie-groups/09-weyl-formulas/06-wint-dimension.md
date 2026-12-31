@@ -22,7 +22,7 @@ Per il passaggio centrale si usa $(w\nu, \nu') = (\nu, w^{-1}\nu')$, e si scrive
 
 *Il limite.* Ci si avvicina a $e$ lungo il gruppo a un parametro $s \mapsto \exp(isH_\rho)$. Per l'@eq:wint-swap con $\nu = \lambda + \rho$ e $\nu' = \rho$, e per l'@eq:wint-a-rho,
 $$ A_{\lambda + \rho}(isH_\rho) = A_\rho(isH_{\lambda + \rho}) = \prod_{\alpha \in \Phi^+} \big( e^{is(\lambda + \rho, \alpha)/2} - e^{-is(\lambda + \rho, \alpha)/2} \big) = \prod_{\alpha \in \Phi^+} 2i\sin\frac{s(\lambda + \rho, \alpha)}{2} . $$
-Per $\lambda = 0$ ottieni $A_\rho(isH_\rho)$. I numeri $(\rho, \alpha)$ sono positivi, quindi per $s > 0$ sufficientemente piccolo nessun fattore di $A_\rho(isH_\rho)$ è $0$. Quindi
+Per $\lambda = 0$ ottieni $A_\rho(isH_\rho)$. I numeri $(\rho, \alpha)$ sono positivi, quindi per $s > 0$ abbastanza piccolo nessun fattore di $A_\rho(isH_\rho)$ è $0$. Quindi
 $$ \chi_\lambda(\exp(isH_\rho)) = \prod_{\alpha \in \Phi^+} \frac{\sin(s(\lambda + \rho, \alpha)/2)}{\sin(s(\rho, \alpha)/2)} . $$ {#eq:wint-principal}
 Per $s \to 0$ il primo membro tende a $\chi_\lambda(e) = d_{V(\lambda)}$, e ogni fattore tende a $(\lambda + \rho, \alpha)/(\rho, \alpha)$.
 :::
@@ -55,7 +55,7 @@ A9 contiene la formula del carattere (@thm:wchf-character-formula) e la formula 
 
 La dimostrazione in A9 è algebrica. Esprime il carattere di $L(\lambda)$ come combinazione di caratteri di moduli di Verma, che hanno dimensione infinita. L'elemento di Casimir e la simmetria rispetto a $W$ fissano i coefficienti. La dimostrazione non richiede gruppi, integrali né topologia. Costruisce anche $L(\lambda)$ per ogni $\lambda \in P$ dominante.
 
-La dimostrazione qui è un'analisi su un gruppo compatto. Richiede la misura di Haar, il grado dell'applicazione $q$ e, per l'esistenza di $V(\lambda)$, il teorema di Peter-Weyl. In cambio il passaggio centrale è di una sola riga: una somma di quadrati di interi è $1$. Il risultato copre gruppi con centro di dimensione positiva, come $U(n)$ Esso indica anche quali pesi appartengono al gruppo. Ma non costruisce $V(\lambda)$.
+La dimostrazione qui è un'analisi su un gruppo compatto. Richiede la misura di Haar, il grado dell'applicazione $q$ e, per l'esistenza di $V(\lambda)$, il teorema di Peter-Weyl. In cambio il passaggio centrale è di una sola riga: una somma di quadrati di interi è $1$. Il risultato copre gruppi con centro di dimensione positiva, come $U(n)$ Esso indica anche quali pesi stanno nel gruppo. Ma non costruisce $V(\lambda)$.
 
 Tutte e due le dimostrazioni usano l'identità del denominatore, che trasforma la somma alternata $A_\rho$ in un prodotto. Per un $G$ semisemplice i risultati coincidono, perché $V(\lambda)$ ha per derivata $L(\lambda)$.
 

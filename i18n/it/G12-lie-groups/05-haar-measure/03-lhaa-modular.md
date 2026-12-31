@@ -31,9 +31,9 @@ Questo integrale è una misura di Haar a destra su $G$, e ogni misura di Haar a 
 :::
 
 ::: proof
-1\. Sia $\omega$ una $n$-forma invariante a sinistra, $\omega \ne 0$, e $\mu_G = |\omega|$. La forma $R_g^*\omega$ è anch'essa invariante a sinistra, perché $R_g$ commuta con le traslazioni a sinistra. Quindi è un multiplo di $\omega$, e calcoliamo il fattore in $e$. Per $X_1, \dots, X_n \in \mathfrak{g}$
+1\. Sia $\omega$ una $n$-forma invariante a sinistra, $\omega \ne 0$, e $\mu_G = |\omega|$. La forma $R_g^*\omega$ è anch'essa invariante a sinistra, perché $R_g$ commuta con le traslazioni a sinistra. Quindi è un multiplo di $\omega$, e calcola il fattore in $e$. Per $X_1, \dots, X_n \in \mathfrak{g}$
 $$ (R_g^*\omega)_e(X_1, \dots, X_n) = \omega_g(dR_gX_1, \dots, dR_gX_n) = \omega_e(\operatorname{Ad}(g^{-1})X_1, \dots, \operatorname{Ad}(g^{-1})X_n) , $$
-perché $\omega_g = (L_{g^{-1}})^*\omega_e$ e $dL_{g^{-1}}dR_g = \operatorname{Ad}(g^{-1})$ su $\mathfrak{g}$. Quindi $R_g^*\omega = \det\operatorname{Ad}(g^{-1}) \, \omega$. La Parte 2 del @lem:lhaa-density dà la formula. $\operatorname{Ad}$ è un omomorfismo liscio per il @thm:gliea-ad, e il determinante non è $0$. Quindi $\Delta_G$ è liscio e è un omomorfismo nel gruppo commutativo $(0, \infty)$.
+perché $\omega_g = (L_{g^{-1}})^*\omega_e$ e $dL_{g^{-1}}dR_g = \operatorname{Ad}(g^{-1})$ su $\mathfrak{g}$. Quindi $R_g^*\omega = \det\operatorname{Ad}(g^{-1}) \, \omega$. La Parte 2 del @lem:lhaa-density dà la formula. $\operatorname{Ad}$ è un omomorfismo liscio per il @thm:gliea-ad, e il determinante non è $0$. Quindi $\Delta_G$ è liscio ed è un omomorfismo nel gruppo commutativo $(0, \infty)$.
 
 2\. Sia $\lambda(A) = \int_A \Delta_G^{-1} \, d\mu_G$. È invariante a destra:
 $$ \lambda(Ag) = \int_G 1_A(xg^{-1})\Delta_G(x)^{-1} \, d\mu_G(x) = \Delta_G(g)^{-1} \int_G (1_A\Delta_G^{-1})(xg^{-1}) \, d\mu_G(x) = \lambda(A) . $$
@@ -45,7 +45,7 @@ L'ultimo passaggio è l'@eq:lhaa-right-translate per $g^{-1}$. La misura $\mu'(A
 Quindi l'inversione trasforma $\mu_G$ nella misura $\Delta_G^{-1}\mu_G$. In un gruppo unimodulare i cambi di variabile $x \to gx$, $xg$ e $x^{-1}$ conservano tutti l'integrale.
 
 ::: example ex:lhaa-axb-modular (Una scatola e le sue traslazioni)
-Nel gruppo delle applicazioni $ax + b$ la matrice di $\operatorname{Ad}(a, b)$ ha determinante $a$ (@ex:gliea-ad-affine). Quindi $\Delta_G(a, b) = 1/a$, e $\Delta_G^{-1} \cdot \frac{da \, db}{a^2} = \frac{da \, db}{a}$, che è coerente con l'@ex:lhaa-axb. Sia $Q$ la scatola $1 \le a \le 2$, $0 \le b \le 1$ e $g = (2, 1)$. La traslazione a sinistra $gQ$ è la scatola $2 \le a \le 4$, $1 \le b \le 3$, di nuovo con misura a sinistra $\frac12$. La traslazione a destra $Qg$ è costituita dai punti $(2a, a + b)$, un parallelogramma con vertici $(2, 1)$, $(4, 2)$, $(4, 3)$, $(2, 2)$. La sua misura a sinistra è $\int_2^4 a^{-2} \, da = \frac14$, che è $\Delta_G(2, 1) \cdot \frac12$ (@fig:lhaa-modular).
+Nel gruppo delle applicazioni $ax + b$ la matrice di $\operatorname{Ad}(a, b)$ ha determinante $a$ (@ex:gliea-ad-affine). Quindi $\Delta_G(a, b) = 1/a$, e $\Delta_G^{-1} \cdot \frac{da \, db}{a^2} = \frac{da \, db}{a}$, che è coerente con l'@ex:lhaa-axb. Sia $Q$ la scatola $1 \le a \le 2$, $0 \le b \le 1$ e $g = (2, 1)$. La traslazione a sinistra $gQ$ è la scatola $2 \le a \le 4$, $1 \le b \le 3$, di nuovo con misura a sinistra $\frac12$. La traslazione a destra $Qg$ è formata dai punti $(2a, a + b)$, un parallelogramma con vertici $(2, 1)$, $(4, 2)$, $(4, 3)$, $(2, 2)$. La sua misura a sinistra è $\int_2^4 a^{-2} \, da = \frac14$, che è $\Delta_G(2, 1) \cdot \frac12$ (@fig:lhaa-modular).
 :::
 
 ::: figure fig:lhaa-modular {fig=g12-lhaa-modular width=0.9}
@@ -81,7 +81,7 @@ Un gruppo di Lie $G$ è unimodulare in ognuno di questi casi:
 Nella Parte 2 il determinante di $\operatorname{Ad}(g)$ può essere $-1$, come per una riflessione $g$ in $O(4)$. Il Caso 3 è falso senza la parola «connesso». Sia $G$ il gruppo delle applicazioni $x \mapsto 2^kx + b$ con $k \in \mathbb{Z}$ e $b \in \mathbb{R}$. La sua algebra di Lie è $\mathbb{R}$, che è commutativa. L'applicazione $\operatorname{Ad}(2^k, b)$ è la moltiplicazione per $2^k$, quindi $\Delta_G(2^k, b) = 2^{-k}$.
 
 ::: pitfall pit:lhaa-subgroup
-Un sottogruppo chiuso di un gruppo unimodulare non è necessariamente unimodulare. Le matrici $\begin{pmatrix} a & b \\ 0 & 1/a \end{pmatrix}$ con $a > 0$ formano un sottogruppo chiuso del gruppo unimodulare $SL(2, \mathbb{R})$. Agiscono con $x \mapsto a^2x + ab$, quindi questo sottogruppo è isomorfo al gruppo delle applicazioni $ax + b$. Il termine «unimodulare» per una matrice con determinante $\pm 1$ ha un altro significato.
+Un sottogruppo chiuso di un gruppo unimodulare non è per forza unimodulare. Le matrici $\begin{pmatrix} a & b \\ 0 & 1/a \end{pmatrix}$ con $a > 0$ formano un sottogruppo chiuso del gruppo unimodulare $SL(2, \mathbb{R})$. Agiscono con $x \mapsto a^2x + ab$, quindi questo sottogruppo è isomorfo al gruppo delle applicazioni $ax + b$. Il termine «unimodulare» per una matrice con determinante $\pm 1$ ha un altro significato.
 :::
 
 ::: check chk:lhaa-modular

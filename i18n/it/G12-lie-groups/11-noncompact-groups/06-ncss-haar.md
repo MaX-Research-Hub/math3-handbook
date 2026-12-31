@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Il gruppo $G$ è unimodulare (@prop:lhaa-unimodular), quindi ammette una sola misura di Haar a meno di un fattore positivo, e questa misura è invariante a sinistra e a destra. I tre gruppi $K$, $A$ e $N$ hanno ognuno la propria misura di Haar. Ci serve la densità che li mette in relazione con $\mu_G$.
+Il gruppo $G$ è unimodulare (@prop:lhaa-unimodular), quindi ha una sola misura di Haar a meno di un fattore positivo, e questa misura è invariante a sinistra e a destra. I tre gruppi $K$, $A$ e $N$ hanno ognuno la propria misura di Haar. Ci serve la densità che li mette in relazione con $\mu_G$.
 
 Sia $dk$ una misura di Haar a sinistra di $K$. Sia $da$ e $dH$ la misura di Lebesgue su $\mathfrak{a}$, trasportata su $A$ con $\exp$. Sia $dn$ una misura di Haar del gruppo nilpotente $N$, che è pure unimodulare.
 
@@ -29,7 +29,7 @@ Per $SL(n, \mathbb{R})$ la funzione $e^{2\rho(\log a)}$ è il prodotto dei numer
 $$ \operatorname{Ad}(\exp(-H))(E + \theta E) = \cosh\alpha(H)\,(E + \theta E) - \sinh\alpha(H)\,(E - \theta E) . $$ {#eq:ncss-hyperbolic}
 La parte in $\mathfrak{p}$ è $-\sinh\alpha(H)(E - \theta E) + H'$, e $V$ dà solo una parte in $\mathfrak{k}$. Quindi il determinante è una costante per $\prod_{\alpha \in \Phi^+}\sinh(\alpha(H))^{m_\alpha}$, a meno del segno. Non è $0$ su $\mathfrak{a}^+$, e $F$ è un diffeomorfismo su un insieme aperto.
 
-*Il resto ha misura $0$.* Per il @cor:ncss-kak un punto esterno all'immagine è della forma $k_1\exp(H)k_1^{-1}k$ con $\alpha(H) = 0$ per qualche $\alpha \in \Phi^+$. Questi punti appartengono alle immagini di un numero finito di varietà $K/M \times \ker\alpha \times K$, di dimensione $\dim G - 1$. Hanno misura $0$ (@prop:pou-mini-sard).
+*Il resto ha misura $0$.* Per il @cor:ncss-kak un punto esterno all'immagine è della forma $k_1\exp(H)k_1^{-1}k$ con $\alpha(H) = 0$ per qualche $\alpha \in \Phi^+$. Questi punti stanno nel le immagini di un numero finito di varietà $K/M \times \ker\alpha \times K$, di dimensione $\dim G - 1$. Hanno misura $0$ (@prop:pou-mini-sard).
 
 *La formula.* Quindi $\int_G f \, d\mu_G$ è l'integrale di $f \circ F$ con questa densità su $K/M \times \mathfrak{a}^+ \times K$. La funzione integranda è una funzione di $k_1M$, e $M$ è compatto, quindi per l'@eq:lhaa-weil possiamo integrare su $k_1 \in K$ a meno di un fattore. Per un $k_1$ fissato poni $k = k_1k_2$. Questo dà l'@eq:ncss-haar-kak.
 :::

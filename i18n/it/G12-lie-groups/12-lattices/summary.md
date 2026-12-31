@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-- Un reticolo in $G$ è un sottogruppo discreto $\Gamma$ per cui $G/\Gamma$ ha una misura invariante finita $\ne 0$ (@def:mahl-lattice). Un gruppo che ammette un reticolo è unimodulare (@prop:mahl-unimodular).
+- Un reticolo in $G$ è un sottogruppo discreto $\Gamma$ per cui $G/\Gamma$ ha una misura invariante finita $\ne 0$ (@def:mahl-lattice). Un gruppo che ha un reticolo è unimodulare (@prop:mahl-unimodular).
 - Un insieme di Borel che incontra ogni classe laterale ha volume almeno $\operatorname{covol}(\Gamma)$ (@lem:mahl-count).
 - $SL(2, \mathbb{Z})$ è un reticolo in $SL(2, \mathbb{R})$ con il dominio $\mathcal{F}$ di area $\frac\pi3$, e non è cocompatto (@thm:mahl-modular).
 - Ogni reticolo in $\mathbb{R}^n$ ha una base nell'insieme di Siegel (@thm:mahl-siegel). L'insieme di Siegel ha volume finito, quindi $SL(n, \mathbb{Z})$ è un reticolo in $SL(n, \mathbb{R})$ (@thm:mahl-finite-volume).

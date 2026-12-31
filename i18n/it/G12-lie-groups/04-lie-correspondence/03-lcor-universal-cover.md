@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-L'applicazione $\rho \colon SU(2) \to SO(3)$ è un [[covering-map|omomorfismo di rivestimento]] e è un omomorfismo, e $SU(2)$ è semplicemente connesso. Mostriamo che ogni gruppo di Lie connesso $G$ ammette un simile rivestimento. Il [[universal-cover|rivestimento universale]] di G5 è uno spazio; qui diventa un gruppo.
+L'applicazione $\rho \colon SU(2) \to SO(3)$ è un [[covering-map|omomorfismo di rivestimento]] ed è un omomorfismo, e $SU(2)$ è semplicemente connesso. Mostriamo che ogni gruppo di Lie connesso $G$ ha un simile rivestimento. Il [[universal-cover|rivestimento universale]] di G5 è uno spazio; qui diventa un gruppo.
 
 ## Omomorfismi che sono rivestimenti
 
@@ -30,12 +30,12 @@ Questi insiemi aperti sono a due a due disgiunti: se $nxw = n'xw'$, allora $w^{-
 
 ## Il rivestimento come gruppo
 
-Sia $G$ un gruppo di Lie connesso. Come varietà è connesso per archi, localmente connesso per archi e [[semilocally-simply-connected|semilocalmente semplicemente connesso]]. Quindi ammette un rivestimento universale $p \colon \widetilde G \to G$ per il @thm:covr-universal: un omomorfismo di rivestimento con $\widetilde G$ semplicemente connesso.
+Sia $G$ un gruppo di Lie connesso. Come varietà è connesso per archi, localmente connesso per archi e [[semilocally-simply-connected|semilocalmente semplicemente connesso]]. Quindi ha un rivestimento universale $p \colon \widetilde G \to G$ per il @thm:covr-universal: un omomorfismo di rivestimento con $\widetilde G$ semplicemente connesso.
 
 ::: theorem thm:lcor-universal-cover-group (Il gruppo di rivestimento universale) {lean="none: Mathlib has no universal cover of a space"}
 Sia $G$ un gruppo di Lie connesso, $p \colon \widetilde G \to G$ il suo rivestimento universale e $\tilde e$ un punto di $\widetilde G$ con $p(\tilde e) = e$.
 
-1. Lo spazio topologico $\widetilde G$ ammette una e una sola struttura di gruppo di Lie con elemento neutro $\tilde e$ per cui $p$ è un omomorfismo e un diffeomorfismo locale. Quindi $dp_{\tilde e}$ è un isomorfismo di algebre di Lie.
+1. Lo spazio topologico $\widetilde G$ ha una e una sola struttura di gruppo di Lie con elemento neutro $\tilde e$ per cui $p$ è un omomorfismo e un diffeomorfismo locale. Quindi $dp_{\tilde e}$ è un isomorfismo di algebre di Lie.
 2. Il nucleo di $p$ è un sottogruppo discreto del centro di $\widetilde G$.
 3. Per un laccio $\gamma$ in $G$ in $e$, sia $\tilde\gamma$ il suo sollevamento che parte da $\tilde e$. Allora $[\gamma] \mapsto \tilde\gamma(1)$ è un isomorfismo da $\pi_1(G, e)$ a $\ker p$.
 4. Se $p' \colon G' \to G$ è un omomorfismo di gruppi di Lie con $G'$ semplicemente connesso e $dp'$ biiettivo, allora esiste un e un solo isomorfismo $f \colon \widetilde G \to G'$ con $p' \circ f = p$.
@@ -44,13 +44,13 @@ Sia $G$ un gruppo di Lie connesso, $p \colon \widetilde G \to G$ il suo rivestim
 Chiamiamo $\widetilde G$ con questa struttura il **gruppo di rivestimento universale** di $G$. Il piano della dimostrazione è sollevare il prodotto e l'inverso di $G$. Le leggi di gruppo valgono perché un sollevamento è determinato dal suo valore in un punto.
 
 ::: proof
-*Passo 1: il prodotto.* Gli spazi $\widetilde G \times \widetilde G$ e $\widetilde G \times \widetilde G \times \widetilde G$ sono semplicemente connessi (@prop:fgrp-product) e localmente connessi per archi. Per il @cor:covr-simply-connected-lift l'applicazione continua $(x, y) \mapsto p(x)p(y)$ ammette esattamente un sollevamento $\tilde m \colon \widetilde G \times \widetilde G \to \widetilde G$ con $\tilde m(\tilde e, \tilde e) = \tilde e$. Quindi $p(\tilde m(x, y)) = p(x)p(y)$. Allo stesso modo $x \mapsto p(x)^{-1}$ ammette un sollevamento $\tilde\iota$ con $\tilde\iota(\tilde e) = \tilde e$.
+*Passo 1: il prodotto.* Gli spazi $\widetilde G \times \widetilde G$ e $\widetilde G \times \widetilde G \times \widetilde G$ sono semplicemente connessi (@prop:fgrp-product) e localmente connessi per archi. Per il @cor:covr-simply-connected-lift l'applicazione continua $(x, y) \mapsto p(x)p(y)$ ha esattamente un sollevamento $\tilde m \colon \widetilde G \times \widetilde G \to \widetilde G$ con $\tilde m(\tilde e, \tilde e) = \tilde e$. Quindi $p(\tilde m(x, y)) = p(x)p(y)$. Allo stesso modo $x \mapsto p(x)^{-1}$ ha un sollevamento $\tilde\iota$ con $\tilde\iota(\tilde e) = \tilde e$.
 
 *Passo 2: le leggi di gruppo.* Le applicazioni $(x, y, z) \mapsto \tilde m(\tilde m(x, y), z)$ e $(x, y, z) \mapsto \tilde m(x, \tilde m(y, z))$ sono sollevamenti della stessa applicazione $(x, y, z) \mapsto p(x)p(y)p(z)$ e coincidono in $(\tilde e, \tilde e, \tilde e)$. Due sollevamenti su uno spazio connesso che coincidono in un punto sono uguali (@prop:covr-unique-lift). Quindi $\tilde m$ è associativa. Le applicazioni $x \mapsto \tilde m(x, \tilde e)$, $x \mapsto \tilde m(\tilde e, x)$ e $x \mapsto x$ sono sollevamenti di $p$ che fissano $\tilde e$, quindi sono uguali. Le applicazioni $x \mapsto \tilde m(x, \tilde\iota(x))$ e $x \mapsto \tilde m(\tilde\iota(x), x)$ sono sollevamenti dell'applicazione costante $e$ con valore $\tilde e$ in $\tilde e$, quindi sono costanti. Quindi $\widetilde G$ è un gruppo con prodotto e inversi continui, e $p$ è un omomorfismo.
 
 *Passo 3: la struttura liscia.* Come rivestimento di uno spazio di Hausdorff, $\widetilde G$ è di Hausdorff. Ogni punto ha un intorno aperto che $p$ manda omeomorphicamente sul dominio di una carta di $G$. Queste applicazioni, seguite dalle carte di $G$, sono carte di $\widetilde G$. Le loro funzioni di transizione sono funzioni di transizione di $G$, quindi sono lisce.
 
-Serve una base numerabile. Sia $K$ un intorno compatto di $\tilde e$ con $K = K^{-1}$. L'unione degli insiemi $K^j$ dei prodotti di $j$ elementi di $K$ è un sottogruppo aperto, quindi è anche chiuso, e è $\widetilde G$ perché $\widetilde G$ è connesso. Ogni $K^j$ è compatto, quindi un numero finito di domini di carte lo copre. Quindi un numero numerabile di domini copre $\widetilde G$, e ognuno ha una base numerabile.
+Serve una base numerabile. Sia $K$ un intorno compatto di $\tilde e$ con $K = K^{-1}$. L'unione degli insiemi $K^j$ dei prodotti di $j$ elementi di $K$ è un sottogruppo aperto, quindi è anche chiuso, ed è $\widetilde G$ perché $\widetilde G$ è connesso. Ogni $K^j$ è compatto, quindi un numero finito di domini di carte lo copre. Quindi un numero numerabile di domini copre $\widetilde G$, e ognuno ha una base numerabile.
 
 Con questa struttura $p$ è un diffeomorfismo locale. Vicino a ogni punto $\tilde m$ è $(x, y) \mapsto p(x)p(y)$ seguito da un inverso locale di $p$. Quindi $\tilde m$ è liscia, e allo stesso modo $\tilde\iota$ lo è.
 
@@ -58,7 +58,7 @@ Con questa struttura $p$ è un diffeomorfismo locale. Vicino a ogni punto $\tild
 
 *Passo 5: parte 3.* L'applicazione è ben definita, poiché lacci omotopi hanno sollevamenti con lo stesso estremo (@cor:covr-path-homotopy). È suriettiva: per $x \in \ker p$ prendi un cammino da $\tilde e$ a $x$ e proiettalo. È iniettiva: se $\tilde\gamma(1) = \tilde e$, allora $\tilde\gamma$ è un laccio in uno spazio semplicemente connesso, quindi si può contrarre, e $p$ trasporta l'omotopia in $G$. Siano ora $\gamma$ e $\delta$ due lacci e $a = \tilde\gamma(1) \in \ker p$. Il sollevamento del cammino che prima percorre $\gamma$ e poi $\delta$ è $\tilde\gamma$ seguito da $a\tilde\delta$, perché $p(a\tilde\delta(t)) = \delta(t)$. Termina in $a\tilde\delta(1) = \tilde\gamma(1)\tilde\delta(1)$. Quindi l'applicazione è un omomorfismo.
 
-*Passo 6: parte 4.* Per il @lem:lcor-covering-hom l'applicazione $p'$ è un rivestimento, quindi $p$ ammette un e un solo sollevamento $f \colon \widetilde G \to G'$ con $p' \circ f = p$ e $f(\tilde e) = e'$, dove $e'$ è l'elemento neutro di $G'$. Le applicazioni $(x, y) \mapsto f(xy)$ e $(x, y) \mapsto f(x)f(y)$ sono sollevamenti della stessa applicazione e coincidono in $(\tilde e, \tilde e)$, quindi $f$ è un omomorfismo. Vicino a $\tilde e$ essa è $p$ seguito da un inverso locale di $p'$. Quindi è liscia e $df$ è biiettivo, e $f$ è un isomorfismo per la parte 3 del @lem:lcor-covering-hom.
+*Passo 6: parte 4.* Per il @lem:lcor-covering-hom l'applicazione $p'$ è un rivestimento, quindi $p$ ha un e un solo sollevamento $f \colon \widetilde G \to G'$ con $p' \circ f = p$ e $f(\tilde e) = e'$, dove $e'$ è l'elemento neutro di $G'$. Le applicazioni $(x, y) \mapsto f(xy)$ e $(x, y) \mapsto f(x)f(y)$ sono sollevamenti della stessa applicazione e coincidono in $(\tilde e, \tilde e)$, quindi $f$ è un omomorfismo. Vicino a $\tilde e$ essa è $p$ seguito da un inverso locale di $p'$. Quindi è liscia e $df$ è biiettivo, e $f$ è un isomorfismo per la parte 3 del @lem:lcor-covering-hom.
 :::
 
 La @fig:lcor-cover mostra il primo esempio, il gruppo delle circonferenze e il suo gruppo di rivestimento universale $\mathbb{R}$.

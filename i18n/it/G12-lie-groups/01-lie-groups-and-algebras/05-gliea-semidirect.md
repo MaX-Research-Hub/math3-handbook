@@ -34,7 +34,7 @@ Poni $h = \exp(tA)$ in $a_h[X, Y] = [a_hX, a_hY]$. La derivata in $t = 0$ è $\d
 
 Le inclusioni $n \mapsto (n, e)$ e $h \mapsto (e, h)$ sono omomorfismi. Quindi la formula vale se $A = B = 0$ oppure $X = Y = 0$. Resta da mostrare che $[(0, A), (Y, 0)] = (\delta(A)Y, 0)$.
 
-Calcoliamo i campi invarianti a sinistra in $(n, h)$. Poiché $(n, h)(e, \exp tA) = (n, h\exp tA)$, il campo di $(0, A)$ è $(0, A^L)$. Poiché $(n, h)(\exp tY, e) = (n\alpha_h(\exp tY), h)$, il campo di $(Y, 0)$ è $\big( (a_hY)^L(n), 0 \big)$. Scegli una base $Y_i$ di $\mathfrak{n}$ e scrivi $a_hY = \sum_i c_i(h) Y_i$. Allora il secondo campo è $\sum_i c_i(h) W_i$, dove $W_i$ è il campo $(Y_i^L(n), 0)$. Il campo $(0, A^L)$ e i $W_i$ agiscono su fattori diversi, quindi la loro parentesi è $0$ per l'@eq:vff-bracket-coordinates. Per la parte 3 del @thm:vff-bracket-jacobi la parentesi di $(0, A^L)$ e $\sum_i c_iW_i$ è $\sum_i (A^Lc_i) W_i$. In $(e, e)$ questa vale
+Calcola i campi invarianti a sinistra in $(n, h)$. Poiché $(n, h)(e, \exp tA) = (n, h\exp tA)$, il campo di $(0, A)$ è $(0, A^L)$. Poiché $(n, h)(\exp tY, e) = (n\alpha_h(\exp tY), h)$, il campo di $(Y, 0)$ è $\big( (a_hY)^L(n), 0 \big)$. Scegli una base $Y_i$ di $\mathfrak{n}$ e scrivi $a_hY = \sum_i c_i(h) Y_i$. Allora il secondo campo è $\sum_i c_i(h) W_i$, dove $W_i$ è il campo $(Y_i^L(n), 0)$. Il campo $(0, A^L)$ e i $W_i$ agiscono su fattori diversi, quindi la loro parentesi è $0$ per l'@eq:vff-bracket-coordinates. Per la parte 3 del @thm:vff-bracket-jacobi la parentesi di $(0, A^L)$ e $\sum_i c_iW_i$ è $\sum_i (A^Lc_i) W_i$. In $(e, e)$ questa vale
 $$ \sum_i \frac{d}{dt}\Big|_{t=0} c_i(\exp tA) \, Y_i = \frac{d}{dt}\Big|_{t=0} a_{\exp tA}Y = \delta(A)Y . $$
 :::
 
@@ -42,7 +42,7 @@ Se $N$ è uno spazio vettoriale $V$ e $H$ agisce con un omomorfismo $H \to GL(V)
 
 ## Quattro gruppi
 
-**Moti di $\mathbb{R}^n$.** $E(n) = \mathbb{R}^n \rtimes O(n)$ ha dimensione $n + n(n-1)/2$. È il gruppo di tutte le applicazioni di $\mathbb{R}^n$ che conservano le distanze: un'applicazione di questo tipo con $f(0) = 0$ conserva i prodotti scalari, quindi manda $\sum x_ie_i$ in $\sum x_if(e_i)$ e è ortogonale. Per $n = 2$ siano $P_1, P_2$ le traslazioni e $\Theta$ il generatore delle rotazioni. Allora $[\Theta, P_1] = P_2$, $[\Theta, P_2] = -P_1$ e $[P_1, P_2] = 0$.
+**Moti di $\mathbb{R}^n$.** $E(n) = \mathbb{R}^n \rtimes O(n)$ ha dimensione $n + n(n-1)/2$. È il gruppo di tutte le applicazioni di $\mathbb{R}^n$ che conservano le distanze: un'applicazione di questo tipo con $f(0) = 0$ conserva i prodotti scalari, quindi manda $\sum x_ie_i$ in $\sum x_if(e_i)$ ed è ortogonale. Per $n = 2$ siano $P_1, P_2$ le traslazioni e $\Theta$ il generatore delle rotazioni. Allora $[\Theta, P_1] = P_2$, $[\Theta, P_2] = -P_1$ e $[P_1, P_2] = 0$.
 
 **Le applicazioni $x \mapsto ax + b$ con $a > 0$.** Questo è $\mathbb{R} \rtimes \mathbb{R}_{>0}$, dove $a$ agisce su $\mathbb{R}$ come moltiplicazione per $a$. Scrivi $(a, b)$ con la scala prima, come in G4, dove $(a, b)$ è la matrice $\begin{pmatrix} a & b \\ 0 & 1 \end{pmatrix}$. L'algebra di Lie ha base $v_1$ (scala) e $v_2$ (traslazione) con $[v_1, v_2] = v_2$. La @fig:gliea-axb mostra i suoi campi.
 

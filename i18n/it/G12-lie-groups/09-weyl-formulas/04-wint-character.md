@@ -12,7 +12,7 @@ Il carattere di $V_m$ sulla toro di $SU(2)$ è $\frac{\sin(m+1)t}{\sin t}$. Sia 
 
 Per $\nu \in \rho + X^*(T)$ sia
 $$ A_\nu = \sum_{w \in W} \det(w)\, e^{w\nu} . $$ {#eq:wint-alternating}
-Se $\rho$ non appartiene a $X^*(T)$, allora $e^\nu$ non è una funzione su $T$. Consideriamo $e^\nu$ e $A_\nu$ come funzioni su $\mathfrak{t}$, con $e^\nu(H) = e^{\nu(H)}$. Ma per $\nu = \mu + \rho$ e $\nu' = \mu' + \rho$ con $\mu, \mu' \in X^*(T)$ le funzioni
+Se $\rho$ non sta in $X^*(T)$, allora $e^\nu$ non è una funzione su $T$. Consideriamo $e^\nu$ e $A_\nu$ come funzioni su $\mathfrak{t}$, con $e^\nu(H) = e^{\nu(H)}$. Ma per $\nu = \mu + \rho$ e $\nu' = \mu' + \rho$ con $\mu, \mu' \in X^*(T)$ le funzioni
 $$ e^{-\rho}A_\nu = \sum_{w \in W} \det(w)\, e^{w\mu + (w\rho - \rho)} , \qquad A_\nu\overline{A_{\nu'}} = \sum_{w, w' \in W} \det(ww')\, e^{w\nu - w'\nu'} $$ {#eq:wint-descend}
 contengono solo pesi in $X^*(T)$, perché $w\rho - \rho \in \mathbb{Z}\Phi$. Quindi sono funzioni su $T$. Per il @lem:wint-denominator
 $$ e^{-\rho}A_\rho = \prod_{\alpha \in \Phi^+} (1 - e^{-\alpha}) , \qquad |A_\rho|^2 = J . $$ {#eq:wint-a-rho}

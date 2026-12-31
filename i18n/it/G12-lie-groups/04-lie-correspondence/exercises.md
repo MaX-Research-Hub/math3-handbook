@@ -46,7 +46,7 @@ Sia $SL(2, \mathbb{C})$ che agisce sulle matrici dell'@eq:lcor-hermitian.
 Su $\Lambda^2\mathbb{C}^4$ sia $\omega \wedge \eta = B(\omega, \eta) \, e_1 \wedge e_2 \wedge e_3 \wedge e_4$.
 
 1. Dimostra che $B$ è simmetrica e non degenere, e che $SL(4, \mathbb{C})$ la conserva.
-2. Dimostra che $SL(4, \mathbb{R})$ ammette un omomorfismo con nucleo $\{I, -I\}$ su $SO(3, 3)_0$.
+2. Dimostra che $SL(4, \mathbb{R})$ ha un omomorfismo con nucleo $\{I, -I\}$ su $SO(3, 3)_0$.
 :::
 
 ::: exercise exr:lcor-un-characters {level=2}

@@ -48,7 +48,7 @@ La parte 2 è dovuta a Dani [@dani1985], che tratta matrici al posto del numero 
 ::: example ex:mahl-golden (Il numero aureo)
 Sia $\varphi = \frac{1 + \sqrt5}{2}$ e sia $p$ l'intero più vicino a $q\varphi$, con $x = q\varphi - p$. L'intero $p^2 - pq - q^2 = (p - q\varphi)(p + q/\varphi)$ non è $0$. Poiché $\varphi + 1/\varphi = \sqrt5$, il secondo fattore è $q\sqrt5 - x$. Quindi
 $$ q|x| \ge \frac{q}{q\sqrt5 + |x|} \ge \frac{1}{\sqrt5 + 1/(2q)} . $$ {#eq:mahl-golden}
-Per $q \ge 2$ questo è almeno $0.402$. Per $q = 1$ si ha $\lVert \varphi \rVert = 2 - \varphi = \varphi^{-2} \approx 0.382$, che è più piccolo. Quindi $c(\varphi) = \varphi^{-2}$ e il vettore più breve su tutta l'orbita ha lunghezza $\sqrt2/\varphi \approx 0.8740$. L'orbita lo contiene in $t = \log\varphi \approx 0.481$, con la frazione $2/1$.
+Per $q \ge 2$ questo è almeno $0.402$. Per $q = 1$ si ha $\lVert \varphi \rVert = 2 - \varphi = \varphi^{-2} \approx 0.382$, che è più piccolo. Quindi $c(\varphi) = \varphi^{-2}$ e il vettore più corto su tutta l'orbita ha lunghezza $\sqrt2/\varphi \approx 0.8740$. L'orbita lo contiene in $t = \log\varphi \approx 0.481$, con la frazione $2/1$.
 :::
 
 ::: example ex:mahl-pi (Il numero $\pi$ e un numero razionale)
@@ -58,7 +58,7 @@ Per $\alpha = \frac27$, il vettore con $q = 7$ e $x = 0$ ha lunghezza $7e^{-t}$.
 :::
 
 ::: figure fig:mahl-dani {fig=g12-mahl-dani width=0.95}
-(La lunghezza del vettore più breve di $g_t\Lambda_\alpha$ per tre numeri $\alpha$. Per il numero aureo resta sopra $0.874$ (tratteggiata). Per $\pi$ le frazioni $22/7$ e $355/113$ danno i due minimi bassi. Per $2/7$ la lunghezza tende a $0$.)
+(La lunghezza del vettore più corto di $g_t\Lambda_\alpha$ per tre numeri $\alpha$. Per il numero aureo resta sopra $0.874$ (tratteggiata). Per $\pi$ le frazioni $22/7$ e $355/113$ danno i due minimi bassi. Per $2/7$ la lunghezza tende a $0$.)
 :::
 
 La figura non permette di stabilire se $\pi$ sia mal approssimabile, perché mostra solo una parte finita dell'orbita. Un numero irrazionale quadratico come $\sqrt2$ è mal approssimabile, e la ragione è un'orbita compatta (@exr:mahl-quadratic).

@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Una matrice reale è la somma di una parte antisimmetrica e di una parte simmetrica. L'applicazione $\theta X = -X^T$ vale $1$ sulla prima parte e $-1$ sulla seconda, e è un automorfismo di $\mathfrak{sl}(n, \mathbb{R})$. Cerchiamo un'applicazione simile su ogni algebra semisemplice $\mathfrak{g}$. La forma di Killing ci dice che cosa significa «simmetrica».
+Una matrice reale è la somma di una parte antisimmetrica e di una parte simmetrica. L'applicazione $\theta X = -X^T$ vale $1$ sulla prima parte e $-1$ sulla seconda, ed è un automorfismo di $\mathfrak{sl}(n, \mathbb{R})$. Cerchiamo un'applicazione simile su ogni algebra semisemplice $\mathfrak{g}$. La forma di Killing ci dice che cosa significa «simmetrica».
 
 ::: definition def:ncss-cartan-involution (Involuzione di Cartan)
 Un'**involuzione di Cartan** di $\mathfrak{g}$ è un automorfismo $\theta$ con $\theta^2 = 1$ per cui la forma simmetrica
@@ -56,7 +56,7 @@ Qui $\mathfrak{k}$ è l'asse $z$ e $\mathfrak{p}$ è il piano $z = 0$ (@fig:ncss
 :::
 
 ::: figure fig:ncss-involution {fig=g12-ncss-involution width=0.62}
-L'algebra $\mathfrak{sl}(2, \mathbb{R})$ nelle coordinate dell'@eq:ncss-kappa-sl2, con il cono $\kappa(X, X) = 0$. La retta $\mathfrak{k}$ giace dentro il cono, dove $\kappa < 0$. Il piano $\mathfrak{p}$ lo incontra solo in $0$.
+L'algebra $\mathfrak{sl}(2, \mathbb{R})$ nelle coordinate dell'@eq:ncss-kappa-sl2, con il cono $\kappa(X, X) = 0$. La retta $\mathfrak{k}$ sta dentro il cono, dove $\kappa < 0$. Il piano $\mathfrak{p}$ lo incontra solo in $0$.
 :::
 
 ## Esistenza {#sec:ncss-existence}
@@ -64,10 +64,10 @@ L'algebra $\mathfrak{sl}(2, \mathbb{R})$ nelle coordinate dell'@eq:ncss-kappa-sl
 La complessificazione di $\mathfrak{g}$ ha una [[compact-real-form|forma reale compatta]] (@thm:ccls-compact-form). Ruotiamo questa forma finché si adatta a $\mathfrak{g}$.
 
 ::: theorem thm:ncss-exists (Esistono involuzioni di Cartan) {lean="none: the proof needs the compact real form of a complex Lie algebra, which this library has not stated yet"}
-Ogni algebra di Lie reale semisemplice $\mathfrak{g} \ne 0$ ammette un'involuzione di Cartan.
+Ogni algebra di Lie reale semisemplice $\mathfrak{g} \ne 0$ ha un'involuzione di Cartan.
 :::
 
-*Traccia:* $\mathfrak{g}$ e la forma compatta forniscono due coniugazioni $\sigma$ e $\tau$ di $\mathfrak{g}_{\mathbb{C}}$. Se commutano, $\tau$ conserva $\mathfrak{g}$ e è l'involuzione cercata. In caso contrario, il loro prodotto $N = \sigma\tau$ non è la propria inversa. È autoaggiunto, e una radice di $N^2$ corregge $\tau$.
+*Traccia:* $\mathfrak{g}$ e la forma compatta danno due coniugazioni $\sigma$ e $\tau$ di $\mathfrak{g}_{\mathbb{C}}$. Se commutano, $\tau$ conserva $\mathfrak{g}$ ed è l'involuzione cercata. In caso contrario, il loro prodotto $N = \sigma\tau$ non è la propria inversa. È autoaggiunto, e una radice di $N^2$ corregge $\tau$.
 
 ::: proof
 *Le due coniugazioni.* Sia $\mathfrak{l} = \mathfrak{g}_{\mathbb{C}}$. La sua forma di Killing è l'estensione bilineare complessa di $\kappa$, e indichiamo ancora con $\kappa$ questa forma. Non è degenere, quindi $\mathfrak{l}$ è semisemplice. Sia $\sigma(X + iY) = X - iY$ per $X, Y \in \mathfrak{g}$. Per il @thm:ccls-compact-form esiste una sottoalgebra reale $\mathfrak{u}$ con $\mathfrak{l} = \mathfrak{u} \oplus i\mathfrak{u}$ su cui $\kappa$ è definita negativa. Sia $\tau(U + iV) = U - iV$ per $U, V \in \mathfrak{u}$. Tutte e due le applicazioni sono antilineari, conservano le parentesi di Lie e hanno quadrato uguale a $1$. Se $\omega$ è una delle due, allora $\operatorname{ad}\omega x = \omega\operatorname{ad} x\,\omega$, quindi $\kappa(\omega x, \omega y) = \overline{\kappa(x, y)}$. La forma $\langle x, y \rangle = -\kappa(x, \tau y)$ è hermitiana, e $\langle U + iV, U + iV \rangle = -\kappa(U, U) - \kappa(V, V)$. Quindi è definita positiva.
@@ -90,7 +90,7 @@ Siano $\theta$ e $\theta'$ involuzioni di Cartan di $\mathfrak{g}$. Esiste un $X
 :::
 
 ::: proof
-*L'operatore.* Sia $N = \theta'\theta$, quindi $N^{-1} = \theta\theta'$. Come sopra, $\kappa_\theta(NY, Z) = -\kappa(Y, \theta\theta'\theta Z) = \kappa_\theta(Y, NZ)$. Quindi $N$ ammette una base di autovettori in $\mathfrak{g}$, e come sopra si ottengono automorfismi $P^t$ di $\mathfrak{g}$ con $P^1 = N^2$. La derivata $D$ di $P^t$ in $t = 0$ è una derivazione di Lie, quindi $D = \operatorname{ad} Z$ con $Z \in \mathfrak{g}$ (@thm:kill-derivations-inner), e $P^t = e^{t\operatorname{ad} Z}$. Sia $X = \frac14Z$ e $\varphi = P^{1/4} = e^{\operatorname{ad} X}$.
+*L'operatore.* Sia $N = \theta'\theta$, quindi $N^{-1} = \theta\theta'$. Come sopra, $\kappa_\theta(NY, Z) = -\kappa(Y, \theta\theta'\theta Z) = \kappa_\theta(Y, NZ)$. Quindi $N$ ha una base di autovettori in $\mathfrak{g}$, e come sopra si ottengono automorfismi $P^t$ di $\mathfrak{g}$ con $P^1 = N^2$. La derivata $D$ di $P^t$ in $t = 0$ è una derivazione di Lie, quindi $D = \operatorname{ad} Z$ con $Z \in \mathfrak{g}$ (@thm:kill-derivations-inner), e $P^t = e^{t\operatorname{ad} Z}$. Sia $X = \frac14Z$ e $\varphi = P^{1/4} = e^{\operatorname{ad} X}$.
 
 *Involuzioni che commutano.* Sia $\theta$ sia $\theta'$ coniugano $N$ in $N^{-1}$, e quindi $P^t$ in $P^{-t}$. Quindi $\theta'' = \varphi\theta\varphi^{-1} = P^{1/2}\theta$. Ora $\theta'\theta'' = P^{-1/2}N$ e $\theta''\theta' = P^{1/2}N^{-1}$ sono uguali. Quindi $\theta''$ e $\theta'$ commutano, e tutte e due sono involuzioni di Cartan.
 

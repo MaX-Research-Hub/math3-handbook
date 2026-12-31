@@ -20,6 +20,6 @@ La Sezione 12.8 contiene un analogo per due numeri contemporaneamente. La conget
 
 ## Altri libri
 
-Il libro standard sui reticoli nei gruppi di Lie è [@raghunathan1972], e [@margulis1991] tratta i gruppi semisemplici. [@einsiedlerward2011] usa gli spazi $X_2$ e $\mathrm{Heis}/\Gamma$ nella teoria ergodica, con un capitolo sulle frazioni continue e uno sul flusso geodetico. La geometria iperbolica di $\mathcal{F}$ appartiene al volume G2, e i flussi su $X_n$ al volume X8.
+Il libro standard sui reticoli nei gruppi di Lie è [@raghunathan1972], e [@margulis1991] tratta i gruppi semisemplici. [@einsiedlerward2011] usa gli spazi $X_2$ e $\mathrm{Heis}/\Gamma$ nella teoria ergodica, con un capitolo sulle frazioni continue e uno sul flusso geodetico. La geometria iperbolica di $\mathcal{F}$ sta nel volume G2, e i flussi su $X_n$ al volume X8.
 
 Mathlib ha il dominio $\mathcal{F}$ come `ModularGroup.fd`, e la parte 1 del @thm:mahl-modular come `ModularGroup.exists_smul_mem_fd` [@mathlib2026]. Ha il covolume di un sottogruppo come `MeasureTheory.covolume`. Non ha gli insieme di Siegel, il criterio di Mahler né il teorema del valore medio di Siegel.

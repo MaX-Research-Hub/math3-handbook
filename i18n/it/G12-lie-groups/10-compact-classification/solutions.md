@@ -16,7 +16,7 @@ reviewed_by: ""
 
 ::: answer chk:ccls-structure
 1. $A = \{I\}$, $\widetilde S = SU(2) \times SU(2)$ e $\Gamma = \{(1, 1), (-1, -1)\}$.
-2. La compattezza fornisce un numero finito di intorni le cui immagini coprono $M$. Un esempio è la superficie $M = \mathbb{C} \setminus \mathbb{Z}$. Un laccio è limitato, quindi ha numero di avvolgimento $0$ attorno a tutti tranne che un numero finito di interi. I numeri di avvolgimento attorno agli interi definiscono un omomorfismo da $\pi_1(M)$ sulla somma di infinitamente molte copie di $\mathbb{Z}$, che non è finitamente generato.
+2. La compattezza dà un numero finito di intorni le cui immagini coprono $M$. Un esempio è la superficie $M = \mathbb{C} \setminus \mathbb{Z}$. Un laccio è limitato, quindi ha numero di avvolgimento $0$ attorno a tutti tranne che un numero finito di interi. I numeri di avvolgimento attorno agli interi definiscono un omomorfismo da $\pi_1(M)$ sulla somma di infinitamente molte copie di $\mathbb{Z}$, che non è finitamente generato.
 3. È $p(\widetilde S) = SU(n)$, per il @thm:ccls-structure e l'@ex:ccls-unitary-structure.
 :::
 
@@ -131,7 +131,7 @@ Un elemento centrale è $z = (\pm1, \pm1, \pm1)$, e genera $\{e, z\}$. Un automo
 :::
 
 ::: solution exr:ccls-outer-sun
-Per il @cor:ccls-automorphisms cerchiamo le $f \in \operatorname{Aut}(R)$ che fissano la base. Una tale $f$ induce una simmetria del diagramma di Dynkin $A_{n-1}$. Le radici semplici generano $X \otimes \mathbb{R}$, quindi la simmetria determina $f$. Viceversa, una simmetria induce un'applicazione lineare che permuta le radici e conserva gli interi $\beta(\alpha^\vee)$. Quindi conserva $P$, e è $X^*(T) = P$ per $SU(n)$. Quindi il gruppo è il gruppo delle simmetrie del diagramma. Per $n \ge 3$ si tratta di una linea con $n - 1 \ge 2$ vertici, la cui unica simmetria a parte l'identità è la riflessione. Quindi l'ordine è $2$.
+Per il @cor:ccls-automorphisms cerchiamo le $f \in \operatorname{Aut}(R)$ che fissano la base. Una tale $f$ induce una simmetria del diagramma di Dynkin $A_{n-1}$. Le radici semplici generano $X \otimes \mathbb{R}$, quindi la simmetria determina $f$. Viceversa, una simmetria induce un'applicazione lineare che permuta le radici e conserva gli interi $\beta(\alpha^\vee)$. Quindi conserva $P$, ed è $X^*(T) = P$ per $SU(n)$. Quindi il gruppo è il gruppo delle simmetrie del diagramma. Per $n \ge 3$ si tratta di una linea con $n - 1 \ge 2$ vertici, la cui unica simmetria a parte l'identità è la riflessione. Quindi l'ordine è $2$.
 
 L'applicazione $x \mapsto \bar x$ manda l'elemento centrale $\zeta I$ con $\zeta = e^{2\pi i/n}$ in $\bar\zeta I$. Per $n \ge 3$ si ha $\bar\zeta \ne \zeta$. Un automorfismo interno fissa il centro, quindi la coniugazione complessa non è interna.
 
@@ -155,7 +155,7 @@ Quindi ogni $h \in H$ ha una rotazione $\rho(h) \in SO(7)$ tale che $hL_wh^{-1} 
 
 Sia $h \in H$ con $h(1) = 1$. Allora $h(w) = hL_w1 = L_{\rho(h)w}h(1) = \rho(h)w$ per $w$ immaginario. Quindi $h(wx) = hL_wx = L_{\rho(h)w}h(x) = h(w)h(x)$ per ogni $x$, e $h$ è un automorfismo di $\mathbb{O}$. Ora sia $g \in \operatorname{Aut}(\mathbb{O})$. Il gruppo è connesso, quindi $g$ agisce su $\mathbb{R}^7$ con determinante $1$. Esiste un $h \in H$ tale che $\rho(h)w = g(w)$ per $w$ immaginario. Poiché $gL_wg^{-1} = L_{g(w)}$, l'applicazione $h^{-1}g$ commuta con tutti i $L_w$. Quindi $g = \pm h \in H$. Quindi il sottogruppo che fissa $1$ è $\operatorname{Aut}(\mathbb{O}) = G_2$.
 
-L'orbita di $1$ è diffeomorfa a $H/G_2$ (@prop:gsub-orbit). La sua dimensione è $21 - 14 = 7$. Quindi è aperta in $S^7$ e è compatta. Poiché $S^7$ è connessa, l'orbita è $S^7$.
+L'orbita di $1$ è diffeomorfa a $H/G_2$ (@prop:gsub-orbit). La sua dimensione è $21 - 14 = 7$. Quindi è aperta in $S^7$ ed è compatta. Poiché $S^7$ è connessa, l'orbita è $S^7$.
 :::
 
 ::: solution exr:ccls-trivial-center
@@ -173,7 +173,7 @@ Un automorfismo $\phi$ del gruppo connesso $G$ è determinato dalla sua derivata
 
 *$\operatorname{Aut}(\mathfrak{g})$.* Questo è un sottogruppo chiuso di $GL(\mathfrak{g})$. Conserva la forma di Killing, che è definita negativa. Quindi è compatto. Il suo algebra di Lie è formato dalle derivazioni di $\mathfrak{g}$, e queste sono le applicazioni $\operatorname{ad}X$ (@thm:kill-derivations-inner). Quindi la sua componente dell'identità è il gruppo connesso con algebra di Lie $\operatorname{ad}\mathfrak{g}$. Questo è $\operatorname{Ad}(G) \cong G/Z(G)$. Poiché il gruppo è compatto, ha un numero finito di componenti.
 
-*$\operatorname{Aut}(G)$.* Sia $q \colon \widetilde G \to G$ il rivestimento universale. Ogni $\psi \in \operatorname{Aut}(\mathfrak{g})$ è la derivata di un automorfismo $\Psi$ di $\widetilde G$, e $\psi$ appartiene a $\operatorname{Aut}(G)$ esattamente quando $\Psi(\ker q) = \ker q$. Il gruppo $\operatorname{Aut}(\mathfrak{g})$ permuta gli elementi del gruppo finito $Z(\widetilde G)$ in questo modo. Gli elementi di $\operatorname{Ad}(G)$ danno automorfismi interni, che fissano il centro. Quindi $\operatorname{Aut}(G)$ contiene la componente dell'identità $\operatorname{Ad}(G)$, e è un'unione di un numero finito delle sue classi laterali. Quindi è chiuso, compatto, e ha come componente dell'identità $\operatorname{Ad}(G) \cong G/Z(G)$.
+*$\operatorname{Aut}(G)$.* Sia $q \colon \widetilde G \to G$ il rivestimento universale. Ogni $\psi \in \operatorname{Aut}(\mathfrak{g})$ è la derivata di un automorfismo $\Psi$ di $\widetilde G$, e $\psi$ sta in $\operatorname{Aut}(G)$ esattamente quando $\Psi(\ker q) = \ker q$. Il gruppo $\operatorname{Aut}(\mathfrak{g})$ permuta gli elementi del gruppo finito $Z(\widetilde G)$ in questo modo. Gli elementi di $\operatorname{Ad}(G)$ danno automorfismi interni, che fissano il centro. Quindi $\operatorname{Aut}(G)$ contiene la componente dell'identità $\operatorname{Ad}(G)$, ed è un'unione di un numero finito delle sue classi laterali. Quindi è chiuso, compatto, e ha come componente dell'identità $\operatorname{Ad}(G) \cong G/Z(G)$.
 
 Per il toro $U(1)^r$ il gruppo è $GL(r, \mathbb{Z})$, che è discreto. Per $r \ge 2$ è infinito. Quindi ha infinite componenti e l'enunciato è falso. Per $r = 1$ il gruppo è $\{\pm1\}$ e l'enunciato è vero.
 :::
@@ -191,7 +191,7 @@ Il piano è questo. Scrivi $x = \exp(2\pi iH)$ e traduciamo gli elementi di $Z_G
 
 *$Z_G(x)$ è connesso.* Sia $K$ la sua componente dell'identità, e sia $g \in Z_G(x)$. I tori $T$ e $gTg^{-1}$ sono tori massimali di $K$, quindi $cgTg^{-1}c^{-1} = T$ per qualche $c \in K$. Possiamo quindi supporre che $g \in N(T)$. Sia $w \in W$ la classe di $g$. Da $gxg^{-1} = x$ si ricava $H - wH \in X_*(T)$, e $X_*(T) = \mathbb{Z}\Phi^\vee$ perché $G$ è semplicemente connesso. Quindi $v \mapsto wv + (H - wH)$ è un elemento di $\mathcal{A}$ che fissa $H$. Per l'affermazione, $w$ è un prodotto di riflessioni $s_\alpha$ con $\alpha(H) \in \mathbb{Z}$. Per tale $\alpha$ si ha $e^\alpha(x) = 1$, quindi $x$ commuta con $\mathfrak{g}_{\pm\alpha}$, e $\varphi_\alpha(SU(2)) \subseteq K$. Quindi $n_\alpha \in K$ rappresenta $s_\alpha$. Quindi $w$ ha un rappresentante in $K$, e $g \in KT = K$.
 
-*Il toro.* $y$ appartiene al gruppo compatto connesso $K = Z_G(x)$. Quindi $y$ appartiene a un toro massimale $S$ di $K$. L'elemento $x$ è nel centro di $K$, quindi $x \in S$ per il @cor:mtor-center. Inoltre $S$ è contenuto in un toro massimale di $G$.
+*Il toro.* $y$ sta nel gruppo compatto connesso $K = Z_G(x)$. Quindi $y$ sta in un toro massimale $S$ di $K$. L'elemento $x$ è nel centro di $K$, quindi $x \in S$ per il @cor:mtor-center. Inoltre $S$ è contenuto in un toro massimale di $G$.
 
 *$SO(3)$.* L'enunciato lì è falso. Le matrici $\operatorname{diag}(1, -1, -1)$ e $\operatorname{diag}(-1, -1, 1)$ commutano. Un toro massimale è una circonferenza e ha un solo elemento di ordine $2$, quindi non può contenerle tutte e due.
 :::
@@ -207,7 +207,7 @@ Su $i\mathfrak{t}$ i vettori fissi sono le combinazioni di $\alpha_2^\vee$ e $\a
 
 *Il tipo.* Sia $K_0$ la componente dell'identità del gruppo degli elementi fissi $K$. La sua algebra di Lie è $\mathfrak{k}$. Sia $R \in i\mathfrak{t}$ l'elemento tale che $\alpha_i(R) = 1$ per ogni $i$. È fissato da $\tau$ e nessuna radice è $0$ in $R$. Quindi il centralizzatore di $R$ in $\mathfrak{g}$ è $\mathfrak{t}$, e in $\mathfrak{k}$ è lo spazio $\mathfrak{t}^\tau$ degli elementi fissi di $\mathfrak{t}$. Quindi $\mathfrak{t}^\tau$ è una sottoalgebra abeliana massimale di $\mathfrak{k}$, e $K_0$ ha rango $2$ e $14 - 2 = 12$ radici. Se le radici generassero solo una retta, ce ne sarebbero al più due. Quindi formano un sistema di radici di rango $2$ con $12$ radici, e il suo tipo è $G_2$ (@thm:rsys-rank-two). Un gruppo compatto connesso di questo tipo è unico, perché $\mathbb{Z}\Phi = P$. Quindi $K_0 \cong G_2$.
 
-*$K$ è connesso.* Sia $S$ il toro massimale di $K_0$ con algebra di Lie $\mathfrak{t}^\tau$, e sia $g \in K$. Dopo una moltiplicazione per un elemento di $K_0$ si ha $gSg^{-1} = S$. Il coniugio per $g$ permuta le radici di $K_0$ e è lineare. Lascia invariante il sistema di radici $G_2$, quindi conserva gli angoli, e permuta le sei radici corte, che formano un esagono regolare. Quindi è una delle al più $12$ simmetrie di questo esagono. Il gruppo di Weyl di $G_2$ ha ordine $12$, quindi le contiene tutte. Così dopo una seconda moltiplicazione per un elemento di $K_0$ l'elemento $g$ commuta con $S$. Poiché $R \in i\mathfrak{t}^\tau$, il centralizzatore $Z_G(S)$ ha algebra di Lie $\mathfrak{t}$. È connesso (@thm:mtor-centralizer), quindi è $T$, e $g$ è un elemento fissato di $T$.
+*$K$ è connesso.* Sia $S$ il toro massimale di $K_0$ con algebra di Lie $\mathfrak{t}^\tau$, e sia $g \in K$. Dopo una moltiplicazione per un elemento di $K_0$ si ha $gSg^{-1} = S$. Il coniugio per $g$ permuta le radici di $K_0$ ed è lineare. Lascia invariante il sistema di radici $G_2$, quindi conserva gli angoli, e permuta le sei radici corte, che formano un esagono regolare. Quindi è una delle al più $12$ simmetrie di questo esagono. Il gruppo di Weyl di $G_2$ ha ordine $12$, quindi le contiene tutte. Così dopo una seconda moltiplicazione per un elemento di $K_0$ l'elemento $g$ commuta con $S$. Poiché $R \in i\mathfrak{t}^\tau$, il centralizzatore $Z_G(S)$ ha algebra di Lie $\mathfrak{t}$. È connesso (@thm:mtor-centralizer), quindi è $T$, e $g$ è un elemento fissato di $T$.
 
 Per il @lem:ccls-simply-connected-lattice le corooti $\alpha_1^\vee, \dots, \alpha_4^\vee$ formano una base di $X_*(T)$. Quindi $T \cong U(1)^4$ e $\tau$ permuta le coordinate secondo $\pi$. Gli elementi fissi sono della forma $(t_1, t_2, t_1, t_1)$. Costituiscono un gruppo connesso con algebra di Lie $\mathfrak{t}^\tau$, quindi è $S$. Quindi $g \in S \subseteq K_0$ e $K = K_0 \cong G_2$.
 :::

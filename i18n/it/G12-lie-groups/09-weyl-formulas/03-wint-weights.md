@@ -40,12 +40,12 @@ Le radici sono pesi della rappresentazione $\operatorname{Ad}$, quindi $\Phi \su
 Poiché $G$ è semisemplice, $\mathfrak{z} = 0$, e la base $\alpha_1, \dots, \alpha_\ell$ è una base di $i\mathfrak{t}^*$ (@prop:mtor-roots-a9). Quindi $\mathbb{Z}\Phi$ è un reticolo di rango $\ell = \dim T$. Le riflessioni nei mirror degli $\alpha_i$ producono ogni radice dalla base (@thm:wgrp-generated), e $s_i\beta = \beta - \beta(\alpha_i^\vee)\alpha_i$. Le coroot $\alpha_1^\vee, \dots, \alpha_\ell^\vee$ formano una base di $i\mathfrak{t}$. Quindi i $\lambda$ con valori interi su di esse formano un reticolo di rango $\ell$, e $P$ vi è contenuto. Quindi $P$ è un reticolo, e un sottogruppo di $P$ con lo stesso rango ha indice finito in $P$.
 :::
 
-Se $G$ ha un centro di dimensione positiva, allora le due inclusioni valgono ancora, ma $\mathbb{Z}\Phi$ ha rango minore e $P$ non è un reticolo. Per $U(n)$ le radici generano solo uno spazio di dimensione $n - 1$. I multipli $c(\theta_1 + \dots + \theta_n)$ con $c$ reale stanno tutti in $P$. Il reticolo $X^*(T)$ consiste dei $\lambda = \lambda_1\theta_1 + \dots + \lambda_n\theta_n$ con $\lambda_j$ interi, e $\lambda$ è dominante esattamente se $\lambda_1 \ge \dots \ge \lambda_n$. Sono ammessi elementi negative. Scrivi anche $\lambda = (\lambda_1, \dots, \lambda_n)$.
+Se $G$ ha un centro di dimensione positiva, allora le due inclusioni valgono ancora, ma $\mathbb{Z}\Phi$ ha rango minore e $P$ non è un reticolo. Per $U(n)$ le radici generano solo uno spazio di dimensione $n - 1$. I multipli $c(\theta_1 + \dots + \theta_n)$ con $c$ reale stanno tutti in $P$. Il reticolo $X^*(T)$ consiste dei $\lambda = \lambda_1\theta_1 + \dots + \lambda_n\theta_n$ con $\lambda_j$ interi, e $\lambda$ è dominante esattamente quando $\lambda_1 \ge \dots \ge \lambda_n$. Sono ammessi elementi negative. Scrivi anche $\lambda = (\lambda_1, \dots, \lambda_n)$.
 
 ::: example ex:wint-lattices (Rango uno e rango due)
 *$SU(2)$ e $SO(3)$.* Tutti e due i gruppi hanno una coppia di radici $\pm\alpha$, e $P = \mathbb{Z}\frac\alpha2$. Per $SU(2)$ la coroot $\operatorname{diag}(1, -1)$ è una base di $X_*(T)$, quindi $X^*(T) = P$. Per $SO(3)$ la coroot è il doppio di un elemento di base, quindi $X^*(T) = \mathbb{Z}\alpha$. Qui $\rho = \frac\alpha2$, e per $SO(3)$ esso *non* sta in $X^*(T)$.
 
-*$SU(3)$.* Le coroot $\operatorname{diag}(1, -1, 0)$ e $\operatorname{diag}(0, 1, -1)$ formano una base di $X_*(T)$, quindi $X^*(T) = P$. I [[fundamental-weight|pesi fondamentali]] sono $\omega_1 = \theta_1$ e $\omega_2 = \theta_1 + \theta_2$. I pesi dominanti sono gli $a\omega_1 + b\omega_2$ con interi $a, b \ge 0$, e $\rho = \omega_1 + \omega_2 = \alpha_1 + \alpha_2$. Il peso $a\omega_1 + b\omega_2$ sta in $\mathbb{Z}\Phi$ esattamente se $a - b$ è divisibile per $3$ (@fig:wint-lattices).
+*$SU(3)$.* Le coroot $\operatorname{diag}(1, -1, 0)$ e $\operatorname{diag}(0, 1, -1)$ formano una base di $X_*(T)$, quindi $X^*(T) = P$. I [[fundamental-weight|pesi fondamentali]] sono $\omega_1 = \theta_1$ e $\omega_2 = \theta_1 + \theta_2$. I pesi dominanti sono gli $a\omega_1 + b\omega_2$ con interi $a, b \ge 0$, e $\rho = \omega_1 + \omega_2 = \alpha_1 + \alpha_2$. Il peso $a\omega_1 + b\omega_2$ sta in $\mathbb{Z}\Phi$ esattamente quando $a - b$ è divisibile per $3$ (@fig:wint-lattices).
 :::
 
 ::: figure fig:wint-lattices {fig=g12-wint-lattices width=0.75}
@@ -69,11 +69,11 @@ Per $\mu, \lambda \in i\mathfrak{t}^*$ scriviamo $\mu \le \lambda$ se $\lambda -
 ::: lemma lem:wint-dominant (Pesi dominanti e orbite) {lean="none: the statement uses dominant weights, which this library has not defined yet"}
 1. Ogni orbita di $W$ in $X^*(T)$ contiene esattamente un peso dominante.
 2. Se $\lambda \in X^*(T)$ è dominante, allora $w\lambda \le \lambda$ per ogni $w \in W$.
-3. $\lambda \in X^*(T)$ è dominante esattamente se $(\lambda + \rho)(\alpha_i^\vee) > 0$ per ogni $i$. In tal caso i $w(\lambda + \rho)$ con $w \in W$ sono $|W|$ punti distinti.
+3. $\lambda \in X^*(T)$ è dominante esattamente quando $(\lambda + \rho)(\alpha_i^\vee) > 0$ per ogni $i$. In tal caso i $w(\lambda + \rho)$ con $w \in W$ sono $|W|$ punti distinti.
 :::
 
 ::: proof
-*Parte 1.* Il prodotto scalare @eq:mtor-form identifica $i\mathfrak{t}^*$ con $i\mathfrak{t}$. Manda $\lambda$ in un punto di $\overline{C}$ esattamente se $\lambda$ è dominante. Ogni orbita di $W$ in $i\mathfrak{t}$ incontra $\overline{C}$ in un punto (@prop:wgrp-fundamental-domain).
+*Parte 1.* Il prodotto scalare @eq:mtor-form identifica $i\mathfrak{t}^*$ con $i\mathfrak{t}$. Manda $\lambda$ in un punto di $\overline{C}$ esattamente quando $\lambda$ è dominante. Ogni orbita di $W$ in $i\mathfrak{t}$ incontra $\overline{C}$ in un punto (@prop:wgrp-fundamental-domain).
 
 *Parte 2.* Sia $\mu$ nell'orbita di $\lambda$, e sia $\mu'$ un elemento massimale dell'orbita con $\mu \le \mu'$. Per ogni $i$ il numero $\mu'(\alpha_i^\vee)$ è un intero, e $s_i\mu' = \mu' - \mu'(\alpha_i^\vee)\alpha_i$. Se l'intero fosse negativo, allora $s_i\mu' > \mu'$, contro la scelta di $\mu'$. Quindi $\mu'$ è dominante. Per la parte 1, $\mu' = \lambda$.
 

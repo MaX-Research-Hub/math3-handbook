@@ -41,7 +41,7 @@ Sia $T$ un toro di dimensione $r$ e sia $t = \exp(2\pi i\sum_j x_jH_j)$ con $x \
 ::: proof
 *Parte 1.* Sia $S$ la chiusura dell'insieme delle potenze di $t$. Questo è un sottogruppo chiuso. Se $e^\lambda(t) = 1$ con $\lambda \ne 0$, allora $e^\lambda = 1$ su $S$. Ma $e^\lambda$ non è costante su $T$, quindi $S \ne T$.
 
-Ora supponi $S \ne T$. Il gruppo $T/S$ è un gruppo di Lie abeliano compatto e connesso (@cor:gsub-quotient-group), quindi è un toro. Non è banale, quindi è isomorfo a $U(1)^k$ con $k \ge 1$, e ammette un omomorfismo continuo non costante in $U(1)$. La sua composizione con $T \to T/S$ è un $e^\lambda$ con $\lambda \ne 0$ e $e^\lambda(t) = 1$.
+Ora supponi $S \ne T$. Il gruppo $T/S$ è un gruppo di Lie abeliano compatto e connesso (@cor:gsub-quotient-group), quindi è un toro. Non è banale, quindi è isomorfo a $U(1)^k$ con $k \ge 1$, e ha un omomorfismo continuo non costante in $U(1)$. La sua composizione con $T \to T/S$ è un $e^\lambda$ con $\lambda \ne 0$ e $e^\lambda(t) = 1$.
 
 Con l'@eq:mtor-character $e^\lambda(t) = 1$ significa che $m_1x_1 + \dots + m_rx_r$ è un intero. Una tale relazione con interi $m_j$ non tutti uguali a $0$ esiste esattamente quando $1, x_1, \dots, x_r$ sono linearmente dipendenti su $\mathbb{Q}$. Per vederlo, moltiplica una relazione razionale per un denominatore comune. In essa non tutti i $x_j$ hanno coefficiente $0$.
 
@@ -76,7 +76,7 @@ Sia $G$ un gruppo di Lie compatto.
 :::
 
 ::: proof
-*Parte 1.* Per il @lem:gexp-commuting l'insieme $\exp\mathfrak{a}$ è un sottogruppo abeliano, e è connesso. La sua chiusura $A$ è un gruppo abeliano compatto e connesso, e è un gruppo di Lie per il @thm:gsub-closed-subgroup. Quindi $A$ è un toro. La sua algebra di Lie è abeliana e contiene $\mathfrak{a}$. Poiché $\mathfrak{a}$ è massimale, le due sono uguali. Ora $A = \exp\mathfrak{a}$ per il @thm:gexp-abelian, quindi l'insieme $\exp\mathfrak{a}$ era chiuso. Se un toro $T'$ contiene $A$, la sua algebra di Lie è abeliana e contiene $\mathfrak{a}$, quindi è $\mathfrak{a}$. Quindi $T' = \exp\mathfrak{a} = A$.
+*Parte 1.* Per il @lem:gexp-commuting l'insieme $\exp\mathfrak{a}$ è un sottogruppo abeliano, ed è connesso. La sua chiusura $A$ è un gruppo abeliano compatto e connesso, ed è un gruppo di Lie per il @thm:gsub-closed-subgroup. Quindi $A$ è un toro. La sua algebra di Lie è abeliana e contiene $\mathfrak{a}$. Poiché $\mathfrak{a}$ è massimale, le due sono uguali. Ora $A = \exp\mathfrak{a}$ per il @thm:gexp-abelian, quindi l'insieme $\exp\mathfrak{a}$ era chiuso. Se un toro $T'$ contiene $A$, la sua algebra di Lie è abeliana e contiene $\mathfrak{a}$, quindi è $\mathfrak{a}$. Quindi $T' = \exp\mathfrak{a} = A$.
 
 *Parti 2 e 3.* Se $\mathfrak{t}$ è abeliana massimale, allora $T = \exp\mathfrak{t}$ è un toro massimale per la parte 1. Sia $T$ un toro in $G$. Tra le sottoalgebre abeliane che contengono $\mathfrak{t}$, prendine una di dimensione massima, $\mathfrak{a}$. È abeliana massimale, e $T = \exp\mathfrak{t} \subseteq \exp\mathfrak{a}$. Questa è un toro massimale. Se $T$ stesso è massimale, allora $T = \exp\mathfrak{a}$ e $\mathfrak{t} = \mathfrak{a}$. Per $X \in \mathfrak{g}$ si usa la sottoalgebra abeliana $\mathbb{R}X$ al posto di $\mathfrak{t}$.
 :::
@@ -88,7 +88,7 @@ Questi gruppi sono tori massimali:
 - in $SO(2n)$ e $SO(2n + 1)$, le matrici $R(\theta_1, \dots, \theta_n)$;
 - in $Sp(n)$, le matrici diagonali con elementi $e^{i\theta_1}, \dots, e^{i\theta_n}$ in $\mathbb{C} \subset \mathbb{H}$.
 
-Per la @prop:mtor-maximal basta mostrare che una matrice $X \in \mathfrak{g}$ che commuta con $\mathfrak{t}$ appartiene a $\mathfrak{t}$. Per $U(n)$ e $SU(n)$ sia $D \in \mathfrak{t}$ con elementi diversi a due a due. Una matrice che commuta con $D$ lascia invarianti i suoi autospazi, quindi è diagonale. Per $SO(m)$ sia $D \in \mathfrak{t}$ con rotazioni nei piani coordinati a velocità diverse $\theta_j > 0$. Allora $X$ lascia invarianti gli autospazi di $D^2$, che sono i piani coordinati e, per $m$ dispari, l'ultimo asse. Una matrice antisimmetrica $2 \times 2$ è un multiplo della derivata di $R(\theta)$, e una matrice antisimmetrica $1 \times 1$ è $0$. Quindi $X \in \mathfrak{t}$. Per $Sp(n)$ sia $D$ con elementi $i\theta_j$ con $\theta_j > 0$ diversi a due a due. L'elemento di $X$ nella riga $p$ e colonna $q$ è $a + b\mathbf{j}$ con $a, b \in \mathbb{C}$. Poiché $\mathbf{j}i = -i\mathbf{j}$, l'equazione $DX = XD$ dà $\theta_pa = \theta_qa$ e $\theta_pb = -\theta_qb$. Quindi $b = 0$, e $a = 0$ per $p \ne q$.
+Per la @prop:mtor-maximal basta mostrare che una matrice $X \in \mathfrak{g}$ che commuta con $\mathfrak{t}$ sta in $\mathfrak{t}$. Per $U(n)$ e $SU(n)$ sia $D \in \mathfrak{t}$ con elementi diversi a due a due. Una matrice che commuta con $D$ lascia invarianti i suoi autospazi, quindi è diagonale. Per $SO(m)$ sia $D \in \mathfrak{t}$ con rotazioni nei piani coordinati a velocità diverse $\theta_j > 0$. Allora $X$ lascia invarianti gli autospazi di $D^2$, che sono i piani coordinati e, per $m$ dispari, l'ultimo asse. Una matrice antisimmetrica $2 \times 2$ è un multiplo della derivata di $R(\theta)$, e una matrice antisimmetrica $1 \times 1$ è $0$. Quindi $X \in \mathfrak{t}$. Per $Sp(n)$ sia $D$ con elementi $i\theta_j$ con $\theta_j > 0$ diversi a due a due. L'elemento di $X$ nella riga $p$ e colonna $q$ è $a + b\mathbf{j}$ con $a, b \in \mathbb{C}$. Poiché $\mathbf{j}i = -i\mathbf{j}$, l'equazione $DX = XD$ dà $\theta_pa = \theta_qa$ e $\theta_pb = -\theta_qb$. Quindi $b = 0$, e $a = 0$ per $p \ne q$.
 :::
 
 Il prodotto di Lie di $\mathfrak{so}(3)$ è il prodotto vettoriale, quindi due elementi commutano esattamente quando sono paralleli. Quindi le sottoalgebre abeliane massimali sono le rette, e i tori massimali di $SO(3)$ sono i gruppi delle rotazioni attorno a un asse. La @fig:mtor-tori ne mostra tre.
@@ -97,7 +97,7 @@ Il prodotto di Lie di $\mathfrak{so}(3)$ è il prodotto vettoriale, quindi due e
 Tre tori massimali di $SO(3)$. Una rotazione di angolo $\theta$ attorno al versore $u$ è rappresentata dal punto $\theta u$ di una palla di raggio $\pi$. I punti antipodali della sfera sono la stessa rotazione, quindi ogni diametro è una curva chiusa. Una rotazione $g$ trasforma il toro dell'asse $u$ nel toro dell'asse $gu$.
 :::
 
-::: pitfall pit:mtor-four-group (Un gruppo commutativo non è necessariamente contenuto in un toro)
+::: pitfall pit:mtor-four-group (Un gruppo commutativo non è per forza contenuto in un toro)
 Le quattro matrici $\operatorname{diag}(\pm1, \pm1, \pm1)$ con determinante $1$ formano un sottogruppo abeliano di $SO(3)$. Tre di esse, diverse da $I$, sono le rotazioni di $180^\circ$ attorno ai tre assi coordinati. Un toro massimale di $SO(3)$ contiene una rotazione di $180^\circ$ e nessuna altra. Quindi nessun toro contiene questo gruppo, e i teoremi seguenti non valgono per i sottogruppi commutativi non connessi.
 :::
 

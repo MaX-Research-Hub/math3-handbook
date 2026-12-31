@@ -54,7 +54,7 @@ func (g Group) divide(n map[Weight]int, alpha Weight) map[Weight]int {
 }
 ```
 
-Le chiavi sono in ordine decrescente, quindi una somma parte dall'inizio della sua riga nella direzione $\alpha$. I test confrontano la somma delle multiplicity con il @cor:wint-dimension per $SU(n)$ con $n \le 5$, $Sp(n)$ con $n \le 4$, $SO(m)$ con $m \le 9$ e $G_2$. Per $SO(m)$ il programma verifica anche quali pesi appartengono a $X^*(T)$.
+Le chiavi sono in ordine decrescente, quindi una somma parte dall'inizio della sua riga nella direzione $\alpha$. I test confrontano la somma delle multiplicity con il @cor:wint-dimension per $SU(n)$ con $n \le 5$, $Sp(n)$ con $n \le 4$, $SO(m)$ con $m \le 9$ e $G_2$. Per $SO(m)$ il programma verifica anche quali pesi stanno in $X^*(T)$.
 
 ## Prodotti tensoriali
 

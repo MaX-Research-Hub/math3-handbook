@@ -17,7 +17,7 @@ Sia $G = \mathbb{R}$ e $H = \mathbb{Q}$. Un aperto non vuoto $V$ di $\mathbb{R}/
 ::: theorem thm:gsub-quotient (La varietà quoziente) {lean="none: Mathlib has no smooth structure on the quotient G/H"}
 Sia $H$ un sottogruppo chiuso di un gruppo di Lie $G$.
 
-1. $G/H$ è uno spazio di Hausdorff e ammette esattamente una struttura liscia per cui $\pi \colon G \to G/H$ è una [[submersion|submersione]]. La sua dimensione è $\dim G - \dim H$.
+1. $G/H$ è uno spazio di Hausdorff e ha esattamente una struttura liscia per cui $\pi \colon G \to G/H$ è una [[submersion|submersione]]. La sua dimensione è $\dim G - \dim H$.
 2. L'azione $G \times G/H \to G/H$, $(g, xH) \mapsto gxH$, è liscia e transitiva.
 3. $d\pi_e$ è suriettiva con nucleo $\mathfrak{h}$. Quindi $T_{eH}(G/H) = \mathfrak{g}/\mathfrak{h}$.
 :::
@@ -37,7 +37,7 @@ Quindi il cambio di carte è $\varphi_{g'}^{-1}\varphi_g(Y) = \sigma_{g'}(g\exp 
 
 *Unicità.* Supponi che $\pi$ sia una submersione per due strutture lisce. L'identità dalla prima alla seconda, composta con $\pi$, è $\pi$, che è liscia. Quindi l'identità è liscia per il @cor:sie-characteristic. Lo stesso vale per la sua inversa.
 
-*Parti 2 e 3.* L'applicazione $\mathrm{id} \times \pi \colon G \times G \to G \times G/H$ è una submersione suriettiva. L'azione composta con essa è $(g, x) \mapsto \pi(gx)$, che è liscia. Quindi l'azione è liscia per il @cor:sie-characteristic. È transitiva, poiché $g(eH) = gH$. Infine, $d\pi_e$ è suriettiva e è $0$ su $\mathfrak{h}$ perché $\pi$ è costante su $H$. Le dimensioni mostrano che il nucleo è $\mathfrak{h}$.
+*Parti 2 e 3.* L'applicazione $\mathrm{id} \times \pi \colon G \times G \to G \times G/H$ è una submersione suriettiva. L'azione composta con essa è $(g, x) \mapsto \pi(gx)$, che è liscia. Quindi l'azione è liscia per il @cor:sie-characteristic. È transitiva, poiché $g(eH) = gH$. Infine, $d\pi_e$ è suriettiva ed è $0$ su $\mathfrak{h}$ perché $\pi$ è costante su $H$. Le dimensioni mostrano che il nucleo è $\mathfrak{h}$.
 :::
 
 La varietà $G/H$ è chiamata **spazio a classi laterali di un gruppo di Lie**. L'insieme $\exp V$ è una fetta trasversale alle classi laterali (@fig:gsub-slice). Deve essere piccola. Nella figura un segmento trasversale a $H$ più lungo di $1/\sqrt{13}$ incontra qualche classe laterale due volte. Un'applicazione $f$ da $G/H$ a una varietà è liscia esattamente quando $f \circ \pi$ è liscia su $G$, per il @cor:sie-characteristic.
@@ -72,7 +72,7 @@ L'omomorfismo $t \mapsto e^{2\pi it}$ dà $\mathbb{R}/\mathbb{Z} \cong U(1)$. Il
 :::
 
 ::: pitfall pit:gsub-hn
-Attenzione: nella parte 3 l'insieme $HN$ non è necessariamente chiuso. In $\mathbb{R}$ sia $H = \mathbb{Z}$ e $N = \sqrt 2 \, \mathbb{Z}$. Tutti e due sono chiusi, ma $H + N$ è denso e numerabile. Se uno tra $H$ e $N$ è compatto, allora $HN$ è chiuso.
+Attenzione: nella parte 3 l'insieme $HN$ non è per forza chiuso. In $\mathbb{R}$ sia $H = \mathbb{Z}$ e $N = \sqrt 2 \, \mathbb{Z}$. Tutti e due sono chiusi, ma $H + N$ è denso e numerabile. Se uno tra $H$ e $N$ è compatto, allora $HN$ è chiuso.
 :::
 
 ::: check chk:gsub-quotients

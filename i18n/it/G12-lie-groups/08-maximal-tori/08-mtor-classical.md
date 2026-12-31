@@ -41,7 +41,7 @@ I gruppi $SO(2n+1)$ e $Sp(n)$ hanno la stessa dimensione, lo stesso rango e grup
 ## Elementi regolari e singolari
 
 ::: definition def:mtor-regular (Elemento regolare)
-Un **elemento regolare di un gruppo compatto** $G$, con $G$ gruppo di Lie connesso, è un elemento che appartiene a un unico toro massimale di $G$. Gli altri elementi sono [singolari]{.idx}.
+Un **elemento regolare di un gruppo compatto** $G$, con $G$ gruppo di Lie connesso, è un elemento che sta in un unico toro massimale di $G$. Gli altri elementi sono [singolari]{.idx}.
 :::
 
 ::: lean def:mtor-regular
@@ -52,11 +52,11 @@ Per $x \in T$ sono equivalenti: $x$ è regolare; $e^\alpha(x) \ne 1$ per ogni $\
 :::
 
 ::: proof
-Sia $K$ la componente dell'identità di $Z_G(x)$. Per il @cor:gsub-centralizer l'algebra di Lie di $Z_G(x)$ è formata dalle $X$ con $\operatorname{Ad}(x)X = X$. Per l'@eq:mtor-root-spaces la sua complessificazione è la somma di $\mathfrak{t}_{\mathbb{C}}$ e delle $\mathfrak{g}_\alpha$ con $e^\alpha(x) = 1$. Poiché $T \subseteq K$, la seconda e la terza affermazione sono equivalenti. Un toro massimale di $G$ che contiene $x$ sta in $K$, e è un toro massimale di $K$. Se $K = T$, ce n'è solo uno. Ora sia $x$ regolare. Ogni coniugato $hTh^{-1}$ con $h \in K$ contiene $x$, quindi è $T$. Per il @thm:mtor-conjugacy questi coniugati riempiono $K$. Quindi $K = T$.
+Sia $K$ la componente dell'identità di $Z_G(x)$. Per il @cor:gsub-centralizer l'algebra di Lie di $Z_G(x)$ è formata dalle $X$ con $\operatorname{Ad}(x)X = X$. Per l'@eq:mtor-root-spaces la sua complessificazione è la somma di $\mathfrak{t}_{\mathbb{C}}$ e delle $\mathfrak{g}_\alpha$ con $e^\alpha(x) = 1$. Poiché $T \subseteq K$, la seconda e la terza affermazione sono equivalenti. Un toro massimale di $G$ che contiene $x$ sta in $K$, ed è un toro massimale di $K$. Se $K = T$, ce n'è solo uno. Ora sia $x$ regolare. Ogni coniugato $hTh^{-1}$ con $h \in K$ contiene $x$, quindi è $T$. Per il @thm:mtor-conjugacy questi coniugati riempiono $K$. Quindi $K = T$.
 :::
 
 ::: pitfall pit:mtor-regular (Regolare non significa che il centralizzatore è $T$)
-La rotazione di $180^\circ$ attorno all'asse $z$ in $SO(3)$ è regolare, perché appartiene a un unico toro massimale. Il suo centralizzatore ha due componenti (@ex:mtor-centralizer-so3). In generale $W$ può avere elementi $w \ne e$ che fissano un elemento regolare $x$ di $T$. Ma nessun $w \ne e$ fissa un vettore $H \in i\mathfrak{t}$ con $\alpha(H) \ne 0$ per ogni $\alpha$, per la dimostrazione del @thm:mtor-weyl-roots.
+La rotazione di $180^\circ$ attorno all'asse $z$ in $SO(3)$ è regolare, perché sta in un unico toro massimale. Il suo centralizzatore ha due componenti (@ex:mtor-centralizer-so3). In generale $W$ può avere elementi $w \ne e$ che fissano un elemento regolare $x$ di $T$. Ma nessun $w \ne e$ fissa un vettore $H \in i\mathfrak{t}$ con $\alpha(H) \ne 0$ per ogni $\alpha$, per la dimostrazione del @thm:mtor-weyl-roots.
 :::
 
 ::: proposition prop:mtor-singular-codimension (L'insieme singolare ha codimensione almeno 3) {lean="none: the proof is long and is left to a later pass"}
@@ -68,7 +68,7 @@ Sia $r = \dim T$ e sia $\alpha \in \Phi$. Il gruppo $U_\alpha = \{ t \in T : e^\
 
 Sia $s \in U_\alpha$. Allora $\operatorname{Ad}(s)$ è l'identità su questa algebra di Lie. Quindi $s$ commuta con $\exp X$ per ogni $X$ in essa, e quindi con il gruppo connesso $K_\alpha$ (@lem:lgp-generated). Quindi l'applicazione
 $$ G/K_\alpha \times U_\alpha \to G , \qquad (gK_\alpha, s) \mapsto gsg^{-1} $$ {#eq:mtor-singular-map}
-è ben definita e è liscia. Lo spazio a sinistra è compatto di dimensione
+è ben definita ed è liscia. Lo spazio a sinistra è compatto di dimensione
 $$ (\dim G - r - 2) + (r - 1) = \dim G - 3 . $$
 Per il @thm:mtor-conjugacy ogni elemento singolare è $gsg^{-1}$ con $s \in T$, e $s$ è anch'esso singolare. Per il @lem:mtor-regular $s \in U_\alpha$ per qualche $\alpha$. Viceversa tutti i punti delle immagini sono singolari. Quindi l'insieme singolare è l'unione delle immagini per $\alpha \in \Phi$. Le immagini di insiemi compatti sono chiuse, e un'immagine da una dimensione inferiore ha misura $0$ (@prop:pou-mini-sard).
 :::

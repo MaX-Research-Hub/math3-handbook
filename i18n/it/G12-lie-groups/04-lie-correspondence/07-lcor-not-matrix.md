@@ -18,7 +18,7 @@ Per la decomposizione polare (@thm:gsub-polar) ogni $g \in SL(2, \mathbb{R})$ è
 Sia $p \colon \widetilde G \to SL(2, \mathbb{R})$ il rivestimento universale e sia $F \colon \widetilde G \to GL(n, \mathbb{C})$ un omomorfismo continuo, per ogni $n \ge 1$. Allora $F$ è banale su $\ker p \cong \mathbb{Z}$. Quindi $F$ non è iniettiva e $\widetilde G$ non è isomorfo, come gruppo di Lie, a un sottogruppo di Lie di $GL(n, \mathbb{C})$ per nessun $n$.
 :::
 
-L'idea è che $F$ ammette una seconda descrizione. Il suo differenziale si estende a $\mathfrak{sl}(2, \mathbb{C})$, e lì il gruppo è semplicemente connesso e è un gruppo di matrici.
+L'idea è che $F$ ha una seconda descrizione. Il suo differenziale si estende a $\mathfrak{sl}(2, \mathbb{C})$, e lì il gruppo è semplicemente connesso ed è un gruppo di matrici.
 
 ::: proof
 Per il @thm:gexp-continuous-smooth l'omomorfismo $F$ è liscio. Identifica l'algebra di $\widetilde G$ con $\mathfrak{sl}(2, \mathbb{R})$ con $dp$ e poni $\varphi = dF \colon \mathfrak{sl}(2, \mathbb{R}) \to \mathfrak{gl}(n, \mathbb{C})$. poni
@@ -33,5 +33,5 @@ La dimostrazione mostra che ogni rappresentazione di dimensione finita di $\math
 ::: check chk:lcor-not-matrix
 1. Quale proprietà di $SL(2, \mathbb{C})$ usa la dimostrazione che $SL(2, \mathbb{R})$ non possiede?
 2. Il rivestimento universale di $U(n)$ è un gruppo di matrici?
-3. L'algebra di $\widetilde G$ ammette una rappresentazione fedele?
+3. L'algebra di $\widetilde G$ ha una rappresentazione fedele?
 :::

@@ -36,7 +36,7 @@ Le orbite delle applicazioni $\tau \mapsto (s\tau + q)/(r\tau + p)$ sul semipian
 Sia $\mathcal{F} = \{ \tau : \operatorname{Im}\tau > 0, \; |\tau| \ge 1, \; |\operatorname{Re}\tau| \le \frac12 \}$.
 
 1. Ognuna orbita di $SL(2, \mathbb{Z})$ nel semipiano superiore incontra $\mathcal{F}$.
-2. Se $\tau$ è un punto interno di $\mathcal{F}$ e la sua immagine per $\gamma \in SL(2, \mathbb{Z})$ appartiene a $\mathcal{F}$, allora $\gamma = \pm I$.
+2. Se $\tau$ è un punto interno di $\mathcal{F}$ e la sua immagine per $\gamma \in SL(2, \mathbb{Z})$ sta in $\mathcal{F}$, allora $\gamma = \pm I$.
 3. L'area di $\mathcal{F}$ rispetto a $dx \, dy/y^2$ è $\pi/3$.
 4. $SL(2, \mathbb{Z})$ è un reticolo in $SL(2, \mathbb{R})$. Con la misura @eq:mahl-hyperbolic il suo covolume è $\pi/6$. Il reticolo non è compatto a quoziente.
 :::

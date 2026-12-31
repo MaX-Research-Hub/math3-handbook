@@ -31,14 +31,14 @@ reviewed_by: ""
 :::
 
 ::: answer chk:ncss-iwasawa
-1. Per $SL(n, \mathbb{C})$: $K = SU(n)$, $A$ è formato dalle matrici diagonali positive di determinante $1$ e $N$ dalle matrici triangolari superiori complesse con uni sulla diagonale. Per un gruppo compatto $K = G$, mentre $A$ e $N$ sono banali.
+1. Per $SL(n, \mathbb{C})$: $K = SU(n)$, $A$ è formato dalle matrici diagonali positive di determinante $1$ e $N$ dalle matrici triangolari superiori complesse con tutti uno sulla diagonale. Per un gruppo compatto $K = G$, mentre $A$ e $N$ sono banali.
 2. La prima colonna è $(1, 1)$. Quindi $k = \frac{1}{\sqrt2}\begin{pmatrix} 1 & -1 \\ 1 & 1 \end{pmatrix}$, $a = \operatorname{diag}(\sqrt2, \frac{1}{\sqrt2})$ e $n = \begin{pmatrix} 1 & \frac12 \\ 0 & 1 \end{pmatrix}$.
 :::
 
 ::: answer chk:ncss-haar
 1. La radice $2t$ ha molteplicità $2$, quindi $2\rho(H) = 4t$ per $H = \operatorname{diag}(t, -t)$. Le densità sono $e^{4t}$ e $\sinh^2(2t)$.
 2. Allora $\mathfrak{a}^+ = \{0\}$ e il prodotto è vuoto. La formula dice che $\int_G f$ è una costante moltiplicata per $\int_K\int_K f(k_1k_2)\,dk_1\,dk_2$. Questo è vero perché l'integrale interno non dipende da $k_2$.
-3. Se $Z(G)$ è infinito, allora $K$ non è compatto e ha misura infinita. L'applicazione $(k_1, H, k_2) \mapsto k_1\exp(H)k_2$ assume lo stesso valore lungo le orbite di $M \supseteq Z(G)$. Quindi il secondo membro conta ogni punto infinite volte, e è $\infty$ per ogni $f \ge 0$ non nullo quasi dappertutto.
+3. Se $Z(G)$ è infinito, allora $K$ non è compatto e ha misura infinita. L'applicazione $(k_1, H, k_2) \mapsto k_1\exp(H)k_2$ assume lo stesso valore lungo le orbite di $M \supseteq Z(G)$. Quindi il secondo membro conta ogni punto infinite volte, ed è $\infty$ per ogni $f \ge 0$ non nullo quasi dappertutto.
 :::
 
 ::: answer chk:ncss-bruhat
@@ -86,9 +86,9 @@ Nei blocchi $X = \begin{pmatrix} A & C \\ C^T & D \end{pmatrix}$ con $A$ e $D$ a
 ::: solution exr:ncss-ranks
 *$SL(n, \mathbb{C})$.* $\mathfrak{p}$ è lo spazio delle matrici hermitiane di traccia $0$. Matrici hermitiane che commutano ammettono una base ortonormale comune di autovettori. Quindi le matrici diagonali reali di traccia $0$ costituiscono un sottospazio abeliano massimale, e il grado è $n - 1$.
 
-*$SO(1, n)_0$.* $\mathfrak{p}$ è costituito dalle matrici $X_v = \begin{pmatrix} 0 & v^T \\ v & 0 \end{pmatrix}$, e il blocco in basso a destra di $[X_v, X_w]$ è $vw^T - wv^T$. Questo è $0$ solo per vettori paralleli. Quindi il rango è $1$.
+*$SO(1, n)_0$.* $\mathfrak{p}$ è formato dalle matrici $X_v = \begin{pmatrix} 0 & v^T \\ v & 0 \end{pmatrix}$, e il blocco in basso a destra di $[X_v, X_w]$ è $vw^T - wv^T$. Questo è $0$ solo per vettori paralleli. Quindi il rango è $1$.
 
-*$SU(p, q)$ con $p \le q$.* $\mathfrak{p}$ è costituito dalle matrici $X_C = \begin{pmatrix} 0 & C \\ C^* & 0 \end{pmatrix}$ con $C$ matrice complessa $p \times q$. Sia $\mathfrak{a}$ lo spazio di quelle con $C = (T, 0)$ e $T$ reale e diagonale. commutano. Sia $T$ con elementi positivi distinti $t_i$ e sia $X_{C'}$ a commutare con $X_C$. Allora $CC'^* = C'C^*$ e $C^*C' = C'^*C$. Scrivi $C' = (Y, Z)$. La seconda equazione dà $TZ = 0$ e $TY = Y^*T$, e la prima dà $TY^* = YT$. Quindi $T^2Y = TY^*T = YT^2$ e $Y$ è diagonale. Allora $TY = Y^*T$ mostra che $Y$ è reale. Quindi $\mathfrak{a}$ è massimale e il grado è $p = \min(p, q)$.
+*$SU(p, q)$ con $p \le q$.* $\mathfrak{p}$ è formato dalle matrici $X_C = \begin{pmatrix} 0 & C \\ C^* & 0 \end{pmatrix}$ con $C$ matrice complessa $p \times q$. Sia $\mathfrak{a}$ lo spazio di quelle con $C = (T, 0)$ e $T$ reale e diagonale. commutano. Sia $T$ con elementi positivi distinti $t_i$ e sia $X_{C'}$ a commutare con $X_C$. Allora $CC'^* = C'C^*$ e $C^*C' = C'^*C$. Scrivi $C' = (Y, Z)$. La seconda equazione dà $TZ = 0$ e $TY = Y^*T$, e la prima dà $TY^* = YT$. Quindi $T^2Y = TY^*T = YT^2$ e $Y$ è diagonale. Allora $TY = Y^*T$ mostra che $Y$ è reale. Quindi $\mathfrak{a}$ è massimale e il grado è $p = \min(p, q)$.
 :::
 
 ::: solution exr:ncss-permutation
@@ -102,11 +102,11 @@ Per operazioni per colonne: l'elemento non nullo più in basso della prima colon
 
 Il boost $a_s$ mantiene il piano di $e_0, e_1$, quindi $a_s(e_0 - e_1) = e^{-s}(e_0 - e_1)$. La matrice $a_sXa_s^{-1}$ manda $e_2$ in $e^sv$, $v$ in $0$ e $e_0 - e_1$ in $e^s \cdot 2e_2$. Quindi è $e^sX$, e $a_sn_xa_s^{-1} = n_{e^sx}$. Le derivate $H$ di $a_s$ e $X$ soddisfano $[H, X] = X$. Poiché il rango reale è $1$ e la molteplicità è $1$ (@ex:ncss-lorentz), $\mathbb{R}H$ è uno spazio $\mathfrak{a}$, e $\mathfrak{n} = \mathbb{R}X$ per la camera con $s > 0$. Quindi $G = KAN$ per il @thm:ncss-iwasawa.
 
-*Parte 2.* Vale $gv = ka_sv = e^skv$. La rotazione $k$ lascia invariata la prima coordinata, e è $1$ su $v$. Il boost manda $e_0$ in $\cosh u\,e_0 + \sinh u\,e_2$ e $e_2$ in $\sinh u\,e_0 + \cosh u\,e_2$, e fissa $e_1$. Quindi $gv = (\cosh u, 1, \sinh u)$. Quindi $e^s = \cosh u$, e $k$ trasforma $e_1$ in $(1, \sinh u)/\cosh u$. È la rotazione dell'angolo $\vartheta$ con $\cos\vartheta = 1/\cosh u$ e $\sin\vartheta = \tanh u$. L'ultima riga di $a_sn_x$ è $(x, -x, 1)$. L'ultima riga di $k^{-1}g$ è $-\sin\vartheta$ volte la seconda riga di $g$ più $\cos\vartheta$ volte la terza, cioè $(\tanh u, -\tanh u, 1)$. Quindi $x = \tanh u$.
+*Parte 2.* Vale $gv = ka_sv = e^skv$. La rotazione $k$ lascia invariata la prima coordinata, ed è $1$ su $v$. Il boost manda $e_0$ in $\cosh u\,e_0 + \sinh u\,e_2$ e $e_2$ in $\sinh u\,e_0 + \cosh u\,e_2$, e fissa $e_1$. Quindi $gv = (\cosh u, 1, \sinh u)$. Quindi $e^s = \cosh u$, e $k$ trasforma $e_1$ in $(1, \sinh u)/\cosh u$. È la rotazione dell'angolo $\vartheta$ con $\cos\vartheta = 1/\cosh u$ e $\sin\vartheta = \tanh u$. L'ultima riga di $a_sn_x$ è $(x, -x, 1)$. L'ultima riga di $k^{-1}g$ è $-\sin\vartheta$ volte la seconda riga di $g$ più $\cos\vartheta$ volte la terza, cioè $(\tanh u, -\tanh u, 1)$. Quindi $x = \tanh u$.
 :::
 
 ::: solution exr:ncss-half-plane
-*Parte 1.* L'immagine di $\infty$ è $a/c$. È $\infty$ esattamente se $c = 0$, cioè esattamente quando la matrice appartiene a $B$. La rotazione con prima colonna $(\cos\varphi, \sin\varphi)$ manda $\infty$ in $\cot\varphi$, che assume tutti i valori in $\mathbb{R} \cup \{\infty\}$. Quindi $G/B$ è l'immagine della circonferenza $K$, e $K \cap B = \{\pm1\}$. Quindi $G/B = K/\{\pm1\}$ è una circonferenza.
+*Parte 1.* L'immagine di $\infty$ è $a/c$. È $\infty$ esattamente quando $c = 0$, cioè esattamente quando la matrice sta in $B$. La rotazione con prima colonna $(\cos\varphi, \sin\varphi)$ manda $\infty$ in $\cot\varphi$, che assume tutti i valori in $\mathbb{R} \cup \{\infty\}$. Quindi $G/B$ è l'immagine della circonferenza $K$, e $K \cap B = \{\pm1\}$. Quindi $G/B = K/\{\pm1\}$ è una circonferenza.
 
 *Parte 2.* Un elemento di $AN = NA$ è $\begin{pmatrix} 1 & x \\ 0 & 1 \end{pmatrix}\operatorname{diag}(\alpha, 1/\alpha)$ con $\alpha > 0$, e porta $i$ in $x + \alpha^2i$. Quindi $x$ è la parte reale di $\tau$, e $\alpha$ è la radice della parte immaginaria. Per $\tau = 3 + 4i$ si ottiene
 $$ \begin{pmatrix} 1 & 3 \\ 0 & 1 \end{pmatrix}\begin{pmatrix} 2 & 0 \\ 0 & \frac12 \end{pmatrix} = \begin{pmatrix} 2 & \frac32 \\ 0 & \frac12 \end{pmatrix} . $$
@@ -115,7 +115,7 @@ $$ \begin{pmatrix} 1 & 3 \\ 0 & 1 \end{pmatrix}\begin{pmatrix} 2 & 0 \\ 0 & \fra
 ::: solution exr:ncss-roots-su21
 L'algebra $\mathfrak{su}(2, 1)$ è formata dalle matrici $X = \begin{pmatrix} A & c \\ c^* & d \end{pmatrix}$ con un blocco $2 \times 2$ antihermitiano $A$, $c \in \mathbb{C}^2$ e $d = -\operatorname{tr} A$. Sia
 $$ X_z = \begin{pmatrix} 0 & z & 0 \\ -\bar z & 0 & \bar z \\ 0 & z & 0 \end{pmatrix} , \qquad Y = i\begin{pmatrix} 1 & 0 & -1 \\ 0 & 0 & 0 \\ 1 & 0 & -1 \end{pmatrix} , \qquad U = i\operatorname{diag}(1, -2, 1) , $$
-con $z \in \mathbb{C}$. Tutte appartengono all'algebra. Il prodotto $HX$ scambia la prima e la terza riga di $X$ e mette $0$ nella seconda, e $XH$ fa lo stesso con le colonne. Quindi
+con $z \in \mathbb{C}$. Tutte stanno nell'algebra. Il prodotto $HX$ scambia la prima e la terza riga di $X$ e mette $0$ nella seconda, e $XH$ fa lo stesso con le colonne. Quindi
 $$ HX_z = \begin{pmatrix} 0 & z & 0 \\ 0 & 0 & 0 \\ 0 & z & 0 \end{pmatrix} , \quad X_zH = \begin{pmatrix} 0 & 0 & 0 \\ \bar z & 0 & -\bar z \\ 0 & 0 & 0 \end{pmatrix} , \quad HY = Y , \quad YH = -Y . $$
 Quindi $[H, X_z] = X_z$, $[H, Y] = 2Y$ e $[H, U] = 0$. L'applicazione $\theta X = -X^*$ dà $\theta X_z$ e $\theta Y$ con autovaloli $-1$ e $-2$. Gli autospazi relativi a $1$, $2$, $-1$, $-2$ e $0$ hanno almeno le dimensioni $2$, $1$, $2$, $1$ e $2$ (da $H$ e $U$). La somma è $8 = \dim\mathfrak{su}(2, 1)$, quindi queste sono le dimensioni.
 
@@ -153,13 +153,13 @@ Se lo sono, prendi $i = n + 1 - j$: l'angolo $j \times j$ ha rango $j$ e il suo 
 ::: solution exr:ncss-p-generates
 Sia $\mathfrak{h} = \mathfrak{p} + [\mathfrak{p}, \mathfrak{p}]$. Per l'identità di Jacobi $[\mathfrak{k}, [\mathfrak{p}, \mathfrak{p}]] \subseteq [\mathfrak{p}, \mathfrak{p}]$, e $[\mathfrak{k}, \mathfrak{p}] \subseteq \mathfrak{p}$. Inoltre $[\mathfrak{p}, \mathfrak{p}] \subseteq \mathfrak{h}$ e $[\mathfrak{p}, [\mathfrak{p}, \mathfrak{p}]] \subseteq [\mathfrak{p}, \mathfrak{k}] \subseteq \mathfrak{p}$. Quindi $\mathfrak{h}$ è un ideale. Non è $0$, perché $\mathfrak{g}$ non è compatto. Quindi $\mathfrak{h} = \mathfrak{g}$, e la parte di $\mathfrak{h}$ in $\mathfrak{k}$ è $[\mathfrak{p}, \mathfrak{p}]$.
 
-Per $\mathfrak{su}(2) \oplus \mathfrak{sl}(2, \mathbb{R})$ lo spazio $\mathfrak{p}$ appartiene al secondo fattore e genera solo questo fattore.
+Per $\mathfrak{su}(2) \oplus \mathfrak{sl}(2, \mathbb{R})$ lo spazio $\mathfrak{p}$ sta nel secondo fattore e genera solo questo fattore.
 :::
 
 ::: solution exr:ncss-overgroups
-Poiché $BQB = Q$, il gruppo $Q$ è unione di insiemi $BwB$. Sia $V$ l'insieme di questi $w$. Se $w, w' \in V$, allora $\dot w\dot w'$ e $\dot w^{-1}$ appartengono a $Q$, quindi $V$ è un sottogruppo del gruppo $S_3$ delle permutazioni.
+Poiché $BQB = Q$, il gruppo $Q$ è unione di insiemi $BwB$. Sia $V$ l'insieme di questi $w$. Se $w, w' \in V$, allora $\dot w\dot w'$ e $\dot w^{-1}$ stanno in $Q$, quindi $V$ è un sottogruppo del gruppo $S_3$ delle permutazioni.
 
-Sia $w \in V$ e $i < j$ con $w(i) > w(j)$. Allora $\dot w(1 + xE_{ij})\dot w^{-1} = 1 \pm xE_{w(i)w(j)}$ appartiene a $Q$ per ogni $x$. Questa è una matrice triangolare inferiore.
+Sia $w \in V$ e $i < j$ con $w(i) > w(j)$. Allora $\dot w(1 + xE_{ij})\dot w^{-1} = 1 \pm xE_{w(i)w(j)}$ sta in $Q$ per ogni $x$. Questa è una matrice triangolare inferiore.
 
 Se $V$ contiene $w = 321$, si ottengono gli elementi $(3, 2)$, $(3, 1)$ e $(2, 1)$. Se $V$ contiene un 3-ciclo, contiene $231$ e $312$. Il primo dà $(2, 1)$ e $(3, 1)$, e il secondo dà $(3, 1)$ e $(3, 2)$. In tutti e due i casi $Q$ contiene tutte le matrici $1 + xE_{ij}$ con $i \ne j$. Generano $SL(3, \mathbb{R})$, quindi $Q = G$.
 
@@ -171,7 +171,7 @@ Sia $g = k\exp X$ normalizzi $K$, con $X \in \mathfrak{p}$. Allora $\exp X$ norm
 $$ \exp(X)\,l\exp(-X) = \exp(-X)\,l\exp(X) . $$
 Quindi $l$ commuta con $\exp(2X)$. Questo significa $\exp(2\operatorname{Ad}(l)X) = \exp(2X)$. L'applicazione $\exp$ è iniettiva su $\mathfrak{p}$, quindi $\operatorname{Ad}(l)X = X$ per ogni $l \in K$. Quindi $[U, X] = 0$ per $U \in \mathfrak{k}$.
 
-Sia $Y \in \mathfrak{p}$. Allora $[X, Y] \in \mathfrak{k}$, e $\kappa([X, Y], U) = \kappa(Y, [U, X]) = 0$ per ogni $U \in \mathfrak{k}$. Poiché $\kappa$ è definita negativa su $\mathfrak{k}$, si ha $[X, Y] = 0$. Quindi $X$ appartiene al centro di $\mathfrak{g}$, che è $0$, e $g = k$.
+Sia $Y \in \mathfrak{p}$. Allora $[X, Y] \in \mathfrak{k}$, e $\kappa([X, Y], U) = \kappa(Y, [U, X]) = 0$ per ogni $U \in \mathfrak{k}$. Poiché $\kappa$ è definita negativa su $\mathfrak{k}$, si ha $[X, Y] = 0$. Quindi $X$ sta nel centro di $\mathfrak{g}$, che è $0$, e $g = k$.
 :::
 
 ::: solution exr:ncss-kostant
@@ -188,7 +188,7 @@ Il secondo membro è $\sum c_jz_j$ per il punto $z = wH$ con $z_{\pi(j)} = t_j$.
 :::
 
 ::: solution exr:ncss-self-adjoint
-*Un gruppo compatto.* Sia $\theta$ un'involuzione di Cartan di $\mathfrak{g} \subseteq \mathfrak{gl}(n, \mathbb{R})$, con $\mathfrak{k}$ e $\mathfrak{p}$. In $\mathfrak{gl}(n, \mathbb{C})$ sia $\mathfrak{u} = \mathfrak{k} \oplus i\mathfrak{p}$. Questa è un'algebra di Lie reale. Se $X + iY = 0$ con matrici reali $X$ e $Y$, allora $X = Y = 0$. Quindi $\mathfrak{g} \oplus i\mathfrak{g}$ è la complessificazione di $\mathfrak{g}$ e $\mathfrak{u}$ ne è una forma reale. La sua forma di Killing è definita negativa, perché $\kappa(iX, iX) = -\kappa(X, X)$. Sia $U$ il sottogruppo di Lie connesso di $GL(n, \mathbb{C})$ con algebra di Lie $\mathfrak{u}$. L'algebra $\mathfrak{u}$ è compatta con centro $0$, quindi appartiene a un gruppo di Lie compatto (@thm:lhaa-compact-algebra). Per il @thm:ccls-weyl-finite il gruppo di rivestimento universale della componente dell'identità è compatto. $U$ è un quoziente di questo gruppo semplicemente connesso, quindi $U$ è compatto.
+*Un gruppo compatto.* Sia $\theta$ un'involuzione di Cartan di $\mathfrak{g} \subseteq \mathfrak{gl}(n, \mathbb{R})$, con $\mathfrak{k}$ e $\mathfrak{p}$. In $\mathfrak{gl}(n, \mathbb{C})$ sia $\mathfrak{u} = \mathfrak{k} \oplus i\mathfrak{p}$. Questa è un'algebra di Lie reale. Se $X + iY = 0$ con matrici reali $X$ e $Y$, allora $X = Y = 0$. Quindi $\mathfrak{g} \oplus i\mathfrak{g}$ è la complessificazione di $\mathfrak{g}$ e $\mathfrak{u}$ ne è una forma reale. La sua forma di Killing è definita negativa, perché $\kappa(iX, iX) = -\kappa(X, X)$. Sia $U$ il sottogruppo di Lie connesso di $GL(n, \mathbb{C})$ con algebra di Lie $\mathfrak{u}$. L'algebra $\mathfrak{u}$ è compatta con centro $0$, quindi sta in un gruppo di Lie compatto (@thm:lhaa-compact-algebra). Per il @thm:ccls-weyl-finite il gruppo di rivestimento universale della componente dell'identità è compatto. $U$ è un quoziente di questo gruppo semplicemente connesso, quindi $U$ è compatto.
 
 *Un prodotto scalare.* Mediando su $U$ si ottiene un prodotto scalare hermitiano $\langle v, w \rangle$ su $\mathbb{C}^n$ che $U$ lascia invariante. Gli elementi di $\mathfrak{u}$ sono antihermitiani rispetto a esso. Quindi $X \in \mathfrak{k}$ è antihermitiano e $X \in \mathfrak{p}$ è hermitiano, poiché $iX$ è antihermitiano. Sia $b(v, w) = \operatorname{Re}\langle v, w \rangle$ per $v, w \in \mathbb{R}^n$. Questo è un prodotto scalare su $\mathbb{R}^n$. Le matrici in $\mathfrak{g}$ sono reali, quindi quelle in $\mathfrak{k}$ sono antisimmetriche e quelle in $\mathfrak{p}$ sono simmetriche rispetto a $b$.
 
@@ -198,7 +198,7 @@ Il secondo membro è $\sum c_jz_j$ per il punto $z = wH$ con $z_{\pi(j)} = t_j$.
 ::: solution exr:ncss-hexagon
 Una rotazione casuale è il fattore $k$ di una matrice con elementi normali indipendenti, perché la legge di una tale matrice non cambia rispetto alle rotazioni a sinistra. Se il suo determinante è negativo, scambia prima due righe. Poi applica il passo 1 dell'@alg:ncss-factor a $ak$ e prendi i logaritmi degli elementi diagonali.
 
-Tutti i $2000$ punti giacciono nell'esagono i cui vertici sono le sei permutazioni di $(1, \frac14, -\frac54)$. Nel nostro caso la prima coordinata varia da $-1.2013$ a $0.9996$, quindi i punti si avvicinano agli estremi $-\frac54$ e $1$. Il test `TestConvexity` del pacchetto verifica le disuguaglianze nella soluzione dell'@exr:ncss-kostant per ogni punto.
+Tutti i $2000$ punti stanno nell'esagono i cui vertici sono le sei permutazioni di $(1, \frac14, -\frac54)$. Nel nostro caso la prima coordinata varia da $-1.2013$ a $0.9996$, quindi i punti si avvicinano agli estremi $-\frac54$ e $1$. Il test `TestConvexity` del pacchetto verifica le disuguaglianze nella soluzione dell'@exr:ncss-kostant per ogni punto.
 :::
 
 ::: solution exr:ncss-lean

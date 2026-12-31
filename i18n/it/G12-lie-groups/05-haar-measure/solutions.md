@@ -91,7 +91,7 @@ Per la mediana risolviamo $t - \sin t = \frac{\pi}{2}$ e otteniamo $t \approx 2.
 ::: solution exr:lhaa-line-measure
 Il gruppo $M$ agisce transitivamente sulle rette, e le rette con $\varphi$ e $p$ sono i punti di $M/H$, dove $H$ è il gruppo chiuso dei moti che mandano una retta in sé. La misura $dp \, d\varphi$ è una misura di Radon invariante per l'@ex:lhaa-lines. Quindi per il @thm:lhaa-quotient-measure ogni altra è un multiplo di essa.
 
-La misura $|p| \, dp \, d\varphi$ non è invariante. Le rette con $|p| \le 1$ hanno misura $\pi$ per essa. Una traslazione di un vettore $v$ con $0 < |v| \le 1$ le trasforma nelle rette con $|p - s| \le 1$, dove $s = v_1\cos\varphi + v_2\sin\varphi$. Per $\varphi$ fissato si ha $\int_{s-1}^{s+1} |p| \, dp = 1 + s^2$. Quindi la misura dopo la traslazione è $\int_0^\pi (1 + s^2) \, d\varphi > \pi$. Questa misura appartiene a un altro sorteggio casuale: il piede della perpendicolare da $0$ è un punto uniforme del disco.
+La misura $|p| \, dp \, d\varphi$ non è invariante. Le rette con $|p| \le 1$ hanno misura $\pi$ per essa. Una traslazione di un vettore $v$ con $0 < |v| \le 1$ le trasforma nelle rette con $|p - s| \le 1$, dove $s = v_1\cos\varphi + v_2\sin\varphi$. Per $\varphi$ fissato si ha $\int_{s-1}^{s+1} |p| \, dp = 1 + s^2$. Quindi la misura dopo la traslazione è $\int_0^\pi (1 + s^2) \, d\varphi > \pi$. Questa misura sta in un altro sorteggio casuale: il piede della perpendicolare da $0$ è un punto uniforme del disco.
 :::
 
 ::: solution exr:lhaa-perfect
@@ -122,12 +122,12 @@ Solo per $n = 3$ la $u_1$ è uniforme. Questo è coerente con $\cos\beta$ nell'@
 ::: solution exr:lhaa-fixed-point
 Scegli $x_0 \in C$ e poni $p = \int_G gx_0 \, dg \in \mathbb{R}^N$.
 
-*$p$ appartiene a $C$.* In caso contrario, sia $c$ il punto di $C$ più vicino a $p$ e sia $\ell(x) = \langle x - c, p - c \rangle$. Allora $\ell \le 0$ su $C$ perché $C$ è convesso, mentre $\ell(p) > 0$. Ma $\ell(p) = \int_G \ell(gx_0) \, dg \le 0$, una contraddizione.
+*$p$ sta in $C$.* In caso contrario, sia $c$ il punto di $C$ più vicino a $p$ e sia $\ell(x) = \langle x - c, p - c \rangle$. Allora $\ell \le 0$ su $C$ perché $C$ è convesso, mentre $\ell(p) > 0$. Ma $\ell(p) = \int_G \ell(gx_0) \, dg \le 0$, una contraddizione.
 
 *$p$ è fissato.* Sia $h \in G$. Estendiamo $x \mapsto hx$ a un'applicazione affine. Scegli punti affinementemente indipendenti $c_0, \dots, c_k$ in $C$ con lo stesso inviluppo affine $E$ di $C$, e sia $T$ l'applicazione affine su $E$ tale che $Tc_i = hc_i$. Un punto $x \in C$ è della forma $\sum_i s_ic_i$ con $\sum_i s_i = 1$. Portiamo i termini con $s_i < 0$ dal lato di $x$ e dividiamo per la somma dei numeri in un lato. Allora due combinazioni di punti di $C$ con coefficienti $\ge 0$ e somma $1$ sono uguali. L'applicazione $h$ conserva queste combinazioni, per induzione sul numero dei punti. Quindi $hx = \sum_i s_i \, hc_i = Tx$. Ora
 $$ hp = Tp = \int_G T(gx_0) \, dg = \int_G hgx_0 \, dg = p . $$
 
-*Il teorema.* $G$ agisce linearmente sullo spazio delle forme simmetriche (o hermitiane) $B$ su $V$ con $(gB)(v, w) = B(\rho(g)^{-1}v, \rho(g)^{-1}w)$. Sia $B_0$ un prodotto scalare e sia $C$ la chiusura dell'insieme di tutte le somme $\sum_i s_i \, g_iB_0$ con $s_i \ge 0$ e $\sum_i s_i = 1$. È convesso e $G$ lo conserva. L'orbita di $B_0$ è compatta, quindi $C$ è limitata e quindi compatta. Fissa una norma su $V$. La funzione continua $(gB_0)(v, v)$ sull'insieme compatto di tutti i $g \in G$ con $|v| = 1$ ammette un minimo $m > 0$. Quindi $B(v, v) \ge m$ per ogni $B \in C$ e $|v| = 1$. Un punto fisso in $C$ è un prodotto scalare invariante.
+*Il teorema.* $G$ agisce linearmente sullo spazio delle forme simmetriche (o hermitiane) $B$ su $V$ con $(gB)(v, w) = B(\rho(g)^{-1}v, \rho(g)^{-1}w)$. Sia $B_0$ un prodotto scalare e sia $C$ la chiusura dell'insieme di tutte le somme $\sum_i s_i \, g_iB_0$ con $s_i \ge 0$ e $\sum_i s_i = 1$. È convesso e $G$ lo conserva. L'orbita di $B_0$ è compatta, quindi $C$ è limitata e quindi compatta. Fissa una norma su $V$. La funzione continua $(gB_0)(v, v)$ sull'insieme compatto di tutti i $g \in G$ con $|v| = 1$ ha un minimo $m > 0$. Quindi $B(v, v) \ge m$ per ogni $B \in C$ e $|v| = 1$. Un punto fisso in $C$ è un prodotto scalare invariante.
 :::
 
 ::: solution exr:lhaa-spheres
@@ -146,11 +146,11 @@ Per il @thm:lhaa-quotient-measure si ha $\Delta_G = \Delta_H = 1$ su $H$. Quindi
 
 Supponi che $\Delta_G$ non sia $1$ dappertutto. Allora esiste un $g$ con $c = \Delta_G(g) > 1$. Gli intervalli $[c^k, c^{k+1})$ con $k \in \mathbb{Z}$ sono disgiunti, coprono $(0, \infty)$ e hanno tutti la stessa misura rispetto a $\nu$. Quindi $\nu$ ha massa totale $0$ o $\infty$, una contraddizione.
 
-Un sottogruppo discreto $\Gamma$ è chiuso e unimodulare. Il gruppo $G$ delle applicazioni $ax + b$ non è unimodulare. Quindi per nessun sottogruppo discreto $\Gamma$ lo spazio $G/\Gamma$ ammette una misura invariante di massa totale finita non nulla.
+Un sottogruppo discreto $\Gamma$ è chiuso e unimodulare. Il gruppo $G$ delle applicazioni $ax + b$ non è unimodulare. Quindi per nessun sottogruppo discreto $\Gamma$ lo spazio $G/\Gamma$ ha una misura invariante di massa totale finita non nulla.
 :::
 
 ::: solution exr:lhaa-crofton
-1\. Sia $u(\varphi) = (\cos\varphi, \sin\varphi)$ e $h_\varphi(s) = c(s) \cdot u(\varphi)$. Allora $n(p, \varphi)$ è il numero dei valori di $s$ tali che $h_\varphi(s) = p$. Dividi $[0, L]$ in $2^m$ intervalli disgiunti $I_1, \dots, I_{2^m}$ di lunghezza $L/2^m$, ognuno metà di uno del passo precedente. Sia $N_m(p, \varphi)$ il numero degli indici $j$ tali che $p \in h_\varphi(I_j)$. I numeri $N_m$ crescono verso $n$, perché soluzioni diverse di $s$ stanno in intervalli diversi se $m$ è sufficientemente grande.
+1\. Sia $u(\varphi) = (\cos\varphi, \sin\varphi)$ e $h_\varphi(s) = c(s) \cdot u(\varphi)$. Allora $n(p, \varphi)$ è il numero dei valori di $s$ tali che $h_\varphi(s) = p$. Dividi $[0, L]$ in $2^m$ intervalli disgiunti $I_1, \dots, I_{2^m}$ di lunghezza $L/2^m$, ognuno metà di uno del passo precedente. Sia $N_m(p, \varphi)$ il numero degli indici $j$ tali che $p \in h_\varphi(I_j)$. I numeri $N_m$ crescono verso $n$, perché soluzioni diverse di $s$ stanno in intervalli diversi se $m$ è abbastanza grande.
 
 L'insieme dei $(p, \varphi)$ con $p \in h_\varphi(I_j)$ è l'immagine di $I_j \times [0, \pi)$ con un'applicazione continua. $I_j \times [0, \pi)$ è un'unione numerabile di insiemi compatti, quindi l'immagine è un insieme di Borel. Quindi $N_m$ e $n$ sono funzioni di Borel. Per $\varphi$ fissato e $h = h_\varphi$, l'insieme $h(I_j)$ è un intervallo, e la sua lunghezza $l_j$ soddisfa
 $$ |h(b_j) - h(a_j)| \le l_j \le \int_{I_j} |h'(s)| \, ds , $$

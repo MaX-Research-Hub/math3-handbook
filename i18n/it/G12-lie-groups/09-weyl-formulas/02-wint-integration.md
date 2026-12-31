@@ -17,7 +17,7 @@ $$ J(t) = \prod_{\alpha \in \Phi^+} |1 - e^{-\alpha}(t)|^2 = \prod_{\alpha \in \
 I due prodotti coincidono, perché $\overline{e^\alpha(t)} = e^{-\alpha}(t)$. Per il @lem:mtor-regular $J(t) = 0$ esattamente quando $t$ è singolare. Ci serve la massa totale di $J$, e per essa l'identità del denominatore di A9.
 
 ::: lemma lem:wint-denominator (Il denominatore sul toro) {lean="none: the statement uses the Weyl denominator, which this library has not defined yet"}
-Per $w \in W$ sia $\det(w) = \pm 1$ il determinante di $w$ su $i\mathfrak{t}$. Allora $w\rho - \rho$ è una somma di radici, quindi appartiene a $X^*(T)$, e
+Per $w \in W$ sia $\det(w) = \pm 1$ il determinante di $w$ su $i\mathfrak{t}$. Allora $w\rho - \rho$ è una somma di radici, quindi sta in $X^*(T)$, e
 $$ \prod_{\alpha \in \Phi^+} (1 - e^{-\alpha}) = \sum_{w \in W} \det(w)\, e^{w\rho - \rho} \quad \text{su } T , \qquad \int_T J(t) \, dt = |W| . $$ {#eq:wint-denominator}
 :::
 
@@ -26,7 +26,7 @@ Se $\Phi$ è vuoto, tutti i termini sono $1$. Altrimenti usiamo la @prop:mtor-ro
 
 La prima equazione è la @prop:wchf-denominator, moltiplicata per $e^{-\rho}$. Il segno $\varepsilon(w)$ di A9 è $\det(w)$, perché ogni riflessione ha determinante $-1$. Dopo la moltiplicazione tutti e due i membri sono combinazioni di $e^\beta$ con $\beta$ nel reticolo delle radici $\mathbb{Z}\Phi \subseteq X^*(T)$. La regola che manda $e^\beta$ nella funzione $e^\beta$ su $T$ conserva somme e prodotti, quindi l'equazione vale per funzioni su $T$.
 
-Sia $H_\rho \in i\mathfrak{t}$ l'elemento tale che $(H_\rho, H) = \rho(H)$, rispetto al prodotto scalare @eq:mtor-form. Poiché $\rho(\alpha_i^\vee) > 0$ per ogni $i$, appartiene alla camera $C$, quindi solo $w = e$ fissa $\rho$ (@thm:mtor-weyl-roots). Quindi i $|W|$ pesi $w\rho - \rho$ sono distinti. Per pesi diversi $\mu, \nu$ la media di $e^\mu\overline{e^\nu} = e^{\mu - \nu}$ su $T$ è $0$, mentre per $\mu = \nu$ è $1$. Quindi la media del quadrato del modulo della somma è $|W|$, e tale quadrato è $J$.
+Sia $H_\rho \in i\mathfrak{t}$ l'elemento tale che $(H_\rho, H) = \rho(H)$, rispetto al prodotto scalare @eq:mtor-form. Poiché $\rho(\alpha_i^\vee) > 0$ per ogni $i$, sta nella camera $C$, quindi solo $w = e$ fissa $\rho$ (@thm:mtor-weyl-roots). Quindi i $|W|$ pesi $w\rho - \rho$ sono distinti. Per pesi diversi $\mu, \nu$ la media di $e^\mu\overline{e^\nu} = e^{\mu - \nu}$ su $T$ è $0$, mentre per $\mu = \nu$ è $1$. Quindi la media del quadrato del modulo della somma è $|W|$, e tale quadrato è $J$.
 :::
 
 ## La formula
@@ -48,7 +48,7 @@ Se $G = T$, tutti e due i membri sono $\int_T f(t) \, dt$. Quindi supponi $T \ne
 
 *Forme.* Usiamo la decomposizione $\mathfrak{g} = \mathfrak{m} \oplus \mathfrak{t}$ e le orientazioni della dimostrazione del @thm:mtor-conjugacy. Scegli un elemento di volume su $\mathfrak{m}$ e uno su $\mathfrak{t}$ per queste orientazioni, e il loro prodotto su $\mathfrak{g}$. Le traslazioni a sinistra le trasformano in forme invarianti di massimo grado: $\omega_G$ su $G$, $\omega_T$ su $T$, e $\omega_{G/T}$ su $G/T$. Quest'ultima è ben definita, perché $\operatorname{Ad}(s)|_{\mathfrak{m}}$ ha determinante $1$ per $s \in T$. L'integrazione rispetto a ogni forma dà una misura invariante, e tutte e tre le masse totali sono positive. Su $G$ e su $T$ queste misure sono multipli delle misure di Haar. Su $G/T$ sia $\nu$ una misura invariante di massa totale $1$. Per $F$ continua e per ogni $g \in G$ si ha $\int F(gx) \, d\nu(x) = \int F \, d\nu$. Prendi la media su $g$ e scambiamo gli integrali. Per ogni $x$ la media di $F(gx)$ è $\int_G F(gT) \, dg$, quindi $\nu = d(gT)$.
 
-*Lo Jacobiano.* Per l'@eq:mtor-jacobian il pullback $q^*\omega_G$ è il prodotto di $\omega_{G/T}$ e $\omega_T$ per il determinante di $\operatorname{Ad}(t^{-1}) - 1$ su $\mathfrak{m}$. Lo calcoliamo su $\mathfrak{m}_{\mathbb{C}}$. Questo spazio è invariante per $T$ e è un complementare di $\mathfrak{t}_{\mathbb{C}}$, quindi è la somma degli $\mathfrak{g}_\alpha$ (@eq:mtor-root-spaces). Hanno dimensione $1$ (@prop:mtor-roots-a9), e $\operatorname{Ad}(t^{-1})$ agisce su $\mathfrak{g}_\alpha$ come $e^{-\alpha}(t)$. Quindi il determinante è
+*Lo Jacobiano.* Per l'@eq:mtor-jacobian il pullback $q^*\omega_G$ è il prodotto di $\omega_{G/T}$ e $\omega_T$ per il determinante di $\operatorname{Ad}(t^{-1}) - 1$ su $\mathfrak{m}$. Lo calcola su $\mathfrak{m}_{\mathbb{C}}$. Questo spazio è invariante per $T$ ed è un complementare di $\mathfrak{t}_{\mathbb{C}}$, quindi è la somma degli $\mathfrak{g}_\alpha$ (@eq:mtor-root-spaces). Hanno dimensione $1$ (@prop:mtor-roots-a9), e $\operatorname{Ad}(t^{-1})$ agisce su $\mathfrak{g}_\alpha$ come $e^{-\alpha}(t)$. Quindi il determinante è
 $$ \prod_{\alpha \in \Phi} (e^{-\alpha}(t) - 1) = \prod_{\alpha \in \Phi^+} |e^{-\alpha}(t) - 1|^2 = J(t) . $$
 
 *Il grado.* Sia $f$ una funzione liscia. Il grado di $q$ è $|W|$ (@eq:mtor-degree), quindi l'integrale di $q^*(f\omega_G)$ è $|W|$ volte l'integrale di $f\omega_G$ (@def:drc-degree). Con una costante $c > 0$, che raccoglie le tre masse totali, questo dà
@@ -76,7 +76,7 @@ $$ \int_{U(n)} f(g) \, dg = \frac{1}{n!\,(2\pi)^n}\int_{[0, 2\pi]^n} f(e^{i\thet
 :::
 
 ::: proof
-Sia $T$ il toro diagonale. La funzione $f$ su $T$ è continua e $W = S_n$ la lascia invariante, quindi per il @cor:mtor-classes essa si estende a un'unica funzione di classe continua, e è proprio $f(g)$. Le radici positive sono $\theta_j - \theta_k$ con $j < k$, e $|1 - e^{-i(\theta_j - \theta_k)}| = |e^{i\theta_j} - e^{i\theta_k}|$. Ora si usa l'@eq:wint-class con $|W| = n!$.
+Sia $T$ il toro diagonale. La funzione $f$ su $T$ è continua e $W = S_n$ la lascia invariante, quindi per il @cor:mtor-classes essa si estende a un'unica funzione di classe continua, ed è proprio $f(g)$. Le radici positive sono $\theta_j - \theta_k$ con $j < k$, e $|1 - e^{-i(\theta_j - \theta_k)}| = |e^{i\theta_j} - e^{i\theta_k}|$. Ora si usa l'@eq:wint-class con $|W| = n!$.
 :::
 
 Quindi gli angoli $(\theta_1, \dots, \theta_n)$, in un ordine casuale, hanno densità $\frac{1}{n!(2\pi)^n}\prod_{j<k} |e^{i\theta_j} - e^{i\theta_k}|^2$. Per $n = 2$ questa è $\frac{1}{4\pi^2}(1 - \cos(\theta_1 - \theta_2))$, vedi la @fig:wint-density.

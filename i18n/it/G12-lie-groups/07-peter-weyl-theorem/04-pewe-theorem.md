@@ -17,7 +17,7 @@ L'applicazione $a \mapsto R_ah$ è continua rispetto alla norma suprema, quindi 
 $$ f(g) = (R_gf)(e) = \langle v, R_gf \rangle . $$ {#eq:pewe-evaluation}
 :::
 
-Per un gruppo compatto il **teorema di Peter-Weyl** consta di tre parti.
+Per un gruppo compatto il **teorema di Peter-Weyl** è formato da tre parti.
 
 ::: theorem thm:pewe-peter-weyl (Peter e Weyl) {lean="none: the proof needs the spectral theorem for compact self-adjoint operators, which Mathlib does not have"}
 Sia $G$ un gruppo compatto.
@@ -32,11 +32,11 @@ Sia $G$ un gruppo compatto.
 $$ f = f_0 + \sum_j f_j , \qquad T_kf_0 = 0 , \quad f_j \in E_j , $$ {#eq:pewe-expansion}
 dove la serie converge in $L^2(G)$.
 
-Lo spazio $E_j$ consta di funzioni continue, poiché $f_j = \lambda_j^{-1}\,k * f_j$. È invariante per ogni $R_a$, perché $T_k$ commuta con $R_a$. Quindi $E_j \subseteq \mathcal{R}(G)$ per il @lem:pewe-finite.
+Lo spazio $E_j$ è formato da funzioni continue, poiché $f_j = \lambda_j^{-1}\,k * f_j$. È invariante per ogni $R_a$, perché $T_k$ commuta con $R_a$. Quindi $E_j \subseteq \mathcal{R}(G)$ per il @lem:pewe-finite.
 
-Sia $s_n = f_0 + f_1 + \dots + f_n$. Allora $T_ks_n = \lambda_1f_1 + \dots + \lambda_nf_n$ appartiene a $\mathcal{R}(G)$. Non affermiamo che $s_n$ converga uniformemente. Ma la parte 1 della @prop:pewe-convolution dà
+Sia $s_n = f_0 + f_1 + \dots + f_n$. Allora $T_ks_n = \lambda_1f_1 + \dots + \lambda_nf_n$ sta in $\mathcal{R}(G)$. Non affermiamo che $s_n$ converga uniformemente. Ma la parte 1 della @prop:pewe-convolution dà
 $$ \lVert k * f - T_ks_n \rVert_\infty = \lVert k * (f - s_n) \rVert_\infty \le \lVert k \rVert\,\lVert f - s_n \rVert \to 0 . $$
-Quindi $\lVert f - T_ks_n \rVert_\infty \le 2\varepsilon$ per $n$ sufficientemente grande. Se gli autovaluri sono in numero finito, prendi l'ultimo $s_n$.
+Quindi $\lVert f - T_ks_n \rVert_\infty \le 2\varepsilon$ per $n$ abbastanza grande. Se gli autovaluri sono in numero finito, prendi l'ultimo $s_n$.
 
 2\. $C(G)$ è denso in $L^2(G)$ per il @thm:rmk-cc-dense, e $\lVert \cdot \rVert \le \lVert \cdot \rVert_\infty$.
 
@@ -50,7 +50,7 @@ Lo spazio $L^2(G)$ come una successione di blocchi quadrati, un blocco per ogni 
 :::
 
 ::: example ex:pewe-circle-theorem (La circonferenza)
-Per $G = U(1)$ le funzioni rappresentanti sono i polinomi trigonometrici (@ex:pewe-circle-coefficients). Quindi il teorema afferma che sono densi nelle funzioni continue di periodo $2\pi$ e in $L^2$. Questo è il teorema di Weierstrass (@cor:sw-trigonometric), e è la ragione per cui le funzioni $e^{imt}$ sono complete (@thm:hilb-trig-complete).
+Per $G = U(1)$ le funzioni rappresentanti sono i polinomi trigonometrici (@ex:pewe-circle-coefficients). Quindi il teorema afferma che sono densi nelle funzioni continue di periodo $2\pi$ e in $L^2$. Questo è il teorema di Weierstrass (@cor:sw-trigonometric), ed è la ragione per cui le funzioni $e^{imt}$ sono complete (@thm:hilb-trig-complete).
 :::
 
 ::: example ex:pewe-p-adic (I numeri $p$-adici interi)

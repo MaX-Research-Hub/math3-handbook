@@ -12,7 +12,7 @@ Un toro massimale $T$ agisce sull'algebra di Lie di $G$ con $\operatorname{Ad}$.
 Sia $T$ un toro massimale di un gruppo di Lie compatto connesso $G$. Per $\lambda \in X^*(T)$ sia $\mathfrak{g}_\lambda$ lo spazio dei $Z \in \mathfrak{g}_{\mathbb{C}}$ tali che $\operatorname{Ad}(t)Z = e^\lambda(t)Z$ per ogni $t \in T$. Una **radice di un gruppo di Lie compatto** $G$ rispetto a $T$ è un peso $\alpha \ne 0$ con $\mathfrak{g}_\alpha \ne 0$. L'insieme delle radici è $\Phi$.
 :::
 
-Gli operatori $\operatorname{Ad}(t)$ sono unitari rispetto a un prodotto scalare hermitiano su $\mathfrak{g}_{\mathbb{C}}$ (per il @thm:lhaa-averaging) e commutano tra loro. Per il @thm:spec-commuting esiste una base di autovettori comuni. Per ognuno di essi l'autovalore è un omomorfismo continuo $T \to U(1)$, quindi è del tipo $e^\lambda$. Lo spazio relativo a $\lambda = 0$ è costituito dagli elementi $Z$ con $[\mathfrak{t}, Z] = 0$. Le loro parti reale e immaginaria commutano con $\mathfrak{t}$ e $\mathfrak{t}$ è abeliana massimale. Quindi questo spazio è $\mathfrak{t}_{\mathbb{C}}$ e
+Gli operatori $\operatorname{Ad}(t)$ sono unitari rispetto a un prodotto scalare hermitiano su $\mathfrak{g}_{\mathbb{C}}$ (per il @thm:lhaa-averaging) e commutano tra loro. Per il @thm:spec-commuting esiste una base di autovettori comuni. Per ognuno di essi l'autovalore è un omomorfismo continuo $T \to U(1)$, quindi è del tipo $e^\lambda$. Lo spazio relativo a $\lambda = 0$ è formato dagli elementi $Z$ con $[\mathfrak{t}, Z] = 0$. Le loro parti reale e immaginaria commutano con $\mathfrak{t}$ e $\mathfrak{t}$ è abeliana massimale. Quindi questo spazio è $\mathfrak{t}_{\mathbb{C}}$ e
 $$ \mathfrak{g}_{\mathbb{C}} = \mathfrak{t}_{\mathbb{C}} \oplus \bigoplus_{\alpha \in \Phi} \mathfrak{g}_\alpha , \qquad [H, Z] = \alpha(H)Z \;\; \text{per } H \in \mathfrak{t}_{\mathbb{C}} , \; Z \in \mathfrak{g}_\alpha . $$ {#eq:mtor-root-spaces}
 Le radici assumono valori reali su $i\mathfrak{t}$. Sia $\sigma(X + iY) = X - iY$ per $X, Y \in \mathfrak{g}$. L'applicazione $\operatorname{Ad}(t)$ commuta con $\sigma$ e $\overline{e^\alpha(t)} = e^{-\alpha}(t)$. Quindi $\sigma\mathfrak{g}_\alpha = \mathfrak{g}_{-\alpha}$ e, insieme a $\alpha$, anche $-\alpha$ è una radice.
 
@@ -20,11 +20,11 @@ Un elemento $t \in T$ è centrale esattamente quando $\operatorname{Ad}(t) = 1$ 
 $$ Z(G) = \{ t \in T : e^\alpha(t) = 1 \text{ per ogni } \alpha \in \Phi \} . $$ {#eq:mtor-center-roots}
 
 ::: example ex:mtor-su3-roots (Gruppi unitari)
-Sia $G = U(n)$, quindi $\mathfrak{g}_{\mathbb{C}} = M(n, \mathbb{C})$ (@eq:gliea-skew-hermitian). Sia $E_{jk}$ la matrice con uno $1$ in posizione $(j, k)$ e zeri altrove. Per $t = \operatorname{diag}(e^{i\theta_1}, \dots, e^{i\theta_n})$ si ha $tE_{jk}t^{-1} = e^{i(\theta_j - \theta_k)}E_{jk}$. Quindi le radici sono le differenze $\theta_j - \theta_k$ con $j \ne k$. Sono $n(n - 1)$. Lo stesso vale per $SU(n)$, dove $\mathfrak{g}_{\mathbb{C}}$ è costituito dalle matrici di traccia $0$. Per $SU(3)$ ci sono sei radici (@fig:mtor-roots), e $\dim SU(3) = 2 + 6$.
+Sia $G = U(n)$, quindi $\mathfrak{g}_{\mathbb{C}} = M(n, \mathbb{C})$ (@eq:gliea-skew-hermitian). Sia $E_{jk}$ la matrice con uno $1$ in posizione $(j, k)$ e zeri altrove. Per $t = \operatorname{diag}(e^{i\theta_1}, \dots, e^{i\theta_n})$ si ha $tE_{jk}t^{-1} = e^{i(\theta_j - \theta_k)}E_{jk}$. Quindi le radici sono le differenze $\theta_j - \theta_k$ con $j \ne k$. Sono $n(n - 1)$. Lo stesso vale per $SU(n)$, dove $\mathfrak{g}_{\mathbb{C}}$ è formato dalle matrici di traccia $0$. Per $SU(3)$ ci sono sei radici (@fig:mtor-roots), e $\dim SU(3) = 2 + 6$.
 :::
 
 ::: figure fig:mtor-roots {fig=g12-mtor-roots width=1.0}
-Le radici di $SU(3)$, $Sp(2)$ e $SO(4)$. Ognuna coppia $\pm\alpha$ appartiene a un sottogruppo che è un'immagine di $SU(2)$. Ci sono quindi tre, quattro e due questi sottogruppi. Le due coppie di $SO(4)$ sono ortogonali, e i loro sottogruppi commutano tra loro.
+Le radici di $SU(3)$, $Sp(2)$ e $SO(4)$. Ognuna coppia $\pm\alpha$ sta in un sottogruppo che è un'immagine di $SU(2)$. Ci sono quindi tre, quattro e due questi sottogruppi. Le due coppie di $SO(4)$ sono ortogonali, e i loro sottogruppi commutano tra loro.
 :::
 
 ## Le radici di A9
@@ -42,7 +42,7 @@ Sia $G$ un gruppo di Lie compatto connesso con $\mathfrak{g} = \mathfrak{z} \opl
 :::
 
 ::: proof
-*Parte 1.* Se $\mathfrak{s} = 0$, allora $\mathfrak{g}$ è abeliana, quindi $G$ è abeliana per il @cor:gliea-center e è un toro. Se $G$ è un toro, allora $T = G$ e $\Phi$ è vuoto per l'@eq:mtor-root-spaces. Se $\Phi$ è vuoto, allora $\mathfrak{g} = \mathfrak{t}$ è abeliana e $\mathfrak{s} = 0$.
+*Parte 1.* Se $\mathfrak{s} = 0$, allora $\mathfrak{g}$ è abeliana, quindi $G$ è abeliana per il @cor:gliea-center ed è un toro. Se $G$ è un toro, allora $T = G$ e $\Phi$ è vuoto per l'@eq:mtor-root-spaces. Se $\Phi$ è vuoto, allora $\mathfrak{g} = \mathfrak{t}$ è abeliana e $\mathfrak{s} = 0$.
 
 *Parte 2.* La forma di Killing di $\mathfrak{s}_{\mathbb{C}}$ è l'estensione bilineare complessa di quella di $\mathfrak{s}$, quindi è non degenere. Per il @thm:kill-cartan-semisimple $\mathfrak{s}_{\mathbb{C}}$ è semisemplice. La sottoalgebra $\mathfrak{t} + \mathfrak{z}$ è abeliana, quindi $\mathfrak{z} \subseteq \mathfrak{t}$. Se $H = Z + S \in \mathfrak{t}$ con $Z \in \mathfrak{z}$ e $S \in \mathfrak{s}$, allora $S = H - Z \in \mathfrak{t}$. Quindi $\mathfrak{t} = \mathfrak{z} \oplus \mathfrak{t}_{\mathfrak{s}}$.
 
@@ -68,27 +68,27 @@ Sia $\alpha \in \Phi$.
 2. Esiste un omomorfismo di gruppi di Lie $\varphi_\alpha \colon SU(2) \to G$ la cui derivata, estesa a $\mathfrak{sl}(2, \mathbb{C})$, manda le matrici $H, E, F$ dell'@eq:lgp-sl2-brackets in $\alpha^\vee, E, F$. soddisfa
 $$ \varphi_\alpha(d(t)) = \exp(it\alpha^\vee) . $$ {#eq:mtor-phi-torus}
    Quindi $\alpha^\vee \in X_*(T)$.
-3. Per $J$ come nell'@eq:mtor-j l'elemento $n_\alpha = \varphi_\alpha(J)$ appartiene a $N(T)$, e la sua classe in $W$ agisce su $i\mathfrak{t}$ come $s_\alpha$.
+3. Per $J$ come nell'@eq:mtor-j l'elemento $n_\alpha = \varphi_\alpha(J)$ sta in $N(T)$, e la sua classe in $W$ agisce su $i\mathfrak{t}$ come $s_\alpha$.
 4. Per $\beta \in \Phi$ il numero $\beta(\alpha^\vee)$ è un intero, e $s_\alpha\beta = \beta - \beta(\alpha^\vee)\alpha$ è una radice.
 :::
 
 ::: proof
-*Parte 1.* Sia $E = Y + iZ \ne 0$ un elemento di $\mathfrak{g}_\alpha$ con $Y, Z \in \mathfrak{g}$. Allora $\sigma E = Y - iZ \in \mathfrak{g}_{-\alpha}$ e $c = B(E, \sigma E) = \langle Y, Y \rangle + \langle Z, Z \rangle > 0$. L'elemento $D = [E, \sigma E]$ commuta con $\mathfrak{t}$, quindi appartiene a $\mathfrak{t}_{\mathbb{C}}$. Inoltre $\sigma D = [\sigma E, E] = -D$, quindi $D \in i\mathfrak{t}$. Per $H \in i\mathfrak{t}$
+*Parte 1.* Sia $E = Y + iZ \ne 0$ un elemento di $\mathfrak{g}_\alpha$ con $Y, Z \in \mathfrak{g}$. Allora $\sigma E = Y - iZ \in \mathfrak{g}_{-\alpha}$ e $c = B(E, \sigma E) = \langle Y, Y \rangle + \langle Z, Z \rangle > 0$. L'elemento $D = [E, \sigma E]$ commuta con $\mathfrak{t}$, quindi sta in $\mathfrak{t}_{\mathbb{C}}$. Inoltre $\sigma D = [\sigma E, E] = -D$, quindi $D \in i\mathfrak{t}$. Per $H \in i\mathfrak{t}$
 $$ B(H, [E, \sigma E]) = -B([E, H], \sigma E) = \alpha(H)B(E, \sigma E) = c\,\alpha(H) . $$
 Quindi $(H, D) = -c\,\alpha(H)$, il che significa che $D = -cH_\alpha$. Ponendo $F = -\sigma E$ ottieni $[E, F] = cH_\alpha$ con $c > 0$. Moltiplicando $E$ per un numero reale $r$, anche $c$ viene moltiplicato per $r^2$. Così si può raggiungere il valore $c = 2/(H_\alpha, H_\alpha)$. Le altre due parentesi valgono perché $\pm\alpha(\alpha^\vee) = \pm2$.
 
 *Parte 2.* Per la parte 1 esiste un omomorfismo $\psi \colon \mathfrak{sl}(2, \mathbb{C}) \to \mathfrak{g}_{\mathbb{C}}$ di algebre di Lie complesse con questi valori. Una base di $\mathfrak{su}(2)$ è $iH$, $E - F$, $i(E + F)$, con le matrici standard. Le loro immagini sono
 $$ i\alpha^\vee \in \mathfrak{t} , \qquad E + \sigma E = 2Y \in \mathfrak{g} , \qquad i(E - \sigma E) = -2Z \in \mathfrak{g} . $$
-Quindi $\psi$ applicazione $\mathfrak{su}(2)$ in $\mathfrak{g}$. Poiché $SU(2) \cong S^3$ è semplicemente connesso, il @thm:lcor-integrate fornisce $\varphi_\alpha$. Ora $d(t) = \exp(itH)$ viene mandato in $\exp(it\alpha^\vee)$. Per $t = 2\pi$ ottieni $\varphi_\alpha(I) = e$, quindi $\alpha^\vee \in X_*(T)$.
+Quindi $\psi$ applicazione $\mathfrak{su}(2)$ in $\mathfrak{g}$. Poiché $SU(2) \cong S^3$ è semplicemente connesso, il @thm:lcor-integrate dà $\varphi_\alpha$. Ora $d(t) = \exp(itH)$ viene mandato in $\exp(it\alpha^\vee)$. Per $t = 2\pi$ ottieni $\varphi_\alpha(I) = e$, quindi $\alpha^\vee \in X_*(T)$.
 
 *Parte 3.* Le potenze della matrice $J$ sono $J^2 = -I$, $J^3 = -J$, quindi $\exp(sJ) = \cos s\,I + \sin s\,J$ e $J = \exp(\frac\pi2J)$. Inoltre $J = E - F$. Quindi $n_\alpha = \exp\big( \frac\pi2(E - F) \big)$ in $G$. Sia $H \in i\mathfrak{t}$ con $\alpha(H) = 0$. Allora $H$ commuta con $E$ e $F$, quindi $\operatorname{Ad}(n_\alpha)H = H$. In $SU(2)$ si ha $J\operatorname{diag}(1, -1)J^{-1} = -\operatorname{diag}(1, -1)$, quindi $\operatorname{Ad}(n_\alpha)\alpha^\vee = -\alpha^\vee$. Questi $H$ e $\alpha^\vee$ generano $i\mathfrak{t}$, e $s_\alpha$ assume gli stessi valori su di essi. Quindi $\operatorname{Ad}(n_\alpha) = s_\alpha$ su $i\mathfrak{t}$. In particolare $\operatorname{Ad}(n_\alpha)\mathfrak{t} = \mathfrak{t}$ e $n_\alpha \in N(T)$.
 
 *Parte 4.* Si ha $\beta \in X^*(T)$ e $\alpha^\vee \in X_*(T)$, quindi $\beta(\alpha^\vee)$ è un intero. Per $n \in N(T)$ con classe $w$, l'applicazione $\operatorname{Ad}(n)$ manda $\mathfrak{g}_\beta$ in $\mathfrak{g}_{w\beta}$. Quindi $W$ permuta le radici. Infine $(s_\alpha\beta)(H) = \beta(s_\alpha H) = \beta(H) - \alpha(H)\beta(\alpha^\vee)$.
 :::
 
-La coradice non dipende dal prodotto scalare: appartiene alla retta $[\mathfrak{g}_\alpha, \mathfrak{g}_{-\alpha}]$, e $\alpha(\alpha^\vee) = 2$. Quindi è l'elemento $h_\alpha$ di A9.
+La coradice non dipende dal prodotto scalare: sta nella retta $[\mathfrak{g}_\alpha, \mathfrak{g}_{-\alpha}]$, e $\alpha(\alpha^\vee) = 2$. Quindi è l'elemento $h_\alpha$ di A9.
 
-Esiste un secondo modo per vedere la parte 4. Il gruppo $SU(2)$ agisce su $\mathfrak{g}_{\mathbb{C}}$ con $\operatorname{Ad} \circ \varphi_\alpha$, e $d(t)$ agisce su $\mathfrak{g}_\beta$ con $e^{i\beta(\alpha^\vee)t}$. Quindi $\beta(\alpha^\vee)$ è un peso di qualche $V_m$ (@thm:sutw-irreducible). I pesi di $V_m$ sono interi e sono simmetrici rispetto a $0$. Ciò fornisce le stringhe di radici di A9.
+Esiste un secondo modo per vedere la parte 4. Il gruppo $SU(2)$ agisce su $\mathfrak{g}_{\mathbb{C}}$ con $\operatorname{Ad} \circ \varphi_\alpha$, e $d(t)$ agisce su $\mathfrak{g}_\beta$ con $e^{i\beta(\alpha^\vee)t}$. Quindi $\beta(\alpha^\vee)$ è un peso di qualche $V_m$ (@thm:sutw-irreducible). I pesi di $V_m$ sono interi e sono simmetrici rispetto a $0$. Ciò dà le stringhe di radici di A9.
 
 ::: example ex:mtor-coroots (Due verifiche del fattore)
 *$U(n)$.* Per $\alpha = \theta_j - \theta_k$ prendi $E = E_{jk}$. Allora $\sigma E = -E_{kj}$, poiché $\sigma Z = -Z^*$. Quindi $F = E_{kj}$ e $\alpha^\vee = E_{jj} - E_{kk}$. L'applicazione $\varphi_\alpha$ inserisce una matrice di $SU(2)$ nelle righe e colonne $j, k$. È iniettiva, e $n_\alpha$ scambia le componenti $j$ e $k$ degli elementi di $T$.

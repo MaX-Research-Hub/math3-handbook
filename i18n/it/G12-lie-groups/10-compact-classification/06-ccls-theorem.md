@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Restano due domande. Un gruppo compatto connesso è determinato dal suo dato radicale? E ogni dato radicale appartiene a un gruppo? Per i tori le risposte sono facili: il dato è un reticolo senza radici, e un reticolo $X^\vee$ dà il toro $iV/2\pi iX^\vee$ con $V = X^\vee \otimes \mathbb{R}$. Ora aggiungiamo le radici.
+Restano due domande. Un gruppo compatto connesso è determinato dal suo dato radicale? E ogni dato radicale sta in un gruppo? Per i tori le risposte sono facili: il dato è un reticolo senza radici, e un reticolo $X^\vee$ dà il toro $iV/2\pi iX^\vee$ con $V = X^\vee \otimes \mathbb{R}$. Ora aggiungiamo le radici.
 
 ## Unicità
 
@@ -18,7 +18,7 @@ Siano $G$ e $G_1$ gruppi di Lie compatti e connessi con tori massimali $T$ e $T_
 :::
 
 ::: proof
-Il piano è il seguente. Il teorema di isomorfismo esteso fornisce un isomorfismo delle algebre di Lie complesse. Scegli i vettori radicali in modo che esso mandi $\mathfrak{g}$ in $\mathfrak{g}_1$. Poi i reticoli mostrano che quest'isomorfismo scende dai gruppi rivestenti universali a $G$ e $G_1$.
+Il piano è il seguente. Il teorema di isomorfismo esteso dà un isomorfismo delle algebre di Lie complesse. Scegli i vettori radicali in modo che esso mandi $\mathfrak{g}$ in $\mathfrak{g}_1$. Poi i reticoli mostrano che quest'isomorfismo scende dai gruppi rivestenti universali a $G$ e $G_1$.
 
 *Parte 1, le algebre di Lie.* Estendiamo $f$ a un isomorfismo lineare $i\mathfrak{t} \to i\mathfrak{t}_1$. Manda le coroots di $G$ in quelle di $G_1$. Manda inoltre $i\mathfrak{z}$ in $i\mathfrak{z}_1$, perché questi sono gliinsiemi degli zeri comuni di tutte le radici. Sia $\{\alpha_1, \dots, \alpha_\ell\}$ una base di $\Phi$. Gli elementi $\beta_i = f_*\alpha_i$ formano una base delle radici di $G_1$, e $f_*$ dà un isomorfismo di sistemi radicali. Per il @thm:mtor-su2-root esistono $E_i \in \mathfrak{g}_{\alpha_i}$ tali che $F_i = -\sigma E_i$ soddisfi $[E_i, F_i] = \alpha_i^\vee$. Scegli $E'_i$ e $F'_i = -\sigma_1E'_i$ per $\beta_i$ nello stesso modo, dove $\sigma_1$ è la coniugazione di $(\mathfrak{g}_1)_{\mathbb{C}}$. Per il @thm:ccls-isomorphism esiste un isomorfismo $g \colon \mathfrak{s}_{\mathbb{C}} \to (\mathfrak{s}_1)_{\mathbb{C}}$ con $E_i \mapsto E'_i$ e $F_i \mapsto F'_i$. Se $\Phi = \varnothing$, tutte e due le algebre sono $0$.
 
@@ -62,7 +62,7 @@ Sia $L$ un'algebra di Lie complessa semisemplice, con $H$, $\mathfrak{u}$ e $\ma
 Per il @thm:lhaa-compact-algebra esiste un gruppo di Lie compatto con algebra di Lie $\mathfrak{u}$, il cui centro è $0$. La sua componente dell'identità ha un gruppo rivestente universale compatto $G$ (@thm:ccls-weyl-finite). Le radici coincidono per la @prop:mtor-roots-a9.
 :::
 
-::: theorem thm:ccls-existence (Ogni dato radicale appartiene a un gruppo) {lean="none: the proof is long and is left to a later pass"}
+::: theorem thm:ccls-existence (Ogni dato radicale sta in un gruppo) {lean="none: the proof is long and is left to a later pass"}
 Per ogni dato radicale $(X, \Phi, X^\vee, \Phi^\vee)$ esiste un gruppo di Lie compatto e connesso il cui dato radicale gli è isomorfo. (Se $\Phi$ ha una parte di tipo $E_6$, $E_7$, $E_8$ o $F_4$, la dimostrazione usa il teorema di Serre che A9 enuncia senza dimostrazione.)
 :::
 
@@ -73,13 +73,13 @@ Se $\Phi = \emptyset$, allora $\Phi^\vee = \emptyset$, e il toro $iV/2\pi iX^\ve
 
 *Il gruppo rivestente.* Per il @cor:ccls-compact-group esiste un gruppo compatto e semplicemente connesso $\widetilde S$ con questa algebra di Lie complessa. Sia $T_S$ il suo toro massimale con radici $\Phi$. Sia $V = X^\vee \otimes \mathbb{R} = V_0 \oplus V_1$ come nel @lem:ccls-datum-space. Lo spazio $V_1$ è duale di $E$, quindi lo si può identificare con $i\mathfrak{t}_S$ in modo che gli elementi $\alpha^\vee \in \Phi^\vee$ siano le coroots. Allora $\widehat G = iV_0 \times \widetilde S$ è un gruppo di Lie con algebra di Lie $iV_0 \oplus \mathfrak{s}$, e $iV$ è una sottoalgebra abeliana massima di essa. Sia $\Gamma = \{ \widehat{\exp}(2\pi iv) : v \in X^\vee \}$.
 
-*$\Gamma$ è centrale e discreto.* Per $v = v_0 + v_1 \in X^\vee$ e $\alpha \in \Phi$ si ha $\alpha(v_1) = \alpha(v) \in \mathbb{Z}$, quindi $\exp(2\pi iv_1) \in Z(\widetilde S)$ per il @thm:ccls-center. Quindi $\Gamma$ è centrale. L'applicazione $v \mapsto \widehat{\exp}(2\pi iv)$ da $V$ al sottogruppo chiuso $iV_0 \times T_S$ è un rivestimento con nucleo $\{0\} \times X_*(T_S)$. Questo è $\mathbb{Z}\Phi^\vee$ per il @lem:ccls-simply-connected-lattice. Il reticolo $X^\vee$ contiene $\mathbb{Z}\Phi^\vee$ e è discreto in $V$. Quindi la sua immagine $\Gamma$ è discreta.
+*$\Gamma$ è centrale e discreto.* Per $v = v_0 + v_1 \in X^\vee$ e $\alpha \in \Phi$ si ha $\alpha(v_1) = \alpha(v) \in \mathbb{Z}$, quindi $\exp(2\pi iv_1) \in Z(\widetilde S)$ per il @thm:ccls-center. Quindi $\Gamma$ è centrale. L'applicazione $v \mapsto \widehat{\exp}(2\pi iv)$ da $V$ al sottogruppo chiuso $iV_0 \times T_S$ è un rivestimento con nucleo $\{0\} \times X_*(T_S)$. Questo è $\mathbb{Z}\Phi^\vee$ per il @lem:ccls-simply-connected-lattice. Il reticolo $X^\vee$ contiene $\mathbb{Z}\Phi^\vee$ ed è discreto in $V$. Quindi la sua immagine $\Gamma$ è discreta.
 
 *Il gruppo.* Sia $G = \widehat G/\Gamma$. È un gruppo di Lie connesso con algebra di Lie $iV_0 \oplus \mathfrak{s}$. L'immagine $T$ di $iV$ è isomorfa a $iV/2\pi iX^\vee$, quindi è un toro. $G$ è il prodotto di $T$ e dell'immagine di $\widetilde S$, tutti e due compatti. Quindi $G$ è compatto, e $T$ è un toro massimale. Per $H \in V$ si ha $\exp(2\pi iH) = e$ in $G$ esattamente quando $\widehat{\exp}(2\pi iH) \in \Gamma$. Questo significa che $H \in X^\vee + \mathbb{Z}\Phi^\vee = X^\vee$. Quindi $X_*(T) = X^\vee$, e $X^*(T) = X$. Le radici di $G$ sono quelle di $\widetilde S$, estese con $0$ su $V_0$. Sono gli elementi di $\Phi$, e le coroots sono quelle di $\Phi^\vee$.
 :::
 
 ::: theorem thm:ccls-classification (Classificazione dei gruppi di Lie compatti e connessi) {lean="none: the proof needs the uniqueness and existence theorems for root data, which this library has not stated yet"}
-Il dato radicale fornisce una biiezione tra le classi di isomorfismo dei gruppi di Lie compatti e connessi e le classi di isomorfismo dei dati radicali. Sia $G$ un gruppo con dato radicale $(X, \Phi, X^\vee, \Phi^\vee)$. Allora:
+Il dato radicale dà una biiezione tra le classi di isomorfismo dei gruppi di Lie compatti e connessi e le classi di isomorfismo dei dati radicali. Sia $G$ un gruppo con dato radicale $(X, \Phi, X^\vee, \Phi^\vee)$. Allora:
 
 1. $\dim G$ è il rango di $X$ più $|\Phi|$.
 2. $G$ è un toro esattamente quando $\Phi$ è vuoto. È semisemplice esattamente quando $\Phi$ genera $X \otimes \mathbb{R}$.

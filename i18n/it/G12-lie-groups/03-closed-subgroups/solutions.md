@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Verifica se hai capito
 
 ::: answer chk:gsub-opening
-1. Il punto $(t, 3t/5)$ appartiene a $\mathbb{Z}^2$ per la prima volta quando $t = 5$. Quindi la retta compie $5$ giri nella prima direzione e $3$ giri nella seconda.
+1. Il punto $(t, 3t/5)$ sta in $\mathbb{Z}^2$ per la prima volta quando $t = 5$. Quindi la retta compie $5$ giri nella prima direzione e $3$ giri nella seconda.
 2. $n = 12$, con altezza $-0.0294$.
 3. Non è chiuso. La sua chiusura è la circonferenza di tutti i punti $(t, 0)$.
 :::
@@ -27,7 +27,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:gsub-quotients
-1. Un laterale è costituito da tutte le matrici con un dato determinante. La dimensione è $1$ e il gruppo è $\mathbb{R}^\times$, per il $\det$ e per la parte 2 del @cor:gsub-quotient-group.
+1. Un laterale è formato da tutte le matrici con un dato determinante. La dimensione è $1$ e il gruppo è $\mathbb{R}^\times$, per il $\det$ e per la parte 2 del @cor:gsub-quotient-group.
 2. $\mathfrak{h} = \mathfrak{g}$, quindi $G/H$ ha dimensione $0$. È un insieme discreto di punti.
 3. L'omomorfismo $z \mapsto |z|$ da $\mathbb{C}^*$ su $\mathbb{R}_{>0}$.
 :::
@@ -65,7 +65,7 @@ reviewed_by: ""
 ## Esercizi
 
 ::: solution exr:gsub-slopes
-Il punto $(t, t/2)$ sta in $\mathbb{Z}^2$ esattamente quando $t$ è un multiplo di $2$. Quindi la retta di pendenza $1/2$ è una circonferenza di lunghezza $\sqrt{4 + 1} = \sqrt 5$, e è la propria chiusura. Il numero $\pi$ non è razionale, quindi le altezze $n\pi$ modulo $1$ sono tutte diverse. L'argomentazione dell'@ex:gsub-closures usava solo questo, quindi la chiusura della retta di pendenza $\pi$ è $T^2$.
+Il punto $(t, t/2)$ sta in $\mathbb{Z}^2$ esattamente quando $t$ è un multiplo di $2$. Quindi la retta di pendenza $1/2$ è una circonferenza di lunghezza $\sqrt{4 + 1} = \sqrt 5$, ed è la propria chiusura. Il numero $\pi$ non è razionale, quindi le altezze $n\pi$ modulo $1$ sono tutte diverse. Il ragionamento dell'@ex:gsub-closures usava solo questo, quindi la chiusura della retta di pendenza $\pi$ è $T^2$.
 :::
 
 ::: solution exr:gsub-stiefel-dimensions
@@ -73,7 +73,7 @@ $\dim O(4) - \dim O(2) = 6 - 1 = 5$ e $\dim U(3) - \dim U(1) = 9 - 1 = 8$. Conta
 :::
 
 ::: solution exr:gsub-su3-so3
-$SO(3)$ è chiuso in $SU(3)$, quindi $SU(3)/SO(3)$ è una varietà di dimensione $8 - 3 = 5$. È l'immagine di uno spazio compatto, quindi è compatto. Lo spazio tangente è $\mathfrak{su}(3)/\mathfrak{so}(3)$. Una matrice $X = A + iB$ con $A, B$ reali appartiene a $\mathfrak{su}(3)$ esattamente quando $A$ è antisimmetrica e $B$ è simmetrica con traccia $0$. Quindi lo spazio tangente è isomorfo allo spazio delle matrici simmetriche reali $B$ con traccia $0$.
+$SO(3)$ è chiuso in $SU(3)$, quindi $SU(3)/SO(3)$ è una varietà di dimensione $8 - 3 = 5$. È l'immagine di uno spazio compatto, quindi è compatto. Lo spazio tangente è $\mathfrak{su}(3)/\mathfrak{so}(3)$. Una matrice $X = A + iB$ con $A, B$ reali sta in $\mathfrak{su}(3)$ esattamente quando $A$ è antisimmetrica e $B$ è simmetrica con traccia $0$. Quindi lo spazio tangente è isomorfo allo spazio delle matrici simmetriche reali $B$ con traccia $0$.
 :::
 
 ::: solution exr:gsub-stabilizers-so3
@@ -109,7 +109,7 @@ L'applicazione $(p, v) \mapsto p$ è $A \mapsto Ae_1$, un fibrato principale con
 :::
 
 ::: solution exr:gsub-so12
-Il gruppo conserva $c = x_0^2 - x_1^2 - x_2^2$. Per il @thm:gsub-polar è generato da $K = S(O(1) \times O(2))$ e dagli boost $e^X$. La matrice $D = \operatorname{diag}(-1, 1, -1)$ appartiene a $SO(1, 2)$. Le rotazioni di $(x_1, x_2)$ e i boost portano ogni punto in un punto con $x_2 = 0$ e poi lungo un'iperbole o un semidritto del piano di $x_0, x_1$. Troviamo così queste orbite:
+Il gruppo conserva $c = x_0^2 - x_1^2 - x_2^2$. Per il @thm:gsub-polar è generato da $K = S(O(1) \times O(2))$ e dagli boost $e^X$. La matrice $D = \operatorname{diag}(-1, 1, -1)$ sta in $SO(1, 2)$. Le rotazioni di $(x_1, x_2)$ e i boost portano ogni punto in un punto con $x_2 = 0$ e poi lungo un'iperbole o un semidritto del piano di $x_0, x_1$. Troviamo così queste orbite:
 
 | orbita | punto | stabilizzatore |
 | --- | --- | --- |
@@ -120,11 +120,11 @@ Il gruppo conserva $c = x_0^2 - x_1^2 - x_2^2$. Per il @thm:gsub-polar è genera
 
 La matrice $D$ scambia i due fogli e i due semi coni. Una matrice che fissa $(\sqrt c, 0, 0)$ manda il piano $x_0 = 0$ in se stessa, quindi è $\operatorname{diag}(1, B)$ con $B \in SO(2)$. Una matrice che fissa $(0, 0, \sqrt{-c})$ è $\operatorname{diag}(B, 1)$ con $B \in SO(1, 1)$. Sia $A$ una matrice che fissa $v = (1, 1, 0)$. Allora $A$ manda il piano $v^\perp$, generato da $v$ ed $e_2$, in se stesso, e $Ae_2 = \varepsilon e_2 + sv$ con $\varepsilon = \pm 1$. Sia $w = (1, -1, 0)$. I prodotti di $Aw$ con se stesso, con $v$ e con $Ae_2$ sono $0$, $2$ e $0$. Ponendo $Aw = \alpha v + \beta w + \gamma e_2$, il secondo dà $\beta = 1$, il terzo $\gamma = 2\varepsilon s$ e il primo $4\alpha = \gamma^2$. Quindi $\alpha = s^2$ e $\det A = \varepsilon$ dà $\varepsilon = 1$. Queste matrici formano un gruppo isomorfo a $\mathbb{R}$, parametrizzato da $s$.
 
-La componente dell'identità non scambia i fogli. Le sue orbite sono $\{0\}$, i singoli fogli per $c > 0$, i due semi coni e gli iperboloidi con $c < 0$. Per questi ultimi lo stabilizzatore è la componente dell'identità di $SO(1, 1)$, che è isomorfa a $\mathbb{R}$. Gli altri stabilizzatori nella tabella appartengono alla componente dell'identità, tranne per $c = 0$ nel punto $0$.
+La componente dell'identità non scambia i fogli. Le sue orbite sono $\{0\}$, i singoli fogli per $c > 0$, i due semi coni e gli iperboloidi con $c < 0$. Per questi ultimi lo stabilizzatore è la componente dell'identità di $SO(1, 1)$, che è isomorfa a $\mathbb{R}$. Gli altri stabilizzatori nella tabella stanno nella componente dell'identità, tranne per $c = 0$ nel punto $0$.
 :::
 
 ::: solution exr:gsub-sp-u
-Sia $A \in Sp(2n, \mathbb{R}) \cap O(2n)$. Da $A^{\mathsf{T}}J_nA = J_n$ e $A^{\mathsf{T}} = A^{-1}$ si ricava $J_nA = AJ_n$. Scrivi un vettore di $\mathbb{R}^{2n}$ come $(x, y)$ e identificalo con $x + iy \in \mathbb{C}^n$. Allora $J_n(x, y) = (y, -x)$ è il prodotto per $-i$. Quindi le matrici ortogonali che commutano con $J_n$ sono le applicazioni lineari complesse che conservano $|x|^2 + |y|^2$, cioè $U(n)$. Viceversa, ognuna di queste applicazioni soddisfa $A^{\mathsf{T}}J_nA = J_n$. Il gruppo $Sp(2n, \mathbb{R})$ è definito da equazioni polinomiali e è stabile rispetto ad $A \mapsto A^{\mathsf{T}}$. Quindi per il @thm:gsub-polar $K = U(n)$ è un sottogruppo compatto massimale, e $Sp(2n, \mathbb{R}) \cong U(n) \times \mathfrak{p}$. Quindi è connesso con gruppo fondamentale $\pi_1(U(n)) \cong \mathbb{Z}$. Infine, $\dim \mathfrak{p} = n(2n + 1) - n^2 = n^2 + n$.
+Sia $A \in Sp(2n, \mathbb{R}) \cap O(2n)$. Da $A^{\mathsf{T}}J_nA = J_n$ e $A^{\mathsf{T}} = A^{-1}$ si ricava $J_nA = AJ_n$. Scrivi un vettore di $\mathbb{R}^{2n}$ come $(x, y)$ e identificalo con $x + iy \in \mathbb{C}^n$. Allora $J_n(x, y) = (y, -x)$ è il prodotto per $-i$. Quindi le matrici ortogonali che commutano con $J_n$ sono le applicazioni lineari complesse che conservano $|x|^2 + |y|^2$, cioè $U(n)$. Viceversa, ognuna di queste applicazioni soddisfa $A^{\mathsf{T}}J_nA = J_n$. Il gruppo $Sp(2n, \mathbb{R})$ è definito da equazioni polinomiali ed è stabile rispetto ad $A \mapsto A^{\mathsf{T}}$. Quindi per il @thm:gsub-polar $K = U(n)$ è un sottogruppo compatto massimale, e $Sp(2n, \mathbb{R}) \cong U(n) \times \mathfrak{p}$. Quindi è connesso con gruppo fondamentale $\pi_1(U(n)) \cong \mathbb{Z}$. Infine, $\dim \mathfrak{p} = n(2n + 1) - n^2 = n^2 + n$.
 :::
 
 ::: solution exr:gsub-lagrangian
@@ -152,17 +152,17 @@ Prendi le sfere dell'@eq:gsub-stiefel, con $H$ stabilizzatore di un versore $e$.
 
 2\. Sia $E$ lo spazio reale delle matrici $M = \begin{pmatrix} x & y \\ \bar y & -x \end{pmatrix}$ con $x \in \mathbb{R}$ e $y \in \mathbb{H}$, di dimensione $5$. Allora $M^2 = (x^2 + |y|^2)I$. Per un vettore unitario $v = (a, b) \in \mathbb{H}^2$ la matrice
 $$ 2vv^* - I = \begin{pmatrix} |a|^2 - |b|^2 & 2a\bar b \\ 2b\bar a & |b|^2 - |a|^2 \end{pmatrix} $$
-appartiene a $E$ con $x^2 + |y|^2 = (|a|^2 + |b|^2)^2 = 1$. Ogni vettore unitario $(x, y)$ di $E$ si ottiene così. Per $x \ne -1$ poni $a = \sqrt{(1 + x)/2}$ e $b = \bar y/(2a)$, e per $x = -1$ poni $a = 0$ e $b = 1$. Per $g \in Sp(2)$ si ha $g(2vv^* - I)g^* = 2(gv)(gv)^* - I$. Quindi $Sp(2)$ agisce sulla sfera unitaria $S^4$ di $E$, e transitivamente perché lo è sui vettori unitari $v$. Lo stabilizzatore di $2e_1e_1^* - I = \operatorname{diag}(1, -1)$ è formato dalle $g$ che commutano con questa matrice, le matrici diagonali. È $Sp(1) \times Sp(1)$, e $10 - 6 = 4$.
+sta in $E$ con $x^2 + |y|^2 = (|a|^2 + |b|^2)^2 = 1$. Ogni vettore unitario $(x, y)$ di $E$ si ottiene così. Per $x \ne -1$ poni $a = \sqrt{(1 + x)/2}$ e $b = \bar y/(2a)$, e per $x = -1$ poni $a = 0$ e $b = 1$. Per $g \in Sp(2)$ si ha $g(2vv^* - I)g^* = 2(gv)(gv)^* - I$. Quindi $Sp(2)$ agisce sulla sfera unitaria $S^4$ di $E$, e transitivamente perché lo è sui vettori unitari $v$. Lo stabilizzatore di $2e_1e_1^* - I = \operatorname{diag}(1, -1)$ è formato dalle $g$ che commutano con questa matrice, le matrici diagonali. È $Sp(1) \times Sp(1)$, e $10 - 6 = 4$.
 
-3\. $G/H \cong S^m$ per la @prop:gsub-orbit. Per $m \ge 3$ il gruppo $\pi_1(S^m)$ è banale e ogni applicazione $S^2 \to S^m$ è omotopica a un'applicazione costante (@lem:gsub-sphere-maps). Quindi il @thm:gsub-exact-sequence fornisce le successioni esatte
+3\. $G/H \cong S^m$ per la @prop:gsub-orbit. Per $m \ge 3$ il gruppo $\pi_1(S^m)$ è banale e ogni applicazione $S^2 \to S^m$ è omotopica a un'applicazione costante (@lem:gsub-sphere-maps). Quindi il @thm:gsub-exact-sequence dà le successioni esatte
 $$ 1 \to \pi_1(H) \to \pi_1(G) \to 1 , \qquad 1 \to \pi_0(H) \to \pi_0(G) = 1 . $$
-Quindi $H$ è connesso con $\pi_1(H) \cong \pi_1(G)$. Sia $G = T^n = \mathbb{R}^n/\mathbb{Z}^n$. Sia $\mathfrak{h} \subseteq \mathbb{R}^n$ l'algebra di Lie di $H$. L'applicazione $\exp \colon \mathfrak{h} \to H$ è un omomorfismo e è suriettiva per il @thm:gexp-abelian. Quindi $H \cong \mathfrak{h}/\Lambda$ con $\Lambda = \mathfrak{h} \cap \mathbb{Z}^n$. Lo spazio $\mathfrak{h}$ è semplicemente connesso. Quindi la successione esatta di $\mathfrak{h} \to \mathfrak{h}/\Lambda$ dà $\Lambda \cong \pi_1(H) \cong \pi_1(T^n) \cong \mathbb{Z}^n$. Allora $\Lambda \subseteq \mathbb{Z}^n$ ha $n$ elementi che sono indipendenti su $\mathbb{Z}$. Sono anche indipendenti su $\mathbb{R}$, perché il loro determinante non è $0$. Quindi $\mathfrak{h} = \mathbb{R}^n$ e $H = G$, quindi $G/H$ è un punto e non $S^m$.
+Quindi $H$ è connesso con $\pi_1(H) \cong \pi_1(G)$. Sia $G = T^n = \mathbb{R}^n/\mathbb{Z}^n$. Sia $\mathfrak{h} \subseteq \mathbb{R}^n$ l'algebra di Lie di $H$. L'applicazione $\exp \colon \mathfrak{h} \to H$ è un omomorfismo ed è suriettiva per il @thm:gexp-abelian. Quindi $H \cong \mathfrak{h}/\Lambda$ con $\Lambda = \mathfrak{h} \cap \mathbb{Z}^n$. Lo spazio $\mathfrak{h}$ è semplicemente connesso. Quindi la successione esatta di $\mathfrak{h} \to \mathfrak{h}/\Lambda$ dà $\Lambda \cong \pi_1(H) \cong \pi_1(T^n) \cong \mathbb{Z}^n$. Allora $\Lambda \subseteq \mathbb{Z}^n$ ha $n$ elementi che sono indipendenti su $\mathbb{Z}$. Sono anche indipendenti su $\mathbb{R}$, perché il loro determinante non è $0$. Quindi $\mathfrak{h} = \mathbb{R}^n$ e $H = G$, quindi $G/H$ è un punto e non $S^m$.
 :::
 
 ::: solution exr:gsub-arcwise
 Chiama $H-curva$ una curva $c$ come nell'esercizio, e sia $\mathfrak{h}$ l'insieme di tutti i $c'(0)$.
 
-*$\mathfrak{h}$ è una sott'algebra.* Se $c, d$ sono curve in $H$, allora anche $c(t)d(t)$ lo è, con derivata $c'(0) + d'(0)$ in $0$. La curva $c(t)^{-1}$ dà $-c'(0)$. Per $\lambda > 0$ sia $\varphi \colon [0, 1] \to [0, 1]$ liscia con $\varphi(t) = \lambda t$ vicino a $0$. Allora $c(\varphi(t))$ dà $\lambda c'(0)$. Quindi $\mathfrak{h}$ è uno spazio vettoriale. Per $h \in H$ la curva $hd(t)h^{-1}$ dà $\operatorname{Ad}(h)\mathfrak{h} \subseteq \mathfrak{h}$. Quindi $\operatorname{Ad}(c(s))d'(0)$ è una curva in $\mathfrak{h}$. La sua derivata in $s = 0$ è $[c'(0), d'(0)]$ per il @thm:gliea-ad, quindi questa sta in $\mathfrak{h}$.
+*$\mathfrak{h}$ è una sottoalgebra.* Se $c, d$ sono curve in $H$, allora anche $c(t)d(t)$ lo è, con derivata $c'(0) + d'(0)$ in $0$. La curva $c(t)^{-1}$ dà $-c'(0)$. Per $\lambda > 0$ sia $\varphi \colon [0, 1] \to [0, 1]$ liscia con $\varphi(t) = \lambda t$ vicino a $0$. Allora $c(\varphi(t))$ dà $\lambda c'(0)$. Quindi $\mathfrak{h}$ è uno spazio vettoriale. Per $h \in H$ la curva $hd(t)h^{-1}$ dà $\operatorname{Ad}(h)\mathfrak{h} \subseteq \mathfrak{h}$. Quindi $\operatorname{Ad}(c(s))d'(0)$ è una curva in $\mathfrak{h}$. La sua derivata in $s = 0$ è $[c'(0), d'(0)]$ per il @thm:gliea-ad, quindi questa sta in $\mathfrak{h}$.
 
 Per la @prop:lgp-subalgebra, che il Capitolo 4 dimostra completamente, esiste un sottogruppo di Lie connesso $H'$ di $G$ con algebra di Lie $\mathfrak{h}$. Mostriamo che $H = H'$.
 

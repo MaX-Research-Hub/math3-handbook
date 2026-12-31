@@ -14,7 +14,7 @@ L'ellissoide $\frac32x^2 + y^2 + \frac12z^2 = 1$ e le due parti della sua forma 
 
 Quindi sei numeri si spezzano in uno e cinque. I cinque si possono spezzare ancora? La Sezione 6.1 mostra che non è possibile. Poni allora la domanda generale. Le rotazioni agiscono su uno spazio vettoriale, per esempio su forme cubiche o su funzioni su una sfera. In quali pezzi minimi si spezza lo spazio?
 
-La Sezione 6.3 elenca tutte le rappresentazioni irriducibili di $SU(2)$ e $SO(3)$: ce n'è una per ogni dimensione, o per ogni dimensione dispari. La Sezione 6.4 ricava i pezzi di una rappresentazione da una funzione, il suo carattere. Poi spezziamo i prodotti tensoriali e le funzioni sulla sfera, e calcoliamo le matrici. La sezione Link restringe le rappresentazioni ai gruppi finiti di A8.
+La Sezione 6.3 elenca tutte le rappresentazioni irriducibili di $SU(2)$ e $SO(3)$: ce n'è una per ogni dimensione, o per ogni dimensione dispari. La Sezione 6.4 ricava i pezzi di una rappresentazione da una funzione, il suo carattere. Poi spezziamo i prodotti tensoriali e le funzioni sulla sfera, e calcola le matrici. La sezione Link restringe le rappresentazioni ai gruppi finiti di A8.
 
 ## Obiettivi
 

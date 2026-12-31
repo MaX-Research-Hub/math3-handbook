@@ -17,7 +17,7 @@ dove $v^L$ è il campo invariante a sinistra con valore $v$ in $e$. Questa è un
 Una varietà integrale può tornare vicino a un punto ancora e ancora, come la retta densa (@fig:lcor-leaf). Quindi un'applicazione liscia in $G$ con valori in $H$ potrebbe presentare salti, rispetto alla topologia di $H$. Il lemma seguente afferma che questo non accade.
 
 ::: figure fig:lcor-leaf {fig=g12-lcor-leaf width=1.0}
-(a) Una carta in cui le varietà integrali sono orizzontali. L'insieme $S \cap U$ consta di infiniti pezzi numerabili a quote diverse. Una curva continua a valori in $S$ resta in un unico pezzo, perché la sua quota assume solo un numero numerabile di valori. (b) La figura a otto è una retta immersa, ma non una varietà integrale di una distribuzione: i due rami nell'incrocio hanno tangenti diverse. Il cammino tratteggiato è liscio nel piano. Sulla retta esce dal capo destro, è in $0$ per un istante, e rientra dal capo sinistro.
+(a) Una carta in cui le varietà integrali sono orizzontali. L'insieme $S \cap U$ è formato da infiniti pezzi numerabili a quote diverse. Una curva continua a valori in $S$ resta in un unico pezzo, perché la sua quota assume solo un numero numerabile di valori. (b) La figura a otto è una retta immersa, ma non una varietà integrale di una distribuzione: i due rami nell'incrocio hanno tangenti diverse. Il cammino tratteggiato è liscio nel piano. Sulla retta esce dal capo destro, è in $0$ per un istante, e rientra dal capo sinistro.
 :::
 
 ::: lemma lem:lcor-leaf (Applicazioni in una varietà integrale) {lean="none: Mathlib has no integral manifolds of a distribution"}
@@ -48,20 +48,20 @@ Sia $G$ un gruppo di Lie con algebra di Lie $\mathfrak{g}$, sia $\mathfrak{h} \s
 Quindi $\mathfrak{h} \mapsto H$ è una biiezione dalle sottovettre di $\mathfrak{g}$ ai sottogruppi di Lie connessi di $G$.
 :::
 
-Il piano è usare $\exp$ su una palla piccola di $\mathfrak{h}$ come carta, e spostare questa carta per traslazioni a sinistra. Il prodotto $X * Y$ del Capitolo 2 fornisce le funzioni di transizione. È una serie di parentesi di Lie, quindi non esce da $\mathfrak{h}$.
+Il piano è usare $\exp$ su una palla piccola di $\mathfrak{h}$ come carta, e spostare questa carta per traslazioni a sinistra. Il prodotto $X * Y$ del Capitolo 2 dà le funzioni di transizione. È una serie di parentesi di Lie, quindi non esce da $\mathfrak{h}$.
 
 ::: proof
-*Passo 1: palle piccole.* Scegli una norma su $\mathfrak{g}$ e sia $B_r$ la palla aperta di centro $0$ e raggio $r$. Per il @thm:gexp-bch-integral e il teorema della funzione inversa esiste un $r > 0$ tale che $\exp$ sia un diffeomorfismo da $B_r$ su un sottoinsieme aperto di $G$, e $X * Y$ sia definita, liscia e soddisfi $\exp(X * Y) = \exp X \exp Y$ su $B_r \times B_r$. Per $X, Y \in \mathfrak{h}$ l'elemento $X * Y$ è la somma della serie convergente @eq:gexp-dynkin di parentesi di Lie di $X$ e $Y$. Ogni termine appartiene a $\mathfrak{h}$, e il sottospazio $\mathfrak{h}$ è chiuso, quindi $X * Y \in \mathfrak{h}$. Sia $V_s = \mathfrak{h} \cap B_s$ per $0 < s \le r$.
+*Passo 1: palle piccole.* Scegli una norma su $\mathfrak{g}$ e sia $B_r$ la palla aperta di centro $0$ e raggio $r$. Per il @thm:gexp-bch-integral e il teorema della funzione inversa esiste un $r > 0$ tale che $\exp$ sia un diffeomorfismo da $B_r$ su un sottoinsieme aperto di $G$, e $X * Y$ sia definita, liscia e soddisfi $\exp(X * Y) = \exp X \exp Y$ su $B_r \times B_r$. Per $X, Y \in \mathfrak{h}$ l'elemento $X * Y$ è la somma della serie convergente @eq:gexp-dynkin di parentesi di Lie di $X$ e $Y$. Ogni termine sta in $\mathfrak{h}$, e il sottospazio $\mathfrak{h}$ è chiuso, quindi $X * Y \in \mathfrak{h}$. Sia $V_s = \mathfrak{h} \cap B_s$ per $0 < s \le r$.
 
 *Passo 2: carte.* Per $a \in H$ e $0 < s \le r$ l'applicazione $X \mapsto a \exp X$ è iniettiva da $V_s$ su un sottoinsieme $a \exp V_s$ di $H$. Prendi le inverse di tutte queste applicazioni come carte e verifichiamo le condizioni del @thm:smf-chart-lemma. Sia $a \exp X_0 = b \exp Y_0$ con $X_0 \in V_s$ e $Y_0 \in V_{s'}$. Allora $b^{-1}a = \exp Y_0 \exp(-X_0)$, e per $X \in \mathfrak{h}$ vicino a $X_0$
 $$ a \exp X = b \exp Y_0 \exp(-X_0) \exp X = b \exp\big( Y_0 * ((-X_0) * X) \big) . $$ {#eq:lcor-transition}
-Qui $(-X_0) * X$ è vicino a $0$, poiché vale $0$ in $X = X_0$. Quindi $Y = Y_0 * ((-X_0) * X)$ è definita, appartiene a $\mathfrak{h}$, dipende in modo liscio da $X$, e vale $Y_0$ in $X_0$. Quindi vicino a $X_0$ i punti $a \exp X$ appartengono a $b \exp V_{s'}$, e la funzione di transizione è $X \mapsto Y$. Ciò fornisce le condizioni 1, 2 e 3 del lemma.
+Qui $(-X_0) * X$ è vicino a $0$, poiché vale $0$ in $X = X_0$. Quindi $Y = Y_0 * ((-X_0) * X)$ è definita, sta in $\mathfrak{h}$, dipende in modo liscio da $X$, e vale $Y_0$ in $X_0$. Quindi vicino a $X_0$ i punti $a \exp X$ stanno in $b \exp V_{s'}$, e la funzione di transizione è $X \mapsto Y$. Ciò dà le condizioni 1, 2 e 3 del lemma.
 
 Per la condizione 5 siano $x \ne y$ in $H$. Poiché $G$ è di Hausdorff e $\exp$ è continua, esiste un $s$ tale che $x \exp V_s$ e $y \exp V_s$ siano disgiunti.
 
 *Passo 3: un numero numerabile di carte è sufficiente.* Sia $Q$ un sottoinsieme denso numerabile di $V_r$ e sia $E$ il sottogruppo generato da $\exp Q$. È numerabile. Mostriamo che per ogni $h \in H$ e ogni $\varepsilon > 0$ esistono $d \in E$ e $X \in V_\varepsilon$ con $h = d \exp X$. Allora gli insiemi $d \exp V_r$ con $d \in E$ coprono $H$, il che è la condizione 4. L'elemento $h$ è un prodotto di $m$ elementi $\exp Z_i$ con $Z_i \in V_r$, poiché $\exp Z = (\exp(Z/j))^j$ per ogni intero $j \ge 1$. Procediamo per induzione su $m$. Per $m = 0$ prendi $d = e$ e $X = 0$. Sia $h = h' \exp Z$, dove $h' = d' \exp X'$ con $d' \in E$ e $X'$ piccolo a piacere. Per $q \in Q$ si ha
 $$ h = d' \exp q \cdot \exp(-q) \exp X' \exp Z = d' \exp q \, \exp\big( (-q) * (X' * Z) \big) . $$
-Per $X' \to 0$ e $q \to Z$ l'argomento dell'ultima exponenziale tende a $(-Z) * Z = 0$. Quindi appartiene a $V_\varepsilon$ per una scelta opportuna di $X'$ e $q$, e $d' \exp q \in E$.
+Per $X' \to 0$ e $q \to Z$ il ragionamento dell'ultima exponenziale tende a $(-Z) * Z = 0$. Quindi sta in $V_\varepsilon$ per una scelta opportuna di $X'$ e $q$, e $d' \exp q \in E$.
 
 Quindi $H$ è una varietà di dimensione $\dim \mathfrak{h}$.
 
@@ -71,7 +71,7 @@ Quindi il prodotto e l'inverso sono lisci su $H$, vicino a ogni coppia $(a, b)$ 
 
 *Passo 5: parte 2.* Sia $H'$ un sottogruppo di Lie connesso con algebra $\mathfrak{h}$. L'inclusione $H' \to G$ è un omomorfismo con differenziale $\mathfrak{h} \subseteq \mathfrak{g}$, quindi l'applicazione esponenziale di $H'$ è la restrizione di $\exp$ a $\mathfrak{h}$ (@thm:lgp-homomorphism). La sua immagine genera $H'$, poiché $H'$ è connesso (@lem:lgp-generated). Quindi $H' = H$ come gruppi. Vicino a $0$ l'applicazione $\exp$ è una carta in $e$ per tutte e due le strutture. Quindi l'applicazione identità $H \to H'$ e la sua inversa sono lisce vicino a $e$. Essendo omomorfismi, sono lisci dappertutto.
 
-*Passo 6: parte 3.* Se $X \in \mathfrak{h}$, allora $\exp tX \in H$ per ogni $t$. Viceversa sia $\exp tX \in H$ per ogni $t$. Se $\mathfrak{h} = 0$, allora $H = \{e\}$ e $X = 0$. Se $\mathfrak{h} \ne 0$, allora $H$ è una varietà integrale di $\mathcal{D}^{\mathfrak{h}}$. Per il @lem:lcor-leaf la curva $t \mapsto \exp tX$ è liscia come applicazione in $H$. Quindi la sua velocità in $0$, che è $X$, appartiene a $T_eH = \mathfrak{h}$.
+*Passo 6: parte 3.* Se $X \in \mathfrak{h}$, allora $\exp tX \in H$ per ogni $t$. Viceversa sia $\exp tX \in H$ per ogni $t$. Se $\mathfrak{h} = 0$, allora $H = \{e\}$ e $X = 0$. Se $\mathfrak{h} \ne 0$, allora $H$ è una varietà integrale di $\mathcal{D}^{\mathfrak{h}}$. Per il @lem:lcor-leaf la curva $t \mapsto \exp tX$ è liscia come applicazione in $H$. Quindi la sua velocità in $0$, che è $X$, sta in $T_eH = \mathfrak{h}$.
 
 Per la parte 1 l'applicazione $\mathfrak{h} \mapsto H$ è definita, per la parte 2 è suriettiva, e per la parte 3 è iniettiva.
 :::
@@ -86,8 +86,8 @@ La dimostrazione non richiede le foglie di $\mathcal{D}^{\mathfrak{h}}$, ma le t
 3\. In $\mathfrak{su}(2) \oplus \mathfrak{su}(2)$ le coppie $(X, X)$ formano una sottovettra. Il suo gruppo è $\{(q, q)\}$ in $SU(2) \times SU(2)$.
 :::
 
-::: pitfall pit:lcor-closed (Il sottogruppo non è necessariamente chiuso)
-Il teorema fornisce un sottogruppo per ogni sottovettra, ma può essere denso. Nessun criterio su $\mathfrak{h}$ come algebra di Lie può decidere se $H$ è chiuso, poiché tutte le rette in $\mathbb{R}^2$ sono isomorfe. Se $H$ non è chiuso, gli insiemi aperti di $H$ non sono gli insiemi $H \cap O$ con $O$ aperto in $G$.
+::: pitfall pit:lcor-closed (Il sottogruppo non è per forza chiuso)
+Il teorema dà un sottogruppo per ogni sottovettra, ma può essere denso. Nessun criterio su $\mathfrak{h}$ come algebra di Lie può decidere se $H$ è chiuso, poiché tutte le rette in $\mathbb{R}^2$ sono isomorfe. Se $H$ non è chiuso, gli insiemi aperti di $H$ non sono gli insiemi $H \cap O$ con $O$ aperto in $G$.
 :::
 
 ::: check chk:lcor-subgroups

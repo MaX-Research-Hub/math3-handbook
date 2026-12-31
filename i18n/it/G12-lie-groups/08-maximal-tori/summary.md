@@ -7,9 +7,9 @@ reviewed_by: ""
 ---
 
 - Ogni rotazione è coniugata in $SO(m)$ a una matrice $R(\theta_1, \dots, \theta_n)$ (@prop:mtor-angles).
-- Le potenze di $t$ sono dense nel toro esattamente se $1, x_1, \dots, x_r$ sono indipendenti su $\mathbb{Q}$ (@thm:mtor-kronecker).
+- Le potenze di $t$ sono dense nel toro esattamente quando $1, x_1, \dots, x_r$ sono indipendenti su $\mathbb{Q}$ (@thm:mtor-kronecker).
 - I tori massimali appartengono ad algebre di Lie abeliane massimali (@prop:mtor-maximal). $W = N(T)/T$ è finito (@prop:mtor-weyl-finite).
-- Sia $G$ compatto e connesso. L'applicazione $q(gT, t) = gtg^{-1}$ ha grado $|W|$. Quindi ogni elemento appartiene a un toro massimale, tutti i tori massimali sono coniugati (@thm:mtor-conjugacy) ed $\exp$ è suriettiva.
+- Sia $G$ compatto e connesso. L'applicazione $q(gT, t) = gtg^{-1}$ ha grado $|W|$. Quindi ogni elemento sta in un toro massimale, tutti i tori massimali sono coniugati (@thm:mtor-conjugacy) ed $\exp$ è suriettiva.
 - Il centralizzatore di un toro è connesso (@thm:mtor-centralizer). Gli elementi coniugati di $T$ sono coniugati con $W$ (@prop:mtor-conjugate-in-t) e $T/W$ è lo spazio delle classi.
 - Ogni radice $\alpha$ determina un omomorfismo $\varphi_\alpha \colon SU(2) \to G$, una corradice $\alpha^\vee$ e una riflessione $s_\alpha \in W$ (@thm:mtor-su2-root).
 - $W$ è generata dalle riflessioni e $|W|$ è il numero delle camere (@thm:mtor-weyl-roots). La @prop:mtor-classical contiene la tabella dei gruppi classici.

@@ -14,7 +14,7 @@ Prendi $\det \colon U(n) \to U(1)$. Il suo differenziale in $I$ è $\operatornam
 Sia $F \colon G \to H$ un omomorfismo di gruppi di Lie, con $\varphi = dF_e \colon \mathfrak{g} \to \mathfrak{h}$.
 
 1. $F$ ha rango uguale a quello di $\varphi$ in ogni punto di $G$.
-2. Il nucleo di $F$ è una sottovarietà regolare chiusa di $G$ e è un gruppo di Lie. La sua algebre di Lie è $\ker \varphi$ e la sua dimensione è $\dim G - \operatorname{rank} \varphi$.
+2. Il nucleo di $F$ è una sottovarietà regolare chiusa di $G$ ed è un gruppo di Lie. La sua algebre di Lie è $\ker \varphi$ e la sua dimensione è $\dim G - \operatorname{rank} \varphi$.
 3. Se $F$ è iniettivo, allora $\varphi$ è iniettiva e $F$ è un'immersione.
 :::
 
@@ -39,7 +39,7 @@ Per la parte 3 della @prop:gliea-constant-rank, $F$ è un'immersione, quindi $\d
 In G4 ogni varietà ha una base numerabile per definizione, e anche questo libro mantiene la regola. Il corollario nomina l'ipotesi, perché serve davvero. Sia $\mathbb{R}_d$ il gruppo $\mathbb{R}$ con la topologia discreta. Se lo ammettessimo come gruppo di Lie di dimensione $0$, l'identità $\mathbb{R}_d \to \mathbb{R}$ sarebbe un omomorfismo liscio biiettivo senza inversa continua. Molti libri lo ammettono e allora l'ipotesi è necessaria.
 
 ::: pitfall pit:gliea-same-algebra
-Se $dF_e$ è un isomorfismo, $F$ non è necessariamente un isomorfismo. Per $\rho \colon SU(2) \to SO(3)$ il differenziale è un isomorfismo e il nucleo è $\{I, -I\}$. Per l'inclusione $SO(3) \to O(3)$ è l'identità di $\mathfrak{so}(3)$, ma l'applicazione non è suriettiva. Il nucleo di $dF_e$ è l'algebre di Lie di $\ker F$, quindi $\ker dF_e = 0$ dice soltanto che $\ker F$ è discreto.
+Se $dF_e$ è un isomorfismo, $F$ non è per forza un isomorfismo. Per $\rho \colon SU(2) \to SO(3)$ il differenziale è un isomorfismo e il nucleo è $\{I, -I\}$. Per l'inclusione $SO(3) \to O(3)$ è l'identità di $\mathfrak{so}(3)$, ma l'applicazione non è suriettiva. Il nucleo di $dF_e$ è l'algebre di Lie di $\ker F$, quindi $\ker dF_e = 0$ dice soltanto che $\ker F$ è discreto.
 :::
 
 ## Composizione e prodotti

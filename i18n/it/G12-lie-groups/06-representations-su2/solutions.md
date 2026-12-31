@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ::: answer chk:sutw-opening
 1. La traccia è $3$, quindi la forma è $(x^2 + y^2 + z^2) + (2x^2 - y^2 - z^2 + 2xy)$.
-2. La matrice è $\operatorname{diag}(1, 1, -2)$. Una rotazione mantiene la forma esattamente se lascia invariante l'auto-spazio di $-2$, cioè l'asse $z$. Si tratta delle rotazioni attorno all'asse $z$ e delle rotazioni di $180^\circ$ attorno agli assi del piano $z = 0$.
+2. La matrice è $\operatorname{diag}(1, 1, -2)$. Una rotazione mantiene la forma esattamente quando lascia invariante l'auto-spazio di $-2$, cioè l'asse $z$. Si tratta delle rotazioni attorno all'asse $z$ e delle rotazioni di $180^\circ$ attorno agli assi del piano $z = 0$.
 3. Sì. La retta $x^2 + y^2 - 2z^2$, lo spazio generato da $xz$ e $yz$, e lo spazio generato da $x^2 - y^2$ e $xy$ sono invarianti rispetto alle rotazioni attorno all'asse $z$.
 :::
 
@@ -84,13 +84,13 @@ Esattamente i $V_m$ con $m$ pari (@thm:sutw-irreducible): l'elemento $-1$ deve a
 :::
 
 ::: solution exr:sutw-trace
-La traccia è $6$, quindi la matrice è $2I + \begin{pmatrix} 0 & 1 & 0 \\ 1 & -2 & 3 \\ 0 & 3 & 2 \end{pmatrix}$. La forma della seconda parte è $-2y^2 + 2z^2 + 2xy + 6yz$. Il suo laplaciano è $-4 + 4 = 0$, quindi appartiene a $\mathcal{H}_2$. La forma della prima parte è $2|v|^2$, che appartiene a $|v|^2\mathcal{H}_0$. Non è armonica, ma sulla sfera è la costante $2 \in \mathcal{H}_0$.
+La traccia è $6$, quindi la matrice è $2I + \begin{pmatrix} 0 & 1 & 0 \\ 1 & -2 & 3 \\ 0 & 3 & 2 \end{pmatrix}$. La forma della seconda parte è $-2y^2 + 2z^2 + 2xy + 6yz$. Il suo laplaciano è $-4 + 4 = 0$, quindi sta in $\mathcal{H}_2$. La forma della prima parte è $2|v|^2$, che sta in $|v|^2\mathcal{H}_0$. Non è armonica, ma sulla sfera è la costante $2 \in \mathcal{H}_0$.
 :::
 
 ::: solution exr:sutw-squares
 Sia $(sP)(z, w) = P(w, z)$. Lo scambio tra $z$ e $w$ cambia il segno di $\Omega$, quindi $\Omega^r(sP) = (-1)^rs(\Omega^rP)$. Per $w = z$ ottieni $T_r(sP) = (-1)^rT_rP$. Quindi per $P$ alternante e $r$ pari, e per $P$ simmetrica e $r$ dispari, si ha $T_rP = 0$.
 
-Quindi l'isomorfismo del @thm:sutw-clebsch-gordan manda $\operatorname{Sym}^2 V_m$ nella somma dei $V_{2m-2r}$ con $r$ pari, e $\Lambda^2 V_m$ nella somma di quelli con $r$ dispari. È surgettivo, quindi tutte e due le restrizioni sono surgettive.
+Quindi l'isomorfismo del @thm:sutw-clebsch-gordan manda $\operatorname{Sym}^2 V_m$ nella somma dei $V_{2m-2r}$ con $r$ pari, e $\Lambda^2 V_m$ nella somma di quelli con $r$ dispari. È suriettivo, quindi tutte e due le restrizioni sono suriettive.
 :::
 
 ::: solution exr:sutw-cubic
@@ -102,7 +102,7 @@ Tutti e sette sono armonici. I monomi di $x(y^2 - z^2)$ e $x^3 - \frac35x|v|^2$ 
 :::
 
 ::: solution exr:sutw-elastic-law
-Lo spazio delle matrici simmetriche è $V_4 \oplus V_0$ (con coefficienti complessi) e è auto-duale. I coefficienti formano
+Lo spazio delle matrici simmetriche è $V_4 \oplus V_0$ (con coefficienti complessi) ed è auto-duale. I coefficienti formano
 $$ \operatorname{Sym}^2(V_4 \oplus V_0) = \operatorname{Sym}^2 V_4 \oplus (V_4 \otimes V_0) \oplus \operatorname{Sym}^2 V_0 = (V_8 \oplus V_4 \oplus V_0) \oplus V_4 \oplus V_0 $$
 per l'@exr:sutw-squares. Le dimensioni sono $9 + 5 + 1 + 5 + 1 = 21$. Ci sono due copie di $V_0$, quindi le forme quadratiche invarianti hanno dimensione $2$. Le forme $(\operatorname{tr} S)^2$ e $\operatorname{tr}(S^2)$ sono invarianti e sono indipendenti: solo la prima è $0$ su tutte le matriche di traccia $0$.
 :::
@@ -151,15 +151,15 @@ Tutte e due le parti hanno dimensione $3$ e non sono isomorfe.
 ::: solution exr:sutw-curvature
 Le prime due regole dicono che $R$ è una forma bilineare simmetrica su $\Lambda^2\mathbb{R}^3$, che ha dimensione $3$. Queste forme hanno dimensione $6$.
 
-La terza regola segue dalle prime due. Sia $B(x, y, z, w)$ il suo primo membro. Non cambia se si permutano ciclicamente $x, y, z$. Per $y = x$ si ha $0 + R(x, z, x, w) + R(z, x, x, w) = 0$. Quindi $B$ è alternante in $x, y, z$, e è sufficiente prendere $x, y, z = \mathbf{e}_1, \mathbf{e}_2, \mathbf{e}_3$ e $w$ uno di essi. Per la simmetria ciclica si può porre $w = \mathbf{e}_1$. Con $R_{ijkl} = R(\mathbf{e}_i, \mathbf{e}_j, \mathbf{e}_k, \mathbf{e}_l)$ la somma è
+La terza regola segue dalle prime due. Sia $B(x, y, z, w)$ il suo primo membro. Non cambia se si permutano ciclicamente $x, y, z$. Per $y = x$ si ha $0 + R(x, z, x, w) + R(z, x, x, w) = 0$. Quindi $B$ è alternante in $x, y, z$, ed è sufficiente prendere $x, y, z = \mathbf{e}_1, \mathbf{e}_2, \mathbf{e}_3$ e $w$ uno di essi. Per la simmetria ciclica si può porre $w = \mathbf{e}_1$. Con $R_{ijkl} = R(\mathbf{e}_i, \mathbf{e}_j, \mathbf{e}_k, \mathbf{e}_l)$ la somma è
 $$ R_{1231} + R_{2311} + R_{3121} = R_{1231} + 0 + R_{2131} = 0 , $$
 dove $R_{3121} = R_{2131}$ è lo scambio delle coppie, e $R_{2131} = -R_{1231}$.
 
-Il prodotto vettoriale fornisce un isomorfismo $\Lambda^2\mathbb{R}^3 \to \mathbb{R}^3$ che commuta con $SO(3)$. Quindi $R$ corrisponde a una forma quadratica su $\mathbb{R}^3$, e queste si decompongono come $1 + 5$ (@prop:sutw-five).
+Il prodotto vettoriale dà un isomorfismo $\Lambda^2\mathbb{R}^3 \to \mathbb{R}^3$ che commuta con $SO(3)$. Quindi $R$ corrisponde a una forma quadratica su $\mathbb{R}^3$, e queste si decompongono come $1 + 5$ (@prop:sutw-five).
 :::
 
 ::: solution exr:sutw-triple
-La dimensione dello spazio dei vettori invarianti è la molteplicità di $V_0$. Per il @thm:sutw-clebsch-gordan $V_a \otimes V_b$ è la somma degli $V_n$ con $n = a + b, a + b - 2, \dots, |a - b|$, e $V_n \otimes V_c$ contiene $V_0$ esattamente se $n = c$, e in tal caso una sola volta. Quindi esiste un vettore invariante $v \ne 0$ esattamente se $a + b + c$ è pari e $|a - b| \le c \le a + b$, e è unico a meno di un fattore.
+La dimensione dello spazio dei vettori invarianti è la molteplicità di $V_0$. Per il @thm:sutw-clebsch-gordan $V_a \otimes V_b$ è la somma degli $V_n$ con $n = a + b, a + b - 2, \dots, |a - b|$, e $V_n \otimes V_c$ contiene $V_0$ esattamente quando $n = c$, e in tal caso una sola volta. Quindi esiste un vettore invariante $v \ne 0$ esattamente quando $a + b + c$ è pari e $|a - b| \le c \le a + b$, ed è unico a meno di un fattore.
 
 Sia $[z, w] = z_1w_2 - z_2w_1$. Non cambia sotto una sostituzione comune con determinante $1$. Nel caso precedente gli esponenti in
 $$ [z, w]^{(a+b-c)/2} \, [w, u]^{(b+c-a)/2} \, [u, z]^{(c+a-b)/2} $$

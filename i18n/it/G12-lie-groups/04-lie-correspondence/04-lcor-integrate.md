@@ -59,7 +59,7 @@ $$ h^{-1}h' = \varphi(\gamma^{-1}\gamma') , \qquad h(0) = e . $$ {#eq:lcor-devel
 Indeed a homomorphism takes the left velocity of a curve to the left velocity of its image, and $\tilde\gamma$ and $\gamma$ have the same left velocity in $\mathfrak{g}$. By @lem:gexp-left-velocity there is only one solution. So $\varphi$ integrates to $G$ exactly if @eq:lcor-development has a closed solution for each loop in a set of generators of $\pi_1(G, e)$.
 
 ::: example ex:lcor-descend-so3 (Due verifiche su $SO(3)$)
-Per il @thm:gsub-pi1-classical il gruppo $\pi_1(SO(3))$ ha due elementi, e il laccio $\gamma(t) = R(\mathbf{n}, 2\pi t)$ di un giro completo è il generatore. La sua velocità sinistra è la costante $2\pi\hat{\mathbf{n}}$, dove $\hat{\mathbf{n}}$ è la matrice dell'applicazione $v \mapsto \mathbf{n} \times v$. Quindi la soluzione dell'@eq:lcor-development è $h(t) = \exp(2\pi t\varphi(\hat{\mathbf{n}}))$, e $\varphi$ si integra in $SO(3)$ esattamente quando $\exp(2\pi\varphi(\hat{\mathbf{n}})) = e$.
+Per il @thm:gsub-pi1-classical il gruppo $\pi_1(SO(3))$ ha due elementi, e il laccio $\gamma(t) = R(\mathbf{n}, 2\pi t)$ di un giro completo è il generatore. La sua velocità a sinistra è la costante $2\pi\hat{\mathbf{n}}$, dove $\hat{\mathbf{n}}$ è la matrice dell'applicazione $v \mapsto \mathbf{n} \times v$. Quindi la soluzione dell'@eq:lcor-development è $h(t) = \exp(2\pi t\varphi(\hat{\mathbf{n}}))$, e $\varphi$ si integra in $SO(3)$ esattamente quando $\exp(2\pi\varphi(\hat{\mathbf{n}})) = e$.
 
 1\. Sia $\varphi = (d\rho_1)^{-1}$. Per il @thm:lgp-su2-so3 esso manda $\hat{\mathbf{n}}$ in $\mathbf{n}/2$, e $\exp(\pi\mathbf{n}) = \cos\pi + \sin\pi \, \mathbf{n} = -1$. Quindi $\varphi$ non si integra. Questo è di nuovo l'@ex:lcor-no-inverse.
 

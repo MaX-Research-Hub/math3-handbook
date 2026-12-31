@@ -57,7 +57,7 @@ Un gruppo di Lie complesso compatto e connesso è abeliano.
 ::: proof
 Sia $G$ un gruppo di questo tipo, sia $X \in \mathfrak{g}$ e poni $D = \operatorname{ad} X$. Per $z \in \mathbb{C}$, $\operatorname{ad}(zX) = zD$. Quindi il @thm:gliea-ad dà
 $$ f(z) = \operatorname{Ad}(\exp zX) = e^{zD} = \sum_{k=0}^\infty \frac{z^k}{k!} D^k . $$
-I valori $f(z)$ appartengono all'insieme compatto $\operatorname{Ad}(G)$. Quindi esiste una costante $M$ che limita i valori assoluti di tutti gli elementi della matrice $f(z)$, per ogni $z$. Sulla circonferenza $z = re^{i\theta}$ la serie converge uniformemente, e possiamo integrarla termine per termine:
+I valori $f(z)$ stanno nell'insieme compatto $\operatorname{Ad}(G)$. Quindi esiste una costante $M$ che limita i valori assoluti di tutti gli elementi della matrice $f(z)$, per ogni $z$. Sulla circonferenza $z = re^{i\theta}$ la serie converge uniformemente, e possiamo integrarla termine per termine:
 $$ \frac{1}{2\pi} \int_0^{2\pi} f(re^{i\theta}) \, e^{-i\theta} \, d\theta = rD . $$
 Quindi gli elementi di $rD$ sono in valore assoluto al più $M$ per ogni $r > 0$, e $D = 0$. Quindi $\mathfrak{g}$ è abeliana, e $G$ è abeliano per il @cor:gliea-center.
 :::

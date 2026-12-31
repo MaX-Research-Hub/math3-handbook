@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Verifica se hai capito
 
 ::: answer chk:mahl-opening
-1. Il determinante è $2 \cdot \frac12 - 0 = 1$. Poiché $(0, 1) = 2(1, \frac12) - (2, 0)$, il punto appartiene al reticolo. I numeri $2$ e $-1$ non hanno fattore comune, quindi il vettore è primitivo.
+1. Il determinante è $2 \cdot \frac12 - 0 = 1$. Poiché $(0, 1) = 2(1, \frac12) - (2, 0)$, il punto sta nel reticolo. I numeri $2$ e $-1$ non hanno fattore comune, quindi il vettore è primitivo.
 2. La media dipende solo dal volume di $B$. Due insiemi di stesso volume danno la stessa media, qualunque sia la loro forma.
 3. In dimensione $1$ l'unico reticolo di covolume $1$ è $\mathbb{Z}$. Non esiste scelta casuale, e il numero di interi non nulli in un insieme non è la sua lunghezza.
 :::
@@ -58,7 +58,7 @@ reviewed_by: ""
 
 ::: answer chk:mahl-computing
 1. Con $v = (4, 1)$, $w = (7, 2)$ ottieni $\frac{30}{17}$, quindi $m = 2$ e $u = (-1, 0)$. Poi $v = (-1, 0)$, $w = (4, 1)$, $m = -4$ e $u = (0, 1)$. Il reticolo è $\mathbb{Z}^2$.
-2. La forma $x + iy$ appartiene a $\mathcal{F}$, quindi $v$ è un vettore minimo e $|v| = y^{-1/2}$. Il valore massimo è $(4/3)^{1/4} \approx 1.0746$, per $y = \frac{\sqrt3}{2}$.
+2. La forma $x + iy$ sta in $\mathcal{F}$, quindi $v$ è un vettore minimo e $|v| = y^{-1/2}$. Il valore massimo è $(4/3)^{1/4} \approx 1.0746$, per $y = \frac{\sqrt3}{2}$.
 3. Moltiplica un reticolo casuale di covolume $1$ per $\sqrt5$.
 :::
 
@@ -79,13 +79,13 @@ Elementi distinti di $\Gamma$ hanno distanza almeno $1$ in una coordinata, quind
 ::: solution exr:mahl-hexagonal
 1\. Per l'@eq:mahl-form-bound con $\ge$, un vettore $m + k\tau$ di lunghezza $1$ soddisfa $m^2 - |mk| + k^2 \le 1$, quindi $(m, k)$ è uno tra $\pm(1, 0)$, $\pm(0, 1)$, $\pm(1, 1)$, $\pm(1, -1)$. I vettori $\pm 1$ hanno sempre lunghezza $1$. I vettori $\pm\tau$ l'hanno per $|\tau| = 1$. Vale $|1 \pm \tau|^2 = 1 \pm 2x + |\tau|^2$. Questa vale $1$ solo per $|\tau| = 1$ e $x = \mp\frac12$. Quindi ci sono $6$ vettori minimi negli angoli, $4$ negli altri punti dell'arco e $2$ altrove.
 
-2\. Se $\gamma$ fissa $\tau$, allora la base che $\gamma$ fornisce ha la stessa forma di $1, \tau$ e lo stesso covolume. Quindi è $\zeta, \zeta\tau$ con $|\zeta| = 1$, e $\zeta\Lambda = \Lambda$. Quindi $\zeta = \zeta \cdot 1$ è un vettore minimo. Se ce ne sono solo due, allora $\zeta = \pm 1$ e $\gamma = \pm I$. Se ce ne sono quattro, sono $\pm 1, \pm\tau$. Per $\zeta = \pm\tau$ anche $\tau^2$ è uno di essi. Ora $\tau \ne \pm 1$, quindi $\tau^2 = -1$ e $\tau = i$.
+2\. Se $\gamma$ fissa $\tau$, allora la base che $\gamma$ dà ha la stessa forma di $1, \tau$ e lo stesso covolume. Quindi è $\zeta, \zeta\tau$ con $|\zeta| = 1$, e $\zeta\Lambda = \Lambda$. Quindi $\zeta = \zeta \cdot 1$ è un vettore minimo. Se ce ne sono solo due, allora $\zeta = \pm 1$ e $\gamma = \pm I$. Se ce ne sono quattro, sono $\pm 1, \pm\tau$. Per $\zeta = \pm\tau$ anche $\tau^2$ è uno di essi. Ora $\tau \ne \pm 1$, quindi $\tau^2 = -1$ e $\tau = i$.
 
 3\. Sono i reticoli esagonali (@cor:mahl-systole), quindi hanno $6$.
 :::
 
 ::: solution exr:mahl-cocompact
-La funzione $1$ appartiene a $C_c(G/\Gamma)$. Per il @lem:lhaa-fiber esiste $u \ge 0$ in $C_c(G)$ con $\sum_\gamma u(g\gamma) = 1$ per ogni $g$. Sia $u'$ un'altra funzione con questa proprietà. Poiché $\nu$ è invariante a destra,
+La funzione $1$ sta in $C_c(G/\Gamma)$. Per il @lem:lhaa-fiber esiste $u \ge 0$ in $C_c(G)$ con $\sum_\gamma u(g\gamma) = 1$ per ogni $g$. Sia $u'$ un'altra funzione con questa proprietà. Poiché $\nu$ è invariante a destra,
 $$ \int u \, d\nu = \int u(g)\sum_\gamma u'(g\gamma) \, d\nu(g) = \sum_\gamma \int u(g\gamma^{-1})u'(g) \, d\nu(g) = \int u' \, d\nu . $$ {#eq:mahl-same-mass}
 Per $h \in G$ la funzione $u'(g) = u(hg)$ ha la stessa proprietà di $u$. Quindi $\int u(hg) \, d\nu(g) = \int u \, d\nu > 0$. Per la @prop:lhaa-modular una traslazione a sinistra moltiplica $\nu$ per una potenza $\Delta_G(h)^{\pm 1}$. Questo fattore deve essere $1$, quindi $\Delta_G = 1$. Per il @thm:lhaa-quotient-measure esiste una misura di Radon invariante $\lambda \ne 0$ su $G/\Gamma$. È finita, perché $G/\Gamma$ è compatta.
 :::
@@ -131,7 +131,7 @@ Viceversa, supponi che la chiusura $L$ di $M$ sia compatta. Le immagini in $X_n$
 ::: solution exr:mahl-sol
 La matrice $S$ è simmetrica con determinante $1$ e traccia $3$. I suoi autovalori sono $\mu = \frac{3 + \sqrt5}{2}$ e $\mu^{-1}$, quindi $PSP^{-1} = \operatorname{diag}(\mu, \mu^{-1}) = g_T$ con $T = \log\mu \approx 0.9624$ e una matrice reale invertibile $P$.
 
-Poiché $g_{kT}P = PS^k$, si ha $(Pm, kT)(Pm', k'T) = (P(m + S^km'), (k + k')T)$, che appartiene a $\Gamma$ perché $S^k$ ha entry intere. L'inverso è $(-PS^{-k}m, -kT)$. Quindi $\Gamma$ è un sottogruppo. È discreto, perché $P\mathbb{Z}^2$ è discreto in $\mathbb{R}^2$ e $T\mathbb{Z}$ in $\mathbb{R}$.
+Poiché $g_{kT}P = PS^k$, si ha $(Pm, kT)(Pm', k'T) = (P(m + S^km'), (k + k')T)$, che sta in $\Gamma$ perché $S^k$ ha entry intere. L'inverso è $(-PS^{-k}m, -kT)$. Quindi $\Gamma$ è un sottogruppo. È discreto, perché $P\mathbb{Z}^2$ è discreto in $\mathbb{R}^2$ e $T\mathbb{Z}$ in $\mathbb{R}$.
 
 Sia $(v, t) \in G$. Moltiplicando a destra per $(0, kT)$ ottieni $(v, t')$ con $t' = t + kT \in [0, T)$. Moltiplicando poi per $(Pm, 0)$ ottieni $(v + g_{t'}Pm, t')$. Possiamo scegliere $m$ in modo che questa prima componente appartenga a $g_{t'}P[0, 1]^2$. Così ogni classe laterale incontra l'insieme compatto $\{ (g_sPx, s) : x \in [0, 1]^2, 0 \le s \le T \}$. Quindi $G/\Gamma$ è compatto e $\Gamma$ è un reticolo per l'@exr:mahl-cocompact.
 
@@ -157,13 +157,13 @@ Per ogni $r > 0$ l'insieme $\{ \ell < r \}$ ha misura positiva, quindi non è vu
 
 2\. Sia $S$ l'insieme delle matrici come descritto. I prodotti e gli inversi di questi matrici sono dello stesso tipo, quindi $S$ è un gruppo. Contiene $U$ e $L$, quindi $F \subseteq S$. Sia $g \in S$ con prima colonna $(a, c)$, con $a$ dispari e $c$ pari, quindi $|a| \ne |c|$. Se $|a| > |c| > 0$, allora qualche $U^kg$ ha primo elemento $a + 2kc$ con $|a + 2kc| \le |c|$, e pari $< |c|$. Se $|c| > |a|$, allora qualche $L^kg$ ha secondo elemento $c + 2ka$ di modulo minore di $|a|$. Questi passi riducono $|a| + |c|$, così alla fine $c = 0$. Allora $a = \pm 1$, e $a = 1$ per il resto modulo $4$. Quindi l'ultima matrice è una potenza di $U$, e $g \in F$.
 
-3\. Il gruppo $F$ contiene il nucleo dell'omomorfismo da $SL(2, \mathbb{Z})$ al gruppo finito $SL(2, \mathbb{Z}/4)$. Quindi $F$ ha indice finito in $SL(2, \mathbb{Z})$, e è un reticolo per il @thm:mahl-modular e l'@exr:mahl-finite-index.
+3\. Il gruppo $F$ contiene il nucleo dell'omomorfismo da $SL(2, \mathbb{Z})$ al gruppo finito $SL(2, \mathbb{Z}/4)$. Quindi $F$ ha indice finito in $SL(2, \mathbb{Z})$, ed è un reticolo per il @thm:mahl-modular e l'@exr:mahl-finite-index.
 :::
 
 ::: solution exr:mahl-density
-Sia $B$ una palla attorno a $0$ di volume $V < 2\zeta(n)$. Per il @thm:mahl-siegel-formula il numero medio dei vettori primitivi in $B$ è $V/\zeta(n) < 2$. Se $v$ appartiene a $B$, anche $-v$ vi appartiene, quindi quel numero è pari e qualche reticolo non ha vettori primitivi in $B$. Allora non ha nemmeno vettori non nulli in $B$, perché ogni di essi è un multiplo $mw$ di un vettore primitivo $w$ con $|w| \le |mw|$.
+Sia $B$ una palla attorno a $0$ di volume $V < 2\zeta(n)$. Per il @thm:mahl-siegel-formula il numero medio dei vettori primitivi in $B$ è $V/\zeta(n) < 2$. Se $v$ sta in $B$, anche $-v$ vi appartiene, quindi quel numero è pari e qualche reticolo non ha vettori primitivi in $B$. Allora non ha nemmeno vettori non nulli in $B$, perché ogni di essi è un multiplo $mw$ di un vettore primitivo $w$ con $|w| \le |mw|$.
 
-Così per ogni $R$ minore del raggio $R_0$ della palla di volume $2\zeta(n)$ esiste un reticolo con $\ell \ge R$. Per il @cor:mahl-systole la funzione $\ell$ ammette un massimo, e il massimo è $\ge R_0$. Sia $\Lambda$ un reticolo con $\ell(\Lambda) \ge R_0$. Le palle di raggio $R_0/2$ centrate nei suoi punti non si sovrappongono. C'è una palla per ogni cella di volume $1$, quindi la densità è il volume di una palla, $2\zeta(n)/2^n$.
+Così per ogni $R$ minore del raggio $R_0$ della palla di volume $2\zeta(n)$ esiste un reticolo con $\ell \ge R$. Per il @cor:mahl-systole la funzione $\ell$ ha un massimo, e il massimo è $\ge R_0$. Sia $\Lambda$ un reticolo con $\ell(\Lambda) \ge R_0$. Le palle di raggio $R_0/2$ centrate nei suoi punti non si sovrappongono. C'è una palla per ogni cella di volume $1$, quindi la densità è il volume di una palla, $2\zeta(n)/2^n$.
 
 Per $n = 2$ ottieni $\frac{\pi^2}{12} \approx 0.8225$. Per la reticolo esagonale $\ell^2 = \frac{2}{\sqrt3}$, e la densità è $\frac\pi4 \cdot \frac{2}{\sqrt3} \approx 0.9069$.
 :::

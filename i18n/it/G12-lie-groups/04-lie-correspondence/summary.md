@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-- Ogni sottoalgebra $\mathfrak{h}$ di $\mathfrak{g}$ appartiene a un unico sottogruppo di Lie connesso, il gruppo generato da $\exp \mathfrak{h}$ (@thm:lcor-subgroup). Un'applicazione liscia in $G$ con valori in esso è liscia in esso (@lem:lcor-leaf).
+- Ogni sottoalgebra $\mathfrak{h}$ di $\mathfrak{g}$ sta in un unico sottogruppo di Lie connesso, il gruppo generato da $\exp \mathfrak{h}$ (@thm:lcor-subgroup). Un'applicazione liscia in $G$ con valori in esso è liscia in esso (@lem:lcor-leaf).
 - Il rivestimento universale di un gruppo di Lie connesso è un gruppo di Lie. Il nucleo della proiezione è discreto, centrale e isomorfo a $\pi_1(G)$ (@thm:lcor-universal-cover-group). Quindi $\pi_1(G)$ è abeliano (@prop:lcor-pi1-abelian).
 - Se $G$ è semplicemente connesso, ogni omomorfismo delle algebras si integra in un unico omomorfismo dei gruppi (@thm:lcor-integrate). Per un $G$ connesso ciò avviene esattamente quando la sua integrale su $\widetilde G$ è banale su $\pi_1(G)$ (@cor:lcor-descend).
 - Ogni algebra di Lie reale di dimensione finita è l'algebra di un gruppo di Lie semplicemente connesso (@thm:lcor-lie-third). La dimostrazione è completa per il centro $0$ e per le algebras risolubili, negli altri casi usa il teorema di Ado.

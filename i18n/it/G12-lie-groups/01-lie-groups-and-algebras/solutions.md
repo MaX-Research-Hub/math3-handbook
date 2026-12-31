@@ -34,7 +34,7 @@ reviewed_by: ""
 
 ::: answer chk:gliea-semidirect
 1. $(b, R)^{-1} = (-R^{-1}b, R^{-1})$, poiché $(b, R)(-R^{-1}b, R^{-1}) = (b - b, I)$.
-2. I prodotti coincidono esattamente se $\alpha_h(n') = n'$ per ogni $h$ e $n'$, quindi solo per l'azione banale.
+2. I prodotti coincidono esattamente quando $\alpha_h(n') = n'$ per ogni $h$ e $n'$, quindi solo per l'azione banale.
 3. $\delta(A)b' = Ab'$, quindi la parentesi è $(Ab' - A'b, \, AA' - A'A)$.
 :::
 
@@ -102,7 +102,7 @@ $(x, y, z)$ commuta con $(x', y', z')$ esattamente quando $xy' = x'y$. Questo va
 
 L'inverso di $(x, y, z)$ è $(-x, -y, -z + xy)$. Allora $(x, y, z)(a, b, c)(x, y, z)^{-1}$ è
 $$ (x + a, \, y + b, \, z + c + xb)(-x, -y, -z + xy) = (a, \, b, \, c + xb - ya) . $$
-L'ultimo elemento è $z + c + xb - z + xy - (x + a)y$. La formula è lineare in $(a, b, c)$, quindi è anche $\operatorname{Ad}(x, y, z)(a, b, c)$ sull'algebra di Lie $\mathbb{R}^3$. È $(a, b, c)$ per tutti gli $a, b$ esattamente se $x = y = 0$, e questo è il centro. Per l'@eq:gliea-ad prendi una curva $g(t)$ con $g(0) = e$ e $g'(0) = (x, y, z)$. La derivata di $\operatorname{Ad}(g(t))(a, b, c)$ è $(0, 0, xb - ya)$. La parentesi con $[x, y] = z$ per i vettori di base dà lo stesso risultato.
+L'ultimo elemento è $z + c + xb - z + xy - (x + a)y$. La formula è lineare in $(a, b, c)$, quindi è anche $\operatorname{Ad}(x, y, z)(a, b, c)$ sull'algebra di Lie $\mathbb{R}^3$. È $(a, b, c)$ per tutti gli $a, b$ esattamente quando $x = y = 0$, e questo è il centro. Per l'@eq:gliea-ad prendi una curva $g(t)$ con $g(0) = e$ e $g'(0) = (x, y, z)$. La derivata di $\operatorname{Ad}(g(t))(a, b, c)$ è $(0, 0, xb - ya)$. La parentesi con $[x, y] = z$ per i vettori di base dà lo stesso risultato.
 :::
 
 ::: solution exr:gliea-ker-ad
@@ -130,11 +130,11 @@ Allora $p'S(p')^{\mathsf{T}} = pSp^{\mathsf{T}}$. In fisica questo numero è il 
 :::
 
 ::: solution exr:gliea-sl2-real-forms
-La forma di Killing $\kappa$ di $\mathfrak{g}$ è la restrizione di $4\operatorname{tr}(XY)$ e è non degenere su $\mathfrak{g}$: una base di $\mathfrak{g}$ è una base complessa di $\mathfrak{sl}(2, \mathbb{C})$, dove la forma è non degenere.
+La forma di Killing $\kappa$ di $\mathfrak{g}$ è la restrizione di $4\operatorname{tr}(XY)$ ed è non degenere su $\mathfrak{g}$: una base di $\mathfrak{g}$ è una base complessa di $\mathfrak{sl}(2, \mathbb{C})$, dove la forma è non degenere.
 
 *Caso 1: $\kappa(X, X) > 0$ per qualche $X \in \mathfrak{g}$.* Come matrice, $X$ ha gli autovalori $\mu, -\mu$ con $8\mu^2 = \kappa(X, X) > 0$. Quindi $\mu$ è reale e un fattore reale porta a $\mu = 1$. Chiama il risultato $H$. In una base di autovettori di $\mathbb{C}^2$ è diagonale, e lì $\operatorname{ad} H$ ha gli autovalori $2, 0, -2$ su $\mathfrak{sl}(2, \mathbb{C})$. La matrice di $\operatorname{ad} H$ su $\mathfrak{g}$ è reale con gli stessi autovalori. Quindi $\mathfrak{g}$ ha vettori $E, F \ne 0$ con $[H, E] = 2E$ e $[H, F] = -2F$. Per l'identità di Jacobi $[H, [E, F]] = 0$, quindi $[E, F] = cH$ con $c$ reale. In $\mathfrak{sl}(2, \mathbb{C})$ i vettori $E$ e $F$ sono multipli non nulli delle due matrici $E_{12}$ e $E_{21}$, quindi $c \ne 0$. Sostituisci $F$ con $F/c$. Allora $H, E, F$ hanno le parentesi di $\mathfrak{sl}(2, \mathbb{R})$.
 
-*Caso 2: $\kappa(X, X) \le 0$ per ogni $X \in \mathfrak{g}$.* Una forma che è non degenere e mai positiva è definita negativa. Per l'@eq:kill-skew ogni $\operatorname{ad} X$ è antisimmetrica in una base ortonormale rispetto a $-\kappa$. Quindi $\operatorname{ad}$ è un omomorfismo da $\mathfrak{g}$ a $\mathfrak{so}(3)$. Il suo nucleo è il centro di $\mathfrak{g}$, che è $0$, perché un vettore centrale appartiene al nucleo di $\kappa$. Tutte e due le algebre hanno dimensione $3$. Quindi $\mathfrak{g} \cong \mathfrak{so}(3)$. L'algebra $\mathfrak{su}(2)$ rientra anch'essa nel caso 2, quindi $\mathfrak{su}(2) \cong \mathfrak{so}(3) \cong \mathfrak{g}$.
+*Caso 2: $\kappa(X, X) \le 0$ per ogni $X \in \mathfrak{g}$.* Una forma che è non degenere e mai positiva è definita negativa. Per l'@eq:kill-skew ogni $\operatorname{ad} X$ è antisimmetrica in una base ortonormale rispetto a $-\kappa$. Quindi $\operatorname{ad}$ è un omomorfismo da $\mathfrak{g}$ a $\mathfrak{so}(3)$. Il suo nucleo è il centro di $\mathfrak{g}$, che è $0$, perché un vettore centrale sta nel nucleo di $\kappa$. Tutte e due le algebre hanno dimensione $3$. Quindi $\mathfrak{g} \cong \mathfrak{so}(3)$. L'algebra $\mathfrak{su}(2)$ rientra anch'essa nel caso 2, quindi $\mathfrak{su}(2) \cong \mathfrak{so}(3) \cong \mathfrak{g}$.
 :::
 
 ::: solution exr:gliea-schur-commuting
@@ -152,7 +152,7 @@ Per l'ultimo passo: per $n = 2m$ ottieni $m(m - 1) + m = m^2$, e per $n = 2m + 1
 ::: solution exr:gliea-bianchi
 *$\dim \mathfrak{g}' = 0$.* $\mathfrak{g}$ è abeliana, quindi $\mathfrak{g} \cong \mathbb{R}^3$.
 
-*$\dim \mathfrak{g}' = 1$.* Sia $\mathfrak{g}' = \mathbb{R}z$ e $[x, y] = \beta(x, y)z$ con una forma alternante $\beta \ne 0$ su $\mathfrak{g}$. Una forma alternante in dimensione 3 ha rango 2, quindi il suo radicale, il centro di $\mathfrak{g}$, è una retta. Se $z$ appartiene al centro, scegli $x, y$ con $\beta(x, y) = 1$. Allora $[x, y] = z$ e $\mathfrak{g} \cong \mathfrak{n}_3$. In caso contrario, qualche $x$ soddisfa $[x, z] = z$ dopo averlo moltiplicato per un numero adatto. Lo spazio generato da $x, z$ è l'algebra non abeliana di dimensione 2. Il centro $\mathbb{R}c$ non sta in questo spazio, poiché $\beta$ è non degenere su di esso. Quindi $\mathfrak{g}$ è il prodotto dell'algebra non abeliana e di $\mathbb{R}$.
+*$\dim \mathfrak{g}' = 1$.* Sia $\mathfrak{g}' = \mathbb{R}z$ e $[x, y] = \beta(x, y)z$ con una forma alternante $\beta \ne 0$ su $\mathfrak{g}$. Una forma alternante in dimensione 3 ha rango 2, quindi il suo radicale, il centro di $\mathfrak{g}$, è una retta. Se $z$ sta nel centro, scegli $x, y$ con $\beta(x, y) = 1$. Allora $[x, y] = z$ e $\mathfrak{g} \cong \mathfrak{n}_3$. In caso contrario, qualche $x$ soddisfa $[x, z] = z$ dopo averlo moltiplicato per un numero adatto. Lo spazio generato da $x, z$ è l'algebra non abeliana di dimensione 2. Il centro $\mathbb{R}c$ non sta in questo spazio, poiché $\beta$ è non degenere su di esso. Quindi $\mathfrak{g}$ è il prodotto dell'algebra non abeliana e di $\mathbb{R}$.
 
 *$\dim \mathfrak{g}' = 2$.* Intanto $\mathfrak{g}'$ è abeliana. Altrimenti ha una base $u, v$ con $[u, v] = v$. Ogni $\operatorname{ad} x$ si restringe a una derivazione di $\mathfrak{g}'$, e tutte le derivazioni di quest'algebra hanno valori in $\mathbb{R}v$ (@exr:lalg-der-two). Quindi $[x, u]$, $[x, v]$ e $[u, v]$ stanno in $\mathbb{R}v$ per un terzo vettore di base $x$, e $\mathfrak{g}'$ sarebbe una retta. Ora prendi $x \notin \mathfrak{g}'$. Allora $\mathfrak{g}' = [x, \mathfrak{g}']$, quindi $A = \operatorname{ad} x$ ristretta a $\mathfrak{g}' = \mathbb{R}^2$ è invertibile. L'algebra è $\mathbb{R}^2 \rtimes \mathbb{R}$ con $\delta(1) = A$. Viceversa ogni $A$ invertibile dà un'algebra di questo tipo. Un'altra base di $\mathfrak{g}'$ coniuga $A$. Un'altra scelta $x' = cx + w$ con $c \ne 0$, $w \in \mathfrak{g}'$ sostituisce $A$ con $cA$. Un isomorfismo conserva $\mathfrak{g}'$. Quindi le algebre di $A$ e $B$ sono isomorfe esattamente quando $B$ è coniugata a $cA$ per qualche $c \ne 0$. Per le matrici diagonali $(1, \lambda)$ con $0 < \lambda \le 1$ il rapporto tra gli autovalori mostra che tutte queste algebre sono diverse. Quindi ce ne sono infinite.
 

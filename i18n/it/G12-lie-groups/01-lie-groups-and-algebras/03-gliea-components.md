@@ -24,7 +24,7 @@ La **componente dell'identità** $G_0$ di un gruppo di Lie $G$ è la componente 
 ::: proposition prop:gliea-components (Componenti e sottogruppi normali)
 Sia $G$ un gruppo di Lie.
 
-1. $G_0$ è aperto e chiuso in $G$, e è un sottogruppo normale. Le componenti di $G$ sono le classi laterali $gG_0$.
+1. $G_0$ è aperto e chiuso in $G$, ed è un sottogruppo normale. Le componenti di $G$ sono le classi laterali $gG_0$.
 2. Ogni sottogruppo aperto di $G$ è chiuso e contiene $G_0$. Quindi un gruppo di Lie connesso non ha altri sottogruppi aperti che se stesso.
 3. Sia $G$ connesso e sia $N$ un sottogruppo normale di $G$ discreto, cioè tale che ogni punto di $N$ ha un intorno senza altri punti di $N$. Allora $N$ sta nel [[center-of-group|centro]] $Z(G)$.
 :::

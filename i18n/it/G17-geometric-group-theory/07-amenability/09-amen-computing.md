@@ -30,11 +30,11 @@ In ingresso: una forma normale per gli elementi, i generatori $S$ e $n$. In usci
 Il Passo 2 è corretto, poiché una parola di lunghezza $2k$ con valore $1$ è una parola con valore $x$ seguita da una parola con valore $x^{-1}$, e i due tipi sono in ugual numero. Quindi per i ritorni fino a $2n$ basta la palla $B(n)$.
 
 ```go file=examples/G17/amenable/amenable.go region=returns
-// Returns fornisce, per k = 0, ..., n, il numero di parole di lunghezza 2k sui
-// generatori il cui prodotto è 1. Richiede len(gens)^n < 2^64. La lista gens
-// contiene l'inverso di ciascuno dei suoi elementi.
+// Returns gives, for k = 0, ..., n, the number of words of length 2k over
+// gens whose product is 1. It needs len(gens)^n < 2^64. The list gens
+// contains the inverse of each of its elements.
 func Returns[E comparable](one E, gens []E, mul func(g, s E) E, n int) []*big.Int {
-    words := map[E]uint64{one: 1} // il numero di parole di lunghezza k che terminano in x
+    words := map[E]uint64{one: 1} // the number of words of length k that end at x
     counts := []*big.Int{big.NewInt(1)}
     for k := 1; k <= n; k++ {
         next := map[E]uint64{}
@@ -76,8 +76,8 @@ func Boundary[E comparable](f map[E]bool, gens []E, mul func(g, s E) E) int {
     return edges
 }
 
-// Least restituisce l'indice di un insieme con il rapporto tra bordo e dimensione più piccolo
-// in una famiglia di insiemi finiti non vuoti, e tale rapporto come frazione.
+// Least returns the index of a set with the least ratio of boundary to size
+// in a family of finite nonempty sets, and this ratio as a fraction.
 func Least[E comparable](sets []map[E]bool, gens []E, mul func(g, s E) E) (int, *big.Rat) {
     best, least := -1, new(big.Rat)
     for i, f := range sets {

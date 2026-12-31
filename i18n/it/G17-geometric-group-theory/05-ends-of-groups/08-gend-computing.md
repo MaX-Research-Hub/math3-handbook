@@ -43,8 +43,8 @@ Fai di $P$ una sorgente e di $Q$ un pozzo, e sostituisci ogni lato con due archi
 Il programma trova $k_n = 3$ per $\mathbb{Z}$ con i generatori $1$ e $2$. Trova $2$ per la scala, e $1$ per $F_2$ e $\mathbb{Z}/2 * \mathbb{Z}/3$. Tutti i tagli stretti che passano per un lato si trovano con la dimostrazione del @lem:gend-finitely-many. La ricerca rimuove il lato, prende un cammino più breve tra i suoi estremi e prova ogni lato del cammino.
 
 ```go file=examples/G17/ends/ends.go region=cuts
-// Cuts restituisce ogni insieme A di vertici con e.U in A e e.V non in A la cui
-// bordo ha k archi e le cui due parti sono connesse.
+// Cuts returns each set A of vertices with e.U in A and e.V not in A whose
+// boundary has k edges and whose two sides are connected.
 func (g Graph) Cuts(e Edge, k int) [][]bool {
     var found [][]bool
     removed := map[Edge]bool{e.norm(): true}

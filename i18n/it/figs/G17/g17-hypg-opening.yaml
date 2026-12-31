@@ -1,0 +1,5 @@
+'(a)~the plane': '(a)~il piano'
+'(b)~a tree': '(b)~un albero'
+'(c)~the disc model': '(c)~il modello del disco'
+alt:
+  g17-hypg-opening: 'Tre triangoli con i vertici x, y e z. A sinistra, nel piano, una regione colorata circonda i due lati per x, e la parte centrale spessa del lato in basso ne è molto lontana. Al centro, in un albero, tre cammini dai vertici si incontrano in un punto. A destra, in un disco, i tre lati si piegano verso il centro, e la regione attorno ai due lati per x copre il lato in basso.'

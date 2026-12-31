@@ -1,0 +1,5 @@
+'(a)~a tree': '(a)~un albero'
+'(b)~the disc model': '(b)~il modello del disco'
+'(c)~the unit sphere': '(c)~la sfera unitaria'
+alt:
+  g17-catz-opening: 'Tre triangoli con lati uguali nella riga in alto, e sotto tre triangoli piani con lati uguali. La linea colorata dal vertice p al punto medio m è lunga 1 in un albero e 1,732 sotto. Nel modello del disco del piano iperbolico le lunghezze sono 1,988 e 2,376. Su una sfera sono 1,571 e 1,360.'

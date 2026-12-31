@@ -82,13 +82,13 @@ Il gruppo $\pi_1(\mathbb{T} \setminus \{ 0 \})$ è libero su $a$ e $b$. A meno d
 :::
 
 ```go file=examples/G17/mapping_class/twist.go region=twist
-// Le immagini delle lettere sotto i twist. Una lettera maiuscola è l'inversa della minuscola.
+// The images of the letters under the twists. A capital letter is the inverse of the small one.
 var (
     TwistA = map[byte]string{'a': "a", 'A': "A", 'b': "ba", 'B': "AB"}
     TwistB = map[byte]string{'b': "b", 'B': "B", 'a': "aB", 'A': "bA"}
 )
 
-// Apply sostituisce ogni lettera della parola ciclica w con la sua immagine e annulla.
+// Apply replaces each letter of the cyclic word w by its image and cancels.
 func Apply(image map[byte]string, w string) string {
     out := Substitute(image, w)
     for len(out) > 1 && out[0] == out[len(out)-1]^32 {
@@ -97,7 +97,7 @@ func Apply(image map[byte]string, w string) string {
     return out
 }
 
-// Substitute fa lo stesso per una parola non ciclica.
+// Substitute does the same for a word that is not cyclic.
 func Substitute(image map[byte]string, w string) string {
     var out []byte
     for i := range len(w) {

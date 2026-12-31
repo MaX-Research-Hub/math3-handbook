@@ -19,13 +19,13 @@ In ingresso: un elenco finito di poligoni regolari di lato $1$, ognuno come paro
 Il grafo del passo 1 è l'unione di tutti i link. Una lettera maiuscola in una parola rappresenta un lato percorso dalla fine all'inizio. Le lunghezze sono in unità di $\pi$. La funzione `ShortestLoop` nello stesso file esegue i passi 2 e 3.
 
 ```go file=examples/G17/catzero/links.go region=links
-// Edge è un arco di un link. La sua lunghezza è un angolo, in multipli di pi.
+// Edge is an edge of a link. Its length is an angle, in multiples of pi.
 type Edge struct {
     U, V   int
     Length float64
 }
 
-// Links restituisce gli archi di tutti i link. L'inizio di a è il vertice 0, il suo fine è 1, l'inizio di b è 2, e così via.
+// Links returns the edges of all links. The start of a is the vertex 0, its end is 1, the start of b is 2, and so on.
 func Links(polygons []string) []Edge {
     var link []Edge
     for _, w := range polygons {
@@ -82,13 +82,13 @@ Vale $\delta_1 \leq r^2$. Se $\delta_i \leq \frac{r^2}{i}$, allora $\delta_{i+1}
 In un albero la risposta è esatta: $c_Y$ è il punto medio $m$ di due punti $y, z \in Y$ alla massima distanza. Altrimenti $d(m, w) > \frac12 d(y, z)$ per qualche $w \in Y$. Il cammino da $m$ a $w$ parte da $m$ in una direzione diversa da $[m, y]$ o da $[m, z]$, quindi $w$ è troppo lontano da $y$ o $z$. Nel piano questa regola non funziona. Per un triangolo equilatero di lato $1$ il raggio è $\frac{1}{\sqrt3} = 0.577$ e non $\frac12$.
 
 ```go file=examples/G17/catzero/centre.go region=centre
-// Space è uno spazio geodetico. Along(x, y, t) è il punto alla frazione t di [x, y].
+// Space is a geodesic space. Along(x, y, t) is the point at the fraction t of [x, y].
 type Space[P any] interface {
     Dist(x, y P) float64
     Along(x, y P, t float64) P
 }
 
-// Farthest restituisce un punto più lontano di ys da x, e la sua distanza.
+// Farthest returns a farthest point of ys from x, and its distance.
 func Farthest[P any](s Space[P], x P, ys []P) (P, float64) {
     far, r := ys[0], 0.0
     for _, y := range ys {
@@ -99,7 +99,7 @@ func Farthest[P any](s Space[P], x P, ys []P) (P, float64) {
     return far, r
 }
 
-// Centre parte da ys[0] e si muove verso il punto più lontano.
+// Centre starts in ys[0] and moves toward the farthest point.
 func Centre[P any](s Space[P], ys []P, steps int) P {
     x := ys[0]
     for i := 1; i <= steps; i++ {

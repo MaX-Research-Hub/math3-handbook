@@ -107,7 +107,7 @@ L'@eq:grow-parts dà un test rapido per $w = 1$, senza nessun elenco di relazion
 Termina, perché ogni parte ha al più $\frac12(|w| + 1) < |w|$ lettere se $|w| \geq 2$. Ci sono circa $\log_2 |w|$ livelli.
 
 ```go file=examples/G17/growth/grigorchuk.go region=word
-// IsOne dice se la parola w in a, b, c, d è 1 nel gruppo di Grigorchuk.
+// IsOne says whether the word w in a, b, c, d is 1 in Grigorchuk's group.
 func IsOne(w string) bool {
     w = Reduce(w)
     if len(w) < 2 {

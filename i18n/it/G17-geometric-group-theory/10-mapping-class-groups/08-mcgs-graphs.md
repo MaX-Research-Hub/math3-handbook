@@ -37,7 +37,7 @@ Siano $a$ e $b$ stretti, e scegli un estremo $\alpha$ di $a$ e un estremo $\beta
 Ordiniamo gli archi unicorno in base ai loro pezzi di $a$, partendo da quello più lungo. Se uno ha un pezzo di $a$ più lungo di un altro, il suo pezzo di $b$ è più corto. Il *cammino unicorno* $\mathcal{P}(a, b)$ è la successione $(c_0, c_1, \dots, c_n)$, dove $c_0 = a$, $c_n = b$ e $c_1, \dots, c_{n-1}$ sono gli archi unicorno in quest'ordine. Dipende dagli estremi $\alpha, \beta$, che non scriviamo, ma altrimenti solo dalle classi di isotopia. Infatti l'ordine in cui i sollevamenti di $b$ incontrano un sollevamento di $a$ non cambia durante un'isotopia. $\mathcal{P}(b, a)$ è il cammino invertito (@fig:mcgs-unicorn).
 
 ::: figure fig:mcgs-unicorn {fig=g17-mcgs-unicorn width=1.0}
-Il cammino unicorno $(a, c_1, c_2, c_3, b)$ su una sfera con sei punti marcati. (a) Gli archi $a$ e $b$. (b)–(d) Gli archi unicorno con gli angoli $\pi_3$, $\pi_2$, $\pi_1$. Archi consecutivi si possono spingere via l'uno dall'altro.
+Il cammino unicorno $(a, c_1, c_2, c_3, b)$ su una sfera con sei punti marcati. (a) Gli archi $a$ e $b$. (b), (c), (d) Gli archi unicorno con gli angoli $\pi_3$, $\pi_2$, $\pi_1$. Archi consecutivi si possono spingere via l'uno dall'altro.
 :::
 
 ::: lemma lem:mcgs-unicorn (Cammini unicorno) {lean="none: not in Mathlib"}

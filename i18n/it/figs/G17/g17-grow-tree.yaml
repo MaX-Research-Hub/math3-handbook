@@ -1,0 +1,2 @@
+alt:
+  g17-grow-tree: 'A sinistra un albero binario con i vertici 0 e 1 al primo livello, e una freccia a due punte tra le due metà. A destra tre copie del ramo destro di un albero, per b, c e d. A ogni vertice è appeso a sinistra un piccolo triangolo. I triangoli hanno le lettere a, a, 1, a per b, le lettere a, 1, a, a per c, e 1, a, a, 1 per d.'

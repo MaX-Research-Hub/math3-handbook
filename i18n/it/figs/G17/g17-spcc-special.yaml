@@ -1,0 +1,4 @@
+'(a)~six squares': '(a)~sei quadrati'
+'(b)~the crossing graph': '(b)~il grafo degli incroci'
+alt:
+  g17-spcc-special: 'A sinistra: sei quadrati in una fila a gradini. Ognuno ha due lati orizzontali con un numero dispari e due verticali con un numero pari, e i lati con lo stesso numero hanno una freccia semplice o doppia. Le coppie sono 1 e 2, 3 e 2, 3 e 4, 5 e 4, 5 e 6, 1 e 6. Linee colorate uniscono i punti medi di lati opposti. A destra: un esagono con i vertici da 1 a 6 negli stessi colori.'

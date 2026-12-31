@@ -18,12 +18,12 @@ In ingresso: una parola $a^{k_0}t^{\varepsilon_1}a^{k_1} \cdots t^{\varepsilon_r
 Dopo ogni passo la parola è ridotta, poiché solo la sua fine può contenere un pizzico. Per il @thm:bsth-britton l'elemento è $1$ esattamente quando il risultato è $a^0$. La parola dell'@ex:bsth-not-one non cambia, e il programma riduce la sua immagine con $a \mapsto a^2$ a $a^0$. Gli esponenti possono crescere in modo esponenziale, poiché $t^rat^{-r} = a^{2^r}$ in $BS(1, 2)$.
 
 ```go file=examples/G17/trees/trees.go region=reduce
-// Reduce rimuove tutti i pizzichi da w.
+// Reduce removes all pinches from w.
 func (g BS) Reduce(w Word) Word {
     r := Word{A: []int{w.A[0]}}
     for i, e := range w.T {
         k := len(r.T)
-        from, to := g.N, g.M // per t^-1 a^from t = a^to
+        from, to := g.N, g.M // for t^-1 a^from t = a^to
         if e == -1 {
             from, to = g.M, g.N
         }

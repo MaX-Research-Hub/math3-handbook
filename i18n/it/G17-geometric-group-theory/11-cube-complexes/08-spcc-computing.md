@@ -20,7 +20,7 @@ Le due mosse della Sezione 11.4 danno un algoritmo veloce, e il completamento de
 Nel programma le lettere sono numeri: $2v$ rappresenta il vertice $v$, e $2v + 1$ il suo inverso. Quindi `x^1` è l'inverso di `x`.
 
 ```go file=examples/G17/cubes/raag.go region=reduce
-// Reduce cancella ogni lettera rispetto all'ultima lettera della parola precedente che la blocca.
+// Reduce cancels each letter against the last letter of the word before it that blocks it.
 func (g Graph) Reduce(w []Letter) []Letter {
     var out []Letter
     for _, x := range w {
@@ -57,7 +57,7 @@ Per il cammino $a, b, c, d$ e l'ordine $a, a^{-1}, b, b^{-1}, \dots$ il programm
 Il passo 1 è il @lem:spcc-attach, e il passo 2 è il @thm:spcc-completion. Nell'elenco successivo `Step[x][p]` è la fine della freccia con la lettera $x$ che parte da $p$, oppure $-1$.
 
 ```go file=examples/G17/cubes/complete.go region=close
-// Close aggiunge una freccia dall'estremo di ogni cammino più lungo di frecce con una lettera alla sua origine.
+// Close adds an arrow from the end of each longest path of arrows with one letter to its start.
 func (p *Partial) Close() {
     for v := range p.G {
         x := Letter(2 * v)

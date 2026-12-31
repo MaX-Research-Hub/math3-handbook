@@ -1,0 +1,12 @@
+'$G$ acts on $V$': '$G$ agisce su $V$'
+'$G'' \to \mathbb{Z}$ onto': '$G'' \to \mathbb{Z}$ suriettivo'
+'for the kernel $K$': 'per il nucleo $K$'
+'$G$ is virtually': '$G$ virtualmente'
+'nilpotent': 'nilpotente'
+'harmonic functions': 'funzioni armoniche'
+'unitary groups': 'gruppi unitari'
+'growth of a kernel': 'crescita di un nucleo'
+'solvable groups': 'gruppi risolubili'
+'induction: the claim for $d - 1$': 'induzione: l''enunciato per $d - 1$'
+alt:
+  g17-grow-steps: 'Due righe di caselle. La riga in basso dice: la crescita di G è al più C n alla d; G agisce su V, che ha dimensione finita diversa da 0; un sottogruppo G'' di indice finito va su tutto Z; il nucleo K ha grado d - 1; G è virtualmente nilpotente. La riga in alto contiene funzioni armoniche, gruppi unitari, crescita di un nucleo e gruppi risolubili, con frecce verso i passaggi tra le caselle in basso. Una freccia tratteggiata torna dal nucleo alla prima casella.'

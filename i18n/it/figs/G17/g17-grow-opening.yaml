@@ -1,0 +1,4 @@
+'slope 2': 'pendenza 2'
+'slope 4': 'pendenza 4'
+alt:
+  g17-grow-opening: 'Cinque file di punti in funzione del raggio n da 1 a 32, con scale logaritmiche. I punti di Z2 seguono una retta tratteggiata di pendenza 2, e quelli del gruppo di Heisenberg una retta tratteggiata di pendenza 4. I punti del gruppo libero, del gruppo del lampionaio e del gruppo di Grigorchuk si piegano verso l''alto, quelli del gruppo libero più di tutti.'

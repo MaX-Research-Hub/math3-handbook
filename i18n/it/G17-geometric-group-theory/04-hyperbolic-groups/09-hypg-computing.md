@@ -9,11 +9,11 @@ reviewed_by: ""
 La funzione seguente esegue l'@alg:hypg-dehn-algorithm con le due pile della Sezione 4.4 e un relatore $r$. Una lettera maiuscola rappresenta un inverso. La tabella è la parola $rr$ e il suo inverso.
 
 ```go file=examples/G17/hyperbolic/dehn.go region=dehn
-// Dehn accorcia la parola w con il relatore r e conta le sostituzioni. Sostituisce una parte u con almeno run
-// lettere se uv è una coniugato ciclico di r o del suo inverso. L'inverso della lettera s è s^0x20.
+// Dehn shortens the word w with the relator r and counts the replacements. It replaces a part u with at least run
+// letters if uv is a cyclic conjugate of r or of its inverse. The inverse of the letter s is s^0x20.
 func Dehn(w, r string, run int) (string, int) {
     table := r + r + "|" + Inverse(r+r)
-    left, right := []byte{}, []byte{} // le teste di entrambi i mucchi sono in fondo
+    left, right := []byte{}, []byte{} // the tops of both stacks are at the end
     for i := len(w) - 1; i >= 0; i-- {
         right = append(right, w[i])
     }
@@ -55,7 +55,7 @@ In ingresso: le distanze tra i punti di uno spazio metrico finito. In uscita: il
 :::
 
 ```go file=examples/G17/hyperbolic/fourpoints.go region=fourpoints
-// FourPoints restituisce la costante minima nella condizione con quattro punti per la tabella di distanze d.
+// FourPoints returns the least constant in the condition with four points for the distance table d.
 func FourPoints(d [][]int) float64 {
     worst := 0
     for x := range d {

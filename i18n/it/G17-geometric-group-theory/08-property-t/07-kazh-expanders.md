@@ -65,14 +65,14 @@ In ingresso: un gruppo finito con un elenco di generatori che contiene gli inver
 Tutti gli autovalori di $\frac12(1 + A)$ stanno in $[0, 1]$. Sulle funzioni di somma $0$ il più grande è $1 - \frac12\lambda_1$, e i suoi autovettori prevalgono. Vale sempre $E \geq \lambda_1$, quindi il risultato non è mai troppo piccolo, a parte gli arrotondamenti.
 
 ```go file=examples/G17/property_t/gap.go region=gap
-// Gap restituisce il più piccolo autovalore positivo di 1 - A per un grafo
-// regolare connesso con una lista simmetrica di vicini. Itera (1 + A)/2 sulle
-// funzioni di somma 0.
+// Gap returns the least positive eigenvalue of 1 - A for a connected regular
+// graph with a symmetric list of neighbours. It iterates (1 + A)/2 on the
+// functions with sum 0.
 func Gap(next [][]int32, tolerance float64) float64 {
     n := len(next)
     f, h := make([]float64, n), make([]float64, n)
     x := uint64(1)
-    for i := range f { // un inizio senza simmetria
+    for i := range f { // a start with no symmetry
         x = x*6364136223846793005 + 1442695040888963407
         f[i] = float64(x>>40) / (1 << 24)
     }

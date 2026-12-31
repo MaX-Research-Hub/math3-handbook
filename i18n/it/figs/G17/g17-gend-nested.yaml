@@ -1,0 +1,2 @@
+alt:
+  g17-gend-nested: 'A sinistra: triangoli disposti come in un albero. Un lato va da ogni vertice di un triangolo a un vertice di un altro triangolo, e una sbarretta colorata taglia ognuno di questi lati. A destra: un albero negli stessi posti. I punti pieni con tre lati stanno per i triangoli, e i punti vuoti nel mezzo dei lati hanno due lati.'

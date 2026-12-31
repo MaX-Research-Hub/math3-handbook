@@ -1,0 +1,4 @@
+'(a)~a closed path with $20$ edges': '(a)~un cammino chiuso di $20$ lati'
+'(b)~after one step, $14$ edges': '(b)~dopo un passo, $14$ lati'
+alt:
+  g17-hypg-dehn: 'Due dischi con le linee chiare di una tassellazione con ottagoni. In quello di sinistra un cammino chiuso spesso gira attorno a tre ottagoni in fila. I lati tra l''ottagono centrale e i due esterni sono colorati. In quello di destra il cammino gira solo attorno all''ottagono centrale e a quello di sinistra, e uno dei due lati colorati fa ora parte del cammino.'

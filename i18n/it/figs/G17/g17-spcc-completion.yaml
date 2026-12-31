@@ -1,0 +1,2 @@
+alt:
+  g17-spcc-completion: 'A sinistra: due quadrati affiancati con i vertici 0, 1, 2 in basso e 5, 4, 3 in alto. La lettera a va da 0 a 1 e da 5 a 4, la lettera c da 1 a 2 e da 4 a 3, e b sale tre volte. Poi un disegno per ogni lettera. Per a ci sono frecce tratteggiate di ritorno da 1 a 0 e da 4 a 5, e lacci in 2 e 3. Per b ci sono tre frecce tratteggiate verso il basso. Per c ci sono frecce tratteggiate di ritorno da 2 a 1 e da 3 a 4, e lacci in 0 e 5.'

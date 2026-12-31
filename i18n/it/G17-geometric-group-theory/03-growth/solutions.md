@@ -177,7 +177,7 @@ Usiamo l'induzione su $n$. Il passo usa la disuguaglianza per $n$ e per $1$.
 example (b : ℕ → ℕ) (k : ℕ) (h0 : b 0 = 1) (h1 : b 1 = 2 * k + 1)
     (hb : ∀ m n, b (m + n) ≤ b m * b n) (n : ℕ) :
     b n ≤ (2 * k + 1) ^ n := by
-  induction n con
+  induction n with
   | zero => simp [h0]
   | succ n ih =>
     calc b (n + 1) ≤ b n * b 1 := hb n 1

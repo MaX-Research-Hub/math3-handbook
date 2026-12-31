@@ -103,9 +103,9 @@ Un programma può calcolare $b(n)$ se sa decidere quando due parole sono uguali.
 È corretto perché un elemento adiacente a $S_{k-1}$ ha lunghezza $k - 2$, $k - 1$ oppure $k$. Qui si usa che $S$ è simmetrico. Il numero di prodotti è $|S| \, b(n - 1)$.
 
 ```go file=examples/G17/growth/growth.go region=spheres
-// Spheres restituisce il numero di elementi di lunghezza 0, 1, ..., n. Gli
-// elementi sono forme normali e gens contiene l'inverso di ciascuno di essi. Il
-// programma conserva solo le ultime due sfere.
+// Spheres returns the numbers of elements of length 0, 1, ..., n. The
+// elements are normal forms, and gens contains the inverse of each of its
+// elements. The program keeps only the last two spheres.
 func Spheres[E comparable](one E, gens []E, mul func(g, s E) E, n int) []int {
     last, sphere := map[E]bool{}, map[E]bool{one: true}
     sizes := []int{1}

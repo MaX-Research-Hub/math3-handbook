@@ -48,7 +48,7 @@ Quando l'arrivo è $S_\Gamma$, un'applicazione cubica è un'etichettatura. Ogni 
 - due lati che partono da un vertice con lettere unite sono lati di un quadrato.
 
 ::: theorem thm:spcc-special (Haglund e Wise)
-Sia $X$ un complesso cubico a curvatura non positiva con un numero finito di iperpiani. Sia $\Gamma$ il grafo i cui vertici sono gli iperpiani di $X$, e in cui due iperpiani sono uniti esattamente quando si incontrano.
+Sia $X$ un complesso cubico a curvatura non positiva con un numero finito di iperpiani. Sia $\Gamma$ il grafo i cui vertici sono gli iperpiani di $X$, e in cui due iperpiani sono uniti esattamente quando si incrociano.
 
 1. Se $X$ è speciale, esiste un'isometria locale $X \to S_\Gamma$.
 2. Se esiste un'isometria locale da $X$ a $S_{\Gamma'}$ per qualche grafo finito $\Gamma'$, allora $X$ è speciale.

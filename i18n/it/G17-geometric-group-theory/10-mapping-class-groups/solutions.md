@@ -163,7 +163,7 @@ e $h_{t,1} = \mathrm{id}$. Questa è continua in $(t, s, x)$, anche in $s = 1$, 
 ::: solution exr:mcgs-humphries
 *Traccia.* Calcoliamo nel gruppo fondamentale di una superficie di genere $3$ con un buco. Se $h(b_i) = b_{i+2}$, allora $T_{b_{i+2}} = hT_{b_i}h^{-1}$ per l'@eq:mcgs-conjugation. Quindi il twist attorno a $b_{i+2}$ è un prodotto di twist attorno a $b_i$, $b_{i+1}$ e alle curve $a_j, c_j$. Con $i = 1, 2, \dots, g - 2$ ottieni tutti i twist attorno a $b_3, \dots, b_g$.
 
-*Il modello.* Le curve $a_i, b_i, c_i, a_{i+1}, b_{i+1}, c_{i+1}, a_{i+2}, b_{i+2}$ stanno in una parte $H \subseteq S_g$ di genere $3$ con una sola circonferenza di bordo. Scrivi $1, 2, 3$ per gli indici $i, i + 1, i + 2$. Scegli il punto base su $\partial H$ e i lacci $a_j, b_j$, che formano una base del gruppo libero $\pi_1(H)$, tali che il bordo sia il prodotto dei commutatori $a_jb_ja_j^{-1}b_j^{-1}$ per $j = 1, 2, 3$. In questa parola compare il pezzo $c_j = b_j^{-1}a_{j+1}b_{j+1}a_{j+1}^{-1}.$ Quindi il laccio $c_j$ percorre un pezzo del bordo ed è semplice. Delimita un paio di pantaloni insieme a $b_j$ e $b_{j+1}$, come nella @fig:mcgs-chain. Come nell'@alg:mcgs-twist i twist a sinistra cambiano le lettere seguenti, mentre tutte le altre restano uguali:
+*Il modello.* Le curve $a_i, b_i, c_i, a_{i+1}, b_{i+1}, c_{i+1}, a_{i+2}, b_{i+2}$ stanno in una parte $H \subseteq S_g$ di genere $3$ con una sola circonferenza di bordo. Scrivi $1, 2, 3$ per gli indici $i, i + 1, i + 2$. Scegli il punto base su $\partial H$ e i lacci $a_j, b_j$, che formano una base del gruppo libero $\pi_1(H)$, tali che il bordo sia il prodotto dei commutatori $a_jb_ja_j^{-1}b_j^{-1}$ per $j = 1, 2, 3$. In questa parola compare il pezzo $c_j = b_j^{-1}a_{j+1}b_{j+1}a_{j+1}^{-1}$. Quindi il laccio $c_j$ percorre un pezzo del bordo ed è semplice. Delimita un paio di pantaloni insieme a $b_j$ e $b_{j+1}$, come nella @fig:mcgs-chain. Come nell'@alg:mcgs-twist i twist a sinistra cambiano le lettere seguenti, mentre tutte le altre restano uguali:
 
 | Twist | Immagini |
 | --- | --- |
@@ -197,8 +197,8 @@ La curva centrale $a_1a_3$ gira attorno al primo e al terzo buco. Questo spiega 
 Le parole diventano troppo lunghe, quindi teniamo solo la classe $pa + qb$. Per la @prop:mcgs-torus-curves la curva ha $|q|$ intersezioni con $a$. Il twist $T_a$ aggiunge $q$ a $p$, mentre $T_b$ sottrae $p$ da $q$.
 
 ```go file=examples/G17/mapping_class/growth.go region=growth
-// Growth parte dalla curva a, applica twist casuali e restituisce il numero di cifre del
-// numero di intersezione con a dopo ogni 100 passi. La curva ha classe p*a + q*b.
+// Growth starts with the curve a, applies random twists, and returns the number of digits of the
+// intersection number with a after each 100 steps. The curve has the class p*a + q*b.
 func Growth(seed int64, steps int) []int {
     rng := rand.New(rand.NewSource(seed))
     p, q := big.NewInt(1), big.NewInt(0)
@@ -206,11 +206,11 @@ func Growth(seed int64, steps int) []int {
     for i := 1; i <= steps; i++ {
         switch rng.Intn(4) {
         case 0:
-            p.Add(p, q) // la torsione attorno ad a
+            p.Add(p, q) // the twist about a
         case 1:
             p.Sub(p, q)
         case 2:
-            q.Sub(q, p) // la torsione attorno a b
+            q.Sub(q, p) // the twist about b
         case 3:
             q.Add(q, p)
         }

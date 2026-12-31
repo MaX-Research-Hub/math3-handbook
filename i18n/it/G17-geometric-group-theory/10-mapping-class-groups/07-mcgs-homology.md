@@ -51,7 +51,7 @@ func Dot(x, y []int) int {
     return s
 }
 
-// Twist restituisce la matrice del twist attorno a una curva di classe c.
+// Twist returns the matrix of the twist about a curve of the class c.
 func Twist(c []int) [][]int {
     m := make([][]int, len(c))
     for i := range m {

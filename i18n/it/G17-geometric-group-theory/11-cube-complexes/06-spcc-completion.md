@@ -25,8 +25,8 @@ Sia $X$ un complesso cubico compatto con $N$ vertici e un'isometria locale $\var
 :::
 
 ::: proof
-*Frecce parziali.* Sia $P$ l'insieme dei vertici di $X$. Per una lettera $x$ poni $\sigma_x(p) = q$ se un lato con lettera $x$ va da $p$ a $q$. Per la prima proprietà dell'isometria locale $\sigma_x$ è un'applicazione da una parte di $P$ in $P$. È iniettiva, e la sua inversa è $\sigma_{x^{-1}}$. Per $v \in V$ le frecce di $v$ formano cicli e cammini. Un *cammino-$v$* è una successione massimale $p_0, \dots, p_k$ con $\sigma_v(p_{i-1}) = p_i$ che non è un ciclo. Quindi nessun lato di $v$ finisce in $p_0$ o parte da $p_k$. Il caso $k = 0$ è un vertice senza un lato di $v$. Poni
-$$ \tau_v(p) = \sigma_v(p) \ \text{ se questa è definita,} \qquad \tau_v(p_k) = p_0 \ \text{ per ogni cammino-}v\ p_0, \dots, p_k . $$
+*Frecce parziali.* Sia $P$ l'insieme dei vertici di $X$. Per una lettera $x$ poni $\sigma_x(p) = q$ se un lato con lettera $x$ va da $p$ a $q$. Per la prima proprietà dell'isometria locale $\sigma_x$ è un'applicazione da una parte di $P$ in $P$. È iniettiva, e la sua inversa è $\sigma_{x^{-1}}$. Per $v \in V$ le frecce di $v$ formano cicli e cammini. Un *$v$-cammino* è una successione massimale $p_0, \dots, p_k$ con $\sigma_v(p_{i-1}) = p_i$ che non è un ciclo. Quindi nessun lato di $v$ finisce in $p_0$ o parte da $p_k$. Il caso $k = 0$ è un vertice senza un lato di $v$. Poni
+$$ \tau_v(p) = \sigma_v(p) \ \text{ se questa è definita,} \qquad \tau_v(p_k) = p_0 \ \text{ per ogni } v\text{-cammino } p_0, \dots, p_k . $$
 Allora $\tau_v$ è una permutazione di $P$. Siano $u$ e $v$ uniti. Dimostriamo che $\tau_u\tau_v = \tau_v\tau_u$.
 
 *Quadrati.* Sia $x$ uguale a $u$ o $u^{-1}$, e sia $y$ uguale a $v$ o $v^{-1}$. Se $\sigma_x(p)$ e $\sigma_y(p)$ sono definite, allora per la seconda proprietà i due lati sono lati di un quadrato. Lati opposti hanno la stessa lettera. Quindi $\sigma_y\sigma_x(p)$ e $\sigma_x\sigma_y(p)$ sono definite e uguali.
@@ -34,7 +34,7 @@ Allora $\tau_v$ è una permutazione di $P$. Siano $u$ e $v$ uniti. Dimostriamo c
 *Dai cammini ai cammini.* Sia $O$ un ciclo o un cammino di $v$, e sia $\sigma_x(p)$ definita per un $p \in O$. Per il passo precedente è definita per i vicini di $p$ in $O$, quindi su tutto $O$, e $\sigma_x$ manda le frecce di $v$ in frecce di $v$. Quindi $\sigma_x(O)$ sta in un ciclo o cammino $O'$. Lo stesso vale per $\sigma_{x^{-1}}$ e $O'$. Quindi $\sigma_x \colon O \to O'$ è una biiezione che conserva le frecce in tutte e due le direzioni. Un cammino va in un cammino della stessa lunghezza, il primo vertice nel primo e l'ultimo nell'ultimo. Quindi
 $$ \sigma_x\tau_v = \tau_v\sigma_x \ \text{ su } O , \qquad \text{e il dominio di } \sigma_x \text{ è un'unione di insiemi } O . $$ {#eq:spcc-orbits}
 
-*Le nuove frecce di $u$.* Sia $p_0, \dots, p_k$ un cammino-$u$. Per l'@eq:spcc-orbits con $x = u$ si ha $\sigma_u\tau_v(p_{i-1}) = \tau_v(p_i)$. Il vertice $p_k$ non sta nel dominio di $\sigma_u$. Questo dominio è un'unione di insiemi $O$, quindi non contiene $\tau_v(p_k)$. Allo stesso modo $\tau_v(p_0)$ non sta nel dominio di $\sigma_{u^{-1}}$. Quindi $\tau_v(p_0), \dots, \tau_v(p_k)$ è di nuovo un cammino-$u$, e
+*Le nuove frecce di $u$.* Sia $p_0, \dots, p_k$ un $u$-cammino. Per l'@eq:spcc-orbits con $x = u$ si ha $\sigma_u\tau_v(p_{i-1}) = \tau_v(p_i)$. Il vertice $p_k$ non sta nel dominio di $\sigma_u$. Questo dominio è un'unione di insiemi $O$, quindi non contiene $\tau_v(p_k)$. Allo stesso modo $\tau_v(p_0)$ non sta nel dominio di $\sigma_{u^{-1}}$. Quindi $\tau_v(p_0), \dots, \tau_v(p_k)$ è di nuovo un $u$-cammino, e
 $$ \tau_u\tau_v(p_k) = \tau_v(p_0) = \tau_v\tau_u(p_k) . $$
 In tutti gli altri vertici $\tau_u = \sigma_u$, e l'@eq:spcc-orbits dà quello che vogliamo.
 

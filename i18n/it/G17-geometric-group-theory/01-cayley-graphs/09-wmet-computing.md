@@ -18,9 +18,9 @@ In ingresso: un insieme finito $S$ di generatori, una forma normale per gli elem
 Questa è una visita in ampiezza nel grafo di Cayley. Ogni elemento di lunghezza $k$ è $gs^{\pm 1}$ per qualche $g$ di lunghezza $k - 1$, quindi per induzione $S_k$ è la sfera di raggio $k$. Il numero di prodotti è al più $2|S| \, b(n - 1)$.
 
 ```go file=examples/G17/cayley/cayley.go region=ball
-// Ball restituisce la lunghezza di ogni elemento di lunghezza al più n. Gli
-// elementi sono forme normali, quindi elementi uguali sono valori uguali. La
-// lista gens contiene i generatori e i loro inversi.
+// Ball returns the length of each element of length at most n. The elements
+// are normal forms, so equal elements are equal values. The list gens holds
+// the generators and their inverses.
 func Ball[E comparable](one E, gens []E, mul func(g, s E) E, n int) map[E]int {
     length := map[E]int{one: 0}
     sphere := []E{one}

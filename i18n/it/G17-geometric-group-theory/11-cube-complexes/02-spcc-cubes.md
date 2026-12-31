@@ -31,7 +31,7 @@ Tre quadrati in un angolo, e il link di quell'angolo. (a) I tre quadrati senza i
 :::
 
 ::: theorem thm:spcc-gromov (Condizione di Gromov sul link)
-Un complesso cubico è a curvatura non positiva esattamente quando il link di ogni vertice è un flag.
+Un complesso cubico è a curvatura non positiva esattamente quando il link di ogni vertice è flag.
 :::
 
 Lo dimostriamo per i complessi di quadrati. Per dimensioni superiori lo enunciamo soltanto: la fonte è [@gromov1987], con dimostrazioni in [@bridsonhaefliger1999, Theorem II.5.20]. Se un cubo è incollato a se stesso, prima taglia ogni $n$-cubo in $2^n$ cubi uguali, per due volte. Allora i cubi sono incorporati e la condizione sui link afferma lo stesso.

@@ -107,8 +107,8 @@ In ingresso: il numero $k$ dei generatori e un elenco di relazioni $xyz$ nelle l
 Il programma trova $1 - \frac{\sqrt2}{3}$ per i sette generatori con precisione $10^{-10}$. Ecco il passo 1.
 
 ```go file=examples/G17/property_t/link.go region=link
-// LinkGraph restituisce la matrice W del grafo link: W[a][b] è il numero
-// dei lati tra a e b.
+// LinkGraph returns the matrix W of the link graph: W[a][b] is the number of
+// the edges between a and b.
 func LinkGraph(k int, relations []Relation) [][]float64 {
     w := newMatrix(2 * k)
     for _, r := range relations {

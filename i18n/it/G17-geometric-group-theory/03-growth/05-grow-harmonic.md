@@ -101,9 +101,9 @@ Su una palla possiamo calcolare. Sia $G$ infinito e scegli dei valori qualsiasi 
 Un giro del passo 2 richiede circa $|S| \, b(n - 1)$ operazioni.
 
 ```go file=examples/G17/growth/harmonic.go region=harmonic
-// Extend cambia f[0], ..., f[m-1] in modo che f sia armonica in questi punti.
-// Glgli altri valori restano. next[x] contiene le posizioni dei punti xs. Rende
-// minima la somma dei quadrati (f(xs) - f(x))^2 con il metodo del gradiente coniugato.
+// Extend changes f[0], ..., f[m-1] so that f is harmonic at these points.
+// The other values stay. next[x] has the places of the points xs. It makes
+// the sum of the squares (f(xs) - f(x))^2 least by conjugate gradients.
 func Extend(next [][]int, m int, f []float64, eps float64) {
     slope := func(f []float64) []float64 {
         r := make([]float64, m)
@@ -115,7 +115,7 @@ func Extend(next [][]int, m int, f []float64, eps float64) {
         return r
     }
     r := slope(f)
-    p := make([]float64, len(f)) // la direzione di un passo, 0 sulla sfera
+    p := make([]float64, len(f)) // the direction of a step, 0 on the sphere
     copy(p, r)
     for size := dot(r, r); size > eps*eps; {
         q := slope(p)

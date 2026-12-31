@@ -1,0 +1,3 @@
+'cut': 'taglio'
+alt:
+  g6-rsurf-opening: 'Una superficie nello spazio sopra un disco. La superficie è formata da due fogli, uno colorato, sopra il livello del taglio, l''altro grigio, sotto. Tutti e due partono da un segmento scuro, il taglio da 0 al bordo, dove si incrociano. Una curva sulla superficie parte dal foglio in alto, fa un giro completo attorno al centro e finisce sul foglio in basso, esattamente sotto il punto di partenza. Sotto, sul disco, una circonferenza con una freccia fa un giro attorno a 0, e il taglio è un segmento spesso da 0 a 1.'

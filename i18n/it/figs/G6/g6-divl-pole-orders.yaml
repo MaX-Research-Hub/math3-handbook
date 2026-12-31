@@ -1,0 +1,2 @@
+alt:
+  g6-divl-pole-orders: 'Due file di punti. La fila in basso contiene le funzioni 1, x, x al quadrato, x al cubo, x alla quarta, x alla quinta, con i numeri 0, 2, 4, 6, 8, 10. La fila in alto contiene y, xy fino a x alla quarta y, con i numeri 5, 7, 9, 11, 13. Una retta obliqua passa per il punto xy e tra x al cubo e x alla quarta. I sei punti sulla retta e alla sua sinistra sono pieni, gli altri sono vuoti.'

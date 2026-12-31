@@ -64,7 +64,7 @@ Le coniugazioni per elementi di $F$ e le potenze di $\varphi$ generano una copia
 | $SL(n, \mathbb{Z})$, $n \geq 3$ | no | contiene $H$ |
 | $\operatorname{Aut}(F_2)$ | sì | [@piggottruanewalsh2010] |
 | $\operatorname{Aut}(F_n)$, $n \geq 3$ | no | l'@ex:catz-gersten |
-| gruppo delle classi di applicazioni di una superficie chiusa di genere $g \geq 3$ | no | [@kapovichleeb1996; @bridsonhaefliger1999, Theorem II.7.26] |
+| gruppo delle classi di applicazioni di una superficie chiusa di genere $g \geq 3$ | no | [@kapovichleeb1996; @bridsonhaefliger1999, Teorema II.7.26] |
 
 ::: check chk:catz-groups
 1. Sia $G$ un gruppo CAT(0) e $g \in G$ di ordine infinito. L'elemento $g$ può essere coniugato a $g^{-1}$? E a $g^3$?

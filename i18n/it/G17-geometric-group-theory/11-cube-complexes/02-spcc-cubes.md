@@ -10,7 +10,7 @@ reviewed_by: ""
 Un **complesso cubico** è un complesso di celle connesso $X$ con le seguenti proprietà. Ogni $n$-cella è una copia del cubo $[0, 1]^n$. L'applicazione di incollaggio della $n$-cella manda ognuna delle sue $2n$ facce con un'isometria su una faccia $[0, 1]^{n-1}$ di un cubo, seguita dall'applicazione di una $(n-1)$-cella in $X$. Le dimensioni delle celle sono limitate.
 :::
 
-La dimensione massima di una cella è la dimensione di $X$. La distanza di due punti è l'estremo inferiore delle lunghezze dei cammini formati da un numero finito di segmenti, come nella Sezione 9.4. Allora $X$ è uno spazio geodetico completo [@bridsonhaefliger1999, Theorem I.7.50]. Un complesso di celle di dimensione al più $2$ i cui lati stanno tutti in quadrati è un complesso di poligoni come nel Capitolo 9, e lo chiamiamo *complesso di quadrati*.
+La dimensione massima di una cella è la dimensione di $X$. La distanza di due punti è l'estremo inferiore delle lunghezze dei cammini formati da un numero finito di segmenti, come nella Sezione 9.4. Allora $X$ è uno spazio geodetico completo [@bridsonhaefliger1999, Teorema I.7.50]. Un complesso di celle di dimensione al più $2$ i cui lati stanno tutti in quadrati è un complesso di poligoni come nel Capitolo 9, e lo chiamiamo *complesso di quadrati*.
 
 Due facce dello stesso cubo si possono incollare tra loro. Per esempio, un toro è un quadrato con i lati opposti incollati. Un grafo è un complesso cubico di dimensione $1$.
 
@@ -34,7 +34,7 @@ Tre quadrati in un angolo, e il link di quell'angolo. (a) I tre quadrati senza i
 Un complesso cubico è a curvatura non positiva esattamente quando il link di ogni vertice è flag.
 :::
 
-Lo dimostriamo per i complessi di quadrati. Per dimensioni superiori lo enunciamo soltanto: la fonte è [@gromov1987], con dimostrazioni in [@bridsonhaefliger1999, Theorem II.5.20]. Se un cubo è incollato a se stesso, prima taglia ogni $n$-cubo in $2^n$ cubi uguali, per due volte. Allora i cubi sono incorporati e la condizione sui link afferma lo stesso.
+Lo dimostriamo per i complessi di quadrati. Per dimensioni superiori lo enunciamo soltanto: la fonte è [@gromov1987], con dimostrazioni in [@bridsonhaefliger1999, Teorema II.5.20]. Se un cubo è incollato a se stesso, prima taglia ogni $n$-cubo in $2^n$ cubi uguali, per due volte. Allora i cubi sono incorporati e la condizione sui link afferma lo stesso.
 
 ::: proof
 Sia $X$ di dimensione al più $2$. Se un lato di $X$ non sta in nessun quadrato, incolla un quadrato lungo questo lato. Questo non cambia il fatto che $X$ sia a curvatura non positiva o no, né che un link sia flag o no, poiché la proiezione del quadrato su questo lato non allunga nessun cammino. Quindi possiamo applicare il @thm:catz-link-condition. Nel link di un vertice un laccio iniettivo con $k$ lati ha lunghezza $\frac{k\pi}{2}$. Quindi $X$ è a curvatura non positiva esattamente quando nessun link ha un laccio iniettivo con $1$, $2$ o $3$ lati.

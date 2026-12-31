@@ -21,7 +21,7 @@ Sia $S$ un insieme finito e simmetrico che genera $G$, con $1 \notin S$. Supponi
 $$ \varepsilon = \sqrt{2\Big( 2 - \frac{1}{\lambda_1} \Big)} . $$ {#eq:kazh-zuk-constant}
 :::
 
-Questo è il **criterio di Żuk**. Con il numero $\frac{2}{\sqrt3}(2 - \frac{1}{\lambda_1})$, che non è maggiore, si trova in [@zuk2003]. La forma con l'@eq:kazh-zuk-constant si trova in [@bekka2008, Theorem 5.6.1]. Per la dimostrazione serve un lemma che useremo di nuovo nella Sezione 8.8.
+Questo è il **criterio di Żuk**. Con il numero $\frac{2}{\sqrt3}(2 - \frac{1}{\lambda_1})$, che non è maggiore, si trova in [@zuk2003]. La forma con l'@eq:kazh-zuk-constant si trova in [@bekka2008, Teorema 5.6.1]. Per la dimostrazione serve un lemma che useremo di nuovo nella Sezione 8.8.
 
 ::: lemma lem:kazh-gap (Da una disuguaglianza a un gap)
 Sia $T$ un operatore autoaggiunto limitato su $\mathcal{H}$ con $\langle Tv, v \rangle \geq 0$ per ogni $v$, e sia $c > 0$. Se $\|Tv\|^2 \geq c\,\langle Tv, v \rangle$ per ogni $v$, allora
@@ -93,7 +93,7 @@ Il @cor:kazh-abelian dice che l'abelianizzazione è finita. In $\mathbb{Z}^7$ le
 Il grafo link dei sette generatori: sette punti $x_j$ (pieni), sette rette $x_j^{-1}$ (vuoti), tre lati per ogni vertice. I tre lati spessi provengono dalla relazione $x_0x_1x_3 = 1$.
 :::
 
-Il margine è piccolo, $0.5286$ contro $0.5$, ma basta. Il numero $0.4652$ è addirittura il più grande $\varepsilon$ per i sette generatori [@bekka2008, Example 5.7.10]. La formula dell'articolo di Żuk dà $0.1249$. Per ogni piano proiettivo finito, in cui ogni retta ha $q + 1$ punti, il grafo dei punti e delle rette ha $\lambda_1 = 1 - \frac{\sqrt q}{q + 1} > \frac12$ (@exr:kazh-plane).
+Il margine è piccolo, $0.5286$ contro $0.5$, ma basta. Il numero $0.4652$ è addirittura il più grande $\varepsilon$ per i sette generatori [@bekka2008, Esempio 5.7.10]. La formula dell'articolo di Żuk dà $0.1249$. Per ogni piano proiettivo finito, in cui ogni retta ha $q + 1$ punti, il grafo dei punti e delle rette ha $\lambda_1 = 1 - \frac{\sqrt q}{q + 1} > \frac12$ (@exr:kazh-plane).
 
 ::: algorithm alg:kazh-link (Grafo link e costante)
 In ingresso: il numero $k$ dei generatori e un elenco di relazioni $xyz$ nelle lettere $\pm1, \dots, \pm k$. In uscita: $\lambda_1$, e $\varepsilon$ se $\lambda_1 > \frac12$.

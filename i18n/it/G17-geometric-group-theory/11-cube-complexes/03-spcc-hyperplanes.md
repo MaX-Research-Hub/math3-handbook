@@ -30,7 +30,7 @@ Sia $X$ un complesso cubico semplicemente connesso a curvatura non positiva.
 2. Un cammino di lati ha la lunghezza minima tra tutti i cammini di lati con gli stessi estremi esattamente quando attraversa ogni iperpiano al più una volta.
 :::
 
-Enunciamo questo teorema senza dimostrazione. È dovuto a Sageev [@sageev1995], e un'altra dimostrazione si trova in [@farley2016, Theorem 1.1 and Proposition 5.5]. Quindi il numero di lati di un cammino minimo da $x$ a $y$ è il numero di iperpiani che separano $x$ da $y$ (@fig:spcc-hyperplanes). Negli alberi e nei prodotti di due alberi esiste una dimostrazione breve.
+Enunciamo questo teorema senza dimostrazione. È dovuto a Sageev [@sageev1995], e un'altra dimostrazione si trova in [@farley2016, Teorema 1.1 e Proposizione 5.5]. Quindi il numero di lati di un cammino minimo da $x$ a $y$ è il numero di iperpiani che separano $x$ da $y$ (@fig:spcc-hyperplanes). Negli alberi e nei prodotti di due alberi esiste una dimostrazione breve.
 
 ::: figure fig:spcc-hyperplanes {fig=g17-spcc-hyperplanes width=0.95}
 Un complesso cubico semplicemente connesso di dimensione $2$ e i suoi iperpiani (linee colorate). Il cammino spesso lungo i lati da $x$ a $y$ ha $7$ lati e attraversa $7$ iperpiani diversi, quindi è il più breve possibile. Il cammino tratteggiato ha $9$ lati e attraversa un iperpiano due volte.

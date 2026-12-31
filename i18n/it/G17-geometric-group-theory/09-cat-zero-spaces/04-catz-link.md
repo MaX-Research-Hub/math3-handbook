@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Per gli spazi formati da poligoni esiste un criterio che guarda solo gli angoli. Enunciamo due teoremi senza dimostrazione e li usiamo per i gruppi.
 
-Un *complesso di poligoni* è uno spazio connesso $K$ che si ottiene da poligoni convessi in $E^2$ incollando i lati con isometrie. La distanza di due punti è l'estremo inferiore delle lunghezze dei cammini formati da un numero finito di segmenti. Diciamo che $K$ ha *un numero finito di forme* se i suoi poligoni sono congruenti a un numero finito di poligoni. Allora $K$ è uno spazio geodetico completo [@bridsonhaefliger1999, Theorem I.7.50].
+Un *complesso di poligoni* è uno spazio connesso $K$ che si ottiene da poligoni convessi in $E^2$ incollando i lati con isometrie. La distanza di due punti è l'estremo inferiore delle lunghezze dei cammini formati da un numero finito di segmenti. Diciamo che $K$ ha *un numero finito di forme* se i suoi poligoni sono congruenti a un numero finito di poligoni. Allora $K$ è uno spazio geodetico completo [@bridsonhaefliger1999, Teorema I.7.50].
 
 ::: definition def:catz-link (Link di un vertice)
 Sia $v$ un vertice di un complesso $K$ di poligoni. Il link di $v$ è un grafo. I suoi vertici sono gli inizi dei lati di $K$ in $v$. Per ogni angolo di un poligono in $v$ il link ha un lato, che unisce i due lati dell'angolo. La lunghezza di questo lato è l'ampiezza dell'angolo.

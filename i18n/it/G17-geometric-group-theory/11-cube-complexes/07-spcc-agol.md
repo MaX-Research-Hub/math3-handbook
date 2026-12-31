@@ -12,7 +12,7 @@ Quanto è ampia la classe dei gruppi che sono virtualmente sottogruppi di un gru
 (catena dei teoremi di questa sezione)
 :::
 
-*Passo 1: superfici.* Sia $M$ una $3$-varietà iperbolica chiusa. Kahn e Markovic hanno dimostrato che esiste una superficie iperbolica chiusa $S$ e un'applicazione continua $S \to M$ iniettiva sui gruppi fondamentali [@kahnmarkovic2012, Theorem 1.2]. Le loro superfici sono quasi piatte: il gruppo di $S$ agisce su $\mathbb{H}^3$ quasi come su un piano [@kahnmarkovic2012, Theorem 1.1].
+*Passo 1: superfici.* Sia $M$ una $3$-varietà iperbolica chiusa. Kahn e Markovic hanno dimostrato che esiste una superficie iperbolica chiusa $S$ e un'applicazione continua $S \to M$ iniettiva sui gruppi fondamentali [@kahnmarkovic2012, Teorema 1.2]. Le loro superfici sono quasi piatte: il gruppo di $S$ agisce su $\mathbb{H}^3$ quasi come su un piano [@kahnmarkovic2012, Teorema 1.1].
 
 *Passo 2: cubi.* Ognuno di questi gruppi di superficie taglia $\mathbb{H}^3$ in due parti grandi, lungo una superficie vicina a un piano. Bergeron e Wise usano il fatto che questi tagli separano due punti qualsiasi all'infinito, e inseriscono i tagli nella costruzione di Sageev della Sezione 11.3.
 
@@ -20,15 +20,15 @@ Quanto è ampia la classe dei gruppi che sono virtualmente sottogruppi di un gru
 Il gruppo fondamentale di una $3$-varietà iperbolica chiusa agisce liberamente e cocompattamente su un complesso cubico CAT(0).
 :::
 
-Questo è [@bergeronwise2012, Theorem 5.3].
+Questo è [@bergeronwise2012, Teorema 5.3].
 
-*Passo 3: rivestimenti speciali.* Il teorema seguente è di Agol [@agol2013, Theorem 1.1]. La sua dimostrazione usa risultati di Wise sui gruppi iperbolici costruiti da gruppi più piccoli lungo sottogruppi quasiconvessi [@wise2021].
+*Passo 3: rivestimenti speciali.* Il teorema seguente è di Agol [@agol2013, Teorema 1.1]. La sua dimostrazione usa risultati di Wise sui gruppi iperbolici costruiti da gruppi più piccoli lungo sottogruppi quasiconvessi [@wise2021].
 
 ::: theorem thm:spcc-agol (Agol)
 Sia $G$ un gruppo iperbolico che agisce propriamente e cocompattamente su un complesso cubico CAT(0) $X$. Allora $G$ ha un sottogruppo $F$ di indice finito che agisce liberamente su $X$, e $X/F$ è un complesso cubico speciale.
 :::
 
-*Passo 4: conseguenze.* Sia $Y$ un complesso cubico speciale compatto. Se $\pi_1(Y) \neq 1$, esiste un omomorfismo di $\pi_1(Y)$ su $\mathbb{Z}$ [@haglundwise2008, Theorem 1.5]. Se $\pi_1(Y)$ è iperbolico, ogni suo sottogruppo quasiconvesso è separabile [@haglundwise2008, Theorem 1.3].
+*Passo 4: conseguenze.* Sia $Y$ un complesso cubico speciale compatto. Se $\pi_1(Y) \neq 1$, esiste un omomorfismo di $\pi_1(Y)$ su $\mathbb{Z}$ [@haglundwise2008, Teorema 1.5]. Se $\pi_1(Y)$ è iperbolico, ogni suo sottogruppo quasiconvesso è separabile [@haglundwise2008, Teorema 1.3].
 
 ::: corollary cor:spcc-betti (Primo numero di Betti virtuale)
 Ogni $3$-varietà iperbolica chiusa $M$ ha un rivestimento finito $M'$ il cui primo numero di Betti è positivo.
@@ -38,7 +38,7 @@ Ogni $3$-varietà iperbolica chiusa $M$ ha un rivestimento finito $M'$ il cui pr
 Il gruppo $G = \pi_1(M)$ è iperbolico e infinito. Per il @thm:spcc-cubulation e il @thm:spcc-agol esiste un sottogruppo $F$ di indice finito che è il gruppo fondamentale di un complesso cubico speciale compatto. È infinito, quindi ha un omomorfismo suriettivo su $\mathbb{Z}$. Sia $M' = \mathbb{H}^3/F$. Questo è un rivestimento finito di $M$, e $H_1(M'; \mathbb{Z})$ è l'abelianizzazione di $F$. Quindi ha un quoziente $\mathbb{Z}$.
 :::
 
-Agol ha ottenuto di più. Ogni varietà asferica compatta $3$-dimensionale possiede un rivestimento finito che contiene una superficie compatta immersa di genere positivo con gruppo fondamentale iniettivo [@agol2013, Theorem 9.1]. Ogni varietà iperbolica compatta $3$-dimensionale possiede un rivestimento finito che è un fibrato di superfici su una circonferenza, e tutti i suoi sottogruppi finitamente generati sono separabili [@agol2013, Theorem 9.2].
+Agol ha ottenuto di più. Ogni varietà asferica compatta $3$-dimensionale possiede un rivestimento finito che contiene una superficie compatta immersa di genere positivo con gruppo fondamentale iniettivo [@agol2013, Teorema 9.1]. Ogni varietà iperbolica compatta $3$-dimensionale possiede un rivestimento finito che è un fibrato di superfici su una circonferenza, e tutti i suoi sottogruppi finitamente generati sono separabili [@agol2013, Teorema 9.2].
 
 ## Le ipotesi
 

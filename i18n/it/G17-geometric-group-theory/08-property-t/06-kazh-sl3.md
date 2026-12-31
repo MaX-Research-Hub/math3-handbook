@@ -23,7 +23,7 @@ $$ u = \begin{pmatrix} 1 & 1 \\ 0 & 1 \end{pmatrix} , \qquad l = \begin{pmatrix}
 Sia $S = \{ e_1, e_2, u, l \}$. Allora $(S, \frac15)$ è una coppia di Kazhdan di $(\mathbb{Z}^2 \rtimes SL(2, \mathbb{Z}), \mathbb{Z}^2)$. Quindi questa coppia ha la proprietà (T) relativa.
 :::
 
-La proprietà di questa coppia è un risultato di Burger. Seguiamo Shalom, che dà il numero $\frac1{10}$ [@shalom1999, Theorem 2.1].
+La proprietà di questa coppia è un risultato di Burger. Seguiamo Shalom, che dà il numero $\frac1{10}$ [@shalom1999, Teorema 2.1].
 
 ## Una misura sul toro
 
@@ -107,7 +107,7 @@ Per esempio $\mathbb{Z}^n$ ha questa proprietà. Il gruppo libero $F_2$ e $SL(2,
 Ogni matrice di $SL(3, \mathbb{Z})$ è un prodotto di al più $48$ potenze $e_{ij}^k$ di matrici elementari.
 :::
 
-Una dimostrazione con questo numero è in [@bekka2008, Theorem 4.1.3]. L'algoritmo di Euclide non lo dà, poiché il numero dei suoi passi non è limitato.
+Una dimostrazione con questo numero è in [@bekka2008, Teorema 4.1.3]. L'algoritmo di Euclide non lo dà, poiché il numero dei suoi passi non è limitato.
 
 ::: theorem thm:kazh-sl3 (SL(3, Z) ha la proprietà (T))
 Sia $S$ l'insieme delle sei matrici elementari. Allora $(S, \frac{1}{480})$ è una coppia di Kazhdan di $SL(3, \mathbb{Z})$.

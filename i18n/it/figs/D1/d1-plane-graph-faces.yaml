@@ -1,0 +1,2 @@
+alt:
+  d1-plane-graph-faces: 'Una forma a casa: un quadrato con vertici 0, 1, 2, 3, la diagonale da 0 a 2, e un vertice 4 del tetto sopra il lato superiore. Un arco aggiuntivo va da 1 a un vertice 5, e un altro arco aggiuntivo va da 3 nel triangolo di sinistra fino a un vertice 6. Le tre facce limitate sono ombreggiate e chiamate f1 (il triangolo in basso a destra), f2 (il triangolo in alto a sinistra, che contiene l''arco verso 6) e f3 (il tetto). La faccia non limitata all''esterno è f4.'

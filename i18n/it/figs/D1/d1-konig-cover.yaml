@@ -1,0 +1,4 @@
+'(a)~a largest matching': '(a)~accoppiamento massimo'
+'(b)~a smallest vertex cover': '(b)~copertura minima'
+alt:
+  d1-konig-cover: 'Due copie di un grafo con due colonne di cinque punti. A sinistra: quattro archi colorati che non condividono alcun estremo. A destra: i quattro punti x1, x3, y1 e y3 sono colorati, e ogni arco del grafo ha un estremo colorato.'

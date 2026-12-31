@@ -1,0 +1,4 @@
+'(a)~$\binom{n}{k}/2^n$ against $k/n$': '(a)~$\binom{n}{k}/2^n$ in funzione di $k/n$'
+'(b)~shifted by $n/2$ and scaled by $\sqrt{n}/2$': '(b)~centrate e in scala $\sqrt{n}/2$'
+alt:
+  d1-binomial-rows: 'Due riquadri di curve. (a) Tre curve a picco sull''intervallo da 0 a 1, per le righe 10, 40 e 160, tutte con il picco in un mezzo; la curva della riga 10 è la più bassa e la più larga, con un picco vicino a 0,25, mentre la curva della riga 160 è la più alta e la più stretta. (b) Dopo traslazione e cambio di scala, le tre righe giacciono quasi su un''unica curva a campana tratteggiata in t da meno 3 a 3, con picco circa 0,4.'

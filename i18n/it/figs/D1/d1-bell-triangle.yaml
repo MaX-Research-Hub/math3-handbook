@@ -1,0 +1,2 @@
+alt:
+  d1-bell-triangle: 'Un triangolo di numeri disposto in righe da 0 a 6. Riga 0: 1. Riga 1: 1, 2. Riga 2: 2, 3, 5. Riga 3: 5, 7, 10, 15. Riga 4: 15, 20, 27, 37, 52. Riga 5: 52, 67, 87, 114, 151, 203. Riga 6: 203, 255, 322, 409, 523, 674, 877. La prima colonna 1, 1, 2, 5, 15, 52, 203 è in ombra: sono i numeri di Bell. Le frecce mostrano che 37 è 27, alla sua sinistra, più 10, sopra 27.'

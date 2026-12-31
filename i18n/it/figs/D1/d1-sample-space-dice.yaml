@@ -1,0 +1,6 @@
+'blue die': 'dado blu'
+'red die': 'dado rosso'
+'red die shows 6': 'il dado rosso mostra 6'
+'shaded: sum is 7': 'evidenziate: somma 7'
+alt:
+  d1-sample-space-dice: 'Una griglia di celle di sei per sei. Le colonne sono i numeri da 1 a 6 del dado blu, le righe i numeri da 1 a 6 del dado rosso, con 1 in basso. Le sei celle sulla diagonale da alto a sinistra a basso a destra, dove la somma è 7, sono ombreggiate. La riga superiore, dove il dado rosso mostra 6, ha un bordo spesso.'

@@ -1,0 +1,2 @@
+alt:
+  d1-dfs-tree: 'Un albero disegnato verso il basso a partire dal vertice s in cima, con archi colorati; i vertici portano i numeri da 1 a 10 nell''ordine in cui la visita in profondità li ha raggiunti. Archi tratteggiati, curvi, collegano alcuni vertici a vertici più in alto sullo stesso ramo. Due archi dell''albero, da 3 a 4 e da 2 a 8, non hanno sopra di sé un arco tratteggiato.'

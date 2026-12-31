@@ -1,0 +1,11 @@
+'start': 'inizio'
+'red': 'rossa'
+'blue': 'blu'
+'red, red': 'rossa, rossa'
+'red, blue': 'rossa, blu'
+'blue, red': 'blu, rossa'
+'blue, blue': 'blu, blu'
+'first ball': 'prima'
+'second ball': 'seconda'
+alt:
+  d1-conditional-tree: 'Un albero che cresce verso destra. Dalla radice, un arco con probabilità 3/5 porta a «rosso» e un arco con probabilità 2/5 porta a «blu». Dal rosso, archi con probabilità 2/4 portano a rosso e a blu; dal blu, un arco con probabilità 3/4 porta a rosso e uno con probabilità 1/4 porta a blu. Le foglie riportano i prodotti 6/20, 6/20, 6/20 e 2/20; le due foglie con una seconda pallina rossa sono evidenziate.'

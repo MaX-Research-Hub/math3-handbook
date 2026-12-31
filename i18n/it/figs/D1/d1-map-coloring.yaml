@@ -1,0 +1,4 @@
+'(a)~a map in four colors': '(a)~una carta con quattro colori'
+'(b)~its graph': '(b)~il suo grafo'
+alt:
+  d1-map-coloring: 'Due riquadri. (a) Un rettangolo diviso in undici stati con confini rettilinei, ogni stato riempito con uno dei quattro colori e con il numero del colore scritto dentro; gli stati che condividono un confine hanno colori diversi. (b) Gli stessi stati disegnati in modo leggero, con un vertice in ogni stato e un arco attraverso ogni confine condiviso; il grafo ha 22 archi e ogni vertice porta il colore del proprio stato.'

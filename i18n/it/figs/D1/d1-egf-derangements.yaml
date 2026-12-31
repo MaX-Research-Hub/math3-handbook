@@ -1,0 +1,4 @@
+'fixed points: 2 and 5': 'punti fissi: 2 e 5'
+'a derangement of 1, 3, 4, 6, 7': 'una dismutazione di 1, 3, 4, 6, 7'
+alt:
+  d1-egf-derangements: 'Due file di numeri da 1 a 7, una sopra l''altra. Delle frecce collegano ogni numero della fila superiore alla sua immagine nella fila inferiore. Le frecce che partono da 2 e da 5 vanno dritte verso il basso e sono grigie; le altre cinque frecce si incrociano e sono colorate. Le etichette indicano 2 e 5 come punti fissi e il resto come una dismutazione di 1, 3, 4, 6 e 7.'

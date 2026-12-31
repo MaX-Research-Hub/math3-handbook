@@ -1,0 +1,4 @@
+'members': 'soci'
+'activities': 'attività'
+alt:
+  d1-double-count-matrix: 'Una griglia di 4 righe e 5 colonne di 0 e 1; le celle con 1 sono riempite. Le righe sono i membri da 1 a 4 e le colonne le attività da 1 a 5. Le righe sono 1 1 0 1 0, 0 1 1 0 0, 1 0 1 1 1 e 0 1 0 0 1. Le somme di riga 3, 2, 4, 2 sono sulla destra e danno in tutto 11; le somme di colonna 2, 3, 2, 2, 2 stanno sotto e danno in tutto 11.'

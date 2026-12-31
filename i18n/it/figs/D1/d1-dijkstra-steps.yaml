@@ -1,0 +1,6 @@
+'(a)~after $s$': '(a)~dopo $s$'
+'(b)~after $b$': '(b)~dopo $b$'
+'(c)~after $a$ and $c$': '(c)~dopo $a$ e $c$'
+'(d)~at the end': '(d)~alla fine'
+alt:
+  d1-dijkstra-steps: 'Quattro copie di un grafo con sei vertici: s a sinistra, a e c in alto, b e d in basso, t a destra, e nove archi con pesi. In ogni copia i vertici già conclusi sono riempiti e ogni vertice porta la propria distanza. All''inizio s è concluso, con a a 4 e b a 1. Poi b, e a scende a 3. Poi a e c, con c a 8, d a 10 e t a 14. Alla fine tutti sono conclusi, t ha 13, e gli archi spessi s b, b a, a c, c d, d t formano un albero.'

@@ -1,0 +1,4 @@
+'(a)~bipartite': '(a)~bipartito'
+'(b)~an odd cycle': '(b)~un ciclo dispari'
+alt:
+  d1-odd-cycle-bipartite: 'Due esagoni con vertici da 0 a 5, ciascuno con una corda; ogni vertice è contrassegnato con la sua distanza dal vertice superiore 0, e i vertici a distanza dispari sono cavi. A sinistra: la corda unisce 0 e 3, e ogni lato unisce un punto pieno e un punto cavo. A destra: la corda unisce 1 e 5; unisce due punti cavi, e il triangolo 0, 1, 5 è colorato.'

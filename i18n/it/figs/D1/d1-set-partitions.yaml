@@ -1,0 +1,2 @@
+alt:
+  d1-set-partitions: 'Quattro file di quadratini con quattro punti ciascuno: 1 in alto a sinistra, 2 in alto a destra, 3 in basso a destra e 4 in basso a sinistra. I punti di un blocco sono uniti da segmenti e ombreggiati. Riga 1, un blocco: un disegno con tutti e quattro i punti uniti. Riga 2, due blocchi: sette disegni. Riga 3, tre blocchi: sei disegni con una sola coppia unita. Riga 4, quattro blocchi: un disegno senza segmenti. Sotto ogni disegno sono scritti i suoi blocchi, per esempio 13|24.'

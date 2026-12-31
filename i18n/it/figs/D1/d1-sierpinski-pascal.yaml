@@ -1,0 +1,5 @@
+'$\text{row } 8$': '$\text{riga } 8$'
+'$\text{row } 16$': '$\text{riga } 16$'
+'$\text{row } 32$': '$\text{riga } 32$'
+alt:
+  d1-sierpinski-pascal: 'Un grande triangolo formato da piccoli quadrati scuri, alto 64 righe. È il motivo di Sierpiński: tre copie di un triangolo di 32 righe, due in basso e una in alto, attorno a un triangolo vuoto capovolto al centro, e ogni copia è costruita allo stesso modo con tre copie più piccole, fino ai singoli quadrati.'

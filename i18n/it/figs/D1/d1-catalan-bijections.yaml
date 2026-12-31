@@ -1,0 +1,5 @@
+'a binary tree': 'un albero binario'
+'the Dyck path UUDDUD': 'il cammino UUDDUD'
+'the bracketing of abcd': 'le parentesi in abcd'
+alt:
+  d1-catalan-bijections: 'Tre riquadri. A sinistra: un albero binario con una radice e due figli, disegnato con punti pieni, e quattro foglie cave etichettate a, b, c e d appese nei posti vuoti. Al centro: il cammino di Dyck su, su, giù, giù, su, giù. A destra: la disposizione delle parentesi (ab)(cd) del prodotto abcd.'

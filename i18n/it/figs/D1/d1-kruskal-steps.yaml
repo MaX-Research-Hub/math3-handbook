@@ -1,0 +1,6 @@
+'(a)~weights up to 2': '(a)~pesi fino a 2'
+'(b)~weights up to 4': '(b)~pesi fino a 4'
+'(c)~weights up to 6': '(c)~pesi fino a 6'
+'(d)~all edges': '(d)~tutti gli archi'
+alt:
+  d1-kruskal-steps: 'Quattro copie di un grafo con sette vertici da a fino a g e undici archi numerati. Da sinistra a destra vengono colorati via via più archi: dopo gli archi 1 e 2, gli archi 1 e 2; dopo 4, anche 3 e 4; dopo 6, anche 5, mentre 6 è tratteggiato; alla fine anche 7, con gli archi da 8 a 11 tratteggiati. Gli archi colorati alla fine formano un albero di peso totale 22.'

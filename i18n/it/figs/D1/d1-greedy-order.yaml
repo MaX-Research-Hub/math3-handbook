@@ -1,0 +1,4 @@
+'(a)~order $a_1, b_1, a_2, b_2, \dots$: 4 colors': '(a)~ordine $a_1, b_1, a_2, b_2, \dots$: 4 colori'
+'(b)~order $a_1, \dots, a_4, b_1, \dots, b_4$: 2 colors': '(b)~ordine $a_1, \dots, a_4, b_1, \dots, b_4$: 2 colori'
+alt:
+  d1-greedy-order: 'Due copie di un grafo con quattro vertici da a1 ad a4 in una fila superiore e quattro vertici da b1 a b4 in una fila inferiore; ogni a è unito a ogni b tranne quello posto sotto di esso. A sinistra: nell''ordine a1, b1, a2, b2 e così via, l''algoritmo goloso assegna a ai e bi il colore i, per un totale di quattro colori. A destra: nell''ordine da a1 ad a4 e poi da b1 a b4, tutti gli a ricevono il colore 1 e tutti i b ricevono il colore 2.'

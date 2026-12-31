@@ -1,0 +1,5 @@
+'3 shirts': '3 camicie'
+'2 trousers each': '2 pantaloni'
+'6 outfits': '6 completi'
+alt:
+  d1-product-tree: 'Un albero disegnato da sinistra a destra. La radice a sinistra ha tre rami verso le camicie s1, s2, s3. Ogni camicia ha due rami verso i pantaloni t1 e t2. Le sei foglie a destra sono etichettate s1 t1, s1 t2, s2 t1, s2 t2, s3 t1, s3 t2, e una casella chiara raggruppa le due foglie di ogni camicia.'

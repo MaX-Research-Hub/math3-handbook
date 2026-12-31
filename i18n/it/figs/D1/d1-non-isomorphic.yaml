@@ -1,0 +1,4 @@
+'(a)~$K_{3,3}$: no triangle': '(a)~$K_{3,3}$: nessun triangolo'
+'(b)~the prism: two triangles': '(b)~il prisma: due triangoli'
+alt:
+  d1-non-isomorphic: 'Due riquadri. A sinistra: un esagono con le sue tre diagonali lunghe, il grafo K_{3,3}. A destra: il prisma, due triangoli colorati affiancati, uno a sinistra e uno a destra, con tre archi che uniscono i loro vertici a coppie. Ogni grafo ha sei punti, nove archi e tre archi in ogni punto.'

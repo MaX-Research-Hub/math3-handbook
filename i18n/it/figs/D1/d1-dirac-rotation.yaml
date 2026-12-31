@@ -1,0 +1,2 @@
+alt:
+  d1-dirac-rotation: 'Otto punti su una retta orizzontale, uniti in ordine da un cammino da v_1 a v_k. Un arco sopra la retta unisce v_1 a v_{i+1}, e un arco sotto la retta unisce v_i a v_k. L''arco tra v_i e v_{i+1} è tratteggiato. Gli archi e gli altri archi del cammino, a colori, formano un ciclo che passa per tutti gli otto punti.'

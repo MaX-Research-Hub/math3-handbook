@@ -1,0 +1,2 @@
+alt:
+  d1-binomial-bars: 'Tre istogrammi affiancati per n = 10. Per q = 0,2 le barre raggiungono il massimo in k = 2 con un valore di circa 0,30 e decrescono verso destra. Per q = 0,5 sono simmetriche rispetto a k = 5, dove il massimo è circa 0,25. Per q = 0,8 l''immagine è lo specchio della prima, con il massimo in k = 8. Un piccolo triangolo sopra ciascun istogramma indica la media nq.'

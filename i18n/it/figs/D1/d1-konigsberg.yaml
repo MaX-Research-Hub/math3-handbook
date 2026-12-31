@@ -1,0 +1,4 @@
+'(a)~the town': '(a)~la città'
+'(b)~the graph': '(b)~il grafo'
+alt:
+  d1-konigsberg: 'Due riquadri. A sinistra, una carta: un fiume scorre da sinistra a destra tra una sponda superiore B e una sponda inferiore C. Un''isola A si trova nel fiume e, alla sua destra, un pezzo di terra D è compreso tra due rami del fiume. Due ponti collegano A a B, due collegano A a C, uno collega A a D, uno collega B a D e uno collega C a D. A destra, il grafo: quattro punti A, B, C, D, con due archi curvi da A a B, due da A a C e archi singoli da A a D, da B a D e da C a D.'

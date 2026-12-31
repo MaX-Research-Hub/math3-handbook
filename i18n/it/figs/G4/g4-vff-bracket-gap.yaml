@@ -1,0 +1,4 @@
+'$\log_{10} |\mathrm{gap}|$': '$\log_{10} |\mathrm{scarto}|$'
+'$\text{slope } 2$': '$\text{pendenza } 2$'
+alt:
+  g4-vff-bracket-gap: 'Due riquadri. A sinistra, un cammino di quattro frecce nel piano: verso destra, poi verso l''alto, poi verso sinistra, poi verso il basso per una distanza minore, così che il cammino termina poco sopra il punto di partenza; una freccia nera breve chiude l''apertura. A destra, sei punti su una retta di pendenza 2 in un grafico log-log della distanza rispetto al tempo.'

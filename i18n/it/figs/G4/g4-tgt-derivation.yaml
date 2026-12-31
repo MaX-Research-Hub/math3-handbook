@@ -1,0 +1,3 @@
+'$\text{slope } D_{\mathbf{v}} f(\mathbf{a}) = 0.5$': '$\text{pendenza } D_{\mathbf{v}} f(\mathbf{a}) = 0.5$'
+alt:
+  g4-tgt-derivation: 'Due riquadri. A sinistra, una superficie curva sopra un quadrato nel piano di base. Una retta nel piano di base passa per un punto evidenziato a, è disegnata la curva della superficie sovrastante e una retta tangente tocca la curva sopra a. A destra, un grafico di una variabile t con una curva e la sua retta tangente in t uguale a 0, la cui pendenza è un mezzo.'

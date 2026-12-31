@@ -1,0 +1,6 @@
+'source': 'sorgente'
+'sink': 'pozzo'
+'saddle': 'sella'
+'centre': 'centro'
+alt:
+  g4-vff-singular-points: 'Quattro riquadri quadrati piccoli. Il primo ha frecce che puntano verso l''esterno dal centro, il secondo frecce che puntano verso l''interno, il terzo frecce che entrano lungo l''asse verticale ed escono lungo l''asse orizzontale, e il quarto frecce che ruotano attorno al centro su tre circonferenze.'

@@ -1,0 +1,2 @@
+alt:
+  g9-mint-winding: 'Una curva chiusa con tre lobi attorno a una regione centrale, che si interseca tre volte con se stessa. Alcune regioni sono ombreggiate, in modo che due regioni con un lato in comune non siano mai tutte e due ombreggiate o tutte e due bianche. Un raggio che parte da un punto in una regione ombreggiata incontra la curva in tre punti segnati, mentre un raggio che parte da un punto in una regione bianca ne incontra due.'

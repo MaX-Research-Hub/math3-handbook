@@ -1,0 +1,2 @@
+alt:
+  d11-cgeo-diagonal: 'Due poligoni. In ognuno il vertice più a sinistra v e i vertici vicini u e w formano un triangolo ombreggiato. A sinistra: il triangolo non contiene altri vertici e il segmento uw è disegnato come una diagonale. A destra: quattro vertici del poligono stanno dentro il triangolo; quello più lontano da uw è x, e il segmento vx è disegnato come una diagonale.'

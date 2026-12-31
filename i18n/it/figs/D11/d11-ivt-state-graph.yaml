@@ -1,0 +1,12 @@
+'TTT': 'TTT'
+'HHT': 'HHT'
+'THH': 'THH'
+'HTH': 'HTH'
+'HHH': 'HHH'
+'HTT': 'HTT'
+'TTH': 'TTH'
+'THT': 'THT'
+'even number of heads': 'numero pari di teste'
+'odd number of heads': 'numero dispari di teste'
+alt:
+  d11-ivt-state-graph: 'Due gruppi di quattro stati ognuno, disegnati come quadrati con tutte e due le diagonali. Il gruppo di sinistra, su fondo chiaro, contiene TTT, HHT, HTH e THH, con un numero pari di teste. Il gruppo di destra, su fondo più scuro, contiene HHH, HTT, THT e TTH, con un numero dispari di teste. Due stati qualsiasi dello stesso gruppo sono uniti da una linea, e nessuna linea collega i due gruppi.'

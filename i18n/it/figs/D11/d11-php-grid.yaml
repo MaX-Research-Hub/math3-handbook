@@ -1,0 +1,8 @@
+'$\text{girl } g$': '$\text{ragazza } g$'
+'$\text{boy } b$': '$\text{ragazzo } b$'
+'11 cells: a problem solved by at least 3 boys': '11 caselle: risolto da almeno 3 ragazzi'
+'each row has at least 11 such cells': 'ogni riga ha almeno 11 di queste caselle'
+'this column has 10 white cells,': 'questa colonna ha 10 caselle bianche,'
+'but needs 11 for problems solved by 3 girls': 'ma ne servono 11 (3 ragazze)'
+alt:
+  d11-php-grid: 'Una tabella quadrata di 21 righe e 21 colonne. In ogni riga, 11 celle consecutive, contate in modo circolare, sono colorate e 10 sono bianche. La riga superiore è evidenziata: ha 11 celle colorate. La colonna di sinistra è evidenziata: ha solo 10 celle bianche, una in meno delle 11 che la dimostrazione richiede.'

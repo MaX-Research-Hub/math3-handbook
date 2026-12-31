@@ -1,0 +1,13 @@
+'\texttt{MI}': '\texttt{MI}'
+'\texttt{MIU}': '\texttt{MIU}'
+'\texttt{MII}': '\texttt{MII}'
+'\texttt{MIUIU}': '\texttt{MIUIU}'
+'\texttt{MIIU}': '\texttt{MIIU}'
+'\texttt{MIIII}': '\texttt{MIIII}'
+'\texttt{MIUIUIUIU}': '\texttt{MIUIUIUIU}'
+'\texttt{MIIUIIU}': '\texttt{MIIUIIU}'
+'\texttt{MIIIIU}': '\texttt{MIIIIU}'
+'\texttt{MIIIIIIII}': '\texttt{MIIIIIIII}'
+'\texttt{MUI}': '\texttt{MUI}'
+alt:
+  d11-ivt-miu: 'Un albero su quattro livelli. MI in cima ha come figli MIU e MII. MIU ha come figlio MIUIU; MII ha come figli MIIU e MIIII. All''ultimo livello MIUIU ha come figlio MIUIUIUIU, MIIU ha MIIUIIU, e MIIII ha MIIIIU, MIIIIIIII, MUI e MIU. Sotto ogni stringa è indicato il numero di I modulo 3, sempre 1 o 2, mai 0.'

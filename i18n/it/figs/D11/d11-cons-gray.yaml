@@ -1,0 +1,2 @@
+alt:
+  d11-cons-gray: 'A sinistra: tre colonne di parole binarie. La prima è 0, 1. La seconda è 00, 01, 11, 10. La terza è 000, 001, 011, 010, 110, 111, 101, 100. Una linea tratteggiata divide ogni colonna in due metà. A destra: un cubo in prospettiva con una parola di tre cifre binarie in ogni vertice; otto dei suoi dodici spigoli sono spessi e formano un cammino chiuso che passa per tutti i vertici.'

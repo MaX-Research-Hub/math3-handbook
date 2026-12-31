@@ -1,0 +1,2 @@
+alt:
+  d11-cgeo-red-blue: 'A sinistra: otto punti, quattro pieni e quattro vuoti. Il punto più basso p è pieno; gli altri sette portano i numeri da 1 a 7 da destra a sinistra. Una retta parte da p e passa per il punto vuoto 5. A destra: una passeggiata di sette passi in su o in giù su una griglia, con altezze 0, 1, 2, 1, 0, -1, 0, -1; una linea orizzontale tratteggiata segna l''altezza -1, e la passeggiata la tocca per la prima volta al passo 5.'

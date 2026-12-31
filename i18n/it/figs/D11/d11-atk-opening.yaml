@@ -1,0 +1,8 @@
+'(a)~1 region': '(a)~1 regione'
+'(b)~2 regions': '(b)~2 regioni'
+'(c)~4 regions': '(c)~4 regioni'
+'(d)~8 regions': '(d)~8 regioni'
+'(e)~16 regions': '(e)~16 regioni'
+'(f)~31 regions': '(f)~31 regioni'
+alt:
+  d11-atk-opening: 'Sei circonferenze in fila. La prima ha un punto e nessuna corda, la seconda due punti e una corda, e così via fino a sei punti con tutte le quindici corde. Sotto le circonferenze ci sono i numeri delle regioni: 1, 2, 4, 8, 16 e 31.'

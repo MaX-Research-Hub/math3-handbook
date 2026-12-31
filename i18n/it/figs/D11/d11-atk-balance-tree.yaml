@@ -1,0 +1,7 @@
+'start': 'inizio'
+'2 left': '2 a sinistra'
+'1 left': '1 a sinistra'
+'1 right': '1 a destra'
+'2 right': '2 a destra'
+alt:
+  d11-atk-balance-tree: 'Un albero disegnato verso il basso. La radice è la bilancia vuota. I suoi quattro figli sono 2 a sinistra, 2 a destra, 1 a sinistra e 1 a destra; 2 a destra e 1 a destra terminano con una croce. Sotto 2 a sinistra ci sono 1 a sinistra e 1 a destra, tutti e due ammessi. Sotto 1 a sinistra ci sono 2 a sinistra, ammesso, e 2 a destra, che termina con una croce. Le tre foglie ammesse sono più spesse.'

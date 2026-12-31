@@ -1,0 +1,6 @@
+'6 chains': '6 catene'
+'5 chains': '5 catene'
+'4 chains': '4 catene'
+'2 chains': '2 catene'
+alt:
+  d11-mono-oslo: 'Quattro file di otto monete, disegnate come cerchi con la lettera A o B; le A sono chiare e le B scure. Le file sono ABBABAAB, BABBAAAB, AAABABBB e AAAABBBB. Un piccolo triangolo sopra la quinta posizione indica la moneta k = 5. Nelle prime tre file è evidenziata la catena che contiene la quinta moneta. Ogni fila si ottiene con una mossa dalla fila sopra. A destra di ogni fila c''è il numero delle catene: 6, 5, 4, 2.'

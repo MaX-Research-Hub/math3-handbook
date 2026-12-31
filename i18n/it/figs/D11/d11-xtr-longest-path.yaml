@@ -1,0 +1,2 @@
+alt:
+  d11-xtr-longest-path: 'Sette vertici da v0 a v6 in fila, uniti da un cammino spesso da sinistra a destra. Sopra la fila, due archi uniscono v0 rispettivamente a v2 e a v4, e la regione sotto l''arco da v0 a v4 è ombreggiata: il ciclo v0, v1, v2, v3, v4. Sotto la fila, archi sottili mostrano gli altri sei archi del grafo.'

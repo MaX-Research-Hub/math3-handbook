@@ -1,0 +1,2 @@
+alt:
+  p2-boot-b: 'Tre curve frastagliate dell''errore standard bootstrap in funzione del numero B di ricampionamenti, su scala logaritmica da 10 a 2000. Partono lontane tra loro, tra circa 0,06 e 0,2, e si stabilizzano vicino a una linea tratteggiata a 0,229, il valore esatto. Due curve grigie, una sopra e una sotto la linea, formano un imbuto che si stringe come l''inverso della radice quadrata di B.'

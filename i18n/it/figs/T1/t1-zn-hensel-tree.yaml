@@ -1,0 +1,6 @@
+'modulo $7^1 = 7$': 'modulo $7^1 = 7$'
+'modulo $7^2 = 49$': 'modulo $7^2 = 49$'
+'modulo $7^3 = 343$': 'modulo $7^3 = 343$'
+'modulo $7^4 = 2401$': 'modulo $7^4 = 2401$'
+alt:
+  t1-zn-hensel-tree: 'Quattro colonne intitolate modulo 7, modulo 49, modulo 343 e modulo 2401. La riga superiore contiene le radici 3, 10, 108 e 2166 con le cifre in base 7 3, 13, 213 e 6213; la riga inferiore contiene 4, 39, 235 e 235 con le cifre 4, 54, 454 e 0454. Frecce collegano ogni radice alla successiva nella sua riga.'

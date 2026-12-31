@@ -1,0 +1,3 @@
+'solid: a cup; dashed: a cap': 'continua: coppa; tratteggiata: cappuccio'
+alt:
+  d11-php-patterns: 'A sinistra: cinque punti, tre formano un triangolo grande e due sono interni. Un quadrilatero ombreggiato unisce i due punti interni con due vertici del triangolo; è convesso. A destra: sei punti alle altezze 1, 4, 8, 0, 4, 7 da sinistra a destra. Una coppa per tre di essi piega verso l''alto e un cappuccio per tre di essi piega verso il basso; nessun gruppo di quattro punti forma una coppa o un cappuccio.'

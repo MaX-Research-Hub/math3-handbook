@@ -1,0 +1,3 @@
+'sum $= 12$': 'somma $= 12$'
+alt:
+  t1-ord-sum-phi: 'Sei colonne intestate d = 1, 2, 3, 4, 6 e 12. La colonna 1 contiene 1/1, la colonna 2 contiene 1/2, la colonna 3 contiene 1/3 e 2/3, la colonna 4 contiene 1/4 e 3/4, la colonna 6 contiene 1/6 e 5/6, e la colonna 12 contiene 1/12, 5/12, 7/12 e 11/12. Sotto ogni colonna c''è phi di d: 1, 1, 2, 2, 2, 4, che sommate danno 12.'

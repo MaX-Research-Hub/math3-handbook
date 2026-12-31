@@ -1,0 +1,2 @@
+alt:
+  t1-dio-berggren-tree: 'Un albero con tre livelli. La radice è (3, 4, 5). I suoi tre figli, tramite le applicazioni A, B e C, sono (5, 12, 13), (21, 20, 29) e (15, 8, 17). I nove nipoti sono (7, 24, 25), (55, 48, 73), (45, 28, 53), (39, 80, 89), (119, 120, 169), (77, 36, 85), (33, 56, 65), (65, 72, 97), (35, 12, 37).'

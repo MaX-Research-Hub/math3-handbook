@@ -1,0 +1,2 @@
+alt:
+  d1-inclusion-exclusion-count: 'Quattro colonne intitolate |J| = 0, 1, 2, 3. Elencano prima l''insieme vuoto; poi {1}, {2}, {3}; poi {1,2}, {1,3}, {2,3}; poi {1,2,3}. Sotto le colonne i conteggi con segno sono +1, -3, +3, -1, e il totale a destra è 0.'

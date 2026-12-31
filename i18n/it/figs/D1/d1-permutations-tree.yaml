@@ -1,0 +1,6 @@
+'3 options': '3 opzioni'
+'2 options': '2 opzioni'
+'1 option': '1 opzione'
+'6 leaves': '6 foglie'
+alt:
+  d1-permutations-tree: 'Un albero disegnato da sinistra a destra. La radice ha tre rami verso le prime lettere a, b, c. Ognuna di queste ha due rami verso le lettere rimanenti, e ciascuna di queste ha un ramo verso l''ultima lettera. Le sei foglie a destra riportano abc, acb, bac, bca, cab, cba dall''alto in basso. Sotto i livelli: 3 opzioni, 2 opzioni, 1 opzione, 6 permutazioni.'

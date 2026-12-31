@@ -34,7 +34,7 @@ G3 misura quanto una superficie si piega con un operatore autoaggiunto su ogni p
 
 G4 colloca l'algebra di questo libro in ogni punto di uno spazio curvo. I differenziali delle coordinate formano la base duale della Sezione 3.2, e un campo tensoriale prende i suoi valori nei prodotti tensoriali della Sezione 11.2. Una forma differenziale è un'applicazione alternata della Sezione 12.1 in ogni punto, e G4 usa anche la stella di Hodge della Sezione 12.6. Da questo libro G4 usa i Capitoli 2, 3 e da 10 a 12.
 
-## P2 Statistica
+## P2 Introduzione alla statistica
 
 P2 richiede anche P1 Probabilità e N2 oltre a questo libro. Il suo ultimo capitolo studia il modello lineare normale. Le distribuzioni dei suoi test derivano da una decomposizione di $\mathbb{R}^n$ in sottospazi ortogonali, come nelle somme dirette della Sezione 4.1. Il capitolo usa anche la radice quadrata di un operatore positivo della Sezione 9.6. Da questo libro P2 usa i Capitoli 4 e 9.
 

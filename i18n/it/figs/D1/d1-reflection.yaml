@@ -1,0 +1,2 @@
+alt:
+  d1-reflection: 'Una griglia da x = -1 a 7 e da y = 0 a 5 con la retta diagonale L: y = x + 1. Un cammino a tratto pieno parte da A = (0, 0), va a destra, poi sale due volte fino al punto P = (1, 2) su L, e poi continua a destra e in alto fino a B = (7, 5). Un cammino tratteggiato, immagine speculare della prima parte, va da A'' = (-1, 1) verso l''alto e a destra fino a P.'

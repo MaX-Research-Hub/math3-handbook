@@ -1,0 +1,11 @@
+'car 1': 'auto 1'
+'car 2': 'auto 2'
+'car 3': 'auto 3'
+'opens 2': 'apre 2'
+'stay wins': 'vince chi resta'
+'opens 3': 'apre 3'
+'switch wins': 'vince chi cambia'
+'car behind': 'auto dietro'
+'host': 'conduttore'
+alt:
+  d1-monty-hall: 'Un albero che si sviluppa verso destra. Dalla radice, tre archi con peso 1/3 conducono a «auto dietro 1», «auto dietro 2» e «auto dietro 3». Dall''auto dietro 1, due archi con peso 1/2 conducono a «il conduttore apre la 2» e «il conduttore apre la 3», ciascuna una foglia di probabilità 1/6 in cui vince chi non cambia. Dall''auto dietro 2, un arco con peso 1 conduce a «il conduttore apre la 3»; dall''auto dietro 3, un arco con peso 1 conduce a «il conduttore apre la 2». Queste due foglie hanno probabilità 1/3 ciascuna, e lì vince chi cambia.'

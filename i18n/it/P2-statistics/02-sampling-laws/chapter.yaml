@@ -1,0 +1,9 @@
+title: "Distribuzioni campionarie: chi-quadrato, t e F"
+budget: 32
+concepts: [statistic, sampling-distribution, multivariate-normal-distribution, covariance-matrix, helmert-matrix, t-distribution, f-distribution, studentized-mean, slutsky-theorem, delta-method]
+figures: [p2-sdist-opening, p2-sdist-mean-histograms, p2-sdist-mvn-contours, p2-sdist-helmert, p2-sdist-chi-squared, p2-sdist-t-densities, p2-sdist-f-densities, p2-sdist-slutsky]
+sources: [blitzstein2019, billingsley1995, vandervaart1998, olver2026, press2007, student1908, fisher1915, fisher1925, hanley2008, helmert1876, pearson1900, lukacs1942, snedecor1934, slutsky1925, verhoef2012, miller2026s, miller2026f]
+source: content/P2-statistics/02-sampling-laws/chapter.yaml
+source_hash: "e66c8c7f"
+translator: agent
+reviewed_by: ""

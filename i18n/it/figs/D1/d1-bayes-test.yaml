@@ -1,0 +1,6 @@
+'ill': 'malato'
+'healthy': 'sano'
+'positive': 'positivo'
+'negative': 'negativo'
+alt:
+  d1-bayes-test: 'Una tabella con due righe, malato e sano, e due colonne, positivo e negativo. Malato: 95 positivi, 5 negativi, 100 in tutto. Sano: 495 positivi, 9405 negativi, 9900 in tutto. La colonna dei positivi è ombreggiata e sotto di essa è scritto il totale, 590; 95 dei 590 sono malati.'

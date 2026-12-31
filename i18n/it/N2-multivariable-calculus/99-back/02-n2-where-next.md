@@ -28,7 +28,7 @@ G3 parte dalle curve del Capitolo 3, con il triedro di Frenet della Sezione 3.5.
 
 G4 sviluppa l'analisi di questo libro su spazi curvi. Una varietà assomiglia a un aperto di $\mathbb{R}^n$ vicino a ogni punto, e il teorema della funzione inversa della Sezione 8.3 fornisce le sue sottovarietà. G4 definisce forme e pullback su una varietà come nelle Sezioni da 16.3 a 16.5. Estende il teorema di Stokes per i cubi della Sezione 16.6 a ogni varietà compatta orientata con bordo. Dimostra il lemma di Poincaré della Sezione 16.7 per ogni $k$, e calcola la coomologia di de Rham, che misura le forme chiuse che non sono esatte. Da questo libro G4 usa i Capitoli da 4 a 6, l'8 e da 10 a 16. Undici libri partiranno da G4, come G9, *Topologia differenziale*, G12, *Gruppi di Lie*, e G16, *Geometria simplettica*, e nessuno è ancora scritto.
 
-## P2, *Statistica*
+## P2, *Introduzione alla statistica*
 
 P2 richiede P1, *Probabilità*, e A2, *Algebra lineare avanzata*, oltre a questo libro. Il suo Capitolo 2 trova le distribuzioni di funzioni di un vettore casuale, come le distribuzioni chi quadro, $t$ e $F$, con il teorema di cambio di variabili della Sezione 11.2. Il suo Capitolo 4 trova lo stimatore di massima verosimiglianza in un punto critico della log-verosimiglianza, e lo verifica con la matrice hessiana e il criterio della derivata seconda della Sezione 7.3. Da questo libro P2 usa i Capitoli 6, 7 e 11. C5, *Analisi dei dati*, parte da P2, ed è già scritto. P7, *Statistica matematica*, partirà da P2, ma non è ancora scritto.
 

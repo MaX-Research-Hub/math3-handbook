@@ -1,0 +1,5 @@
+'$\text{median}^*$': '$\text{mediana}^*$'
+'parametric': 'parametrico'
+'nonparametric': 'non parametrico'
+alt:
+  p2-boot-parametric: 'Due istogrammi di mediane bootstrap su una scala comune da 0 a 2. Quello a sinistra, parametrico, è liscio e leggermente asimmetrico a destra. Quello a destra, non parametrico, è frastagliato, con barre alte solo per pochi valori, perché la mediana di un ricampionamento può assumere solo valori vicini al centro dei dati.'

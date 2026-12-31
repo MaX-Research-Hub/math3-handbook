@@ -1,0 +1,5 @@
+'before': 'prima'
+'$\text{sum } 2011,\quad \textstyle\sum i\,x_i \equiv 3 \pmod 5$': '$\text{somma } 2011,\quad \textstyle\sum i\,x_i \equiv 3 \pmod 5$'
+'after the turn at 0 with $m = 100$': 'dopo la mossa in 0 con $m = 100$'
+alt:
+  d11-ivt-pentagon: 'Due pentagoni regolari con i vertici numerati da 0 a 4 in senso orario a partire dal vertice superiore. Quello di sinistra porta 400, 401, 402, 404 e 404, con il vertice 0 ombreggiato e il lato dal vertice 2 al vertice 3 evidenziato. Quello di destra, dopo la mossa in 0 con m = 100, porta 600, 401, 302, 304 e 404. Sotto ognuno: somma 2011, somma pesata 3 modulo 5.'

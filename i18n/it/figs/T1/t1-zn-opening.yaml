@@ -1,0 +1,2 @@
+alt:
+  t1-zn-opening: 'Una tabella dodici per dodici con intestazioni da 0 a 11 sia per le righe sia per le colonne. La cella nella riga a e nella colonna b contiene il prodotto ab modulo 12. Le righe 1, 5, 7 e 11 sono evidenziate in blu; ognuna contiene i numeri da 0 a 11 una sola volta. Nelle altre righe, le celle che contengono 0 in una colonna diversa da 0 sono evidenziate in arancione.'

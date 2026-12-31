@@ -1,0 +1,2 @@
+alt:
+  t1-qres-runs: 'Un codice a barre di 100 posizioni per gli interi da 1 a 100. Una barra scura segna ogni residuo quadratico modulo 101. Cinquanta barre sono scure, il disegno è simmetrico rispetto al centro e sequenze di residui e di non residui di lunghezza da 1 a 7 si alternano senza alcuna regola visibile.'

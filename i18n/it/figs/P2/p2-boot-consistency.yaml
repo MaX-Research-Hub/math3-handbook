@@ -1,0 +1,2 @@
+alt:
+  p2-boot-consistency: 'Tre riquadri per n = 10, 50 e 250. Ognuno mostra una funzione di ripartizione liscia, la vera legge dell''errore medio riscalato, e una curva a gradini, la legge bootstrap da un singolo campione. Per n = 10 le due curve sono visibilmente distanti; a 50 sono più vicine, e a 250 quasi coincidono.'

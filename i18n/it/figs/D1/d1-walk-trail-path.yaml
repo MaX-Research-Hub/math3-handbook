@@ -1,0 +1,5 @@
+'(a)~a walk': '(a)~passeggiata'
+'(b)~a trail': '(b)~percorso'
+'(c)~a path': '(c)~cammino'
+alt:
+  d1-walk-trail-path: 'Tre copie di un grafo con sei punti: 1, 2, 3 in una riga inferiore, 6, 5, 4 in una riga superiore, con gli archi di due quadrati affiancati e l''arco centrale 2-5. A sinistra, una passeggiata 1, 2, 5, 2, 3: l''arco centrale porta i passi 2 e 3. Al centro, un percorso 6, 1, 2, 3, 4, 5, 2 con i passi da 1 a 6. A destra, un cammino 6, 5, 4, 3 con i passi da 1 a 3.'

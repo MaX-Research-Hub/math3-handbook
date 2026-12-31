@@ -1,0 +1,11 @@
+'equation': 'equazione'
+'signs': 'segni'
+'$-bc$ mod $|a|$': '$-bc$ mod $|a|$'
+'$-ca$ mod $|b|$': '$-ca$ mod $|b|$'
+'$-ab$ mod $|c|$': '$-ab$ mod $|c|$'
+'solution': 'soluzione'
+'yes': 'sì'
+'no': 'no'
+'$\text{none}$': '$\text{nessuna}$'
+alt:
+  t1-dio-conic-local: 'Una tabella con sei righe, una per ogni equazione, e colonne per la condizione sul segno, le tre condizioni su -bc, -ca e -ab, e una soluzione. x² + y² - 3z² = 0: sì, sì, sì, no; soluzione nessuna. x² + y² - 5z² = 0: sì, sì, sì, sì; soluzione (1, 2, 1). x² + 2y² - 3z² = 0: sì, sì, sì, sì; soluzione (1, 1, 1). 3x² + 5y² - 7z² = 0: sì, no, sì, no; soluzione nessuna. 2x² + 3y² - 5z² = 0: sì, sì, sì, sì; soluzione (1, 1, 1). x² + y² + z² = 0: no, sì, sì, sì; soluzione nessuna.'

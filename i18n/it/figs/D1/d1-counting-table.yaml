@@ -1,0 +1,11 @@
+'any': 'qualsiasi'
+'at most one': 'al più una'
+'at least one': 'almeno una'
+'balls': 'palline'
+'boxes': 'scatole'
+'Ch. 1': 'Cap. 1'
+'Ch. 2': 'Cap. 2'
+'Ch. 5': 'Cap. 5'
+'Ch. 8': 'Cap. 8'
+alt:
+  d1-counting-table: 'Una tabella con quattro righe e tre colonne. Intestazioni di riga: palline D scatole D; palline I scatole D; palline D scatole I; palline I scatole I. Intestazioni di colonna: qualsiasi, al massimo una, almeno una. Riga 1: n elevato a k, Cap. 1; il fattoriale decrescente, Cap. 2; n fattoriale per S(k, n), Cap. 5. Riga 2: n + k - 1 su k, n su k, k - 1 su n - 1, tutti Cap. 2. Riga 3: la somma di S(k, j) al variare di j fino a n, Cap. 8; [k al più n], Cap. 2; S(k, n), Cap. 8. Riga 4: il numero di partizioni di k in al più n parti, Cap. 8; [k al più n], Cap. 2; p_n(k), Cap. 8. Le quattro celle del Cap. 8 sono ombreggiate.'

@@ -1,0 +1,3 @@
+'$\text{corner: } \tfrac{1}{16}$': '$\text{angolo: } \tfrac{1}{16}$'
+alt:
+  d11-tile-integer-side: 'Due disegni su una scacchiera di quadratini di lato un mezzo. A sinistra: un rettangolo di larghezza 3,5 e altezza 3, diviso in sei rettangoli con contorni spessi; ognuno ha una larghezza o un''altezza che è un numero intero. A destra: un rettangolo di larghezza 1,75 e altezza 1,25 con il vertice in basso a sinistra nell''origine. Linee spesse staccano una striscia di larghezza 1 e una striscia di altezza 1, e il pezzetto d''angolo in alto a destra ha un contorno colorato; la sua area scura supera l''area chiara di 1/16.'

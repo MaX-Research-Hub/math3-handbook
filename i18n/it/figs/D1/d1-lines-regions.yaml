@@ -1,0 +1,6 @@
+'$n = 1,\ 2\ \text{regions}$': '$n = 1,\ 2\ \text{regioni}$'
+'$n = 2,\ 4\ \text{regions}$': '$n = 2,\ 4\ \text{regioni}$'
+'$n = 3,\ 7\ \text{regions}$': '$n = 3,\ 7\ \text{regioni}$'
+'$n = 4,\ 11\ \text{regions}$': '$n = 4,\ 11\ \text{regioni}$'
+alt:
+  d1-lines-regions: 'Quattro finestre quadrate in fila. La prima ha una retta e 2 regioni, la seconda due rette che si intersecano e 4 regioni, la terza tre rette con tre punti d''intersezione e 7 regioni, la quarta quattro rette con sei punti d''intersezione e 11 regioni.'

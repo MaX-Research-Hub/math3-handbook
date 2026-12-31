@@ -1,0 +1,4 @@
+'$\text{SD line}$': '$\text{retta delle dev. st.}$'
+'$\text{least squares line}$': '$\text{retta dei minimi quadrati}$'
+alt:
+  p2-ols-opening: 'Una nube di 150 punti, con l''altezza del padre in orizzontale e l''altezza del figlio in verticale, tutte e due da 150 a 200 cm. Una retta continua attraversa la nube con una pendenza circa la metà di quella di una retta tratteggiata; le due rette si incrociano nel centro della nube.'

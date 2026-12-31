@@ -1,0 +1,2 @@
+alt:
+  t1-sqs-thue-box: 'Una griglia 4 per 4 di punti (x, y) con x e y da 0 a 3, con scritto 5x meno y modulo 13. I 16 numeri scritti assumono solo 12 valori. I punti (0, 0) e (3, 2) portano tutti e due il numero 0 e sono disegnati in arancione, uniti da una freccia; la loro differenza (3, 2) dà 3 al quadrato più 2 al quadrato pari a 13.'

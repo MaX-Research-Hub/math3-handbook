@@ -1,0 +1,4 @@
+'$\text{by rows: } 3 + 1 + 1 + 1 + 0 + 0 = 6$': '$\text{per righe: } 3 + 1 + 1 + 1 + 0 + 0 = 6$'
+'$\text{by columns: each } i \text{ is fixed by } 2! = 2 \text{ permutations}$': '$\text{per colonne: ogni } i \text{ è fissato da } 2! = 2 \text{ permutazioni}$'
+alt:
+  d11-dbc-fixed-points: 'Una tabella di sei righe, una per ogni permutazione di 1, 2, 3, scritte come 123, 132, 213, 321, 231 e 312, e tre colonne per le posizioni 1, 2, 3. Una cella è ombreggiata quando la permutazione fissa quella posizione. Le somme di riga 3, 1, 1, 1, 0, 0 sono i numeri di punti fissi; le somme di colonna sono 2, 2, 2. Tutte e due danno 6.'

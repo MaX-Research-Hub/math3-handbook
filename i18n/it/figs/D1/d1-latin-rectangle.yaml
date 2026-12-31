@@ -1,0 +1,4 @@
+'(a)~two rows and a new row': '(a)~due righe e una nuova'
+'(b)~columns and their missing symbols': '(b)~colonne e simboli mancanti'
+alt:
+  d1-latin-rectangle: 'A sinistra: una griglia di tre righe e cinque colonne di numeri; le prime due righe sono 1 2 3 4 5 e 3 1 4 5 2, la terza riga è colorata. A destra: cinque punti da c1 a c5 collegati a cinque punti da 1 a 5, tre archi per ogni punto, con cinque archi colorati che formano un accoppiamento perfetto e riproducono la terza riga.'

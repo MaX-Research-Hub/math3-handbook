@@ -1,0 +1,4 @@
+'$\text{insertion sort}$': '$\text{inserimento}$'
+'$\text{merge sort}$': '$\text{fusione}$'
+alt:
+  d1-timing-plot: 'Un grafico con scale logaritmiche su entrambi gli assi: la lunghezza n va da 1000 a 128000 in orizzontale, il tempo in secondi da 0,0001 a 10 in verticale. I quadratini dell''ordinamento per inserimento salgono lungo una ripida linea grigia fino a quasi 4 secondi. I puntini dell''ordinamento per fusione salgono lungo una linea grigia meno ripida fino a circa 0,06 secondi. Per n = 1000 l''ordinamento per fusione è un po'' più lento.'

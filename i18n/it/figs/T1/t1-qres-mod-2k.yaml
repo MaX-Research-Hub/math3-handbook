@@ -1,0 +1,2 @@
+alt:
+  t1-qres-mod-2k: 'Due file di punti. La fila superiore contiene i numeri dispari da 1 a 31, quella inferiore le classi da 0 a 31 modulo 32. Frecce collegano ogni numero dispari al suo quadrato modulo 32. Le frecce arrivano soltanto a 1, 9, 17 e 25, quattro per ognuno, e questi quattro punti inferiori sono arancioni.'

@@ -1,0 +1,11 @@
+'UDUDUD': 'UDUDUD'
+'UDUUDD': 'UDUUDD'
+'UUDDUD': 'UUDDUD'
+'UUDUDD': 'UUDUDD'
+'UUUDDD': 'UUUDDD'
+'$\text{path}$': '$\text{cammino}$'
+'$\text{tree}$': '$\text{albero}$'
+'$\text{brackets}$': '$\text{parentesi}$'
+'$\text{triangles}$': '$\text{triangoli}$'
+alt:
+  d11-bij-catalan-family: 'Una tabella con cinque colonne, una per ogni cammino di Dyck di lunghezza 6: UDUDUD, UDUUDD, UUDDUD, UUDUDD, UUUDDD. Sotto ogni cammino ci sono il suo albero binario con tre nodi, la sua parentesizzazione di abcd e un pentagono con due diagonali. Le parentesizzazioni sono (a(b(cd))), (a((bc)d)), ((ab)(cd)), ((a(bc))d) e (((ab)c)d).'

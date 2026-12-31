@@ -1,0 +1,4 @@
+'$\text{Holm}$': '$\text{Holm}$'
+'$\text{Bonferroni}$': '$\text{Bonferroni}$'
+alt:
+  p2-hyt-multiple: 'Dieci punti, i valori p ordinati su scala logaritmica in funzione del loro rango da 1 a 10. Una linea tratteggiata orizzontale a 0,005 è la soglia di Bonferroni; una scala crescente da 0,005 a 0,05 è la soglia di Holm. I primi tre punti stanno sotto la scala e sono segnati; il quarto sta sopra.'

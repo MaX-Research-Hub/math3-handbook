@@ -1,0 +1,2 @@
+alt:
+  d11-cgeo-hull: 'A sinistra: dodici punti, con un poligono convesso chiuso passante per alcuni di essi; i vertici del poligono sono punti pieni e i punti interni sono vuoti. A destra: gli stessi punti. Una catena di segmenti pieni va dal punto più a sinistra verso destra; il suo ultimo segmento e un segmento tratteggiato verso il punto successivo formano una svolta a destra, e un nuovo segmento pieno conduce al nuovo punto r.'

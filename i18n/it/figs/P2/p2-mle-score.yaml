@@ -1,0 +1,2 @@
+alt:
+  p2-mle-score: 'Cinque curve decrescenti del punteggio in funzione di lambda da 2 a 4,5, una per ognuno di cinque campioni di dimensione 20 dalla legge di Poisson di media 3. Ogni curva interseca l''asse orizzontale nella media del proprio campione, tra 2,6 e 3,35, vicino al valore vero 3, segnato da una linea verticale tratteggiata.'

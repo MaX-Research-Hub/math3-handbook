@@ -1,0 +1,2 @@
+alt:
+  t1-cheb-gauss-table: 'Punti che indicano il numero di primi in ogni blocco di 1000 numeri fino a 100000: 168 nel primo blocco, 135 nel secondo, poi un declino lento con dispersione fino a circa 80 vicino a 100000. Una curva liscia 1000/log x passa attraverso il centro dei punti.'

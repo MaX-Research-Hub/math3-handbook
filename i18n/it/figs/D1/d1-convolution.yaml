@@ -1,0 +1,2 @@
+alt:
+  d1-convolution: 'Una griglia quadrata di sei per sei celle. La colonna i e la riga j si incontrano in una cella etichettata a i b j. Le celle con i più j uguale a 4 stanno su una diagonale da alto a sinistra a basso a destra e sono ombreggiate. Le celle sotto la diagonale i più j uguale a 5 sono colorate. A destra, da c 0 a c 5 sono scritte come somme lungo le diagonali.'

@@ -1,0 +1,5 @@
+'$\text{even size}$': '$\text{pari}$'
+'$\text{odd size}$': '$\text{dispari}$'
+'$\text{toggle } 1$': '$\text{scambia } 1$'
+alt:
+  d1-bijection-proof: 'Due ovali affiancati. Quello di sinistra, di cardinalità pari, contiene l''insieme vuoto, {1, 2}, {1, 3} e {2, 3}. Quello di destra, di cardinalità dispari, contiene {1}, {2}, {3} e {1, 2, 3}. Le frecce vanno dall''insieme vuoto a {1}, da {1, 2} a {2}, da {1, 3} a {3} e da {2, 3} a {1, 2, 3}, ciascuna etichettata «scambia 1».'

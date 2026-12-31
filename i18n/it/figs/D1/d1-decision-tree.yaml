@@ -1,0 +1,4 @@
+'yes': 'sì'
+'no': 'no'
+alt:
+  d1-decision-tree: 'Un albero binario di caselle. La radice chiede a <= b. Il suo ramo del sì chiede b <= c; il sì porta alla foglia a b c, il no chiede a <= c, con le foglie a c b per il sì e c a b per il no. Il ramo del no della radice chiede a <= c; il sì dà b a c, il no chiede b <= c, con le foglie b c a e c b a. L''albero ha sei foglie e altezza 3.'

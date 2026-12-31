@@ -1,0 +1,6 @@
+'$c_1 = \text{red}$': '$c_1 = \text{rosso}$'
+'$c_2 = \text{blue}$': '$c_2 = \text{blu}$'
+'$c_3 = \text{blue}$': '$c_3 = \text{blu}$'
+'$c_4 = \text{red}$': '$c_4 = \text{rosso}$'
+alt:
+  d1-infinite-ramsey: 'Quattro righe di punti per i numeri da 0 a 27, ciascuna riga termina con tre punti. La riga 1 contiene tutti e 28 i numeri; lo 0 è cerchiato in rosso e 15 degli altri sono colorati di rosso. La riga 2 contiene quei 15; il minore è cerchiato in blu e 8 sono colorati di blu. La riga 3 contiene quegli 8; il minore è cerchiato in blu e 4 sono colorati di blu. La riga 4 contiene quei 4; il minore è cerchiato in rosso e 3 sono colorati di rosso. Le etichette a sinistra indicano gli insiemi da X_0 a X_3 e a destra i colori da c_1 a c_4.'

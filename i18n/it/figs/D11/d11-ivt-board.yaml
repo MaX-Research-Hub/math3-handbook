@@ -1,0 +1,7 @@
+'$\text{sum } 55$': '$\text{somma } 55$'
+'$\text{sum } 53$': '$\text{somma } 53$'
+'$\text{sum } 49$': '$\text{somma } 49$'
+'$\text{sum } 43$': '$\text{somma } 43$'
+'$\text{sum } 35$': '$\text{somma } 35$'
+alt:
+  d11-ivt-board: 'Cinque file di caselle. La prima fila contiene i numeri da 1 a 10, con somma 55. Ogni fila successiva ha una casella in meno: due numeri sono stati cancellati e la loro differenza è scritta in fondo. La coppia di numeri cancellata in ogni fila è ombreggiata. Le somme in fondo alle file sono tutte dispari.'

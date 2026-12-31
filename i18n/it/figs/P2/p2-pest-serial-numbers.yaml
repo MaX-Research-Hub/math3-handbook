@@ -1,0 +1,4 @@
+'$\text{estimate}$': '$\text{stima}$'
+'$\text{density}\times 1000$': '$\text{densità}\times 1000$'
+alt:
+  p2-pest-serial-numbers: 'Due istogrammi su uno stesso asse da 0 a 200, le stime di N. L''istogramma dello stimatore basato sul massimo è alto e stretto, con un bordo destro netto in 119 e una lunga coda a sinistra. L''istogramma del doppio della media meno 1 è basso, largo e quasi simmetrico rispetto a 100. Una linea verticale tratteggiata segna N = 100.'

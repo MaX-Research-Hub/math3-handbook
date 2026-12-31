@@ -1,0 +1,4 @@
+'(a)~a matching and an augmenting path': '(a)~un cammino aumentante'
+'(b)~after the switch': '(b)~dopo lo scambio'
+alt:
+  d1-augmenting-path: 'Due copie di un grafo con due colonne di cinque punti. A sinistra: tre archi colorati formano un accoppiamento, e un cammino da x4 a y4 a zigzag tra le colonne, con archi colorati tratteggiati tra quelli pieni. A destra: dopo lo scambio, gli archi tratteggiati diventano pieni e gli archi del cammino che prima stavano nell''accoppiamento diventano normali: ora gli archi colorati sono quattro.'

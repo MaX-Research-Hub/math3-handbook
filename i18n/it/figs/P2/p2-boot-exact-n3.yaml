@@ -1,0 +1,2 @@
+alt:
+  p2-boot-exact-n3: 'Un grafico a bastoncini su una scala da 1 a 6. Dieci bastoncini stanno nelle medie dei dieci ricampionamenti dei dati 1, 2, 6. Il più alto, di altezza 6/27, è in 3 e corrisponde al ricampionamento 1 2 6. Sei bastoncini di altezza 3/27 stanno in 4/3, 5/3, 8/3, 10/3, 13/3 e 14/3, e tre di altezza 1/27 in 1, 2 e 6. Accanto a ogni bastoncino è scritto il suo ricampionamento.'

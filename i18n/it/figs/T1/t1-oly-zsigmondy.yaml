@@ -1,0 +1,2 @@
+alt:
+  t1-oly-zsigmondy: 'Punti per n da 2 a 24, all''altezza del logaritmo in base 10 di ogni fattore primo primitivo di 2 alla n meno 1. Per ogni n ci sono da uno a tre punti, da 3 per n = 2 fino a 178481 per n = 23. La colonna per n = 6 è vuota ed è segnalata. Una linea tratteggiata, log di n più 1, resta sotto tutti i punti.'

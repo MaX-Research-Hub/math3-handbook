@@ -1,0 +1,2 @@
+alt:
+  t1-pell-period-parity: 'Una griglia dieci per dieci con i numeri da 1 a 100. I quadrati sono grigi. I 20 numeri d per cui x^2 - d y^2 = -1 ha una soluzione sono arancioni: 2, 5, 10, 13, 17, 26, 29, 37, 41, 50, 53, 58, 61, 65, 73, 74, 82, 85, 89 e 97. Gli altri numeri sono bianchi. Un piccolo numero nell''angolo di ogni cella dà la lunghezza del periodo della radice quadrata di d.'

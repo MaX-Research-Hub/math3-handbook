@@ -1,0 +1,2 @@
+alt:
+  t1-cheb-central: 'Un grafico a barre per i primi fino a 60. La barra corrispondente a un primo p ha altezza pari al logaritmo della potenza di p che divide C(60, 30). Tutte le barre restano sotto una linea tratteggiata a log 60. I primi 23 e 29, compresi tra 20 e 30, non hanno barra, e la loro fascia è ombreggiata; i primi da 31 a 59 hanno tutti barre di altezza log p.'

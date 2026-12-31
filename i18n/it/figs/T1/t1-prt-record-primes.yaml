@@ -1,0 +1,5 @@
+'$\text{year}$': '$\text{anno}$'
+'$\log_{10} \text{digits}$': '$\log_{10} \text{cifre}$'
+'$\text{GIMPS}$': '$\text{GIMPS}$'
+alt:
+  t1-prt-record-primes: 'Punti che rappresentano i numeri primi di record per anno dal 1952 al 2024, su una scala logaritmica del numero di cifre da 100 a 10^8. Salgono da 157 cifre nel 1952 a circa 13000 nel 1979, circa 400000 nel 1996 e 41024320 cifre nel 2024. I punti a partire da novembre 1996, trovati dal progetto GIMPS, sono di un secondo colore.'

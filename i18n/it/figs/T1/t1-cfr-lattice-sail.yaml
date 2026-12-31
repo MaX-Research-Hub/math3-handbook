@@ -1,0 +1,2 @@
+alt:
+  t1-cfr-lattice-sail: 'Una griglia quadrata di punti a coordinate intere (q, p) con q da 0 a 7 e p da 0 a 10, e la retta p = radice di 2 per q passante per l''origine. Una spezzata blu passante per i punti a coordinate intere (1, 0), (1, 1) e (5, 7) delimita i punti sotto la retta; una spezzata verde acqua passante per (0, 1) e (2, 3), diretta verso (12, 17), delimita i punti sopra la retta. I vertici sono le convergenti della radice di 2.'

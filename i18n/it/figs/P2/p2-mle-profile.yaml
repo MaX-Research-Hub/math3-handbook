@@ -1,0 +1,2 @@
+alt:
+  p2-mle-profile: 'La log-verosimiglianza di profilo di sigma, spostata in modo che il massimo sia 0, per sigma da 0,6 a 3. Sale ripida fino a 0 in sigma cappello = 1,25 e poi scende lentamente verso destra. Una linea orizzontale tratteggiata a meno 1,92 la taglia in 0,85 e 2,08, e un segmento spesso sull''asse segna questo intervallo.'

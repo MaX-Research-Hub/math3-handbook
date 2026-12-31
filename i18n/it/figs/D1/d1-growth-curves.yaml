@@ -1,0 +1,4 @@
+'(a)~linear scale': '(a)~scala lineare'
+'(b)~logarithmic vertical scale': '(b)~scala verticale logaritmica'
+alt:
+  d1-growth-curves: 'Due grafici di cinque funzioni di n. A sinistra, con scale lineari per n da 1 a 8: le curve log2 n, n, n log2 n e n^2 crescono sempre più ripide, e 2^n parte sotto n^2 a n = 3 ma esce dalla parte alta del grafico intorno a n = 6. A destra, con scala verticale logaritmica per n fino a 40: 2^n è una retta che sale fino a 10^12, ben sopra n^2, che resta sotto 2000.'

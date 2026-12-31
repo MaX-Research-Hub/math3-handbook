@@ -1,0 +1,7 @@
+'$\text{hours}$': '$\text{ore}$'
+'$\text{drug 1}$': '$\text{farmaco 1}$'
+'$\text{drug 2}$': '$\text{farmaco 2}$'
+'(a)~two groups': '(a)~due gruppi'
+'(b)~ten patients': '(b)~dieci pazienti'
+alt:
+  p2-anova-blocks: 'Due riquadri con le ore di sonno in più, da -1,6 a 5,5. A sinistra: due colonne di dieci punti, una per il farmaco 1 e una per il farmaco 2, che si sovrappongono. A destra: dieci segmenti, uno per paziente, dal valore con il farmaco 1 al valore con il farmaco 2; nove segmenti salgono e uno è orizzontale.'

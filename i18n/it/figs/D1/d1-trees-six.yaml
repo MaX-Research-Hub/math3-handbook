@@ -1,0 +1,6 @@
+'$2\ \text{leaves}$': '$2\ \text{foglie}$'
+'$3\ \text{leaves}$': '$3\ \text{foglie}$'
+'$4\ \text{leaves}$': '$4\ \text{foglie}$'
+'$5\ \text{leaves}$': '$5\ \text{foglie}$'
+alt:
+  d1-trees-six: 'Sei piccoli alberi, ciascuno con sei punti, disposti in due file di tre. Riga superiore: un cammino di sei punti; un cammino di cinque punti con un punto aggiuntivo sopra il secondo; un cammino di cinque punti con un punto aggiuntivo sopra quello centrale. Riga inferiore: due centri uniti con due foglie ciascuno; un centro con tre foglie e un cammino di due archi; una stella con cinque foglie. Sotto ciascun albero: il suo numero di foglie, 2, 3, 3, 4, 4 e 5.'

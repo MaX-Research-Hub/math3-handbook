@@ -1,0 +1,5 @@
+'mean': 'media'
+'trimmed mean': 'media troncata'
+'median': 'mediana'
+alt:
+  p2-desc-trimmed: 'Una retta crescente per la media, da 1,58 in v = 4,6 a 3,12 in v = 20, e due linee orizzontali più in basso, la media troncata a 1,4 e la mediana a 1,3.'

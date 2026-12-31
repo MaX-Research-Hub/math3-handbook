@@ -1,0 +1,2 @@
+alt:
+  d11-cgt-opening: 'A sinistra: un albero con radice 4. I suoi figli sono 3 e 2; i figli di 3 sono 2 e 1, e così via fino alle foglie 0. Ogni nodo porta P o N: i nodi 0 e 3 portano P, gli altri N. A destra: i numeri da 0 a 7 in una riga, con frecce da ogni numero ai numeri uno e due in meno; 0, 3 e 6 sono ombreggiati e segnati con P.'

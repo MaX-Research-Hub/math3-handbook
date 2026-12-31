@@ -95,4 +95,4 @@ Puoi leggere il libro in ordine. I percorsi qui sotto sono più brevi, e ciascun
 - Il percorso verso N2, *Analisi in più variabili*: Capitoli da 1 a 8 e da 10 a 12, poi le Sezioni da 13.1 a 13.4 per la norma di una matrice.
 - Il percorso verso D2, *Combinatoria*, e D3, *Teoria dei grafi*: Capitoli da 1 a 5, 7, 8, 10 e 12, con la Sezione 9.3 sul laplaciano di un grafo.
 - Il percorso verso F4, *Matematica formale*: Capitoli da 1 a 6. Il Capitolo 9 di F4 prende gli spazi vettoriali e le basi da Mathlib, e costruisce in Lean le applicazioni lineari del Capitolo 6, fino al teorema del rango.
-- Il percorso per i dati e il calcolo: Capitoli da 1 a 5, 7, 8 e da 10 a 14. Restano fuori i Capitoli 6 e 9, che puoi leggere più tardi. Attraverso A2 e N2, porta a C1, *Analisi numerica*, C3, *Algebra lineare numerica*, e P2, *Statistica*.
+- Il percorso per i dati e il calcolo: Capitoli da 1 a 5, 7, 8 e da 10 a 14. Restano fuori i Capitoli 6 e 9, che puoi leggere più tardi. Attraverso A2 e N2, porta a C1, *Analisi numerica*, C3, *Algebra lineare numerica*, e P2, *Introduzione alla statistica*.

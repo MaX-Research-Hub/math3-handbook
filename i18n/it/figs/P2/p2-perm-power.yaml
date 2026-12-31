@@ -1,0 +1,3 @@
+'$\text{power}$': '$\text{potenza}$'
+alt:
+  p2-perm-power: 'Due riquadri con la potenza in funzione dello spostamento theta da 0 a 1, ognuno con tre curve. A sinistra, dati normali: tutte e tre partono vicino a 0,05; la curva del test t (continua) e quella del test di Wilcoxon (tratteggiata) salgono insieme oltre 0,9 in theta = 1, mentre la curva del test dei segni (punteggiata) sale più lentamente. A destra, dati di Cauchy: il test dei segni sale più in alto, fino a circa 0,6, il test di Wilcoxon arriva a circa 0,5 e il test t resta sotto 0,2.'

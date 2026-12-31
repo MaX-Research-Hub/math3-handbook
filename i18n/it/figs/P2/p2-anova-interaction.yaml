@@ -1,0 +1,6 @@
+'$\text{level of } B$': '$\text{livello di } B$'
+'$\text{mean}$': '$\text{media}$'
+'(a)~no interaction': '(a)~senza interazione'
+'(b)~interaction': '(b)~con interazione'
+alt:
+  p2-anova-interaction: 'Due riquadri con le medie delle celle in funzione del livello di B, da 1 a 3, con una spezzata per ognuno dei due livelli di A. A sinistra: le spezzate sono parallele, a distanza 4. A destra: le medie di Minh, con distanze 4, 3 e 8 tra le spezzate.'

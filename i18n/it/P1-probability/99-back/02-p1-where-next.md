@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Ora sai descrivere un esperimento casuale con uno spazio di probabilità e calcolare con variabili aleatorie, le loro distribuzioni, i loro valori attesi e i loro valori attesi condizionati. Sai maggiorare le code con le disuguaglianze di Markov, Chebyshev, Chernoff e Hoeffding. Sai dimostrare la legge debole dei grandi numeri e il teorema del limite centrale per variabili con una funzione generatrice dei momenti. Sai trovare la distribuzione stazionaria di una catena di Markov e sai scrivere una simulazione e dare l'errore della sua stima. Da qui partono diverse strade. P2, P3 e D12 sono già scritti, mentre P5, C9 e T20 saranno scritti più avanti.
 
-## P2 Statistica
+## P2 Introduzione alla statistica
 
 Questo libro parte da un modello e calcola come appariranno i dati. P2 va nella direzione opposta: parte dai dati e chiede quale modello li ha prodotti. Usa le distribuzioni dei Capitoli 5 e 6, con la distribuzione chi-quadrato della Sezione 6.5, il valore atteso e le disuguaglianze del Capitolo 4, e il valore atteso condizionato del Capitolo 8. I suoi intervalli di confidenza derivano dal teorema del limite centrale del Capitolo 11, e il suo bootstrap usa la legge forte della Sezione 10.4 e la maggiorazione di Berry e Esseen della Sezione 11.8. I suoi test di permutazione usano le stime Monte Carlo della Sezione 13.6. Il suo traguardo è il modello lineare normale, con i teoremi di Gauss e Markov e di Cochran, che danno la distribuzione esatta della statistica F. Richiede anche N2 Analisi in più variabili e A2 Algebra lineare avanzata.
 

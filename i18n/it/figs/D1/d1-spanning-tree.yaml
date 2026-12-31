@@ -1,0 +1,4 @@
+'(a)~breadth-first': '(a)~in ampiezza'
+'(b)~depth-first': '(b)~in profondità'
+alt:
+  d1-spanning-tree: 'Due copie di un cubo disegnate come due quadrati sovrapposti, con otto punti e dodici archi. In ogni copia sette archi sono colorati e gli altri cinque sono grigio chiaro. A sinistra: gli archi colorati si diramano dal vertice s in tre direzioni. A destra: gli archi colorati formano un unico cammino lungo che parte da s e visita tutti i vertici.'

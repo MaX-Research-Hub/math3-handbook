@@ -1,0 +1,4 @@
+'mask': 'numero'
+'subset': 'insieme'
+alt:
+  d1-subsets-bits: 'Una tabella di otto righe. Ogni riga ha un numero da 0 a 7, tre celle sotto le intestazioni 1, 2, 3 e un sottoinsieme. Le celle riempite indicano gli elementi del sottoinsieme: 0, 000, l''insieme vuoto; 1, 100, {1}; 2, 010, {2}; 3, 110, {1, 2}; 4, 001, {3}; 5, 101, {1, 3}; 6, 011, {2, 3}; 7, 111, {1, 2, 3}.'

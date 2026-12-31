@@ -1,0 +1,10 @@
+'start': 'inizio'
+'move 1: peg 1 to 3': 'mossa 1: da 1 a 3'
+'move 2: peg 1 to 2': 'mossa 2: da 1 a 2'
+'move 3: peg 3 to 2': 'mossa 3: da 3 a 2'
+'move 4: peg 1 to 3': 'mossa 4: da 1 a 3'
+'move 5: peg 2 to 1': 'mossa 5: da 2 a 1'
+'move 6: peg 2 to 3': 'mossa 6: da 2 a 3'
+'move 7: peg 1 to 3': 'mossa 7: da 1 a 3'
+alt:
+  d1-hanoi: 'Otto piccoli riquadri disposti in due file di quattro. Ciascuno mostra tre pioli su una base. Il primo pannello ha tre dischi sul piolo sinistro; i sette successivi mostrano i pioli dopo le mosse da 1 a 7, e l''ultimo ha la torre sul piolo destro.'

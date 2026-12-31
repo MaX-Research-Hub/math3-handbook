@@ -1,0 +1,5 @@
+'the path has 6 steps': 'il cammino ha 6 passi'
+'from 1 to 64 it climbs 63, so some step': 'da 1 a 64 sale di 63, quindi un passo'
+'climbs at least 63/6; here 12 to 57': 'sale di almeno 63/6; qui da 12 a 57'
+alt:
+  d11-php-board: 'Una scacchiera otto per otto con i numeri da 1 a 64 disposti in ordine casuale. Le caselle contenenti 1 e 64 sono evidenziate da un contorno. Un cammino di caselle ombreggiate parte da 1 lungo la sua riga e poi lungo la colonna del 64. Il passo del cammino con la maggiore differenza tra i vicini è rappresentato da una freccia spessa.'

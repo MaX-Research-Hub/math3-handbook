@@ -1,0 +1,5 @@
+'in order': 'in ordine'
+'permutation': 'permutazione'
+'8 crossings': '8 incroci'
+alt:
+  d11-ivt-inversions: 'Due file di sei caselle. La fila superiore contiene 1, 2, 3, 4, 5, 6 in ordine, quella inferiore contiene 3, 6, 1, 5, 2, 4. Un filo unisce ogni numero della fila superiore allo stesso numero nella fila inferiore. I fili si incrociano in otto punti, segnati: uno per ogni coppia di numeri in ordine sbagliato.'

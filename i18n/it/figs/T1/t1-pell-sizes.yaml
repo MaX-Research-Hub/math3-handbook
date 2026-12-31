@@ -1,0 +1,2 @@
+alt:
+  t1-pell-sizes: 'Grafico a punti del numero di cifre della soluzione minima x_1 in funzione di d, per i valori non quadrati di d da 2 a 200. La maggior parte dei punti ha meno di 8 cifre, ma alcuni salgono molto in alto: d = 61 con 10 cifre, d = 109 con 15 cifre e d = 181 con 19 cifre, evidenziati in arancione.'

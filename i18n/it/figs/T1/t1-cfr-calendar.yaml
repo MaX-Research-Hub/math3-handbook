@@ -1,0 +1,5 @@
+'years until the calendar is one day off': 'anni prima che il calendario sbagli di un giorno'
+'128 (Julian)': '128 (giuliano)'
+'3,333 (Gregorian)': '3333 (gregoriano)'
+alt:
+  t1-cfr-calendar: 'Barre orizzontali su scala logaritmica per cinque regole dell''anno bisestile, che indicano il numero di anni prima che ognuna sia in errore di un giorno rispetto a un anno di 365,2422 giorni: 1 su 4 (giuliano), 128 anni; 7 su 29, circa 1200 anni; 8 su 33, circa 4500 anni; 31 su 128, 80000 anni; 97 su 400 (gregoriano), circa 3300 anni. Le prime quattro sono convergenti di 0,2422 e sono blu; la barra gregoriana è arancione.'

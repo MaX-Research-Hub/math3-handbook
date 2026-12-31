@@ -1,0 +1,4 @@
+'(a)~a cut with 9 of the 15 edges': '(a)~un taglio con 9 archi su 15'
+'(b)~the number of choices of the sides by cut size': '(b)~numero di scelte per dimensione del taglio'
+alt:
+  d1-large-cut: 'Due riquadri. A sinistra: il grafo di Petersen, un pentagono esterno, una stella a cinque punte interna e cinque razze. Alcuni vertici sono chiari e altri scuri; i 9 archi che uniscono un vertice chiaro a uno scuro sono spessi, gli altri 6 sottili. A destra: un istogramma del numero di scelte dei lati fra le 1024 possibilità, per ogni taglio di dimensione da 0 a 12, con il picco intorno a 7,5 e una linea tratteggiata alla media 15/2.'

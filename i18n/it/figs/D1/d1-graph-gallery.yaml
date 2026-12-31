@@ -1,0 +1,3 @@
+'(f)~the Petersen graph': '(f)~il grafo di Petersen'
+alt:
+  d1-graph-gallery: 'Sei piccoli grafi disposti in due file di tre. K_5: cinque punti su una circonferenza con tutti i dieci archi. C_6: sei punti su una circonferenza uniti in un anello. P_4: quattro punti in fila, ognuno unito al successivo. K_{3,3}: tre punti in alto e tre in basso, con ogni punto superiore unito a ogni punto inferiore. Q_3: gli otto vertici e i dodici archi di un cubo. Il grafo di Petersen: un pentagono esterno, una stella a cinque punte interna e cinque razze che li collegano.'

@@ -1,0 +1,5 @@
+'$\text{hours}$': '$\text{ore}$'
+'pooled': 'combinata'
+'Welch': 'Welch'
+alt:
+  p2-cint-two-sample: 'In alto: due file di punti per le ore della batteria comprese tra 15 e 23, il marchio A sopra con media 19,8 e il marchio B sotto con media 17,6, ogni media indicata da un breve tratto verticale. In basso: due intervalli orizzontali per la differenza delle medie su un asse da meno 1 a 5, quello comune da 0,59 a 3,90 e quello di Welch da 0,46 a 4,03, con la stima 2,245 indicata e una linea verticale in 0.'

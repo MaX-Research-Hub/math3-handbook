@@ -1,0 +1,4 @@
+'$\text{in } M$': '$\text{in } M$'
+'$\text{the four sequences of } N \text{ above it}$': '$\text{le quattro successioni di } N \text{ sopra di essa}$'
+alt:
+  d11-bij-lamps: 'A sinistra: una tabella con quattro righe, i passi da 1 a 4, e quattro colonne, le lampade da 1 a 4, con i punti nella colonna della lampada 1 ai passi 1, 2 e 3 e in quella della lampada 2 al passo 4. A destra: quattro tabelle più piccole dello stesso tipo. In ognuna, la lampada 2 cambia stato al passo 4 e, tra i tre cambi ai passi da 1 a 3, nessuno oppure due sono spostati dalla lampada 1 alla lampada 3. Le frecce puntano dalle quattro tabelle di destra verso quella di sinistra.'

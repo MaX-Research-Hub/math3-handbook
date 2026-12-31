@@ -1,0 +1,2 @@
+alt:
+  p2-boot-max: 'Due funzioni di ripartizione in funzione di t da 0 a 5. La curva liscia cresce da 0 come 1 meno e alla meno t. La curva a gradini, la legge bootstrap, parte già da 0,636 in t = 0, poi sale a gradini sopra la curva liscia.'

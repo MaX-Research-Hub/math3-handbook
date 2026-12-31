@@ -1,0 +1,4 @@
+'(a)~a coloring of $K_6$': '(a)~una colorazione di $K_6$'
+'(b)~the proof at $v$': '(b)~la dimostrazione in $v$'
+alt:
+  d1-k6-coloring: 'Due disegni di sei punti su un esagono: v in alto, poi x, a, b, c, y in senso orario. (a) Tutti e 15 gli archi, 8 rossi e continui, 7 blu e tratteggiati. (b) Gli stessi punti: gli archi rossi da v ad a, b e c sono disegnati spessi, il triangolo a, b, c è spesso e blu, mentre gli altri archi sono sottili e grigi.'

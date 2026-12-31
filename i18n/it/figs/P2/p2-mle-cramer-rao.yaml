@@ -1,0 +1,3 @@
+'$\text{variance}$': '$\text{varianza}$'
+alt:
+  p2-mle-cramer-rao: 'Tre curve della varianza in funzione di lambda da 0 a 3 per campioni di 10 conteggi di Poisson. La più bassa è la retta lambda su 10, il limite che la media campionaria raggiunge. Sopra ci sono la parabola della media tra la media e la varianza campionaria e, ancora sopra, la parabola più ripida della varianza campionaria.'

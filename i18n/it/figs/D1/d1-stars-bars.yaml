@@ -1,0 +1,4 @@
+'box': 'posto'
+'bars': 'barre'
+alt:
+  d1-stars-bars: 'Tre file di nove posti, numerati da 1 a 9 in alto. Riga 1: stella, stella, barra, barra, stella, barra, stella, stella, stella, con (2, 0, 1, 3) e barre in posizione 3, 4, 6 sulla destra. Riga 2: stella, barra, stella, stella, barra, stella, stella, barra, stella, con (1, 2, 2, 1) e barre in posizione 2, 5, 8. Riga 3: barra, stella, stella, stella, barra, barra, stella, stella, stella, con (0, 3, 0, 3) e barre in posizione 1, 5, 6.'

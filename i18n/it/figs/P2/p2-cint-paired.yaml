@@ -1,0 +1,5 @@
+'$\text{hours}$': '$\text{ore}$'
+'$\text{drug 1}$': '$\text{farmaco 1}$'
+'$\text{drug 2}$': '$\text{farmaco 2}$'
+alt:
+  p2-cint-paired: 'Dieci segmenti tra due posizioni verticali, farmaco 1 a sinistra e farmaco 2 a destra, con ore di sonno aggiuntive da meno 2 a 6 sull''asse verticale. Nove segmenti salgono da sinistra a destra e uno è piatto vicino a 0. I livelli iniziali variano da meno 1,6 a 3,7.'

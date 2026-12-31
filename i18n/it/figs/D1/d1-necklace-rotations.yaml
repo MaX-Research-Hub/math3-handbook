@@ -1,0 +1,2 @@
+alt:
+  d1-necklace-rotations: 'Sei colonne, una per ogni collana, ciascuna in una casella chiara. Ogni parola è un anello di quattro grani, scuri per 1 e bianchi per 0. Colonna 1: 0000, dimensione 1. Colonna 2: le quattro rotazioni di 0001, dimensione 4. Colonna 3: le quattro rotazioni di 0011, dimensione 4. Colonna 4: 0101 e 1010, dimensione 2. Colonna 5: le quattro rotazioni di 0111, dimensione 4. Colonna 6: 1111, dimensione 1. Sotto le colonne: 1 + 4 + 4 + 2 + 4 + 1 = 16 parole, 6 collane.'

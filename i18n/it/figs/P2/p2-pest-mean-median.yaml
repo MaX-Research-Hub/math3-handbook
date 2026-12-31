@@ -1,0 +1,5 @@
+'$\text{efficiency}$': '$\text{efficienza}$'
+'$\text{median better}$': '$\text{meglio la mediana}$'
+'$\text{mean better}$': '$\text{meglio la media}$'
+alt:
+  p2-pest-mean-median: 'L''efficienza relativa in funzione dei gradi di libertà nu da 3 a 30, disegnata con punti. Il primo punto è a circa 1,62 per nu = 3; i punti scendono, passano sotto 1 tra nu = 4 e nu = 5 e si avvicinano a una linea orizzontale tratteggiata a 2 su pi greco, circa 0,64. Una linea continua a 1 indica la stessa efficienza.'

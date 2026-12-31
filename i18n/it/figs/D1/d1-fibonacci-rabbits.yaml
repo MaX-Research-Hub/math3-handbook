@@ -1,0 +1,8 @@
+'month 1': 'mese 1'
+'month 2': 'mese 2'
+'month 3': 'mese 3'
+'month 4': 'mese 4'
+'month 5': 'mese 5'
+'month 6': 'mese 6'
+alt:
+  d1-fibonacci-rabbits: 'Sei file di punti per i mesi da 1 a 6, con 1, 1, 2, 3, 5 e 8 punti. I punti vuoti sono coppie giovani e i punti pieni sono coppie riproduttive. Delle linee scendono da ogni coppia alla coppia corrispondente e alla sua coppia neonata nella riga successiva. I conteggi sono scritti a destra.'

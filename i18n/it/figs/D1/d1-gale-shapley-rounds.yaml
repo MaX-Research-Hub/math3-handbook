@@ -1,0 +1,5 @@
+'(a)~round 1': '(a)~turno 1'
+'(b)~round 2': '(b)~turno 2'
+'(c)~round 3': '(c)~turno 3'
+alt:
+  d1-gale-shapley-rounds: 'Tre riquadri, dal turno 1 al turno 3. In ciascuno, A, B e C stanno a sinistra con le loro liste, e 1, 2 e 3 a destra con le loro. Turno 1: frecce da A e B verso 1 e da C verso 2; la freccia da A è tratteggiata. Turno 2: una freccia da A verso 2; la vecchia coppia C2 è sparita. Turno 3: una freccia da C verso 3. Le coppie finali sono A2, B1, C3.'

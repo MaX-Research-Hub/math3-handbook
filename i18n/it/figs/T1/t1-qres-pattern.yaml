@@ -1,0 +1,2 @@
+alt:
+  t1-qres-pattern: 'Una tabella a gradini. Ogni riga corrisponde a un primo dispari p da 3 a 59 e ha p meno 1 celle, una per ogni a da 1 a p meno 1. Le celle dei residui quadratici sono blu scuro e quelle dei non residui sono chiare. Metà di ogni riga è scura. Le righe con p congruo a 1 modulo 4 sono simmetriche rispetto al centro.'

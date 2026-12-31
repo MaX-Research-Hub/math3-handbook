@@ -1,0 +1,3 @@
+'$9,\ 10,\ 9,\ 8 \text{ squares of colours } 0,\ 1,\ 2,\ 3$': '$9,\ 10,\ 9,\ 8 \text{ caselle dei colori } 0,\ 1,\ 2,\ 3$'
+alt:
+  d11-tile-strips: 'Due tavole da sei per sei con il colore 0, 1, 2 o 3 scritto in ogni casella, secondo x più y modulo 4. A sinistra: due barre di quattro caselle, una in riga e una in colonna; ognuna copre una volta i colori 0, 1, 2, 3. Sotto la tavola: 9, 10, 9 e 8 caselle dei colori da 0 a 3. A destra: la tavola divisa in una striscia da quattro per sei, una striscia da due per quattro e un angolo da due per due in alto a destra; le strisce contengono ogni colore lo stesso numero di volte, e l''angolo contiene i colori 1, 0, 0, 3.'

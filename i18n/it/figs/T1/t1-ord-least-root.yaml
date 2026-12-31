@@ -1,0 +1,2 @@
+alt:
+  t1-ord-least-root: 'Un Grafico a punti per i primi p da 3 a 997. Ogni punto ha per altezza la più piccola radice primitiva modulo p. La maggior parte dei punti sta a 2, 3, 5 oppure 6; alcuni sono più in alto, con il massimo pari a 21 per p = 409.'

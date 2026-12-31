@@ -1,0 +1,2 @@
+alt:
+  d1-ramsey-table: 'Una tabella con righe s = 3, 4, 5 e colonne t da 3 a 9; sono compilate solo le celle con t almeno uguale a s. Riga 3: 6, 9, 14, 18, 23, 28, 36. Riga 4: 18, 25, poi punti interrogativi. Riga 5: da 43 a 46, poi punti interrogativi. Sotto ogni voce la stima binomiale in grigio: 6, 10, 15, 21, 28, 36, 45 nella riga 3; 20, 35, 56, 84, 120, 165 nella riga 4; 70, 126, 210, 330, 495 nella riga 5.'

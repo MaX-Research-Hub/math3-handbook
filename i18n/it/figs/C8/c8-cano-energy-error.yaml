@@ -1,0 +1,6 @@
+'explicit Euler': 'Eulero esplicito'
+'symplectic Euler': 'Eulero simplettico'
+'Störmer-Verlet': 'Störmer-Verlet'
+'RK4': 'RK4'
+alt:
+  c8-cano-energy-error: 'Quattro curve in funzione del tempo da 1 a 10000, con scale logaritmiche su tutti e due gli assi. La curva di Eulero esplicito cresce da circa 0.1 a più di 100. Le curve di Eulero simplettico e di Störmer-Verlet restano a livelli di circa 0.05 e 0.004. La curva di RK4 parte ben al di sotto di queste due e sale senza sosta, e finisce sopra quella di Störmer-Verlet.'

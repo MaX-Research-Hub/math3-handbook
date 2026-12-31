@@ -1,0 +1,6 @@
+'$\text{coverage}$': '$\text{copertura}$'
+'percentile': 'percentile'
+'basic': 'base'
+'bootstrap-t': 'bootstrap-t'
+alt:
+  p2-boot-coverage: 'Tre spezzate con la copertura in funzione della dimensione del campione n, su scala logaritmica da 5 a 80, e una linea tratteggiata orizzontale al livello nominale 0,95. La spezzata del bootstrap-t resta tra 0,93 e 0,95. Quelle del metodo percentile e del metodo base partono più in basso, da circa 0,78 e 0,76 per n = 5, e crescono verso 0,95; quella del metodo base è la più bassa.'

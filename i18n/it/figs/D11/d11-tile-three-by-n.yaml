@@ -1,0 +1,2 @@
+alt:
+  d11-tile-three-by-n: 'A sinistra: tre tavole di tre righe, aperte a destra. Ognuna mostra un modo di coprire con i domino la prima colonna della tavola piena: tre domino orizzontali, e resta f(n - 2); un domino verticale in basso e uno orizzontale in alto, e resta g(n - 1); un domino orizzontale in basso e uno verticale in alto, e resta g(n - 1). A destra: due tavole senza la casella in alto a sinistra: un domino verticale, e resta f(n - 1); oppure due domino orizzontali e un terzo obbligato nella riga superiore, e resta g(n - 2).'

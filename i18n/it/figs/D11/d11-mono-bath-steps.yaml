@@ -1,0 +1,3 @@
+'average 5': 'media 5'
+alt:
+  d11-mono-bath-steps: 'Un grafico con una barra per ognuna delle 16 sequenze di quattro lettere H e T, da TTTT a HHHH. Le lettere di ogni sequenza sono scritte una sopra l''altra sotto la sua barra. L''altezza delle barre è il valore di L, da 0 per TTTT a 10 per TTHH. Le barre delle sequenze che terminano con H sono più scure. Una linea tratteggiata all''altezza 5 indica la media.'

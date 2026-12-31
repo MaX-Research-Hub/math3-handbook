@@ -1,0 +1,2 @@
+alt:
+  p2-desc-ecdf-converge: 'Tre riquadri sull''intervallo da -3 a 3. Ognuno contiene la funzione di ripartizione normale, tratteggiata, a forma di S, e una funzione a gradini: 10 gradini nel primo, 100 nel secondo, 1000 nel terzo, ogni volta più vicina alla curva. Un breve segmento verticale segna la distanza massima, circa 0,15, 0,06 e 0,03.'

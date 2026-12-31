@@ -1,0 +1,3 @@
+'(b)~exponential, $r = 0.70$': '(b)~esponenziale, $r = 0{,}70$'
+alt:
+  p2-sdist-opening: 'Due diagrammi di dispersione di 1000 punti, con la media campionaria in orizzontale e la varianza campionaria in verticale. A sinistra, per campioni normali: una nube senza inclinazione, con il centro vicino a media 1 e varianza 1. A destra, per campioni esponenziali: una nube che si allarga verso l''alto a destra, quindi i campioni con una media grande hanno anche una varianza grande.'

@@ -1,0 +1,2 @@
+alt:
+  d1-birthday-curve: 'Un grafico della probabilità di un compleanno in comune in funzione del numero n di persone, da 1 a 60. La curva continua cresce lentamente all''inizio, supera 1/2 per n = 23 ed è superiore a 0,97 per n = 50. Una curva tratteggiata si trova leggermente al di sotto. I punti di una simulazione per n = 5, 10, ..., 60 giacciono sulla curva continua.'

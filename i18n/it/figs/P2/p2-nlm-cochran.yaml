@@ -1,0 +1,2 @@
+alt:
+  p2-nlm-cochran: 'Una scatola rettangolare nello spazio. Da un vertice, tre frecce lungo gli spigoli rappresentano P_0 y, (H - P_0) y e (I - H) y, in sottospazi di dimensione 1, 2 e 9. La diagonale della scatola dallo stesso vertice è il vettore dei dati y, quindi il quadrato della sua lunghezza è la somma dei quadrati delle tre lunghezze.'

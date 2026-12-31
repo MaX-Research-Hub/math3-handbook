@@ -16,7 +16,7 @@ P. Erdős dimostrò la stima dal basso per i numeri di Ramsey nel 1947 contando 
 
 ## Dove porta
 
-P1 «Probabilità» costruisce spazi di probabilità in generale, con un numero infinito di esiti e con densità. Dimostra le leggi dei grandi numeri e il teorema centrale del limite. I suoi primi quattro capitoli generalizzano le definizioni di questo capitolo, e il caso finito resta il modello da tenere a mente. Il Capitolo 16 usa i valori attesi per analizzare algoritmi con scelte casuali, e C2 prosegue su questa strada. D3 «Teoria dei grafi» usa grafi casuali e il metodo probabilistico con i momenti secondi e le cancellazioni, e P2 «Statistica matematica» trasforma la formula di Bayes in un metodo di inferenza.
+P1 «Probabilità» costruisce spazi di probabilità in generale, con un numero infinito di esiti e con densità. Dimostra le leggi dei grandi numeri e il teorema centrale del limite. I suoi primi quattro capitoli generalizzano le definizioni di questo capitolo, e il caso finito resta il modello da tenere a mente. Il Capitolo 16 usa i valori attesi per analizzare algoritmi con scelte casuali, e C2 prosegue su questa strada. D3 «Teoria dei grafi» usa grafi casuali e il metodo probabilistico con i momenti secondi e le cancellazioni, e P2 «Introduzione alla statistica» trasforma la formula di Bayes in un metodo di inferenza.
 
 ## Altri libri
 

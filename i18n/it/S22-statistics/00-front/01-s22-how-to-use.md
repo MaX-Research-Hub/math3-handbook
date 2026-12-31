@@ -59,4 +59,4 @@ Fai il test «Sei pronto?» nelle pagine seguenti. Ti dice quali parti dei libri
 
 ## Alla fine del libro
 
-Alla fine del libro c'è una verifica di tappa, lunga quanto il test «Sei pronto?», con le soluzioni. Nessun altro libro del percorso scolastico richiede questo volume, quindi puoi leggerlo in qualsiasi momento dopo S21. Le idee tornano in P1, *Probabilità*, che dimostra la curva normale e il teorema del limite centrale, e in P2, *Statistica*, che ricostruisce i metodi di questo libro su quella base.
+Alla fine del libro c'è una verifica di tappa, lunga quanto il test «Sei pronto?», con le soluzioni. Nessun altro libro del percorso scolastico richiede questo volume, quindi puoi leggerlo in qualsiasi momento dopo S21. Le idee tornano in P1, *Probabilità*, che dimostra la curva normale e il teorema del limite centrale, e in P2, *Introduzione alla statistica*, che ricostruisce i metodi di questo libro su quella base.

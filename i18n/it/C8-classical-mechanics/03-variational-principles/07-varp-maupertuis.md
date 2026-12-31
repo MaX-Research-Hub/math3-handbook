@@ -33,7 +33,7 @@ $$ \frac{\partial}{\partial\theta} \big( L(\beta_0, \tfrac1\theta \beta_0')\,\th
 Quindi $\partial_\theta A = -E$ in $\theta = b - a$. La derivata di $S_0(\gamma_s)$ in $s = 0$ è $0 - E\theta'(0) + E\theta'(0) = 0$.
 :::
 
-Questo è il **principio di Maupertuis**. Il nome è più antico dell'enunciato corretto, come raccontano le note. Jacobi chiese di usare la legge dell'energia per eliminare il tempo dall'integrale [@jacobi1866, Lecture 6], e il corollario lo fa.
+Questo è il **principio di Maupertuis**. Il nome è più antico dell'enunciato corretto, come raccontano le note. Jacobi chiese di usare la legge dell'energia per eliminare il tempo dall'integrale [@jacobi1866, Lezione 6], e il corollario lo fa.
 
 ::: corollary cor:varp-maupertuis-jacobi (L'azione ridotta è una lunghezza) {lean="none: it follows from the principle of Maupertuis, which is not in Lean"}
 Sia $\gamma$ una curva liscia in $Q_E$ con energia $E$ in un sistema naturale. Allora $S_0(\gamma)$ è la lunghezza di $\gamma$ rispetto alla metrica di Jacobi $g_E$. La curva $\gamma$ è un moto se e solo se $S_0(\gamma_s)$ ha derivata $0$ in $s = 0$ per tutte le famiglie del @thm:varp-maupertuis.

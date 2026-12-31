@@ -39,7 +39,7 @@ Il sistema in $(q, q')$ ha una matrice di traccia $0$, quindi $\det M = 1$ per l
 ::: lean prop:sosc-trace
 :::
 
-Questo è il criterio @thm:lvar-hill di N4. Il caso $\lvert\operatorname{tr}M\rvert = 2$ non è deciso. Per $c = 0$ la traccia è $2$ e $q = t$ non è limitata. Per $c = 1$ e $\tau = 2\pi$ la traccia è ancora $2$ e ogni soluzione è limitata.
+Questo è il criterio @thm:lvar-hill. Il caso $\lvert\operatorname{tr}M\rvert = 2$ non è deciso. Per $c = 0$ la traccia è $2$ e $q = t$ non è limitata. Per $c = 1$ e $\tau = 2\pi$ la traccia è ancora $2$ e ogni soluzione è limitata.
 
 ::: definition def:sosc-parametric-resonance (Risonanza parametrica)
 Un oscillatore $q'' = -\nu^2(1 + \varepsilon p(t))q$ con $\nu > 0$ e una funzione periodica $p$ è in **risonanza parametrica** se ha una soluzione non limitata.

@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Un punto in un piano è attratto da due centri fissi. Il suo momento angolare non è costante, ma il problema è comunque risolto per integrali. Le coordinate opportune sono ellissi e iperboli che hanno come fuochi i centri [@arnold1989, §47], [@jacobi1866, Lecture 29].
+Un punto in un piano è attratto da due centri fissi. Il suo momento angolare non è costante, ma il problema è comunque risolto per integrali. Le coordinate opportune sono ellissi e iperboli che hanno come fuochi i centri [@arnold1989, §47], [@jacobi1866, Lezione 29].
 
 ## Coordinate ellittiche
 

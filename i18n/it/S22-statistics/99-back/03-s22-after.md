@@ -12,7 +12,7 @@ Ora sai chiederti chi faceva parte di uno studio e come è stato scelto, descriv
 
 P1 si legge dopo il primo anno di analisi. Calcola l'area sotto la curva normale con un integrale e dimostra che questa area è 1. Dimostra la legge dei grandi numeri, che afferma che una proporzione campionaria si avvicina a $p$ quando il campione è grande. Poi dimostra il teorema del limite centrale del Capitolo 8, che questo libro ha usato senza dimostrazione. Grazie a questo, il 95% del Capitolo 9 e i valori p del Capitolo 10 poggiano su una dimostrazione.
 
-## P2 Statistica
+## P2 Introduzione alla statistica
 
 P2 si basa su P1 e sull'algebra lineare. Esamina che cosa rende una stima buona e trova stime per massima verosimiglianza. Dà la distribuzione esatta della $t$ di Student per i campioni piccoli, che il Capitolo 9 ha solo nominato. Adatta con i minimi quadrati una retta o un piano a dati con molte variabili e dimostra che questo adattamento è il migliore in un senso preciso. Presenta anche il bootstrap, un metodo per calcolare un errore standard con un computer quando non esiste una formula.
 

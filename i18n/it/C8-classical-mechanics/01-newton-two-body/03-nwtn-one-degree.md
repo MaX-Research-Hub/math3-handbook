@@ -54,7 +54,7 @@ Sia $k = \sin(A/2)$. Allora $\cos q - \cos A = 2(k^2 - \sin^2(q/2))$. Sostituisc
 ::: lean prop:nwtn-pendulum-period
 :::
 
-Questa è l'@eq:phpl-pendulum-period di N4. I numeri provengono dalla formula dei trapezi applicata all'@eq:nwtn-k con $400$ passi uguali, e $200$ passi danno le stesse cifre stampate. Un metodo più veloce usa la media aritmetico-geometrica $M$: $K(\sin(A/2)) = \pi / (2 M(1, \cos(A/2)))$. Questo è un teorema di Gauss, e un test del pacchetto Go confronta tutti e due i metodi. Per ogni ampiezza fino a $3$, cinque passi delle medie forniscono la piena precisione doppia. La funzione Go `PendulumPeriod` calcola $T$ in questo modo.
+Questa è l'@eq:phpl-pendulum-period. I numeri provengono dalla formula dei trapezi applicata all'@eq:nwtn-k con $400$ passi uguali, e $200$ passi danno le stesse cifre stampate. Un metodo più veloce usa la media aritmetico-geometrica $M$: $K(\sin(A/2)) = \pi / (2 M(1, \cos(A/2)))$. Questo è un teorema di Gauss, e un test del pacchetto Go confronta tutti e due i metodi. Per ogni ampiezza fino a $3$, cinque passi delle medie forniscono la piena precisione doppia. La funzione Go `PendulumPeriod` calcola $T$ in questo modo.
 
 ::: example ex:nwtn-pendulum-periods (Tre ampiezze)
 Per $A = 0.1$, $K = 1.571779$ e $T = 6.287115$, solo lo $0.06$ percento sopra $2\pi$. Per $A = 1$, $K = 1.674994$ e $T = 6.699976$, il $6.6$ percento sopra. Per $A = \pi/2$, $k = 1/\sqrt2$, $K = 1.854075$ e $T = 7.416299$, il $18$ percento sopra. La @fig:nwtn-period mostra $T(A)$. Per $A = 3$ vale $16.155539$, e $T \to \infty$ per $A \to \pi$.

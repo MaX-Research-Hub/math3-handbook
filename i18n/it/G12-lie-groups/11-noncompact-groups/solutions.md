@@ -184,7 +184,7 @@ $$ \sum_{j \in J} y_j \le t_1 + \dots + t_m \quad \text{per } |J| = m , \qquad \
 
 Supponi che $y$ non appartenga al hull convesso $C$ dei $wH$. Allora esiste un vettore $c$ tale che $\sum c_jy_j > \sum c_jz_j$ per ogni $z \in C$. Sia $\pi$ una permutazione con $c_{\pi(1)} \ge \dots \ge c_{\pi(n)}$. Per una somma per parti e le disuguaglianze sopra
 $$ \sum_j c_{\pi(j)}y_{\pi(j)} = \sum_{m < n} (c_{\pi(m)} - c_{\pi(m + 1)})\sum_{j \le m} y_{\pi(j)} \le \sum_{m < n} (c_{\pi(m)} - c_{\pi(m + 1)})\sum_{j \le m} t_j = \sum_j c_{\pi(j)}t_j . $$
-Il secondo membro è $\sum c_jz_j$ per il punto $z = wH$ con $z_{\pi(j)} = t_j$. Questa è e questa è una contraddizione.
+Il secondo membro è $\sum c_jz_j$ per il punto $z = wH$ con $z_{\pi(j)} = t_j$. Questa è una contraddizione.
 :::
 
 ::: solution exr:ncss-self-adjoint

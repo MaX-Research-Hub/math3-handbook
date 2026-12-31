@@ -97,7 +97,7 @@ Sia $\Gamma$ l'unione disgiunta di $\Gamma'\delta_1, \dots, \Gamma'\delta_m$, e 
 :::
 
 ::: solution exr:mahl-unipotent
-Il gruppo $\Gamma$ delle matrici a coefficienti interi è discreto. Sia $g \in N$. La moltiplicazione a destra per $I + mE_{ij}$ con $i < j$ aggiunge $m$ volte la colonna $i$ di $g$ alla colonna $j$. Questo modifica $g_{ij}$ di $m$ e modifica nella colonna $j$ solo gli elementi sopra la riga $i$. Per ogni colonna $j = 2, \dots, n$ prendiamo $i = j - 1, j - 2, \dots, 1$ in questo ordine e scegli $m \in \mathbb{Z}$ tale che il nuovo $g_{ij}$ appartenga a $[0, 1)$. Nessun passo successivo modifica un elemento già fissata: i passi successivi nella stessa colonna modificano solo elementi in righe più alte, e i passi per altre colonne non modificano la colonna $j$. Così ogni classe laterale $g\Gamma$ incontra l'insieme compatto delle matrici in $N$ con elementi in $[0, 1]$ sopra la diagonale. Quindi $N/\Gamma$ è compatto, e $\Gamma$ è un reticolo per l'@exr:mahl-cocompact.
+Il gruppo $\Gamma$ delle matrici a coefficienti interi è discreto. Sia $g \in N$. La moltiplicazione a destra per $I + mE_{ij}$ con $i < j$ aggiunge $m$ volte la colonna $i$ di $g$ alla colonna $j$. Questo modifica $g_{ij}$ di $m$ e modifica nella colonna $j$ solo gli elementi sopra la riga $i$. Per ogni colonna $j = 2, \dots, n$ prendiamo $i = j - 1, j - 2, \dots, 1$ in questo ordine e scegli $m \in \mathbb{Z}$ tale che il nuovo $g_{ij}$ appartenga a $[0, 1)$. Nessun passo successivo modifica un elemento già fissata: i passi successivi nella stessa colonna modificano solo elementi in righe più alte, e i passi per altre colonne non modificano la colonna $j$. Quindi ogni classe laterale $g\Gamma$ incontra l'insieme compatto delle matrici in $N$ con elementi in $[0, 1]$ sopra la diagonale. Quindi $N/\Gamma$ è compatto, e $\Gamma$ è un reticolo per l'@exr:mahl-cocompact.
 :::
 
 ::: solution exr:mahl-short
@@ -133,7 +133,7 @@ La matrice $S$ è simmetrica con determinante $1$ e traccia $3$. I suoi autovalo
 
 Poiché $g_{kT}P = PS^k$, si ha $(Pm, kT)(Pm', k'T) = (P(m + S^km'), (k + k')T)$, che sta in $\Gamma$ perché $S^k$ ha entry intere. L'inverso è $(-PS^{-k}m, -kT)$. Quindi $\Gamma$ è un sottogruppo. È discreto, perché $P\mathbb{Z}^2$ è discreto in $\mathbb{R}^2$ e $T\mathbb{Z}$ in $\mathbb{R}$.
 
-Sia $(v, t) \in G$. Moltiplicando a destra per $(0, kT)$ ottieni $(v, t')$ con $t' = t + kT \in [0, T)$. Moltiplicando poi per $(Pm, 0)$ ottieni $(v + g_{t'}Pm, t')$. Possiamo scegliere $m$ in modo che questa prima componente appartenga a $g_{t'}P[0, 1]^2$. Così ogni classe laterale incontra l'insieme compatto $\{ (g_sPx, s) : x \in [0, 1]^2, 0 \le s \le T \}$. Quindi $G/\Gamma$ è compatto e $\Gamma$ è un reticolo per l'@exr:mahl-cocompact.
+Sia $(v, t) \in G$. Moltiplicando a destra per $(0, kT)$ ottieni $(v, t')$ con $t' = t + kT \in [0, T)$. Moltiplicando poi per $(Pm, 0)$ ottieni $(v + g_{t'}Pm, t')$. Possiamo scegliere $m$ in modo che questa prima componente appartenga a $g_{t'}P[0, 1]^2$. Quindi ogni classe laterale incontra l'insieme compatto $\{ (g_sPx, s) : x \in [0, 1]^2, 0 \le s \le T \}$. Quindi $G/\Gamma$ è compatto e $\Gamma$ è un reticolo per l'@exr:mahl-cocompact.
 
 Quindi $G$ è unimodulare. Nel gruppo delle applicazioni $ax + b$ ogni dilatazione $x \mapsto ax$ con $a \ne 1$ rende le lunghezze nel sottogruppo normale maggiori o minori. Qui $\det g_s = 1$: una direzione cresce e l'altra si riduce dello stesso fattore.
 :::

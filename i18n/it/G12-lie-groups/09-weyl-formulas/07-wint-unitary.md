@@ -22,7 +22,7 @@ $$ \chi_\lambda(\operatorname{diag}(z_1, \dots, z_n)) = \frac{\det\big( z_j^{\la
 :::
 
 ::: proof
-*Parte 1.* Il peso $\rho$ ha componenti $\frac{n + 1}2 - k$. Sia $\delta = (n - 1, \dots, 1, 0)$. Allora $\delta - \rho = \frac{n - 1}2(1, \dots, 1)$, e $W$ fissa questo vettore. Quindi $A_{\lambda + \delta}$ e $A_\delta$ sono rispettivamente $A_{\lambda + \rho}$ e $A_\rho$ moltiplicate per la stessa funzione senza zeri, e il quoziente non cambia. Qui $W$ è il gruppo di tutte le permutazioni delle componenti, e una trasposizione è una riflessione. Quindi $\det(w)$ è il segno della permutazione, e la somma alternata $A_{\lambda + \delta}$ è la somma che definisce $\det(z_j^{\lambda_k + n - k})$.
+*Parte 1.* Il peso $\rho$ ha componenti $\frac{n + 1}2 - k$. Sia $\delta = (n - 1, \dots, 1, 0)$. Allora $\delta - \rho = \frac{n - 1}2(1, \dots, 1)$, e $W$ fissa questo vettore. Quindi $A_{\lambda + \delta}$ e $A_\delta$ sono rispettivamente $A_{\lambda + \rho}$ e $A_\rho$ moltiplicate per la stessa funzione senza zeri, e il quoziente non cambia. Qui $W$ è il gruppo di tutte le permutazioni delle componenti, e una trasposizione è una riflessione. Quindi $\det(w)$ è il segno della permutazione, e la somma alterna $A_{\lambda + \delta}$ è la somma che definisce $\det(z_j^{\lambda_k + n - k})$.
 
 *Parte 2.* Sostituisci $z_j$ con $cz_j$. Il numeratore prende il fattore $c^{|\lambda| + |\delta|}$ e il denominatore il fattore $c^{|\delta|}$. Se aggiungi $k$ a tutti i $\lambda_j$, il numeratore prende il fattore $(z_1 \cdots z_n)^k$.
 

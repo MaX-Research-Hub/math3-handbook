@@ -18,7 +18,7 @@ La Sezione 12.8 ha trasformato una questione su le frazioni in una questione su 
 
 ## T11 Forme automorfe
 
-Una forma modulare è una funzione sul semipiano, e per il Capitolo 11 il semipiano è $SL(2, \mathbb{R})/SO(2)$. Così la forma diventa una funzione sul gruppo, e il gruppo agisce su di essa. T11 sviluppa questa idea per i gruppi $GL_n$ sugli adeli, dove tutti i primi agiscono insieme. Il suo traguardo è la corrispondenza di Jacquet e Langlands. Richiede anche T6, T7, N12 e A21.
+Una forma modulare è una funzione sul semipiano, e per il Capitolo 11 il semipiano è $SL(2, \mathbb{R})/SO(2)$. Quindi la forma diventa una funzione sul gruppo, e il gruppo agisce su di essa. T11 sviluppa questa idea per i gruppi $GL_n$ sugli adeli, dove tutti i primi agiscono insieme. Il suo traguardo è la corrispondenza di Jacquet e Langlands. Richiede anche T6, T7, N12 e A21.
 
 ## C16 Teoria quantistica dei campi
 

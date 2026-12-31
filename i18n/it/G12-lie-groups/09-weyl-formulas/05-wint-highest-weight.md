@@ -11,7 +11,7 @@ Quali pesi sono pesi massimi, e il peso massimo determina la rappresentazione?
 ## L'elenco delle rappresentazioni irriducibili
 
 ::: theorem thm:wint-highest-weight (Teorema del peso massimo) {lean="none: the proof needs the Weyl character formula and the Peter-Weyl theorem, which this library has not stated yet"}
-Sia $G$ un gruppo di Lie compatto e connesso con un toro massimale $T$, e fissa le radici positive. L'applicazione che associa a $V$ il suo peso massimo è una biiezione dall'insieme $\widehat G$ delle rappresentazioni irriducibili a meno di isomorfismo all'insieme dei pesi dominanti in $X^*(T)$.
+Sia $G$ un gruppo di Lie compatto connesso con un toro massimale $T$, e fissa le radici positive. L'applicazione che associa a $V$ il suo peso massimo è una biiezione dall'insieme $\widehat G$ delle rappresentazioni irriducibili a meno di isomorfismo all'insieme dei pesi dominanti in $X^*(T)$.
 :::
 
 Scrivi $V(\lambda)$ per la rappresentazione con peso massimo $\lambda$, e $\chi_\lambda$ per il suo carattere.

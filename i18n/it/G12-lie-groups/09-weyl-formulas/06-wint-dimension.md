@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-La dimensione di $V(\lambda)$ è $\chi_\lambda(e)$. Ma in $e$ il quoziente della formula del carattere è $\frac00$. Quindi ci avviciniamo a $e$ lungo una curva di elementi regolari.
+La dimensione di $V(\lambda)$ è $\chi_\lambda(e)$. Ma in $e$ il quoziente della formula dei caratteri è $\frac00$. Quindi ci avviciniamo a $e$ lungo una curva di elementi regolari.
 
 ::: corollary cor:wint-dimension (Formula di Weyl per la dimensione) {lean="none: the proof needs the Weyl character formula, which this library has not stated yet"}
 Sia $\lambda \in X^*(T)$ dominante. Per ogni prodotto scalare su $i\mathfrak{t}^*$ che $W$ lascia invariante,
@@ -51,13 +51,13 @@ I pesi dominanti di $G_2$ con le dimensioni delle rappresentazioni. Il cono ombr
 
 ## Due dimostrazioni di una formula
 
-A9 contiene la formula del carattere (@thm:wchf-character-formula) e la formula della dimensione (@thm:wchf-dimension) per un'algebra di Lie complessa semisemplice.
+A9 contiene la formula dei caratteri (@thm:wchf-character-formula) e la formula della dimensione (@thm:wchf-dimension) per un'algebra di Lie complessa semisemplice.
 
 La dimostrazione in A9 è algebrica. Scrive il carattere di $L(\lambda)$ come combinazione di caratteri di moduli di Verma, che hanno dimensione infinita. L'elemento di Casimir e la simmetria rispetto a $W$ fissano i coefficienti. La dimostrazione non ha bisogno di gruppi, di integrali o di topologia. Costruisce anche $L(\lambda)$ per ogni $\lambda \in P$ dominante.
 
 La dimostrazione qui è analisi su un gruppo compatto. Servono la misura di Haar, il grado dell'applicazione $q$ e, per l'esistenza di $V(\lambda)$, il teorema di Peter e Weyl. In cambio il passaggio centrale è di una sola riga: una somma di quadrati di interi è $1$. Il risultato vale anche per gruppi con centro di dimensione positiva, come $U(n)$. Dice anche quali pesi stanno nel gruppo. Ma non costruisce $V(\lambda)$.
 
-Tutte e due le dimostrazioni usano l'identità del denominatore, che trasforma la somma alternata $A_\rho$ in un prodotto. Per un $G$ semisemplice i risultati coincidono, perché $V(\lambda)$ ha per derivata $L(\lambda)$.
+Tutte e due le dimostrazioni usano l'identità del denominatore, che trasforma la somma alterna $A_\rho$ in un prodotto. Per un $G$ semisemplice i risultati coincidono, perché $V(\lambda)$ ha per derivata $L(\lambda)$.
 
 ::: check chk:wint-dimension
 1. Dimostra che $d_{V(\rho)} = 2^N$ con $N = |\Phi^+|$, se $\rho \in X^*(T)$.

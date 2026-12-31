@@ -36,7 +36,7 @@ Il motivo sta nella forma del gruppo. Una matrice di $U(2)$ con due autovalori u
 
 ## Che cosa usiamo
 
-In tutto il capitolo $G$ è un gruppo di Lie compatto e connesso e $T$ è un toro massimale con algebra di Lie $\mathfrak{t}$, gruppo di Weyl $W$ e radici $\Phi$. Gli integrali su $G$ e su $T$ usano le misure di Haar $dg$ e $dt$ di massa totale $1$. Per un peso $\lambda \in X^*(T)$ la funzione $e^\lambda$ su $T$ è data da
+In tutto il capitolo $G$ è un gruppo di Lie compatto connesso e $T$ è un toro massimale con algebra di Lie $\mathfrak{t}$, gruppo di Weyl $W$ e radici $\Phi$. Gli integrali su $G$ e su $T$ usano le misure di Haar $dg$ e $dt$ di massa totale $1$. Per un peso $\lambda \in X^*(T)$ la funzione $e^\lambda$ su $T$ è data da
 $$ e^\lambda(\exp H) = e^{\lambda(H)} , \qquad H \in \mathfrak{t} . $$
 I pesi hanno valori reali su $i\mathfrak{t}$. Fissa una camera $C$ di $i\mathfrak{t}$ come nella Sezione 8.7. Questa scelta dà le radici positive $\Phi^+$ e la base $\{\alpha_1, \dots, \alpha_\ell\}$, e
 $$ \rho = \tfrac12\sum_{\alpha \in \Phi^+} \alpha . $$ {#eq:wint-rho}

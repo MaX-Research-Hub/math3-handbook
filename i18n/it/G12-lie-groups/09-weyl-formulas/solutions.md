@@ -71,7 +71,7 @@ hanno medie $0$, $1$ e $1 + 3 - 3 = 1$. Per il @cor:pewe-characters la media di 
 :::
 
 ::: solution exr:wint-torus
-Qui $W$ è banale, $\Phi$ è vuoto e $\rho = 0$. Quindi $A_\nu = e^\nu$, e la formula del carattere dice $\chi_V = e^\lambda$. Ogni $\lambda \in X^*(T)$ è dominante, quindi le rappresentazioni irriducibili sono gli omomorfismi $e^\lambda \colon T \to U(1)$, uno per ogni $\lambda \in X^*(T)$. La dimensione è il prodotto vuoto $1$.
+Qui $W$ è banale, $\Phi$ è vuoto e $\rho = 0$. Quindi $A_\nu = e^\nu$, e la formula dei caratteri dice $\chi_V = e^\lambda$. Ogni $\lambda \in X^*(T)$ è dominante, quindi le rappresentazioni irriducibili sono gli omomorfismi $e^\lambda \colon T \to U(1)$, uno per ogni $\lambda \in X^*(T)$. La dimensione è il prodotto vuoto $1$.
 :::
 
 ::: solution exr:wint-su3-dimensions
@@ -166,7 +166,7 @@ $$ \sum_{|\lambda| = k} (f^\lambda)^2 = \langle U^k(0), U^k(0) \rangle = \langle
 :::
 
 ::: solution exr:wint-power-traces
-*Parte 1.* Su $T$ si ha $p_j = \sum_i e^{j\theta_i}$. Il gruppo $W$ permuta i $\theta_i$, quindi $p_jA_\rho = \sum_{w, i} \det(w)\,e^{w\rho + jw\theta_i} = \sum_i A_{\rho + j\theta_i}$. Come nella dimostrazione della @prop:wint-schur possiamo prendere $\delta = (n - 1, \dots, 1, 0)$ come $\rho$. In $\delta + j\theta_i$ la componente $n - i$ viene sostituita con $n - i + j$. Se $n - i + j \le n - 1$, allora questo numero è anche un'altra componente, una trasposizione fissa il vettore, e la somma alternata è $0$. Se $n - i + j \ge n$, allora tutte le componenti sono diverse, e la somma è $\pm A_\nu$ con le componenti di $\nu$ in ordine decrescente. Per $i$ diversi i $\nu$ sono diversi, perché manca esattamente la componente di $\delta$ di valore $n - i$. La condizione $i \le j$ è soddisfatta per $\min(j, n)$ valori di $i$. Quindi per il @lem:wint-alternating
+*Parte 1.* Su $T$ si ha $p_j = \sum_i e^{j\theta_i}$. Il gruppo $W$ permuta i $\theta_i$, quindi $p_jA_\rho = \sum_{w, i} \det(w)\,e^{w\rho + jw\theta_i} = \sum_i A_{\rho + j\theta_i}$. Come nella dimostrazione della @prop:wint-schur possiamo prendere $\delta = (n - 1, \dots, 1, 0)$ come $\rho$. In $\delta + j\theta_i$ la componente $n - i$ viene sostituita con $n - i + j$. Se $n - i + j \le n - 1$, allora questo numero è anche un'altra componente, una trasposizione fissa il vettore, e la somma alterna è $0$. Se $n - i + j \ge n$, allora tutte le componenti sono diverse, e la somma è $\pm A_\nu$ con le componenti di $\nu$ in ordine decrescente. Per $i$ diversi i $\nu$ sono diversi, perché manca esattamente la componente di $\delta$ di valore $n - i$. La condizione $i \le j$ è soddisfatta per $\min(j, n)$ valori di $i$. Quindi per il @lem:wint-alternating
 $$ \int_{U(n)} |p_j|^2 \, dg = \frac{1}{|W|}\int_T |p_jA_\rho|^2 \, dt = \min(j, n) . $$
 
 *Parte 2.* Per $c \in U(1)$ si ha $p_j(cg) = c^jp_j(g)$. Quindi la media $m$ di $p_j\overline{p_k}$ soddisfa $m = c^{j - k}m$ per ogni $c \in U(1)$, e $m = 0$ per $j \ne k$.

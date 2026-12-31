@@ -35,7 +35,7 @@ Il gruppo $G$ agisce su $G/T$. Sia $d(gT)$ la misura su $G/T$ che è l'immagine 
 $$ \int_{G/T} F(gT) \, d(gT) = \int_G F(gT) \, dg . $$ {#eq:wint-quotient}
 
 ::: theorem thm:wint-integration (Formula di integrazione di Weyl) {lean="none: the proof needs the conjugacy of maximal tori, which this library has not stated yet"}
-Sia $G$ un gruppo di Lie compatto e connesso con un toro massimale $T$. Per ogni funzione continua $f \colon G \to \mathbb{C}$
+Sia $G$ un gruppo di Lie compatto connesso con un toro massimale $T$. Per ogni funzione continua $f \colon G \to \mathbb{C}$
 $$ \int_G f(x) \, dx = \frac{1}{|W|}\int_T \Big( \int_{G/T} f(gtg^{-1}) \, d(gT) \Big) \prod_{\alpha \in \Phi^+} |1 - e^{-\alpha}(t)|^2 \, dt . $$ {#eq:wint-integration}
 La formula vale anche per ogni funzione di Borel $f \ge 0$, e per ogni $f \in L^1(G)$. Se $f$ è una funzione di classe, allora
 $$ \int_G f(x) \, dx = \frac{1}{|W|}\int_T f(t)\, J(t) \, dt . $$ {#eq:wint-class}

@@ -11,7 +11,7 @@ Elenca i gruppi di Lie connessi con algebra di Lie $\mathfrak{su}(6)$, con i lor
 :::
 
 ::: exercise exr:ccls-so3-u1 {level=1}
-Disegna $X_*(T)$ e le corooti di $SO(3) \times U(1)$, e trova $\pi_1$.
+Disegna $X_*(T)$ e le coradici di $SO(3) \times U(1)$, e trova $\pi_1$.
 :::
 
 ::: exercise exr:ccls-spin-centers {level=1}
@@ -23,7 +23,7 @@ Calcola $(1 + e_1)(e_2 + e_4)$ con la @fig:ccls-fano, e verifica la norma.
 :::
 
 ::: exercise exr:ccls-u3-dual {level=2}
-Scrivi il dato radicale di $U(3)$, e dimostra che è isomorfo al suo duale. Verifica la @prop:ccls-dual-invariants per esso.
+Scrivi il dato radicale di $U(3)$, e dimostra che è isomorfo al suo duale. Verifica la @prop:ccls-dual-invariants per questo gruppo.
 :::
 
 ::: exercise exr:ccls-psu3-dual {level=2}
@@ -43,7 +43,7 @@ Sia $n \ge 3$. Dimostra che $\operatorname{Aut}(SU(n))/\operatorname{Inn}(SU(n))
 :::
 
 ::: exercise exr:ccls-not-a-group {level=2}
-Dimostra che gli ottioni unitari sono chiusi rispetto al prodotto e hanno inversi, ma non formano un gruppo. Dimostra che nessun gruppo di Lie è omeomorfo a $S^7$.
+Dimostra che gli ottonioni unitari sono chiusi rispetto al prodotto e hanno inversi, ma non formano un gruppo. Dimostra che nessun gruppo di Lie è omeomorfo a $S^7$.
 :::
 
 ::: exercise exr:ccls-spin7-s7 {level=2}
@@ -66,7 +66,7 @@ Sia $G$ compatto, connesso e semisemplice. Dimostra che $\operatorname{Aut}(G)$ 
 :::
 
 ::: exercise exr:ccls-commuting {level=4 source=borel1961}
-Sia $G$ compatto e semplicemente connesso, e siano $x, y \in G$ che commutano. Dimostra che $Z_G(x)$ è connesso, e che un toro massimale contiene $x$ e $y$. È vero in $SO(3)$?
+Sia $G$ compatto semplicemente connesso, e siano $x, y \in G$ che commutano. Dimostra che $Z_G(x)$ è connesso, e che un toro massimale contiene $x$ e $y$. È vero in $SO(3)$?
 :::
 
 ::: exercise exr:ccls-triality {level=4 source=baez2002}
@@ -78,7 +78,7 @@ Calcola $\pi_1$ e il centro per ogni reticolo tra $\mathbb{Z}\Phi$ e $P$ per i t
 :::
 
 ::: exercise exr:ccls-lean {level=2 lean=true}
-Dimostra che la norma dei quaternioni è moltiplicativa. Concludi che un prodotto di due somme di quattro quadrati di interi è ancora una somma di questo tipo. Dimostra la prima affermazione in Lean.
+Dimostra che la norma dei quaternioni è moltiplicativa. Concludi che un prodotto di due somme di quattro quadrati di interi è ancora una somma di questo tipo. Dimostra la prima parte in Lean.
 
 ```lean
 import Mathlib.Algebra.Quaternion

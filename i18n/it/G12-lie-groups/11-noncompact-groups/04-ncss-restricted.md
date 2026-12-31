@@ -101,7 +101,7 @@ Usa il @lem:ncss-maximum con $\mathfrak{b} = \operatorname{Ad}(k)\mathfrak{a}$ e
 :::
 
 ::: example ex:ncss-su21 (Un sistema non ridotto)
-Sia $SU(2, 1)$ il gruppo delle matrici di determinante $1$ che lasciano invariata la forma $|z_1|^2 + |z_2|^2 - |z_3|^2$. La sua algebra di Lie ha dimensione $8$, e $\theta X = -X^*$. Lo spazio $\mathfrak{a}$ è generato da $H = E_{13} + E_{31}$. Le radici ristrette sono $\pm\lambda$ e $\pm2\lambda$ con $\lambda(H) = 1$. Le molteplicità sono $m_\lambda = 2$ e $m_{2\lambda} = 1$, e $\mathfrak{m}$ è la retta delle matrici $i\operatorname{diag}(s, -2s, s)$. Il conto è $8 = 1 + 1 + 2(2 + 1)$. I vettori radicali sono nell'@exr:ncss-roots-su21. Il rango reale è $1$, e $W = \{1, -1\}$.
+Sia $SU(2, 1)$ il gruppo delle matrici di determinante $1$ che lasciano invariata la forma $|z_1|^2 + |z_2|^2 - |z_3|^2$. La sua algebra di Lie ha dimensione $8$, e $\theta X = -X^*$. Lo spazio $\mathfrak{a}$ è generato da $H = E_{13} + E_{31}$. Le radici ristrette sono $\pm\lambda$ e $\pm2\lambda$ con $\lambda(H) = 1$. Le molteplicità sono $m_\lambda = 2$ e $m_{2\lambda} = 1$, e $\mathfrak{m}$ è la retta delle matrici $i\operatorname{diag}(s, -2s, s)$. Il conto è $8 = 1 + 1 + 2(2 + 1)$. I vettori radice sono nell'@exr:ncss-roots-su21. Il rango reale è $1$, e $W = \{1, -1\}$.
 :::
 
 ::: example ex:ncss-lorentz (Gruppi di Lorentz)

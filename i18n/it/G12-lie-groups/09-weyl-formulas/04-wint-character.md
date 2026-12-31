@@ -1,5 +1,5 @@
 ---
-title: La formula del carattere di Weyl
+title: La formula dei caratteri di Weyl
 source: content/G12-lie-groups/09-weyl-formulas/04-wint-character.md
 source_hash: "00ef4865"
 translator: agent
@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Il carattere di $V_m$ sul toro di $SU(2)$ è $\frac{\sin(m+1)t}{\sin t}$. Sia il numeratore che il denominatore sono funzioni dispari di $t$: l'elemento $w \ne e$ di $W$ ne cambia il segno. Questo è lo schema per tutti i gruppi.
 
-## Somme alternate
+## Somme alterne
 
 Per $\nu \in \rho + X^*(T)$ sia
 $$ A_\nu = \sum_{w \in W} \det(w)\, e^{w\nu} . $$ {#eq:wint-alternating}
@@ -18,7 +18,7 @@ contengono solo pesi in $X^*(T)$, perché $w\rho - \rho \in \mathbb{Z}\Phi$. Qui
 $$ e^{-\rho}A_\rho = \prod_{\alpha \in \Phi^+} (1 - e^{-\alpha}) , \qquad |A_\rho|^2 = J . $$ {#eq:wint-a-rho}
 Quindi $A_\rho$ non è $0$ negli elementi regolari. Per $H \in \mathfrak{t}$ e $w \in W$ si ha $A_\nu(wH) = \det(w)A_\nu(H)$. Chiamiamo una funzione con questa proprietà *alternante*.
 
-::: lemma lem:wint-alternating (Somme alternate ortogonali) {lean="none: the statement uses the alternating sums over the Weyl group, which this library has not defined yet"}
+::: lemma lem:wint-alternating (Somme alterne ortogonali) {lean="none: the statement uses the alternating sums over the Weyl group, which this library has not defined yet"}
 Siano $\nu, \nu' \in \rho + X^*(T)$ con valori positivi su tutti gli $\alpha_i^\vee$.
 
 1. La media di $A_\nu\overline{A_{\nu'}}$ su $T$ è $|W|$ se $\nu = \nu'$, e $0$ altrimenti.
@@ -33,8 +33,8 @@ Siano $\nu, \nu' \in \rho + X^*(T)$ con valori positivi su tutti gli $\alpha_i^\
 
 ## La formula
 
-::: theorem thm:wint-character-formula (Formula del carattere di Weyl) {lean="none: the proof needs the Weyl integration formula, which this library has not stated yet"}
-Sia $V$ una rappresentazione irriducibile di un gruppo di Lie compatto e connesso $G$. Esiste esattamente un peso $\lambda$ di $V$ tale che $\mu \le \lambda$ per tutti i pesi $\mu$ di $V$. È dominante e ha molteplicità $1$. Sugli elementi regolari di $T$
+::: theorem thm:wint-character-formula (Formula dei caratteri di Weyl) {lean="none: the proof needs the Weyl integration formula, which this library has not stated yet"}
+Sia $V$ una rappresentazione irriducibile di un gruppo di Lie compatto connesso $G$. Esiste esattamente un peso $\lambda$ di $V$ tale che $\mu \le \lambda$ per tutti i pesi $\mu$ di $V$. È dominante e ha molteplicità $1$. Sugli elementi regolari di $T$
 $$ \chi_V = \frac{A_{\lambda + \rho}}{A_\rho} = \frac{\sum_{w \in W} \det(w)\, e^{w(\lambda + \rho)}}{\sum_{w \in W} \det(w)\, e^{w\rho}} . $$ {#eq:wint-character-formula}
 :::
 
@@ -63,7 +63,7 @@ Questo è il carattere di dimensione $2l + 1$ nell'@eq:sutw-character-so3.
 :::
 
 ::: figure fig:wint-alternating {fig=g12-wint-alternating width=0.95}
-Le due somme alternate per la rappresentazione di dimensione $8$ di $SU(3)$. A sinistra: i sei punti $w\rho$ di $A_\rho$ con i segni $\det(w)$. A destra: i sei punti $w(\lambda + \rho)$ di $A_{\lambda + \rho}$ con $\lambda = \rho$. Le rette sono gli specchi, e i puntini sono i pesi in $P$.
+Le due somme alterne per la rappresentazione di dimensione $8$ di $SU(3)$. A sinistra: i sei punti $w\rho$ di $A_\rho$ con i segni $\det(w)$. A destra: i sei punti $w(\lambda + \rho)$ di $A_{\lambda + \rho}$ con $\lambda = \rho$. Le rette sono gli specchi, e i puntini sono i pesi in $P$.
 :::
 
 Per l'@ex:mtor-su3-triangle le classi di $SU(3)$ corrispondono ai punti di un triangolo. La @fig:wint-character mostra i valori dello stesso carattere sul triangolo.

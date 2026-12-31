@@ -14,8 +14,8 @@ Diaconis e Shahshahani trovarono il limite delle tracce di matrici casuali [@dia
 
 ## Altri libri
 
-[@broeckertomdieck1985], [@hall2015], [@knapp2023] e [@bump2013] contengono la formula di integrazione e la formula del carattere. I Capitoli 11 e 12 di A9 trattano l'aspetto algebrico. Il Capitolo 8 di A8 tratta i polinomi di Schur, i tableaux e il gruppo simmetrico, e A20 tratta i cristalli.
+[@broeckertomdieck1985], [@hall2015], [@knapp2023] e [@bump2013] contengono la formula di integrazione e la formula dei caratteri. I Capitoli 11 e 12 di A9 trattano l'aspetto algebrico. Il Capitolo 8 di A8 tratta i polinomi di Schur, i tableaux e il gruppo simmetrico, e A20 tratta i cristalli.
 
-Mathlib contiene la misura di Haar e il gruppo di Weyl di un sistema di radici, ma non la formula del carattere di Weyl [@mathlib2026].
+Mathlib contiene la misura di Haar e il gruppo di Weyl di un sistema di radici, ma non la formula dei caratteri di Weyl [@mathlib2026].
 
 Il Capitolo 10 classifica i gruppi compatti connessi con i loro reticoli e le loro radici.

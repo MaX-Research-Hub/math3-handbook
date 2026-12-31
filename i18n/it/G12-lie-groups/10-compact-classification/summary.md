@@ -9,11 +9,11 @@ reviewed_by: ""
 - A meno di isomorfismo, quattro gruppi connessi hanno algebra di Lie $\mathfrak{su}(2) \oplus \mathfrak{su}(2)$ (@prop:ccls-four-groups).
 - Un gruppo compatto connesso è $(A \times \widetilde S)/\Gamma$ con un toro $A$, un $\widetilde S$ compatto semplicemente connesso e un $\Gamma$ centrale finito (@thm:ccls-structure). La compattezza di $\widetilde S$ è il @thm:ccls-weyl-finite.
 - $\pi_1(G) \cong X_*(T)/\mathbb{Z}\Phi^\vee$ (@thm:ccls-fundamental-group), e $Z(G) \cong \operatorname{Hom}(X^*(T)/\mathbb{Z}\Phi, U(1))$ (@thm:ccls-center).
-- Un isomorfismo tra sistemi di radici induce un isomorfismo tra le algebra di Lie (@thm:ccls-isomorphism). Ogni algebra di Lie complessa semisemplice ha una forma reale compatta (@thm:ccls-compact-form).
-- Il dato radicale determina il gruppo (@thm:ccls-uniqueness), e ogni dato radicale si realizza (@thm:ccls-existence). Per i tipi $E_6$, $E_7$, $E_8$ e $F_4$ si usa il teorema di Serre (@thm:dynk-serre). Il dato duale scambia il centro e il gruppo fondamentale (@prop:ccls-dual-invariants).
+- Un isomorfismo tra sistemi di radici induce un isomorfismo tra le algebre di Lie (@thm:ccls-isomorphism). Ogni algebra di Lie complessa semisemplice ha una forma reale compatta (@thm:ccls-compact-form).
+- Il dato radicale determina il gruppo (@thm:ccls-uniqueness), e ogni dato radicale viene da un gruppo (@thm:ccls-existence). Per i tipi $E_6$, $E_7$, $E_8$ e $F_4$ serve il teorema di Serre (@thm:dynk-serre). Il dato duale scambia il centro e il gruppo fondamentale (@prop:ccls-dual-invariants).
 - La @prop:ccls-table elenca i gruppi semplici compatti. Tutti gli altri gruppi compatti connessi sono quozienti di prodotti di questi e di un toro (@cor:ccls-product).
 - $\operatorname{Aut}(\mathbb{O})$ è il gruppo compatto $G_2$, di dimensione $14$ (@thm:ccls-g2).
-- La forma normale di Smith calcola $\pi_1(G)$ e $Z(G)$ (@alg:ccls-lattice-invariants).
+- La forma normale di Smith dà $\pi_1(G)$ e $Z(G)$ (@alg:ccls-lattice-invariants).
 
 ## Simboli
 

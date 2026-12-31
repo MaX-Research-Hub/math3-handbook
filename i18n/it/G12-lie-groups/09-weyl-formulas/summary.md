@@ -25,7 +25,7 @@ reviewed_by: ""
 | $P$ | i pesi a valori interi sulle coradici | @sec:wint-weights |
 | $V_\mu$ | lo spazio di peso $\mu$ in $V$ | @sec:wint-weights |
 | $\mu \le \lambda$ | $\lambda - \mu$ è una somma di radici positive | @sec:wint-weights |
-| $A_\nu$ | la somma alternata degli $e^{w\nu}$ | @sec:wint-character |
+| $A_\nu$ | la somma alterna degli $e^{w\nu}$ | @sec:wint-character |
 | $V(\lambda)$, $\chi_\lambda$ | la rappresentazione irriducibile di peso massimo $\lambda$, e il suo carattere | @sec:wint-highest-weight |
 | $f^\lambda$ | la molteplicità di $V(\lambda)$ in una potenza tensoriale di $\mathbb{C}^n$ | @sec:wint-unitary |
 | $\Omega$, $c_\lambda$ | l'operatore di Casimir, e il suo autovalore cambiato di segno | @sec:wint-laplacian |

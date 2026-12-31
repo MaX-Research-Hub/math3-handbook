@@ -1,0 +1,5 @@
+'grad': 'grad'
+'curl': 'rot'
+'div': 'div'
+alt:
+  g4-dfm-table: 'Una tabella. La riga superiore ha quattro caselle, le forme di grado 0, 1, 2 e 3, collegate da frecce segnate con d, con le parole gradiente, rotore e divergenza sotto le frecce. Sotto, tre righe seguono una funzione, una 1-forma e una 2-forma lungo la catena, e ogni riga termina con zero o con un multiplo della forma di volume.'

@@ -1,0 +1,4 @@
+'$\text{in } dF$': '$\text{in } dF$'
+'$\text{coefficient}$': '$\text{coefficiente}$'
+alt:
+  g4-dfm-maxwell: 'Due riquadri. A sinistra, una tabella quattro per quattro con le righe e le colonne etichettate t, x, y e z. Gli zeri stanno sulla diagonale, le componenti di E riempiono la prima riga e la prima colonna e le componenti di B riempiono il blocco tre per tre in basso a destra. A destra, quattro espressioni che danno le componenti di dF: la divergenza di B e le tre componenti del rotore di E più la derivata temporale di B.'

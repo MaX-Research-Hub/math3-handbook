@@ -1,0 +1,2 @@
+alt:
+  g4-drc-staircase: 'Una griglia di nove caselle su tre righe, relative ai gradi 0, 1 e 2, e tre colonne intestate H k di S 2, H k di U più H k di V e H k di U intersezione V. Le caselle contengono le dimensioni 1, 2, 1 nella prima riga, 0, 0, 1 nella seconda e 1, 0, 0 nella terza. Le frecce procedono da sinistra a destra in ogni riga, e una freccia diagonale etichettata delta va dalla fine di ogni riga all''inizio della riga successiva.'

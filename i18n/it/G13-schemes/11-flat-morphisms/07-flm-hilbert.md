@@ -36,7 +36,7 @@ L'enunciato generale non richiede una curva.
 Sia $S$ uno schema connesso localmente noetheriano e $Z$ un sottoschema chiuso di $\mathbb{P}^n_S$ piatto su $S$. Allora i polinomi di Hilbert di tutte le fibre $Z_s \subseteq \mathbb{P}^n_{\kappa(s)}$ sono uguali.
 :::
 
-Per $S = \operatorname{Spec} A$ con $A$ dominio noetheriano questo è una metà del @thm:flt-hilbert-polynomial, che A7 enuncia senza dimostrazione [@hartshorne1977, Theorem III.9.9]. Lì vale anche il viceversa: se i polinomi di Hilbert sono uguali, allora la famiglia è piatta. Il caso generale si deduce dal caso di un dominio. Se $s'$ appartiene alla chiusura di $s$, allora restringi la famiglia a questa chiusura con la struttura ridotta, intorno a $s'$. Quindi il polinomio è costante su ogni componente irriducibile di $S$. Un aperto noetheriano ha un numero finito di componenti, quindi il polinomio è localmente costante su $S$.
+Per $S = \operatorname{Spec} A$ con $A$ dominio noetheriano questo è una metà del @thm:flt-hilbert-polynomial, che A7 enuncia senza dimostrazione [@hartshorne1977, Teorema III.9.9]. Lì vale anche il viceversa: se i polinomi di Hilbert sono uguali, allora la famiglia è piatta. Il caso generale si deduce dal caso di un dominio. Se $s'$ appartiene alla chiusura di $s$, allora restringi la famiglia a questa chiusura con la struttura ridotta, intorno a $s'$. Quindi il polinomio è costante su ogni componente irriducibile di $S$. Un aperto noetheriano ha un numero finito di componenti, quindi il polinomio è localmente costante su $S$.
 
 Quindi la dimensione e il grado delle fibre sono costanti in una famiglia piatta proiettiva su una base connessa. Per le curve anche il termine costante di $P_Z$ è costante, e questo numero è legato al genere.
 

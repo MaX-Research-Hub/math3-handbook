@@ -32,7 +32,7 @@ Ogni morfismo proprio è proiettivo? No, ma dopo una modifica di $X$ su un chius
 Sia $S$ uno schema noetheriano e $X \to S$ un morfismo separato di tipo finito. Allora esistono uno schema $X'$ quasi-proiettivo su $S$, un $S$-morfismo proprio e suriettivo $\pi : X' \to X$ e un aperto denso $U \subseteq X$ con $\pi^{-1}(U) \cong U$. Se $X$ è proprio su $S$, allora $X'$ è proiettivo su $S$.
 :::
 
-Non dimostriamo il caso generale: vedi [@grothendieck1961a, Theorem 5.6.1] e [@stacksproject2026, Tag 0200]. L'ultima frase segue dalle altre per la @prop:prj-quasi-proper, perché $X' \to X \to S$ è allora proprio. L'@exr:prj-chow dà la dimostrazione per $X$ integro. L'idea è di ricoprire $X$ con un numero finito di aperti che sono quasi-proiettivi su $S$, di immergere la loro intersezione nel prodotto degli spazi proiettivi e di prendere la chiusura. L'uso del lemma è sempre lo stesso: dimostrare un enunciato per morfismi proiettivi con le coordinate, poi trasportarlo su $X$ lungo $\pi$.
+Non dimostriamo il caso generale: vedi [@grothendieck1961a, Teorema 5.6.1] e [@stacksproject2026, Tag 0200]. L'ultima frase segue dalle altre per la @prop:prj-quasi-proper, perché $X' \to X \to S$ è allora proprio. L'@exr:prj-chow dà la dimostrazione per $X$ integro. L'idea è di ricoprire $X$ con un numero finito di aperti che sono quasi-proiettivi su $S$, di immergere la loro intersezione nel prodotto degli spazi proiettivi e di prendere la chiusura. L'uso del lemma è sempre lo stesso: dimostrare un enunciato per morfismi proiettivi con le coordinate, poi trasportarlo su $X$ lungo $\pi$.
 
 ## L'esempio di Hironaka
 

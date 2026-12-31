@@ -1,5 +1,5 @@
 ---
-title: Le rappresentazioni V_m
+title: "Le rappresentazioni $V_m$"
 source: content/G12-lie-groups/06-representations-su2/03-sutw-irreducible.md
 source_hash: "2f7dfb04"
 translator: agent

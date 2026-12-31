@@ -88,7 +88,7 @@ Questa è la **discesa fedelmente piatta**: i moduli su $A$ sono gli stessi dei 
 
 ## Discesa per gli schemi
 
-Se $N$ è una $B$-algebra e $\varphi$ un isomorfismo di anelli, allora $M$ è un sottoanello di $N$, e $\lambda$ è un isomorfismo di $B$-algebre. Quindi uno schema affine su $\operatorname{Spec} B$ con un dato di discesa proviene da uno e un solo schema affine su $\operatorname{Spec} A$. Allo stesso modo i fasci quasicoerenti discendono lungo ogni morfismo fedelmente piatto e quasicompatto. Questo resta qui senza dimostrazione [@grothendieck1971, Exposé VIII, Théorème 1.1]. Per schemi generali un dato di discesa può non provenire da uno schema sulla base; vedi [@gortzwedhorn2010, Chapter 14].
+Se $N$ è una $B$-algebra e $\varphi$ un isomorfismo di anelli, allora $M$ è un sottoanello di $N$, e $\lambda$ è un isomorfismo di $B$-algebre. Quindi uno schema affine su $\operatorname{Spec} B$ con un dato di discesa proviene da uno e un solo schema affine su $\operatorname{Spec} A$. Allo stesso modo i fasci quasicoerenti discendono lungo ogni morfismo fedelmente piatto e quasicompatto. Questo resta qui senza dimostrazione [@grothendieck1971, Exposé VIII, Théorème 1.1]. Per schemi generali un dato di discesa può non provenire da uno schema sulla base; vedi [@gortzwedhorn2010, Capitolo 14].
 
 Anche le proprietà discendono. Se un morfismo ha una buona proprietà dopo un cambio di base fedelmente piatto, spesso l'ha anche prima. Per «isomorfismo» e «finito» vedi l'@exr:flm-isomorphism e l'@exr:flm-finite.
 

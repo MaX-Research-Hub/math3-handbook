@@ -88,7 +88,7 @@ La proiezione dell'iperbole sulla retta è quasifinita e non finita. Ma è un pe
 Sia $Y$ uno schema noetheriano e $f : X \to Y$ un morfismo separato e quasifinito. Allora esistono un'immersione aperta $j : X \to \overline{X}$ e un morfismo finito $g : \overline{X} \to Y$ con $f = g \circ j$.
 :::
 
-Non dimostriamo il **teorema principale di Zariski** in questo capitolo. È [@grothendieck1966, Theorem 8.12.6]. Quindi un morfismo separato e quasifinito è tanto vicino a un morfismo finito quanto un aperto è allo spazio intero. L'@exr:mph-bijective e le normalizzazioni dell'ultima sezione sono esempi finiti.
+Non dimostriamo il **teorema principale di Zariski** in questo capitolo. È [@grothendieck1966, Teorema 8.12.6]. Quindi un morfismo separato e quasifinito è tanto vicino a un morfismo finito quanto un aperto è allo spazio intero. L'@exr:mph-bijective e le normalizzazioni dell'ultima sezione sono esempi finiti.
 
 ::: check chk:mph-computing
 1. Applica a mano l'@alg:mph-image all'inclusione dell'iperbole, $I = (xu - 1)$ in $k[x, u]$.

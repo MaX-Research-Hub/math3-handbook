@@ -9,7 +9,7 @@ reviewed_by: ""
 Nel piano una quasi-geodetica può allontanarsi molto dal segmento che unisce i suoi estremi (@prop:qiso-spiral). In uno spazio iperbolico questo non può succedere, poiché un percorso attorno a una palla grande è esponenzialmente lungo. Una semicirconferenza di raggio $D$ in $\mathbb{H}^2$ ha lunghezza $\pi \sinh D$ (@fig:hypg-morse).
 
 ::: figure fig:hypg-morse {fig=g17-hypg-morse width=1.0}
-(a) Una quasi-geodetica nel disco e la geodetica tra i suoi estremi. La regione è l'intorno di raggio $1$ della geodetica. (b) Percorsi attorno ai dischi di raggio $1$, $2$ e $3$ con centro su una geodetica. Le loro lunghezze sono $3.69$, $11.39$ e $31.47$, e i diametri hanno lunghezza $2$, $4$ e $6$.
+(a) Una quasi-geodetica nel disco e la geodetica tra i suoi estremi. La regione è l'intorno di raggio $1$ della geodetica. (b) Cammini attorno ai dischi di raggio $1$, $2$ e $3$ con centro su una geodetica. Le loro lunghezze sono $3.69$, $11.39$ e $31.47$, e i diametri hanno lunghezza $2$, $4$ e $6$.
 :::
 
 ## Lemma di Morse

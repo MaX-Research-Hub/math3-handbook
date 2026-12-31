@@ -37,10 +37,10 @@ Sia $X$ uno spazio metrico e $o, y, z \in X$. Il **prodotto di Gromov** di $y$ e
 $$ (y \mid z)_o = \tfrac12 \bigl( d(o, y) + d(o, z) - d(y, z) \bigr) . $$
 :::
 
-Per la disuguaglianza triangolare $0 \leq (y \mid z)_o \leq \min(d(o, y), d(o, z))$, e $(o \mid z)_y + (y \mid z)_o = d(o, y)$. Così ogni triangolo ha un treppiede con le stesse tre distanze tra i suoi estremi: i suoi rami hanno lunghezze $(y \mid z)_o$, $(o \mid z)_y$ e $(o \mid y)_z$ (@fig:hypg-product). In un albero il triangolo è questo treppiede, e $(y \mid z)_o$ è la lunghezza della parte comune di $[o, y]$ e $[o, z]$.
+Per la disuguaglianza triangolare $0 \leq (y \mid z)_o \leq \min(d(o, y), d(o, z))$, e $(o \mid z)_y + (y \mid z)_o = d(o, y)$. Così ogni triangolo ha un tripode con le stesse tre distanze tra i suoi estremi: i suoi rami hanno lunghezze $(y \mid z)_o$, $(o \mid z)_y$ e $(o \mid y)_z$ (@fig:hypg-product). In un albero il triangolo è questo tripode, e $(y \mid z)_o$ è la lunghezza della parte comune di $[o, y]$ e $[o, z]$.
 
 ::: figure fig:hypg-product {fig=g17-hypg-product width=1.0}
-(a) Un triangolo nel modello del disco. I tre punti contrassegnati dividono i lati nelle lunghezze dei prodotti di Gromov. (b) Il treppiede con le stesse distanze tra gli estremi.
+(a) Un triangolo nel modello del disco. I tre punti segnati dividono i lati nelle lunghezze dei prodotti di Gromov. (b) Il tripode con le stesse distanze tra gli estremi.
 :::
 
 ::: example ex:hypg-words (Inizi comuni di parole)

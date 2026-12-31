@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Nel piano prendi il triangolo con vertici $(0, 0)$, $(n, 0)$ e $(0, n)$. Il punto medio $(\frac n2, \frac n2)$ del lato lungo ha distanza $\frac n2$ dagli altri due lati. Questa distanza cresce con $n$.
 
-In un albero due punti sono uniti da esattamente una geodetica. I tre lati di un triangolo formano un treppiede, e ogni lato è contenuto nell'unione degli altri due. La distanza è sempre $0$. Nel piano iperbolico non è $0$, ma esiste una maggiorazione per tutti i triangoli.
+In un albero due punti sono uniti da esattamente una geodetica. I tre lati di un triangolo formano un tripode, e ogni lato è contenuto nell'unione degli altri due. La distanza è sempre $0$. Nel piano iperbolico non è $0$, ma esiste una maggiorazione per tutti i triangoli.
 
 ## Triangoli ideali
 

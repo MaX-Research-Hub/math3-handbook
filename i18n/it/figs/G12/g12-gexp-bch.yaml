@@ -1,0 +1,2 @@
+alt:
+  g12-gexp-bch: 'Grafico degli errori su scala logaritmica in funzione del grado, da 1 a 12. Entrambe le file di punti decrescono. Quella superiore, relativa alle rotazioni di 90 gradi, termina vicino a 10^-5, mentre quella inferiore scende sotto 10^-10.'

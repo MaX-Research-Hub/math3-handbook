@@ -1,0 +1,2 @@
+alt:
+  g13-schm-opening: 'Quattro colonne di punti per i primi 2, 3, 5 e 7. La colonna di p ha i punti da 0 a p - 1 e il punto infinito in cima. Il cammino di 0 è una linea retta in basso. Il cammino di infinito è una linea retta in alto. Il cammino di 2 parte da 0 su 2 e poi passa per 2 tre volte. Il cammino di 3/5 passa per 1 su 2, 0 su 3, infinito su 5 e 2 su 7. I punti dove due cammini si incontrano sono evidenziati.'

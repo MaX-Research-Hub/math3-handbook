@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Questa sezione è per chi continua con G13 Schemi. Non contiene dimostrazioni, e nient'altro nel libro dipende da questa sezione.
+Questa sezione è per chi continua con G13 Teoria degli schemi. Non contiene dimostrazioni, e nient'altro nel libro dipende da questa sezione.
 
 ## Tre cose che una varietà non vede {#sec:vspc-g13-link}
 

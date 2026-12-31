@@ -1,0 +1,2 @@
+alt:
+  g13-mph-closed-points: 'Cinque colonne per i gradi da 1 a 5. In ogni colonna un punto della retta è una cornice che contiene tanti punti quanto il suo grado. Ci sono due cornici con un punto, una cornice con due punti, due cornici con tre punti, tre cornici con quattro punti e sei cornici con cinque punti. Sotto le colonne ci sono i campi residui con 2, 4, 8, 16 e 32 elementi.'

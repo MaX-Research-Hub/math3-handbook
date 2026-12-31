@@ -1,0 +1,9 @@
+'$\text{closed immersion}$': '$\text{immersione chiusa}$'
+'$\text{finite}$': '$\text{finito}$'
+'$\text{integral}$': '$\text{intero}$'
+'$\text{quasi-finite}$': '$\text{quasifinito}$'
+'$\text{affine}$': '$\text{affine}$'
+'$\text{finite type}$': '$\text{tipo finito}$'
+'$\text{quasi-compact}$': '$\text{quasicompatto}$'
+alt:
+  g13-mph-table: 'Uno schema di proprietà unite da frecce. Immersione chiusa implica finito. Da finito una freccia va a sinistra verso intero e una freccia va a destra verso quasifinito. Intero implica affine, e quasifinito implica tipo finito. Affine e tipo finito implicano tutti e due quasicompatto, in basso. Accanto a ogni freccia c''è un morfismo che smentisce il viceversa: due punti sopra un punto, i numeri algebrici su Q, la retta senza l''origine nella retta, la retta sopra un punto, e il piano privato dell''origine nel piano.'

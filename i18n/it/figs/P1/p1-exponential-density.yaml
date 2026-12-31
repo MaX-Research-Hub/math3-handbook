@@ -1,0 +1,4 @@
+'(a)~the density $\lambda e^{-\lambda t}$': '(a)~la densità $\lambda e^{-\lambda t}$'
+'(b)~$\mathbb{P}(G_n / n > t)$ for $n = 3, 12$': '(b)~$\mathbb{P}(G_n / n > t)$ per $n = 3, 12$'
+alt:
+  p1-exponential-density: 'Due riquadri. (a) Tre curve decrescenti che partono dalle altezze 2, 1 e un mezzo sull''asse verticale; quella che parte più in alto decade più rapidamente. (b) Due gradinate che scendono da 1 e seguono la curva liscia e alla meno t; quella con i gradini piccoli sta più vicina alla curva.'

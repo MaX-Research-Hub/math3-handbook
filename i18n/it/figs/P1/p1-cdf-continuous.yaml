@@ -1,0 +1,4 @@
+'(a)~uniform in $[0, 1]$': '(a)~uniforme in $[0, 1]$'
+'(b)~waiting time, $1 - e^{-t}$': '(b)~tempo di attesa, $1 - e^{-t}$'
+alt:
+  p1-cdf-continuous: 'Due riquadri. A sinistra il grafico della funzione di ripartizione uniforme: 0 a sinistra di 0, una rampa rettilinea da (0, 0) a (1, 1), poi 1. A destra il grafico di 1 - e^(-t), che parte da 0 in t = 0 e cresce verso la linea tratteggiata in altezza 1.'

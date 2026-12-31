@@ -1,0 +1,4 @@
+'(a)~$\operatorname{Poisson}(2)$ and $\operatorname{Bin}(n, 2/n)$': '(a)~$\operatorname{Poisson}(2)$ e $\operatorname{Bin}(n, 2/n)$'
+'(b)~the distance $d_n$': '(b)~la distanza $d_n$'
+alt:
+  p1-poisson-limit: 'Due riquadri. (a) Istogramma delle probabilità di Poisson(2) per valori da 0 a 7, con massimi in 1 e 2; i punti vuoti per n = 10 non toccano del tutto le barre, mentre i punti pieni per n = 50 vi si sovrappongono quasi perfettamente. (b) Su scale logaritmiche, la distanza decresce lungo una retta di pendenza meno uno al crescere di n da 5 a 1000.'

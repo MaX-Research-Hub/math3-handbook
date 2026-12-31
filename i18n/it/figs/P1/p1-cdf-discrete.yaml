@@ -1,0 +1,2 @@
+alt:
+  p1-cdf-discrete: 'Una funzione a gradini su assi da -1 a 4. Vale 0 a sinistra di 0 e compie salti in 0, 1, 2 e 3 verso le altezze 1/8, 4/8, 7/8 e 1. A ogni salto c''è un punto pieno sul gradino superiore e un punto vuoto su quello inferiore. Una graffa in x = 2 indica il salto 3/8.'

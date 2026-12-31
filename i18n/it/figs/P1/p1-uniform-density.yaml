@@ -1,0 +1,4 @@
+'(a)~the density $f(x)$': '(a)~la densità $f(x)$'
+'(b)~the distribution function $F(x)$': '(b)~la funzione di ripartizione $F(x)$'
+alt:
+  p1-uniform-density: 'Due riquadri. (a) Una densità uniforme di altezza un terzo sull''intervallo da 1 a 4, con la striscia sopra l''intervallo da 2 a 3 colorata. (b) Una funzione di ripartizione che vale 0 fino a 1, cresce linearmente fino a 1 in corrispondenza di 4 e resta pari a 1; il tratto di crescita tra 2 e 3 è evidenziato.'

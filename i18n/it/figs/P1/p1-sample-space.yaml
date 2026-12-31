@@ -1,0 +1,4 @@
+'first die': 'primo dado'
+'second die': 'secondo dado'
+alt:
+  p1-sample-space: 'Una griglia di quadrati sei per sei; il primo dado scorre in orizzontale da 1 a 6 e il secondo in verticale da 1 a 6. I sei quadrati con somma 7 sono lungo una diagonale dall''angolo in alto a sinistra a quello in basso a destra e sono colorati; formano l''evento A. La colonna relativa al primo dado uguale a 6 è racchiusa in un bordo; è l''evento B. I due eventi condividono il quadrato (6, 1).'

@@ -1,0 +1,4 @@
+'(a)~needles on the lines': '(a)~aghi sulle rette'
+'(b)~the needle as a point $(\theta, x)$': '(b)~l''ago come punto $(\theta, x)$'
+alt:
+  p1-geometric-probability: 'Due riquadri. (a) Tre rette orizzontali a distanza d e quattordici aghi corti sparsi sopra; gli aghi che attraversano una retta sono più scuri. (b) Un rettangolo con theta da 0 a pi su 2 in orizzontale e x da 0 a d su 2 in verticale; la regione sotto la curva x uguale a l su 2 per seno di theta è colorata.'

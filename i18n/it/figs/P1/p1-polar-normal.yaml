@@ -1,0 +1,4 @@
+'(a)~400 pairs $(X, Y)$': '(a)~400 coppie $(X, Y)$'
+'(b)~the distances $R$': '(b)~le distanze $R$'
+alt:
+  p1-polar-normal: 'Due riquadri. (a) Una nuvola rotonda di 400 punti attorno all''origine, con due circonferenze di raggio 1 e 2; un punto è unito all''origine da un segmento etichettato r, con l''angolo theta indicato rispetto all''asse x. (b) Un istogramma che cresce da 0 fino a un picco vicino a 1 e cala fino a quasi nulla a 3,5, con sopra la curva liscia r per e alla meno r al quadrato su 2.'

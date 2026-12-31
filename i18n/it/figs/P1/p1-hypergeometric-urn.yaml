@@ -1,0 +1,3 @@
+'(b)~$\operatorname{Hyp}(20, 8, 5)$ and $\operatorname{Bin}(5, 0.4)$': '(b)~$\operatorname{Hyp}(20, 8, 5)$ e $\operatorname{Bin}(5, 0.4)$'
+alt:
+  p1-hypergeometric-urn: 'Due riquadri. (a) Un''urna con 20 palline disposte in quattro file di cinque; otto palline sono scure e cinque palline portano un anello, due delle quali scure. (b) Istogramma delle probabilità ipergeometriche su 0 a 5, massimo in 2, con punti per le probabilità binomiali, che sono un po'' più basse al centro e più alte agli estremi.'

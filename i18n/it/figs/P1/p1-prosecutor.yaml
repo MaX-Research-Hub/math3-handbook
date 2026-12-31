@@ -1,0 +1,9 @@
+'1 000 000 innocent': '1 000 000 di innocenti'
+'10 match': '10 corrispondono'
+'(a)~$\mathbb{P}(\text{match} \mid \text{innocent}) = 1/100000$': '(a)~$\mathbb{P}(\text{coincide} \mid \text{innocente}) = 1/100000$'
+'$\text{10 innocent}$': '$\text{10 innocenti}$'
+'$\text{guilty}$': '$\text{colpevole}$'
+'the 11 people who match': 'le 11 persone che corrispondono'
+'(b)~$\mathbb{P}(\text{innocent} \mid \text{match}) = 10/11$': '(b)~$\mathbb{P}(\text{innocente} \mid \text{coincide}) = 10/11$'
+alt:
+  p1-prosecutor: 'Due riquadri. A sinistra un grande riquadro con la scritta un milione di persone innocenti, con dieci puntini nell''angolo in basso a destra con la scritta «10 coincidono». A destra undici quadrati in fila delle persone con lo stesso DNA: un quadrato colorato, il colpevole, e dieci quadrati vuoti, innocenti.'

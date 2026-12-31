@@ -1,0 +1,8 @@
+'(a)~uniform: a rounding error': '(a)~uniforme: arrotondamento'
+'(b)~exponential: a wait': '(b)~esponenziale: un''attesa'
+'(c)~normal: an error of measurement': '(c)~normale: errore di misura'
+'(d)~gamma: the wait for the third event': '(d)~gamma: attesa del terzo evento'
+'(e)~beta: a proportion': '(e)~beta: una proporzione'
+'(f)~Cauchy: heavy tails': '(f)~Cauchy: code pesanti'
+alt:
+  p1-continuous-laws: 'Sei grafici di densità. Un rettangolo da meno un mezzo a un mezzo. Una curva che parte da 1 e decade. Una campana simmetrica. Una curva che cresce da 0 fino a un massimo in 2 e poi decade. Una gobba tra 0 e 1, spostata a sinistra. Una campana con code molto più pesanti della campana normale.'

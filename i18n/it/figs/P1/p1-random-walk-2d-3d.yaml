@@ -1,0 +1,4 @@
+'(a)~in the plane: 5 returns': '(a)~nel piano: 5 ritorni'
+'(b)~in space: no return': '(b)~nello spazio: nessun ritorno'
+alt:
+  p1-random-walk-2d-3d: 'Due riquadri. (a) Un cammino aggrovigliato di 5000 passi unitari sulla griglia quadrata, che parte da un punto vicino all''angolo in basso a sinistra. (b) Un cammino di 5000 passi unitari nello spazio disegnato in prospettiva, con tre assi, che si allontana dal punto iniziale.'

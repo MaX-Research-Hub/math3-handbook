@@ -1,0 +1,3 @@
+'(a)~heads given $N = n$': '(a)~teste dato $N = n$'
+alt:
+  p1-tower: 'Due riquadri. (a) Per ogni faccia n del dado, da 1 a 6, una colonna di barre orizzontali brevi ad altezza da 0 a n, più lunga al centro, che mostra la probabilità di ogni numero di teste; un triangolo indica la media n/2. (b) Sei punti sulla retta y = x/2 per x da 1 a 6, e una linea orizzontale tratteggiata a 7/4, il loro valore medio.'

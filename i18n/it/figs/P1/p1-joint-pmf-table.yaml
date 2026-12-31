@@ -1,0 +1,2 @@
+alt:
+  p1-joint-pmf-table: 'Una tabella con righe x = 0, 1, 2 e colonne y da 0 a 3. Le celle non nulle, evidenziate con l''coloratura, sono 1, 1 nella prima riga, 2, 2 nella seconda e 1, 1 nella terza, spostandosi di una colonna verso destra a ogni riga. Il margine destro contiene 2, 4, 2 e quello inferiore 1, 3, 3, 1; l''angolo contiene 8.'

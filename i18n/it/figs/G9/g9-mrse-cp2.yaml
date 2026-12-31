@@ -1,0 +1,2 @@
+alt:
+  g9-mrse-cp2: 'Un triangolo con vertici p0 in basso, p1 a destra in mezzo e p2 in alto. Le linee orizzontali tratteggiate sono i livelli della funzione, con i valori 0, 1 e 2 nei vertici. Gli spigoli hanno frecce rivolte verso il basso. Nessuno spigolo scende da p0, che ha indice 0, uno scende da p1, che ha indice 2, e due scendono da p2, che ha indice 4.'

@@ -1,0 +1,9 @@
+'$\text{evaluations}$': '$\text{valutazioni}$'
+'$\text{bisection}$': '$\text{bisezione}$'
+'$\text{regula falsi}$': '$\text{regula falsi}$'
+'$\text{Illinois}$': '$\text{Illinois}$'
+'$\text{secant}$': '$\text{secanti}$'
+'$\text{Newton}$': '$\text{Newton}$'
+'$\text{Brent}$': '$\text{Brent}$'
+alt:
+  c1-nle-orders: 'Grafico dell''errore in funzione del numero di valutazioni di f, da 0 a 36, su una scala di potenze di dieci da 10^-17 a 1. La bisezione segue una retta con pendenza log10 2 per valutazione e raggiunge circa 10^-10 a 36 valutazioni. La regula falsi segue una retta più ripida e raggiunge 10^-15 vicino a 35. Le curve di Illinois, della secante e di Newton si incurvano sempre più rapidamente e raggiungono lo zero entro 8-14 valutazioni; i punti del metodo di Brent, ottengono lo stesso risultato in 8.'

@@ -1,0 +1,5 @@
+'$\text{error}$': '$\text{errore}$'
+'$\text{double}$': '$\text{doppia}$'
+'$\text{single}$': '$\text{singola}$'
+alt:
+  c1-osm-rounding: 'Grafico dell''errore in funzione del passo h da 10^-6 a 10^-1, entrambi su scale di potenze di dieci, con l''errore da 10^-16 a 10^-2. In doppia precisione l''errore decresce lungo una retta di pendenza 4, da 10^-6 a h = 0,1 fino a 10^-14 a h = 10^-3, e poi resta piatto intorno a 2 x 10^-14 mentre h continua a diminuire. In precisione singola l''errore scende a 5 x 10^-8 a h = 10^-2 e poi risale al diminuire di h, fino a valori tra 4 x 10^-4 e 2 x 10^-3 per i passi più piccoli: l''arrotondamento ha preso il sopravvento.'

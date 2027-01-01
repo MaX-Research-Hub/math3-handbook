@@ -1,0 +1,2 @@
+alt:
+  c1-bap-norms: 'Grafico con ascissa x da -1 a 1 di tre curve d''errore, ciascuna a forma di U, più bassa in mezzo. La curva in colore, relativa alla retta migliore nella norma del massimo, resta tra -0,28 e 0,28 e tocca questi valori tre volte. La curva nera, relativa alla retta dei minimi quadrati, raggiunge 0,44 in x = 1. La curva tratteggiata, relativa alla retta migliore in norma 1, attraversa zero in -1/2 e 1/2 e raggiunge 0,55 in x = 1.'

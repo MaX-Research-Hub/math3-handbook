@@ -1,0 +1,4 @@
+'(c)~$U$, no pivoting': '(c)~$U$, senza pivoting'
+'(d)~$U$, partial pivoting': '(d)~$U$, pivoting parziale'
+alt:
+  c1-dls-band: 'Quattro griglie di quadrati 10 per 10. Il riquadro (a) mostra una matrice a banda: quadrati riempiti sulla diagonale, su una diagonale sopra e su due sotto. Il riquadro (b), il fattore L, riempie la diagonale e le due diagonali sottostanti. Il riquadro (c), il fattore U senza pivoting, riempie la diagonale e una diagonale sopra. Il riquadro (d), U con pivoting parziale, ha elementi fino a tre diagonali sopra la diagonale; gli elementi esterni alla banda del riquadro (c) sono in colore.'

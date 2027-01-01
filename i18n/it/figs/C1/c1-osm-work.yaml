@@ -1,0 +1,7 @@
+'$\text{evaluations}$': '$\text{valutazioni}$'
+'$\text{error}$': '$\text{errore}$'
+'$\text{Euler}$': '$\text{Eulero}$'
+'$\text{RK4}$': '$\text{RK4}$'
+'$\text{Dormand-Prince}$': '$\text{Dormand-Prince}$'
+alt:
+  c1-osm-work: 'Grafico dell''errore dopo un''orbita in funzione del numero di valutazioni di f, entrambi su scale di potenze di dieci, con le valutazioni da 100 a 2 x 10^6 e l''errore da 10^-10 a 10. Il metodo di Eulero scende lentamente e resta alto: il suo errore è ancora 0,15 dopo un milione di valutazioni. Il metodo di Runge-Kutta classico scende ripidamente con pendenza -4, da 1,8 a 512 valutazioni fino a 3,5 x 10^-10 a 130 000. La coppia di Dormand-Prince si trova alla sua sinistra: raggiunge gli stessi errori con circa dieci volte meno valutazioni, fino a 1,5 x 10^-9 con 3500 valutazioni.'

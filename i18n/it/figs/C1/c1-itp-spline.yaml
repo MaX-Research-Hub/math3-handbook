@@ -1,0 +1,3 @@
+'$\text{spline}$': '$\text{spline}$'
+alt:
+  c1-itp-spline: 'Un grafico con ascissa da 0 a 7 e otto punti: tre a quota 0, tre a quota 1 e due a quota 0,5. La curva in colore, la spline cubica naturale, passa per i punti con piccole gobbe vicino ai salti. La curva nera, il polinomio di grado 7 passante per gli stessi punti, oscilla molto di più: sale fino a circa 0,95 tra i primi due punti e scende fino a circa -0,35 vicino a x = 1,5 e a circa -0,28 vicino a x = 6,6.'

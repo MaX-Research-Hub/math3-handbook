@@ -1,0 +1,4 @@
+'(a)~unshifted': '(a)~senza shift'
+'(b)~Wilkinson shift and deflation': '(b)~shift di Wilkinson e deflazione'
+alt:
+  c1-evc-qr: 'Due riquadri che riportano i quattro elementi della sottodiagonale degli iterati QR su una scala di potenze di dieci. Nel riquadro (a), senza shift, su oltre 40 passi i quattro elementi decrescono lungo rette di pendenze diverse: l''ultimo, governato dal rapporto 0,14, scende sotto 10^-16 al passo 20; gli altri lentamente, con rapporti 0,6, 0,71 e 0,73, raggiungono soltanto valori tra 10^-8 e 10^-4 al passo 40. Nel riquadro (b), con lo shift di Wilkinson, su 9 passi ogni elemento resta tra 1 e 0,01 finché non diventa l''ultimo elemento del blocco attivo, e poi scende sotto 10^-12 in due o tre passi; gli elementi vengono eliminati uno dopo l''altro.'

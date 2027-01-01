@@ -1,0 +1,4 @@
+'working precision': 'precisione di lavoro'
+'twice the precision': 'precisione doppia'
+alt:
+  c1-dls-refinement: 'Un grafico dell''errore relativo in funzione del passo di raffinamento, da 0 a 5, su una scala di potenze di dieci. Entrambe le linee iniziano vicino a 10^-8. La linea nera, con il residuo calcolato nella precisione di lavoro, resta tra 10^-8 e 10^-7. La linea in colore, con il residuo calcolato a doppia precisione, scende a circa 10^-16 dopo un passo ed esattamente a 0, disegnata in basso, dopo due.'

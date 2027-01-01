@@ -1,0 +1,2 @@
+alt:
+  c1-tgi-coefficients: 'Grafico dell''andamento della grandezza dei coefficienti in funzione di k, da 0 a 32, su scala logaritmica in potenze di dieci, da 10^-17 a 1. I punti neri relativi a e^{sin x} calano sempre più rapidamente e raggiungono il livello di arrotondamento 10^-16 per k = 14, poi vi si disperdono attorno. I punti colorati relativi a 1/(2 - cos x) decrescono lungo una retta, con un fattore 0,27 a ogni passo, e raggiungono 10^-16 intorno a k = 28. I punti vuoti relativi a |sin x| calano lentamente, come 1/k^2, fino a circa 10^-3.'

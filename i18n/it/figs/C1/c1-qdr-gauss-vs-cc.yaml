@@ -1,0 +1,2 @@
+alt:
+  c1-qdr-gauss-vs-cc: 'Tre riquadri dell''errore in funzione del numero di punti N, da 0 a 65, su scale di potenze di dieci. I punti neri sono Gauss e i punti vuoti colorati Clenshaw-Curtis. (a) Per e^x entrambi scendono rapidamente a 10^-16, Gauss con N = 7 e Clenshaw-Curtis con N = 13. (b) Per 1/(1 + 16 x^2) i due insiemi di punti scendono insieme lungo una retta fino a circa 10^-13. (c) Per |x|^3 i due insiemi scendono insieme, lentamente, fino a circa 10^-7.'

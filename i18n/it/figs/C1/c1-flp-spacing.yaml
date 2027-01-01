@@ -1,0 +1,4 @@
+'(a)~near 1': '(a)~vicino a 1'
+'(b)~the whole range': '(b)~tutti i numeri'
+alt:
+  c1-flp-spacing: 'Due grafici. (a) La distanza dal numero successivo per x da 1/4 a 16, con entrambi gli assi in potenze di 2: una scala di sei gradini piatti, ogni gradino una potenza di 2 più alta del precedente. (b) La stessa distanza per tutti i numeri in doppia precisione, con entrambi gli assi in potenze di 10 da 10^-324 a 10^308: un tratto piatto a 2^-1074 per i numeri subnormali, poi una retta di pendenza 1 che termina vicino a 10^292.'

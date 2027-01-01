@@ -1,0 +1,4 @@
+'steepest descent': 'discesa più ripida'
+'CG': 'CG'
+alt:
+  c1-itm-zigzag: 'Ellissi una dentro l''altra, i livelli di una forma quadratica, inclinati di 30 gradi e circa tre volte più lunghi che larghi, attorno al minimo al centro. Da un punto iniziale in basso a sinistra, il percorso nero di discesa più ripida va a zigzag verso il centro in molti passi brevi a angoli retti. Il percorso colorato del metodo del gradiente coniugato compie due passi rettilinei e raggiunge il centro.'

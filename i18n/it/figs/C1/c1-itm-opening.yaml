@@ -1,0 +1,6 @@
+'Jacobi': 'Jacobi'
+'Gauss-Seidel': 'Gauss-Seidel'
+'SOR': 'SOR'
+'CG': 'CG'
+alt:
+  c1-itm-opening: 'Grafico del residuo relativo in funzione del passo, da 0 a 300, su una scala di potenze di dieci da 1 a 10^-12. Le curve di Jacobi e di Gauss-Seidel sono quasi piatte e terminano intorno a 0,6 e 0,4. La curva SOR decresce costantemente e supera 10^-8 intorno al passo 250. La curva del gradiente coniugato, in colore, sale dapprima un po'' sopra 1, poi cala più rapidamente e supera 10^-8 intorno al passo 120.'

@@ -1,0 +1,4 @@
+'11 equispaced points': '11 punti equispaziati'
+'11 Chebyshev points': '11 punti di Chebyshev'
+alt:
+  c1-itp-opening: 'Due grafici affiancati con x che varia da -1 a 1. In entrambi, una campana acuta, la funzione di Runge, raggiunge il valore 1 in x = 0. A sinistra, il polinomio passante per 11 punti equispaziati segue la campana al centro, ma si impenna fino a quasi 2 vicino alle due estremità. A destra, il polinomio passante per 11 punti di Chebyshev, che si addensano verso le estremità, resta vicino alla campana ovunque.'

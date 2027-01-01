@@ -1,0 +1,4 @@
+'no pivoting': 'senza pivoting'
+'pivoting': 'con pivoting'
+alt:
+  c1-dls-opening: 'Due rette nel piano con gli assi x1 e x2: una retta orizzontale in x2 = 1 e una retta decrescente x1 + x2 = 2. Si intersecano in (1, 1), dove un punto pieno contrassegna la soluzione calcolata con il pivoting. Un punto vuoto in (0, 1) sulla retta orizzontale contrassegna la soluzione calcolata senza pivoting, a distanza 1 dall''intersezione.'

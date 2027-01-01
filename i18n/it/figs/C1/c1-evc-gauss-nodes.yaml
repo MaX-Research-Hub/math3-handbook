@@ -1,0 +1,2 @@
+alt:
+  c1-evc-gauss-nodes: 'Undici file di punti, una per ogni valore di n dal 2 in basso fino a 12 in alto, sull''intervallo da -1 a 1. Ogni fila mostra i nodi di Gauss-Legendre di ordine n; i punti sono più grandi dove il peso è maggiore, quindi i punti centrali sono i più grandi. Al crescere di n i nodi si addensano verso i due estremi dell''intervallo e i nodi di ogni fila si alternano a quelli della fila sottostante.'

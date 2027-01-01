@@ -1,0 +1,4 @@
+'$\text{Runge, equispaced}$': '$\text{Runge, equisp.}$'
+'$\text{Runge, Chebyshev}$': '$\text{Runge, Cheb.}$'
+alt:
+  c1-itp-convergence: 'Grafico dell''errore massimo in funzione di n, da 0 a 200, su una scala logaritmica con potenze di dieci da 10^-16 a 10^10. I punti neri, la funzione di Runge su nodi equispaziati, salgono da circa 1 a circa 4 volte 10^8 per n = 60. I punti colorati, la funzione di Runge su nodi di Chebyshev, decrescono lungo una retta fino a circa 10^-14 vicino a n = 160 e poi si appiattiscono intorno a 10^-15. Una sottile linea tratteggiata accanto a essi ha pendenza pari a 1,22 elevato a -n. I punti vuoti, il valore assoluto di x su nodi di Chebyshev, decrescono lentamente, da 10^-1 a circa 3 volte 10^-3.'

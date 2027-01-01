@@ -1,0 +1,3 @@
+'$\text{bisection}$': '$\text{bisezione}$'
+alt:
+  c1-evc-sturm: 'Grafico a gradini del conteggio di Sturm nu(x) da 0 a 6 in funzione di x da -3 a 6. Il conteggio è 0 a sinistra del più piccolo autovalore -1,55 e aumenta di uno a ogni autovalore -1,55, -0,80, 1,22, 2,25, 3,55 e 4,33, che sono segnalati sull''asse x. Sotto l''asse, cinque barre una dentro l''altra mostrano i primi intervalli di bisezione per il terzo autovalore, a partire dall''intervallo di Gershgorin [-3, 5] e dimezzandosi verso 1,22.'

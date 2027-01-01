@@ -1,0 +1,2 @@
+alt:
+  c1-qdr-newton-cotes-weights: 'Undici righe, una per ogni valore di n dal 2 in alto fino a 12 in basso. In ogni riga, n + 1 barre verticali si trovano nei nodi equispaziati su [0, 1], con altezze pari ai pesi. Per n piccolo tutte le barre puntano verso l''alto. Da n = 8 in poi alcune barre puntano verso il basso (in colore), e le barre per n = 12 sono molto più lunghe delle altre, sia verso l''alto sia verso il basso.'

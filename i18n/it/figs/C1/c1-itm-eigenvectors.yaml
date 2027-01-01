@@ -1,0 +1,2 @@
+alt:
+  c1-itm-eigenvectors: 'Tre riquadri, ciascuno con l''intervallo da 0 a 1 e sette punti di griglia interni. Il riquadro (a) mostra una sola gobba di una sinusoide che passa per i valori della griglia, per k = 1. Il riquadro (b) mostra un''onda completa, per k = 2. Il riquadro (c) mostra l''onda veloce sin(7 pi x); i suoi valori nei punti della griglia alternano il segno, quindi i punti formano uno zigzag.'

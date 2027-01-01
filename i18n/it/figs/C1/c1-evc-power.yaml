@@ -1,0 +1,2 @@
+alt:
+  c1-evc-power: 'Grafico in funzione del passo k, da 0 a 60, su scala logaritmica (potenze di dieci). La curva nera è l''angolo tra l''iterata del metodo delle potenze e l''autovettore dominante; dopo un avvio lento decresce lungo una retta con un fattore 0,8 per passo fino a circa 3 x 10^-5 al passo 60. La curva in colore è l''errore del quoziente di Rayleigh; sulla scala logaritmica decresce due volte più rapidamente, con un fattore 0,64 per passo, fino a circa 10^-9. Le linee tratteggiate mostrano i due tassi.'

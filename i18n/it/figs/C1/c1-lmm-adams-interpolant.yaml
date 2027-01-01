@@ -1,0 +1,2 @@
+alt:
+  c1-lmm-adams-interpolant: 'Un grafico in t da 0 a 3,2. Una curva grigia g sale da 1 fino a circa 1,6 e poi scende sotto 0,6 vicino a t = 3. Tre punti contrassegnano g in t_n = 0, t_{n+1} = 1 e t_{n+2} = 2. Una parabola in colore p passa per i tre punti e prosegue oltre t = 2. La regione sotto p fra t_{n+2} e t_{n+3} è ombreggiata; la sua area è l''incremento y_{n+3} - y_{n+2} del metodo di Adams-Bashforth.'

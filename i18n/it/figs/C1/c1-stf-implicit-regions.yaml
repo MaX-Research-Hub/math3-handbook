@@ -1,0 +1,6 @@
+'(a)~implicit Euler': '(a)~Eulero implicito'
+'(b)~trapezoidal rule': '(b)~metodo dei trapezi'
+'(c)~Gauss, 2 stages': '(c)~Gauss, 2 stadi'
+'(d)~Radau IIA, 2 stages': '(d)~Radau IIA, 2 stadi'
+alt:
+  c1-stf-implicit-regions: 'Quattro riquadri del piano complesso, ciascuno da -3 a 7 in orizzontale. Eulero implicito: tutto è ombreggiato tranne il disco di raggio 1 centrato in 1. Il metodo dei trapezi e il metodo di Gauss a due stadi: il semipiano sinistro è ombreggiato e il semipiano destro è bianco, con il confine sull''asse immaginario. Il metodo di Radau IIA a due stadi: tutto è ombreggiato tranne un ovale bianco nel semipiano destro che tocca 0, arriva a 6 sull''asse reale e a 3,9 in verticale, con i due poli 2 più o meno i radice di 2 segnati al suo interno.'

@@ -1,0 +1,4 @@
+'$\text{equispaced}$': '$\text{equispaziati}$'
+'$\text{Chebyshev}$': '$\text{Chebyshev}$'
+alt:
+  c1-itp-lebesgue-growth: 'Un grafico della costante di Lebesgue in funzione di n da 1 a 50, con una scala logaritmica in base dieci che va da 1 a 10^14. I punti neri, relativi a nodi equispaziati, crescono lungo una linea quasi retta fino a circa 4 volte 10^12 per n = 50, e una linea tratteggiata sottile, che rappresenta la forma asintotica, passa appena sopra di essi. I punti colorati, relativi ai punti di Chebyshev, restano appena sopra 1 e crescono solo fino a circa 3,5, lungo una curva tratteggiata sottile che cresce come il logaritmo di n.'

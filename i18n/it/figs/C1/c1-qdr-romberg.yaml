@@ -1,0 +1,2 @@
+alt:
+  c1-qdr-romberg: 'Un grafico dell''errore in funzione della riga k della tabella di Romberg, da k = 0 a 6, su una scala di potenze di dieci. Ogni colonna della tabella è una linea di punti che inizia dalla propria riga: la colonna 0 (nera) decresce lentamente, e ogni colonna successiva decresce più ripidamente, finché le linee raggiungono il livello di arrotondamento vicino a 10^-16 attorno alla riga 5.'

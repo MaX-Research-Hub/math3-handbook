@@ -1,0 +1,8 @@
+'(a)~BDF1, $\alpha = 90^\circ$': '(a)~BDF1, $\alpha = 90^\circ$'
+'(b)~BDF2, $\alpha = 90^\circ$': '(b)~BDF2, $\alpha = 90^\circ$'
+'(c)~BDF3, $\alpha = 86.03^\circ$': '(c)~BDF3, $\alpha = 86.03^\circ$'
+'(d)~BDF4, $\alpha = 73.35^\circ$': '(d)~BDF4, $\alpha = 73.35^\circ$'
+'(e)~BDF5, $\alpha = 51.84^\circ$': '(e)~BDF5, $\alpha = 51.84^\circ$'
+'(f)~BDF6, $\alpha = 17.84^\circ$': '(f)~BDF6, $\alpha = 17.84^\circ$'
+alt:
+  c1-stf-bdf-regions: 'Sei riquadri disposti su due righe, da BDF1 a BDF6, ciascuno una parte del piano complesso con la regione di stabilità ombreggiata e un insieme bianco a destra in cui il metodo non è stabile. Per BDF1 l''insieme bianco è il disco di raggio 1 centrato in 1, mentre per BDF2 è un ovale passante per 0 e 4; entrambi restano nel semipiano destro. Da BDF3 in poi l''insieme bianco cresce (raggiunge 6,67, 10,67, 17,07 e 27,73 sull''asse reale) e sborda nel semipiano sinistro vicino all''asse immaginario. Raggi tratteggiati dall''origine indicano l''angolo alpha: 86,03 gradi per BDF3, 73,35 per BDF4, 51,84 per BDF5 e 17,84 per BDF6.'

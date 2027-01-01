@@ -1,0 +1,10 @@
+'(a)~AB4, 100 steps per period': '(a)~AB4, 100 passi per periodo'
+'$\text{period}$': '$\text{periodo}$'
+'$\text{error}$': '$\text{errore}$'
+'$\text{AB4, 200}$': '$\text{AB4, 200}$'
+'$\text{PECE4, 200}$': '$\text{PECE4, 200}$'
+'$\text{AB4, 400}$': '$\text{AB4, 400}$'
+'$\text{PECE4, 400}$': '$\text{PECE4, 400}$'
+'(b)~largest error in each period': '(b)~errore massimo per periodo'
+alt:
+  c1-lmm-kepler: 'Due riquadri. A sinistra: l''ellisse esatta con eccentricità 0,5, da x = -1,5 a 0,5, disegnata in grigio, e l''orbita AB4 con 100 passi per periodo, una curva nera che la avvolge dieci volte allontanandosene, soprattutto vicino all''estremità lontana dell''ellisse. A destra: l''errore massimo in ciascuno dei 10 periodi, su una scala di potenze di dieci. AB4 con 200 passi per periodo passa da 0,04 a 0,14, e con 400 passi da 0,003 a 0,018. La coppia PECE resta tra 2 x 10^-3 e 7 x 10^-2 con 200 passi e tra 10^-4 e 10^-3 con 400 passi.'

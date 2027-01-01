@@ -1,0 +1,10 @@
+'$\text{evaluations}$': '$\text{valutazioni}$'
+'$\text{error}$': '$\text{errore}$'
+'$\text{PECE2}$': '$\text{PECE2}$'
+'$\text{PECE4}$': '$\text{PECE4}$'
+'$\text{PECE6}$': '$\text{PECE6}$'
+'$\text{DoPri}$': '$\text{DoPri}$'
+'(a)~eccentricity 0.2': '(a)~eccentricità 0.2'
+'(b)~eccentricity 0.5': '(b)~eccentricità 0.5'
+alt:
+  c1-lmm-work: 'Due riquadri dell''errore in funzione del numero di valutazioni di f, entrambi con scale di potenze di dieci, le valutazioni da 10^3 a 10^5 e l''errore da 10^-12 a 10. A sinistra, e = 0,2: la coppia PECE di ordine 6 ha la retta più ripida e si trova sotto la retta di Dormand-Prince, di circa un fattore 30 a 8000 valutazioni; la coppia di ordine 4 è vicina a Dormand-Prince e quella di ordine 2 ben più in alto. A destra, e = 0,5: tutte le rette PECE si spostano verso l''alto e verso destra, Dormand-Prince è ora la retta più bassa, e la coppia di ordine 6 le si avvicina soltanto per errori inferiori a 10^-6.'

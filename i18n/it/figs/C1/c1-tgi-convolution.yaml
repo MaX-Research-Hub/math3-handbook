@@ -1,0 +1,5 @@
+'(a)~signal and kernel': '(a)~segnale e filtro'
+'(b)~circular': '(b)~circolare'
+'(c)~linear': '(c)~lineare'
+alt:
+  c1-tgi-convolution: 'Tre grafici a stecche in funzione dell''indice j. (a) Il segnale: zeri fino a j = 9 e uni da j = 10 a 15, con il nucleo di quattro valori 1/4 in colore da j = 0 a 3. (b) La convoluzione circolare di lunghezza 16: una rampa crescente da j = 10 a 13 di altezza 1 e, in j = 0, 1, 2, i valori 3/4, 1/2, 1/4 che provengono dalla coda che ricomincia da capo. (c) La convoluzione lineare di lunghezza 19: la stessa rampa e la coda 3/4, 1/2, 1/4 in j = 16, 17, 18, al suo posto.'

@@ -1,0 +1,2 @@
+alt:
+  c1-tgi-bit-reversal: 'Due file di sedici etichette, ciascuna con un indice da 0 a 15 e i suoi quattro bit, per esempio 3 = 0011. Delle linee collegano ogni indice della fila superiore alla sua inversione bit per bit nella fila inferiore: 1 = 0001 va a 8 = 1000, 3 = 0011 a 12 = 1100, e così via. Gli indici 0, 6, 9 e 15 sono collegati a se stessi da linee verticali in colore.'

@@ -1,0 +1,2 @@
+alt:
+  c1-qdr-spike-miss: 'Il grafico di f su [0, 1]: nullo ovunque tranne che per un picco stretto di altezza 1 in x = 0,3. Cinque punti colorati sull''asse x in 0, 1/4, 1/2, 3/4 e 1 segnano i punti in cui il programma valuta; nessuno di essi è vicino al picco.'

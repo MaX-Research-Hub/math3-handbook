@@ -1,0 +1,7 @@
+'$\text{Euler}$': '$\text{Eulero}$'
+'$\text{Heun}$': '$\text{Heun}$'
+'$\text{RK3}$': '$\text{RK3}$'
+'$\text{RK4}$': '$\text{RK4}$'
+'$\text{DoPri}$': '$\text{DoPri}$'
+alt:
+  c1-stf-rk-regions: 'Il piano complesso da -4 a 1,5 in orizzontale e da -4 a 4 in verticale, con cinque curve chiuse nel semipiano sinistro. Ogni delle prime quattro è contenuta nella successiva. La curva di Eulero è la circonferenza di raggio 1 centrata in -1. La curva di Heun è un ovale passante per -2 che sale fino a 1,75. La curva RK3 arriva a -2,51 sull''asse reale e attraversa l''asse immaginario in 1,73. La curva RK4 arriva a -2,79 e attraversa l''asse immaginario in 2,83. La regione di Dormand-Prince, tratteggiata, contiene le prime tre ma non tutta la regione RK4; arriva a -3,31 e sale fino a 3,09 e presenta due piccole isole tratteggiate nel semipiano destro vicino a 0,95 più o meno 3,6i.'

@@ -1,0 +1,2 @@
+alt:
+  c1-itp-lagrange-basis: 'Grafico in x da 0 a 5 con sei curve sottili. Ogni curva vale 1 in uno dei nodi 0, 1, 2, 3, 4, 5 e 0 negli altri cinque; tra i nodi le curve scendono fino a circa -0,86 e salgono fino a circa 1,26, per la maggior parte vicino agli estremi. La curva l_2, che vale 1 in x = 2, è in colore.'

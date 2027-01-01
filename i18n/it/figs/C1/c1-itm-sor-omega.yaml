@@ -1,0 +1,4 @@
+'$\omega_{\mathrm{opt}}$': '$\omega_{\mathrm{ott}}$'
+'Gauss-Seidel': 'Gauss-Seidel'
+alt:
+  c1-itm-sor-omega: 'Grafico del raggio spettrale di SOR in funzione di omega da 0 a 2. La curva parte da 1 per omega = 0, prima decresce lentamente e poi rapidamente fino a un minimo netto di circa 0,67 per omega circa 1,67, e poi cresce lungo la retta omega - 1 fino a 1 per omega = 2. I punti sulla curva sono autovalori calcolati. Una linea verticale tratteggiata indica l''omega ottimale, e il valore di Gauss-Seidel per omega = 1 è circa 0,96.'

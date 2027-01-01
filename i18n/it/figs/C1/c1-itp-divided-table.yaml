@@ -1,0 +1,2 @@
+alt:
+  c1-itp-divided-table: 'Un triangolo di numeri su cinque colonne. La prima colonna elenca i punti 0, 1, 3, 4 e la seconda i loro valori 1, 3, 1, 5. La terza colonna contiene le prime differenze divise 2, -1, 4; la quarta le seconde differenze -1, 5/3; la quinta la terza differenza 2/3. Ogni numero sta tra i due numeri a sinistra da cui si ottiene, uniti da frecce. Il bordo superiore 1, 2, -1, 2/3 è in colore: sono i coefficienti della forma di Newton.'

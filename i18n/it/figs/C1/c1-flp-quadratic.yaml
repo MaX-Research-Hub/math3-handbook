@@ -1,0 +1,4 @@
+'$\text{school formula}$': '$\text{scolastica}$'
+'$\text{stable formula}$': '$\text{stabile}$'
+alt:
+  c1-flp-quadratic: 'Un grafico dell''errore relativo della radice piccola in funzione di b da 10 a 10^9, entrambi su scale di potenze di dieci. La formula scolastica (punti) sale da circa 10^-16 a b = 10 fino a 1 vicino a b = 10^8, seguendo una linea tratteggiata di pendenza 2. La formula stabile (in colore) resta in fondo al grafico, sotto 10^-16, per ogni valore di b.'

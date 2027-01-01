@@ -1,0 +1,2 @@
+alt:
+  c1-qdr-singular: 'Un grafico dell''errore in funzione del numero di nodi n, da 2 a 128, entrambi su scale di potenze di dieci. I punti neri di x^(-1/2) cos x si dispongono lungo una retta di pendenza -1, da 0,35 a circa 0,007. I punti colorati dopo il cambio di variabile calano rapidamente fino a 10^-14 per n = 8 e restano al livello dell''arrotondamento.'

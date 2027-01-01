@@ -1,0 +1,4 @@
+'$\text{earth}$': '$\text{Terra}$'
+'$\text{moon}$': '$\text{Luna}$'
+alt:
+  c1-osm-arenstorf: 'Il piano della Terra e della Luna: y1 va da -1,4 a 1,2 in orizzontale e y2 va da -1,2 a 1,2 in verticale. La Terra è un punto grande nell''origine e la Luna è un punto piccolo in (0,99; 0). La curva colorata è l''orbita: parte da (0,994; 0), vicino alla Luna, la circonda in un anello piccolo e stretto e descrive tre anelli grandi, sopra, a sinistra e sotto la Terra, incrociandosi vicino a (-0,6; 0). I punti neri contrassegnano i 134 passi del calcolo con tolleranza 10^-6: sono equispaziati sugli anelli grandi e si accalcano nell''anello piccolo attorno alla Luna.'

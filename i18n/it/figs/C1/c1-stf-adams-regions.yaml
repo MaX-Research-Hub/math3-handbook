@@ -1,0 +1,11 @@
+'$\text{AB1}$': '$\text{AB1}$'
+'$\text{AB2}$': '$\text{AB2}$'
+'$\text{AB3}$': '$\text{AB3}$'
+'$\text{AB4}$': '$\text{AB4}$'
+'(a)~Adams-Bashforth': '(a)~Adams-Bashforth'
+'$\text{AM3}$': '$\text{AM3}$'
+'$\text{AM4}$': '$\text{AM4}$'
+'$\text{AM5}$': '$\text{AM5}$'
+'(b)~Adams-Moulton': '(b)~Adams-Moulton'
+alt:
+  c1-stf-adams-regions: 'Due riquadri nel piano complesso. Il riquadro (a) mostra quattro curve chiuse, da AB1 ad AB4. AB1 è la circonferenza di raggio 1 centrata in -1. AB2 arriva fino a -1 e sale fino a 0,8. AB3 arriva fino a -0,55 e ha due piccoli lobi che attraversano l''asse immaginario vicino a più e meno 0,7i. AB4 arriva fino a -0,3 e sale fino a 0,42. Le regioni si restringono all''aumentare dell''ordine. Il riquadro (b), su una scala circa tre volte più grande, mostra AM3 che arriva fino a -6 e sale fino a 3,2, AM4 che arriva fino a -3 e sale fino a 1,9 e AM5 che arriva fino a -1,84 e sale fino a 1,5.'

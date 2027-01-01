@@ -1,0 +1,6 @@
+'$\text{trapezoid}$': '$\text{trapezi}$'
+'$\text{Gauss 2}$': '$\text{Gauss 2}$'
+'$\text{implicit Euler}$': '$\text{Eulero implicito}$'
+'$\text{Radau IIA 3}$': '$\text{Radau IIA 3}$'
+alt:
+  c1-stf-l-stability: 'Grafico del modulo di R(-x) in funzione di x da 0,1 a 10^4, entrambi su scale di potenze di dieci, con la curva tratteggiata grigia e^{-x} che esce dal grafico prima di x = 20. La curva del metodo dei trapezi scende fino a zero in x = 2 e poi risale fino a 1. La curva di Gauss scende a circa 0,07 vicino a x = 3,5 e poi risale a 1. La curva di Eulero implicito decresce come una retta di pendenza -1 fino a 10^-4. La curva di Radau IIA scende sotto di essa all''inizio, la supera vicino a x = 10 e poi le resta parallela, terminando a 3 x 10^-4.'

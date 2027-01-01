@@ -1,0 +1,4 @@
+'$\text{equispaced}$': '$\text{equispaziati}$'
+'$\text{Chebyshev}$': '$\text{Chebyshev}$'
+alt:
+  c1-itp-node-polynomial: 'Un grafico , per x da -1 a 1, del modulo del polinomio nodale su una scala di potenze di dieci da 10^-7 a 10^-2. La curva nera, relativa a 12 punti equispaziati, scende fino a 0 in ogni punto; i suoi archi sono bassi al centro, vicino a 3 volte 10^-5, e crescono fino a circa 6 volte 10^-3 negli intervalli estremi. La curva in colore, relativa a 12 punti di Chebyshev, ha archi vicini a 10^-3 al centro che si abbassano verso le estremità, circa 2 volte 10^-4 negli intervalli estremi.'

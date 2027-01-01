@@ -1,0 +1,5 @@
+'$\text{AB, BDF}$': '$\text{AB, BDF}$'
+'$\text{AM}$': '$\text{AM}$'
+'$\text{Milne}$': '$\text{Milne}$'
+alt:
+  c1-lmm-barrier: 'Grafico dell''ordine p in funzione del numero di passi k da 1 a 8. Una linea grigia tratteggiata p = 2k è l''ordine massimo senza stabilità. Una scala nera a gradini è la prima barriera di Dahlquist: k + 1 per k dispari e k + 2 per k pari. Una linea più bassa p = k è la barriera per i metodi espliciti. Punti: Adams-Bashforth sulla linea p = k, BDF sulla stessa linea fino a k = 6, Adams-Moulton a p = k + 1, Milne-Simpson in (2, 4) sulla barriera, e un cerchio nero vuoto in (2, 3) per il metodo esplicito instabile, sopra la barriera esplicita.'

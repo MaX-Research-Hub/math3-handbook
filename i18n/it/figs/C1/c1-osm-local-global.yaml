@@ -1,0 +1,3 @@
+'$\text{Euler}$': '$\text{Eulero}$'
+alt:
+  c1-osm-local-global: 'Grafico di y in funzione di t da 0 a 1. La curva colorata è la soluzione e^t, da 1 a 2,72. La linea tratteggiata nera unisce i cinque punti di Eulero, da (0, 1) a (1, 2,44). Da ogni punto di Eulero parte una curva grigia, la soluzione esatta per quel punto, che prosegue fino a t = 1, cosicché le curve si aprono a ventaglio tra 2,44 e 2,72. Barre verticali brevi segnano il salto da ogni curva al punto di Eulero successivo; a t = 1 gli intervalli tra gli estremi delle curve sono questi salti, dopo che sono cresciuti.'

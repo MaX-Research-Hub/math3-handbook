@@ -1,0 +1,4 @@
+'spread over [1, 100]': 'distribuiti su [1, 100]'
+'cluster and 10 outliers': 'grappolo e 10 anomali'
+alt:
+  c1-itm-clusters: 'Grafico dell''errore relativo in norma A del metodo del gradiente coniugato in funzione del passo, da 0 a 80, su scala di potenze di dieci. La curva nera, relativa ad autovalori distribuiti su [1, 100], decresce costantemente e raggiunge circa 10^-8 al passo 80. La curva colorata, relativa a un grappolo compatto vicino a 1 con dieci valori anomali, cala lentamente per circa dieci passi, mentre il gradiente coniugato elimina i valori anomali, e poi crolla ripidamente sotto 10^-8 prima del passo 20.'

@@ -1,0 +1,6 @@
+'(a)~after step 1': '(a)~dopo il passo 1'
+'(b)~after step 2': '(b)~dopo il passo 2'
+'(c)~after step 3': '(c)~dopo il passo 3'
+'(d)~after step 4': '(d)~dopo il passo 4'
+alt:
+  c1-dls-elimination-steps: 'Quattro griglie quadrate 5 per 5, una per ogni passo di eliminazione. Dopo il passo 1 la prima colonna sotto la diagonale è vuota e il blocco 4 per 4 in basso a destra è in colore. Ogni passo successivo svuota un''altra colonna sotto la diagonale e colora un blocco più piccolo, finché dopo il passo 4 la griglia è triangolare superiore.'

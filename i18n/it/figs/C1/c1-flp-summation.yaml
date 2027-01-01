@@ -1,0 +1,5 @@
+'$\text{recursive}$': '$\text{ricorsiva}$'
+'$\text{pairwise}$': '$\text{a coppie}$'
+'$\text{Kahan}$': '$\text{Kahan}$'
+alt:
+  c1-flp-summation: 'Un grafico dell''errore relativo in funzione di n da 18 a 10^6, entrambi su scale di potenze di dieci. La somma ricorsiva (punti) cresce con molto rumore da circa 10^-8 a circa 10^-5, ben sotto una linea tratteggiata di pendenza 1, che ne è il limite. La somma a coppie (quadrati) resta vicino a 10^-7. La somma di Kahan (cerchi) resta al livello u o sotto, circa 6 volte 10^-8, per ogni n.'

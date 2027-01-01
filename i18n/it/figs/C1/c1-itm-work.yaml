@@ -1,0 +1,8 @@
+'Jacobi': 'Jacobi'
+'Gauss-Seidel': 'Gauss-Seidel'
+'Cholesky': 'Cholesky'
+'SOR': 'SOR'
+'CG': 'CG'
+'IC(0) CG': 'CG con IC(0)'
+alt:
+  c1-itm-work: 'Grafico su scale logaritmiche dei flop in funzione del numero di incognite n, da 256 a 16384. Sei rette. Jacobi e Gauss-Seidel sono le più alte, con pendenza 2, e Gauss-Seidel è di un fattore 2 sotto Jacobi. La retta di Cholesky a banda ha anch''essa pendenza 2 e parte più in basso, ma a n = 16384 si trova circa quattro volte sopra le tre rette di pendenza 1,5: SOR ottimo e CG, che quasi coincidono, e CG precondizionato con IC(0), un po'' più in basso.'

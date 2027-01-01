@@ -1,0 +1,6 @@
+'$\text{Milne-Simpson}$': '$\text{Milne-Simpson}$'
+'$\text{BDF6}$': '$\text{BDF6}$'
+'$\text{double root}$': '$\text{radice doppia}$'
+'$\text{order 3}$': '$\text{ordine 3}$'
+alt:
+  c1-lmm-companion-powers: 'Grafico della norma di A^n in funzione di n, da 0 a 40, su una scala logaritmica in potenze di dieci da 1 a 10^30. Milne-Simpson resta a 1. BDF6 sale in due passi a 17,4 e poi rimane tra 14 e 17,4. La radice doppia cresce lentamente, come 2n + 1, fino a 81. Il metodo d''ordine 3 cresce lungo una retta di pendenza log 5 fino a circa 10^28.'

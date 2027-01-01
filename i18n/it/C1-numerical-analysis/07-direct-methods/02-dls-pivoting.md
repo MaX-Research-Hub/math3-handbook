@@ -84,7 +84,7 @@ Questa è la @prop:nla-growth di A2, e la dimostrazione è breve. Un passo sosti
 ::: lean prop:dls-growth-bound
 :::
 
-Per $n = 60$ il limite $2^{59} \approx 5.8 \cdot 10^{17}$ volte $u$ è maggiore di 1, quindi non promette nulla. Eppure il pivoting parziale è il metodo di ogni libreria. La @fig:dls-growth mostra perché: per matrici casuali la crescita è piccola, e cresce lentamente con $n$. Matrici con crescita grande esistono, e alcune si incontrano in pratica, ma sono rare [@trefethenbau1997, Lecture 22].
+Per $n = 60$ il limite $2^{59} \approx 5.8 \cdot 10^{17}$ volte $u$ è maggiore di 1, quindi non promette nulla. Eppure il pivoting parziale è il metodo di ogni libreria. La @fig:dls-growth mostra perché: per matrici casuali la crescita è piccola, e cresce lentamente con $n$. Matrici con crescita grande esistono, e alcune si incontrano in pratica, ma sono rare [@trefethenbau1997, Lezione 22].
 
 ::: figure fig:dls-growth {fig=c1-dls-growth width=0.9}
 Il fattore di crescita del pivoting parziale in funzione di $n$, in scala logaritmica sui due assi. I punti sono 1000 matrici casuali con elementi normali standard indipendenti, 100 per ogni $n = 10, 20, \dots, 100$; la retta passante per le loro medie ha pendenza vicina a $\frac{1}{2}$ su queste scale. La linea in colore è la matrice di Wilkinson $W_n$, con $\rho_n = 2^{n - 1}$, che lascia il grafico a $n = 34$.

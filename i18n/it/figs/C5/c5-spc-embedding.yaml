@@ -1,0 +1,4 @@
+'(a)~the rows $u_i$': '(a)~le righe $u_i$'
+'(b)~the points $t_i$': '(b)~i punti $t_i$'
+alt:
+  c5-spc-embedding: 'Due riquadri. A sinistra: i punti delle due circonferenze, trasformati da due autovettori, giacciono su due brevi segmenti di retta che partono dalle vicinanze dell''origine e sono perpendicolari tra loro, uno per ciascuna circonferenza. A destra: dopo la normalizzazione a lunghezza 1, tutti i punti di una circonferenza finiscono sullo stesso punto della circonferenza unitaria, e i due punti sono distanziati di un quarto di giro.'

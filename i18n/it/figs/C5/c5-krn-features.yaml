@@ -1,0 +1,2 @@
+alt:
+  c5-krn-features: 'Una curva a campana che scende da 1 a t = 0 fino a quasi 0 a t = 4, e tre stime della curva. La stima con 10 caratteristiche si allontana molto dalla curva e scende fino a circa -0,85. Quella con 100 caratteristiche ne mantiene la forma ma si trova tra 0,07 e 0,13 sopra la curva. Quella con 1000 caratteristiche le sta accanto. Una legenda in alto a destra identifica le quattro linee.'

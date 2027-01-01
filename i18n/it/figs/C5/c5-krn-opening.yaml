@@ -1,0 +1,4 @@
+'(a)~the rings in the plane': '(a)~gli anelli nel piano'
+'(b)~lifted by $(x_1, x_2) \mapsto (x_1, x_2, x_1^2 + x_2^2)$': '(b)~sollevati da $(x_1, x_2) \mapsto (x_1, x_2, x_1^2 + x_2^2)$'
+alt:
+  c5-krn-opening: 'Due riquadri. A sinistra: i punti di due circonferenze nel piano, di raggi 1 e 3, e una circonferenza tratteggiata di raggio 2 fra le due. A destra: gli stessi punti sollevati su una superficie a forma di imbuto, con la circonferenza interna in basso e quella esterna in alto, e un quadrato piano all''altezza 4 fra i due gruppi, che incontra l''imbuto lungo una circonferenza.'

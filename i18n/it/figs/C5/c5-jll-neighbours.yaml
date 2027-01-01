@@ -1,0 +1,4 @@
+'principal components': 'componenti principali'
+'random projection': 'proiezione casuale'
+alt:
+  c5-jll-neighbours: 'Grafico del richiamo in funzione di k, da 10 a 400, con richiamo da 0 a 1. La curva delle componenti principali cresce rapidamente, da 0,63 a k = 10 a 0,86 a k = 40 e a 0,99 a k = 400. La curva della proiezione casuale sta sempre sotto: cresce da 0,17 a k = 10 a 0,50 a k = 40 e a 0,83 a k = 400.'

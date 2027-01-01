@@ -1,0 +1,4 @@
+'(a)~the sweep on the karate club': '(a)~la scansione sul club di karate'
+'(b)~100 random graphs': '(b)~100 grafi casuali'
+alt:
+  c5-spc-cheeger: 'Due riquadri. A sinistra: una linea spezzata di 33 conduttanze in funzione di j, alta a entrambe le estremità e bassa al centro, con il suo valore minimo 0,13 in j = 18 indicato da un anello, tra due linee orizzontali tratteggiate a 0,07 e 0,51. A destra: 100 coppie di segni in funzione di lambda_2, punti pieni per la conduttanza del grafo e anelli per il miglior insieme di scansione, spesso uno sopra l''altro. Tutti i segni si trovano tra la curva inferiore lambda/2 e la curva superiore, la radice quadrata di 2 lambda, e più vicino alla curva inferiore.'

@@ -1,0 +1,5 @@
+'normal': 'normale'
+'sign': 'segno'
+'uniform': 'uniforme'
+alt:
+  c5-jll-subgaussian: 'Grafico delle probabilità di coda in funzione di s da 0 a 4, con scala logaritmica da 0,0001 a 2. La stima tratteggiata 2 exp(-s^2/2) parte da 2 e scende a circa 0,0007 per s = 4. La coda normale parte da 1 e sta ovunque sotto la stima, ed esce dal grafico intorno a s = 3,9. La coda del segno resta a 1 fino a s = 1, e la coda uniforme decresce da 1 verso 0 su [0, 1]. Entrambe le linee terminano a s = 1, oltre il quale entrambe le code valgono 0.'

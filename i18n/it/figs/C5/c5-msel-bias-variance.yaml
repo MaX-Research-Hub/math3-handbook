@@ -1,0 +1,8 @@
+'truth': 'vera'
+'degree 5': 'grado 5'
+'$\text{degree}$': '$\text{grado}$'
+'bias squared': 'distorsione al quadrato'
+'variance': 'varianza'
+'sum': 'somma'
+alt:
+  c5-msel-bias-variance: 'Due riquadri. A sinistra: 50 punti simulati con x da -1 a 1, la curva vera e^x cos 4x tratteggiata, che scende fino a -2,3 vicino a x = 0,8, e il polinomio di grado 5 adattato ad essa. A destra, su scala logaritmica rispetto al grado da 0 a 12: la radice del quadrato della distorsione scende da 1,02 a meno di 10^-3 al grado 7, la varianza sale da 0,005 a 0,399 e la loro somma è minima al grado 5, 0,040.'

@@ -1,0 +1,2 @@
+alt:
+  c5-msel-bootstrap: 'La frazione di righe distinte di un campione di bootstrap in funzione di n da 1 a 1000 su scala logaritmica. Scende da 1 per n = 1 a 0,75 per n = 2, 0,651 per n = 10 e 0,634 per n = 100, e si avvicina dall''alto alla linea tratteggiata a 1 - 1/e = 0,632.'

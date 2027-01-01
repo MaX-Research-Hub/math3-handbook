@@ -1,0 +1,4 @@
+'(a)~the minimum spanning tree': '(a)~l''albero ricoprente minimo'
+'(b)~the two longest edges removed': '(b)~senza i due archi più lunghi'
+alt:
+  c5-kmc-mst: 'Due riquadri con gli stessi 36 punti in tre gruppi poco compatti: in basso a sinistra, in basso a destra e in alto. A sinistra: un albero di 35 segmenti grigi unisce tutti i punti con archi corti all''interno dei gruppi e due archi più lunghi tra i gruppi. A destra: i due archi lunghi sono tratteggiati e i tre pezzi che restano portano tre segni: punti pieni, punti vuoti e croci, un segno per ogni gruppo.'

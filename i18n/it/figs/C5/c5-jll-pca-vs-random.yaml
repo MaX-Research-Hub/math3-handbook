@@ -1,0 +1,4 @@
+'principal components': 'componenti principali'
+'random projection': 'proiezione casuale'
+alt:
+  c5-jll-pca-vs-random: 'Grafico dei rapporti in funzione di k, da 40 a 400. Due linee tratteggiate relative alla proiezione casuale delimitano 1: il rapporto massimo scende da 2,4 a 1,35 e il minimo sale da 0,3 a 0,67.'

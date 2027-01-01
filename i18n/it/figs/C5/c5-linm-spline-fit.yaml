@@ -1,0 +1,4 @@
+'$\text{horsepower}$': '$\text{potenza (hp)}$'
+'$\text{mpg}$': '$\text{mpg}$'
+alt:
+  c5-linm-spline-fit: 'Diagramma a dispersione di 392 automobili, con la potenza in cavalli da 46 a 230 sull''asse orizzontale e le miglia per gallone da 9 a 46,6 sull''asse verticale. Linee verticali tratteggiate segnano i nodi 75, 93 e 125. La curva spline colorata raggiunge un massimo di 35,2 miglia per gallone intorno a 55 cavalli, scende rapidamente a 21,8 a 100 e poi più lentamente fino a un minimo di 12,3 intorno a 198, per terminare a 14,4 a 230. Una retta tratteggiata sta sopra la curva da 80 a 165 cavalli e sotto di essa da 47 a 80 e da 165 a 230.'

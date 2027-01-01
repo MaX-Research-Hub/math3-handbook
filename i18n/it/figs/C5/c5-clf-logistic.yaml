@@ -1,0 +1,5 @@
+'malignant': 'maligno'
+'benign': 'benigno'
+'14 beyond': '14 oltre'
+alt:
+  c5-clf-logistic: 'Una curva a S che sale da 0 a sinistra fino a 1 a destra, attraversando 0,5 in eta = 0 sull''asse verticale. Tacche brevi lungo il fondo all''altezza 0 contrassegnano i tumori di prova benigni, per lo più a sinistra di 0, e tacche in alto all''altezza 1 contrassegnano quelli maligni, per lo più a destra di 0. Nove tacche benigne si trovano a destra dell''asse e tre maligne a sinistra.'

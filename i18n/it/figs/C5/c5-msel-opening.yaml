@@ -1,0 +1,6 @@
+'$\text{degree}$': '$\text{grado}$'
+'$\text{mean squared error}$': '$\text{errore quadratico medio}$'
+'training': 'addestramento'
+'test': 'prova'
+alt:
+  c5-msel-opening: 'Due curve in funzione del grado del polinomio, da 1 a 12, con l''errore su scala logaritmica da 10 a 10^9. L''errore di addestramento cala a ogni passo, da 25,4 a 17,2. L''errore di prova cala da 24,5 al grado 1 a 19,1 al grado 2, poi cresce a ogni passo: 5268 al grado 8 e 6,6 volte 10^8 al grado 12.'

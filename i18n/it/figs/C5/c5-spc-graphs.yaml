@@ -1,0 +1,5 @@
+'(a)~$\varepsilon = 0.3$: 134 edges': '(a)~$\varepsilon = 0.3$: 134 archi'
+'(b)~5 nearest: 175 edges': '(b)~5 più vicini: 175 archi'
+'(c)~Gaussian, $\sigma = 0.1$': '(c)~gaussiano, $\sigma = 0.1$'
+alt:
+  c5-spc-graphs: 'Tre riquadri con gli stessi 60 punti su due archi intrecciati, punti pieni sull''arco superiore e anelli su quello inferiore. A sinistra: archi grigi collegano i punti vicini e il grafo si spezza in quattro pezzi, due su ogni arco. Al centro: ogni punto è collegato ai suoi punti più vicini e i due archi sono i due pezzi. A destra: archi di molte tonalità collegano i punti vicini, più scuri man mano che i punti sono più prossimi, senza archi tra i due archi se non alcuni debolissimi vicino alle loro estremità.'

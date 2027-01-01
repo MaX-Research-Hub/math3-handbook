@@ -1,0 +1,5 @@
+'error': 'errore'
+'gradient ascent': 'ascesa del gradiente'
+'IRLS': 'IRLS'
+alt:
+  c5-clf-newton: 'Grafico su scale logaritmiche dell''errore in funzione del numero di passi più uno, da 1 a 100001. I punti di IRLS calano lentamente all''inizio e poi crollano: 223 all''inizio, poi sotto 10 alla -9 dopo 8 passi. La curva dell''ascesa del gradiente parte dallo stesso punto e cala lentamente, fino a 23 dopo 10 passi, 5,81 dopo 100 e 0,090 dopo 100000.'

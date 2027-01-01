@@ -1,0 +1,9 @@
+'sepal length': 'lungh. sepalo'
+'sepal width': 'largh. sepalo'
+'petal length': 'lungh. petalo'
+'petal width': 'largh. petalo'
+'setosa': 'setosa'
+'versicolor': 'versicolor'
+'virginica': 'virginica'
+alt:
+  c5-dmx-parallel: 'Quattro assi verticali per lunghezza del sepalo, larghezza del sepalo, lunghezza del petalo e larghezza del petalo, ciascuno dal suo valore minimo al suo valore massimo. Centocinquanta linee spezzate li attraversano. Le linee della setosa, continue, si trovano in basso sui due assi del petalo e in alto per la larghezza del sepalo. Le linee della versicolor e della virginica, tratteggiate e punteggiate, si trovano in alto sugli assi del petalo e si sovrappongono a vicenda.'

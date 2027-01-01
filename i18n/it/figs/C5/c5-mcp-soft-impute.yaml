@@ -1,0 +1,2 @@
+alt:
+  c5-mcp-soft-impute: 'Una curva decrescente nel passo da 1 a 150, con il divario rispetto al valore ottimo su scala logaritmica da 10^-6 a 10^5. Parte vicino a 10^4, cala lentamente per 20 passi, poi decresce lungo una retta su scala logaritmica e supera 10^-2 prima del passo 100.'

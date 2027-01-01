@@ -1,0 +1,2 @@
+alt:
+  c5-rgl-shrink: 'Tre linee spezzate lungo le direzioni principali da 1 a 11 dei vini, con il fattore di contrazione da 0 a 1 sull''asse verticale. Ogni linea decresce da sinistra a destra. Per lam = 100 decresce da 0,97 a 0,42, per il peso scelto 224 da 0,94 a 0,24 e per lam = 1000 da 0,79 a 0,07.'

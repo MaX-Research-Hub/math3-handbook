@@ -1,0 +1,4 @@
+'(a)~k-means, ARI $= -0.0012$': '(a)~k-means, ARI $= -0.0012$'
+'(b)~spectral clustering, ARI $= 1$': '(b)~clustering spettrale, ARI $= 1$'
+alt:
+  c5-spc-rings: 'Due riquadri con gli stessi punti su due circonferenze, una dentro l''altra. A sinistra: i due cluster di k-means sono la metà sinistra e la metà destra del piano, ciascuno con metà di ogni circonferenza. A destra: il clustering spettrale mette la circonferenza interna in un cluster e quella esterna nell''altro.'

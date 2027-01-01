@@ -1,0 +1,4 @@
+'(a)~eigenvalues of $L_{\mathrm{sym}}$': '(a)~autovalori di $L_{\mathrm{sym}}$'
+'(b)~clusters (rows) against digits (columns)': '(b)~cluster (righe) e cifre (colonne)'
+alt:
+  c5-spc-digits: 'Due riquadri. A sinistra: dodici autovalori che crescono lentamente da 0 a circa 0,037 nelle prime undici posizioni, poi un salto maggiore a 0,055 nella dodicesima. A destra: una tabella di dieci righe e dieci colonne di conteggi, colorata in base al valore. La maggior parte delle righe ha un conteggio grande vicino alla diagonale, ma gli uni sono distribuiti su tre righe, insieme agli otto, ai nove e ai tre.'

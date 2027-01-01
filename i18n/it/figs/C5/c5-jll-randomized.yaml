@@ -1,0 +1,3 @@
+'mean of 20 draws': 'media di 20 estrazioni'
+alt:
+  c5-jll-randomized: 'Grafico del rapporto di errore in funzione del sovracampionamento p, da 0 a 20, con valori da 1 a 1,5. I punti delle 20 estrazioni formano una banda stretta attorno alla linea media, che scende da 1,24 a p = 0 a 1,03 a p = 20. La stima tratteggiata scende da 1,5 a p = 9 a 1,24 a p = 20, ben sopra i dati.'

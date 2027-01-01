@@ -1,0 +1,2 @@
+alt:
+  c5-gmm-unbounded: 'Una curva della log-verosimiglianza in funzione della deviazione standard s della seconda componente, su scala logaritmica da 10 alla meno 9 fino a circa 30. Da destra la curva sale fino a un massimo, circa -1211, vicino a s = 5,9, poi scende al suo valore minimo, circa -1363, vicino a s = 0,26, e poi risale lungo una retta man mano che s diminuisce. Una linea tratteggiata di livello a -1157,54 indica il modello mistura stimato; la curva la supera vicino a s = 3,3 volte 10 alla meno 8 e continua a crescere.'

@@ -1,0 +1,6 @@
+'(a)~step 1, $W = 294.04$': '(a)~passo 1, $W = 294.04$'
+'(b)~step 2, $W = 89.22$': '(b)~passo 2, $W = 89.22$'
+'(c)~step 3, $W = 65.93$': '(c)~passo 3, $W = 65.93$'
+'(d)~step 4, $W = 64.14$': '(d)~passo 4, $W = 64.14$'
+alt:
+  c5-kmc-lloyd: 'Quattro riquadri con gli stessi 90 punti raccolti in tre gruppi rotondi: in basso a sinistra, in basso a destra e in alto. Tre centri partono allineati in colonna sul bordo sinistro. Nel riquadro 1 i cluster attraversano i gruppi: le croci prendono il gruppo superiore e una parte di quello inferiore destro, e la funzione obiettivo vale 294,04. Nei riquadri 2 e 3 i centri si spostano verso i gruppi e la funzione obiettivo scende a 89,22 e 65,93. Nel riquadro 4 ogni centro si trova nel proprio gruppo e la funzione obiettivo vale 64,14.'

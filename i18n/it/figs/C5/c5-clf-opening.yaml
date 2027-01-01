@@ -1,0 +1,6 @@
+'mean radius': 'raggio medio'
+'mean concave points': 'punti concavi (media)'
+'benign': 'benigno'
+'malignant': 'maligno'
+alt:
+  c5-clf-opening: 'Un diagramma a dispersione di 569 tumori, con raggio medio da 7 a 28 in orizzontale e numero medio di punti concavi da 0 a 0,2 in verticale. I punti vuoti benigni si affollano in basso a sinistra. I punti pieni maligni si estendono in alto a destra. Una linea tratteggiata orizzontale a 0,04846 li separa in gran parte; alcuni punti di ogni tipo si trovano dalla parte sbagliata.'

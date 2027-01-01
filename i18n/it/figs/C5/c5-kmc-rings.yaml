@@ -1,0 +1,4 @@
+'(a)~k-means, ARI = -0.001': '(a)~k-means, ARI = -0.001'
+'(b)~single linkage, ARI = 1': '(b)~collegamento singolo, ARI = 1'
+alt:
+  c5-kmc-rings: 'Due riquadri con gli stessi punti su due circonferenze, una dentro l''altra. A sinistra: i due cluster di k-means sono la metà sinistra e la metà destra del piano, ciascuno con metà di ogni circonferenza, e due punti grandi segnano i loro centri. A destra: la circonferenza interna è un cluster e quella esterna l''altro.'

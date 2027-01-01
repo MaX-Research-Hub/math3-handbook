@@ -1,0 +1,4 @@
+'LDA': 'LDA'
+'QDA': 'QDA'
+alt:
+  c5-clf-lda-qda: 'Un diagramma a dispersione con 200 punti: punti pieni della classe 0 in una nuvola rotonda attorno all''origine e punti vuoti della classe 1 in una nuvola allungata inclinata verso l''alto a destra attorno a (2, 1). Una retta e una curva passano entrambe tra le due nuvole. La curva si piega attorno alla nuvola rotonda.'

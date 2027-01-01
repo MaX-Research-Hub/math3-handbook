@@ -1,0 +1,2 @@
+alt:
+  c5-spc-spectrum: 'Quattro spezzate relative alle posizioni da 1 a 6, una per ogni valore dell''ampiezza sigma. Ogni linea resta vicina a zero nelle prime tre posizioni e poi fa un salto nella quarta. Il salto è grande per sigma pari a 0,5 e 0,7 e più piccolo per sigma pari a 2, il cui secondo e terzo valore sono già vicini a 0,4.'

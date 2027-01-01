@@ -1,0 +1,13 @@
+'volatile acidity': 'acidità volatile'
+'chlorides': 'cloruri'
+'pH': 'pH'
+'total sulfur dioxide': 'SO$_2$ totale'
+'citric acid': 'acido citrico'
+'density': 'densità'
+'residual sugar': 'zuccheri residui'
+'fixed acidity': 'acidità fissa'
+'free sulfur dioxide': 'SO$_2$ libera'
+'sulphates': 'solfati'
+'alcohol': 'alcol'
+alt:
+  c5-rgl-opening: 'Undici righe, una per ciascuna misura dei vini, ordinate per coefficiente dei minimi quadrati, con una barra di due errori standard su ogni lato. L''alcol è il più grande, a 0,32, e i solfati seguono con 0,17; l''acidità volatile è la più negativa, a -0,20. Le barre dell''acidità fissa e della densità sono le più ampie, e queste insieme ad altre tre righe attraversano lo zero.'

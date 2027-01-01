@@ -1,0 +1,2 @@
+alt:
+  c5-linm-huber: 'Tre curve di perdita in funzione dei residui r da -3 a 3. La perdita quadratica r al quadrato su 2 è una parabola che raggiunge 4,5 a entrambe le estremità. La perdita in valore assoluto è una V con il vertice in 0 che raggiunge 3. La perdita di Huber con c = 1 segue la parabola tra -1 e 1, segnata da linee tratteggiate, e all''esterno di esse è una retta parallela alla V, mezza unità sotto di essa, che raggiunge 2,5.'

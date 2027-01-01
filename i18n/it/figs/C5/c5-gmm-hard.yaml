@@ -1,0 +1,2 @@
+alt:
+  c5-gmm-hard: 'Tre diagrammi a dispersione degli stessi 120 punti simulati, distribuiti in due gruppi arrotondati, a sinistra e a destra. Nel primo, con sigma = 2, ogni punto ha un colore misto e le due croci, cioè le medie, sono vicine tra loro presso il centro. Nel secondo, con sigma = 0,5, i gruppi sono blu e arancione e solo pochi punti fra i due hanno colori misti; le medie si trovano nei due gruppi. Nel terzo, con sigma = 0,1, ogni punto è chiaramente blu o arancione, come nell''algoritmo di Lloyd.'

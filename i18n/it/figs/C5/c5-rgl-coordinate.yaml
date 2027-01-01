@@ -1,0 +1,3 @@
+'proximal gradient': 'gradiente prossimale'
+alt:
+  c5-rgl-coordinate: 'Tre curve del divario nella funzione obiettivo del lasso dei vini, su scala logaritmica da 1 fino a 10^-13, in funzione del numero di iterazioni da 0 a 40. La discesa per coordinate con lam = 0,03 decresce più rapidamente e scende sotto 10^-13 in circa 16 iterazioni. Con lam = 0,003 decresce più lentamente e supera 10^-11 dopo 37 iterazioni. Il metodo del gradiente prossimale con lam = 0,003 rimane sopra 10^-4 dopo 40 passi.'

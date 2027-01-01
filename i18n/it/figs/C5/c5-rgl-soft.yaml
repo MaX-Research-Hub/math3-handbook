@@ -1,0 +1,5 @@
+'soft': 'morbida'
+'hard': 'rigida'
+'ridge': 'ridge'
+alt:
+  c5-rgl-soft: 'Tre funzioni dei coefficienti ai minimi quadrati z da -3 a 3, con la retta di pendenza 1 in grigio chiaro. La soglia morbida vale 0 tra -1 e 1 ed è parallela alla retta chiara, di un''unità sotto di essa, all''esterno. La soglia rigida vale 0 tra -1 e 1 e salta sulla retta chiara in -1 e in 1. La regressione ridge dà la retta z/2, che è nulla solo in z = 0.'

@@ -1,0 +1,6 @@
+'$\text{loss}$': '$\text{perdita}$'
+'$\text{hinge}$': '$\text{cerniera}$'
+'$\text{logistic}$': '$\text{logistica}$'
+'$\text{squared}$': '$\text{quadratica}$'
+alt:
+  c5-krn-hinge: 'Quattro funzioni di perdita rispetto al margine da -2 a 3. La perdita 0-1 è un gradino che passa da 1 a 0 al margine 0. La perdita a cerniera è una retta che cala fino a 0 al margine 1 e poi resta piatta. La perdita logistica è una curva liscia che vale 1 al margine 0 e tende a 0. La perdita quadratica è una parabola con punto più basso 0 al margine 1, che risale di nuovo a destra.'

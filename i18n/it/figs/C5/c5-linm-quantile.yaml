@@ -1,0 +1,4 @@
+'$\text{weight (1000 lb)}$': '$\text{peso (1000 lb)}$'
+'$\text{mpg}$': '$\text{mpg}$'
+alt:
+  c5-linm-quantile: 'Diagramma a dispersione della percorrenza in funzione del peso per 392 automobili, con tre rette decrescenti. La retta più bassa, relativa a tau = 0,1, ha 38 punti sotto di sé; quella centrale, per tau = 0,5, ne ha 195; quella superiore, per tau = 0,9, ne ha 352. Le rette si allontanano per le auto leggere e si avvicinano per quelle pesanti: a 2000 libbre la retta superiore è 13,4 miglia per gallone al di sopra della più bassa, mentre a 5000 libbre la differenza è di sole 4,3.'

@@ -1,0 +1,4 @@
+'fold': 'blocco'
+'training car': 'auto di addestramento'
+alt:
+  c5-msel-folds: 'Una griglia di 10 righe e 50 colonne di quadratini. Ogni riga corrisponde a un passo della validazione incrociata a 10 blocchi e ogni colonna a una delle 50 auto di addestramento, nell''ordine del file. In ogni riga 5 quadratini sono scuri: le auto tenute da parte in quel passo, distribuite lungo la riga. Ogni colonna ha esattamente un quadratino scuro.'

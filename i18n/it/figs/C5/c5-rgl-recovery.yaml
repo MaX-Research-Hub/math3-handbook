@@ -1,0 +1,2 @@
+alt:
+  c5-rgl-recovery: 'Due file di punti: la quota di 100 problemi simulati nei quali il lasso individua il supporto vero, in funzione del numero n di righe, da 20 a 300. Con 5 coefficienti veri la quota passa da 0 a n = 20, a 0,48 a n = 60 e a 1 da n = 160 in poi. Con 10 coefficienti veri resta 0 fino a n = 60, è 0,42 a n = 100 e raggiunge 0,99 a n = 200. Ogni crescita passa per un mezzo intorno a n = 2k ln(p - k), vale a dire 53 e 105.'

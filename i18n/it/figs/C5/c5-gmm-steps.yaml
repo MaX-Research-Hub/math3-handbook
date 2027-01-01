@@ -1,0 +1,8 @@
+'$\text{wait}$': '$\text{attesa}$'
+'$\text{duration}$': '$\text{durata}$'
+'(a)~start, $\ell = -1262.39$': '(a)~inizio, $\ell = -1262.39$'
+'(b)~3 steps, $\ell = -1108.49$': '(b)~3 passi, $\ell = -1108.49$'
+'(c)~10 steps, $\ell = -1054.88$': '(c)~10 passi, $\ell = -1054.88$'
+'(d)~21 steps, $\ell = -1046.39$': '(d)~21 passi, $\ell = -1046.39$'
+alt:
+  c5-gmm-steps: 'Quattro diagrammi a dispersione delle stesse 221 eruzioni, con l''attesa in orizzontale e la durata in verticale, disposti su due righe. Ciascuno mostra due ellissi, una a tratto pieno e una tratteggiata, e colora ogni punto secondo il cluster assegnato in modo rigido. All''inizio le due ellissi sono grandi, hanno la stessa forma e vengono tagliate dalla cornice, con centri in (50, 5,45) e (70, 3,70). Dopo 3 passi, con log-verosimiglianza -1108,49, un''ellisse vicino a (60, 4,5) è appiattita e l''altra, vicino a (80, 2,8), è allungata in verticale. Dopo 10 e 21 passi la seconda si restringe sulle eruzioni brevi in basso a destra, mentre la prima copre le eruzioni lunghe, inclinata verso il basso a destra, e la log-verosimiglianza raggiunge -1046,39.'

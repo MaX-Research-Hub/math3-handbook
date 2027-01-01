@@ -1,0 +1,8 @@
+'false positive rate': 'tasso di falsi positivi'
+'sensitivity': 'sensibilità'
+'LDA': 'LDA'
+'QDA': 'QDA'
+'logistic': 'logistico'
+'15-NN': '15-NN'
+alt:
+  c5-clf-roc: 'Quattro curve a gradini nell''angolo in alto a sinistra del quadrato della ROC, con il tasso di falsi positivi da 0 a 0,4 in orizzontale e la sensibilità da 0,6 a 1 in verticale. Tutte e quattro salgono rapidamente vicino al bordo sinistro e raggiungono 0,9 prima di un tasso di falsi positivi pari a 0,1. Un punto su ciascuna curva indica la regola con soglia un mezzo: l''analisi discriminante lineare al tasso di falsi positivi più basso, il modello logistico al più alto.'

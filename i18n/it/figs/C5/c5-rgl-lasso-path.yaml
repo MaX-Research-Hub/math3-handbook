@@ -1,0 +1,7 @@
+'alcohol': 'alcol'
+'volatile acidity': 'acidità volatile'
+'sulphates': 'solfati'
+'density': 'densità'
+'fixed acidity': 'acidità fissa'
+alt:
+  c5-rgl-lasso-path: 'Gli undici coefficienti del lasso per i vini rispetto al peso, che cala da 0,394 a sinistra a 0,0004 a destra su scala logaritmica. Tutti i coefficienti sono 0 a sinistra. L''alcol si stacca per primo da 0 e sale a 0,32, l''acidità volatile entra per seconda e scende a -0,20, i solfati entrano per terzi e salgono a 0,17. L''acidità fissa entra, torna a 0 ed entra di nuovo; la densità entra per ultima. Una linea tratteggiata indica lam = 0,030.'

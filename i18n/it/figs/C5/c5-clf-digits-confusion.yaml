@@ -1,0 +1,4 @@
+'predicted digit': 'cifra predetta'
+'true digit': 'cifra vera'
+alt:
+  c5-clf-digits-confusion: 'Una tabella dieci per dieci con le cifre vere da 0 a 9 in verticale lungo il margine sinistro e le cifre predette da 0 a 9 in orizzontale lungo il margine superiore. Le celle sulla diagonale sono scure e contengono i conteggi delle previsioni corrette, da 47 a 64. La maggior parte delle altre celle è vuota. Le celle fuori diagonale che contengono errori sono colorate e riportano conteggi piccoli; i più grandi sono 4 nella riga 5, colonna 9, e 3 nella riga 8, colonna 1.'

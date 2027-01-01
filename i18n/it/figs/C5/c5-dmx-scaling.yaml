@@ -1,0 +1,8 @@
+'bill L': 'becco L'
+'bill D': 'becco P'
+'flipper': 'pinna'
+'mass': 'massa'
+'raw data, share 99.99\%': 'dati grezzi, quota 99.99\%'
+'standardized, share 68.84\%': 'standardizzati, quota 68.84\%'
+alt:
+  c5-dmx-scaling: 'Due grafici a barre dei quattro coefficienti della prima direzione principale, per lunghezza del becco, profondità del becco, lunghezza della pinna e massa corporea. A sinistra, dati grezzi: la barra della massa corporea raggiunge 1,00 mentre le altre tre sono vicine a 0. A destra, dati standardizzati: le barre valgono 0,46, -0,40, 0,58 e 0,55.'

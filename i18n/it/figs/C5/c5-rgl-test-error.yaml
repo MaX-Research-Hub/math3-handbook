@@ -1,0 +1,4 @@
+'(a)~ridge': '(a)~ridge'
+'(b)~lasso': '(b)~lasso'
+alt:
+  c5-rgl-test-error: 'Due riquadri dell''errore di prova in funzione del peso, che cala verso destra su scala logaritmica. A sinistra, ridge: l''errore scende da 0,63 per lam = 10^6 al suo valore minimo, 0,430 per lam = 224, e poi sale un po'' fino al valore dei minimi quadrati, 0,436. A destra, il lasso: l''errore scende da 0,64 per lam_max a 0,432 per lam = 0,030, con sei variabili, e termina vicino a 0,436.'

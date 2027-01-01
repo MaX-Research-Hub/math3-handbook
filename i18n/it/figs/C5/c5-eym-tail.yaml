@@ -1,0 +1,2 @@
+alt:
+  c5-eym-tail: 'Un grafico con due curve decrescenti rispetto a k, da 0 a 40, ciascuna con dei punti sopra. La curva superiore, l''errore di Frobenius, parte da 1469 e scende a circa 160. La curva inferiore, l''errore in norma 2, parte da 567 e scende a circa 64. Ogni punto, un errore calcolato dalla matrice, sta sulla propria curva, la coda degli valori singolari.'

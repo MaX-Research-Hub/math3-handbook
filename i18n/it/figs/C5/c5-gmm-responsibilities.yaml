@@ -1,0 +1,4 @@
+'$\text{wait}$': '$\text{attesa}$'
+'$\text{duration}$': '$\text{durata}$'
+alt:
+  c5-gmm-responsibilities: 'Due diagrammi a dispersione delle 221 eruzioni, con l''attesa in orizzontale e la durata in verticale, ciascuno con due ellissi. A sinistra, l''adattamento migliore: una piccola ellisse blu contiene le eruzioni brevi con attese lunghe, in basso a destra, e un''ellisse arancione allungata inclinata verso il basso a destra contiene le eruzioni lunghe; ogni punto è chiaramente blu o chiaramente arancione. A destra, il massimo locale: un''ellisse blu alta contiene tutte le attese superiori a circa 70 minuti, eruzioni brevi e lunghe insieme, e un''ellisse arancione contiene le attese brevi; i punti con un''attesa vicina a 70 hanno colori misti.'

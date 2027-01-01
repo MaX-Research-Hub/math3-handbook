@@ -1,0 +1,2 @@
+alt:
+  c5-gmm-elbo: 'Due curve rispetto alla seconda media, da 30 a 90. La curva continua, la log-verosimiglianza, sale fino a una cima larga intorno a 65 e poi ricade. La curva tratteggiata, il limite inferiore, è una collina più stretta che sta sempre sotto la curva continua e la tocca in 50, all''inizio. La cima della collina tratteggiata è in 58,81 e una linea punteggiata sale da lì fino alla curva continua, in -1232,45, più in alto dell''inizio, che vale -1268,08.'

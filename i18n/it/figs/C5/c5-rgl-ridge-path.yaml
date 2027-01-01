@@ -1,0 +1,7 @@
+'alcohol': 'alcol'
+'volatile acidity': 'acidità volatile'
+'sulphates': 'solfati'
+'density': 'densità'
+'fixed acidity': 'acidità fissa'
+alt:
+  c5-rgl-ridge-path: 'Undici curve dei coefficienti ridge in funzione dei gradi di libertà effettivi da 0 a 11. Tutte partono da 0 a sinistra e si diramano verso i valori dei minimi quadrati a destra. L''alcol sale a 0,32, i solfati a 0,17 e l''acidità volatile scende a -0,20. La densità prima scende a circa -0,06 e poi risale a -0,01 vicino a 11. Una linea tratteggiata indica 8,07 gradi di libertà, il peso con l''errore di prova minore.'

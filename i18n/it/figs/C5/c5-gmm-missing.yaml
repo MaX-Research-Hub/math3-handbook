@@ -1,0 +1,4 @@
+'$\text{weight (lb)}$': '$\text{peso (lb)}$'
+'$\text{horsepower}$': '$\text{potenza (hp)}$'
+alt:
+  c5-gmm-missing: 'Un diagramma a dispersione della potenza (in cavalli) rispetto al peso per 392 automobili, con i punti che salgono da sinistra in basso a destra in alto, e una retta che attraversa la nube di punti. Sei automobili senza potenza indicata, con pesi compresi tra circa 1800 e 3000 libbre, sono disegnate due volte: come punti vuoti a un livello di 104,47, e come punti pieni sulla retta, cinque dei quali più in basso. Una barra verticale di circa 19 unità sopra e sotto ogni punto pieno mostra la dispersione della potenza a quel peso.'

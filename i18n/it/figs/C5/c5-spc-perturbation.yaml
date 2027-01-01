@@ -1,0 +1,2 @@
+alt:
+  c5-spc-perturbation: 'Grafico con ascissa t da 0 a 1 e scala verticale logaritmica da 0,01 a 10. La curva colorata continua, il seno dell''angolo, cresce da circa 0,02 a circa 0,16. La curva tratteggiata, la stima, cresce da circa 0,14 a circa 3, restando sempre ben al di sopra del seno, e attraversa la retta orizzontale a 1 tra t = 0,3 e t = 0,35.'

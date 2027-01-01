@@ -1,0 +1,6 @@
+'$\text{fraction observed}$': '$\text{frazione osservata}$'
+'$\text{relative error}$': '$\text{errore relativo}$'
+'column means': 'medie di colonna'
+'soft-impute': 'soft-impute'
+alt:
+  c5-mcp-error: 'Due curve in funzione della frazione osservata, da 0,1 a 0,9, con l''errore relativo da 0,3 a 0,6 in verticale. Le medie di colonna danno una linea piatta intorno a 0,555. Soft-impute parte da 0,53 per la frazione 0,1 e cala costantemente fino a 0,33 a 0,9.'

@@ -1,0 +1,5 @@
+'(a)~linear, $xy$': '(a)~lineare, $xy$'
+'(b)~polynomial, $(1 + xy)^2$': '(b)~polinomiale, $(1 + xy)^2$'
+'(c)~Gaussian, $e^{-(x - y)^2 / 2}$': '(c)~gaussiano, $e^{-(x - y)^2 / 2}$'
+alt:
+  c5-krn-kernels: 'Tre riquadri sull''intervallo da -2 a 2, ciascuno con tre curve corrispondenti a y = -1, 0,5 e 1. A sinistra, lineare: tre rette per l''origine con pendenze -1, 0,5 e 1. Al centro, polinomiale: tre parabole che valgono 1 in x = 0, con la più ripida che sale fino a 9. A destra, gaussiana: tre campane di altezza 1, centrate in -1, 0,5 e 1.'

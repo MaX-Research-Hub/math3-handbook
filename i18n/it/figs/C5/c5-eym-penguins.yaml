@@ -1,0 +1,9 @@
+'bill length': 'lungh. becco'
+'bill depth': 'prof. becco'
+'flipper': 'pinna'
+'and body mass': 'e massa'
+'Adelie': 'Adelie'
+'Chinstrap': 'Chinstrap'
+'Gentoo': 'Gentoo'
+alt:
+  c5-eym-penguins: 'Diagramma a dispersione di 342 uccelli in tre gruppi: punti pieni per gli Adelie a sinistra, punti vuoti per gli Chinstrap in alto al centro, croci per i Gentoo a destra. Quattro frecce partono dall''origine. Lunghezza della pinna e massa corporea puntano a destra, lungo il primo asse, e condividono un''unica etichetta. La lunghezza del becco punta in alto a destra. La profondità del becco punta in alto a sinistra. Gli uccelli Gentoo si trovano nella direzione della pinna e della massa, opposta a quella della profondità del becco.'

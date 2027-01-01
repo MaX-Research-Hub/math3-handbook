@@ -1,0 +1,4 @@
+'(a)~least cut: RatioCut $1.1$, Ncut $1.0222$': '(a)~taglio minimo: RatioCut $1.1$, Ncut $1.0222$'
+'(b)~groups: RatioCut $0.7333$, Ncut $0.1742$': '(b)~gruppi: RatioCut $0.7333$, Ncut $0.1742$'
+alt:
+  c5-spc-cuts: 'Due copie dello stesso grafo: due pentagoni con tutte le loro diagonali, uniti da due archi orizzontali, e un vertice in più appeso al pentagono di sinistra. A sinistra: una linea tratteggiata taglia l''unico arco verso il vertice in più, disegnato a colori. A destra: una linea tratteggiata tra i due pentagoni taglia i due archi che li uniscono, tutti e due a colori.'

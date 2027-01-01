@@ -1,0 +1,6 @@
+'$\text{error}$': '$\text{errore}$'
+'training': 'addestramento'
+'test': 'prova'
+'Cp': 'Cp'
+alt:
+  c5-msel-optimism: 'Tre curve in funzione dei gradi di libertà effettivi della regressione ridge, da 0 a 11. L''errore di addestramento scende da 0,656 a 0,412. L''errore di prova scende da 0,634 a 0,430 a 8,07 gradi di libertà e poi cresce leggermente fino a 0,436. Il Cp di Mallows sta sopra l''errore di addestramento, vicino all''errore di prova, ed è minimo a 10,2 gradi di libertà.'

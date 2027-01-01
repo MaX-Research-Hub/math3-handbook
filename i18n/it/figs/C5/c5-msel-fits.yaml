@@ -1,0 +1,7 @@
+'$\text{horsepower}$': '$\text{potenza (hp)}$'
+'$\text{mpg}$': '$\text{mpg}$'
+'degree 1': 'grado 1'
+'degree 3': 'grado 3'
+'degree 12': 'grado 12'
+alt:
+  c5-msel-fits: 'Diagramma a dispersione delle miglia per gallone rispetto alla potenza, da 46 a 230. Cinquanta punti scuri dell''insieme di addestramento e 342 punti grigi dell''insieme di prova. La retta di grado 1 scende in modo regolare e non segue la curvatura. La cubica segue la curvatura. La curva di grado 12 si piega per passare vicino ai punti di addestramento. Tra 180 e 200 cavalli, dove ci sono poche auto di addestramento, sale fuori dal grafico fino a 433 miglia per gallone, rientra a 200 e poi precipita sotto zero.'

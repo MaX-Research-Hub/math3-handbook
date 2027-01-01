@@ -1,0 +1,5 @@
+'$\text{CV error}$': '$\text{errore CV}$'
+'min': 'min'
+'one SE': 'un ES'
+alt:
+  c5-msel-cv-curve: 'L''errore di validazione incrociata a 10 blocchi del lasso dei vini rispetto al peso, che cala verso destra su scala logaritmica da 0,39 a 0,00039. L''errore scende da 0,66 al peso massimo, si appiattisce intorno a 0,42 e raggiunge il suo minimo, 0,422, a lam = 0,0042, con barre di un errore standard, 0,013. Una linea tratteggiata a 0,435 incontra per la prima volta la curva a lam = 0,045, la scelta della regola di un errore standard.'

@@ -1,0 +1,7 @@
+'$\text{weight (1000 lb)}$': '$\text{peso (1000 lb)}$'
+'$\text{mpg}$': '$\text{mpg}$'
+'USA': 'USA'
+'Europe': 'Europa'
+'Japan': 'Giappone'
+alt:
+  c5-linm-interaction: 'Diagramma a dispersione della percorrenza rispetto al peso, con le automobili in tre colori per regione e una retta per ciascuna regione sul proprio intervallo di pesi. La retta delle 245 automobili statunitensi va da 1800 a 5140 libbre con pendenza -6,85 miglia per gallone per 1000 libbre. La retta delle 68 automobili europee, da 1825 a 3820 libbre, ha una pendenza quasi identica e si trova circa 1,1 sopra di essa. La retta delle 79 automobili giapponesi, da 1613 a 2930 libbre, è più ripida, con pendenza -10,7, ed è la più alta all''estremità dei pesi leggeri.'

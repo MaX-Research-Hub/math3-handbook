@@ -1,0 +1,5 @@
+'$\text{degree}$': '$\text{grado}$'
+'AIC': 'AIC'
+'BIC': 'BIC'
+alt:
+  c5-msel-criteria: 'AIC e BIC in funzione del grado da 1 a 10 per tutte le 392 automobili. Entrambi calano bruscamente dal grado 1 (AIC 2363,3 e BIC 2375,2) al grado 2. Il BIC è minimo al grado 2, con 2290,2, poi cresce costantemente fino a 2317,3 al grado 10. L''AIC mantiene una valle piatta ed è minimo al grado 7, con 2265,2.'

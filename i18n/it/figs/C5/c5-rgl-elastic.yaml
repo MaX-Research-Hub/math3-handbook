@@ -1,0 +1,3 @@
+'elastic net': 'elastic net'
+alt:
+  c5-rgl-elastic: 'Tre curve chiuse attorno all''origine, tutte passanti per i punti (1, 0), (0, 1), (-1, 0) e (0, -1). La più interna è il quadrato ruotato di 45 gradi, la palla l1. La più esterna è la circonferenza unitaria. La palla dell''elastic net si trova in mezzo tra le due: ha gli spigoli nei quattro punti sugli assi e lati curvi che si gonfiano verso l''esterno.'

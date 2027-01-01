@@ -1,0 +1,5 @@
+'$\text{outlier}$': '$\text{anomalo}$'
+'without': 'senza'
+'with': 'con'
+alt:
+  c5-eym-outlier: 'Un diagramma a dispersione con 50 punti grigi disposti in una sottile nuvola lungo una retta che sale di circa 30 gradi, e un punto colorato ben più in basso, in (2, -12). Una linea continua che attraversa la nuvola a 33 gradi è la prima direzione senza il valore anomalo. Una linea tratteggiata a 56 gradi, ruotata verso il valore anomalo, è la prima direzione con esso.'

@@ -1,0 +1,6 @@
+'$\text{bill length (mm)}$': '$\text{lunghezza del becco (mm)}$'
+'$\text{bill depth (mm)}$': '$\text{profondità del becco (mm)}$'
+'(a)~species hidden': '(a)~specie nascoste'
+'(b)~three k-means clusters': '(b)~tre cluster di k-means'
+alt:
+  c5-kmc-opening: 'Due diagrammi a dispersione degli stessi 342 pinguini, lunghezza del becco in orizzontale e profondità del becco in verticale. A sinistra tutti gli uccelli sono punti grigi e si vedono due o tre ammassi poco definiti. A destra ogni uccello ha il segno del proprio gruppo: punti pieni per i becchi corti, punti vuoti per i becchi lunghi e profondi, croci per i becchi lunghi e poco profondi. Gli anelli contrassegnano 29 uccelli, per la maggior parte dove si incontrano i punti pieni e quelli vuoti.'

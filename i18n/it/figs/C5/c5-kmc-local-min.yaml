@@ -1,0 +1,4 @@
+'(a)~a local minimum, $W = 377.35$': '(a)~un minimo locale, $W = 377.35$'
+'(b)~the global minimum, $W = 76.67$': '(b)~il minimo globale, $W = 76.67$'
+alt:
+  c5-kmc-local-min: 'Due riquadri degli stessi 100 punti in quattro gruppi rotondi agli angoli di un rettangolo. A sinistra: due centri dividono il gruppo in basso a sinistra, un centro si trova nel gruppo in alto a sinistra e un centro si trova nel vuoto al centro del lato destro, cosicché i due gruppi di destra formano un unico cluster; il costo è 377,35. A destra: un centro in ogni gruppo, con costo 76,67.'

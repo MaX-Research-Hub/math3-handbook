@@ -1,0 +1,2 @@
+alt:
+  c5-clf-knn: 'Tre riquadri quadrati con gli stessi 200 punti, punti pieni in basso a sinistra e punti vuoti in alto a destra. In ciascuno, un''area colorata indica dove la regola assegna la classe 1, e una diagonale tratteggiata indica il confine di Bayes. Per k = 1 l''area colorata ha un bordo frastagliato, con isole attorno a singoli punti. Per k = 5 il bordo è più regolare, e per k = 25 è vicino alla linea tratteggiata.'

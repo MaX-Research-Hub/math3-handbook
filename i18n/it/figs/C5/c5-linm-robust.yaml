@@ -1,0 +1,4 @@
+'$\text{Huber}$': '$\text{Huber}$'
+'$\text{least squares}$': '$\text{minimi quadrati}$'
+alt:
+  c5-linm-robust: 'Diagramma a dispersione di dati simulati con x da 0 a 10 in orizzontale e y da -1,2 a 7,3 in verticale. Trentacinque punti grigi crescono lungo una retta da circa 2 per x = 0 a circa 7 per x = 10. Cinque punti vuoti si trovano vicino a 0 per x da 7,5 a 9,5. Una retta dei minimi quadrati tratteggiata, 2,43 + 0,283 x, viene tirata verso il basso dai punti vuoti e passa sotto la maggior parte dei punti grigi a destra. La retta di Huber colorata, 1,90 + 0,470 x, segue invece i punti grigi.'

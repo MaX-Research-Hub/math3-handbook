@@ -1,0 +1,2 @@
+alt:
+  c5-gmm-convergence: 'Due grafici del divario rispetto alla log-verosimiglianza finale, in scala logaritmica, rispetto al passo. A sinistra, per due gruppi distanti 4: il divario decresce lungo una retta da circa 100 a 10 alla meno 12 in 50 passi, e attraversa il livello tratteggiato 10 alla meno 6 al passo 26. A destra, per due gruppi distanti 1,5: dopo un calo nel primo passo il divario resta vicino a 0,2 per alcune centinaia di passi, poi decresce lungo una retta quasi piatta e attraversa 10 alla meno 6 solo al passo 2288, su 3382.'

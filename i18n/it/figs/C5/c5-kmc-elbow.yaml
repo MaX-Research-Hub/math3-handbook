@@ -1,0 +1,5 @@
+'(a)~within-cluster sum of squares': '(a)~quadrati entro i cluster'
+'(b)~mean silhouette': '(b)~silhouette media'
+'(c)~gap statistic': '(c)~statistica gap'
+alt:
+  c5-kmc-elbow: 'Tre grafici piccoli rispetto a k da 1 a 8. A sinistra: la somma dei quadrati entro i cluster scende da 1364 a k = 1 a 564 a k = 2 e a 378 a k = 3, poi lentamente a 171; il gomito è a k = 2 oppure 3. Al centro: la silhouette media è massima, 0,53, a k = 2 e scende a 0,29 a k = 8. A destra: la statistica gap sale da 0,52 a un plateau piatto vicino a 1,58 per k da 5 a 8, con barre di errore brevi. Gli anelli contrassegnano k = 2 nel grafico centrale e k = 5, la scelta della regola della statistica gap, a destra.'

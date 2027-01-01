@@ -1,0 +1,10 @@
+'bill length': 'lungh. becco'
+'32.1 to 59.6 mm': 'da 32.1 a 59.6 mm'
+'bill depth': 'prof. becco'
+'13.1 to 21.5 mm': 'da 13.1 a 21.5 mm'
+'flipper': 'pinna'
+'172 to 231 mm': 'da 172 a 231 mm'
+'body mass': 'massa'
+'2700 to 6300 g': 'da 2700 a 6300 g'
+alt:
+  c5-dmx-scatter-matrix: 'Griglia 4 per 4 di celle per lunghezza del becco, profondità del becco, lunghezza del pinna e massa corporea. Le celle sulla diagonale riportano i nomi delle variabili e i loro intervalli. Le sei celle sotto la diagonale sono diagrammi di dispersione dei 342 uccelli, con un punto, un triangolo o un quadrato per ciascuna specie. Le sei celle sopra la diagonale danno le correlazioni, da -0,58 a 0,87. La lunghezza del pinna e la massa corporea sono quasi allineate lungo una retta.'

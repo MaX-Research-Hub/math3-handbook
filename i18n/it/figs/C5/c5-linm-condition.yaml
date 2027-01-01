@@ -1,0 +1,4 @@
+'$\text{raw powers}$': '$\text{potenze grezze}$'
+'$\text{mapped onto } [-1, 1]$': '$\text{portate su } [-1, 1]$'
+alt:
+  c5-linm-condition: 'Grafico del logaritmo in base 10 del numero di condizionamento, da 0 a 28 in verticale, rispetto al grado, da 1 a 10 in orizzontale. I punti per le potenze non trasformate dei cavalli seguono una retta da 322 al grado 1 fino a 7,0 volte 10 alla 26 al grado 10, e attraversano una linea tratteggiata a 9,0 volte 10 alla 15, il reciproco dell''unità di arrotondamento, tra i gradi 6 e 7. I punti per i cavalli riportati nell''intervallo da -1 a 1 crescono lentamente da 2,77 a circa 4100.'

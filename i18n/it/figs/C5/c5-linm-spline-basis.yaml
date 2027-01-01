@@ -1,0 +1,3 @@
+'$\text{horsepower}$': '$\text{potenza (hp)}$'
+alt:
+  c5-linm-spline-basis: 'Un grafico con sette curve, quasi tutte a campana, disegnate in funzione della potenza da 46 a 230, con valori da 0 a 1. Linee verticali tratteggiate indicano i nodi 46, 75, 93, 125 e 230. La prima curva parte da 1 all''estremità sinistra e l''ultima arriva a 1 all''estremità destra; ciascuna delle altre curve sale da 0 e torna a 0 su al massimo quattro intervalli tra i nodi. In ogni punto la somma delle sette altezze è 1.'

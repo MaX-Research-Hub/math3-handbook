@@ -1,0 +1,5 @@
+'bias squared': 'distorsione al quadrato'
+'sum': 'somma'
+'variance': 'varianza'
+alt:
+  c5-msel-knn: 'Tre curve in funzione di k da 1 a 50. La varianza 0,25/k scende da 0,25 verso 0. Il quadrato della distorsione parte vicino a 0, resta piccolo fino a circa k = 10, poi sale fino a 1,02 per k = 50. La loro somma cala da 0,26 fino al valore minimo 0,049 per k = 9 e poi cresce seguendo la distorsione.'

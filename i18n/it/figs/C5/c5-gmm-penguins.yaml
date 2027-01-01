@@ -1,0 +1,4 @@
+'$\text{bill length (mm)}$': '$\text{lunghezza del becco (mm)}$'
+'$\text{bill depth (mm)}$': '$\text{profondità del becco (mm)}$'
+alt:
+  c5-gmm-penguins: 'Un diagramma a dispersione dei 342 pinguini, con la lunghezza del becco sulle ascisse e la profondità del becco sulle ordinate, in tre gruppi: becchi corti e profondi a sinistra con punti pieni, becchi lunghi e profondi in alto a destra con punti vuoti, e becchi lunghi e poco profondi in basso a destra con croci. Cinque anelli contrassegnano gli uccelli il cui gruppo non corrisponde alla loro specie, e otto quadrati contrassegnano gli uccelli incerti. Tutti si trovano dove si incontrano i punti pieni e i punti vuoti, a lunghezze del becco comprese tra circa 41 e 46 mm. Un''ellisse tratteggiata del colore di ogni gruppo circonda il relativo gruppo.'

@@ -1,0 +1,5 @@
+'Gaussian': 'gaussiana'
+'signs': 'segni'
+'the lemma': 'il lemma'
+alt:
+  c5-jll-distortion: 'Un grafico della distorsione in funzione di k da 10 a 400, con scala verticale logaritmica da 0,25 a 4. La linea piena della matrice gaussiana e la linea a tratti e punti della matrice dei segni scendono insieme da circa 3 a k = 10 fino a circa 0,35 a k = 400. La curva tratteggiata del lemma parte da 1 a k = 180 e scende a 0,47 a k = 400, restando al di sopra di entrambe le linee. Una linea punteggiata indica la distorsione 0,5 e una linea verticale indica k = 360.'

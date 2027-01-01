@@ -1,0 +1,5 @@
+'(a)~single linkage, ARI = 1': '(a)~singolo, ARI = 1'
+'(b)~complete linkage, ARI = 0.206': '(b)~completo, ARI = 0.206'
+'(c)~Ward linkage, ARI = 0.298': '(c)~di Ward, ARI = 0.298'
+alt:
+  c5-kmc-linkage: 'Tre riquadri con gli stessi punti: due lunghe strisce orizzontali a sinistra e un gruppo rotondo a destra. Il collegamento singolo trova le due strisce e il gruppo rotondo, mentre il collegamento completo e quello di Ward dividono entrambe le strisce in una parte sinistra e una parte centrale; il collegamento completo unisce inoltre le estremità destre delle due strisce al gruppo rotondo, mentre il collegamento di Ward lascia il gruppo rotondo intero.'

@@ -1,0 +1,2 @@
+alt:
+  c5-mcp-als: 'Sessanta curve decrescenti lungo l''intervallo da 1 a 100, venti per ogni numero di colonne, con lo scarto dal valore ottimo del problema convesso su scala logaritmica. Tutte partono vicino a 10^5. Le curve relative a 12 colonne si appiattiscono tutte insieme a 363. Le curve relative a 16 colonne, il rango della soluzione, si allargano a ventaglio: la maggior parte scende sotto 10^-2, alcune restano più a lungo su un altopiano e terminano vicino a 1. Le curve relative a 20 colonne restano insieme e terminano sotto 10^-2.'

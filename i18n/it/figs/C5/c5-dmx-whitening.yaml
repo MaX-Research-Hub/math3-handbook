@@ -1,0 +1,6 @@
+'$\text{wait}$': '$\text{attesa}$'
+'$\text{duration}$': '$\text{durata}$'
+'(a)~before, in minutes': '(a)~prima, in minuti'
+'(b)~after whitening': '(b)~dopo lo sbiancamento'
+alt:
+  c5-dmx-whitening: 'Due diagrammi a dispersione. A sinistra, le eruzioni con tempo di attesa da 43 a 108 minuti sull''asse orizzontale e durata da 0,8 a 5,5 minuti sull''asse verticale: attese brevi corrispondono a durate lunghe, e un''ellisse inclinata circonda la maggior parte dei punti. A destra, i punti standardizzati formano una nube circolare attorno all''origine dentro una circonferenza di raggio 2.'

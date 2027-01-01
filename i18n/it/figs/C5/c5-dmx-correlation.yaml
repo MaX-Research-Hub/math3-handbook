@@ -1,0 +1,13 @@
+'1 fixed acidity': '1 acidità fissa'
+'2 volatile acidity': '2 acidità volatile'
+'3 citric acid': '3 acido citrico'
+'4 residual sugar': '4 zuccheri residui'
+'5 chlorides': '5 cloruri'
+'6 free sulfur dioxide': '6 SO$_2$ libera'
+'7 total sulfur dioxide': '7 SO$_2$ totale'
+'8 density': '8 densità'
+'9 pH': '9 pH'
+'10 sulphates': '10 solfati'
+'11 alcohol': '11 alcol'
+alt:
+  c5-dmx-correlation: 'Griglia 11 per 11 di celle colorate per le correlazioni delle misure del vino, con i nomi a sinistra e i numeri da 1 a 11 in alto. La diagonale è blu scuro. La maggior parte delle altre celle è chiara. Le più scure sono: acidità fissa con acido citrico e con densità, 0,67; anidride solforosa libera con anidride solforosa totale, 0,67; e acidità fissa con pH, -0,68, in arancione.'

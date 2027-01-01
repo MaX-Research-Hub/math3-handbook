@@ -1,0 +1,3 @@
+'$\text{fraction observed}$': '$\text{frazione osservata}$'
+alt:
+  c5-mcp-phase: 'Una griglia di celle, con la frazione osservata da 0,1 a 0,9 in orizzontale e il rango da 1 a 6 in verticale. Le celle scure, dove tutte e cinque le matrici vengono ricostruite, occupano il lato destro, mentre quelle vuote, senza ricostruzione, il lato sinistro. Il confine tra loro si sposta verso destra al crescere del rango, da 0,5 per rango 1 a 0,9 per rango 6. Una curva tratteggiata, il numero di gradi di libertà, va da circa 0,03 a 0,39, a sinistra del confine.'

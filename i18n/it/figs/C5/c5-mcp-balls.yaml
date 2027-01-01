@@ -1,0 +1,5 @@
+'(a)~diagonal matrices': '(a)~matrici diagonali'
+'rank one': 'rango uno'
+'(b)~trace $\tfrac12$': '(b)~traccia $\tfrac12$'
+alt:
+  c5-mcp-balls: 'Due riquadri. A sinistra, nel piano degli elementi diagonali, un quadrato colorato con vertici sugli assi, la palla nucleare, dentro la circonferenza unitaria, la palla di Frobenius, dentro un quadrato tratteggiato, la palla spettrale. Gli assi, le matrici di rango uno, passano per i vertici del quadrato colorato. A destra, per traccia pari a un mezzo, una piccola circonferenza di matrici di rango uno dentro un disco colorato di raggio un mezzo, la palla nucleare, dentro due dischi più grandi di raggio 0,66 e 0,75, le palle di Frobenius e spettrale.'

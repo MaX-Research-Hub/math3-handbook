@@ -1,0 +1,4 @@
+'random seeds': 'centri a caso'
+'k-means++': 'k-means++'
+alt:
+  c5-kmc-plusplus: 'Due diagrammi a scatola su scala logaritmica da 1 a 300, il rapporto fra il costo e l''ottimo. Centri iniziali a caso: una scatola alta da circa 31 a 92 con la mediana vicino a 58, baffi da 1 a 176 e punti distribuiti su tutto l''intervallo. k-means++: la scatola si riduce a una linea in 1, dove si trovano 94 dei 100 punti; sei punti si collocano fra circa 19 e 23.'

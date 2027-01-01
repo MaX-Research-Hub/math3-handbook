@@ -1,0 +1,5 @@
+'Gentoo': 'Gentoo'
+'Adelie': 'Adelie'
+'Chinstrap': 'Chinstrap'
+alt:
+  c5-clf-fisher: 'Un diagramma a dispersione di 342 pinguini su due assi. Le croci dei Gentoo formano una nuvola a sinistra attorno a (-5, 0). I punti pieni degli Adelie si trovano sulla destra attorno a (3, -1), e i punti vuoti dei Chinstrap stanno sopra di essi attorno a (2, 3). Quattro punti vicini al confine tra le nuvole di Adelie e Chinstrap sono cerchiati.'

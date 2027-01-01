@@ -1,0 +1,6 @@
+'$\text{RMSE}$': '$\text{RMSE}$'
+'hidden': 'nascosti'
+'observed': 'osservati'
+'column means': 'medie di colonna'
+alt:
+  c5-mcp-path: 'Due curve decrescenti dell''errore al variare della penalizzazione, in scala logaritmica da 2 a 216, lette da destra a sinistra. L''errore sugli elementi nascosti scende da 4,0 a 3,2 ed è piatto per penalizzazioni inferiori a 25. L''errore sugli elementi osservati scende da 3,8 a vicino a 0. Una linea tratteggiata a 4,3 indica le medie di colonna.'

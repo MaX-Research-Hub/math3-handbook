@@ -1,0 +1,4 @@
+'$\text{wait (min)}$': '$\text{attesa (min)}$'
+'$\text{count}$': '$\text{numero}$'
+alt:
+  c5-gmm-opening: 'Istogramma di 299 attese comprese tra 40 e 112 minuti, con classi di ampiezza 4 minuti. Presenta due gobbe: una più piccola intorno ai 54 minuti e una più grande intorno agli 80 minuti, con poche attese vicino a 65. Una curva continua segue entrambe le gobbe. Due curve tratteggiate sotto di essa sono le due componenti normali. Una singola curva a campana tratteggiata con il massimo intorno ai 72 minuti è troppo bassa su entrambe le gobbe e troppo alta nella depressione tra loro.'

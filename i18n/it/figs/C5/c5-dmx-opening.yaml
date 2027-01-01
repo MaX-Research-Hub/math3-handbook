@@ -1,0 +1,7 @@
+'$\text{bill (mm)}$': '$\text{becco (mm)}$'
+'$\text{flipper (mm)}$': '$\text{pinna (mm)}$'
+'Adelie': 'Adelie'
+'Chinstrap': 'Chinstrap'
+'Gentoo': 'Gentoo'
+alt:
+  c5-dmx-opening: 'Un diagramma a dispersione con 342 punti, con la lunghezza del becco da 32 a 60 mm in orizzontale e la lunghezza del pinna da 172 a 231 mm in verticale. Appaiono tre gruppi. Gli Adelie, punti pieni, hanno becchi corti e pinne corte. I Chinstrap, punti vuoti, hanno becchi lunghi e pinne corte. I Gentoo, croci, hanno becchi lunghi e pinne lunghe.'

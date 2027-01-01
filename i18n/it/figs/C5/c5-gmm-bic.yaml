@@ -1,0 +1,4 @@
+'(a)~Old Faithful': '(a)~Old Faithful'
+'(b)~penguins': '(b)~pinguini'
+alt:
+  c5-gmm-bic: 'Due piccoli grafici del BIC in funzione del numero di componenti k da 1 a 5. A sinistra, Old Faithful: il BIC cala bruscamente da 2410 per k = 1 a 2152 per k = 2, poi lentamente fino al suo valore minimo 2112 per k = 4, cerchiato, e risale a 2125 per k = 5. A destra, pinguini: il BIC cala da 3114 per k = 1 a 2583 per k = 2 e al suo valore minimo 2550 per k = 3, cerchiato, poi risale a 2588 e 2637.'

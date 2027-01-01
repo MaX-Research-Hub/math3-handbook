@@ -1,0 +1,8 @@
+'$\text{horsepower}$': '$\text{potenza (hp)}$'
+'$\text{mpg}$': '$\text{mpg}$'
+'degree 1': 'grado 1'
+'degree 2': 'grado 2'
+'degree 5': 'grado 5'
+'degree 10': 'grado 10'
+alt:
+  c5-linm-polynomial: 'Diagramma a dispersione di 392 automobili, con la potenza da 46 a 230 cavalli sull''asse orizzontale e miglia per gallone da 9 a 46,6 sull''asse verticale, e quattro curve di regressione. La retta di grado 1 non segue la curvatura dei punti grigi: sta sotto di essi a entrambe le estremità e sopra al centro. Le curve di grado 2, 5 e 10 seguono la curvatura e restano entro 1,5 miglia per gallone l''una dall''altra tra 80 e 180 cavalli. Alle estremità, dove ci sono poche automobili, si separano: a 46 cavalli danno 38,1, 35,0 e 32,7, e a 230 cavalli 14,8, 16,4 e 14,8.'

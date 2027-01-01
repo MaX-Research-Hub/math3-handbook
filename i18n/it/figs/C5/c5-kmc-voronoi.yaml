@@ -1,0 +1,2 @@
+alt:
+  c5-kmc-voronoi: 'Un rettangolo diviso in tre celle convesse da confini rettilinei. Ogni cella contiene un punto grande, il suo centro: in basso a sinistra, in basso a destra e in alto. I sessanta punti portano il segno della loro cella: 20 punti pieni nella cella in basso a sinistra, 25 punti vuoti nella cella a destra, 15 croci nella cella in alto. Un piccolo quadrato vuoto in ogni cella segna la media dei suoi punti, un po'' discostata dal centro.'

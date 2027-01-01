@@ -1,0 +1,4 @@
+'Kaiser': 'Kaiser'
+'parallel analysis': 'analisi parallela'
+alt:
+  c5-eym-scree: 'Grafico di 30 punti colorati, le varianze delle componenti delle cifre rispetto al loro numero. Calano rapidamente da 179 a 59 nelle prime sei componenti e poi lentamente fino a circa 5. Una curva grigia tratteggiata, la curva dell''analisi parallela, cala lentamente da 47 a circa 19 e attraversa i punti tra la componente 9 e la 10. Una linea grigia orizzontale a 18,8, la retta di Kaiser, li attraversa tra la componente 14 e la 15.'

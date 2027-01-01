@@ -1,0 +1,3 @@
+'$\text{ratio}$': '$\text{rapporto}$'
+alt:
+  c5-dmx-concentration: 'Una curva decrescente su assi log-log, con la dimensione da 2 a 1000 in orizzontale e il rapporto tra la distanza massima e la minima da 1 a 100 in verticale, con una banda colorata attorno ad essa. Il rapporto è circa 16 a dimensione 2, 2,6 a 10, 1,3 a 100 e 1,09 a 1000, e la banda si stringe man mano che la curva scende.'

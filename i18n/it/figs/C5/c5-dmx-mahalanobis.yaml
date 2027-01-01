@@ -1,0 +1,4 @@
+'$z_{\text{wait}}$': '$z_{\text{att}}$'
+'$z_{\text{dur}}$': '$z_{\text{dur}}$'
+alt:
+  c5-dmx-mahalanobis: 'Un diagramma a dispersione di 221 punti in unità standardizzate, disposti dall''alto a sinistra al basso a destra. Attorno all''origine ci sono due circonferenze tratteggiate di raggio 1 e 2, e due ellissi inclinate per la distanza di Mahalanobis 1 e 2, allungate lungo la diagonale discendente. Il punto A, in alto a destra, si trova sulla circonferenza esterna ma ben fuori dalle ellissi. Il punto B, in basso a destra, si trova sulla stessa circonferenza e dentro l''ellisse esterna.'

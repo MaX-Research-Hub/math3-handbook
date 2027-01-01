@@ -1,0 +1,4 @@
+'$\text{horsepower}$': '$\text{potenza (hp)}$'
+'$\text{mpg}$': '$\text{mpg}$'
+alt:
+  c5-krn-ridge: 'Diagramma a dispersione di 392 automobili, con la potenza da 46 a 230 cavalli sull''asse orizzontale e le miglia per gallone sull''asse verticale. Tre curve adattate. La curva di ampiezza 2 oscilla da automobile a automobile. La curva tratteggiata di ampiezza 20 scende da 33,2 a 46 cavalli a 12,5 vicino a 206 e risale a 15,9 a 230. La curva di ampiezza 100 scende da 35,3 a 12,9 vicino a 187 e termina a 14,4, una curva dolce.'

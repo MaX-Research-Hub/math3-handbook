@@ -1,0 +1,5 @@
+'singular values': 'valori singolari'
+'hard': 'rigida'
+'soft': 'morbida'
+alt:
+  c5-mcp-svt: 'Tre successioni con indice da 1 a 64. I valori singolari calano da 309 fino a vicino a 0. Una linea tratteggiata indica la soglia 106. La soglia rigida conserva i primi 33 valori e pone a zero gli altri. La soglia morbida abbassa i primi 33 di 106, portandoli da 203 a vicino a 0, e pone a zero gli altri.'

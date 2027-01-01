@@ -1,0 +1,2 @@
+alt:
+  c5-jll-chi: 'Grafico di k, da 2 a 400, su scala logaritmica da 1e-10 a 2. Per eps = 0,25 la coda esatta, una linea continua, scende da circa 0,8 a circa 0,0005, restando sotto la sua maggiorazione tratteggiata, che scende da 1,9 a circa 0,01. Per eps = 0,5 la linea continua scende da circa 0,6 a circa 3e-10 e la sua maggiorazione tratteggiata da 1,8 a circa 1e-7. Sulla scala logaritmica ogni maggiorazione è vicina a una retta, tanto più ripida quanto più grande è eps.'

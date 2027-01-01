@@ -1,0 +1,2 @@
+alt:
+  c5-clf-separation: 'Due riquadri. A sinistra: 20 punti pieni attorno all''origine e 20 punti vuoti attorno a (2, 2), con una retta tra loro che non attraversa alcun punto. A destra: una curva della log-verosimiglianza in funzione di t da 0 a 8, che cresce rapidamente da -27,73 e si appiattisce sotto 0.'

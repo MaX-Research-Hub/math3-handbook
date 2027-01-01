@@ -1,0 +1,5 @@
+'$\text{CV error}$': '$\text{errore CV}$'
+'selection inside the folds': 'scelta dentro i blocchi'
+'selection outside the folds': 'scelta fuori dai blocchi'
+alt:
+  c5-msel-pitfall: 'Tasso di errore in funzione del numero m di caratteristiche selezionate, su scala logaritmica, con m = 1, 2, 5, 10, 20, 50 e 100. Una linea tratteggiata a 0,5 rappresenta l''errore vero. Con le caratteristiche scelte all''interno dei blocchi, la stima resta vicina a 0,5 per ogni valore di m. Con le caratteristiche scelte una sola volta su tutte le righe, la stima scende da 0,307 a m = 1 a 0,010 a m = 100.'

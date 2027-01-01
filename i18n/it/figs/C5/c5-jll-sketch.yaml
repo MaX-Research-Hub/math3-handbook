@@ -1,0 +1,4 @@
+'(a)~simulated, $n = 5000$, $p = 10$': '(a)~simulati, $n = 5000$, $p = 10$'
+'(b)~red wines, $n = 1599$, $p = 12$': '(b)~vini rossi, $n = 1599$, $p = 12$'
+alt:
+  c5-jll-sketch: 'Due riquadri con i rapporti in funzione del numero m di righe dello sketch, su scala logaritmica. A sinistra, il problema simulato con m da 20 a 800: i punti si distribuiscono tra 1,1 e 1,8 per m = 20 e si avvicinano a 1 al crescere di m, mentre la linea centrale scende da 1,45 a 1,01. A destra, i vini con m da 25 a 400: lo stesso andamento, con la linea centrale che scende da circa 1,37 a 1,01.'

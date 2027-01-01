@@ -45,7 +45,7 @@ Il coefficiente del peso passa da $-7.65$ a $-5.79$ quando entra la potenza, per
 - Un valore anomalo può trascinare dove vuole un adattamento ai minimi quadrati (@sec:linm-robust).
 - Un acquirente potrebbe interessarsi alle peggiori automobili di un dato peso, non di quella media (@sec:linm-quantile).
 
-::: check chk:linm-opening 
+::: check chk:linm-opening
 1. Quale percorrenza dà l'@eq:linm-line per un'automobile di 4000 libbre?
 2. Perché i residui di un modello con intercetta sommano a 0?
 3. Perché il coefficiente del peso può cambiare quando entra la potenza nel modello?

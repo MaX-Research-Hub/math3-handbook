@@ -13,7 +13,7 @@ Fissa $x \ne 0$ in $\mathbb{R}^d$ e una proiezione casuale gaussiana $f$. Questa
 Siano $g_1, \dots, g_k$ le righe di $G$. L'elemento $i$ di $Gx$ è $g_i^{\mathsf T} x = \sum_j x_j g_{ij}$, una funzione lineare di variabili normali standard indipendenti. Per il @thm:normal-affine è normale con media 0 e varianza $\sum_j x_j^2 = \lVert x \rVert^2$. Le righe sono indipendenti, quindi anche le $k$ componenti sono indipendenti. Quindi
 $$ Q = \frac{\lVert Gx \rVert^2}{\lVert x \rVert^2} = \sum_{i=1}^k \Big( \frac{g_i^{\mathsf T} x}{\lVert x \rVert} \Big)^2 \sim \chi^2(k) , \qquad \frac{\lVert f(x) \rVert^2}{\lVert x \rVert^2} = \frac{Q}{k} . $$ {#eq:jll-chi}
 
-Per la @prop:sdist-chi-squared-mgf, $Q$ ha media $k$ e varianza $2k$, quindi $Q/k$ ha deviazione standard $\sqrt{2/k}$. I 2000 rapporti di ogni istogramma della @fig:jll-opening usano la stessa matrice $G$, quindi non sono indipendenti, ma ciascuno ha la legge di $Q/k$.
+Per la @prop:sdist-chi-squared-mgf, $Q$ ha media $k$ e varianza $2k$, quindi $Q/k$ ha deviazione standard $\sqrt{2/k}$. I 2000 rapporti di ogni istogramma all'inizio del capitolo usano la stessa matrice $G$, quindi non sono indipendenti, ma ciascuno ha la legge di $Q/k$.
 
 ## La coda della media chi-quadrato
 

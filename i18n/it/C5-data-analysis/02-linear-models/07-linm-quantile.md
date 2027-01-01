@@ -32,7 +32,7 @@ Siano $y_1, \ldots, y_n$ reali, con statistiche d'ordine $y_{(1)} \le \cdots \le
 ::: proof
 1. Ciascun termine $q \mapsto \rho_\tau(y_i - q)$ è convesso e lineare a tratti, con pendenza $-\tau$ per $q < y_i$ e $1 - \tau$ per $q > y_i$. Quindi $f$ è convessa e ha derivate laterali ovunque. Quando $q$ si sposta a destra, i termini con $y_i \le q$ crescono con pendenza $1 - \tau$ e i termini con $y_i > q$ decrescono con pendenza $\tau$. Quindi
 $$ f'_+(q) = (1 - \tau)\, \#\{y_i \le q\} - \tau\, \#\{y_i > q\} = \#\{y_i \le q\} - n\tau , $$
-e allo stesso modo $f'_-(q) = \#\{y_i < q\} - n\tau$. Una funzione convessa di una variabile ha un minimo in $q$ se e solo se $f'_-(q) \le 0 \le f'_+(q)$, che è la condizione della parte 1. Nelle parole del Capitolo 2 di C4, $0$ è un [[subgradient]] di $f$ in $q$.
+e allo stesso modo $f'_-(q) = \#\{y_i < q\} - n\tau$. Una funzione convessa di una variabile ha un minimo in $q$ se e solo se $f'_-(q) \le 0 \le f'_+(q)$, che è la condizione della parte 1. Nelle parole del Capitolo 2 di C4, $0$ è un [[subgradient|subgradiente]] di $f$ in $q$.
 2. Sia $k = \lceil n\tau \rceil$ e $q = y_{(k)}$. Al più $k - 1 < n\tau$ valori sono sotto $q$, e almeno $k \ge n\tau$ valori sono al più $q$, quindi la parte 1 vale. Se due punti $q < q'$ minimizzano, allora $f$ è costante su $[q, q']$, quindi $f'_+(r) = 0$ per un certo $r$ tra loro, e $n\tau = \#\{y_i \le r\}$ è intero. Se $n\tau = k$, la parte 1 vale esattamente per i $q$ con al più $k$ valori sotto e almeno $k$ valori al più $q$, che è $[y_{(k)}, y_{(k+1)}]$.
 :::
 

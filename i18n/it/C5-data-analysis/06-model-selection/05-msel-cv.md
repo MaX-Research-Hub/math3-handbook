@@ -30,7 +30,7 @@ Input: i dati, il numero di blocchi $k$, un seme e una regola di adattamento.
 6. restituisci il totale diviso per $n$, e $e_1, \dots, e_k$
 :::
 
-La funzione `KFold` di `examples/C5/selection/selection.go` realizza le righe 3–6. La sua regola di adattamento riceve le righe di addestramento e restituisce la perdita su una riga tenuta da parte:
+La funzione `KFold` di `examples/C5/selection/selection.go` realizza le righe da 3 a 6. La sua regola di adattamento riceve le righe di addestramento e restituisce la perdita su una riga tenuta da parte:
 
 ```go file=examples/C5/selection/selection.go region=kfold
 n := len(fold)
@@ -96,7 +96,7 @@ Input: $X$, $y$, $\Omega$ e $\lambda$ con $A = X^{\mathsf T} X + \lambda\Omega$ 
 5. restituisci $\frac{1}{n} \sum_i r_i^2$
 :::
 
-Le funzioni `FitPenalized` e `LOOShortcut` realizzano le righe 1–3 e le righe 4 e 5. Il test `TestLOOShortcut` adatta una regressione ridge di grado 10 a tutte le 392 automobili, con $\lambda = 1$ e l'intercetta non penalizzata. I 392 residui della scorciatoia coincidono con 392 riadattamenti espliciti entro $10^{-9}$.
+Le funzioni `FitPenalized` e `LOOShortcut` realizzano le righe da 1 a 3 e le righe 4 e 5. Il test `TestLOOShortcut` adatta una regressione ridge di grado 10 a tutte le 392 automobili, con $\lambda = 1$ e l'intercetta non penalizzata. I 392 residui della scorciatoia coincidono con 392 riadattamenti espliciti entro $10^{-9}$.
 
 ::: pitfall pit:msel-knn-shortcut (La scorciatoia non funziona per i primi vicini)
 L'adattamento dei k primi vicini nei punti del disegno è un lisciatore lineare. Con punti del disegno distinti, la riga $i$ è il proprio primo vicino, quindi $S_{ii} = 1/k$. Ma l'adattamento non minimizza un criterio come l'@eq:msel-penalized, e gli insiemi di vicini cambiano quando si omette la riga $i$. Il secondo membro dell'@eq:msel-loocv-shortcut è allora il residuo rispetto alla media delle $k - 1$ altre righe più prossime, non delle $k$ più prossime (@exr:msel-knn-shortcut).

@@ -1,0 +1,3 @@
+'mean': 'media'
+alt:
+  c1-dls-growth: 'Grafico del fattore di crescita in funzione di n da 10 a 100, entrambe le scale in potenze di dieci. Per ogni n una colonna di 100 puntini piccoli si trova tra 1 e 9, e la linea delle medie sale dolcemente da circa 1,6 per n = 10 a circa 5,4 per n = 100. Una curva in colore relativa alla matrice di Wilkinson cresce rapidamente da 512 per n = 10 e lascia il grafico in alto, a 10^10, vicino a n = 34.'

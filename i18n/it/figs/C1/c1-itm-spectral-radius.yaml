@@ -1,0 +1,5 @@
+'Jacobi': 'Jacobi'
+'Gauss-Seidel': 'Gauss-Seidel'
+'optimal SOR': 'SOR ottimale'
+alt:
+  c1-itm-spectral-radius: 'Grafico su scale logaritmiche di uno meno il raggio spettrale in funzione della larghezza della maglia h, da 10^-3 a circa 0,25. Tre rette: la più bassa, relativa al metodo di Jacobi, ha pendenza 2; la retta di Gauss-Seidel le è parallela e si trova un fattore 2 più in alto; la retta SOR, in colore, ha pendenza 1 e per h piccolo sta ben sopra entrambe. I punti calcolati per h = 1/4, 1/8 e 1/16 stanno sulle rette.'

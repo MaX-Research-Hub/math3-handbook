@@ -1,0 +1,5 @@
+'$\text{evaluations}$': '$\text{valutazioni}$'
+'$\text{Aitken}$': '$\text{Aitken}$'
+'$\text{Steffensen}$': '$\text{Steffensen}$'
+alt:
+  c1-nle-aitken: 'Grafico dell''errore in funzione del numero di valutazioni del coseno, da 0 a 40, su scala logaritmica in potenze di dieci da 10^-17 a 1. L''iterazione di punto fisso (linea continua) decresce lungo una retta fino a circa 10^-7 a 40 valutazioni. I valori di Aitken (linea tratteggiata) decrescono più rapidamente, fino a circa 10^-13 a 40 valutazioni. Il metodo di Steffensen (linea con i punti) scende a 10^-16 entro 8 valutazioni.'

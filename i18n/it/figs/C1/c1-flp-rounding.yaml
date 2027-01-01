@@ -1,0 +1,2 @@
+alt:
+  c1-flp-rounding: 'Una nuvola di 1200 punti con ascissa da 1 a 8 e ordinate comprese tra 0 e 1. Su ogni intervallo [1, 2), [2, 4) e [4, 8) una curva scende da 1 a 1/2; i punti riempiono uniformemente la regione sottostante. Nessun punto supera 1.'

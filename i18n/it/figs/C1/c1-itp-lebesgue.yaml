@@ -1,0 +1,4 @@
+'$\text{equispaced}$': '$\text{equispaziati}$'
+'$\text{Chebyshev}$': '$\text{Chebyshev}$'
+alt:
+  c1-itp-lebesgue: 'Grafico in x da -1 a 1 con valori da 0 a 18. Entrambe le curve toccano 1 nei rispettivi nodi. La curva nera, per 10 punti equispaziati, presenta archi di altezza da 2 a 4,4 negli intervalli interni e archi alti nei due intervalli estremi, che raggiungono circa 17,8. La curva in colore, per 10 punti di Chebyshev, resta ovunque tra 1 e circa 2,4.'

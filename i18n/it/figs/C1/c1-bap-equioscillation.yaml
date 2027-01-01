@@ -1,0 +1,2 @@
+alt:
+  c1-bap-equioscillation: 'Un grafico, con x che varia da -1 a 1, dell''errore del polinomio di grado 6 migliore per |x|. L''errore è simmetrico rispetto a x = 0, ha un angolo acuto in 0, dove vale -0,046, e oscilla tra le due linee tratteggiate a +0,046 e -0,046. Le tocca in nove punti contrassegnati: 0, i due estremi e tre punti su ogni lato.'

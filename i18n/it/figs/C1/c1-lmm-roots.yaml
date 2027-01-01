@@ -1,0 +1,6 @@
+'(a)~AB2': '(a)~AB2'
+'(b)~BDF2': '(b)~BDF2'
+'(c)~Milne-Simpson': '(c)~Milne-Simpson'
+'(d)~order 3': '(d)~ordine 3'
+alt:
+  c1-lmm-roots: 'Quattro riquadri disposti su due righe, ciascuno con la circonferenza goniometrica nel piano complesso e gli zeri di rho rappresentati come punti. AB2 ha zeri in 0 e 1; BDF2 in 1/3 e 1; Milne-Simpson in -1 e 1, entrambi sulla circonferenza; il metodo esplicito d''ordine 3 in 1 e in -5, ben fuori dalla circonferenza, disegnato in colore.'

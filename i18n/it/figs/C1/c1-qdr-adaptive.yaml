@@ -1,0 +1,2 @@
+alt:
+  c1-qdr-adaptive: 'In alto, il grafico di log10 f su [0, 1]: un picco acuto in x = 0,3 che raggiunge 10^4, e valori bassi vicini a 1 altrove. In basso, gli 84 intervalli di Simpson adattativo come brevi tacche verticali su una retta: sono molto fitti attorno a 0,3 e distanti altrove, il più lungo è un quarto dell''intervallo.'

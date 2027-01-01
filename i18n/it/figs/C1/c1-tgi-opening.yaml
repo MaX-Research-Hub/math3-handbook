@@ -1,0 +1,4 @@
+'(a)~N = 8, largest error 0.079': '(a)~N = 8, errore massimo 0.079'
+'(b)~N = 16, largest error 0.0011': '(b)~N = 16, errore massimo 0.0011'
+alt:
+  c1-tgi-opening: 'Due grafici affiancati, con x da 0 a 2 pi, della funzione exp(sin 2x), che ha due gobbe che raggiungono e e due avvallamenti che scendono a 1/e. (a) Otto punti di campionamento e l''interpolante in colore, che segue la funzione da vicino ma se ne allontana fino a 0,08 vicino ai massimi. (b) Sedici punti di campionamento; l''interpolante e la funzione non si distinguono.'

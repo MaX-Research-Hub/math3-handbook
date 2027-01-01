@@ -1,0 +1,4 @@
+'$\text{inverse iteration}, \sigma = 2.6$': '$\text{iteraz. inversa}, \sigma = 2.6$'
+'$\text{Rayleigh quotient iteration}$': '$\text{quoziente di Rayleigh}$'
+alt:
+  c1-evc-rqi: 'Grafico dell''errore del quoziente di Rayleigh in funzione del passo k, da 0 a 14, su una scala di potenze di dieci da 10^-16 a 1. La curva nera, l''iterazione inversa con lo shift fisso 2,6, scende lungo una retta, guadagnando un fattore di circa 4 a ogni passo, e raggiunge circa 4 x 10^-9 al passo 14. La curva colorata, l''iterazione del quoziente di Rayleigh, scende lentamente per due passi e poi crolla: circa 10^-2 al passo 3, 10^-7 al passo 4 e sotto 10^-16 al passo 5.'

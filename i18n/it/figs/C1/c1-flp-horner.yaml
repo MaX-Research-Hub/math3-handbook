@@ -1,0 +1,2 @@
+alt:
+  c1-flp-horner: 'Un grafico con ascisse comprese tra 1,92 e 2,08 e ordinate tra circa -1,4 e 1,4 in unità di 10^-10. Una curva colorata, il vero (x - 2)^9, è piatta vicino a x = 2 e si incurva verso l''alto a destra e verso il basso a sinistra. I valori calcolati formano attorno ad essa una fascia di rumore di altezza circa 0,1 in corrispondenza del centro, tanto che vicino a 2 i punti non hanno nemmeno il segno giusto. Due linee sottili delimitano la fascia.'

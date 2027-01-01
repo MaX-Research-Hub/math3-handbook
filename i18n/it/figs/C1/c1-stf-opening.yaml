@@ -1,0 +1,5 @@
+'$\text{steps}$': '$\text{passi}$'
+'$\text{Dormand-Prince}$': '$\text{Dormand-Prince}$'
+'$\text{Radau IIA}$': '$\text{Radau IIA}$'
+alt:
+  c1-stf-opening: 'Un grafico del numero di passi in funzione di lambda da 1 a 10^4, entrambi su scale di potenze di dieci. La curva di Dormand-Prince sale da 36 passi a lambda = 1 a 30217 a lambda = 10^4, avvicinandosi a una retta di pendenza 1 dopo lambda = 100. La curva di Radau IIA resta tra 8 e 22 passi.'

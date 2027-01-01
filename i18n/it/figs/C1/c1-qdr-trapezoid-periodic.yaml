@@ -1,0 +1,2 @@
+alt:
+  c1-qdr-trapezoid-periodic: 'Un grafico dell''errore in funzione del numero di pannelli n da 0 a 64, su una scala di potenze di dieci da 10^-16 a 1. I punti colorati relativi al periodo completo decrescono rapidamente, raggiungono il livello di arrotondamento vicino a 10^-15 per n = 16 e vi restano. I punti neri relativi all''intervallo [0, pi/2] decrescono lentamente lungo una curva dolce, da 10^-2 a circa 10^-5.'

@@ -1,0 +1,4 @@
+'(a)~the graph of $A$': '(a)~il grafo di $A$'
+'(b)~after eliminating 1': '(b)~eliminato il vertice 1'
+alt:
+  c1-dls-graph-elimination: 'Due disegni di un grafo con sei vertici su un esagono, numerati 1 in alto e in senso antiorario. In (a) gli archi sono 1-2, 1-4, 1-6, 2-3, 3-4, 4-5 e 5-6, e il vertice 1 è in colore. In (b) il vertice 1 è un cerchio grigio vuoto senza archi, e tre archi in colore collegano tra loro i suoi vicini 2, 4 e 6.'

@@ -1,0 +1,4 @@
+'backward error': 'errore all''indietro'
+'forward error': 'errore in avanti'
+alt:
+  c1-dls-backward: 'Un grafico con il numero di condizionamento kappa da 1 a 10^13, entrambi gli assi su scale di potenze di dieci. Gli errori all''indietro (punti neri) si trovano in una fascia piatta vicino a 10^-17, sotto l''unità di arrotondamento. Gli errori in avanti (cerchi colorati) crescono da circa 10^-16 a circa 10^-4 con pendenza 1, sotto la retta tratteggiata kappa u.'

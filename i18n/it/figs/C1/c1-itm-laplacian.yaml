@@ -1,0 +1,4 @@
+'(a)~the stencil, times $1/h^{2}$': '(a)~lo schema, per $1/h^{2}$'
+'(b)~$h^{2} A$ for $m = 4$': '(b)~$h^{2} A$ per $m = 4$'
+alt:
+  c1-itm-laplacian: 'Due riquadri. Il riquadro (a) mostra cinque punti di una griglia disposti a croce: il punto centrale ha peso 4 e ciascuno dei suoi quattro vicini, a sinistra, a destra, sopra e sotto, ha peso -1. Il riquadro (b) mostra una griglia 16 per 16 di quadrati suddivisa in blocchi 4 per 4: i blocchi sulla diagonale sono tridiagonali con una diagonale colorata, i blocchi adiacenti a questi hanno una diagonale di quadrati neri, mentre gli altri blocchi sono vuoti.'

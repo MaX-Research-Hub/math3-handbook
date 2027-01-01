@@ -1,0 +1,6 @@
+'data': 'dati'
+'results': 'risultati'
+'$\text{backward}$': '$\text{indietro}$'
+'$\text{forward}$': '$\text{avanti}$'
+alt:
+  c1-flp-error-model: 'Due ovali, i dati a sinistra e i risultati a destra. Nell''ovale di sinistra ci sono i punti x e x con il cappello, uniti da una graffa breve etichettata errore all''indietro. Nell''ovale di destra ci sono f(x) e y con il cappello, uniti da una graffa etichettata errore in avanti. Una freccia piena f va da x a f(x), una seconda freccia piena f va da x-cappello a y-cappello e una freccia tratteggiata colorata, l''approssimazione calcolata f con il cappello, va da x a y-cappello.'

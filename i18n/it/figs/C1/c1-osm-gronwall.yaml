@@ -1,0 +1,2 @@
+alt:
+  c1-osm-gronwall: 'Grafico in funzione di t da 0 a 10, con una scala di potenze di dieci da 10^-4 a 10^3. La curva nera è l''errore del metodo di Eulero: sale fino a 4 x 10^-3, scende a zero due volte, dove l''errore cambia segno, vicino a t = 1,3 e t = 3,5, e poi resta sotto 5 x 10^-2, con valore massimo 4 x 10^-2 vicino a t = 7,5. La curva tratteggiata in colore è la stima del teorema di convergenza: cresce come e^t, una retta su questa scala, fino a 300 per t = 10.'

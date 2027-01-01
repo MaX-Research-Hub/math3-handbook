@@ -1,0 +1,2 @@
+alt:
+  c1-flp-cancellation: 'Grafico con ascissa x che va da circa 10^-8 a 10^-1 su una scala di potenze di dieci, con ordinate comprese tra 0 e 1. La formula stabile dà una linea colorata piatta a 1/2. La formula diretta dà punti sulla stessa linea per x superiore a circa 10^-4; a sinistra i punti si disperdono sempre di più e sotto 10^-8 saltano tra 0 e valori vicini a 1.'

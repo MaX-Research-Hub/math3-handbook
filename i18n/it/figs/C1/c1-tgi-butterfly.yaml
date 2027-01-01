@@ -1,0 +1,5 @@
+'stage 1': 'stadio 1'
+'stage 2': 'stadio 2'
+'stage 3': 'stadio 3'
+alt:
+  c1-tgi-butterfly: 'Un diagramma con quattro colonne di otto punti. La colonna di sinistra è etichettata f_0, f_4, f_2, f_6, f_1, f_5, f_3, f_7 dall''alto in basso, e quella di destra F_0 fino a F_7. Tra ogni coppia di colonne, linee incrociate collegano coppie di righe: i vicini nel primo stadio, righe distanti due nel secondo stadio e righe distanti quattro nel terzo stadio. Una farfalla del terzo stadio, che unisce le righe 1 e 5 con il fattore w_8^1, è disegnata in colore.'

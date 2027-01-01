@@ -1,0 +1,3 @@
+'$\text{Newton}$': '$\text{Newton}$'
+alt:
+  c1-nle-multiple-root: 'Grafico dell''errore |x_n − 1| in funzione di n, da 0 a 40, su scala logaritmica in potenze di dieci. I passi semplici di Newton (punti) seguono una retta con un fattore 2/3 per passo, scendendo fino a circa 10^-5 verso n = 30, e poi restano a 4,4 volte 10^-6, appena sotto una linea tratteggiata a 7,6 volte 10^-6. I passi modificati (in colore) scendono a 5 volte 10^-8 in tre passi e restano lì.'

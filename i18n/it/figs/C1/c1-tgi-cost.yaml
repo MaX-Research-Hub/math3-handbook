@@ -1,0 +1,2 @@
+alt:
+  c1-tgi-cost: 'Un grafico con N che va da 2 a circa 2 milioni, su scale di potenze di dieci. La retta nera di pendenza 2 relativa alla somma diretta, N^2, sale fino a 4 volte 10^12. La retta in colore relativa alla FFT, (N/2) log2 N, cresce con pendenza poco superiore a 1 fino a circa 2 volte 10^7. Per N = 1024 i due valori sono 10^6 e 5120.'

@@ -1,0 +1,2 @@
+alt:
+  c1-bap-near-best: 'Un grafico in funzione di n, da 0 a 40, con una scala logaritmica in potenze di dieci da 10^-16 a 1. Per e^x i punti relativi all''errore migliore e i punti vuoti relativi all''interpolante di Chebyshev scendono ripidi insieme e raggiungono 10^-14 per n = 12. Per la funzione di Runge, in colore, entrambi scendono lentamente lungo rette fino a circa 10^-4 per n = 40. In entrambi i casi l''errore dell''interpolante è al massimo circa il doppio dell''errore migliore.'

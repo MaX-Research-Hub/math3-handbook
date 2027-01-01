@@ -1,0 +1,4 @@
+'(a)~explicit Euler': '(a)~Eulero esplicito'
+'(b)~implicit Euler': '(b)~Eulero implicito'
+alt:
+  c1-osm-implicit: 'Due riquadri affiancati, t da 0 a 1,5 e y da -2,5 a 3,3, ciascuno con la curva grigia cos t. Pannello (a), metodo di Eulero: con h = 0,03 i valori saltano sopra e sotto la curva nei primi pochi passi e poi la seguono; con h = 0,042 i valori oscillano tra circa 2 e 0 con ampiezze sempre crescenti e lasciano il riquadro vicino a t = 0,4. Pannello (b), metodo di Eulero implicito: i valori salgono vicino alla curva, con h = 0,3 in un solo passo e con h = 0,1 in due passi, e poi la seguono da vicino, senza oscillazioni.'

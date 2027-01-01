@@ -1,0 +1,4 @@
+'(a)~trapezoidal rule, 6 sectors': '(a)~trapezi, 6 settori'
+'(b)~RK4, 10 sectors': '(b)~RK4, 10 settori'
+alt:
+  c1-stf-order-star: 'Due riquadri del piano complesso da -4 a 4 in entrambe le direzioni, con ombreggiata l''insieme dove |R(z)| > |e^z|. Pannello (a), metodo dei trapezi: il semipiano sinistro è ombreggiato tranne un petalo bianco lungo l''asse reale negativo da 0 a -2,4, e il semipiano destro è bianco tranne un petalo ombreggiato lungo l''asse reale positivo da 0 a 2,4, attorno al polo 2. In 0 convergono sei settori. L''asse immaginario è il confine e nessuna regione ombreggiata lo attraversa. Pannello (b), RK4: il piano è ombreggiato tranne un settore bianco che si apre verso destra e quattro petali bianchi in 0, due vicino all''asse immaginario che arrivano fino a circa 2,8 in alto e in basso e due più piccoli verso sinistra. In 0 convergono dieci settori e l''insieme ombreggiato attraversa l''asse immaginario sopra 2,8 e sotto -2,8.'

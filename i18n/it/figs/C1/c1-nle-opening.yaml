@@ -1,0 +1,3 @@
+'$\text{bisection}$': '$\text{bisezione}$'
+alt:
+  c1-nle-opening: 'Il grafico di y = x^3 - 2x - 5 per x compreso tra 1,9 e 3,1, che cresce da circa -2 a circa 18. Dal punto del grafico con ascissa x = 3 una tangente scende fino all''asse x in 2,36; da lì una linea tratteggiata sale fino al grafico e la tangente successiva incontra l''asse in 2,127, poi in 2,095, infine accanto alla radice 2,0946. Sotto l''asse cinque barre mostrano gli intervalli di bisezione [2, 3], [2, 2,5], [2, 2,25], [2, 2,125] e [2,0625, 2,125].'

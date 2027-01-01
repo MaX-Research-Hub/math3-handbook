@@ -1,0 +1,3 @@
+'$\text{rate}$': '$\text{tasso}$'
+alt:
+  c1-evc-inverse: 'Grafico del tasso di convergenza dell''iterazione inversa, da 0 a 1, in funzione dello shift sigma, da 0 a 5. La curva tocca 0 agli autovalori 1, 2 e 4, indicati sull''asse, e sale a 1 nei punti medi 1,5 e 3, dove due autovalori sono equidistanti. Oltre 4 risale di nuovo verso 1. Quattro punti sulla curva, per sigma = 0,3, 1,8, 2,6 e 4,5, sono tassi misurati da esecuzioni dell''iterazione inversa.'

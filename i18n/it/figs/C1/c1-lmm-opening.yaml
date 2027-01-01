@@ -1,0 +1,4 @@
+'$\text{error}$': '$\text{errore}$'
+'$\text{AB2}$': '$\text{AB2}$'
+alt:
+  c1-lmm-opening: 'Un grafico dell''errore in funzione di t da 0 a 1, con l''errore su una scala di potenze di dieci da 10^-8 a 10^20. Tre curve colorate del metodo d''ordine 3 con h = 0,1, 0,05 e 0,025 crescono come linee rette, ciascuna più ripida della precedente: a t = 1 gli errori sono 2,8, 1,6 x 10^6 e 9 x 10^18. La curva nera di AB2 con h = 0,025 resta piatta tra 10^-5 e 10^-3.'

@@ -1,0 +1,4 @@
+'(a)~$h\lambda_k$ and the RK4 region': '(a)~$h\lambda_k$ e la regione di RK4'
+'(b)~RK4 from $u_i = 1$': '(b)~RK4 da $u_i = 1$'
+alt:
+  c1-stf-eigenvalues: 'Due riquadri. Il riquadro (a) mostra la regione RK4, in grigio, per parti reali comprese tra -4 e 0,5. Venti punti blu appena sopra l''asse reale vanno da vicino a 0 fino a -2,63 e sono tutti interni alla regione. Venti punti arancioni appena sotto l''asse vanno da vicino a 0 fino a -3,51; i sei più a sinistra sono esterni alla regione, oltre -2,79. Il riquadro (b) riporta il valore massimo della soluzione in funzione di t, da 0 a 0,1, su una scala di potenze di dieci. La successione blu con h = 0,0015 resta vicino a 1 e scende a 0,47. La successione arancione con h = 0,002 cresce come una retta fino a circa 10^18.'

@@ -1,0 +1,4 @@
+'$\text{Euler}$': '$\text{Eulero}$'
+'$\text{RK4}$': '$\text{RK4}$'
+alt:
+  c1-osm-pendulum: 'Il piano di fase del pendolo, con l''angolo y1 sull''asse orizzontale da -3 a 3 e la velocità y2 sull''asse verticale da -2,2 a 2,2. Le curve chiuse grigie sono le curve di livello dell''energia. La curva in colore del metodo di Runge-Kutta si trova sulla curva di livello per il punto (1, 0) per tutti i 20 istanti di tempo. La curva nera del metodo di Eulero parte dallo stesso punto e gira a spirale verso l''esterno attraverso le curve di livello, raggiungendo un angolo di circa 2,2 e un''energia superiore di 1,2.'

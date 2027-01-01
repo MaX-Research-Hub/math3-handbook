@@ -1,0 +1,4 @@
+'(a)~dense row first: 42 fill entries': '(a)~riga piena in alto: 42 riempiti'
+'(b)~dense row last: no fill': '(b)~riga piena in basso: 0'
+alt:
+  c1-dls-arrow: 'Due griglie di quadrati 8 per 8. Nel riquadro (a) la prima riga, la prima colonna e la diagonale sono nere e tutti gli altri quadrati hanno il colore in colore, quindi i fattori sono pieni. Nel riquadro (b) l''ultima riga, l''ultima colonna e la diagonale sono nere e tutti gli altri quadrati sono vuoti: nessun riempimento.'

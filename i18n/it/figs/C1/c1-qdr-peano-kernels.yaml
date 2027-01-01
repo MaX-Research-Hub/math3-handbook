@@ -1,0 +1,4 @@
+'(a)~trapezoidal rule on [0, 1]': '(a)~trapezi su [0, 1]'
+'(b)~Simpson''s rule on [-1, 1]': '(b)~Simpson su [-1, 1]'
+alt:
+  c1-qdr-peano-kernels: 'Due riquadri. (a) Al variare di t da 0 a 1, il nucleo della regola dei trapezi è una parabola sotto l''asse, nulla agli estremi e minima, -1/8, in t = 1/2. (b) Al variare di t da -1 a 1, il nucleo della regola di Simpson ha una forma a campana sotto l''asse, nullo agli estremi e minimo, -1/72, in t = 0. Entrambi i nuclei hanno segno costante.'

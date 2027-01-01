@@ -1,0 +1,5 @@
+'$\text{forward}$': '$\text{avanti}$'
+'$\text{central}$': '$\text{centrale}$'
+'$\text{complex step}$': '$\text{passo complesso}$'
+alt:
+  c1-qdr-opening: 'Un grafico dell''errore in funzione del passo h, entrambi su scale di potenze di dieci, con h che va da 10^-16 a sinistra fino a 1 a destra. La differenza in avanti (nera) e la differenza centrale (tratteggiata) formano delle V: spostandosi verso sinistra da h = 1 i loro errori decrescono lungo rette, raggiungono un minimo vicino a h = 10^-8 e h = 10^-5 e poi risalgono fino a circa 1 per h = 10^-16. Il passo complesso (in colore) decresce come la differenza centrale fino a 10^-16 e vi resta per tutti gli h più piccoli.'

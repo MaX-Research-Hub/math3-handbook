@@ -1,0 +1,3 @@
+'$\text{error}$': '$\text{errore}$'
+alt:
+  c1-lmm-adams-errors: 'Un grafico dell''errore in t = 1 in funzione del numero di passi n, da 10 a 320, entrambi su scale di potenze di dieci. Quattro coppie di rette decrescenti, continue per Adams-Bashforth e tratteggiate per Adams-Moulton, con pendenze -1, -2, -3 e -4. Ogni retta tratteggiata sta sotto la retta continua dello stesso ordine: per l''ordine 4 gli errori in n = 320 sono 7 x 10^-11 e 6 x 10^-12, mentre per l''ordine 1 le due rette quasi coincidono intorno a 10^-3.'

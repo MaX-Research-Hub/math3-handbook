@@ -1,0 +1,5 @@
+'(a)~roots inside': '(a)~radici dentro'
+'(b)~double root 1': '(b)~radice doppia 1'
+'(c)~root 1.1': '(c)~radice 1.1'
+alt:
+  c1-lmm-difference: 'Tre riquadri con i punti x_n in funzione di n, da 0 a 30. A sinistra: radici dentro la circonferenza goniometrica, i punti oscillano sopra e sotto zero e si estinguono. Al centro: una radice doppia in 1, i punti stanno su una retta crescente da 1 a 4. A destra: una radice 1,1 fuori dalla circonferenza goniometrica, i punti crescono lentamente all''inizio e poi crescono come 1,1^n, arrivando a 14,5 per n = 30.'

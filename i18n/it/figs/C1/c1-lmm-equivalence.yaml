@@ -1,0 +1,8 @@
+'consistent': 'consistente'
+'zero-stable': 'zero-stabile'
+'$\text{root condition}$': '$\text{condizione radici}$'
+'convergent': 'convergente'
+'one-step form,': 'a un passo,'
+'$\lVert A \rVert \le 1,\ \text{Gronwall}$': '$\lVert A \rVert \le 1,\ \text{Gr\"onwall}$'
+alt:
+  c1-lmm-equivalence: 'Uno schema con tre riquadri arrotondati. A sinistra, uno sopra l''altro: consistenza, rho(1) = 0 e rho''(1) = sigma(1); e zero-stabilità, la condizione sulle radici. A destra: convergenza. Due frecce piene vanno dai riquadri di sinistra al riquadro di destra, etichettate con i tre passi della dimostrazione di sufficienza: forma a un passo in k valori, una norma con norma di A al più 1, e il lemma di Grönwall discreto. Due frecce tratteggiate in colore tornano indietro da convergenza ai riquadri di sinistra: y'' = 0 verso la condizione sulle radici, e y'' = 0 e y'' = 1 verso la consistenza.'

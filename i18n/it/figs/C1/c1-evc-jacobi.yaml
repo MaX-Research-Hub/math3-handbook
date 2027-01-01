@@ -1,0 +1,3 @@
+'$\text{rotations}$': '$\text{rotazioni}$'
+alt:
+  c1-evc-jacobi: 'Grafico della norma fuori diagonale off(A) in funzione del numero di rotazioni, da 0 a 140, su una scala di potenze di dieci da 10^-16 a 10. Linee verticali tratteggiate segnano la fine delle cinque passate di 28 rotazioni. Nelle prime due passate off(A) cala lentamente, da circa 5 a 0,3. Poi ogni passata la eleva al quadrato, approssimativamente: circa 10^-2 dopo tre passate, 10^-6 dopo quattro e circa 10^-13 dopo cinque.'

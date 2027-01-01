@@ -1,0 +1,8 @@
+'$\text{periods}$': '$\text{periodi}$'
+'$\text{energy error}$': '$\text{errore energia}$'
+'$\text{Euler}$': '$\text{Eulero}$'
+'$\text{RK4}$': '$\text{RK4}$'
+'$\text{trapezoidal}$': '$\text{trapezi}$'
+'$\text{symplectic Euler}$': '$\text{Eulero simplettico}$'
+alt:
+  c1-osm-energy: 'Grafico dell''errore relativo di energia in funzione del numero di periodi, da 1 a 1000, con entrambe le scale in potenze di dieci; l''errore va da 10^-16 a 10^3. Il metodo di Eulero parte da 0,5 dopo un periodo e abbandona il grafico in alto entro 20 periodi. Il metodo di Runge-Kutta classico sale lungo una retta di pendenza 1, da 8,5 x 10^-8 a 8,5 x 10^-5: il suo errore cresce in proporzione al tempo. Il metodo di Eulero simplettico è una linea piatta a 0,032 per tutti i 1000 periodi. Il metodo dei trapezi resta al livello dell''arrotondamento, tra 10^-16 e 10^-14.'

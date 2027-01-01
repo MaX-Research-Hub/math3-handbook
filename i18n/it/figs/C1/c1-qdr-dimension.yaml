@@ -1,0 +1,2 @@
+alt:
+  c1-qdr-dimension: 'Un grafico del numero di nodi in funzione della dimensione d da 1 a 10, con una scala di potenze di dieci. Tre linee rette di punti salgono da 3, 5 e 10 a d = 1 fino a 3^10, 5^10 e 10^10 a d = 10. Una linea orizzontale tratteggiata a 10^9 segna un miliardo di valori; la linea relativa a m = 10 la attraversa a d = 9.'

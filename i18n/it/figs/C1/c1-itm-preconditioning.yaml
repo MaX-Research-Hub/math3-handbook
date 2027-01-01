@@ -1,0 +1,4 @@
+'CG': 'CG'
+'IC(0) preconditioned CG': 'CG precondizionato IC(0)'
+alt:
+  c1-itm-preconditioning: 'Grafico su scale logaritmiche del numero di passi necessari per raggiungere un residuo pari a 10^-8 in funzione della larghezza della maglia h, con h che varia da circa 1/129 a 1/17. Due rette quasi parallele di pendenza -1, ciascuna con quattro punti: il gradiente coniugato in nero, da 28 passi a h = 1/17 a 239 passi a h = 1/129, e il gradiente coniugato con il precondizionatore di Cholesky incompleto in colore, da 17 a 100 passi.'

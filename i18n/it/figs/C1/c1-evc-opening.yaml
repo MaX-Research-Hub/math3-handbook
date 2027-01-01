@@ -1,0 +1,4 @@
+'(a)~normal matrix': '(a)~matrice normale'
+'(b)~non-normal matrix': '(b)~matrice non normale'
+alt:
+  c1-evc-opening: 'Due riquadri del piano complesso, uno sopra l''altro, da 0,5 a 6,5 sull''asse reale. Nel riquadro (a), per la matrice normale, gli 1200 autovalori calcolati si dispongono sui sei punti da 1 a 6 e non si riescono a distinguere. Nel riquadro (b), per la matrice non normale, ogni autovalore è diventato una nube di punti dentro un cerchio tratteggiato; i cerchi attorno a 3 e 4 hanno raggio circa 0,5, quelli attorno a 2 e 5 circa 0,23 e 0,29, mentre quelli attorno a 1 e 6 sono piccoli.'

@@ -1,0 +1,5 @@
+'(a)~step 1': '(a)~passo 1'
+'(b)~step 2': '(b)~passo 2'
+'(c)~step 3': '(c)~passo 3'
+alt:
+  c1-bap-remez: 'Tre grafici affiancati sull''intervallo da -1 a 1, ciascuno con una curva d''errore, sei punti e due linee tratteggiate. (a) Passo 1: i punti stanno sulle linee tratteggiate a più e meno 0,022, ma la curva arriva fino a -0,08 vicino a x = -1. (b) Passo 2: le linee tratteggiate sono a 0,048 e la curva le supera appena. (c) Passo 3: la curva tocca le linee tratteggiate a 0,049 in sei punti, quindi a occhio equioscilla.'

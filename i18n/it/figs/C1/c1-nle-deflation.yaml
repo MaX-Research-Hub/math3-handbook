@@ -1,0 +1,5 @@
+'$\text{relative error}$': '$\text{errore relativo}$'
+'$\text{small roots first}$': '$\text{prima le piccole}$'
+'$\text{large roots first}$': '$\text{prima le grandi}$'
+alt:
+  c1-nle-deflation: 'Grafico dell''errore relativo della radice calcolata 2^-k rispetto a k, da 1 a 14, su una scala di potenze di dieci da 10^-17 a 1. Con le radici piccole trovate per prime (linea continua) ogni errore resta vicino a 10^-15. Con le radici grandi trovate per prime (linea tratteggiata) l''errore cresce di circa tre ordini di grandezza per ogni radice, da 10^-12 a k = 3 fino a 10^-3 a k = 6, e si mantiene in cima al grafico da k = 7 in poi.'

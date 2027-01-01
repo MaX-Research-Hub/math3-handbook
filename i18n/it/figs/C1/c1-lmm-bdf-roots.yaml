@@ -1,0 +1,2 @@
+alt:
+  c1-lmm-bdf-roots: 'Grafico del modulo massimo delle altre radici di rho in funzione di k, da 1 a 8. I punti crescono: 0 per BDF1, 0,33, 0,43, 0,56, 0,71, 0,86 per BDF2 fino a BDF6, poi 1,02 per BDF7 e un valore superiore per BDF8. Una linea tratteggiata all''altezza 1 segna la circonferenza goniometrica; i punti relativi a k = 7 e 8 si trovano al di sopra di essa e sono disegnati in colore.'

@@ -1,0 +1,6 @@
+'(a)~concentrations': '(a)~concentrazioni'
+'$\text{Dormand-Prince}$': '$\text{Dormand-Prince}$'
+'$\text{Radau IIA}$': '$\text{Radau IIA}$'
+'(b)~step sizes': '(b)~passi'
+alt:
+  c1-stf-robertson: 'Due riquadri. Il riquadro (a) mostra le tre concentrazioni in funzione di t, da 10^-5 a 10^5, su una scala di potenze di dieci. y1 parte da 1, resta vicino a 1 fino a t = 1 e scende a 0,02 a t = 10^5. y3 fa il contrario e sale a 0,98. y2, disegnata 10^4 volte più grande, sale a 0,36 verso t = 10^-2, resta lì fino a t = 0,1 e poi cala lentamente. Il riquadro (b) mostra il passo in funzione di t su [10^-6, 40], entrambi su potenze di dieci. I 23 punti di Radau salgono da 10^-6 a circa 15. La curva di Dormand-Prince, con 36141 passi, sale con loro fino a circa 10^-3 vicino a t = 10^-2 e poi resta tra 10^-3 e 2 x 10^-3 fino alla fine, con piccole oscillazioni.'

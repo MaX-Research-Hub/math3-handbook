@@ -1,0 +1,7 @@
+'$\text{error}$': '$\text{errore}$'
+'$\text{Euler, implicit Euler: } 1.00, 1.00$': '$\text{Eulero, Eulero implicito: } 1.00, 1.00$'
+'$\text{Heun, trapezoidal: } 2.00, 2.00$': '$\text{Heun, trapezi: } 2.00, 2.00$'
+'$\text{Heun 3: } 2.96$': '$\text{Heun 3: } 2.96$'
+'$\text{RK4: } 4.00$': '$\text{RK4: } 4.00$'
+alt:
+  c1-osm-order-check: 'Grafico dell''errore in t = 2 in funzione del passo h, da 0,006 a 0,2, con entrambe le scale in potenze di dieci. Quattro gruppi di rette decrescenti. Il metodo di Eulero e il metodo di Eulero implicito stanno sovrapposti con pendenza 1, da 0,15 a 5 x 10^-3. Il metodo di Heun e il metodo dei trapezi stanno vicini con pendenza 2, da 0,02 a 10^-5. Il metodo di Heun del terzo ordine scende con pendenza 3 fino a 3 x 10^-9, e il metodo di Runge-Kutta classico con pendenza 4 fino a 2 x 10^-11. Ogni retta è contrassegnata con il proprio ordine misurato: 1,00, 1,00, 2,00, 2,00, 2,96 e 4,00.'

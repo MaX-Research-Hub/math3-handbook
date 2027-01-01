@@ -1,0 +1,4 @@
+'$\text{tol} = 10^{-6}$': '$\text{tol} = 10^{-6}$'
+'$\text{tol} = 10^{-10}$': '$\text{tol} = 10^{-10}$'
+alt:
+  c1-osm-step-sizes: 'Grafico del passo in funzione di t da 0 a 17, su una scala logaritmica di potenze di dieci da 10^-4 a 1. Due curve dalla stessa forma. Quella superiore, relativa alla tolleranza 10^-6, resta tra 0,09 e 0,3, con avvallamenti poco profondi vicino a t = 1, 6, 11 e 16, dove l''orbita passa più vicina alla Terra; quella inferiore, relativa a 10^-10, resta tra 0,014 e 0,05. A entrambe le estremità, dove l''orbita è vicina alla Luna, i passi calano bruscamente, fino a 10^-3 e 1,4 x 10^-4. I 40 punti vuoti dei passi rifiutati dell''esecuzione superiore si trovano per lo più subito dopo gli avvallamenti poco profondi e lungo la discesa ripida finale.'

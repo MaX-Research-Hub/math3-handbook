@@ -1,0 +1,2 @@
+alt:
+  c1-bap-legendre: 'Un grafico con ascissa da -1 a 1 di sei curve polinomiali, tutte uguali a 1 in x = 1. La costante P_0 è una retta orizzontale a quota 1 e P_1 è la diagonale. La curva P_k attraversa lo zero k volte e oscilla tra -1 e 1; P_5 è disegnata in colore.'

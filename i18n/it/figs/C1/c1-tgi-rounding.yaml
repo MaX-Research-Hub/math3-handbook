@@ -1,0 +1,4 @@
+'$\text{direct sum}$': '$\text{somma diretta}$'
+'$\text{FFT}$': '$\text{FFT}$'
+alt:
+  c1-tgi-rounding: 'Grafico dell''errore misurato, in unità di u, in funzione di N da 4 a 65536, entrambi su scale di potenze di dieci. I punti colorati della FFT crescono lentamente da circa 1 a circa 4, come log N. I punti neri della somma diretta crescono da circa 1 a 14 per N = 4096, lungo una retta di pendenza vicina a un mezzo.'

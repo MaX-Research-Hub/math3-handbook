@@ -1,0 +1,6 @@
+'$\text{error}$': '$\text{errore}$'
+'$\text{Euler}$': '$\text{Eulero}$'
+'$\text{Heun}$': '$\text{Heun}$'
+'$\text{RK4}$': '$\text{RK4}$'
+alt:
+  c1-osm-opening: 'Grafico dell''errore in t = 1 in funzione del passo h, entrambi su scale di potenze di dieci, con h da 10^-4 a 1 e l''errore da 10^-16 a 1. Tre rette decrescenti: il metodo di Eulero con pendenza 1, da 0,47 a h = 1/2 a 3 x 10^-4 a h = 1/4096; il metodo di Heun con pendenza 2, fino a 3 x 10^-8; e il metodo di Runge-Kutta classico con pendenza 4, da 10^-3 a 10^-14 a h = 1/1024, dove interviene l''arrotondamento a fermarlo.'

@@ -1,0 +1,3 @@
+'$\text{spectral}$': '$\text{spettrale}$'
+alt:
+  c1-tgi-spectral: 'Grafico dell''errore massimo della derivata rispetto a N, da 4 a 64, con entrambe le scale in potenze di dieci. I due errori alle differenze finite si dispongono lungo rette di pendenza -2 (nera) e -4 (nera tratteggiata). I punti colorati della derivata spettrale scendono sempre più rapidamente e raggiungono il livello di arrotondamento pari a 10^-14 per N = 32, mentre la differenza del secondo ordine ha ancora un errore di 0,03.'

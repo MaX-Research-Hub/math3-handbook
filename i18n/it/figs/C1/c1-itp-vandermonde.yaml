@@ -1,0 +1,3 @@
+'$\text{Chebyshev}$': '$\text{Chebyshev}$'
+alt:
+  c1-itp-vandermonde: 'Un grafico del numero di condizionamento in funzione di n da 1 a 40, con una scala di potenze di dieci da 1 a 10^15. Tre linee quasi rette e crescenti: la più ripida, relativa a punti equispaziati di [0, 1], raggiunge 10^14 per n = 17; la linea tratteggiata relativa a punti equispaziati di [-1, 1] cresce più lentamente e raggiunge 10^15 vicino a n = 32, e la linea in colore relativa ai punti di Chebyshev è ancora più lenta e raggiunge 10^15 per n = 40.'

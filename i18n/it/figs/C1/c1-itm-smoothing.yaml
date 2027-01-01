@@ -1,0 +1,5 @@
+'(a)~after 0 steps': '(a)~dopo 0 passi'
+'(b)~after 5 steps': '(b)~dopo 5 passi'
+'(c)~after 50 steps': '(c)~dopo 50 passi'
+alt:
+  c1-itm-smoothing: 'Tre riquadri con l''errore tracciato in funzione di x da 0 a 1. Nel riquadro (a), dopo 0 passi, l''errore è una gobba con sopra oscillazioni rapide e medie. Nel riquadro (b), dopo 5 passi, l''oscillazione rapida è sparita e sulla gobba resta un''oscillazione media più piccola. Nel riquadro (c), dopo 50 passi, l''errore è una gobba liscia, appena più bassa di quella del riquadro (a).'

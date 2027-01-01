@@ -1,0 +1,5 @@
+'Cholesky fails': 'Cholesky fallisce'
+'QR': 'QR'
+'normal equations': 'equazioni normali'
+alt:
+  c1-dls-least-squares: 'Grafico dell''errore massimo sui coefficienti in funzione del grado d, da 1 a 14, su scala logaritmica. I punti neri, relativi alla fattorizzazione QR, crescono da 0 a d = 1, disegnato vuoto in basso, fino a circa 10^-7 a d = 14. I punti colorati, relativi alle equazioni normali, crescono con velocità circa doppia e raggiungono circa 10^-4 a d = 9. Da d = 12 in poi la fattorizzazione di Cholesky non riesce sulle equazioni normali e i punti colorati sono disegnati vuoti in alto.'

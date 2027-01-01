@@ -1,0 +1,5 @@
+'bound': 'limite'
+'even spectrum': 'spettro uniforme'
+'ends crowded': 'addensato agli estremi'
+alt:
+  c1-itm-cg-bound: 'Grafico dell''errore relativo in norma A in funzione del passo, da 0 a 320, su scala di potenze di dieci. Il limite tratteggiato è una retta che va da 2 fino a circa 10^-8 al passo 300. La curva in colore, relativa ad autovalori ammassati agli estremi dell''intervallo, si mantiene poco sotto il limite. La curva nera, relativa ad autovalori distribuiti uniformemente, segue dapprima il limite e poi si incurva verso il basso e decresce molto più rapidamente.'

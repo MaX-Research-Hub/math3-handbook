@@ -1,0 +1,4 @@
+'$\text{backward}$': '$\text{indietro}$'
+'$\text{forward}$': '$\text{avanti}$'
+alt:
+  c1-flp-recurrence: 'Grafico del modulo di I_n in funzione di n da 0 a 25, su scala logaritmica. I valori all''indietro (in colore) decrescono lentamente da circa 0,6 a circa 0,04. I valori in avanti (punti) li seguono fino a n = 15, poi li abbandonano e crescono lungo una curva tratteggiata, di grandezza n! per una costante minuscola, fino a circa 2 volte 10^8 per n = 25.'

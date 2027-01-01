@@ -1,0 +1,2 @@
+alt:
+  c1-bap-coefficients: 'Grafico dell''andamento dei coefficienti di Chebyshev in funzione di k, da 0 a 60, su scala logaritmica con potenze di dieci da 10^-16 a 1. I punti neri di e^x calano sempre più rapidamente e raggiungono 10^-15 per k = 14; i coefficienti successivi sono solo rumore di arrotondamento e non sono disegnati. I punti colorati della funzione di Runge seguono una retta tratteggiata di pendenza rho^-k con rho = 1,22, fino a circa 10^-6 per k = 60. I punti vuoti di |x| calano lentamente, come 1/k^2, fino a circa 3 volte 10^-4.'

@@ -1,0 +1,2 @@
+alt:
+  c1-tgi-convergence: 'Grafico dell''errore massimo in funzione di N, da 0 a 64, su scala logaritmica con potenze di dieci da 10^-16 a 1. I punti colorati relativi a 1/(2 - cos x) si dispongono lungo una retta, seguendo la linea tratteggiata (2 - sqrt 3)^{N/2}, fino al livello di arrotondamento vicino a 10^-15 per N = 52, e vi restano. I punti neri relativi a |sin x| decrescono lentamente, come 1/N, da 0,1 a circa 0,01.'

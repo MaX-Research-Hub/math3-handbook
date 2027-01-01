@@ -1,0 +1,2 @@
+alt:
+  c1-bap-hilbert: 'Un grafico del numero di condizionamento della matrice di Hilbert in funzione di n da 1 a 14, su una scala di potenze di dieci da 1 a 10^20. I punti si dispongono vicino a una retta e superano 10^16, l''inverso dell''unità di arrotondamento, a n = 12. Una linea orizzontale tratteggiata segna 10^16.'
